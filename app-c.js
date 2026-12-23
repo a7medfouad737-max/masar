@@ -13,6 +13,7 @@
     try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
     s.done = s.done || {}; s.quiz = s.quiz || {}; s.cards = s.cards || {}; s.visits = s.visits || [];
     s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null; s.fs = s.fs || 1;
+    s.sessions = s.sessions || []; s.pre = s.pre || {};
     s.rev = s.rev || {}; s.mist = s.mist || {}; s.got = s.got || {}; s.opened = s.opened || {};
     if (!s.visits.includes(today())) { s.visits.push(today()); }
     return s;
@@ -111,6 +112,8 @@
       <nav class="dnav">
         <a class="ditem" href="index.html"><span class="di">⌂</span><span>الرئيسية</span></a>
         <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
+        <a class="ditem" href="daily.html"><span class="di">▶</span><span>مراجعة يومية</span></a>
+        <a class="ditem" href="exam.html"><span class="di">⏳</span><span>امتحان محاكاة</span></a>
         <a class="ditem" href="review.html"><span class="di">⏱</span><span>مراجعة النهاردة</span></a>
         <a class="ditem" href="mistakes.html"><span class="di">✗</span><span>دفتر الأخطاء</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
@@ -896,6 +899,14 @@
       else body.appendChild(holder.firstChild);
       wireQuickQuiz(f, L);
     }
+    const pre = document.createElement('button');
+    pre.className = 'pause-btn pre';
+    pre.id = 'preBtn';
+    pre.innerHTML = '📝 اختبر نفسك قبل ما تذاكر';
+    const firstHead2 = body.querySelector('.reading.lv');
+    if (firstHead2) firstHead2.parentNode.insertBefore(pre, firstHead2);
+    pretest(f, L);
+
     const pause = document.createElement('button');
     pause.className = 'pause-btn';
     pause.id = 'pauseBtn';
@@ -1038,6 +1049,11 @@
         S.rev[b.dataset.id] = r; save(); renderReviewPage();
       });
     }
+    if (body && S.sessions.length) {
+      const box = document.createElement('div');
+      box.innerHTML = sessionsHTML();
+      while (box.firstChild) body.appendChild(box.firstChild);
+    }
     if (foot) foot.innerHTML = footerHTML();
   }
 
@@ -1107,6 +1123,165 @@
     });
   }
 
+
+  /* ================= المرحلة ٢: تمرين ================= */
+  function allQuestions() {
+    const out = [];
+    FILES.forEach(f => {
+      const L = LESSONS[f.id];
+      if (!L || !L.quiz) return;
+      L.quiz.forEach((q, i) => out.push({ id: f.id, qi: i, q }));
+    });
+    return out;
+  }
+  function shuffle(a) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+  function questionsOf(id) {
+    const L = LESSONS[id];
+    if (!L || !L.quiz) return [];
+    return L.quiz.map((q, i) => ({ id, qi: i, q }));
+  }
+  function logSession(kind, id, n, score) {
+    S.sessions.unshift({ ts: Date.now(), kind, id: id || '', n, score });
+    S.sessions = S.sessions.slice(0, 60);
+    save();
+  }
+  const KIND_AR = { daily: 'مراجعة يومية', exam: 'امتحان محاكاة', pre: 'قبل الدرس', quiz: 'كويز' };
+
+  function quizRunner(host, items, opts) {
+    let i = 0, score = 0, answered = false, tick = null, left = opts.timer || 0;
+    const Q = items;
+    function stopTimer() { if (tick) { clearInterval(tick); tick = null; } }
+    function paint() {
+      if (i >= Q.length) return finish();
+      const it = Q[i], q = it.q;
+      host.innerHTML = `<div class="qcard run">
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
+          <span>النتيجة ${ar(score)}</span>
+          ${opts.timer ? `<span class="rq-t" id="rqT">${fmtTime(left)}</span>` : ''}</div>
+        <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
+        <div class="rq-src">${fileById(it.id) ? fileById(it.id).title : ''}</div>
+        <h2><bdi dir="ltr">${q.q}</bdi></h2>
+        <p class="qar"><bdi dir="rtl">${q.qAr || ''}</bdi></p>
+        <div id="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
+        <div id="fb"></div>`;
+      answered = false;
+      host.querySelectorAll('.opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
+    }
+    function pick(k) {
+      if (answered) return; answered = true;
+      const it = Q[i], q = it.q, ok = k === q.a;
+      if (ok) score++;
+      const mk = it.id + '#' + it.qi;
+      if (!ok) {
+        S.mist[mk] = { k: mk, id: it.id, qi: it.qi, ts: Date.now(), q: q.qAr || q.q,
+          chose: (q.optAr && q.optAr[k]) || q.opts[k], correct: (q.optAr && q.optAr[q.a]) || q.opts[q.a] };
+      } else if (S.mist[mk]) { delete S.mist[mk]; }
+      save();
+      host.querySelectorAll('.opt').forEach((b, j) => { b.disabled = true; if (j === q.a) b.classList.add('correct'); else if (j === k) b.classList.add('wrong'); });
+      const fb = host.querySelector('#fb');
+      if (fb) fb.innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}"><b>${ok ? 'صح' : 'الصح: ' + 'ABCD'[q.a]}</b><div class="ar"><bdi dir="rtl">${q.exAr || q.ex || ''}</bdi></div></div>`;
+      setTimeout(() => { i++; paint(); }, 650);
+    }
+    function finish() {
+      stopTimer();
+      const pctv = Q.length ? Math.round(score / Q.length * 100) : 0;
+      if (opts.onDone) opts.onDone(score, Q.length);
+      host.innerHTML = `<div class="qcard scorecard">
+        <div class="big">${ar(score)} / ${ar(Q.length)}</div>
+        <div class="lbl">${pctv >= 80 ? 'تمام، مستواك حلو' : pctv >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد'}</div>
+        <div class="qbar" style="margin:16px 0 4px"><i style="width:${pctv}%"></i></div>
+        <a class="btn ghost" style="width:100%;margin-top:14px" href="mistakes.html">افتح دفتر الأخطاء</a>
+      </div>`;
+    }
+    paint();
+    if (opts.timer) {
+      tick = setInterval(() => {
+        left--;
+        const el = host.querySelector('#rqT');
+        if (el) el.textContent = fmtTime(Math.max(0, left));
+        if (left <= 0) { stopTimer(); finish(); }
+      }, 1000);
+    }
+  }
+  function fmtTime(s) { const m = Math.floor(s / 60), r = s % 60; return ar(m) + ':' + String(r).padStart(2, '0'); }
+
+  function buildDaily() {
+    const last = S.last && LESSONS[S.last] ? S.last : null;
+    const near = last ? shuffle(questionsOf(last)).slice(0, 5) : [];
+    const rest = shuffle(allQuestions().filter(x => !last || x.id !== last)).slice(0, 10 - near.length);
+    return shuffle(near.concat(rest)).slice(0, 10);
+  }
+
+  function renderDaily() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    document.title = 'مراجعة يومية · مسار';
+    const qs = buildDaily();
+    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">١٠ دقايق</div><h1>مراجعة يومية</h1>
+      <div class="meta"><span class="chip">${ar(qs.length)} سؤال</span>${S.last && fileById(S.last) ? `<span class="chip">آخر درس: ${fileById(S.last).title}</span>` : ''}</div></div>`;
+    if (!body) return;
+    if (!qs.length) { body.innerHTML = `<div class="empty-state">لسه مفيش أسئلة كفاية. افتح درس فيه كويز الأول.</div>`; }
+    else {
+      const host = document.createElement('div');
+      body.appendChild(host);
+      quizRunner(host, qs, { onDone: (sc, n) => logSession('daily', S.last || '', n, sc) });
+    }
+    if (foot) foot.innerHTML = footerHTML();
+  }
+
+  function renderExam() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    document.title = 'امتحان محاكاة · مسار';
+    const subs = SUBJECTS.filter(sb => filesOf(sb.id).some(f => LESSONS[f.id] && LESSONS[f.id].quiz));
+    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">امتحان محاكاة</div><h1>امتحان محاكاة</h1>
+      <div class="meta"><span class="chip">٢٠ سؤال</span><span class="chip">٢٠ دقيقة</span></div></div>`;
+    if (!body) return;
+    body.innerHTML = `<div class="ex-pick">
+      <button class="ex-b" data-s="all">كل المواد</button>
+      ${subs.map(sb => `<button class="ex-b" data-s="${sb.id}">${sb.name}</button>`).join('')}
+    </div><div id="exHost"></div>`;
+    body.querySelectorAll('.ex-b').forEach(b => b.onclick = () => {
+      const sid = b.dataset.s;
+      const pool = allQuestions().filter(x => sid === 'all' || (fileById(x.id) || {}).subject === sid);
+      const qs = shuffle(pool).slice(0, 20);
+      body.querySelector('.ex-pick').style.display = 'none';
+      const host = document.getElementById('exHost');
+      if (!qs.length) { host.innerHTML = `<div class="empty-state">مفيش أسئلة في القسم ده.</div>`; return; }
+      quizRunner(host, qs, { timer: 20 * 60, onDone: (sc, n) => logSession('exam', sid, n, sc) });
+    });
+    if (foot) foot.innerHTML = footerHTML();
+  }
+
+  function pretest(f, L) {
+    if (!L || !(L.quiz || []).length) return;
+    const btn = document.getElementById('preBtn');
+    if (!btn) return;
+    btn.onclick = () => {
+      const qs = shuffle(questionsOf(f.id)).slice(0, 5);
+      const ov = document.createElement('div');
+      ov.className = 'pause-ov';
+      ov.innerHTML = `<div class="pause-card wide"><div class="pause-t">اختبر نفسك قبل ما تذاكر · ${ar(qs.length)} أسئلة</div><div id="preHost"></div>
+        <button class="btn ghost" id="preClose" style="width:100%;margin-top:10px">اقفل</button></div>`;
+      document.documentElement.appendChild(ov);
+      document.getElementById('preClose').onclick = () => ov.remove();
+      quizRunner(document.getElementById('preHost'), qs, {
+        onDone: (sc, n) => { logSession('pre', f.id, n, sc); S.pre[f.id] = { score: sc, n, ts: Date.now() }; save(); }
+      });
+    };
+  }
+
+  function sessionsHTML() {
+    if (!S.sessions.length) return '';
+    return `<div class="section-head v2"><h2>سجل المذاكرة</h2><span>${ar(S.sessions.length)} جلسة</span></div>
+      <div class="sess">${S.sessions.slice(0, 12).map(x => {
+        const f = x.id && fileById(x.id);
+        const pctv = x.n ? Math.round(x.score / x.n * 100) : 0;
+        return `<div class="sess-r"><span class="sess-k">${KIND_AR[x.kind] || 'جلسة'}</span>
+          <span class="sess-t">${f ? f.title : (x.id === 'all' ? 'كل المواد' : '')}</span>
+          <span class="sess-s">${ar(x.score)}/${ar(x.n)} · ${ar(pctv)}%</span>
+          <span class="sess-d">${agoText(x.ts)}</span></div>`;
+      }).join('')}</div>`;
+  }
+
   /* ---------------- boot ---------------- */
   const page = document.body.dataset.page;
   buildChrome();
@@ -1118,6 +1293,8 @@
   if (page === 'review') renderReview();
   if (page === 'due') renderReviewPage();
   if (page === 'mist') renderMistakesPage();
+  if (page === 'daily') renderDaily();
+  if (page === 'exam') renderExam();
   if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
   wireReveal();
   wirePageTransition();
