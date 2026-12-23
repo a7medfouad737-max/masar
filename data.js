@@ -2774,5 +2774,251 @@ const LESSONS = {
     "exAr": "كيلو معناها ألف، 10 أس 3."
    }
   ]
+ },
+"physics-l2-cf": {
+  "titleAr": "الديناميكا الحرارية: مقدمة ومفاهيم أساسية",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "Thermodynamics studies energy and how it changes form. To study anything you first draw a boundary: what is inside is the system, what is outside is the surroundings, and the laws then describe how energy and entropy move across that line.",
+    "ar": "الديناميكا الحرارية بتدرس الطاقة وإزاي بتتحول من شكل لشكل. وعشان تدرس أي حاجة، الأول ترسم حدود: اللي جوه هو النظام، واللي بره هو المحيط، وبعدها القوانين بتوصف إزاي الطاقة والإنتروبيا بيتحركوا عبر الخط ده."
+   },
+   {
+    "t": "h",
+    "en": "System, surroundings and boundary",
+    "ar": "النظام والمحيط والحدود"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l2-system.jpg",
+    "cap": "The tape is the boundary: inside it is the system, everything outside is the surroundings.",
+    "capAr": "الشريط هو الحدود: اللي جواه هو النظام، وكل اللي بره هو المحيط."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["System", "النظام", "A region containing energy and/or matter, separated from its surroundings by arbitrarily imposed walls or boundaries.", "منطقة فيها طاقة و/أو مادة، منفصلة عن محيطها بجدران أو حدود مفروضة."],
+     ["Surroundings", "المحيط", "The part of the universe that is not within the thermodynamic system of interest.", "الجزء من الكون اللي مش واقع جوه النظام الحراري محل الاهتمام."],
+     ["Boundary", "الحدود", "The real or imaginary surface that separates the system from its surroundings. It can be fixed or movable.", "السطح الحقيقي أو الوهمي اللي بيفصل النظام عن محيطه، وممكن يكون ثابت أو متحرك."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "What thermodynamics studies",
+    "ar": "الديناميكا الحرارية بتدرس إيه"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l2-engine.jpg", "dark": true,
+    "cap": "A heat engine: the fire heats water, the steam pushes the piston, heat becomes work.",
+    "capAr": "محرك حراري: النار بتسخّن المية، والبخار بيزق المكبس، والحرارة بقت شغل."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Thermodynamics", "الديناميكا الحرارية", "The study of the laws that govern the transformation of heat energy to and from other forms of energy, through the design and working of heat engines such as gas and steam engines.", "دراسة القوانين اللي بتحكم تحويل الطاقة الحرارية من وإلى أشكال تانية من الطاقة، من خلال تصميم وتشغيل المحركات الحرارية زي محركات الغاز والبخار."],
+     ["Entropy", "الإنتروبيا", "A thermodynamic quantity that represents the unavailability of a system's thermal energy for conversion into mechanical work.", "كمية ديناميكية حرارية بتمثّل عدم توفر الطاقة الحرارية للنظام للتحويل لشغل ميكانيكي."],
+     ["Equilibrium", "التوازن", "A state in which opposing forces or influences are balanced.", "حالة بتتوازن فيها القوى أو التأثيرات المتعارضة."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Types of systems",
+    "ar": "أنواع الأنظمة"
+   },
+   {
+    "t": "cmp",
+    "head": ["Open system", "Closed system"],
+    "headAr": ["نظام مفتوح", "نظام مغلق"],
+    "rows": [
+     ["Matter and energy both cross the boundary", "Only energy crosses; matter stays inside", "الحدود", "الطاقة بس بتعدي، والمادة بتفضل جوه."],
+     ["A pot of water boiling with no lid", "A sealed syringe", "مثال", "حلة مية بتغلي من غير غطا، مقابل سرنجة مقفولة."],
+     ["Mass can change", "Mass stays fixed: also called a control mass", "الكتلة", "الكتلة ثابتة، وبيتسمى كتلة تحكم."],
+     ["Control volume in engineering", "No mass flow in or out", "الاسم", "حجم تحكم في الهندسة."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "A third type closes both doors: an isolated system exchanges neither matter nor energy with its surroundings.",
+    "ar": "وفي نوع تالت بيقفل البابين: النظام المعزول ما بيتبادلش مادة ولا طاقة مع محيطه."
+   },
+   {
+    "t": "h",
+    "en": "The four laws",
+    "ar": "القوانين الأربعة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Zeroth law", "القانون الصفري", "If two systems are each in thermal equilibrium with a third, all three are in thermal equilibrium with each other.", "لو نظامين كل واحد في اتزان حراري مع نظام تالت، يبقى التلاتة في اتزان حراري مع بعض."],
+     ["First law", "القانون الأول", "The law of conservation of energy: no form of energy can be created or destroyed, only transformed.", "قانون حفظ الطاقة: مفيش شكل طاقة بيتخلق أو بيفنى، بس بيتحول."],
+     ["Second law", "القانون الثاني", "The entropy of any isolated system not in thermal equilibrium almost always increases.", "إنتروبيا أي نظام معزول غير متوازن حراريًا بتزيد في الغالب."],
+     ["Third law", "القانون الثالث", "The entropy of a system approaches a constant value as the temperature approaches zero.", "إنتروبيا النظام بتقرب من قيمة ثابتة لما درجة الحرارة تقرب من الصفر."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Classical and statistical",
+    "ar": "الكلاسيكية والإحصائية"
+   },
+   {
+    "t": "cmp",
+    "head": ["Classical thermodynamics", "Statistical thermodynamics"],
+    "headAr": ["الكلاسيكية", "الإحصائية"],
+    "rows": [
+     ["A macroscopic study", "A microscopic study", "المستوى", "دراسة ماكروسكوبية، مقابل ميكروسكوبية."],
+     ["Does not need the behaviour of individual particles", "Based on the average behaviour of large groups of particles", "الجسيمات", "مش محتاجة سلوك الجسيمات الفردية، مقابل السلوك المتوسط لمجموعات كبيرة."],
+     ["Look at the whole machine", "Look at the crowd of particles", "الطريقة", "بص على الماكينة كلها، مقابل بص على مجموع الجزيئات."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Properties",
+    "ar": "الخصائص"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l2-props.jpg", "dark": true,
+    "cap": "Intensive properties do not depend on mass; extensive ones do.",
+    "capAr": "الخصائص المكثفة مش بتعتمد على الكتلة، والشاملة بتعتمد عليها."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Property", "الخاصية", "Any characteristic of a system, such as pressure P, temperature T, volume V and mass m.", "أي صفة للنظام، زي الضغط P والحرارة T والحجم V والكتلة m."],
+     ["Intensive property", "خاصية مكثفة", "Independent of the mass of the system, such as temperature, pressure and density.", "مش بتعتمد على كتلة النظام، زي الحرارة والضغط والكثافة."],
+     ["Extensive property", "خاصية شاملة", "Its value depends on the size, or extent, of the system.", "قيمتها بتعتمد على حجم النظام أو مداه."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Density and specific gravity",
+    "ar": "الكثافة والثقل النوعي"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l2-density.jpg", "dark": true,
+    "cap": "More mass in the same box means a higher density.",
+    "capAr": "كتلة أكبر في نفس الصندوق معناها كثافة أعلى."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Density", "الكثافة", "Mass per unit volume.", "الكتلة لكل وحدة حجم."],
+     ["Specific volume", "الحجم النوعي", "Volume per unit mass: the inverse of density.", "الحجم لكل وحدة كتلة، وهو مقلوب الكثافة."],
+     ["Specific gravity", "الثقل النوعي", "The ratio of a substance's density to the density of a standard substance, usually water at 4 °C.", "نسبة كثافة المادة لكثافة مادة قياسية، غالبًا الماء عند 4 درجات."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "State and equilibrium",
+    "ar": "الحالة والتوازن"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Thermal equilibrium: the temperature is the same throughout the system, so no heat flows.", "اتزان حراري: الحرارة واحدة في النظام كله، فمفيش حرارة بتتدفق."],
+     ["Mechanical equilibrium: no change in pressure at any point with time.", "اتزان ميكانيكي: مفيش تغير في الضغط عند أي نقطة مع الزمن."],
+     ["Phase equilibrium: two phases, and the mass of each phase stays steady.", "اتزان طوري: طورين، وكتلة كل طور ثابتة."],
+     ["Chemical equilibrium: the chemical composition does not change, so no reactions occur.", "اتزان كيميائي: التركيب الكيميائي مش بيتغير، يعني مفيش تفاعلات."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "Thermodynamics deals with equilibrium states: in an equilibrium state there are no unbalanced potentials, or driving forces, inside the system.",
+    "ar": "الديناميكا الحرارية بتتعامل مع حالات التوازن: في حالة التوازن مفيش قوى دافعة غير متزنة جوه النظام."
+   }
+  ],
+  "mistakes": [
+   ["Open is not closed", "An open system lets matter and energy cross; a closed one lets only energy cross.", "المفتوح بيسمح للمادة والطاقة بالمرور، والمغلق للطاقة بس."],
+   ["Isolated is the third type", "An isolated system exchanges neither matter nor energy.", "النظام المعزول ما بيتبادلش مادة ولا طاقة."],
+   ["Intensive is not extensive", "Temperature, pressure and density are intensive; mass and volume are extensive.", "الحرارة والضغط والكثافة مكثفة، والكتلة والحجم شاملة."],
+   ["Entropy is not heat", "Entropy measures how much of the thermal energy is unavailable for work.", "الإنتروبيا بتقيس قد إيه من الطاقة الحرارية مش متاحة للشغل."]
+  ],
+  "flash": [
+   ["What is a system?", "A region of energy and/or matter separated from its surroundings by a boundary", "إيه هو النظام؟", "منطقة فيها طاقة و/أو مادة منفصلة عن محيطها بحدود"],
+   ["What is the surroundings?", "The part of the universe outside the system", "إيه هو المحيط؟", "الجزء من الكون اللي بره النظام"],
+   ["First law?", "Conservation of energy: energy is not created or destroyed, only transformed", "القانون الأول؟", "حفظ الطاقة: مش بتتخلق ولا تفنى، بس بتتحول"],
+   ["Second law?", "The entropy of an isolated system not in thermal equilibrium increases", "القانون الثاني؟", "إنتروبيا النظام المعزول غير المتوازن بتزيد"],
+   ["Third law?", "Entropy approaches a constant as the temperature approaches zero", "القانون الثالث؟", "الإنتروبيا بتقرب من ثابت لما الحرارة تقرب من الصفر"],
+   ["Open vs closed system?", "Open: matter and energy cross; closed: only energy crosses", "المفتوح والمغلق؟", "المفتوح: مادة وطاقة بيعدوا. المغلق: الطاقة بس"],
+   ["Intensive property?", "Independent of mass, such as temperature and pressure", "الخاصية المكثفة؟", "مش بتعتمد على الكتلة، زي الحرارة والضغط"],
+   ["Specific gravity?", "Density of the substance divided by the density of water at 4 °C", "الثقل النوعي؟", "كثافة المادة مقسومة على كثافة الماء عند 4 درجات"],
+   ["Classical vs statistical?", "Classical is macroscopic; statistical uses the average behaviour of many particles", "الكلاسيكية والإحصائية؟", "الكلاسيكية ماكروسكوبية، والإحصائية بالسلوك المتوسط لجزيئات كتير"]
+  ],
+  "quiz": [
+   {
+    "q": "Which system exchanges neither matter nor energy with its surroundings?",
+    "qAr": "أنهي نظام لا يتبادل مادة ولا طاقة مع محيطه؟",
+    "opts": ["Open system", "Closed system", "Isolated system", "Control volume"],
+    "optAr": ["نظام مفتوح", "نظام مغلق", "نظام معزول", "حجم تحكم"],
+    "a": 2,
+    "ex": "An isolated system is closed to both matter and energy.",
+    "exAr": "النظام المعزول مقفول على المادة والطاقة الاتنين."
+   },
+   {
+    "q": "The first law of thermodynamics is the law of conservation of...",
+    "qAr": "القانون الأول للديناميكا الحرارية هو قانون حفظ...",
+    "opts": ["mass", "energy", "momentum", "entropy"],
+    "optAr": ["الكتلة", "الطاقة", "الزخم", "الإنتروبيا"],
+    "a": 1,
+    "ex": "Energy is not created or destroyed, only transformed.",
+    "exAr": "الطاقة مش بتتخلق ولا تفنى، بس بتتحول."
+   },
+   {
+    "q": "By the second law, the entropy of an isolated system not in thermal equilibrium...",
+    "qAr": "حسب القانون الثاني، إنتروبيا نظام معزول غير متوازن حراريًا...",
+    "opts": ["increases", "decreases", "stays constant", "becomes zero"],
+    "optAr": ["بتزيد", "بتقل", "بتفضل ثابتة", "بتبقى صفر"],
+    "a": 0,
+    "ex": "It almost always increases.",
+    "exAr": "بتزيد في الغالب."
+   },
+   {
+    "q": "By the third law, entropy approaches a constant value as temperature approaches...",
+    "qAr": "حسب القانون الثالث، الإنتروبيا بتقرب من قيمة ثابتة لما الحرارة تقرب من...",
+    "opts": ["100 °C", "zero kelvin", "room temperature", "infinity"],
+    "optAr": ["100 درجة مئوية", "الصفر المطلق", "درجة حرارة الغرفة", "اللانهاية"],
+    "a": 1,
+    "ex": "As T approaches zero, S approaches a constant.",
+    "exAr": "لما الحرارة تقرب من الصفر، الإنتروبيا تقرب من ثابت."
+   },
+   {
+    "q": "A gas has m = 3 kg in V = 12 m³. Its density is...",
+    "qAr": "غاز كتلته 3 كجم في حجم 12 متر مكعب. كثافته...",
+    "opts": ["0.25 kg/m³", "4 kg/m³", "36 kg/m³", "12 kg/m³"],
+    "optAr": ["0.25 كجم لكل متر مكعب", "4 كجم لكل متر مكعب", "36 كجم لكل متر مكعب", "12 كجم لكل متر مكعب"],
+    "a": 0,
+    "ex": "Density is mass over volume: 3 ÷ 12 = 0.25 kg/m³.",
+    "exAr": "الكثافة كتلة على حجم: 3 ÷ 12 = 0.25."
+   },
+   {
+    "q": "A pot of water boils on a stove with no lid. Which type of system is it?",
+    "qAr": "حلة مية بتغلي على البوتجاز من غير غطا. نوع النظام إيه؟",
+    "opts": ["Closed system", "Isolated system", "Open system", "Control mass"],
+    "optAr": ["نظام مغلق", "نظام معزول", "نظام مفتوح", "كتلة تحكم"],
+    "a": 2,
+    "ex": "Matter (steam) and energy (heat) both cross the boundary.",
+    "exAr": "المادة (البخار) والطاقة (الحرارة) الاتنين بيعدوا الحدود."
+   },
+   {
+    "q": "A 2 kg block at 90 °C is cut in half. Which property stays the same?",
+    "qAr": "قطعة 2 كجم على 90 درجة اتقسمت نصين. أنهي خاصية بتفضل زي ما هي؟",
+    "opts": ["Mass", "Temperature", "Volume", "Weight"],
+    "optAr": ["الكتلة", "درجة الحرارة", "الحجم", "الوزن"],
+    "a": 1,
+    "ex": "Temperature is intensive: it does not depend on the size of the system.",
+    "exAr": "درجة الحرارة خاصية مكثفة: مش بتعتمد على حجم النظام."
+   },
+   {
+    "q": "Which branch uses the average behaviour of large groups of particles?",
+    "qAr": "أنهي فرع بيستخدم السلوك المتوسط لمجموعات كبيرة من الجزيئات؟",
+    "opts": ["Classical thermodynamics", "Statistical thermodynamics", "Heat engine design", "Dimensional analysis"],
+    "optAr": ["الكلاسيكية", "الإحصائية", "تصميم المحركات الحرارية", "التحليل البعدي"],
+    "a": 1,
+    "ex": "Statistical thermodynamics is microscopic and works on averages.",
+    "exAr": "الإحصائية ميكروسكوبية وبتشتغل على المتوسطات."
+   }
+  ]
  }
 };
