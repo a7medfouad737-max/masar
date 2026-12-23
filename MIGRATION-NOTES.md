@@ -368,3 +368,9 @@
 - Build script `build_anq2.py`, which parses the deck's text and emits one hidden-answer `qa` card per question; 145 blocks: the lead, a three-row guide (what is inside, how to use it, the per-system counts), then five system headers with all 138 questions — 79 multiple choice and 59 true or false — each keeping its options, its correct letter, the answer and the Arabic answer.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-q2&v=85
 - The library is complete: all 62 files are published on the site. Nothing left in the queue.
+
+## Title fix — quality and rights lecture numbers — published, v=86
+- Fix script `fix_titles.py`; 13 FILES titles corrected: quality l2, l3, l4, l5, l6, l7, l8 and rights l2, l3, l4, l6, l7, l8 all now carry their real lecture number (they read ٠ or an off-by-one number before). Content, ordering and lesson JSON untouched; only the number inside the title string changed.
+- Verified visually on the live site: quality subject page shows ١ to ٨, rights shows ١ to ٨, and the quality-l6 lesson header reads «المحاضرة ٦ — الجودة» with «محاضرة ٦/٨».
+- Live: https://a7medfouad737-max.github.io/masar/subject.html?subject=quality&v=86
+- The library is complete at 62 of 62 published.
