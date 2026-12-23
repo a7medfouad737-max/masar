@@ -287,3 +287,8 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l3&v=68
 - Remaining rights: l4, l6, l7, l8 (4). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
 - Deploy note: a five-file HTML upload sometimes commits with only some files (the list shows all five, the commit keeps four). Verify every page's data.js version with curl after each commit, and re-upload the missing ones.
+
+## rights-l4 — Human Rights, Lecture 4 (Captain Dignity, Issue #4) — published, v=69
+- Build script `build_rights4.py`; 12 blocks: life and human dignity with dignity behind bars, liberty and security with the three detainee guarantees, expression with its limits, assembly and belief, justice and equality with the presumption of innocence and the fair trial elements, and the economic and social rights with the connected-rights map; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l4&v=69
+- Remaining rights: l6, l7, l8 (3). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
