@@ -24761,148 +24761,148 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Quality Studio: the course card and its intended learning outcomes, then what quality actually means, the customer rules, the human element, the four pioneers with Juran's trilogy, and the Plan-Do-Check-Act circle that never stops.",
-   "ar": "ستوديو الجودة: بطاقة المقرر ومخرجات التعلم، وبعدها معنى الجودة الحقيقي، وقواعد العميل، والعنصر البشري، والرواد الأربعة مع ثلاثية جوران، ودائرة خطط-نفذ-افحص-اتخذ إجراءً اللي مبتقفش."
+   "en": "<bdi dir=\"rtl\">ستوديو الجودة: بطاقة المقرر ومخرجات التعلم، وبعدها معنى الجودة الحقيقي، وقواعد العميل، والعنصر البشري، والرواد الأربعة مع ثلاثية جوران، ودائرة خطط-نفذ-افحص-اتخذ إجراءً اللي مبتقفش.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "The course card",
-   "ar": "بطاقة المقرر"
+   "en": "<bdi dir=\"rtl\">بطاقة المقرر</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Course title",
-     "عنوان المقرر",
-     "Introduction to Quality · 2 credit hours, 2 theoretical and 0 practical",
-     "مدخل إلى علم الجودة · ساعتان معتمدتان، 2 نظري و0 عملي"
+     "<bdi dir=\"rtl\">عنوان المقرر</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مدخل إلى علم الجودة · ساعتان معتمدتان، 2 نظري و0 عملي</bdi>"
     ],
     [
-     "Who takes it",
-     "لمين المقرر",
-     "A university requirement, and a core component of the programme",
-     "متطلب جامعة، ومكوّن أساسي في البرنامج"
+     "<bdi dir=\"rtl\">لمين المقرر</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">متطلب جامعة، ومكوّن أساسي في البرنامج</bdi>"
     ],
     [
-     "Where and when",
-     "فين وامتى",
-     "East Port Said National University · the academic year 2025/2026",
-     "جامعة شرق بورسعيد الأهلية · العام الدراسي 2025/2026"
+     "<bdi dir=\"rtl\">فين وامتى</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جامعة شرق بورسعيد الأهلية · العام الدراسي 2025/2026</bdi>"
     ],
     [
-     "The show's shape",
-     "شكل الحلقة",
-     "Five levels, guests from the giants of quality, and experience points towards the gold badge",
-     "خمس مستويات، وضيوف من عمالقة الجودة، ونقاط خبرة توصل للشارة الذهبية"
+     "<bdi dir=\"rtl\">شكل الحلقة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خمس مستويات، وضيوف من عمالقة الجودة، ونقاط خبرة توصل للشارة الذهبية</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "General objectives",
-   "ar": "الأهداف العامة"
+   "en": "<bdi dir=\"rtl\">الأهداف العامة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The vocabulary",
-     "المصطلحات",
-     "The definition of quality, its dimensions, its principles and its terms",
-     "تعريف الجودة وأبعادها ومبادئها ومصطلحاتها"
+     "<bdi dir=\"rtl\">المصطلحات</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تعريف الجودة وأبعادها ومبادئها ومصطلحاتها</bdi>"
     ],
     [
-     "Assurance and accreditation",
-     "الضمان والاعتماد",
-     "The difference between quality assurance and accreditation",
-     "الفرق بين ضمان الجودة والاعتماد"
+     "<bdi dir=\"rtl\">الضمان والاعتماد</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفرق بين ضمان الجودة والاعتماد</bdi>"
     ],
     [
-     "Planning and self-study",
-     "التخطيط والدراسة الذاتية",
-     "Strategic planning, and how to prepare the self-study",
-     "التخطيط الاستراتيجي، وإعداد الدراسة الذاتية"
+     "<bdi dir=\"rtl\">التخطيط والدراسة الذاتية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التخطيط الاستراتيجي، وإعداد الدراسة الذاتية</bdi>"
     ],
     [
-     "Evaluation and structure",
-     "التقييم والهيكل",
-     "Self-evaluation of the programme, and the organisational structure of quality assurance",
-     "التقييم الذاتي للبرنامج، والهيكل التنظيمي لضمان الجودة"
+     "<bdi dir=\"rtl\">التقييم والهيكل</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التقييم الذاتي للبرنامج، والهيكل التنظيمي لضمان الجودة</bdi>"
     ],
     [
-     "Quality in the market",
-     "الجودة في السوق",
-     "The economics of quality, standard criteria, and the skills the job market needs from graduates",
-     "اقتصاديات الجودة، والمعايير القياسية، والمهارات اللي سوق العمل محتاجها"
+     "<bdi dir=\"rtl\">الجودة في السوق</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">اقتصاديات الجودة، والمعايير القياسية، والمهارات اللي سوق العمل محتاجها</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Intended learning outcomes",
-   "ar": "مخرجات التعلم المستهدفة"
+   "en": "<bdi dir=\"rtl\">مخرجات التعلم المستهدفة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Knowledge and understanding",
-     "المعرفة والفهم",
-     "Definitions of quality and accreditation, the difference between them, strategic planning, the principles and how to apply them in education",
-     "تعريفات الجودة والاعتماد والفرق بينهما، والتخطيط الاستراتيجي، والمبادئ وتطبيقها في التعليم"
+     "<bdi dir=\"rtl\">المعرفة والفهم</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تعريفات الجودة والاعتماد والفرق بينهما، والتخطيط الاستراتيجي، والمبادئ وتطبيقها في التعليم</bdi>"
     ],
     [
-     "Intellectual skills",
-     "المهارات الذهنية",
-     "How to apply the foundations in the educational process, the importance of strategic planning and the organisational structure, quality criteria",
-     "تطبيق الأسس في العملية التعليمية، وأهمية التخطيط الاستراتيجي والهيكل التنظيمي، ومعايير الجودة"
+     "<bdi dir=\"rtl\">المهارات الذهنية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تطبيق الأسس في العملية التعليمية، وأهمية التخطيط الاستراتيجي والهيكل التنظيمي، ومعايير الجودة</bdi>"
     ],
     [
-     "Professional and practical skills",
-     "المهارات المهنية والعملية",
-     "Applying the foundations in teaching and training, judging the economic feasibility of standards, writing a strategic plan and a structure, analysing problems",
-     "تطبيق الأسس في التعليم والتدريب، وتقييم الجدوى الاقتصادية، وكتابة خطة استراتيجية وهيكل، وتحليل المشكلات"
+     "<bdi dir=\"rtl\">المهارات المهنية والعملية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تطبيق الأسس في التعليم والتدريب، وتقييم الجدوى الاقتصادية، وكتابة خطة استراتيجية وهيكل، وتحليل المشكلات</bdi>"
     ],
     [
-     "General and transferable skills",
-     "المهارات العامة والمنقولة",
-     "Communication, teamwork, and self-learning",
-     "التواصل، والعمل الجماعي، والتعلم الذاتي"
+     "<bdi dir=\"rtl\">المهارات العامة والمنقولة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التواصل، والعمل الجماعي، والتعلم الذاتي</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "What quality means",
-   "ar": "يعني إيه جودة"
+   "en": "<bdi dir=\"rtl\">يعني إيه جودة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Quality",
-     "الجودة",
-     "The set of characteristics that must be present in a product or a service so that it performs its function completely and satisfies the consumer",
-     "مجموعة الصفات والخصائص اللي لازم تكون في المنتج أو الخدمة عشان تؤدي وظيفتها بشكل كامل وترضي المستهلك"
+     "<bdi dir=\"rtl\">الجودة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مجموعة الصفات والخصائص اللي لازم تكون في المنتج أو الخدمة عشان تؤدي وظيفتها بشكل كامل وترضي المستهلك</bdi>"
     ],
     [
-     "Quality as a measure",
-     "الجودة كمقياس",
-     "A measure of excellence: freedom from defects, shortage and wide gaps from what is expected, reached by committed measurable standards",
-     "مقياس للتميز: خلو من العيوب والنقص والفروق الكبيرة عن المتوقع، بالالتزام بمعايير قابلة للقياس"
+     "<bdi dir=\"rtl\">الجودة كمقياس</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مقياس للتميز: خلو من العيوب والنقص والفروق الكبيرة عن المتوقع، بالالتزام بمعايير قابلة للقياس</bdi>"
     ],
     [
-     "The definition in one line",
-     "التعريف في سطر",
-     "Meeting the beneficiary's requirements, and going beyond them",
-     "الوفاء بمتطلبات المستفيد وتجاوزها"
+     "<bdi dir=\"rtl\">التعريف في سطر</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الوفاء بمتطلبات المستفيد وتجاوزها</bdi>"
     ],
     [
-     "The word itself",
-     "أصل الكلمة",
-     "From the verb to be good: bringing the good into what you say and what you do",
-     "من الفعل جود: تأتي بالجيد في قولك وعملك"
+     "<bdi dir=\"rtl\">أصل الكلمة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">من الفعل جود: تأتي بالجيد في قولك وعملك</bdi>"
     ]
    ]
   },
@@ -24910,142 +24910,138 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Develop: raise the level of performance and offer new services",
-     "نطوّر: نرفع مستوى الأداء ونقدم خدمات جديدة"
+     "<bdi dir=\"rtl\">نطوّر: نرفع مستوى الأداء ونقدم خدمات جديدة</bdi>",
+     ""
     ],
     [
-     "Simplify: lighter procedures, fewer defects, lower cost, less supervision",
-     "نبسّط: إجراءات أخف، عيوب أقل، تكاليف أقل، ومراقبة أقل"
+     "<bdi dir=\"rtl\">نبسّط: إجراءات أخف، عيوب أقل، تكاليف أقل، ومراقبة أقل</bdi>",
+     ""
     ],
     [
-     "Protect: detect the problem and prevent it before it happens, so complaints fall",
-     "نحمي: نكتشف المشكلة ونمنعها قبل ما تحصل، فتقل الشكاوى"
+     "<bdi dir=\"rtl\">نحمي: نكتشف المشكلة ونمنعها قبل ما تحصل، فتقل الشكاوى</bdi>",
+     ""
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Quality is not something added to the work. It is the foundation the work stands on, and it cannot be imposed on people; it comes out of them.",
-   "ar": "الجودة مش حاجة بتتضاف للشغل، هي الأساس اللي الشغل بيرتكز عليه، ومبتتفرضش على الناس، هي بتنبع منهم."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">الجودة مش حاجة بتتضاف للشغل، هي الأساس اللي الشغل بيرتكز عليه، ومبتتفرضش على الناس، هي بتنبع منهم.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Service quality and the customer",
-   "ar": "جودة الخدمة والعميل"
+   "en": "<bdi dir=\"rtl\">جودة الخدمة والعميل</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Service quality",
-     "جودة الخدمة",
-     "A balance: the level the beneficiary expects equals the level actually received",
-     "ميزان: مستوى ما يتوقعه المستفيد يساوي مستوى الخدمة اللي تلقّاه فعلاً"
+     "<bdi dir=\"rtl\">جودة الخدمة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ميزان: مستوى ما يتوقعه المستفيد يساوي مستوى الخدمة اللي تلقّاه فعلاً</bdi>"
     ],
     [
-     "The first customer rule",
-     "قاعدة العميل الأولى",
-     "The customer's word is the judge: the customer is always right",
-     "كلمة العميل هي الحكم: العميل دائماً على حق"
+     "<bdi dir=\"rtl\">قاعدة العميل الأولى</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">كلمة العميل هي الحكم: العميل دائماً على حق</bdi>"
     ],
     [
-     "The second customer rule",
-     "قاعدة العميل الثانية",
-     "If you doubt the first rule, read it again: the customer is always right",
-     "لو شككت في القاعدة الأولى اقرأها تاني: العميل دائماً على حق"
+     "<bdi dir=\"rtl\">قاعدة العميل الثانية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لو شككت في القاعدة الأولى اقرأها تاني: العميل دائماً على حق</bdi>"
     ],
     [
-     "The human element",
-     "العنصر البشري",
-     "The strongest element in any quality system: quality is every person's responsibility, a principle and a job requirement",
-     "أقوى عنصر في أي نظام جودة: الجودة مسؤولية كل فرد، ومبدأ ومطلب وظيفي"
+     "<bdi dir=\"rtl\">العنصر البشري</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أقوى عنصر في أي نظام جودة: الجودة مسؤولية كل فرد، ومبدأ ومطلب وظيفي</bdi>"
     ],
     [
-     "The quality certificate",
-     "شهادة الجودة",
-     "It needs a new organisational culture, a prepared work environment and a long-term commitment",
-     "محتاجة ثقافة تنظيمية جديدة، وتهيئة بيئة العمل، والتزام طويل الأجل"
+     "<bdi dir=\"rtl\">شهادة الجودة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">محتاجة ثقافة تنظيمية جديدة، وتهيئة بيئة العمل، والتزام طويل الأجل</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "The four pioneers",
-   "ar": "الرواد الأربعة"
+   "en": "<bdi dir=\"rtl\">الرواد الأربعة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Deming",
-     "ديمنج",
-     "Quality means meeting the consumer's desires at a high level, and the degree of quality is not the same in every case because it depends on the consumer's requirements",
-     "الجودة تعني تلبية رغبات المستهلك بجودة عالية، ودرجة الجودة مش متساوية في كل الحالات لأنها بتعتمد على متطلبات المستهلك"
+     "<bdi dir=\"rtl\">ديمنج</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة تعني تلبية رغبات المستهلك بجودة عالية، ودرجة الجودة مش متساوية في كل الحالات لأنها بتعتمد على متطلبات المستهلك</bdi>"
     ],
     [
-     "Crosby",
-     "كروسبي",
-     "Quality is making it without defects: zero defects in the product or the service",
-     "الجودة هي صناعة بلا عيوب: صفر أخطاء في المنتج أو الخدمة"
+     "<bdi dir=\"rtl\">كروسبي</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة هي صناعة بلا عيوب: صفر أخطاء في المنتج أو الخدمة</bdi>"
     ],
     [
-     "Feigenbaum",
-     "فيجنبوم",
-     "Quality must be defined by the consumer's requirements, and it has multiple dimensions, so it must be defined in a general way",
-     "لازم تُعرَّف الجودة بدلالة متطلبات المستهلك، ولها أبعاد متعددة فلازم تعريف عام"
+     "<bdi dir=\"rtl\">فيجنبوم</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لازم تُعرَّف الجودة بدلالة متطلبات المستهلك، ولها أبعاد متعددة فلازم تعريف عام</bdi>"
     ],
     [
-     "Juran",
-     "جوران",
-     "Quality is fitness for use, or fitness for purpose, and he adds the trilogy of planning, improvement and control",
-     "الجودة هي ملاءمة الاستعمال أو الهدف، ومعاها ثلاثية التخطيط والتحسين والضبط"
+     "<bdi dir=\"rtl\">جوران</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة هي ملاءمة الاستعمال أو الهدف، ومعاها ثلاثية التخطيط والتحسين والضبط</bdi>"
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "Crosby",
-    "Juran"
-   ],
-   "headAr": [
-    "كروسبي",
-    "جوران"
+    "<bdi dir=\"rtl\">كروسبي</bdi>",
+    "<bdi dir=\"rtl\">جوران</bdi>"
    ],
    "rows": [
     [
-     "Quality is making it without defects",
-     "Quality is fitness for use",
-     "الجودة صناعة بلا عيوب",
-     "الجودة ملاءمة الاستعمال"
+     "<bdi dir=\"rtl\">الجودة صناعة بلا عيوب</bdi>",
+     "<bdi dir=\"rtl\">الجودة ملاءمة الاستعمال</bdi>",
+     "",
+     ""
     ],
     [
-     "The target is zero defects",
-     "The tool is the trilogy: planning, improvement, control",
-     "الهدف صفر أخطاء",
-     "الأداة الثلاثية: تخطيط وتحسين وضبط"
+     "<bdi dir=\"rtl\">الهدف صفر أخطاء</bdi>",
+     "<bdi dir=\"rtl\">الأداة الثلاثية: تخطيط وتحسين وضبط</bdi>",
+     "",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Juran's trilogy and the PDCA circle",
-   "ar": "ثلاثية جوران ودائرة PDCA"
+   "en": "<bdi dir=\"rtl\">ثلاثية جوران ودائرة PDCA</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "Quality planning: set the objectives and identify the customer's requirements",
-     "تخطيط الجودة: نحدد الأهداف ومتطلبات العملاء"
+     "<bdi dir=\"rtl\">تخطيط الجودة: نحدد الأهداف ومتطلبات العملاء</bdi>",
+     ""
     ],
     [
-     "Quality improvement: continuous development and learning from experience",
-     "تحسين الجودة: تطوير مستمر وتعلم من الخبرات"
+     "<bdi dir=\"rtl\">تحسين الجودة: تطوير مستمر وتعلم من الخبرات</bdi>",
+     ""
     ],
     [
-     "Quality control: monitor the operations and control performance",
-     "ضبط الجودة: مراقبة العمليات والتحكم في الأداء"
+     "<bdi dir=\"rtl\">ضبط الجودة: مراقبة العمليات والتحكم في الأداء</bdi>",
+     ""
     ]
    ]
   },
@@ -25053,20 +25049,20 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Plan: define the problem and write the plan",
-     "خطط: حدد المشكلة وضع الخطة"
+     "<bdi dir=\"rtl\">خطط: حدد المشكلة وضع الخطة</bdi>",
+     ""
     ],
     [
-     "Do: apply the plan",
-     "نفذ: طبق الخطة الموضوعة"
+     "<bdi dir=\"rtl\">نفذ: طبق الخطة الموضوعة</bdi>",
+     ""
     ],
     [
-     "Check: review the results and evaluate them",
-     "افحص: راجع النتائج وقيّمها"
+     "<bdi dir=\"rtl\">افحص: راجع النتائج وقيّمها</bdi>",
+     ""
     ],
     [
-     "Act: apply the improvements, then the circle starts again",
-     "اتخذ إجراءً: طبق التحسينات، وبعدها الدائرة تبدأ من جديد"
+     "<bdi dir=\"rtl\">اتخذ إجراءً: طبق التحسينات، وبعدها الدائرة تبدأ من جديد</bdi>",
+     ""
     ]
    ]
   },
@@ -25074,244 +25070,214 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "Shewhart cycle",
-     "دائرة شوهارت",
-     "Walter Shewhart developed the model of continuous improvement that became the Shewhart-Deming circle",
-     "والتر شوهارت طوّر نموذج التحسين المستمر اللي بقى دائرة شوهارت-ديمنج"
+     "<bdi dir=\"rtl\">دائرة شوهارت</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">والتر شوهارت طوّر نموذج التحسين المستمر اللي بقى دائرة شوهارت-ديمنج</bdi>"
     ],
     [
-     "PDSA",
-     "دائرة PDSA",
-     "The same circle with Check renamed Study: you study the results and understand them",
-     "نفس الدائرة لكن خطوة الفحص بقت Study: بتدرس النتائج وتفهمها"
+     "<bdi dir=\"rtl\">دائرة PDSA</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نفس الدائرة لكن خطوة الفحص بقت Study: بتدرس النتائج وتفهمها</bdi>"
     ],
     [
-     "The point of the circle",
-     "مغزى الدائرة",
-     "Improvement is not a station you arrive at, it is continuous rotation",
-     "التحسين مش محطة بنوصلها، هو دوران مستمر"
+     "<bdi dir=\"rtl\">مغزى الدائرة</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التحسين مش محطة بنوصلها، هو دوران مستمر</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Why quality",
-   "ar": "ليه الجودة"
+   "en": "<bdi dir=\"rtl\">ليه الجودة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The classroom reasons",
-     "أسباب تعليمية",
-     "Raising the level of outcomes, and the efficiency and effectiveness of education",
-     "الارتقاء بمستوى المخرجات، وكفاءة وفعالية التعليم"
+     "<bdi dir=\"rtl\">أسباب تعليمية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الارتقاء بمستوى المخرجات، وكفاءة وفعالية التعليم</bdi>"
     ],
     [
-     "The money reasons",
-     "أسباب اقتصادية",
-     "Cutting waste, and better investment of resources",
-     "تقليص الهدر، وحسن استثمار الموارد"
+     "<bdi dir=\"rtl\">أسباب اقتصادية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تقليص الهدر، وحسن استثمار الموارد</bdi>"
     ],
     [
-     "The outside reasons",
-     "أسباب خارجية",
-     "Competition and world ranking, globalisation, and the internationalisation of education",
-     "المنافسة والتصنيف العالمي، والعولمة، وتدويل التعليم"
+     "<bdi dir=\"rtl\">أسباب خارجية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المنافسة والتصنيف العالمي، والعولمة، وتدويل التعليم</bdi>"
     ],
     [
-     "The people reasons",
-     "أسباب بشرية",
-     "Developing and qualifying human cadres, and matching the job market and development needs",
-     "تطوير وتأهيل الكوادر البشرية، والمواءمة مع سوق العمل ومتطلبات التنمية"
+     "<bdi dir=\"rtl\">أسباب بشرية</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تطوير وتأهيل الكوادر البشرية، والمواءمة مع سوق العمل ومتطلبات التنمية</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Treating quality as an add-on",
-   "Quality is the foundation the work stands on, not something added to it.",
-   "الجودة هي الأساس اللي الشغل بيرتكز عليه، مش حاجة بتتضاف."
+   "<bdi dir=\"rtl\">غلط: الجودة حاجة بتتضاف على الشغل</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الجودة هي الأساس اللي الشغل بيرتكز عليه، مش حاجة بتتضاف.</bdi>"
   ],
   [
-   "Imposing quality on people",
-   "Quality is not imposed on a person; it comes out of them.",
-   "الجودة مبتتفرضش على الإنسان، هي بتنبع منه."
+   "<bdi dir=\"rtl\">غلط: الجودة بتتفرض على الإنسان من بره</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الجودة مبتتفرضش على الإنسان، هي بتنبع منه.</bdi>"
   ],
   [
-   "Assuming one degree of quality fits all",
-   "Deming: the degree depends on the consumer's requirements.",
-   "ديمنج: الدرجة بتختلف حسب متطلبات المستهلك."
+   "<bdi dir=\"rtl\">غلط: درجة الجودة واحدة لكل حاجة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: ديمنج: الدرجة بتختلف حسب متطلبات المستهلك.</bdi>"
   ],
   [
-   "Saying Crosby accepts few errors",
-   "Crosby's target is zero defects.",
-   "كروسبي هدفه صفر أخطاء."
+   "<bdi dir=\"rtl\">غلط: كروسبي بيقبل شوية أخطاء</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: كروسبي هدفه صفر أخطاء.</bdi>"
   ],
   [
-   "Mixing Juran with Crosby",
-   "Juran is fitness for use; Crosby is making it without defects.",
-   "جوران ملاءمة الاستعمال، وكروسبي صناعة بلا عيوب."
+   "<bdi dir=\"rtl\">غلط: جوران وكروسبي نفس التعريف</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: جوران ملاءمة الاستعمال، وكروسبي صناعة بلا عيوب.</bdi>"
   ],
   [
-   "Starting the circle at Do",
-   "The first stage is Plan, then Do, Check, Act.",
-   "أول مرحلة خطط، وبعدها نفذ وافحص واتخذ إجراءً."
+   "<bdi dir=\"rtl\">غلط: الدائرة بتبدأ من «نفذ»</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: أول مرحلة خطط، وبعدها نفذ وافحص واتخذ إجراءً.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What is quality?",
-   "إيه هي الجودة؟",
-   "The characteristics that let a product do its job and satisfy the consumer.",
-   "الصفات والخصائص اللي تخلي المنتج يؤدي وظيفته ويرضي المستهلك."
+   "<bdi dir=\"rtl\">إيه هي الجودة؟</bdi>",
+   "<bdi dir=\"rtl\">الصفات والخصائص اللي تخلي المنتج يؤدي وظيفته ويرضي المستهلك.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the two customer rules?",
-   "إيه قاعدتي العميل؟",
-   "The customer is always right, and if you doubt it, read the first rule.",
-   "العميل دائماً على حق، ولو شككت اقرأ القاعدة الأولى."
+   "<bdi dir=\"rtl\">إيه قاعدتي العميل؟</bdi>",
+   "<bdi dir=\"rtl\">العميل دائماً على حق، ولو شككت اقرأ القاعدة الأولى.</bdi>",
+   "",
+   ""
   ],
   [
-   "Who said making it without defects?",
-   "مين قال صناعة بلا عيوب؟",
-   "Crosby, with a target of zero defects.",
-   "كروسبي، وهدفه صفر أخطاء."
+   "<bdi dir=\"rtl\">مين قال صناعة بلا عيوب؟</bdi>",
+   "<bdi dir=\"rtl\">كروسبي، وهدفه صفر أخطاء.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is Juran's trilogy?",
-   "إيه ثلاثية جوران؟",
-   "Quality planning, quality improvement, quality control.",
-   "تخطيط الجودة، وتحسين الجودة، وضبط الجودة."
+   "<bdi dir=\"rtl\">إيه ثلاثية جوران؟</bdi>",
+   "<bdi dir=\"rtl\">تخطيط الجودة، وتحسين الجودة، وضبط الجودة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What does PDCA stand for?",
-   "مراحل PDCA إيه؟",
-   "Plan, Do, Check, Act.",
-   "خطط، نفذ، افحص، اتخذ إجراءً."
+   "<bdi dir=\"rtl\">مراحل PDCA إيه؟</bdi>",
+   "<bdi dir=\"rtl\">خطط، نفذ، افحص، اتخذ إجراءً.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is service quality?",
-   "إيه جودة الخدمة؟",
-   "The expected level of service equals the level actually received.",
-   "المستوى المتوقع يساوي المستوى اللي اتلقّى فعلاً."
+   "<bdi dir=\"rtl\">إيه جودة الخدمة؟</bdi>",
+   "<bdi dir=\"rtl\">المستوى المتوقع يساوي المستوى اللي اتلقّى فعلاً.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Quality is making it without defects is the definition of",
-   "qAr": "الجودة صناعة بلا عيوب هي تعريف",
+   "q": "<bdi dir=\"rtl\">الجودة صناعة بلا عيوب هي تعريف</bdi>",
+   "qAr": "",
    "opts": [
-    "Crosby",
-    "Deming",
-    "Feigenbaum",
-    "Juran"
-   ],
-   "optAr": [
     "كروسبي",
     "ديمنج",
     "فيجنبوم",
     "جوران"
    ],
+   "optAr": [],
    "a": 0,
-   "ex": "Crosby's slogan is zero defects.",
-   "exAr": "شعار كروسبي صفر أخطاء."
+   "ex": "<bdi dir=\"rtl\">شعار كروسبي صفر أخطاء.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Fitness for use is the definition of",
-   "qAr": "ملاءمة الاستعمال هي تعريف",
+   "q": "<bdi dir=\"rtl\">ملاءمة الاستعمال هي تعريف</bdi>",
+   "qAr": "",
    "opts": [
-    "Deming",
-    "Juran",
-    "Shewhart",
-    "Crosby"
-   ],
-   "optAr": [
     "ديمنج",
     "جوران",
     "شوهارت",
     "كروسبي"
    ],
+   "optAr": [],
    "a": 1,
-   "ex": "Juran: quality is fitness for use or purpose.",
-   "exAr": "جوران: الجودة ملاءمة الاستعمال أو الهدف."
+   "ex": "<bdi dir=\"rtl\">جوران: الجودة ملاءمة الاستعمال أو الهدف.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The first stage of PDCA is",
-   "qAr": "أول مرحلة في دائرة PDCA",
+   "q": "<bdi dir=\"rtl\">أول مرحلة في دائرة PDCA</bdi>",
+   "qAr": "",
    "opts": [
-    "Act",
-    "Check",
-    "Do",
-    "Plan"
-   ],
-   "optAr": [
     "اتخذ إجراءً",
     "افحص",
     "نفذ",
     "خطط"
    ],
+   "optAr": [],
    "a": 3,
-   "ex": "You plan the problem and the route first.",
-   "exAr": "بتخطط المشكلة والطريق الأول."
+   "ex": "<bdi dir=\"rtl\">بتخطط المشكلة والطريق الأول.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The third element of Juran's trilogy is",
-   "qAr": "العنصر التالت في ثلاثية جوران",
+   "q": "<bdi dir=\"rtl\">العنصر التالت في ثلاثية جوران</bdi>",
+   "qAr": "",
    "opts": [
-    "quality planning",
-    "quality control",
-    "quality improvement",
-    "quality assurance"
-   ],
-   "optAr": [
     "تخطيط الجودة",
     "ضبط الجودة",
     "تحسين الجودة",
     "ضمان الجودة"
    ],
+   "optAr": [],
    "a": 1,
-   "ex": "Planning, improvement, then control.",
-   "exAr": "تخطيط، ثم تحسين، ثم ضبط."
+   "ex": "<bdi dir=\"rtl\">تخطيط، ثم تحسين، ثم ضبط.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "According to the customer rules, the customer is always",
-   "qAr": "حسب قواعد العميل، العميل دائماً",
+   "q": "<bdi dir=\"rtl\">حسب قواعد العميل، العميل دائماً</bdi>",
+   "qAr": "",
    "opts": [
-    "in need of inspection",
-    "wrong",
-    "right",
-    "unimportant"
-   ],
-   "optAr": [
     "محتاج تفتيش",
     "مخطئ",
     "على حق",
     "غير مهم"
    ],
+   "optAr": [],
    "a": 2,
-   "ex": "The first rule, and the second repeats it.",
-   "exAr": "القاعدة الأولى، والتانية بتعيدها."
+   "ex": "<bdi dir=\"rtl\">القاعدة الأولى، والتانية بتعيدها.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The credit hours of the course are",
-   "qAr": "الساعات المعتمدة للمقرر",
+   "q": "<bdi dir=\"rtl\">الساعات المعتمدة للمقرر</bdi>",
+   "qAr": "",
    "opts": [
-    "3",
-    "4",
-    "2",
-    "1"
-   ],
-   "optAr": [
     "٣",
     "٤",
     "٢",
     "١"
    ],
+   "optAr": [],
    "a": 2,
-   "ex": "Two theoretical hours and no practical.",
-   "exAr": "ساعتان نظري وبدون عملي."
+   "ex": "<bdi dir=\"rtl\">ساعتان نظري وبدون عملي.</bdi>",
+   "exAr": ""
   }
  ]
 },
