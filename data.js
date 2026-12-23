@@ -20613,5 +20613,1613 @@ const LESSONS = {
    "exAr": "القوة = 500 ÷ 1000 = 0.5."
   }
  ]
+},
+"chem-q1": {
+ "titleAr": "شعاب الحلول — بنك أسئلة الكيمياء",
+ "detail": "The Answer Reef: every question of the sheet solved — 34 MCQ on carbohydrates, acids and concentration units, 9 distinguish-between pairs, 2 calculation problems, and the one-page test table",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Answer Reef: every question of the sheet solved from the four section decks. 34 multiple choice, 9 “how do you distinguish between” pairs and 2 calculation problems. Each card keeps its options and hides the answer until you tap it, so you can try first and compare after.",
+   "ar": "شعاب الحلول: كل أسئلة الشيت محلولة من شرح الأربع سكاشن. 34 سؤال اختيار و9 أسئلة تفرقة ومسألتين حساب. كل كارت فيه اختياراته والإجابة مخفية لحد ما تضغط عليه، فجرّب الأول وقارن بعدها."
+  },
+  {
+   "t": "h",
+   "en": "How this sheet works",
+   "ar": "الشيت بيشتغل إزاي"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Read the question and choose your answer before tapping",
+     "اقرأ السؤال واختار إجابتك قبل ما تضغط"
+    ],
+    [
+     "Tap the card to open the answer with its reason",
+     "اضغط على الكارت تفتح الإجابة وسببها"
+    ],
+    [
+     "The green option is the correct one in the source deck",
+     "الاختيار الأخضر هو الصح في الملف"
+    ],
+    [
+     "Work through the calculation problems with a pen, step by step",
+     "حل المسائل بالقلم خطوة خطوة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Part 1 · MCQ: carbohydrates and their tests",
+   "ar": "الجزء 1 · اختيار: الكربوهيدرات واختباراتها"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "All disaccharides are reducing agents except",
+   "qAr": "كل السكريات الثنائية عوامل مختزلة ما عدا",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Lactose",
+     "لاكتوز"
+    ],
+    [
+     "B",
+     "Maltose",
+     "مالتوز"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "سكروز"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Sucrose",
+   "ex": "Sucrose is the only non-reducing sugar: it is not oxidised, so no coloured precipitate.",
+   "exAr": "السكروز هو السكر الوحيد غير المختزل، مبيتأكسدش فمش بيدّي راسب ملوّن."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "Sucrose is made up of",
+   "qAr": "السكروز بيتكوّن من",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Glucose + fructose",
+     "جلوكوز + فركتوز"
+    ],
+    [
+     "B",
+     "Galactose + glucose",
+     "جالاكتوز + جلوكوز"
+    ],
+    [
+     "C",
+     "Glucose + glucose",
+     "جلوكوز + جلوكوز"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Glucose + fructose",
+   "ex": "Sucrose = glucose + fructose.",
+   "exAr": "سكروز = جلوكوز + فركتوز."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Lactose is made up of",
+   "qAr": "اللاكتوز بيتكوّن من",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Glucose + fructose",
+     "جلوكوز + فركتوز"
+    ],
+    [
+     "B",
+     "Galactose + glucose",
+     "جالاكتوز + جلوكوز"
+    ],
+    [
+     "C",
+     "Glucose + glucose",
+     "جلوكوز + جلوكوز"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Galactose + glucose",
+   "ex": "Lactose = glucose + galactose.",
+   "exAr": "لاكتوز = جلوكوز + جالاكتوز."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "Maltose is made up of",
+   "qAr": "المالتوز بيتكوّن من",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Glucose + fructose",
+     "جلوكوز + فركتوز"
+    ],
+    [
+     "B",
+     "Galactose + glucose",
+     "جالاكتوز + جلوكوز"
+    ],
+    [
+     "C",
+     "Glucose + glucose",
+     "جلوكوز + جلوكوز"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Glucose + glucose",
+   "ex": "Maltose is two glucose units.",
+   "exAr": "مالتوز = وحدتين جلوكوز."
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "Molish test is used as an identification test for",
+   "qAr": "اختبار موليش بيستخدم كاختبار تعرّف على",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Carbohydrates",
+     "كربوهيدرات"
+    ],
+    [
+     "B",
+     "Proteins",
+     "بروتينات"
+    ],
+    [
+     "C",
+     "Lipids",
+     "دهون"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Carbohydrates",
+   "ex": "Molish is the general test for carbohydrates; a violet ring is positive.",
+   "exAr": "موليش هو الاختبار العام للكربوهيدرات، والحلقة البنفسجية معناها موجب."
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "In Molish test a violet ring appears. This indicates the presence of",
+   "qAr": "في اختبار موليش ظهرت حلقة بنفسجية. ده معناه وجود",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Carbohydrates",
+     "كربوهيدرات"
+    ],
+    [
+     "B",
+     "Proteins",
+     "بروتينات"
+    ],
+    [
+     "C",
+     "Lipids",
+     "دهون"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Carbohydrates",
+   "ex": "The violet ring is the positive stamp of Molish.",
+   "exAr": "الحلقة البنفسجية علامة موجب في موليش."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "In Molish test the result is negative. This indicates that the unknown is",
+   "qAr": "نتيجة موليش سالبة. ده معناه إن المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Carbohydrates",
+     "كربوهيدرات"
+    ],
+    [
+     "B",
+     "Proteins",
+     "بروتينات"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "سكروز"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Proteins",
+   "ex": "No violet ring = not a carbohydrate, and sucrose is a carbohydrate.",
+   "exAr": "مفيش حلقة = مش كربوهيدرات، والسكروز كربوهيدرات."
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "If the result of the iodine test is blue, the unknown is",
+   "qAr": "لو نتيجة اختبار اليود أزرق، يبقى المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Starch",
+     "نشا"
+    ],
+    [
+     "B",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "C",
+     "Fructose",
+     "فركتوز"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Starch",
+   "ex": "Iodine turns blue or violet with starch only.",
+   "exAr": "اليود بيبقى أزرق أو بنفسجي مع النشا بس."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "Iodine test is a general test for",
+   "qAr": "اختبار اليود هو اختبار عام لـ",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Starch",
+     "نشا"
+    ],
+    [
+     "B",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "C",
+     "Fructose",
+     "فركتوز"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Starch",
+   "ex": "Mono and disaccharides stay yellow with iodine.",
+   "exAr": "الأحادي والثنائي بيفضلوا أصفر مع اليود."
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "Fehling test is used for",
+   "qAr": "اختبار فهلنج بيستخدم عشان",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Distinguish between reducing and non-reducing sugar",
+     "تفرّق بين السكر المختزل وغير المختزل"
+    ],
+    [
+     "B",
+     "Distinguish between carbohydrates and protein",
+     "تفرّق بين الكربوهيدرات والبروتين"
+    ],
+    [
+     "C",
+     "Distinguish between fructose and glucose",
+     "تفرّق بين الفركتوز والجلوكوز"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Reducing against non-reducing",
+   "ex": "A coloured precipitate means reducing; blue that stays blue means non-reducing.",
+   "exAr": "راسب ملوّن = مختزل، والأزرق الثابت = غير مختزل."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "The components of Fehling test are",
+   "qAr": "مكوّنات اختبار فهلنج هي",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Unknown solution + F.A + F.B",
+     "محلول المجهول + F.A + F.B"
+    ],
+    [
+     "B",
+     "Unknown solution + F.A + HCl",
+     "محلول المجهول + F.A + حمض هيدروكلوريك"
+    ],
+    [
+     "C",
+     "Unknown solution + F.B + HCl",
+     "محلول المجهول + F.B + حمض هيدروكلوريك"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Unknown + F.A + F.B",
+   "ex": "2 mL of sugar solution + 1 mL F.A + 1 mL F.B, then heat 2 to 3 minutes.",
+   "exAr": "٢ مل محلول سكر + ١ مل F.A + ١ مل F.B، وتسخين ٢ لـ٣ دقايق."
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "If the result is negative in Fehling test, the unknown is",
+   "qAr": "لو نتيجة فهلنج سالبة، يبقى المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "B",
+     "Lactose",
+     "لاكتوز"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "سكروز"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Sucrose",
+   "ex": "No colour change means a non-reducing sugar, which is sucrose.",
+   "exAr": "مفيش تغيير في اللون = سكر غير مختزل = سكروز."
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "If the result is reddish-brown in Benedict test, the unknown is",
+   "qAr": "لو النتيجة في بندكت راسب بني محمر، يبقى المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "B",
+     "Sucrose",
+     "سكروز"
+    ],
+    [
+     "C",
+     "Albumin",
+     "ألبومين"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Glucose",
+   "ex": "A coloured precipitate means a reducing sugar such as glucose.",
+   "exAr": "راسب ملوّن = سكر مختزل زي الجلوكوز."
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "In Barfoed's test a red precipitate appears within 2 to 5 minutes. That result is",
+   "qAr": "في بارفويد ظهر راسب أحمر في ٢ لـ٥ دقايق. النتيجة دي",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Reducing monosaccharides",
+     "سكريات أحادية مختزلة"
+    ],
+    [
+     "B",
+     "Reducing disaccharide",
+     "سكر ثنائي مختزل"
+    ],
+    [
+     "C",
+     "Starch",
+     "نشا"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Reducing monosaccharides",
+   "ex": "Disaccharides need more than 5 minutes in Barfoed's test.",
+   "exAr": "الثنائي محتاج أكتر من ٥ دقايق في بارفويد."
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "If the observation in Seliwanoff test is faint pink, the result is",
+   "qAr": "لو الملاحظة في سيليوانوف وردي باهت، النتيجة",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Fructose",
+     "فركتوز"
+    ],
+    [
+     "B",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "سكروز"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Glucose",
+   "ex": "Faint pink = glucose; cherry red = fructose.",
+   "exAr": "وردي باهت = جلوكوز، وأحمر كرزي = فركتوز."
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "If the observation in Seliwanoff test is cherry red, the result is",
+   "qAr": "لو الملاحظة في سيليوانوف أحمر كرزي، النتيجة",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Fructose",
+     "فركتوز"
+    ],
+    [
+     "B",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "سكروز"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Fructose",
+   "ex": "Cherry red means fructose, because fructose is a ketose.",
+   "exAr": "أحمر كرزي = فركتوز، لأنه كيتوز."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "An unknown gives a positive Molish test and a positive iodine test. The unknown is",
+   "qAr": "مجهول طلّع موليش موجب ويود موجب. المجهول ده",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Fructose",
+     "فركتوز"
+    ],
+    [
+     "B",
+     "Glucose",
+     "جلوكوز"
+    ],
+    [
+     "C",
+     "Starch",
+     "نشا"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Starch",
+   "ex": "Molish positive means carbohydrate, iodine positive means starch, and starch is a carbohydrate.",
+   "exAr": "موليش موجب = كربوهيدرات، ويود موجب = نشا، والنشا كربوهيدرات."
+  },
+  {
+   "t": "h",
+   "en": "Part 1 · MCQ: acids, salts and organic unknowns",
+   "ar": "الجزء 1 · اختيار: أحماض وأملاح ومجاهيل عضوية"
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "The main test for identification of carboxylic acids is",
+   "qAr": "الاختبار الأساسي للتعرف على الأحماض الكربوكسيلية هو",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Molish test",
+     "اختبار موليش"
+    ],
+    [
+     "B",
+     "Acidity test",
+     "اختبار الحموضة"
+    ],
+    [
+     "C",
+     "Sodium hydroxide test",
+     "اختبار هيدروكسيد الصوديوم"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Acidity test",
+   "ex": "Sodium carbonate gives effervescence, and that is the entry test for carboxylic acids.",
+   "exAr": "كربونات الصوديوم بتدي فوران، وده الاختبار الأساسي للأحماض."
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "Acidity test gives effervescence, then potassium permanganate stays violet. The unknown is",
+   "qAr": "الحموضة طلّعت فوران، والبرمنجنات فضل بنفسجي. المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Ethanol",
+     "إيثانول"
+    ],
+    [
+     "B",
+     "Acetic acid",
+     "حمض أسيتيك"
+    ],
+    [
+     "C",
+     "Acetone",
+     "أسيتون"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Acetic acid",
+   "ex": "Purple persists means acetic acid; formic acid would fade with a brown precipitate.",
+   "exAr": "البنفسجي بيفضل = أسيتيك، والفورميك كان هيبهت ويطلّع راسب بني."
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "Acidity test gives effervescence, then potassium permanganate gives a brown precipitate. The unknown is",
+   "qAr": "الحموضة طلّعت فوران، والبرمنجنات طلّعت راسب بني. المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Ethanol",
+     "إيثانول"
+    ],
+    [
+     "B",
+     "Acetic acid",
+     "حمض أسيتيك"
+    ],
+    [
+     "C",
+     "Formic acid",
+     "حمض فورميك"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Formic acid",
+   "ex": "The purple fades and a brown precipitate forms, which is formic acid.",
+   "exAr": "البنفسجي بيبهت وراسب بني بيتكوّن = فورميك."
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "Acidity is positive, permanganate is negative, then calcium chloride gives a white precipitate. The unknown is",
+   "qAr": "الحموضة موجبة، والبرمنجنات سالبة، وكلوريد الكالسيوم طلّع راسب أبيض. المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Oxalic acid",
+     "حمض أوكساليك"
+    ],
+    [
+     "B",
+     "Acetic acid",
+     "حمض أسيتيك"
+    ],
+    [
+     "C",
+     "Formic acid",
+     "حمض فورميك"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Oxalic acid",
+   "ex": "A white precipitate with CaCl2 in the cold means oxalic acid.",
+   "exAr": "راسب أبيض مع كلوريد الكالسيوم على البارد = أوكساليك."
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "The identification route gives positive acidity and positive ferric chloride tests. The unknown is",
+   "qAr": "المسار طلع موجب في الحموضة وموجب في كلوريد الحديديك. المجهول",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Oxalic acid",
+     "حمض أوكساليك"
+    ],
+    [
+     "B",
+     "Acetic acid",
+     "حمض أسيتيك"
+    ],
+    [
+     "C",
+     "Salicylic acid",
+     "حمض ساليسيليك"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Salicylic acid",
+   "ex": "Violet with FeCl3 means salicylic acid, confirmed by the crimson formaldehyde test.",
+   "exAr": "بنفسجي مع الحديديك = ساليسيليك، ويتأكد بقرمزي الفورمالدهيد."
+  },
+  {
+   "t": "qa",
+   "n": 23,
+   "q": "The identification route of ammonium oxalate is",
+   "qAr": "مسار التعرف على أوكسالات الأمونيوم هو",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Sodium carbonate negative, ammonium with NaOH, calcium chloride positive",
+     "كربونات سالبة، أمونيوم مع الصوديوم، كالسيوم موجب"
+    ],
+    [
+     "B",
+     "Sodium carbonate positive, ammonium with NaOH, calcium chloride positive",
+     "كربونات موجبة، أمونيوم مع الصوديوم، كالسيوم موجب"
+    ],
+    [
+     "C",
+     "Sodium carbonate positive, ammonium with NaOH, calcium chloride negative",
+     "كربونات موجبة، أمونيوم مع الصوديوم، كالسيوم سالب"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Carbonate negative, ammonium positive, calcium positive",
+   "ex": "The carboxylate is already neutralised, so Na2CO3 is negative; NaOH releases ammonia; CaCl2 gives a white precipitate.",
+   "exAr": "الكربوكسيلات متعادلة فالكربونات سالبة، والصوديوم بيطلّع أمونيا، والكالسيوم راسب أبيض."
+  },
+  {
+   "t": "qa",
+   "n": 24,
+   "q": "The test for identification of benzaldehyde is",
+   "qAr": "اختبار التعرف على البنزالدهيد هو",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Auto-oxidation",
+     "أوتوأكسدة"
+    ],
+    [
+     "B",
+     "Formaldehyde test",
+     "اختبار الفورمالدهيد"
+    ],
+    [
+     "C",
+     "Iodoform test",
+     "اختبار الأيودوفورم"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Auto-oxidation",
+   "ex": "A drop left in air oxidises slowly to white crystals of benzoic acid.",
+   "exAr": "نقطة في الهوا بتتأكسد ببطء وتدي بلورات بيضاء من حمض البنزويك."
+  },
+  {
+   "t": "h",
+   "en": "Part 1 · MCQ: concentration units",
+   "ar": "الجزء 1 · اختيار: وحدات التركيز"
+  },
+  {
+   "t": "qa",
+   "n": 25,
+   "q": "What is Molarity (M)?",
+   "qAr": "يعني إيه المولارية؟",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Moles of solute per kilogram of solvent",
+     "مولات المذاب لكل كيلوجرام مذيب"
+    ],
+    [
+     "B",
+     "Moles of solute per litre of solution",
+     "مولات المذاب لكل لتر محلول"
+    ],
+    [
+     "C",
+     "Equivalents of solute per litre of solution",
+     "مكافئات المذاب لكل لتر محلول"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Moles per litre of solution",
+   "ex": "Molarity counts moles of solute in one litre of solution; unit mol/L.",
+   "exAr": "المولارية مولات المذاب في لتر محلول، وحدتها مول/لتر."
+  },
+  {
+   "t": "qa",
+   "n": 26,
+   "q": "What is Molality (m)?",
+   "qAr": "يعني إيه المولالية؟",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Moles of solute per litre of solution",
+     "مولات المذاب لكل لتر محلول"
+    ],
+    [
+     "B",
+     "Equivalents of solute per litre of solution",
+     "مكافئات لكل لتر محلول"
+    ],
+    [
+     "C",
+     "Moles of solute per kilogram of solvent",
+     "مولات المذاب لكل كيلوجرام مذيب"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Moles per kilogram of solvent",
+   "ex": "Molality counts moles of solute per kilogram of solvent; unit mol/kg.",
+   "exAr": "المولالية مولات المذاب لكل كيلوجرام مذيب."
+  },
+  {
+   "t": "qa",
+   "n": 27,
+   "q": "What is Normality (N)?",
+   "qAr": "يعني إيه النورمالية؟",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Moles of solute per litre of solution",
+     "مولات المذاب لكل لتر محلول"
+    ],
+    [
+     "B",
+     "Equivalents of solute per litre of solution",
+     "مكافئات المذاب لكل لتر محلول"
+    ],
+    [
+     "C",
+     "Moles of solute per kilogram of solvent",
+     "مولات المذاب لكل كيلوجرام مذيب"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Equivalents per litre of solution",
+   "ex": "Normality counts gram-equivalents per litre; unit eq/L.",
+   "exAr": "النورمالية عدد المكافئات الجرامية في لتر محلول."
+  },
+  {
+   "t": "qa",
+   "n": 28,
+   "q": "Which concentration unit depends on the volume of the solution?",
+   "qAr": "أنهي وحدة تركيز بتعتمد على حجم المحلول؟",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Molality",
+     "مولالية"
+    ],
+    [
+     "B",
+     "Molarity",
+     "مولارية"
+    ],
+    [
+     "C",
+     "Both A and B",
+     "الاتنين"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Molarity",
+   "ex": "Molarity divides by the volume of solution, so it changes with temperature.",
+   "exAr": "المولارية بتقسم على حجم المحلول، فبتتغير مع درجة الحرارة."
+  },
+  {
+   "t": "qa",
+   "n": 29,
+   "q": "Which concentration unit depends on the mass of the solvent?",
+   "qAr": "أنهي وحدة تركيز بتعتمد على كتلة المذيب؟",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Normality",
+     "نورمالية"
+    ],
+    [
+     "B",
+     "Molarity",
+     "مولارية"
+    ],
+    [
+     "C",
+     "Molality",
+     "مولالية"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Molality",
+   "ex": "Molality divides by the mass of solvent, so temperature does not change it.",
+   "exAr": "المولالية بتقسم على كتلة المذيب، فدرجة الحرارة مش بتغيّرها."
+  },
+  {
+   "t": "qa",
+   "n": 30,
+   "q": "Which concentration unit is expressed in equivalents per litre?",
+   "qAr": "أنهي وحدة بتتعبّر بالمكافئ لكل لتر؟",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "Molarity",
+     "مولارية"
+    ],
+    [
+     "B",
+     "Molality",
+     "مولالية"
+    ],
+    [
+     "C",
+     "Normality",
+     "نورمالية"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Normality",
+   "ex": "Equivalents per litre is the definition of normality.",
+   "exAr": "المكافئ لكل لتر هو تعريف النورمالية."
+  },
+  {
+   "t": "qa",
+   "n": 31,
+   "q": "The unit of Molarity is",
+   "qAr": "وحدة المولارية هي",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "mol/kg",
+     "مول/كجم"
+    ],
+    [
+     "B",
+     "eq/L",
+     "مكافئ/لتر"
+    ],
+    [
+     "C",
+     "mol/L",
+     "مول/لتر"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · mol/L",
+   "ex": "Molarity is moles per litre.",
+   "exAr": "المولارية مولات على لتر."
+  },
+  {
+   "t": "qa",
+   "n": 32,
+   "q": "The unit of Molality is",
+   "qAr": "وحدة المولالية هي",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "mol/L",
+     "مول/لتر"
+    ],
+    [
+     "B",
+     "mol/kg",
+     "مول/كجم"
+    ],
+    [
+     "C",
+     "eq/L",
+     "مكافئ/لتر"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · mol/kg",
+   "ex": "Molality is moles per kilogram of solvent. The source deck printed no options for this one; the three units were added.",
+   "exAr": "المولالية مولات على كيلوجرام مذيب. الملف مفيهوش اختيارات للسؤال ده، فالاختيارات اتضافت."
+  },
+  {
+   "t": "qa",
+   "n": 33,
+   "q": "The unit of Normality is",
+   "qAr": "وحدة النورمالية هي",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "mol/kg",
+     "مول/كجم"
+    ],
+    [
+     "B",
+     "eq/L",
+     "مكافئ/لتر"
+    ],
+    [
+     "C",
+     "mol/L",
+     "مول/لتر"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · eq/L",
+   "ex": "Normality is equivalents per litre.",
+   "exAr": "النورمالية مكافئات على لتر."
+  },
+  {
+   "t": "qa",
+   "n": 34,
+   "q": "1 ppm = 1 …",
+   "qAr": "١ جزء في المليون = ١ …",
+   "given": "",
+   "opts": [
+    [
+     "A",
+     "mg/mL",
+     "مجم/مل"
+    ],
+    [
+     "B",
+     "mg/dL",
+     "مجم/دسل"
+    ],
+    [
+     "C",
+     "mg/L",
+     "مجم/لتر"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · mg/L",
+   "ex": "1 ppm is 1 mg of solute per litre of solution.",
+   "exAr": "واحد ppm = واحد مللي جرام مذاب في لتر محلول."
+  },
+  {
+   "t": "h",
+   "en": "Part 2 · How can you distinguish between…",
+   "ar": "الجزء 2 · إزاي تفرّق بين…"
+  },
+  {
+   "t": "qa",
+   "n": "D1",
+   "q": "Carbohydrates and the other groups",
+   "qAr": "الكربوهيدرات والمجموعات التانية",
+   "steps": [
+    [
+     "Molish test: 2 mL of the unknown + 1 mL alpha-naphthol, then conc. H2SO4 dropwise on the tube wall",
+     "اختبار موليش: ٢ مل مجهول + ١ مل ألفا نفثول، ثم حمض كبريتيك مركز على حيطة الأنبوبة"
+    ],
+    [
+     "Violet ring at the junction = carbohydrate · no ring = not a carbohydrate",
+     "حلقة بنفسجية عند السطح الفاصل = كربوهيدرات · مفيش حلقة = مش كربوهيدرات"
+    ]
+   ],
+   "ansText": "Violet ring = carbohydrate",
+   "ex": "The Molish test is the general test for carbohydrates.",
+   "exAr": "موليش هو الاختبار العام للكربوهيدرات."
+  },
+  {
+   "t": "qa",
+   "n": "D2",
+   "q": "Starch and the simple sugars",
+   "qAr": "النشا والسكريات البسيطة",
+   "steps": [
+    [
+     "Iodine test: 2 mL of the unknown + 2 drops of iodine solution",
+     "اختبار اليود: ٢ مل مجهول + نقطتين محلول يود"
+    ],
+    [
+     "Blue or violet = starch · stays yellow = mono or disaccharide",
+     "أزرق أو بنفسجي = نشا · يفضل أصفر = أحادي أو ثنائي"
+    ]
+   ],
+   "ansText": "Blue = starch",
+   "ex": "Iodine is the general test for starch.",
+   "exAr": "اليود هو الاختبار العام للنشا."
+  },
+  {
+   "t": "qa",
+   "n": "D3",
+   "q": "Reducing sugar and sucrose",
+   "qAr": "السكر المختزل والسكروز",
+   "steps": [
+    [
+     "Fehling (or Benedict): 2 mL sugar solution + 1 mL F.A + 1 mL F.B, heat 2 to 3 minutes",
+     "فهلنج أو بندكت: ٢ مل محلول سكر + ١ مل F.A + ١ مل F.B، وتسخين ٢ لـ٣ دقايق"
+    ],
+    [
+     "Coloured precipitate = reducing sugar · blue stays = sucrose",
+     "راسب ملوّن = سكر مختزل · الأزرق بيفضل = سكروز"
+    ]
+   ],
+   "ansText": "Coloured precipitate = reducing",
+   "ex": "Sucrose is the only non-reducing sugar of the three.",
+   "exAr": "السكروز هو السكر غير المختزل الوحيد بين التلاتة."
+  },
+  {
+   "t": "qa",
+   "n": "D4",
+   "q": "Fructose and glucose",
+   "qAr": "الفركتوز والجلوكوز",
+   "steps": [
+    [
+     "Seliwanoff: unknown solid + resorcinol + 0.5 mL HCl, heat 2 to 3 minutes",
+     "سيليوانوف: المجهول الصلب + ريزورسينول + ٠٫٥ مل حمض، وتسخين ٢ لـ٣ دقايق"
+    ],
+    [
+     "Cherry red = fructose (ketose) · faint pink = glucose (aldose)",
+     "أحمر كرزي = فركتوز (كيتوز) · وردي باهت = جلوكوز (ألدوز)"
+    ]
+   ],
+   "ansText": "Cherry red = fructose",
+   "ex": "Fructose is a ketose, so it gives the cherry red faster.",
+   "exAr": "الفركتوز كيتوز فبيدي الأحمر الكرزي أسرع."
+  },
+  {
+   "t": "qa",
+   "n": "D5",
+   "q": "Acetic acid and formic acid",
+   "qAr": "حمض الأسيتيك والفورميك",
+   "steps": [
+    [
+     "First sodium carbonate to prove the acid: 1 mL unknown + 3 mL sodium carbonate",
+     "كربونات الصوديوم الأول لإثبات الحمض: ١ مل مجهول + ٣ مل كربونات"
+    ],
+    [
+     "Then alkaline KMnO4 dropwise: brown precipitate = formic · purple persists = acetic",
+     "بعدها برمنجنات قلوية: راسب بني = فورميك · البنفسجي بيفضل = أسيتيك"
+    ]
+   ],
+   "ansText": "Brown precipitate = formic acid",
+   "ex": "Only formic acid reduces the permanganate.",
+   "exAr": "الفورميك وحده اللي بيختزل البرمنجنات."
+  },
+  {
+   "t": "qa",
+   "n": "D6",
+   "q": "Oxalic acid and salicylic acid",
+   "qAr": "الأوكساليك والساليسيليك",
+   "steps": [
+    [
+     "Calcium chloride in the cold: 3 mL of the unknown solution + CaCl2",
+     "كلوريد الكالسيوم على البارد: ٣ مل محلول + كالسيوم"
+    ],
+    [
+     "White precipitate = oxalic · no precipitate = salicylic, confirmed by FeCl3 violet and the crimson formaldehyde test",
+     "راسب أبيض = أوكساليك · مفيش راسب = ساليسيليك، ويتأكد ببنفسجي الحديديك وقرمزي الفورمالدهيد"
+    ]
+   ],
+   "ansText": "White precipitate = oxalic acid",
+   "ex": "Oxalate gives the white precipitate in the cold.",
+   "exAr": "الأوكسالات بتدي الراسب الأبيض على البارد."
+  },
+  {
+   "t": "qa",
+   "n": "D7",
+   "q": "Formaldehyde and acetone",
+   "qAr": "الفورمالدهيد والأسيتون",
+   "steps": [
+    [
+     "Sodium nitroprusside: 1 mL unknown + 1 mL nitroprusside + 10% NaOH until alkaline",
+     "نيتروبروسيد: ١ مل مجهول + ١ مل نيتروبروسيد + صوديوم ١٠٪ لحد القلوية"
+    ],
+    [
+     "Red = acetone (ketone) · no red = formaldehyde",
+     "أحمر = أسيتون (كيتون) · مفيش أحمر = فورمالدهيد"
+    ]
+   ],
+   "ansText": "Red = acetone",
+   "ex": "Nitroprusside is the ketone test.",
+   "exAr": "النيتروبروسيد هو اختبار الكيتونات."
+  },
+  {
+   "t": "qa",
+   "n": "D8",
+   "q": "Ethanol and methanol",
+   "qAr": "الإيثانول والميثانول",
+   "steps": [
+    [
+     "Iodoform, after the first three tests are negative: 1 mL unknown + 3 mL iodine reagent + 10% NaOH dropwise, warm gently",
+     "أيودوفورم بعد ما أول تلات اختبارات تطلع سالبة: ١ مل مجهول + ٣ مل كاشف يود + صوديوم نقطة نقطة، وتسخين برفق"
+    ],
+    [
+     "Yellow turbidity then precipitate = ethanol · no turbidity = methanol",
+     "عكارة صفراء ثم راسب = إيثانول · مفيش عكارة = ميثانول"
+    ]
+   ],
+   "ansText": "Yellow turbidity = ethanol",
+   "ex": "Ethanol oxidises to ethanal, and ethanal gives the iodoform.",
+   "exAr": "الإيثانول بيتأكسد لإيثانال، والإيثانال بيدي الأيودوفورم."
+  },
+  {
+   "t": "qa",
+   "n": "D9",
+   "q": "Aldehyde and ketone",
+   "qAr": "الألدهيد والكيتون",
+   "steps": [
+    [
+     "Sodium nitroprusside: 1 mL unknown + 1 mL nitroprusside + 10% NaOH until alkaline",
+     "نيتروبروسيد: ١ مل مجهول + ١ مل نيتروبروسيد + صوديوم ١٠٪ لحد القلوية"
+    ],
+    [
+     "Red = ketone (acetone) · no red = aldehyde (formaldehyde), and iodoform supports it",
+     "أحمر = كيتون (أسيتون) · مفيش أحمر = ألدهيد (فورمالدهيد)، والأيودوفورم بيدعم"
+    ]
+   ],
+   "ansText": "Red = ketone",
+   "ex": "Nitroprusside is positive for acetone and negative for formaldehyde.",
+   "exAr": "النيتروبروسيد موجب للأسيتون وسالب للفورمالدهيد."
+  },
+  {
+   "t": "h",
+   "en": "Part 3 · Calculation problems",
+   "ar": "الجزء 3 · المسائل الحسابية"
+  },
+  {
+   "t": "qa",
+   "n": 35,
+   "q": "Problem 1 · an H2SO4 solution: find molarity, molality, normality, PPM and strength",
+   "qAr": "مسألة 1 · محلول حمض كبريتيك: احسب المولارية والمولالية والنورمالية والـ PPM والقوة",
+   "given": "9.8 g H2SO4 · 500 mL solution · 490 g water · MW 98 · Eq.Wt 49 · n-factor 2",
+   "opts": [],
+   "a": "",
+   "steps": [
+    [
+     "Moles = 9.8 ÷ 98 = 0.1 mol, so M = 0.1 ÷ 0.5 = 0.2 mol/L",
+     "المولات = 9.8 ÷ 98 = 0.1 مول، والمولارية = 0.1 ÷ 0.5 = 0.2 مول/لتر"
+    ],
+    [
+     "Molality = 0.1 ÷ 0.490 = 0.204 mol/kg",
+     "المولالية = 0.1 ÷ 0.490 = 0.204 مول/كجم"
+    ],
+    [
+     "Equivalents = 9.8 ÷ 49 = 0.2, so N = 0.2 ÷ 0.5 = 0.4 N, or N = M × n-factor = 0.4",
+     "المكافئات = 0.2، والنورمالية = 0.4، أو المولارية × n-factor = 0.4"
+    ],
+    [
+     "PPM = M × molecular weight × 1000 = 0.2 × 98 × 1000 = 19 600 ppm",
+     "الـ PPM = 0.2 × 98 × 1000 = 19 600"
+    ],
+    [
+     "Strength = 9.8 ÷ 0.5 = 19.6 g/L",
+     "القوة = 9.8 ÷ 0.5 = 19.6 جم/لتر"
+    ]
+   ],
+   "ansText": "M = 0.2 · m = 0.204 · N = 0.4 · 19 600 ppm · 19.6 g/L",
+   "ex": "Given: 9.8 g of H2SO4, final volume 500 mL = 0.5 L, water 490 g = 0.490 kg, molecular weight 98, Eq.Wt 49, n-factor 2.",
+   "exAr": "المعطيات: 9.8 جم حمض، حجم نهائي 500 مل = 0.5 لتر، ماء 490 جم = 0.490 كجم، الوزن الجزيئي 98، الوزن المكافئ 49، n-factor 2."
+  },
+  {
+   "t": "qa",
+   "n": 36,
+   "q": "Problem 2 · an HCl sample titrated with NaOH: find molarity, normality, PPM and strength",
+   "qAr": "مسألة 2 · معايرة عينة حمض هيدروكلوريك بهيدروكسيد الصوديوم: احسب المولارية والنورمالية والـ PPM والقوة",
+   "given": "25 mL HCl · NaOH 0.1 M · 20 mL NaOH · MW 36.5 · Eq.Wt 36.5",
+   "opts": [],
+   "a": "",
+   "steps": [
+    [
+     "M1V1 = M2V2, so M(HCl) = (0.1 × 20) ÷ 25 = 0.08 mol/L",
+     "تركيز × حجم = تركيز × حجم، فالمولارية = (0.1 × 20) ÷ 25 = 0.08 مول/لتر"
+    ],
+    [
+     "n-factor of HCl is 1, so N = 0.08 × 1 = 0.08 eq/L",
+     "n-factor للحمض 1، فالنورمالية = 0.08"
+    ],
+    [
+     "PPM = 0.08 × 36.5 × 1000 = 2 920 ppm",
+     "الـ PPM = 0.08 × 36.5 × 1000 = 2 920"
+    ],
+    [
+     "Strength = M × molecular weight = 0.08 × 36.5 = 2.92 g/L, which is also the PPM divided by 1000",
+     "القوة = 0.08 × 36.5 = 2.92 جم/لتر، وهي كمان الـ PPM على ألف"
+    ]
+   ],
+   "ansText": "M = 0.08 · N = 0.08 · 2 920 ppm · 2.92 g/L",
+   "ex": "Given: 25 mL of HCl, NaOH 0.1 M, 20 mL of NaOH at the end point, molecular weight of HCl 36.5, Eq.Wt 36.5.",
+   "exAr": "المعطيات: 25 مل حمض، صوديوم 0.1 مولار، 20 مل عند نقطة النهاية، الوزن الجزيئي 36.5، الوزن المكافئ 36.5."
+  },
+  {
+   "t": "h",
+   "en": "Every test in one page",
+   "ar": "كل الاختبارات في صفحة واحدة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Molish",
+     "موليش",
+     "Violet ring · carbohydrate",
+     "حلقة بنفسجية · كربوهيدرات"
+    ],
+    [
+     "Iodine",
+     "اليود",
+     "Blue or violet · starch",
+     "أزرق أو بنفسجي · نشا"
+    ],
+    [
+     "Fehling and Benedict",
+     "فهلنج وبندكت",
+     "Coloured precipitate · reducing sugar · blue stays · sucrose",
+     "راسب ملوّن · سكر مختزل · الأزرق ثابت · سكروز"
+    ],
+    [
+     "Barfoed",
+     "بارفويد",
+     "Red precipitate in 2 to 5 min · monosaccharide · after 5 min · disaccharide",
+     "راسب أحمر في ٢ لـ٥ دقايق · أحادي · بعد ٥ دقايق · ثنائي"
+    ],
+    [
+     "Seliwanoff",
+     "سيليوانوف",
+     "Cherry red · fructose · faint pink · glucose",
+     "أحمر كرزي · فركتوز · وردي باهت · جلوكوز"
+    ],
+    [
+     "Sodium carbonate",
+     "كربونات الصوديوم",
+     "Effervescence · carboxylic acid",
+     "فوران · حمض كربوكسيلي"
+    ],
+    [
+     "Alkaline KMnO4",
+     "برمنجنات قلوية",
+     "Fades with brown precipitate · formic · purple persists · acetic",
+     "يختفي مع راسب بني · فورميك · البنفسجي ثابت · أسيتيك"
+    ],
+    [
+     "Calcium chloride",
+     "كلوريد الكالسيوم",
+     "White precipitate in the cold · oxalic acid",
+     "راسب أبيض على البارد · أوكساليك"
+    ],
+    [
+     "Ferric chloride",
+     "كلوريد الحديديك",
+     "Violet colour · salicylic acid",
+     "لون بنفسجي · ساليسيليك"
+    ],
+    [
+     "Formaldehyde test",
+     "اختبار الفورمالدهيد",
+     "Crimson red · salicylic acid",
+     "قرمزي · ساليسيليك"
+    ],
+    [
+     "Nitroprusside",
+     "نيتروبروسيد",
+     "Red colour · acetone",
+     "لون أحمر · أسيتون"
+    ],
+    [
+     "Iodoform",
+     "أيودوفورم",
+     "Yellow turbidity · acetone or ethanol",
+     "عكارة صفراء · أسيتون أو إيثانول"
+    ],
+    [
+     "NaOH with heat",
+     "صوديوم مع حرارة",
+     "Ammonia gas · ammonium ion",
+     "غاز أمونيا · أيون الأمونيوم"
+    ],
+    [
+     "Auto-oxidation",
+     "أوتوأكسدة",
+     "White crystals in air · benzaldehyde",
+     "بلورات بيضاء في الهوا · بنزالدهيد"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Laws and traps",
+   "ar": "القوانين والتحذيرات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Moles",
+     "المولات",
+     "n = weight ÷ molecular weight",
+     "الوزن ÷ الوزن الجزيئي"
+    ],
+    [
+     "Molarity",
+     "المولارية",
+     "M = n ÷ volume in litres",
+     "المولات ÷ الحجم باللتر"
+    ],
+    [
+     "Molality",
+     "المولالية",
+     "m = n ÷ mass of solvent in kg",
+     "المولات ÷ كتلة المذيب بالكجم"
+    ],
+    [
+     "Normality",
+     "النورمالية",
+     "N = equivalents ÷ volume in litres",
+     "المكافئات ÷ الحجم باللتر"
+    ],
+    [
+     "Strength",
+     "القوة",
+     "S = mass in grams ÷ volume in litres",
+     "الكتلة بالجرام ÷ الحجم باللتر"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Four traps that cost marks: molarity uses the volume of solution while molality uses the mass of solvent · normality changes with the reaction · 1 ppm = 1 mg/L and 1000 ppm = 1 g/L · a salt needs evidence for both ions, not one.",
+   "ar": "أربع مصايد بتضيّع درجات: المولارية بحجم المحلول والمولالية بكتلة المذيب · النورمالية بتتغير بتغيّر التفاعل · ١ ppm = ١ مجم/لتر و1000 ppm = ١ جم/لتر · والملح محتاج دليل على الأيونين."
+  }
+ ],
+ "mistakes": [
+  [
+   "Answering before reading the whole question",
+   "The last word decides it: except, negative, not.",
+   "الكلمة الأخيرة هي اللي بتحسم: ما عدا، سالبة، مش."
+  ],
+  [
+   "Mixing Fehling with Barfoed",
+   "Fehling separates reducing from non-reducing; Barfoed separates mono from di.",
+   "فهلنج تفرّق مختزل من غير مختزل، وبارفويد أحادي من ثنائي."
+  ],
+  [
+   "Calling sucrose reducing",
+   "Sucrose is the only non-reducing sugar here.",
+   "السكروز هو السكر غير المختزل الوحيد."
+  ],
+  [
+   "Reading purple persisting as formic",
+   "Purple that stays means acetic; fading with brown precipitate means formic.",
+   "البنفسجي الثابت أسيتيك، واللي بيبهت مع راسب بني فورميك."
+  ],
+  [
+   "Using the solution volume in molality",
+   "Molality divides by the mass of solvent in kilograms.",
+   "المولالية بتقسم على كتلة المذيب بالكيلوجرام."
+  ],
+  [
+   "Stopping at one ion in a salt",
+   "A salt needs evidence for its cation and its anion.",
+   "الملح محتاج دليل على الكاتيون والأنيون."
+  ]
+ ],
+ "flash": [
+  [
+   "Which sugar is non-reducing?",
+   "أنهي سكر غير مختزل؟",
+   "Sucrose.",
+   "السكروز."
+  ],
+  [
+   "What does a violet ring in Molish mean?",
+   "الحلقة البنفسجية في موليش معناها إيه؟",
+   "A carbohydrate.",
+   "كربوهيدرات."
+  ],
+  [
+   "What separates fructose from glucose?",
+   "إيه اللي يفرّق الفركتوز من الجلوكوز؟",
+   "Seliwanoff: cherry red is fructose, faint pink is glucose.",
+   "سيليوانوف: أحمر كرزي فركتوز، ووردي باهت جلوكوز."
+  ],
+  [
+   "Which unit uses the mass of solvent?",
+   "أنهي وحدة بتستخدم كتلة المذيب؟",
+   "Molality, in mol/kg.",
+   "المولالية، بوحدة مول/كجم."
+  ],
+  [
+   "How do you find the molarity of an HCl sample from a titration?",
+   "إزاي تجيب مولارية حمض من معايرة؟",
+   "M1V1 = M2V2 with the NaOH concentration and volumes.",
+   "تركيز × حجم = تركيز × حجم."
+  ],
+  [
+   "What does auto-oxidation identify?",
+   "الأوتوأكسدة بتعرّف إيه؟",
+   "Benzaldehyde, which gives white crystals of benzoic acid in air.",
+   "البنزالدهيد، اللي بيدي بلورات بيضاء من حمض البنزويك."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which test identifies carbohydrates in general?",
+   "qAr": "أنهي اختبار بيعرّف الكربوهيدرات عموماً؟",
+   "opts": [
+    "Barfoed",
+    "Molish",
+    "Nitroprusside",
+    "Iodine"
+   ],
+   "optAr": [
+    "بارفويد",
+    "موليش",
+    "نيتروبروسيد",
+    "اليود"
+   ],
+   "a": 1,
+   "ex": "The violet ring of Molish is the general carbohydrate test.",
+   "exAr": "حلقة موليش البنفسجية هي الاختبار العام للكربوهيدرات."
+  },
+  {
+   "q": "A violet colour with ferric chloride means",
+   "qAr": "اللون البنفسجي مع كلوريد الحديديك يعني",
+   "opts": [
+    "acetic acid",
+    "salicylic acid",
+    "formic acid",
+    "oxalic acid"
+   ],
+   "optAr": [
+    "أسيتيك",
+    "ساليسيليك",
+    "فورميك",
+    "أوكساليك"
+   ],
+   "a": 1,
+   "ex": "FeCl3 violet is the salicylic acid stamp.",
+   "exAr": "بنفسجي الحديديك ختم الساليسيليك."
+  },
+  {
+   "q": "Molality divides by",
+   "qAr": "المولالية بتقسم على",
+   "opts": [
+    "the molar mass",
+    "the number of equivalents",
+    "the volume of solution in L",
+    "the mass of solvent in kg"
+   ],
+   "optAr": [
+    "الكتلة المولية",
+    "عدد المكافئات",
+    "حجم المحلول باللتر",
+    "كتلة المذيب بالكجم"
+   ],
+   "a": 3,
+   "ex": "That is why temperature does not change molality.",
+   "exAr": "وعشان كده درجة الحرارة مش بتغيّرها."
+  },
+  {
+   "q": "1 ppm equals",
+   "qAr": "واحد ppm يساوي",
+   "opts": [
+    "1 eq/L",
+    "1 mol/L",
+    "1 mg/L",
+    "1 g/L"
+   ],
+   "optAr": [
+    "1 مكافئ/لتر",
+    "1 مول/لتر",
+    "1 مجم/لتر",
+    "1 جم/لتر"
+   ],
+   "a": 2,
+   "ex": "One milligram of solute per litre.",
+   "exAr": "مللي جرام مذاب في اللتر."
+  },
+  {
+   "q": "In a titration, M(HCl) with 0.1 M NaOH, 20 mL to 25 mL of acid gives",
+   "qAr": "في معايرة، 0.1 مولار صوديوم و20 مل لـ25 مل حمض تعطي مولارية",
+   "opts": [
+    "0.125 mol/L",
+    "0.08 mol/L",
+    "0.8 mol/L",
+    "0.02 mol/L"
+   ],
+   "optAr": [
+    "0.125",
+    "0.08",
+    "0.8",
+    "0.02"
+   ],
+   "a": 1,
+   "ex": "M = (0.1 × 20) ÷ 25 = 0.08 mol/L.",
+   "exAr": "المولارية = (0.1 × 20) ÷ 25 = 0.08."
+  },
+  {
+   "q": "Yellow turbidity in the iodoform test means",
+   "qAr": "العكارة الصفراء في الأيودوفورم تعني",
+   "opts": [
+    "methanol",
+    "starch",
+    "ethanol",
+    "sucrose"
+   ],
+   "optAr": [
+    "ميثانول",
+    "نشا",
+    "إيثانول",
+    "سكروز"
+   ],
+   "a": 2,
+   "ex": "Ethanol oxidises to ethanal and gives the yellow iodoform.",
+   "exAr": "الإيثانول بيتأكسد لإيثانال وبيدي الأيودوفورم."
+  }
+ ]
 }
 };
