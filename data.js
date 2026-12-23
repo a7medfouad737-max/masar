@@ -521,7 +521,7 @@ const FILES = [
   "subject": "physics",
   "part": "lectures",
   "title": "Lecture 3: Heat",
-  "detail": "Heat",
+  "detail": "Heat as energy in transit; the three modes of transfer (conduction, convection, radiation); internal energy; the mechanical equivalent of heat; specific heat and Q = mcT; temperature scales; thermal expansion; phase changes and latent heat. 8 figures, 10 flashcards, 8-question quiz.",
   "slides": 93,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys3-v2/4-L3_Physics_HeatMuseum_v2-8f5b2524.pptx",
   "file": "L3_Physics_HeatMuseum_v2.pptx"
@@ -3020,5 +3020,265 @@ const LESSONS = {
     "exAr": "الإحصائية ميكروسكوبية وبتشتغل على المتوسطات."
    }
   ]
- }
+ },
+"physics-l3": {
+  "titleAr": "الحرارة: متحف الحرارة",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "Heat is energy in transit, and it only moves when there is a temperature difference. This lecture follows it through three modes of transfer, into the internal energy of a system, through the equation Q = mcΔT, and across the temperature scales, thermal expansion and phase changes.",
+    "ar": "الحرارة طاقة في حالة انتقال، ومش بتتحرك إلا لما يكون فيه فرق في درجة الحرارة. المحاضرة دي بتتبعها في التلات أنماط للانتقال، وجوه الطاقة الداخلية للنظام، وعبر معادلة Q = mcΔT، وبين مقاييس الحرارة والتمدد الحراري وتغيرات الطور."
+   },
+   {
+    "t": "h",
+    "en": "What heat is",
+    "ar": "إيه هي الحرارة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Heat", "الحرارة", "The interaction between a system and its surroundings, arising solely from a temperature difference between them. Heat is energy in transit.", "التفاعل بين النظام والبيئة المحيطة، والناتج فقط عن فرق في درجة الحرارة بينهم. الحرارة طاقة في حالة انتقال."],
+     ["Temperature", "درجة الحرارة", "The quantity that decides the direction of heat flow: heat always passes from the higher temperature to the lower.", "الكمية اللي بتحدد اتجاه انتقال الحرارة: الحرارة دايمًا بتنتقل من الأعلى للأقل."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s5-heat-flow.jpg",
+    "cap": "Heat flows from the hot end to the cold end until the temperatures are equal.",
+    "capAr": "الحرارة بتنتقل من الطرف الساخن للطرف البارد لحد ما درجتي الحرارة يتساووا."
+   },
+   {
+    "t": "h",
+    "en": "The three modes of heat transfer",
+    "ar": "الأنماط الثلاثة لانتقال الحرارة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Conduction", "التوصيل", "The transfer of heat between two bodies in direct contact.", "انتقال الحرارة بين جسمين متلامسين مباشرةً."],
+     ["Convection", "الحمل الحراري", "The transfer of heat between a wall and a fluid system in motion.", "انتقال الحرارة بين جدار ونظام مائع متحرك."],
+     ["Radiation", "الإشعاع", "The transfer of heat between two bodies separated by empty space or gases, through electromagnetic waves.", "انتقال الحرارة بين جسمين يفصل بينهما فراغ أو غازات، عن طريق موجات كهرومغناطيسية."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s14-three-modes.jpg",
+    "cap": "The same fireplace shows all three: conduction through the wall, convection in the rising air, radiation to the sofa.",
+    "capAr": "نفس المدفأة بتوضّح التلاتة: توصيل في الجدار، وحمل في الهوا الصاعد، وإشعاع للكنبة."
+   },
+   {
+    "t": "h",
+    "en": "Internal energy",
+    "ar": "الطاقة الداخلية"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Internal energy", "الطاقة الداخلية", "Also called thermal energy: the sum of the mechanical energies of all the molecules of the system.", "وتُسمى أيضًا الطاقة الحرارية: مجموع الطاقات الميكانيكية لكل جزيئات النظام."],
+     ["Thermal system", "النظام الحراري", "Any system whose behaviour is described by its internal energy and its temperature.", "أي نظام بيوصفه سلوكه من خلال طاقته الداخلية ودرجة حرارته."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s17-internal-energy.jpg",
+    "cap": "The internal energy of a system is the total of the mechanical energies of its molecules.",
+    "capAr": "الطاقة الداخلية للنظام هي مجموع الطاقات الميكانيكية لجزيئاته."
+   },
+   {
+    "t": "h",
+    "en": "The mechanical equivalent of heat",
+    "ar": "المكافئ الميكانيكي للحرارة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Mechanical equivalent of heat", "المكافئ الميكانيكي للحرارة", "The fixed relation between mechanical work and the heat it produces: 1 cal = 4.186 J, so heat and work are two forms of the same energy.", "العلاقة الثابتة بين الشغل الميكانيكي والحرارة الناتجة عنه: 1 كالوري = 4.186 جول، يعني الحرارة والشغل صورتين لنفس الطاقة."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s21-mech-equiv.jpg",
+    "cap": "Work done by the falling weight turns into heat in the water, and the two are measured against each other.",
+    "capAr": "الشغل اللي بيعمله الثقل الساقط بيتحول لحرارة في المية، والاتنين بيتقاسوا بالنسبة لبعض."
+   },
+   {
+    "t": "h",
+    "en": "Specific heat and Q = mcΔT",
+    "ar": "الحرارة النوعية و Q = mcΔT"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Specific heat", "الحرارة النوعية", "The heat needed to raise the temperature of unit mass of a substance by one degree: c = Q / (mΔT).", "الحرارة اللازمة لرفع درجة حرارة وحدة كتلة من مادة درجة واحدة: c = Q / (mΔT)."],
+     ["Heat capacity", "السعة الحرارية", "The heat needed to raise the temperature of a whole body by one degree: C = mc.", "الحرارة اللازمة لرفع درجة حرارة الجسم كله درجة واحدة: C = mc."],
+     ["Calorimetry", "المسعر", "The measurement of heat exchange, usually by mixing bodies in an insulated container and equating the heat lost to the heat gained.", "قياس تبادل الحرارة، عادةً بخلط أجسام في وعاء معزول ومساواة الحرارة المفقودة بالمكتسبة."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "The heat added or removed is Q = mcΔT: it grows with the mass, with the specific heat of the material, and with the temperature change.",
+    "ar": "الحرارة المضافة أو المطروحة هي Q = mcΔT: بتزيد مع الكتلة، ومع الحرارة النوعية للمادة، ومع مقدار التغير في درجة الحرارة."
+   },
+   {
+    "t": "fig",
+    "src": "l3-s24-specific-heat.jpg",
+    "cap": "Doubling the mass doubles Q; doubling the temperature change doubles it again.",
+    "capAr": "لو ضاعفت الكتلة، Q بتتضاعف، ولو ضاعفت التغير في الحرارة بتتضاعف تاني."
+   },
+   {
+    "t": "h",
+    "en": "Temperature scales",
+    "ar": "مقاييس درجة الحرارة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Celsius", "المئوية", "Water freezes at 0 °C and boils at 100 °C at normal pressure.", "المية بتتجمد عند 0 درجة وبتغلي عند 100 درجة عند الضغط العادي."],
+     ["Kelvin", "الكلفن", "The absolute scale: T(K) = T(°C) + 273.15, and 0 K is absolute zero.", "المقياس المطلق: T(K) = T(°C) + 273.15، والصفر المطلق هو 0 كلفن."],
+     ["Fahrenheit", "الفهرنهايت", "T(°F) = 1.8 T(°C) + 32.", "T(°F) = 1.8 × T(°C) + 32."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s35-scales.jpg",
+    "cap": "The same temperature written on three scales.",
+    "capAr": "نفس درجة الحرارة مكتوبة على تلات مقاييس."
+   },
+   {
+    "t": "h",
+    "en": "Thermal expansion",
+    "ar": "التمدد الحراري"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Linear expansion", "التمدد الطولي", "A rod lengthens by ΔL = α L ΔT, where α is the coefficient of linear expansion of the material.", "القضيب بيطول بمقدار ΔL = α L ΔT، حيث α معامل التمدد الطولي للمادة."],
+     ["Volume expansion", "التمدد الحجمي", "A solid or liquid expands in volume by ΔV = β V ΔT, with β about 3α for a solid.", "الجسم الصلب أو السائل بيتمدد حجميًا بمقدار ΔV = β V ΔT، و β تقريبًا 3α للصلب."],
+     ["Bimetallic strip", "الشريط الثنائي المعدن", "Two metals with different α bonded together bend when heated, because one side expands more than the other.", "معدنين مختلفين في α ملتحمين مع بعض بيتقوسوا لما يسخنوا، لأن ناحية بتتمدد أكتر من التانية."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s43-bimetallic.jpg",
+    "cap": "Different expansion on the two sides bends the strip, which is how a simple thermostat switches.",
+    "capAr": "التمدد المختلف على الناحيتين بيقوّس الشريط، وبكده بيشتغل الثرموستات البسيط."
+   },
+   {
+    "t": "h",
+    "en": "Phase changes",
+    "ar": "تغيرات الطور"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Melting (fusion)", "الانصهار", "A solid turns into a liquid; the opposite process is freezing.", "الصلب بيتحول لسائل، والعملية العكسية هي التجمد."],
+     ["Evaporation", "التبخر", "A liquid turns into a gas; the opposite process is condensation.", "السائل بيتحول لغاز، والعملية العكسية هي التكاثف."],
+     ["Latent heat", "الحرارة الكامنة", "The heat absorbed or released during a phase change at constant temperature: Q = mL, where L is the latent heat of fusion or of vaporisation.", "الحرارة الممتصة أو المنبعثة أثناء تغير الطور عند درجة حرارة ثابتة: Q = mL، حيث L الحرارة الكامنة للانصهار أو للتبخر."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l3-s47-phase.jpg",
+    "cap": "During a phase change the temperature stays flat: the heat goes into breaking the bonds, not into raising the reading.",
+    "capAr": "أثناء تغير الطور درجة الحرارة بتفضل ثابتة: الحرارة بتتستهلك في كسر الروابط، مش في رفع القراءة."
+   },
+   {
+    "t": "text",
+    "en": "Melting and boiling both need heat without any change in temperature, which is why a graph of temperature against heat added has flat steps at the melting and boiling points.",
+    "ar": "الانصهار والغليان كلاهما محتاج حرارة من غير أي تغير في درجة الحرارة، وعشان كده الرسم البياني للحرارة مع كمية الحرارة المضافة فيه خطوات أفقية عند نقطة الانصهار ونقطة الغليان."
+   }
+  ],
+  "mistakes": [
+   ["Heat is not temperature", "Heat is energy in transit; temperature decides only its direction.", "الحرارة طاقة في حالة انتقال، ودرجة الحرارة بتحدد اتجاهها بس."],
+   ["Radiation needs no medium", "It travels through empty space as electromagnetic waves; the other two modes need matter.", "الإشعاع بيمشي في الفراغ كموجات كهرومغناطيسية، أما التوصيل والحمل فمحتاجين مادة."],
+   ["Convection needs motion", "If the fluid is not moving it is not convection, it is conduction through the fluid.", "لو المائع مش متحرك فمش حمل حراري، ده توصيل في المائع."],
+   ["Latent heat does not change temperature", "During melting or boiling Q = mL and the temperature stays constant.", "أثناء الانصهار أو الغليان Q = mL ودرجة الحرارة بتفضل ثابتة."]
+  ],
+  "flash": [
+   ["What is heat?", "The interaction between a system and its surroundings caused by a temperature difference: energy in transit", "إيه هي الحرارة؟", "التفاعل بين النظام والبيئة المحيطة بسبب فرق في درجة الحرارة: طاقة في حالة انتقال"],
+   ["Three modes of transfer?", "Conduction, convection and radiation", "الأنماط التلاتة للانتقال؟", "التوصيل، والحمل الحراري، والإشعاع"],
+   ["Conduction?", "Heat between two bodies in direct contact", "التوصيل؟", "حرارة بين جسمين متلامسين مباشرةً"],
+   ["Convection?", "Heat between a wall and a fluid system in motion", "الحمل الحراري؟", "حرارة بين جدار ونظام مائع متحرك"],
+   ["Radiation?", "Heat across empty space or gas as electromagnetic waves", "الإشعاع؟", "حرارة عبر فراغ أو غاز في صورة موجات كهرومغناطيسية"],
+   ["Internal energy?", "The sum of the mechanical energies of the molecules of the system", "الطاقة الداخلية؟", "مجموع الطاقات الميكانيكية لجزيئات النظام"],
+   ["Q = mcΔT?", "The heat needed to change the temperature of mass m by ΔT", "Q = mcΔT؟", "الحرارة اللازمة لتغيير درجة حرارة كتلة m بمقدار ΔT"],
+   ["Mechanical equivalent of heat?", "1 cal = 4.186 J", "المكافئ الميكانيكي للحرارة؟", "1 كالوري = 4.186 جول"],
+   ["Kelvin from Celsius?", "T(K) = T(°C) + 273.15", "الكلفن من المئوية؟", "T(K) = T(°C) + 273.15"],
+   ["Latent heat?", "Q = mL, absorbed or released at constant temperature during a phase change", "الحرارة الكامنة؟", "Q = mL، بتُمتص أو بتُنبعث عند درجة حرارة ثابتة أثناء تغير الطور"]
+  ],
+  "quiz": [
+   {
+    "q": "Block A is at 80 °C and block B is at 30 °C. They touch. Which way does heat flow?",
+    "qAr": "قطعة A على 80 درجة وقطعة B على 30 درجة وبيلمسوا بعض. الحرارة بتمشي إزاي؟",
+    "opts": ["From A to B", "From B to A", "No flow at all", "Both ways forever"],
+    "optAr": ["من القطعة A للقطعة B", "من القطعة B للقطعة A", "مفيش انتقال", "الاتنين على طول"],
+    "a": 0,
+    "ex": "Heat flows from the higher temperature (A) to the lower (B).",
+    "exAr": "الحرارة بتمشي من الأعلى (A) للأقل (B)."
+   },
+   {
+    "q": "A spoon in hot soup gets hot along its handle. Which mode of heat transfer is this?",
+    "qAr": "معلقة في شوربة سخنة بيسخن مقبضها. ده أنهي نمط انتقال؟",
+    "opts": ["Conduction", "Convection", "Radiation", "Evaporation"],
+    "optAr": ["التوصيل", "الحمل الحراري", "الإشعاع", "التبخر"],
+    "a": 0,
+    "ex": "The heat passes through the spoon by direct contact: conduction.",
+    "exAr": "الحرارة بتعدي في المعلقة بالتلامس: توصيل."
+   },
+   {
+    "q": "Which mode transfers heat between two bodies separated by empty space?",
+    "qAr": "أنهي نمط بينقل الحرارة بين جسمين يفصل بينهما فراغ؟",
+    "opts": ["Conduction", "Convection", "Radiation", "All three need a medium"],
+    "optAr": ["التوصيل", "الحمل الحراري", "الإشعاع", "التلاتة محتاجين وسط"],
+    "a": 2,
+    "ex": "Radiation travels as electromagnetic waves, so it needs no medium.",
+    "exAr": "الإشعاع بيمشي كموجات كهرومغناطيسية، فمش محتاج وسط."
+   },
+   {
+    "q": "Internal energy of a thermal system is the sum of the...",
+    "qAr": "الطاقة الداخلية للنظام الحراري هي مجموع...",
+    "opts": ["mechanical energies of its molecules", "latent heats of its phases", "temperature and pressure", "work done on it"],
+    "optAr": ["الطاقات الميكانيكية لجزيئاته", "الحرارة الكامنة لأطواره", "درجة الحرارة والضغط", "الشغل المبذول عليه"],
+    "a": 0,
+    "ex": "Internal (thermal) energy is the total of the mechanical energies of the molecules.",
+    "exAr": "الطاقة الداخلية (الحرارية) هي مجموع الطاقات الميكانيكية للجزيئات."
+   },
+   {
+    "q": "Specific heat of water is 4186 J/(kg·°C). Heat needed for 2 kg warmed by 5 °C?",
+    "qAr": "الحرارة النوعية للمية 4186 جول/(كجم·درجة). كام حرارة لتسخين 2 كجم بمقدار 5 درجات؟",
+    "opts": ["4.19 × 10³ J", "2.09 × 10⁴ J", "4.19 × 10⁴ J", "8.37 × 10⁴ J"],
+    "optAr": ["4.19 × 10³ جول", "2.09 × 10⁴ جول", "4.19 × 10⁴ جول", "8.37 × 10⁴ جول"],
+    "a": 2,
+    "ex": "Q = mcΔT = 2 × 4186 × 5 = 41 860 J, about 4.19 × 10⁴ J.",
+    "exAr": "Q = mcΔT = 2 × 4186 × 5 = 41860 جول، يعني حوالي 4.19 × 10⁴ جول."
+   },
+   {
+    "q": "During melting, the heat added to a solid at its melting point...",
+    "qAr": "أثناء الانصهار، الحرارة المضافة للصلب عند نقطة انصهاره...",
+    "opts": ["raises its temperature steadily", "breaks the bonds and leaves the temperature constant", "is lost completely", "turns into work"],
+    "optAr": ["بترفع درجة حرارته باستمرار", "بتكسر الروابط وبتسيب درجة الحرارة ثابتة", "بتضيع بالكامل", "بتتحول لشغل"],
+    "a": 1,
+    "ex": "The latent heat goes into the phase change, so the temperature stays flat.",
+    "exAr": "الحرارة الكامنة بتتستهلك في تغير الطور، فدرجة الحرارة بتفضل ثابتة."
+   },
+   {
+    "q": "A metal rod of length L is heated by ΔT. Its change in length is...",
+    "qAr": "قضيب معدني طوله L اتسخّن بمقدار ΔT. التغير في طوله...",
+    "opts": ["α L ΔT", "α L / ΔT", "α ΔT / L", "mcΔT"],
+    "optAr": ["α L ΔT", "α L ÷ ΔT", "α ΔT ÷ L", "mcΔT"],
+    "a": 0,
+    "ex": "Linear expansion is ΔL = α L ΔT.",
+    "exAr": "التمدد الطولي ΔL = α L ΔT."
+   },
+   {
+    "q": "1 cal is equivalent to...",
+    "qAr": "1 كالوري يساوي...",
+    "opts": ["4.186 J", "1 J", "4186 J", "273.15 J"],
+    "optAr": ["4.186 جول", "1 جول", "4186 جول", "273.15 جول"],
+    "a": 0,
+    "ex": "The mechanical equivalent of heat is 1 cal = 4.186 J.",
+    "exAr": "المكافئ الميكانيكي للحرارة هو 1 كالوري = 4.186 جول."
+   }
+  ]
+ },
 };
