@@ -27398,5 +27398,495 @@ const LESSONS = {
    "exAr": "الدقة والموضوعية هو هدف الأدلة."
   }
  ]
+},
+"quality-l6": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 6",
+ "detail": "Introduction to Quality, Lecture 6, the Standards Cup Final: the ten accreditation standards split six and four, standard 1 in detail with mission, vision and plans, priorities, the file's SWOT examples, standards 2 to 10, the documents pyramid and the evidence table",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Standards Cup Final: ten players and one referee. Six standards of institutional capacity, four of educational effectiveness, then the first standard in detail — mission, vision, the strategic plan and the executive plans with performance indicators — with priorities, SWOT examples, the six-level documents pyramid and the evidence table.",
+   "ar": "نهائي كأس المعايير: عشرة لاعبين وحكم واحد. ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية، وبعدها المعيار الأول بالتفصيل — الرسالة والرؤية والخطة الاستراتيجية والخطط التنفيذية بمؤشرات أداء — مع الأولويات وأمثلة التحليل الرباعي وهرم الوثائق بستة مستويات وجدول الشواهد."
+  },
+  {
+   "t": "h",
+   "en": "The line-up: ten standards",
+   "ar": "التشكيلة: عشرة معايير"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1 · Strategic planning",
+     "1 · التخطيط الاستراتيجي",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "2 · Leadership, governance and self-management",
+     "2 · القيادة والحوكمة والإدارة الذاتية",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "3 · The administrative apparatus",
+     "3 · الجهاز الإداري",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "4 · Financial, material and technological resources",
+     "4 · الموارد المالية والمادية والبنية التكنولوجية",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "5 · Community responsibility and sustainability",
+     "5 · المسؤولية المجتمعية والاستدامة",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "6 · Quality management and development",
+     "6 · إدارة الجودة والتطوير",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "7 · Faculty members and the supporting staff",
+     "7 · أعضاء هيئة التدريس والهيئة المعاونة",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ],
+    [
+     "8 · Students and graduates",
+     "8 · الطلاب والخريجون",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ],
+    [
+     "9 · Teaching and training",
+     "9 · التعليم والتدريب",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ],
+    [
+     "10 · Scientific research and activities",
+     "10 · البحث العلمي والأنشطة",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Standard 1: mission, vision and plans",
+   "ar": "المعيار 1: الرسالة والرؤية والخطط"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Mission and vision",
+     "الرسالة والرؤية",
+     "The institution has a clear, announced mission and vision, drawn up with the stakeholders, and the mission expresses its role in its field",
+     "للمؤسسة رسالة ورؤية واضحتان ومعلنتان شارك في وضعهما الأطراف المعنية، والرسالة بتعبّر عن دورها في مجالها"
+    ],
+    [
+     "The strategic plan",
+     "الخطة الاستراتيجية",
+     "A realistic, implementable plan with specific objectives, consistent with the state's strategy, approved by the board of directors",
+     "خطة واقعية قابلة للتنفيذ بأهداف محددة، ومتسقة مع استراتيجية الدولة، ومعتمدة من مجلس الإدارة"
+    ],
+    [
+     "The executive plans",
+     "الخطط التنفيذية",
+     "Detailed plans whose implementation is followed up against defined performance indicators, with continuous improvement",
+     "خطط مفصلة بتُتابع بمؤشرات أداء محددة، مع تحسين مستمر"
+    ],
+    [
+     "The seven indicators of the self-assessment sheet",
+     "مؤشرات وثيقة التقييم الذاتي السبعة",
+     "An approved announced mission and vision with stakeholder participation · a clear mission reflecting the educational role and community responsibility · a complete approved strategic plan · an internal and external environmental analysis by multiple means",
+     "رسالة ورؤية معتمدتان بمشاركة الأطراف · رسالة واضحة تعكس الدور التعليمي والمسؤولية المجتمعية · خطة استراتيجية معتمدة ومكتملة · تحليل بيئي داخلي وخارجي بوسائل متعددة"
+    ],
+    [
+     "Priorities",
+     "الأولويات",
+     "Prioritising is ordering the activities, which leads to allocating resources to selected programmes and activities, and it is tied to the financial and material resources",
+     "تحديد الأولويات ترتيب للأنشطة، بيؤدي لتخصيص الموارد لبرامج مختارة، ومرتبط بالموارد المالية والمادية"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The mission of the Egypt branch matches the mission of the institution abroad, because education changes people's lives",
+     "رسالة الفرع في مصر تتطابق مع رسالة المؤسسة بالخارج، لأن التعليم بيغيّر حياة الشعوب"
+    ],
+    [
+     "Strategic goals: high-quality educational and training services in a safe environment, marketing the competitive advantages, and a paperless institution through digital transformation within three years",
+     "أهداف استراتيجية: خدمات تعليمية وتدريبية عالية الجودة في بيئة آمنة، وتسويق المميزات التنافسية، ومؤسسة خالية من الأوراق بالتحول الرقمي خلال ثلاث سنين"
+    ],
+    [
+     "College example: leadership and governance provides resources and training for the board, an ethics charter and a staff discipline regulation",
+     "مثال كلية: القيادة والحوكمة بتوفر الموارد والتدريب للمجلس، وميثاق أخلاقيات ولائحة انضباط"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The file's SWOT examples",
+   "ar": "أمثلة التحليل الرباعي من الملف"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Strengths",
+     "نقاط القوة",
+     "A first strategic plan for 2021 to 2023, electronic databases, mechanisms to grow self-resources, internal review and continuous evaluation, and a leadership training plan",
+     "خطة استراتيجية أولى 2021 لـ2023، وقواعد بيانات إلكترونية، وآليات لتنمية الموارد الذاتية، ومراجعة داخلية وتقييم مستمر، وخطة لتدريب القيادات"
+    ],
+    [
+     "Weaknesses",
+     "نقاط الضعف",
+     "The weak points recorded in the same analysis and treated in the improvement plan",
+     "نقاط الضعف المسجلة في نفس التحليل والمعالجة في خطة التحسين"
+    ],
+    [
+     "Opportunities",
+     "الفرص",
+     "The state treating education as a national strategic project, material support to improve services, and multiple sources of external contracts",
+     "اهتمام الدولة بالتعليم مشروعاً قومياً، ودعم مادي لتحسين الخدمات، ومصادر متعددة للتعاقدات الخارجية"
+    ],
+    [
+     "Threats",
+     "التهديدات",
+     "Crises or disasters such as epidemics, and some parties delaying the payment of dues",
+     "أزمات أو كوارث زي الأوبئة، وتأخر بعض الجهات عن دفع المستحقات"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Standards 2 to 6: the defence",
+   "ar": "المعايير 2 لـ6: الدفاع"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "2 · Leadership and governance",
+     "2 · القيادة والحوكمة",
+     "An organisational structure and governing boards committed to transparency, credibility, integrity and accountability, to professional values, and to organisational, administrative and financial independence",
+     "هيكل تنظيمي ومجالس حاكمة ملتزمة بالشفافية والمصداقية والنزاهة والمساءلة، وبالقيم المهنية، وباستقلالية تنظيمية وإدارية ومالية"
+    ],
+    [
+     "3 · The administrative apparatus",
+     "3 · الجهاز الإداري",
+     "Appropriate to the size and nature of the institution, efficient, and supporting the mission, the objectives and staff development",
+     "ملائم لحجم وطبيعة المؤسسة وكفء، ويدعم الرسالة والأهداف وتطوير العاملين"
+    ],
+    [
+     "4 · Resources and technology",
+     "4 · الموارد والبنية التكنولوجية",
+     "Financial, material and technological resources suited to the activity and size, used efficiently and developed",
+     "موارد مالية ومادية وبنية تكنولوجية ملائمة للنشاط والحجم، بكفاءة استخدام وتنمية"
+    ],
+    [
+     "5 · Community responsibility",
+     "5 · المسؤولية المجتمعية",
+     "The institution sets its community's priorities, meets its needs, activates community participation in decision-making, and has policies for sustainable development",
+     "بتحدد أولويات مجتمعها وتلبي احتياجاته وتفعّل المشاركة في صنع القرار، ولها سياسات للتنمية المستدامة"
+    ],
+    [
+     "6 · Quality management",
+     "6 · إدارة الجودة",
+     "A supported quality management system, a comprehensive continuous self-evaluation, internal and external reviews, and results used for improvement",
+     "نظام إدارة جودة مدعوم، وتقويم ذاتي شامل ومستمر، ومراجعات داخلية وخارجية، ونتائج بتُستخدم في التحسين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Standards 7 to 10: the attack",
+   "ar": "المعايير 7 لـ10: الهجوم"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "7 · Faculty",
+     "7 · هيئة التدريس",
+     "Enough qualified faculty and supporting staff for the programmes, with attention to hierarchy, capacity development and performance evaluation",
+     "عدد كافٍ ومؤهل من هيئة التدريس والمعاونين بما يناسب البرامج، مع التدرج وتنمية القدرات وتقييم الأداء"
+    ],
+    [
+     "8 · Students and graduates",
+     "8 · الطلاب والخريجون",
+     "Fair announced admission rules reviewed periodically, support and student activities, participation in decision-making, and continued contact with graduates",
+     "قواعد قبول عادلة ومعلنة تُراجع دورياً، ودعم وأنشطة طلابية، ومشاركة في القرار، وتواصل مستمر مع الخريجين"
+    ],
+    [
+     "9 · Teaching and training",
+     "9 · التعليم والتدريب",
+     "Varied programmes consistent with the mission and objectives, meeting community and job-market needs, with declared policies",
+     "برامج متنوعة متفقة مع الرسالة والأهداف وتلبي احتياجات المجتمع وسوق العمل، بسياسات معلنة"
+    ],
+    [
+     "10 · Research and activities",
+     "10 · البحث والأنشطة",
+     "An approved research plan serving national directions and community needs, with the resources provided, interdisciplinary cooperation encouraged, and research ethics and intellectual property respected",
+     "خطة بحثية معتمدة تخدم التوجهات القومية واحتياجات المجتمع، بموارد متاحة وتعاون بين التخصصات، مع أخلاقيات البحث وحماية الملكية الفكرية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The documents pyramid and the evidence table",
+   "ar": "هرم الوثائق وجدول الشواهد"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Level 1: vision, mission and values — strategic planning",
+     "المستوى 1: الرؤية والرسالة والقيم — التخطيط الاستراتيجي"
+    ],
+    [
+     "Level 2: the quality policy — management directions",
+     "المستوى 2: سياسة الجودة — توجهات الإدارة"
+    ],
+    [
+     "Level 3: the quality manual, describing the general policies",
+     "المستوى 3: دليل الجودة اللي بيصف السياسات العامة"
+    ],
+    [
+     "Level 4: quality procedures, describing the work",
+     "المستوى 4: إجراءات الجودة اللي بتصف العمل"
+    ],
+    [
+     "Level 5 and 6: records and evidence that prove the practice was applied",
+     "المستوى 5 و6: السجلات والأدلة اللي بتثبت التطبيق"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The evidence table",
+     "جدول الشواهد",
+     "Every practice has a code, a witness and a responsible party, and the judgement looks at the evidence",
+     "لكل ممارسة رمز وشاهد وجهة مسؤولة، والحكم بيشوف الدليل"
+    ],
+    [
+     "The three indicator grades",
+     "درجات المؤشر",
+     "Fully met, partially met, not met: like green, yellow and red",
+     "مستوفى وجزئياً وغير مستوفى: زي أخضر وأصفر وأحمر"
+    ],
+    [
+     "The file's three priorities",
+     "أولويات الملف الثلاث",
+     "Invest, develop, increase",
+     "استثمر، طوّر، زِد"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Six standards of institutional capacity and four of educational effectiveness: the four are effectiveness, not capacity, and the strategic plan must be approved by the board with a known date.",
+   "ar": "ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية: الأربعة للفاعلية مش للقدرة، والخطة الاستراتيجية لازم تكون معتمدة من المجلس بتاريخ معلوم."
+  }
+ ],
+ "mistakes": [
+  [
+   "Saying institutional capacity has four standards",
+   "It has six; the four are educational effectiveness.",
+   "القدرة ستة، والأربعة هي الفاعلية التعليمية."
+  ],
+  [
+   "Leaving the strategic plan unapproved",
+   "It is approved by the board of directors on a known date.",
+   "معتمدة من مجلس الإدارة بتاريخ معلوم."
+  ],
+  [
+   "Treating prioritising as deleting activities",
+   "It orders the activities so resources go to selected programmes.",
+   "بترتب الأنشطة لتخصيص الموارد لبرامج مختارة."
+  ],
+  [
+   "Giving the indicator two grades",
+   "Three: fully met, partially met, not met.",
+   "ثلاث: مستوفى وجزئياً وغير مستوفى."
+  ],
+  [
+   "Starting the documents pyramid at the procedures",
+   "Level 1 is the vision, mission and values.",
+   "المستوى الأول هو الرؤية والرسالة والقيم."
+  ],
+  [
+   "Reading records as policies",
+   "Records are the evidence that the practice was applied.",
+   "السجلات دليل على إن التطبيق حصل."
+  ]
+ ],
+ "flash": [
+  [
+   "How many institutional-capacity standards?",
+   "كام معيار للقدرة المؤسسية؟",
+   "Six.",
+   "ستة."
+  ],
+  [
+   "Which standard holds the mission and the strategic plan?",
+   "أنهي معيار فيه الرسالة والخطة الاستراتيجية؟",
+   "Strategic planning, the first.",
+   "التخطيط الاستراتيجي، الأول."
+  ],
+  [
+   "Who approves the strategic plan?",
+   "مين بيعتمد الخطة الاستراتيجية؟",
+   "The institution's board of directors.",
+   "مجلس إدارة المؤسسة."
+  ],
+  [
+   "What are the three indicator grades?",
+   "إيه درجات المؤشر التلاتة؟",
+   "Fully met, partially met, not met.",
+   "مستوفى وجزئياً وغير مستوفى."
+  ],
+  [
+   "What is prioritising?",
+   "إيه تحديد الأولويات؟",
+   "Ordering activities to allocate resources to selected programmes.",
+   "ترتيب الأنشطة لتخصيص الموارد لبرامج مختارة."
+  ],
+  [
+   "What is level 1 of the documents pyramid?",
+   "إيه المستوى الأول في هرم الوثائق؟",
+   "Vision, mission and values.",
+   "الرؤية والرسالة والقيم."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Institutional capacity has",
+   "qAr": "القدرة المؤسسية فيها",
+   "opts": [
+    "three standards",
+    "six standards",
+    "ten standards",
+    "four standards"
+   ],
+   "optAr": [
+    "ثلاثة معايير",
+    "ستة معايير",
+    "عشرة معايير",
+    "أربعة معايير"
+   ],
+   "a": 1,
+   "ex": "Six capacity and four effectiveness.",
+   "exAr": "ستة للقدرة وأربعة للفاعلية."
+  },
+  {
+   "q": "Which standard includes the mission, vision and strategic plan?",
+   "qAr": "أنهي معيار فيه الرسالة والرؤية والخطة؟",
+   "opts": [
+    "the administrative apparatus",
+    "strategic planning",
+    "scientific research",
+    "teaching"
+   ],
+   "optAr": [
+    "الجهاز الإداري",
+    "التخطيط الاستراتيجي",
+    "البحث العلمي",
+    "التعليم"
+   ],
+   "a": 1,
+   "ex": "Planning comes first.",
+   "exAr": "التخطيط هو الأول."
+  },
+  {
+   "q": "The strategic plan is approved by",
+   "qAr": "الخطة الاستراتيجية بيعتمدها",
+   "opts": [
+    "the exam committee",
+    "the board of directors",
+    "the students",
+    "the graduates"
+   ],
+   "optAr": [
+    "لجنة الامتحانات",
+    "مجلس الإدارة",
+    "الطلاب",
+    "الخريجون"
+   ],
+   "a": 1,
+   "ex": "Board approval with a known date.",
+   "exAr": "اعتماد المجلس بتاريخ معلوم."
+  },
+  {
+   "q": "The indicator grades are",
+   "qAr": "درجات المؤشر",
+   "opts": [
+    "two",
+    "five",
+    "none",
+    "three"
+   ],
+   "optAr": [
+    "اثنتان",
+    "خمس",
+    "مفيش",
+    "ثلاث"
+   ],
+   "a": 3,
+   "ex": "Fully met, partially, not met.",
+   "exAr": "مستوفى وجزئياً وغير مستوفى."
+  },
+  {
+   "q": "Prioritising means",
+   "qAr": "تحديد الأولويات يعني",
+   "opts": [
+    "changing the mission",
+    "raising fees",
+    "deleting activities",
+    "ordering activities to allocate resources"
+   ],
+   "optAr": [
+    "تغيير الرسالة",
+    "زيادة الرسوم",
+    "حذف الأنشطة",
+    "ترتيب الأنشطة لتخصيص الموارد"
+   ],
+   "a": 3,
+   "ex": "Order, then allocate.",
+   "exAr": "ترتيب ثم تخصيص."
+  },
+  {
+   "q": "Which belongs to educational effectiveness?",
+   "qAr": "أنهي واحد من الفاعلية التعليمية؟",
+   "opts": [
+    "financial resources",
+    "strategic planning",
+    "the administrative apparatus",
+    "students and graduates"
+   ],
+   "optAr": [
+    "الموارد المالية",
+    "التخطيط الاستراتيجي",
+    "الجهاز الإداري",
+    "الطلاب والخريجون"
+   ],
+   "a": 3,
+   "ex": "Students and graduates is standard 8.",
+   "exAr": "الطلاب والخريجون هو المعيار الثامن."
+  }
+ ]
 }
 };
