@@ -200,9 +200,14 @@
     if (tr) tr.innerHTML = stationsHTML();
 
     const idx = $('#index');
-    if (idx) {
-      idx.className = 'strip';
-      idx.innerHTML = stripHTML();
+    if (idx) idx.style.display = 'none';
+    const heroEl = $('#hero');
+    if (heroEl && !document.getElementById('strip')) {
+      const strip = document.createElement('div');
+      strip.id = 'strip';
+      strip.className = 'strip';
+      strip.innerHTML = stripHTML();
+      heroEl.insertAdjacentElement('afterend', strip);
     }
 
     const host = $('.wrap');
