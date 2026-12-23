@@ -22221,5 +22221,2538 @@ const LESSONS = {
    "exAr": "الإيثانول بيتأكسد لإيثانال وبيدي الأيودوفورم."
   }
  ]
+},
+"chem-q2": {
+ "titleAr": "درب الأسئلة — 67 سؤال محلول",
+ "detail": "Oasis Trek: all 67 MCQ of the chemistry quiz solved in six legs — solution and solute, electrolytes, solubility factors, concentration units, dilution and unit choice, with the formula sheet",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Oasis Trek: all 67 multiple-choice questions of the quiz file, solved in six legs — the solution and its parts, electrolytes, solubility and its factors, concentration units, dilution and calculations, then choosing the right unit. The answer stays hidden until you tap the card.",
+   "ar": "درب الأسئلة: ٦٧ سؤال اختيار من ملف الكويز، محلولين على ست مراحل — المحلول ومكوناته، والإلكتروليتات، والذوبانية وعواملها، ووحدات التركيز، والتخفيف والحسابات، وبعدها اختيار الوحدة المناسبة. الإجابة مخفية لحد ما تضغط على الكارت."
+  },
+  {
+   "t": "h",
+   "en": "How the trail works",
+   "ar": "الدرب بيشتغل إزاي"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Answer in your head first, the key stays hidden",
+     "جاوب في دماغك الأول، الإجابة مستخبية"
+    ],
+    [
+     "Tap the card: the correct option and the reason open",
+     "اضغط الكارت: الاختيار الصح والسبب يفتحوا"
+    ],
+    [
+     "Six legs, then the formula sheet at the end",
+     "ست مراحل، وفي الآخر ورقة القوانين"
+    ],
+    [
+     "Come back tomorrow and answer without tapping",
+     "ارجع بكرة وجاوب من غير ما تضغط"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Leg 1 · The solution: solute and solvent",
+   "ar": "المرحلة 1 · المحلول: مذاب ومذيب"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "A solution is best defined as:",
+   "qAr": "أفضل تعريف للمحلول:",
+   "opts": [
+    [
+     "A",
+     "A heterogeneous mixture",
+     "خليط غير متجانس"
+    ],
+    [
+     "B",
+     "A homogeneous mixture of solute and solvent",
+     "خليط متجانس من مذاب ومذيب"
+    ],
+    [
+     "C",
+     "A pure substance",
+     "مادة نقية"
+    ],
+    [
+     "D",
+     "A suspension",
+     "معلّق"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · A homogeneous mixture of solute and solvent",
+   "ex": "A solution is homogeneous: its parts are evenly mixed and cannot be separated by filtration.",
+   "exAr": "المحلول خليط متجانس لأن مكوناته موزعة بانتظام، ومش بنقدر نفصلها بالترشيح."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "The substance present in the lesser amount and being dissolved is the:",
+   "qAr": "المادة الموجودة بكمية أقل والتي تذوب هي:",
+   "opts": [
+    [
+     "A",
+     "Solvent",
+     "المذيب"
+    ],
+    [
+     "B",
+     "Solute",
+     "المذاب"
+    ],
+    [
+     "C",
+     "Precipitate",
+     "الراسب"
+    ],
+    [
+     "D",
+     "Catalyst",
+     "الحفّاز"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Solute",
+   "ex": "The solute is what dissolves, usually in the smaller amount.",
+   "exAr": "المذاب هو اللي بيذوب، وبيبقى عادةً الكمية الأقل."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "The substance that does the dissolving and is usually in the larger amount is the:",
+   "qAr": "المادة التي تُذيب وتكون عادةً بكمية أكبر هي:",
+   "opts": [
+    [
+     "A",
+     "Solute",
+     "المذاب"
+    ],
+    [
+     "B",
+     "Solvent",
+     "المذيب"
+    ],
+    [
+     "C",
+     "Electrolyte",
+     "الإلكتروليت"
+    ],
+    [
+     "D",
+     "Ion",
+     "الأيون"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Solvent",
+   "ex": "The solvent dissolves the solute and is usually the larger amount.",
+   "exAr": "المذيب هو اللي بيذيب المذاب، وموجود بكمية أكبر."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "In an aqueous solution, the solvent is:",
+   "qAr": "في المحلول المائي يكون المذيب:",
+   "opts": [
+    [
+     "A",
+     "Ethanol",
+     "الإيثانول"
+    ],
+    [
+     "B",
+     "Water",
+     "الماء"
+    ],
+    [
+     "C",
+     "Oil",
+     "الزيت"
+    ],
+    [
+     "D",
+     "Kerosene",
+     "الكيروسين"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Water",
+   "ex": "Aqueous means water, so water is the solvent.",
+   "exAr": "كلمة aqueous معناها مائي، يعني الماء هو المذيب."
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "In soda water, the solute identified in the lecture is:",
+   "qAr": "في المياه الغازية، المذاب المذكور في المحاضرة هو:",
+   "opts": [
+    [
+     "A",
+     "Oxygen",
+     "الأكسجين"
+    ],
+    [
+     "B",
+     "Nitrogen",
+     "النيتروجين"
+    ],
+    [
+     "C",
+     "Carbon dioxide",
+     "ثاني أكسيد الكربون"
+    ],
+    [
+     "D",
+     "Sodium chloride",
+     "كلوريد الصوديوم"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Carbon dioxide",
+   "ex": "The dissolved gas is CO2, trapped under high pressure.",
+   "exAr": "الغاز المذاب هو ثاني أكسيد الكربون، وبيتحبس تحت ضغط عالي."
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "In vinegar, the solute is:",
+   "qAr": "في الخل، المذاب هو:",
+   "opts": [
+    [
+     "A",
+     "Water",
+     "الماء"
+    ],
+    [
+     "B",
+     "Acetic acid",
+     "حمض الأسيتيك"
+    ],
+    [
+     "C",
+     "Sodium chloride",
+     "كلوريد الصوديوم"
+    ],
+    [
+     "D",
+     "Isopropyl alcohol",
+     "كحول الأيزوبروبيل"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Acetic acid",
+   "ex": "Vinegar is an aqueous solution of acetic acid.",
+   "exAr": "الخل محلول مائي فيه حمض الأسيتيك مذاب في الماء."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "The principle 'like dissolves like' means that:",
+   "qAr": "مبدأ «الشبيه يذيب الشبيه» معناه:",
+   "opts": [
+    [
+     "A",
+     "Polar substances tend to dissolve in polar solvents",
+     "المواد القطبية تميل للذوبان في مذيبات قطبية"
+    ],
+    [
+     "B",
+     "All substances dissolve in water",
+     "كل المواد تذوب في الماء"
+    ],
+    [
+     "C",
+     "Nonpolar substances dissolve only in water",
+     "المواد غير القطبية تذوب في الماء فقط"
+    ],
+    [
+     "D",
+     "Solubility is independent of polarity",
+     "الذوبانية لا تعتمد على القطبية"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Polar substances tend to dissolve in polar solvents",
+   "ex": "Polar dissolves in polar, nonpolar in nonpolar.",
+   "exAr": "القطبي يذوب في القطبي، وغير القطبي يذوب في غير القطبي."
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "Oil and grease are described as dissolving in:",
+   "qAr": "الزيوت والشحوم تذوب في:",
+   "opts": [
+    [
+     "A",
+     "Water",
+     "الماء"
+    ],
+    [
+     "B",
+     "Polar solvents only",
+     "مذيبات قطبية فقط"
+    ],
+    [
+     "C",
+     "Nonpolar solvents such as kerosene",
+     "مذيبات غير قطبية زي الكيروسين"
+    ],
+    [
+     "D",
+     "Aqueous salt solutions",
+     "محاليل ملحية مائية"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Nonpolar solvents such as kerosene",
+   "ex": "Oils are nonpolar, so they dissolve in a nonpolar solvent such as kerosene.",
+   "exAr": "الزيوت غير قطبية، فبتذوب في مذيب غير قطبي زي الكيروسين."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "A solution that contains ions and can conduct electric current is a(n):",
+   "qAr": "المحلول اللي فيه أيونات ويوصّل التيار الكهربي هو:",
+   "opts": [
+    [
+     "A",
+     "Nonelectrolyte",
+     "غير إلكتروليت"
+    ],
+    [
+     "B",
+     "Electrolyte",
+     "إلكتروليت"
+    ],
+    [
+     "C",
+     "Suspension",
+     "معلّق"
+    ],
+    [
+     "D",
+     "Colloid",
+     "غروي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Electrolyte",
+   "ex": "Free ions are what let the solution conduct.",
+   "exAr": "وجود الأيونات الحرة هو اللي بيخلي المحلول يوصّل الكهرباء."
+  },
+  {
+   "t": "h",
+   "en": "Leg 2 · Electrolytes and conduction",
+   "ar": "المرحلة 2 · الإلكتروليتات والتوصيل"
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "A strong electrolyte such as NaCl in water undergoes:",
+   "qAr": "الإلكتروليت القوي زي NaCl في الماء بيعمل:",
+   "opts": [
+    [
+     "A",
+     "No dissociation",
+     "من غير تفكك"
+    ],
+    [
+     "B",
+     "Partial dissociation only",
+     "تفكك جزئي بس"
+    ],
+    [
+     "C",
+     "Complete dissociation",
+     "تفكك كامل"
+    ],
+    [
+     "D",
+     "Crystallization only",
+     "تبلور بس"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Complete dissociation",
+   "ex": "A strong electrolyte dissociates completely into ions, so it conducts strongly.",
+   "exAr": "القوي بيتفكك كليًا لأيونات، فبيوصّل الكهرباء بقوة."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "After NaCl dissolves in water, the particles shown in the lecture are:",
+   "qAr": "بعد ذوبان NaCl في الماء، الجزيئات المذكورة هي:",
+   "opts": [
+    [
+     "A",
+     "NaCl molecules only",
+     "جزيئات NaCl بس"
+    ],
+    [
+     "B",
+     "Na+ and Cl- ions",
+     "أيونات Na+ و Cl-"
+    ],
+    [
+     "C",
+     "Electrons only",
+     "إلكترونات بس"
+    ],
+    [
+     "D",
+     "Neutral sodium atoms",
+     "ذرات صوديوم متعادلة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Na+ and Cl- ions",
+   "ex": "Dissociation gives separate Na+ and Cl- ions.",
+   "exAr": "التفكك بيدّينا أيونات Na+ و Cl- منفصلة."
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "A weak electrolyte is characterized by:",
+   "qAr": "الإلكتروليت الضعيف يتميز بـ:",
+   "opts": [
+    [
+     "A",
+     "Only a few ions in solution",
+     "أيونات قليلة بس في المحلول"
+    ],
+    [
+     "B",
+     "Complete ionization",
+     "تأين كامل"
+    ],
+    [
+     "C",
+     "No ions at all",
+     "مفيش أيونات خالص"
+    ],
+    [
+     "D",
+     "Only solid particles",
+     "جزيئات صلبة بس"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Only a few ions in solution",
+   "ex": "It ionizes partially, so few ions and weak conduction.",
+   "exAr": "بيتأين جزئيًا، فبيدّي أيونات قليلة وتوصيل ضعيف."
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "Which is given as an example of a weak electrolyte?",
+   "qAr": "إيه المذكور كمثال على إلكتروليت ضعيف؟",
+   "opts": [
+    [
+     "A",
+     "NaCl",
+     "NaCl"
+    ],
+    [
+     "B",
+     "HF",
+     "HF"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "السكروز"
+    ],
+    [
+     "D",
+     "Brass",
+     "النحاس الأصفر"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · HF",
+   "ex": "HF is a weak acid and ionizes partially in water.",
+   "exAr": "HF حمض ضعيف بيتأين جزئيًا في الماء."
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "A nonelectrolyte:",
+   "qAr": "غير الإلكتروليت:",
+   "opts": [
+    [
+     "A",
+     "Forms many ions",
+     "بيكوّن أيونات كتير"
+    ],
+    [
+     "B",
+     "Conducts electricity strongly",
+     "بيوصّل الكهرباء بقوة"
+    ],
+    [
+     "C",
+     "Does not form ions in solution",
+     "مش بيكوّن أيونات في المحلول"
+    ],
+    [
+     "D",
+     "Must be an ionic solid",
+     "لازم يكون صلب أيوني"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Does not form ions in solution",
+   "ex": "No ions means no conduction.",
+   "exAr": "من غير أيونات مفيش توصيل كهربي."
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "Which substance is listed as a nonelectrolyte?",
+   "qAr": "إيه المادة المذكورة كغير إلكتروليت؟",
+   "opts": [
+    [
+     "A",
+     "HCl",
+     "HCl"
+    ],
+    [
+     "B",
+     "KOH",
+     "KOH"
+    ],
+    [
+     "C",
+     "Sucrose",
+     "السكروز"
+    ],
+    [
+     "D",
+     "MgCl2",
+     "MgCl2"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Sucrose",
+   "ex": "Sucrose dissolves as molecules, with no ions.",
+   "exAr": "السكروز سكر جزيئي بيذوب كجزيئات من غير أيونات."
+  },
+  {
+   "t": "h",
+   "en": "Leg 3 · Solubility and its factors",
+   "ar": "المرحلة 3 · الذوبانية وعواملها"
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "Solubility is defined in the lecture as the amount of substance dissolved in:",
+   "qAr": "الذوبانية في المحاضرة هي كمية المادة المذابة في:",
+   "opts": [
+    [
+     "A",
+     "1 g of solvent at any temperature",
+     "١ جم مذيب عند أي درجة حرارة"
+    ],
+    [
+     "B",
+     "100 g of solvent at a given temperature",
+     "١٠٠ جم مذيب عند درجة حرارة معينة"
+    ],
+    [
+     "C",
+     "1 L of solution at room temperature only",
+     "١ لتر محلول عند حرارة الغرفة بس"
+    ],
+    [
+     "D",
+     "100 mL of solute",
+     "١٠٠ مل مذاب"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · 100 g of solvent at a given temperature",
+   "ex": "Grams of solute per 100 g of solvent at a given temperature.",
+   "exAr": "عدد جرامات المذاب في ١٠٠ جم مذيب عند درجة حرارة معينة."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "The stated solubility of NaCl at 20 °C is:",
+   "qAr": "ذوبانية NaCl عند ٢٠°م المذكورة هي:",
+   "opts": [
+    [
+     "A",
+     "18 g per 100 g water",
+     "١٨ جم لكل ١٠٠ جم ماء"
+    ],
+    [
+     "B",
+     "28 g per 100 g water",
+     "٢٨ جم لكل ١٠٠ جم ماء"
+    ],
+    [
+     "C",
+     "36 g per 100 g water",
+     "٣٦ جم لكل ١٠٠ جم ماء"
+    ],
+    [
+     "D",
+     "50 g per 100 g water",
+     "٥٠ جم لكل ١٠٠ جم ماء"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · 36 g per 100 g water",
+   "ex": "36 g of NaCl per 100 g of water at 20 °C.",
+   "exAr": "٣٦ جم NaCl لكل ١٠٠ جم ماء عند ٢٠°م."
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "A saturated solution contains:",
+   "qAr": "المحلول المشبع يحتوي على:",
+   "opts": [
+    [
+     "A",
+     "No dissolved solute",
+     "مفيش مذاب"
+    ],
+    [
+     "B",
+     "Less than the maximum amount of solute",
+     "أقل من أقصى كمية مذاب"
+    ],
+    [
+     "C",
+     "The maximum amount of dissolved solute at a given temperature",
+     "أقصى كمية مذابة عند درجة حرارة معينة"
+    ],
+    [
+     "D",
+     "More solute than any possible limit",
+     "أكتر من أي حد ممكن"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · The maximum amount of dissolved solute at a given temperature",
+   "ex": "A saturated solution sits at the solubility limit for that temperature.",
+   "exAr": "المشبع واقف عند حد الذوبانية لدرجة الحرارة دي."
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "At 20 °C, 28 g NaCl in 100 g water is described as:",
+   "qAr": "عند ٢٠°م، ٢٨ جم NaCl في ١٠٠ جم ماء توصف بأنها:",
+   "opts": [
+    [
+     "A",
+     "Saturated",
+     "مشبع"
+    ],
+    [
+     "B",
+     "Unsaturated",
+     "غير مشبع"
+    ],
+    [
+     "C",
+     "Supersaturated",
+     "فوق مشبع"
+    ],
+    [
+     "D",
+     "A pure solvent",
+     "مذيب نقي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Unsaturated",
+   "ex": "The limit is 36 g, so 28 g can still dissolve more.",
+   "exAr": "الحد ٣٦ جم، و٢٨ أقل منه، فالمحلول لسه يقدر يذيب أكتر."
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "A supersaturated solution contains:",
+   "qAr": "المحلول فوق المشبع يحتوي على:",
+   "opts": [
+    [
+     "A",
+     "Less solute than a saturated solution",
+     "مذاب أقل من المشبع"
+    ],
+    [
+     "B",
+     "More dissolved solute than a saturated solution at a definite temperature",
+     "مذاب أكتر من المشبع عند درجة حرارة محددة"
+    ],
+    [
+     "C",
+     "No solute",
+     "مفيش مذاب"
+    ],
+    [
+     "D",
+     "Only undissolved crystals",
+     "بلورات غير مذابة بس"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · More dissolved solute than a saturated solution at a definite temperature",
+   "ex": "It holds more than the solubility limit, and any disturbance precipitates it.",
+   "exAr": "فيه مذاب أكتر من حد الذوبانية، وأي اضطراب بيرسّبه."
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "At equilibrium in a saturated solution, the rate of dissolving is:",
+   "qAr": "عند الاتزان في محلول مشبع، سرعة الذوبان:",
+   "opts": [
+    [
+     "A",
+     "Greater than the crystallization rate",
+     "أكبر من التبلور"
+    ],
+    [
+     "B",
+     "Less than the crystallization rate",
+     "أقل من التبلور"
+    ],
+    [
+     "C",
+     "Equal to the rate of crystallization",
+     "مساوية لسرعة التبلور"
+    ],
+    [
+     "D",
+     "Always zero",
+     "دايمًا صفر"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Equal to the rate of crystallization",
+   "ex": "Equilibrium means dissolving rate = crystallization rate.",
+   "exAr": "الاتزان معناه معدل الذوبان = معدل التبلور."
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "Which tendency favors the dissolving process?",
+   "qAr": "أي ميل يشجّع عملية الذوبان؟",
+   "opts": [
+    [
+     "A",
+     "Tendency toward disorder",
+     "الميل للعشوائية"
+    ],
+    [
+     "B",
+     "Tendency toward crystallization only",
+     "الميل للتبلور بس"
+    ],
+    [
+     "C",
+     "Decrease in solvent amount",
+     "نقص كمية المذيب"
+    ],
+    [
+     "D",
+     "Increase in particle size",
+     "زيادة حجم الجزيئات"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Tendency toward disorder",
+   "ex": "The system tends toward greater disorder, which drives dissolving.",
+   "exAr": "النظام بيميل لزيادة العشوائية، وده بيدفع عملية الذوبان."
+  },
+  {
+   "t": "qa",
+   "n": 23,
+   "q": "Which interaction favors dissolving?",
+   "qAr": "أي تفاعل بين الجزيئات يشجّع الذوبان؟",
+   "opts": [
+    [
+     "A",
+     "Solute-solute attraction only",
+     "تجاذب مذاب-مذاب بس"
+    ],
+    [
+     "B",
+     "Solvent-solvent attraction only",
+     "تجاذب مذيب-مذيب بس"
+    ],
+    [
+     "C",
+     "Attraction between solute and solvent particles",
+     "التجاذب بين جزيئات المذاب والمذيب"
+    ],
+    [
+     "D",
+     "No intermolecular attraction",
+     "مفيش تجاذب"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · Attraction between solute and solvent particles",
+   "ex": "Solute-solvent attraction breaks the separate bonds and allows mixing.",
+   "exAr": "التجاذب بين المذاب والمذيب بيكسر روابط كل منهما ويسمح بالانتشار."
+  },
+  {
+   "t": "qa",
+   "n": 24,
+   "q": "The solubility of most solids in water generally:",
+   "qAr": "ذوبانية معظم المواد الصلبة في الماء عمومًا:",
+   "opts": [
+    [
+     "A",
+     "Decreases as temperature increases",
+     "بتقل مع زيادة الحرارة"
+    ],
+    [
+     "B",
+     "Increases as temperature increases",
+     "بتزيد مع زيادة الحرارة"
+    ],
+    [
+     "C",
+     "Is always unchanged by temperature",
+     "مش بتتغير بالحرارة"
+    ],
+    [
+     "D",
+     "Becomes zero at high temperature",
+     "بتبقى صفر عند الحرارة العالية"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Increases as temperature increases",
+   "ex": "Most solid salts dissolve more as the temperature rises.",
+   "exAr": "أغلب الأملاح الصلبة ذوبانيتها بتزيد بالحرارة."
+  },
+  {
+   "t": "qa",
+   "n": 25,
+   "q": "The solubility of gases in water generally:",
+   "qAr": "ذوبانية الغازات في الماء عمومًا:",
+   "opts": [
+    [
+     "A",
+     "Increases as temperature increases",
+     "بتزيد مع الحرارة"
+    ],
+    [
+     "B",
+     "Decreases as temperature increases",
+     "بتقل مع الحرارة"
+    ],
+    [
+     "C",
+     "Is independent of temperature",
+     "مستقلة عن الحرارة"
+    ],
+    [
+     "D",
+     "Always equals that of solids",
+     "دايمًا زي المواد الصلبة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Decreases as temperature increases",
+   "ex": "Heat drives the dissolved gas out, which is why a cold fizzy drink holds its gas.",
+   "exAr": "الحرارة بتطرد الغاز المذاب، وعشان كده المشروب الساقع بيحتفظ بالغاز."
+  },
+  {
+   "t": "qa",
+   "n": 26,
+   "q": "Pressure changes have little effect on the solubility of:",
+   "qAr": "تغيرات الضغط تأثيرها ضعيف على ذوبانية:",
+   "opts": [
+    [
+     "A",
+     "Gases in water",
+     "الغازات في الماء"
+    ],
+    [
+     "B",
+     "Ionic substances in water",
+     "المواد الأيونية في الماء"
+    ],
+    [
+     "C",
+     "All liquids",
+     "كل السوائل"
+    ],
+    [
+     "D",
+     "All gases",
+     "كل الغازات"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Ionic substances in water",
+   "ex": "Henry's law covers gases; pressure barely affects ionic solids.",
+   "exAr": "قانون هنري للغازات، والضغط مش بيأثر في ذوبانية الأملاح الأيونية."
+  },
+  {
+   "t": "qa",
+   "n": 27,
+   "q": "Henry's law in the lecture is expressed as:",
+   "qAr": "قانون هنري في المحاضرة مكتوب كالتالي:",
+   "opts": [
+    [
+     "A",
+     "S = KH / P",
+     "S = KH ÷ P"
+    ],
+    [
+     "B",
+     "S = KH × P",
+     "S = KH × P"
+    ],
+    [
+     "C",
+     "S = P / KH",
+     "S = P ÷ KH"
+    ],
+    [
+     "D",
+     "S = KH + P",
+     "S = KH + P"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · S = KH × P",
+   "ex": "Solubility is directly proportional to the partial pressure of the gas.",
+   "exAr": "الذوبانية تتناسب طرديًا مع الضغط الجزئي للغاز."
+  },
+  {
+   "t": "qa",
+   "n": 28,
+   "q": "According to Henry's law, gas solubility increases when:",
+   "qAr": "حسب قانون هنري، ذوبانية الغاز بتزيد لما:",
+   "opts": [
+    [
+     "A",
+     "Pressure above the liquid increases",
+     "الضغط فوق السائل يزيد"
+    ],
+    [
+     "B",
+     "Pressure above the liquid decreases",
+     "الضغط فوق السائل يقل"
+    ],
+    [
+     "C",
+     "Temperature always increases",
+     "الحرارة تزيد دايمًا"
+    ],
+    [
+     "D",
+     "The liquid is removed",
+     "السائل يتشال"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Pressure above the liquid increases",
+   "ex": "More pressure means more dissolved gas.",
+   "exAr": "ضغط أعلى = غاز مذاب أكتر."
+  },
+  {
+   "t": "qa",
+   "n": 29,
+   "q": "Soda is carbonated at high pressure to increase the solubility of:",
+   "qAr": "المياه الغازية بتتشبع بضغط عالي لزيادة ذوبانية:",
+   "opts": [
+    [
+     "A",
+     "NaCl",
+     "NaCl"
+    ],
+    [
+     "B",
+     "O2",
+     "O2"
+    ],
+    [
+     "C",
+     "CO2",
+     "CO2"
+    ],
+    [
+     "D",
+     "N2",
+     "N2"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · CO2",
+   "ex": "High pressure dissolves more CO2, and it escapes when the can is opened.",
+   "exAr": "الضغط العالي بيحل CO2 أكتر، ولما تفتح العلبة الضغط يقل والغاز يطلع."
+  },
+  {
+   "t": "h",
+   "en": "Leg 4 · Concentration units",
+   "ar": "المرحلة 4 · وحدات التركيز"
+  },
+  {
+   "t": "qa",
+   "n": 30,
+   "q": "Concentration expresses the relative amount of:",
+   "qAr": "التركيز يعبّر عن الكمية النسبية لـ:",
+   "opts": [
+    [
+     "A",
+     "Solvent in the container",
+     "المذيب في الإناء"
+    ],
+    [
+     "B",
+     "Solute dissolved in a given amount of solution",
+     "المذاب في كمية معينة من المحلول"
+    ],
+    [
+     "C",
+     "Vessel material",
+     "مادة الإناء"
+    ],
+    [
+     "D",
+     "Undissolved solid only",
+     "الصلب غير المذاب بس"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Solute dissolved in a given amount of solution",
+   "ex": "Concentration is the ratio of solute to solution.",
+   "exAr": "التركيز = نسبة المذاب إلى المحلول."
+  },
+  {
+   "t": "qa",
+   "n": 31,
+   "q": "The terms concentrated and dilute are described as:",
+   "qAr": "مصطلحَي «مركّز» و«مخفف»:",
+   "opts": [
+    [
+     "A",
+     "Absolute terms",
+     "مصطلحات مطلقة"
+    ],
+    [
+     "B",
+     "Relative qualitative terms",
+     "مصطلحات نسبية وصفية"
+    ],
+    [
+     "C",
+     "Units of molarity",
+     "وحدات مولارية"
+    ],
+    [
+     "D",
+     "Measures of density",
+     "قياسات للكثافة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Relative qualitative terms",
+   "ex": "They carry no number; they compare two solutions qualitatively.",
+   "exAr": "مفيش رقم محدد؛ نسبة وصفية للمقارنة بين محلولين."
+  },
+  {
+   "t": "qa",
+   "n": 32,
+   "q": "Mass percentage (% w/w) is based on:",
+   "qAr": "النسبة الوزنية (% w/w) مبنية على:",
+   "opts": [
+    [
+     "A",
+     "Grams of solute per 100 g of solution",
+     "جرامات مذاب لكل ١٠٠ جم محلول"
+    ],
+    [
+     "B",
+     "mL of solute per 100 mL solution",
+     "مل مذاب لكل ١٠٠ مل محلول"
+    ],
+    [
+     "C",
+     "Moles per litre",
+     "مولات لكل لتر"
+    ],
+    [
+     "D",
+     "Moles per kg solvent",
+     "مولات لكل كجم مذيب"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Grams of solute per 100 g of solution",
+   "ex": "% w/w = (mass of solute ÷ mass of solution) × 100.",
+   "exAr": "النسبة الوزنية = (كتلة المذاب ÷ كتلة المحلول) × ١٠٠."
+  },
+  {
+   "t": "qa",
+   "n": 33,
+   "q": "Volume percentage (% v/v) is based on:",
+   "qAr": "النسبة الحجمية (% v/v) مبنية على:",
+   "opts": [
+    [
+     "A",
+     "Grams of solute per 100 g solution",
+     "جرامات مذاب لكل ١٠٠ جم محلول"
+    ],
+    [
+     "B",
+     "mL of solute per 100 mL final solution",
+     "مل مذاب لكل ١٠٠ مل محلول نهائي"
+    ],
+    [
+     "C",
+     "Moles of solute per litre",
+     "مولات مذاب لكل لتر"
+    ],
+    [
+     "D",
+     "Equivalents per litre",
+     "مكافئات لكل لتر"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · mL of solute per 100 mL final solution",
+   "ex": "% v/v compares the solute volume with the final solution volume.",
+   "exAr": "النسبة الحجمية بين حجم المذاب والمحلول النهائي."
+  },
+  {
+   "t": "qa",
+   "n": 34,
+   "q": "Mass/volume percentage (% w/v) is based on:",
+   "qAr": "النسبة الوزنية/الحجمية (% w/v) مبنية على:",
+   "opts": [
+    [
+     "A",
+     "Grams of solute per 100 mL final solution",
+     "جرامات مذاب لكل ١٠٠ مل محلول نهائي"
+    ],
+    [
+     "B",
+     "mL of solute per 100 g solvent",
+     "مل مذاب لكل ١٠٠ جم مذيب"
+    ],
+    [
+     "C",
+     "Moles per kg solvent",
+     "مولات لكل كجم مذيب"
+    ],
+    [
+     "D",
+     "Grams of solvent per litre",
+     "جرامات مذيب لكل لتر"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Grams of solute per 100 mL final solution",
+   "ex": "% w/v = grams of solute in 100 mL of the final solution.",
+   "exAr": "وزن/حجم = جرامات المذاب في ١٠٠ مل من المحلول النهائي."
+  },
+  {
+   "t": "qa",
+   "n": 35,
+   "q": "Molarity is the number of moles of solute per:",
+   "qAr": "المولارية هي عدد مولات المذاب لكل:",
+   "opts": [
+    [
+     "A",
+     "Kilogram of solvent",
+     "كيلوجرام مذيب"
+    ],
+    [
+     "B",
+     "Litre of solution",
+     "لتر محلول"
+    ],
+    [
+     "C",
+     "100 g of solution",
+     "١٠٠ جم محلول"
+    ],
+    [
+     "D",
+     "Litre of solvent only",
+     "لتر مذيب بس"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Litre of solution",
+   "ex": "Molarity divides by the final solution volume in litres.",
+   "exAr": "المولارية بتقسم على حجم المحلول النهائي باللتر."
+  },
+  {
+   "t": "qa",
+   "n": 36,
+   "q": "The unit commonly used for molarity is:",
+   "qAr": "الوحدة المستخدمة للمولارية هي:",
+   "opts": [
+    [
+     "A",
+     "mol kg-1",
+     "مول/كجم"
+    ],
+    [
+     "B",
+     "mol L-1",
+     "مول/لتر"
+    ],
+    [
+     "C",
+     "g mol-1",
+     "جم/مول"
+    ],
+    [
+     "D",
+     "eq kg-1",
+     "مكافئ/كجم"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · mol L-1",
+   "ex": "Moles per litre is M.",
+   "exAr": "مول لكل لتر = مولارية."
+  },
+  {
+   "t": "qa",
+   "n": 37,
+   "q": "Molality is the number of moles of solute per:",
+   "qAr": "المولالية هي عدد مولات المذاب لكل:",
+   "opts": [
+    [
+     "A",
+     "Litre of solution",
+     "لتر محلول"
+    ],
+    [
+     "B",
+     "Kilogram of solvent",
+     "كيلوجرام مذيب"
+    ],
+    [
+     "C",
+     "100 mL of solution",
+     "١٠٠ مل محلول"
+    ],
+    [
+     "D",
+     "Kilogram of solution",
+     "كيلوجرام محلول"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Kilogram of solvent",
+   "ex": "Molality divides by the mass of solvent in kilograms, not the solution volume.",
+   "exAr": "المولالية بتقسم على كتلة المذيب بالكيلوجرام، مش على حجم المحلول."
+  },
+  {
+   "t": "qa",
+   "n": 38,
+   "q": "Molality is useful in colligative-property studies because it is:",
+   "qAr": "المولالية مفيدة في الخصائص التجميعية لأنها:",
+   "opts": [
+    [
+     "A",
+     "Dependent on solution volume expansion",
+     "بتعتمد على تمدد الحجم"
+    ],
+    [
+     "B",
+     "Independent of temperature-related volume changes",
+     "مستقلة عن تغيرات الحجم الناتجة عن الحرارة"
+    ],
+    [
+     "C",
+     "Always equal to molarity",
+     "دايمًا مساوية للمولارية"
+    ],
+    [
+     "D",
+     "Measured in equivalents per litre",
+     "بتقاس بالمكافئات لكل لتر"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Independent of temperature-related volume changes",
+   "ex": "Mass does not change with temperature the way volume does.",
+   "exAr": "الكتلة مش بتتغير بالحرارة زي الحجم، فالنتيجة تفضل ثابتة."
+  },
+  {
+   "t": "qa",
+   "n": 39,
+   "q": "Normality is defined as:",
+   "qAr": "العيارية تُعرَّف بأنها:",
+   "opts": [
+    [
+     "A",
+     "Moles per kilogram of solvent",
+     "مولات لكل كجم مذيب"
+    ],
+    [
+     "B",
+     "Equivalents per litre of solution",
+     "مكافئات لكل لتر محلول"
+    ],
+    [
+     "C",
+     "Grams per 100 mL solution",
+     "جرامات لكل ١٠٠ مل محلول"
+    ],
+    [
+     "D",
+     "Moles of component over total moles",
+     "مولات المكوّن ÷ مجموع المولات"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Equivalents per litre of solution",
+   "ex": "Normality is the number of equivalents in one litre of solution.",
+   "exAr": "العيارية = عدد المكافئات في لتر المحلول."
+  },
+  {
+   "t": "qa",
+   "n": 40,
+   "q": "The relationship between normality and molarity in the lecture is:",
+   "qAr": "العلاقة بين العيارية والمولارية في المحاضرة هي:",
+   "opts": [
+    [
+     "A",
+     "N = M / n-factor",
+     "N = M ÷ n"
+    ],
+    [
+     "B",
+     "N = M × n-factor",
+     "N = M × n"
+    ],
+    [
+     "C",
+     "N = M + n-factor",
+     "N = M + n"
+    ],
+    [
+     "D",
+     "N = M squared",
+     "N = M²"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · N = M × n-factor",
+   "ex": "Multiply the molarity by the n-factor.",
+   "exAr": "بتضرب المولارية في معامل التكافؤ n."
+  },
+  {
+   "t": "qa",
+   "n": 41,
+   "q": "The n-factor may represent the number of reactive H+ or OH- units, or:",
+   "qAr": "معامل n ممكن يمثل عدد وحدات H+ أو OH- التفاعلية، أو:",
+   "opts": [
+    [
+     "A",
+     "The number of solvent molecules",
+     "عدد جزيئات المذيب"
+    ],
+    [
+     "B",
+     "The number of electrons transferred per formula unit in redox",
+     "عدد الإلكترونات المنقولة لكل وحدة صيغة في الأكسدة والاختزال"
+    ],
+    [
+     "C",
+     "The solution density",
+     "كثافة المحلول"
+    ],
+    [
+     "D",
+     "The molar mass",
+     "الكتلة المولية"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · The number of electrons transferred per formula unit in redox",
+   "ex": "In redox reactions n is the number of electrons exchanged.",
+   "exAr": "في تفاعلات الأكسدة والاختزال n = عدد الإلكترونات المتبادلة."
+  },
+  {
+   "t": "qa",
+   "n": 42,
+   "q": "Normality is reaction-dependent, so one should always state the:",
+   "qAr": "العيارية تعتمد على التفاعل، فلازم تحدد دائمًا:",
+   "opts": [
+    [
+     "A",
+     "Colour of the solution",
+     "لون المحلول"
+    ],
+    [
+     "B",
+     "Reaction or equivalence basis",
+     "أساس التفاعل أو التكافؤ"
+    ],
+    [
+     "C",
+     "Container volume only",
+     "حجم الإناء بس"
+    ],
+    [
+     "D",
+     "Solvent brand",
+     "نوع المذيب"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Reaction or equivalence basis",
+   "ex": "The same solution can have a different normality in a different reaction.",
+   "exAr": "نفس المحلول ممكن تكون له عيارية مختلفة حسب التفاعل."
+  },
+  {
+   "t": "qa",
+   "n": 43,
+   "q": "The normality of 0.10 M H2SO4, using n-factor 2, is:",
+   "qAr": "عيارية محلول 0.10 M من H2SO4 بمعامل n = 2 هي:",
+   "opts": [
+    [
+     "A",
+     "0.05 N",
+     "0.05 N"
+    ],
+    [
+     "B",
+     "0.10 N",
+     "0.10 N"
+    ],
+    [
+     "C",
+     "0.20 N",
+     "0.20 N"
+    ],
+    [
+     "D",
+     "2.0 N",
+     "2.0 N"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · 0.20 N",
+   "ex": "N = 0.10 × 2 = 0.20 N, because each mole of H2SO4 gives 2 H+.",
+   "exAr": "N = 0.10 × 2 = 0.20، لأن كل مول بيدّي 2H+."
+  },
+  {
+   "t": "qa",
+   "n": 44,
+   "q": "Mole fraction of component i is:",
+   "qAr": "الكسر المولي للمكوّن i هو:",
+   "opts": [
+    [
+     "A",
+     "n_i divided by total moles",
+     "مولات المكوّن ÷ مجموع المولات"
+    ],
+    [
+     "B",
+     "Mass of solute divided by volume",
+     "كتلة المذاب ÷ الحجم"
+    ],
+    [
+     "C",
+     "Moles per litre",
+     "مولات لكل لتر"
+    ],
+    [
+     "D",
+     "Equivalents per litre",
+     "مكافئات لكل لتر"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · n_i divided by total moles",
+   "ex": "Mole fraction = moles of the component over the total moles.",
+   "exAr": "الكسر المولي = مولات المكوّن ÷ مجموع مولات كل المكونات."
+  },
+  {
+   "t": "qa",
+   "n": 45,
+   "q": "The sum of mole fractions of all components in a mixture is:",
+   "qAr": "مجموع الكسور المولية لكل المكونات يساوي:",
+   "opts": [
+    [
+     "A",
+     "0",
+     "صفر"
+    ],
+    [
+     "B",
+     "0.5",
+     "٠٫٥"
+    ],
+    [
+     "C",
+     "1",
+     "١"
+    ],
+    [
+     "D",
+     "100",
+     "١٠٠"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · 1",
+   "ex": "Mole fractions always add up to 1.",
+   "exAr": "مجموع الكسور المولية دايمًا = ١."
+  },
+  {
+   "t": "qa",
+   "n": 46,
+   "q": "The mass-basis expression for ppm is:",
+   "qAr": "صيغة ppm على أساس الكتلة هي:",
+   "opts": [
+    [
+     "A",
+     "(mass solute / mass mixture) × 10^3",
+     "النسبة × ١٠³"
+    ],
+    [
+     "B",
+     "(mass solute / mass mixture) × 10^6",
+     "النسبة × ١٠⁶"
+    ],
+    [
+     "C",
+     "(mass solute / mass mixture) × 10^9",
+     "النسبة × ١٠⁹"
+    ],
+    [
+     "D",
+     "mass solute × volume",
+     "كتلة المذاب × الحجم"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · (mass solute / mass mixture) × 10^6",
+   "ex": "Parts per million multiplies the mass ratio by 10^6.",
+   "exAr": "جزء في المليون = النسبة × ١٠⁶."
+  },
+  {
+   "t": "qa",
+   "n": 47,
+   "q": "The mass-basis expression for ppb is:",
+   "qAr": "صيغة ppb على أساس الكتلة هي:",
+   "opts": [
+    [
+     "A",
+     "(mass solute / mass mixture) × 10^6",
+     "النسبة × ١٠⁶"
+    ],
+    [
+     "B",
+     "(mass solute / mass mixture) × 10^9",
+     "النسبة × ١٠⁹"
+    ],
+    [
+     "C",
+     "moles / volume",
+     "مولات ÷ حجم"
+    ],
+    [
+     "D",
+     "mass / 100 g",
+     "كتلة ÷ ١٠٠ جم"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · (mass solute / mass mixture) × 10^9",
+   "ex": "Parts per billion multiplies the mass ratio by 10^9.",
+   "exAr": "جزء في البليون = النسبة × ١٠⁹."
+  },
+  {
+   "t": "qa",
+   "n": 48,
+   "q": "For dilute aqueous solutions of density near 1.00 kg/L, 1 ppm is approximately:",
+   "qAr": "في المحاليل المخففة بكثافة قريبة من ١ كجم/لتر، الـ1 ppm تساوي تقريبًا:",
+   "opts": [
+    [
+     "A",
+     "1 g/L",
+     "١ جم/لتر"
+    ],
+    [
+     "B",
+     "1 mg/L",
+     "١ مجم/لتر"
+    ],
+    [
+     "C",
+     "1 microgram/L",
+     "١ ميكروجرام/لتر"
+    ],
+    [
+     "D",
+     "1 ng/L",
+     "١ نانوجرام/لتر"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · 1 mg/L",
+   "ex": "With density near 1 kg/L, 1 mg/L is about 1 ppm.",
+   "exAr": "لما الكثافة ≈ ١ كجم/لتر، ١ مجم/لتر = ١ ppm تقريبًا."
+  },
+  {
+   "t": "qa",
+   "n": 49,
+   "q": "For the same dilute solutions, 1 ppb is approximately:",
+   "qAr": "في نفس المحاليل المخففة، الـ1 ppb تساوي تقريبًا:",
+   "opts": [
+    [
+     "A",
+     "1 mg/L",
+     "١ مجم/لتر"
+    ],
+    [
+     "B",
+     "1 g/L",
+     "١ جم/لتر"
+    ],
+    [
+     "C",
+     "1 microgram/L",
+     "١ ميكروجرام/لتر"
+    ],
+    [
+     "D",
+     "1 mol/L",
+     "١ مول/لتر"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · 1 microgram/L",
+   "ex": "ppb is a thousand times smaller than ppm, so it is micrograms per litre.",
+   "exAr": "ppb أصغر من ppm بألف مرة، يعني ميكروجرام لكل لتر."
+  },
+  {
+   "t": "qa",
+   "n": 50,
+   "q": "Formality (F) is based on:",
+   "qAr": "الفورماليتي مبنية على:",
+   "opts": [
+    [
+     "A",
+     "Formula moles of solute added per litre of final solution",
+     "مولات الصيغة المضافة لكل لتر محلول نهائي"
+    ],
+    [
+     "B",
+     "Moles of ions only per kilogram of solvent",
+     "مولات الأيونات بس لكل كجم مذيب"
+    ],
+    [
+     "C",
+     "Grams of solute per 100 mL",
+     "جرامات مذاب لكل ١٠٠ مل"
+    ],
+    [
+     "D",
+     "Equivalents per litre",
+     "مكافئات لكل لتر"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Formula moles of solute added per litre of final solution",
+   "ex": "Formality counts the formula moles added, not the moles left after dissociation.",
+   "exAr": "الفورماليتي بتحسب مولات الصيغة اللي اتضافت، مش المولات الفعلية بعد التفكك."
+  },
+  {
+   "t": "qa",
+   "n": 51,
+   "q": "Formality is useful particularly for:",
+   "qAr": "الفورماليتي مفيدة بشكل خاص مع:",
+   "opts": [
+    [
+     "A",
+     "Nonpolar gases only",
+     "الغازات غير القطبية بس"
+    ],
+    [
+     "B",
+     "Ionic compounds that dissociate in solution",
+     "المركبات الأيونية اللي بتتفكك"
+    ],
+    [
+     "C",
+     "Pure solvents",
+     "المذيبات النقية"
+    ],
+    [
+     "D",
+     "Suspensions",
+     "المعلّقات"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Ionic compounds that dissociate in solution",
+   "ex": "The particle count changes after dissociation, so we count the formula added.",
+   "exAr": "عدد الجزيئات بيختلف بعد التفكك، فبنحسب على الصيغة المضافة."
+  },
+  {
+   "t": "qa",
+   "n": 52,
+   "q": "In the molarity formula M = n/L, L represents:",
+   "qAr": "في قانون المولارية، الرمز L يعني:",
+   "opts": [
+    [
+     "A",
+     "Mass of solvent in kg",
+     "كتلة المذيب بالكجم"
+    ],
+    [
+     "B",
+     "Volume of final solution in litres",
+     "حجم المحلول النهائي باللتر"
+    ],
+    [
+     "C",
+     "Molar mass",
+     "الكتلة المولية"
+    ],
+    [
+     "D",
+     "Number of ions",
+     "عدد الأيونات"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Volume of final solution in litres",
+   "ex": "Always the final solution volume, not the solvent volume.",
+   "exAr": "دايمًا حجم المحلول النهائي، مش حجم المذيب."
+  },
+  {
+   "t": "h",
+   "en": "Leg 5 · Dilution and calculations",
+   "ar": "المرحلة 5 · التخفيف والحسابات"
+  },
+  {
+   "t": "qa",
+   "n": 53,
+   "q": "A solution contains 0.25 mol solute in 500 mL final solution. Its molarity is:",
+   "qAr": "محلول فيه 0.25 مول في 500 مل محلول نهائي. المولارية:",
+   "opts": [
+    [
+     "A",
+     "0.125 M",
+     "0.125"
+    ],
+    [
+     "B",
+     "0.25 M",
+     "0.25"
+    ],
+    [
+     "C",
+     "0.50 M",
+     "0.50"
+    ],
+    [
+     "D",
+     "2.0 M",
+     "2.0"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · 0.50 M",
+   "ex": "500 mL is 0.5 L, so M = 0.25 ÷ 0.5 = 0.50 M.",
+   "exAr": "٥٠٠ مل = ٠٫٥ لتر، وM = 0.25 ÷ 0.5 = 0.50."
+  },
+  {
+   "t": "qa",
+   "n": 54,
+   "q": "A solution contains 0.30 mol solute in 0.75 kg solvent. Its molality is:",
+   "qAr": "محلول فيه 0.30 مول في 0.75 كجم مذيب. المولالية:",
+   "opts": [
+    [
+     "A",
+     "0.225 m",
+     "0.225"
+    ],
+    [
+     "B",
+     "0.40 m",
+     "0.40"
+    ],
+    [
+     "C",
+     "0.75 m",
+     "0.75"
+    ],
+    [
+     "D",
+     "2.50 m",
+     "2.50"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · 0.40 m",
+   "ex": "m = 0.30 ÷ 0.75 = 0.40 mol/kg.",
+   "exAr": "المولالية = 0.30 ÷ 0.75 = 0.40."
+  },
+  {
+   "t": "qa",
+   "n": 55,
+   "q": "A mixture contains 12 g solute and 188 g solvent. Its mass percentage is:",
+   "qAr": "خليط فيه ١٢ جم مذاب و١٨٨ جم مذيب. النسبة الوزنية:",
+   "opts": [
+    [
+     "A",
+     "4% w/w",
+     "٤٪"
+    ],
+    [
+     "B",
+     "6.38% w/w",
+     "٦٫٣٨٪"
+    ],
+    [
+     "C",
+     "12% w/w",
+     "١٢٪"
+    ],
+    [
+     "D",
+     "18% w/w",
+     "١٨٪"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · 6.38% w/w",
+   "ex": "The deck's answer, 6.38%, divides by the solvent mass alone. By the definition the denominator is the solution mass (12 + 188 = 200 g), which gives 6.00% w/w. Watch this one in the exam.",
+   "exAr": "إجابة الملف ٦٫٣٨٪ جاية من القسمة على كتلة المذيب لوحدها. والتعريف بيقسم على كتلة المحلول (١٢ + ١٨٨ = ٢٠٠ جم) فتطلع ٦٫٠٠٪. خد بالك منها في الامتحان."
+  },
+  {
+   "t": "qa",
+   "n": 56,
+   "q": "A solution contains 3 g solute in 150 mL final solution. Its % w/v is:",
+   "qAr": "محلول فيه ٣ جم مذاب في ١٥٠ مل محلول نهائي. النسبة w/v:",
+   "opts": [
+    [
+     "A",
+     "1% w/v",
+     "١٪"
+    ],
+    [
+     "B",
+     "2% w/v",
+     "٢٪"
+    ],
+    [
+     "C",
+     "3% w/v",
+     "٣٪"
+    ],
+    [
+     "D",
+     "5% w/v",
+     "٥٪"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · 2% w/v",
+   "ex": "% w/v = (3 ÷ 150) × 100 = 2%.",
+   "exAr": "وزن/حجم = (3 ÷ 150) × 100 = 2٪."
+  },
+  {
+   "t": "qa",
+   "n": 57,
+   "q": "A mixture contains 3 mol A and 7 mol B. The mole fraction of A is:",
+   "qAr": "خليط فيه ٣ مول A و٧ مول B. الكسر المولي لـ A:",
+   "opts": [
+    [
+     "A",
+     "0.30",
+     "0.30"
+    ],
+    [
+     "B",
+     "0.43",
+     "0.43"
+    ],
+    [
+     "C",
+     "0.70",
+     "0.70"
+    ],
+    [
+     "D",
+     "3.0",
+     "3.0"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · 0.30",
+   "ex": "Mole fraction = 3 ÷ (3 + 7) = 0.30.",
+   "exAr": "الكسر المولي = 3 ÷ (3 + 7) = 0.30."
+  },
+  {
+   "t": "qa",
+   "n": 58,
+   "q": "The dilution equation given in the lecture is:",
+   "qAr": "قانون التخفيف في المحاضرة هو:",
+   "opts": [
+    [
+     "A",
+     "C1 + V1 = C2 + V2",
+     "C1 + V1 = C2 + V2"
+    ],
+    [
+     "B",
+     "C1V1 = C2V2",
+     "C1V1 = C2V2"
+    ],
+    [
+     "C",
+     "C1/C2 = V1V2",
+     "C1 ÷ C2 = V1V2"
+    ],
+    [
+     "D",
+     "C1V2 = C2V1 squared",
+     "C1V2 = C2V1²"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · C1V1 = C2V2",
+   "ex": "The moles stay the same before and after dilution, so concentration times volume is constant.",
+   "exAr": "عدد المولات ثابت قبل وبعد التخفيف، فالتركيز × الحجم ثابت."
+  },
+  {
+   "t": "qa",
+   "n": 59,
+   "q": "To prepare 100 mL of 0.10 M from a 1.0 M stock, the required stock volume is:",
+   "qAr": "لتحضير ١٠٠ مل 0.10 M من مخزون 1.0 M، حجم المخزون المطلوب:",
+   "opts": [
+    [
+     "A",
+     "1 mL",
+     "١ مل"
+    ],
+    [
+     "B",
+     "5 mL",
+     "٥ مل"
+    ],
+    [
+     "C",
+     "10 mL",
+     "١٠ مل"
+    ],
+    [
+     "D",
+     "100 mL",
+     "١٠٠ مل"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C · 10 mL",
+   "ex": "V1 = (0.10 × 100) ÷ 1.0 = 10 mL, then make up to 100 mL with water.",
+   "exAr": "الحجم = (0.10 × 100) ÷ 1.0 = ١٠ مل، وبعدين نكمّل بالماء لـ١٠٠ مل."
+  },
+  {
+   "t": "qa",
+   "n": 60,
+   "q": "When preparing a solution to a specified final volume, the correct procedure is to:",
+   "qAr": "عند تحضير محلول بحجم نهائي محدد، الخطوات الصح:",
+   "opts": [
+    [
+     "A",
+     "Measure the solvent volume first and add solute without adjustment",
+     "نقيس حجم المذيب ونضيف المذاب من غير تعديل"
+    ],
+    [
+     "B",
+     "Dissolve the solute first, then make up to the calibration mark",
+     "نذيب المذاب الأول وبعدين نكمّل لحد علامة المعايرة"
+    ],
+    [
+     "C",
+     "Add solute after reaching the final mark",
+     "نضيف المذاب بعد العلامة"
+    ],
+    [
+     "D",
+     "Use the initial solvent volume as the final solution volume",
+     "نعتبر حجم المذيب هو الحجم النهائي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Dissolve the solute first, then make up to the calibration mark",
+   "ex": "The volume changes on dissolving, so dissolve in less water and then make up to the mark.",
+   "exAr": "الحجم بيتغير بعد الذوبان، فبنذيب في ماء أقل وبعدين نكمّل للعلامة."
+  },
+  {
+   "t": "qa",
+   "n": 61,
+   "q": "Molarity can be calculated from mass concentration using:",
+   "qAr": "المولارية تتحسب من التركيز الكتلي بـ:",
+   "opts": [
+    [
+     "A",
+     "M = molar mass / concentration",
+     "M = الكتلة المولية ÷ التركيز"
+    ],
+    [
+     "B",
+     "M = concentration (g/L) / molar mass (g/mol)",
+     "M = التركيز (جم/لتر) ÷ الكتلة المولية"
+    ],
+    [
+     "C",
+     "M = concentration × molar mass",
+     "M = التركيز × الكتلة المولية"
+    ],
+    [
+     "D",
+     "M = density / molar mass",
+     "M = الكثافة ÷ الكتلة المولية"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · M = concentration (g/L) / molar mass (g/mol)",
+   "ex": "Divide the mass concentration by the molar mass.",
+   "exAr": "اقسم التركيز الكتلي على الكتلة المولية تطلع المولارية."
+  },
+  {
+   "t": "qa",
+   "n": 62,
+   "q": "A NaCl solution has mass concentration 5.85 g/L and molar mass 58.44 g/mol. Its molarity is about:",
+   "qAr": "محلول NaCl تركيزه 5.85 جم/لتر وكتلته المولية 58.44. المولارية تقريبًا:",
+   "opts": [
+    [
+     "A",
+     "0.0100 M",
+     "0.0100"
+    ],
+    [
+     "B",
+     "0.100 M",
+     "0.100"
+    ],
+    [
+     "C",
+     "1.00 M",
+     "1.00"
+    ],
+    [
+     "D",
+     "10.0 M",
+     "10.0"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · 0.100 M",
+   "ex": "M = 5.85 ÷ 58.44 ≈ 0.100 M.",
+   "exAr": "المولارية = 5.85 ÷ 58.44 ≈ 0.100."
+  },
+  {
+   "t": "h",
+   "en": "Leg 6 · Choosing the right unit",
+   "ar": "المرحلة 6 · اختيار الوحدة المناسبة"
+  },
+  {
+   "t": "qa",
+   "n": 63,
+   "q": "Which volume should be used when calculating molarity?",
+   "qAr": "أي حجم نستخدمه في حساب المولارية؟",
+   "opts": [
+    [
+     "A",
+     "Initial volume of solvent",
+     "حجم المذيب الابتدائي"
+    ],
+    [
+     "B",
+     "Final volume of solution",
+     "الحجم النهائي للمحلول"
+    ],
+    [
+     "C",
+     "Volume of solute before mixing only",
+     "حجم المذاب قبل الخلط بس"
+    ],
+    [
+     "D",
+     "Volume of the container",
+     "حجم الإناء"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Final volume of solution",
+   "ex": "Molarity divides by the final volume after mixing and making up.",
+   "exAr": "المولارية بتقسم على الحجم النهائي بعد الخلط والتكميل."
+  },
+  {
+   "t": "qa",
+   "n": 64,
+   "q": "For molality calculations, the mass of solvent should be in:",
+   "qAr": "في حساب المولالية، كتلة المذيب لازم تكون بـ:",
+   "opts": [
+    [
+     "A",
+     "Grams only",
+     "جرامات بس"
+    ],
+    [
+     "B",
+     "Kilograms",
+     "كيلوجرامات"
+    ],
+    [
+     "C",
+     "Milligrams",
+     "مليجرامات"
+    ],
+    [
+     "D",
+     "Litres",
+     "لترات"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Kilograms",
+   "ex": "Molality = moles ÷ kg of solvent, so a volume will not do.",
+   "exAr": "المولالية = مول ÷ كجم مذيب، فالحجم مش مناسب."
+  },
+  {
+   "t": "qa",
+   "n": 65,
+   "q": "Which concentration unit is most directly suited to preparing a reagent for a reaction?",
+   "qAr": "أي وحدة تركيز أنسب لتحضير كاشف لتفاعل كيميائي؟",
+   "opts": [
+    [
+     "A",
+     "Molarity",
+     "المولارية"
+    ],
+    [
+     "B",
+     "Mole fraction",
+     "الكسر المولي"
+    ],
+    [
+     "C",
+     "% v/v",
+     "حجم/حجم"
+    ],
+    [
+     "D",
+     "ppb",
+     "جزء في البليون"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · Molarity",
+   "ex": "Reactions need moles per litre of solution, which is molarity.",
+   "exAr": "في التفاعلات بنحتاج مولات لكل لتر محلول، وده المولارية."
+  },
+  {
+   "t": "qa",
+   "n": 66,
+   "q": "Which unit is suggested for mass-based commercial formulations?",
+   "qAr": "أي وحدة مقترحة للتركيبات التجارية على أساس الكتلة؟",
+   "opts": [
+    [
+     "A",
+     "% w/w",
+     "وزن/وزن"
+    ],
+    [
+     "B",
+     "Molarity",
+     "المولارية"
+    ],
+    [
+     "C",
+     "Normality",
+     "العيارية"
+    ],
+    [
+     "D",
+     "Mole fraction",
+     "الكسر المولي"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A · % w/w",
+   "ex": "Commercial formulations are written by mass, so % w/w fits.",
+   "exAr": "التركيبات التجارية بتتكتب بالكتلة، فوزن/وزن هي المناسبة."
+  },
+  {
+   "t": "qa",
+   "n": 67,
+   "q": "Which quantity is described as a dimensionless composition variable for thermodynamics?",
+   "qAr": "أي كمية توصف كمتغير تركيب بلا وحدة للديناميكا الحرارية؟",
+   "opts": [
+    [
+     "A",
+     "Normality",
+     "العيارية"
+    ],
+    [
+     "B",
+     "Mole fraction",
+     "الكسر المولي"
+    ],
+    [
+     "C",
+     "Molality",
+     "المولالية"
+    ],
+    [
+     "D",
+     "Formality",
+     "الفورماليتي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "B · Mole fraction",
+   "ex": "The mole fraction is a pure number, which suits thermodynamics.",
+   "exAr": "الكسر المولي عدد بلا وحدة، وده اللي بيناسب الديناميكا الحرارية."
+  },
+  {
+   "t": "h",
+   "en": "Formula sheet",
+   "ar": "ورقة القوانين"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Molarity",
+     "المولارية",
+     "M = n ÷ V in litres · mol/L",
+     "مول ÷ لتر محلول"
+    ],
+    [
+     "Molality",
+     "المولالية",
+     "m = n ÷ kg of solvent · mol/kg",
+     "مول ÷ كجم مذيب"
+    ],
+    [
+     "Normality",
+     "العيارية",
+     "N = M × n-factor · eq/L",
+     "المولارية × معامل n"
+    ],
+    [
+     "Percentages",
+     "النسب",
+     "% w/w = g ÷ 100 g solution · % w/v = g ÷ 100 mL · % v/v = mL ÷ 100 mL",
+     "الوزنية على كتلة المحلول، والحجمية والوزنية الحجمية على الحجم النهائي"
+    ],
+    [
+     "ppm and ppb",
+     "المليوني والبليوني",
+     "1 ppm ≈ 1 mg/L · 1 ppb ≈ 1 microgram/L",
+     "١ مجم/لتر و١ ميكروجرام/لتر"
+    ],
+    [
+     "Mole fraction",
+     "الكسر المولي",
+     "moles of a component ÷ total moles · the fractions add up to 1",
+     "مولات المكوّن ÷ مجموع المولات، والمجموع = ١"
+    ],
+    [
+     "Dilution",
+     "التخفيف",
+     "C1V1 = C2V2",
+     "التركيز × الحجم ثابت"
+    ],
+    [
+     "Henry's law",
+     "قانون هنري",
+     "S = KH × P",
+     "الذوبانية تتناسب طرديًا مع الضغط"
+    ],
+    [
+     "Solubility of NaCl",
+     "ذوبانية ملح الطعام",
+     "36 g per 100 g water at 20 °C",
+     "٣٦ جم لكل ١٠٠ جم ماء عند ٢٠°م"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Q55 is the one to watch: the deck's 6.38% divides by the solvent mass, while the definition divides by the solution mass (200 g), which gives 6.00% w/w.",
+   "ar": "سؤال 55 هو اللي يستاهل تركيز: إجابة الملف ٦٫٣٨٪ بتقسم على كتلة المذيب، والتعريف بيقسم على كتلة المحلول (٢٠٠ جم) فتطلع ٦٫٠٠٪."
+  }
+ ],
+ "mistakes": [
+  [
+   "Dividing molality by the solution volume",
+   "Molality uses the mass of solvent in kilograms.",
+   "المولالية بكتلة المذيب بالكيلوجرام."
+  ],
+  [
+   "Using the solvent volume for molarity",
+   "Molarity uses the final solution volume.",
+   "المولارية بالحجم النهائي للمحلول."
+  ],
+  [
+   "Treating concentrated and dilute as numbers",
+   "They are relative qualitative terms.",
+   "مصطلحات نسبية وصفية."
+  ],
+  [
+   "Forgetting that normality is reaction-dependent",
+   "The n-factor can change with the reaction.",
+   "الـ n-factor بيتغير حسب التفاعل."
+  ],
+  [
+   "Mixing ppm with ppb",
+   "ppm is 10^6 and ppb is 10^9, so 1 ppm ≈ 1000 ppb.",
+   "المليوني ١٠⁶ والبليوني ١٠⁹، فـ١ ppm ≈ ١٠٠٠ ppb."
+  ],
+  [
+   "Making up to the mark before dissolving",
+   "Dissolve first, then complete to the calibration mark.",
+   "نذيب الأول وبعدين نكمّل للعلامة."
+  ]
+ ],
+ "flash": [
+  [
+   "What defines a solution?",
+   "إيه اللي يعرّف المحلول؟",
+   "A homogeneous mixture of solute and solvent.",
+   "خليط متجانس من مذاب ومذيب."
+  ],
+  [
+   "What does a strong electrolyte do?",
+   "الإلكتروليت القوي بيعمل إيه؟",
+   "It dissociates completely into ions.",
+   "بيتفكك كليًا لأيونات."
+  ],
+  [
+   "How does temperature affect gas solubility?",
+   "الحرارة بتأثر على ذوبانية الغاز إزاي؟",
+   "Gas solubility falls as temperature rises.",
+   "بتقل ذوبانية الغاز مع زيادة الحرارة."
+  ],
+  [
+   "Which unit is temperature-independent?",
+   "أنهي وحدة مش بتتأثر بالحرارة؟",
+   "Molality, because it uses the mass of solvent.",
+   "المولالية، لأنها بكتلة المذيب."
+  ],
+  [
+   "What is the dilution law?",
+   "إيه قانون التخفيف؟",
+   "C1V1 = C2V2.",
+   "التركيز × الحجم ثابت."
+  ],
+  [
+   "What is 1 ppb in dilute aqueous solution?",
+   "الـ1 ppb في محلول مخفف تساوي؟",
+   "About 1 microgram per litre.",
+   "حوالي ١ ميكروجرام/لتر."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A solution is",
+   "qAr": "المحلول هو",
+   "opts": [
+    "an element",
+    "a pure substance",
+    "a homogeneous mixture of solute and solvent",
+    "a suspension"
+   ],
+   "optAr": [
+    "عنصر",
+    "مادة نقية",
+    "خليط متجانس من مذاب ومذيب",
+    "معلّق"
+   ],
+   "a": 2,
+   "ex": "Homogeneous mixing is the definition.",
+   "exAr": "الخلط المتجانس هو التعريف."
+  },
+  {
+   "q": "Solubility is grams of solute per",
+   "qAr": "الذوبانية جرامات مذاب لكل",
+   "opts": [
+    "1 kg of solution",
+    "100 g of solvent at a given temperature",
+    "100 mL of solute",
+    "1 L of solvent"
+   ],
+   "optAr": [
+    "١ كجم محلول",
+    "١٠٠ جم مذيب عند حرارة معينة",
+    "١٠٠ مل مذاب",
+    "١ لتر مذيب"
+   ],
+   "a": 1,
+   "ex": "That is the lecture's definition of solubility.",
+   "exAr": "ده تعريف المحاضرة للذوبانية."
+  },
+  {
+   "q": "NaCl dissolves 36 g per 100 g water at 20 °C. 28 g in 100 g water is",
+   "qAr": "الحد ٣٦ جم. ٢٨ جم في ١٠٠ جم ماء تكون",
+   "opts": [
+    "unsaturated",
+    "pure",
+    "supersaturated",
+    "saturated"
+   ],
+   "optAr": [
+    "غير مشبع",
+    "نقي",
+    "فوق مشبع",
+    "مشبع"
+   ],
+   "a": 0,
+   "ex": "28 g is below the limit, so more can dissolve.",
+   "exAr": "٢٨ أقل من الحد، فالمحلول يقدر يذيب أكتر."
+  },
+  {
+   "q": "0.25 mol in 500 mL of solution gives molarity",
+   "qAr": "0.25 مول في 500 مل محلول تعطي مولارية",
+   "opts": [
+    "0.25 M",
+    "0.50 M",
+    "0.125 M",
+    "2.0 M"
+   ],
+   "optAr": [
+    "0.25",
+    "0.50",
+    "0.125",
+    "2.0"
+   ],
+   "a": 1,
+   "ex": "0.25 ÷ 0.5 = 0.50 M.",
+   "exAr": "0.25 ÷ 0.5 = 0.50."
+  },
+  {
+   "q": "To make 100 mL of 0.10 M from a 1.0 M stock you take",
+   "qAr": "لتحضير ١٠٠ مل 0.10 M من مخزون 1.0 M تأخذ",
+   "opts": [
+    "5 mL of stock",
+    "1 mL of stock",
+    "10 mL of stock",
+    "100 mL of stock"
+   ],
+   "optAr": [
+    "٥ مل مخزون",
+    "١ مل مخزون",
+    "١٠ مل مخزون",
+    "١٠٠ مل مخزون"
+   ],
+   "a": 2,
+   "ex": "C1V1 = C2V2 gives V1 = 10 mL.",
+   "exAr": "من قانون التخفيف الحجم = ١٠ مل."
+  },
+  {
+   "q": "Mole fractions of all components in a mixture add up to",
+   "qAr": "الكسور المولية لكل المكونات بتساوي",
+   "opts": [
+    "100",
+    "1",
+    "0.5",
+    "0"
+   ],
+   "optAr": [
+    "١٠٠",
+    "١",
+    "٠٫٥",
+    "صفر"
+   ],
+   "a": 1,
+   "ex": "They are fractions of the whole.",
+   "exAr": "هي كسور من الكل."
+  }
+ ]
 }
 };
