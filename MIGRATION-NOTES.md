@@ -218,3 +218,11 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-q1&v=56
 - Remaining chemistry: q2 only. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
 - Deploy note: the GitHub upload page must finish "Uploading n of n files" before the commit button is clicked, otherwise the commit lands empty. Wait for that line to clear, then commit.
+
+## chem-q2 — Oasis Trek: 67 MCQ Solutions — published, v=57
+- Build script `build_chemq2.py`; 78 blocks: how the trail works, then all 67 MCQ as tap-to-reveal cards in six legs (the solution 1-9, electrolytes 10-15, solubility and its factors 16-29, concentration units 30-52, dilution and calculations 53-62, choosing the right unit 63-67), the formula sheet, and the Q55 warning; 6 mistakes, 6 flashcards, 6-question exam.
+- Each card keeps the deck's four options, its answer letter and its reason; answers stay hidden until tapped.
+- Q55 in the source divides by the solvent mass (6.38%); the lesson keeps the deck's answer and adds the note that the definition divides by the solution mass (6.00% w/w).
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-q2&v=57
+- CHEMISTRY IS COMPLETE: l1, l2, l3, s1, s2, s3, s4, q1, q2 (9 of 9).
+- Next subjects: quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
