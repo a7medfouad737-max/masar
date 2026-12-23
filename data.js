@@ -995,6 +995,264 @@ const LESSONS = {
  },
  "anatomy-l1": {
   "titleAr": "الجهاز البولي: الكلى والنيفرون",
+  "blocks": [
+    {
+      "t": "lead",
+      "en": "The urinary system is the body's filter: two kidneys clean the blood, and the rest of the tract carries the waste out as urine.",
+      "ar": "الجهاز البولي فلتر الجسم: الكليتين بتنضّف الدم، وباقي الجهاز بيوصّل الفضلات برّه في شكل بول."
+    },
+    {
+      "t": "h",
+      "en": "The tract, in order",
+      "ar": "الجهاز بالترتيب"
+    },
+    {
+      "t": "fig",
+      "src": "img/anatomy-l1-excretory.jpg",
+      "eager": true,
+      "cap": "The excretory system: kidneys, ureters, bladder, urethra.",
+      "capAr": "الجهاز الإخراجي: الكلى والحالبين والمثانة ومجرى البول."
+    },
+    {
+      "t": "steps",
+      "items": [
+        [
+          "Renal artery",
+          "الدم داخل للكلية"
+        ],
+        [
+          "Kidney",
+          "الترشيح"
+        ],
+        [
+          "Renal vein",
+          "الدم النضيف راجع"
+        ],
+        [
+          "Ureter",
+          "البول نازل"
+        ],
+        [
+          "Bladder",
+          "التخزين"
+        ],
+        [
+          "Urethra",
+          "الخروج"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "en": "Inside the kidney",
+      "ar": "جوه الكلية"
+    },
+    {
+      "t": "fig",
+      "src": "img/anatomy-l1-kidney.jpg",
+      "cap": "Kidney anatomy: capsule, cortex, medulla, pyramids, calyces, pelvis.",
+      "capAr": "تشريح الكلية: الكبسولة، القشرة، اللب، الأهرامات، الكأسات وحوض الكلية."
+    },
+    {
+      "t": "text",
+      "en": "Two bean-shaped organs in the lumbar region, one on each side of the spine. Cut one open and the layers read from outside in.",
+      "ar": "كليتين على شكل حبة الفاصوليا في المنطقة القطنية، واحدة على كل جنب من العمود الفقري."
+    },
+    {
+      "t": "defs",
+      "items": [
+        [
+          "Renal capsule",
+          "الكبسولة",
+          "A thin protective cover."
+        ],
+        [
+          "Renal cortex",
+          "القشرة",
+          "Outer layer, rich in blood vessels."
+        ],
+        [
+          "Renal medulla",
+          "اللب",
+          "Inner layer, holds the renal pyramids."
+        ],
+        [
+          "Renal pelvis",
+          "حوض الكلية",
+          "Funnel that pours urine into the ureter."
+        ]
+      ]
+    },
+    {
+      "t": "text",
+      "en": "Urine leaves by one route only: pyramids → papillae → calyces → pelvis → ureter.",
+      "ar": "البول بيخرج من طريق واحد: الأهرامات ← الحلمات ← الكأسات ← الحوض ← الحالب."
+    },
+    {
+      "t": "h",
+      "en": "The nephron: the working unit",
+      "ar": "النيفرون: وحدة الشغل"
+    },
+    {
+      "t": "fig",
+      "src": "img/anatomy-l1-nephron.jpg",
+      "cap": "The nephron with its blood supply, labelled.",
+      "capAr": "النيفرون بالأوعية الدموية المغذية، بالمسميات."
+    },
+    {
+      "t": "text",
+      "en": "One kidney holds about a million nephrons. Each nephron is a filter followed by a long tube that decides what goes back into the blood.",
+      "ar": "كل كلية فيها حوالي مليون نيفرون: فلتر وراه أنبوب طويل بيقرر إيه اللي يرجع للدم."
+    },
+    {
+      "t": "defs",
+      "items": [
+        [
+          "Glomerulus",
+          "الجلوميرولس",
+          "Capillary tuft where the blood is filtered."
+        ],
+        [
+          "Bowman's capsule",
+          "كبسولة بومان",
+          "Cup around the glomerulus that collects the filtrate."
+        ],
+        [
+          "PCT",
+          "الأنبوب الملتف القريب",
+          "Reabsorbs water, glucose, amino acids and salts."
+        ],
+        [
+          "Loop of Henle",
+          "حلقة هنلي",
+          "Builds the salt gradient of the medulla."
+        ],
+        [
+          "DCT",
+          "الأنبوب الملتف البعيد",
+          "Fine-tunes salts and pH."
+        ],
+        [
+          "Collecting duct",
+          "القناة الجامعة",
+          "Last stop for water, under ADH."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "en": "One job per segment",
+      "ar": "كل جزء ووظيفته"
+    },
+    {
+      "t": "cmp",
+      "head": [
+        "Segment",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "Glomerulus + Bowman's capsule",
+          "Filters the blood and collects the filtrate",
+          "الترشيح"
+        ],
+        [
+          "PCT",
+          "Takes back water, glucose, amino acids and electrolytes",
+          "إعادة امتصاص"
+        ],
+        [
+          "Descending limb",
+          "Permeable to water: water leaves",
+          "ماء"
+        ],
+        [
+          "Ascending limb",
+          "Impermeable to water: ions leave (Na+, Cl-, K+)",
+          "أيونات"
+        ],
+        [
+          "DCT",
+          "Balances salts and pH under aldosterone",
+          "توازن"
+        ],
+        [
+          "Collecting duct",
+          "Final water reabsorption, controlled by ADH",
+          "الماء الأخير"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "en": "Under the microscope",
+      "ar": "تحت الميكروسكوب"
+    },
+    {
+      "t": "fig",
+      "src": "img/anatomy-l1-histology.jpg",
+      "cap": "Renal cortex: renal corpuscle, PCT and DCT.",
+      "capAr": "قشرة الكلية: الكرية الكلوية والأنابيب الملتفة."
+    },
+    {
+      "t": "cmp",
+      "head": [
+        "PCT",
+        "DCT"
+      ],
+      "rows": [
+        [
+          "Simple cuboidal with a brush border of microvilli",
+          "Simple cuboidal, no brush border"
+        ],
+        [
+          "Denser, pinker cytoplasm",
+          "Clearer nuclei, paler cytoplasm"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "en": "Keeping blood pressure steady",
+      "ar": "تثبيت ضغط الدم"
+    },
+    {
+      "t": "fig",
+      "src": "img/anatomy-l1-raas.jpg",
+      "cap": "The renin–angiotensin–aldosterone system.",
+      "capAr": "نظام الرينين والأنجيوتنسين والألدوستيرون."
+    },
+    {
+      "t": "steps",
+      "items": [
+        [
+          "Blood pressure drops",
+          "الضغط بيوطى"
+        ],
+        [
+          "Kidney releases renin",
+          "الكلية بتفرز رينين"
+        ],
+        [
+          "Angiotensin II forms",
+          "يتكوّن أنجيوتنسين II"
+        ],
+        [
+          "Vessels narrow, aldosterone rises",
+          "الأوعية بتضيق، والألدوستيرون بيعلى"
+        ],
+        [
+          "Na+ and water stay in: pressure comes back",
+          "صوديوم وماء بيتحفظوا، فالضغط يرجع"
+        ]
+      ]
+    },
+    {
+      "t": "text",
+      "en": "ADH is the second switch. When the body is short of water, the collecting duct takes more of it back.",
+      "ar": "ADH هو المفتاح التاني: لما الماء يقل، القناة الجامعة بترجّع ماء أكتر للدم."
+    }
+  ],
   "stops": [
    {
     "h": "The excretory system",
