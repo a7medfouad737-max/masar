@@ -13398,5 +13398,833 @@ const LESSONS = {
    "exAr": "التردد 30 هرتز والتسارع 3.55×10³ فالقوة 88.8 نيوتن للداخل."
   }
  ]
+},
+"mechanics-q1": {
+ "titleAr": "منصة القطب — 18 مسألة محلولة",
+ "detail": "Polar Rig: Mechanics 1, Chapter 2 — 18 worked problems on forces and equilibrium in three stages, each with its own diagram, a hidden method, and a formula bank",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Polar Rig: eighteen solved problems on forces and equilibrium, in three stages. Each question keeps its own diagram and givens, and the method with the answer stays hidden until you tap the card. Try it first, then compare your steps.",
+   "ar": "منصة القطب: 18 مسألة محلولة في القوى والاتزان على ثلاث مراحل. كل سؤال برسمه ومعطياته، والحل والإجابة مخفيين لحد ما تضغط على الكارت. جرّب تحل الأول وبعدها قارن خطواتك."
+  },
+  {
+   "t": "h",
+   "en": "How to work through the sheet",
+   "ar": "إزاي تشتغل على الورقة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Read the problem and try it yourself first",
+     "اقرأ المسألة وجرّب تحلها بنفسك الأول"
+    ],
+    [
+     "Tap the white panel to reveal the method and the answer",
+     "اضغط على اللوحة البيضاء ليظهر الحل والإجابة"
+    ],
+    [
+     "Compare your steps with the method, then check the answer",
+     "قارن خطواتك بالحل وبعدها راجع الإجابة"
+    ],
+    [
+     "Do Stage 3 again without looking",
+     "أعد المرحلة الثالثة من غير ما تبص"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The three stages",
+   "ar": "المراحل الثلاث"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Stage",
+    "What it trains"
+   ],
+   "headAr": [
+    "المرحلة",
+    "بتدرّب إيه"
+   ],
+   "rows": [
+    [
+     "Stage 1 · Load Deck — Q1 to Q5",
+     "Guided: weight and normal force, resultant and equilibrant on one line, two perpendicular forces",
+     "المرحلة 1 · سطح الحمل — س1 لس5",
+     "موجّهة: الوزن وقوة السطح، والمحصلة والموازنة، وقوتان متعامدتان"
+    ],
+    [
+     "Stage 2 · Rig Floor — Q6 to Q13",
+     "Developing: components of an inclined force, friction, slopes, angled ropes",
+     "المرحلة 2 · أرضية المنصة — س6 لس13",
+     "متقدمة: مركبات القوة المائلة، والاحتكاك، والسطح المائل، والحبال بزوايا"
+    ],
+    [
+     "Stage 3 · Deep Ice — Q14 to Q18",
+     "Challenge: two different angles, testing whether equilibrium is possible, tension limits, counting forces",
+     "المرحلة 3 · الجليد العميق — س14 لس18",
+     "تحدي: زاويتين مختلفتين، واختبار إمكانية الاتزان، وحدود الشد، وعدّ القوى"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stage 1 · Load Deck: Q1 to Q5",
+   "ar": "المرحلة 1 · سطح الحمل: من س1 لس5"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "A book resting on a table",
+   "qAr": "كتاب على منضدة",
+   "given": "m = 0.750 kg · g = 9.81 m/s² · no pushes or pulls",
+   "img": "mq1-01.png",
+   "steps": [
+    [
+     "W = m g = 0.750 × 9.81 = 7.36 N downward",
+     "الوزن = 0.750 × 9.81 = 7.36 نيوتن لتحت"
+    ],
+    [
+     "ΣFy = N − W = 0",
+     "مجموع القوى الرأسية = قوة السطح − الوزن = 0"
+    ],
+    [
+     "N = W = 7.36 N upward",
+     "قوة السطح = الوزن = 7.36 نيوتن لفوق"
+    ]
+   ],
+   "ansText": "W = 7.36 N ↓ and N = 7.36 N ↑",
+   "ex": "Only two forces act: weight down and the table's normal force up, equal because the book is at rest.",
+   "exAr": "قوتين بس: الوزن لتحت وقوة السطح لفوق، ومتساويتين لأن الكتاب ساكن."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "A bag hanging from a rope",
+   "qAr": "كيس معلّق بحبل",
+   "given": "m = 2.50 kg · g = 9.81 m/s² · one vertical rope",
+   "img": "mq1-02.png",
+   "steps": [
+    [
+     "W = m g = 2.50 × 9.81 = 24.5 N downward",
+     "الوزن = 2.50 × 9.81 = 24.5 نيوتن لتحت"
+    ],
+    [
+     "ΣFy = T − W = 0",
+     "مجموع القوى الرأسية = الشد − الوزن = 0"
+    ],
+    [
+     "T = W = 24.5 N upward",
+     "الشد = الوزن = 24.5 نيوتن لفوق"
+    ]
+   ],
+   "ansText": "W = 24.5 N ↓ and T = 24.5 N ↑",
+   "ex": "One rope carries the whole weight at rest, so the tension equals the weight.",
+   "exAr": "حبل واحد شايل الوزن كله في السكون، فالشد بيساوي الوزن."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Resultant and equilibrant on one line",
+   "qAr": "المحصلة والموازنة على خط واحد",
+   "given": "22.0 N → · 8.00 N ← · 5.00 N ←",
+   "img": "mq1-03.png",
+   "steps": [
+    [
+     "Take right as positive",
+     "نأخذ اتجاه اليمين موجب"
+    ],
+    [
+     "Rx = 22.0 − 8.00 − 5.00 = +9.00 N",
+     "المحصلة = 22.0 − 8.00 − 5.00 = +9.00 نيوتن"
+    ],
+    [
+     "Ex = −Rx = −9.00 N",
+     "الموازنة عكس المحصلة = 9.00 نيوتن يسار"
+    ]
+   ],
+   "ansText": "R = 9.00 N → and E = 9.00 N ←",
+   "ex": "The equilibrant is always equal in size and opposite in direction to the resultant.",
+   "exAr": "الموازنة دايمًا بنفس المقدار وعكس اتجاه المحصلة."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "Balancing forces in different units",
+   "qAr": "اتزان قوى بوحدات مختلفة",
+   "given": "1.20 kN ← · 500 N →",
+   "img": "mq1-04.png",
+   "steps": [
+    [
+     "1.20 kN = 1200 N",
+     "1.20 كيلونيوتن = 1200 نيوتن"
+    ],
+    [
+     "Rx = −1200 + 500 = −700 N",
+     "المحصلة = −1200 + 500 = −700 نيوتن"
+    ],
+    [
+     "Ex = −Rx = +700 N = 0.700 kN",
+     "الموازنة = +700 نيوتن = 0.700 كيلونيوتن"
+    ]
+   ],
+   "ansText": "700 N to the right, which is 0.700 kN →",
+   "ex": "Convert to one unit before adding, and 1 kN is 1000 N.",
+   "exAr": "حوّل لوحدة واحدة قبل الجمع، والكيلونيوتن = 1000 نيوتن."
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "Combining perpendicular forces",
+   "qAr": "جمع قوتين متعامدتين",
+   "given": "24.0 N east · 18.0 N north",
+   "img": "mq1-05.png",
+   "steps": [
+    [
+     "Rx = 24.0 N and Ry = 18.0 N",
+     "المركبة الأفقية = 24.0 نيوتن والرأسية = 18.0 نيوتن"
+    ],
+    [
+     "R = √(24.0² + 18.0²) = 30.0 N",
+     "المحصلة = √(24.0² + 18.0²) = 30.0 نيوتن"
+    ],
+    [
+     "θ = tan⁻¹(18.0 ÷ 24.0) = 36.9°",
+     "الزاوية = tan⁻¹(18.0 ÷ 24.0) = 36.9 درجة"
+    ]
+   ],
+   "ansText": "R = 30.0 N at 36.9° north of east",
+   "ex": "Perpendicular forces add by Pythagoras, and the angle comes from tan θ = Ry ÷ Rx.",
+   "exAr": "القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من tan = الرأسي ÷ الأفقي."
+  },
+  {
+   "t": "h",
+   "en": "Stage 2 · Rig Floor: Q6 to Q13",
+   "ar": "المرحلة 2 · أرضية المنصة: من س6 لس13"
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "An inclined force and a horizontal force",
+   "qAr": "قوة مائلة وقوة أفقية",
+   "given": "40.0 N at 60° ↗ · 20.0 N ←",
+   "img": "mq1-06.png",
+   "steps": [
+    [
+     "Fx = 40.0 cos 60° = +20.0 N",
+     "المركبة الأفقية = 40.0 cos 60° = +20.0 نيوتن"
+    ],
+    [
+     "Fy = 40.0 sin 60° = +34.6 N",
+     "المركبة الرأسية = 40.0 sin 60° = +34.6 نيوتن"
+    ],
+    [
+     "Rx = 20.0 − 20.0 = 0 and Ry = +34.6 N",
+     "المحصلة = 0 أفقيًا و+34.6 نيوتن رأسيًا"
+    ],
+    [
+     "Equilibrant = opposite of the resultant",
+     "الموازنة عكس المحصلة"
+    ]
+   ],
+   "ansText": "R = 34.6 N ↑ with components (0, +34.6) N, so E = 34.6 N ↓",
+   "ex": "The horizontal parts cancel exactly, so the whole resultant is vertical.",
+   "exAr": "المركبتين الأفقيتين بيتلغوا بالظبط، فالمحصلة رأسية بالكامل."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "A balancing force from known components",
+   "qAr": "قوة موازنة من مركبات معلومة",
+   "given": "combined effect: 16.0 N → and 12.0 N ↓",
+   "img": "mq1-07.png",
+   "steps": [
+    [
+     "Ex + 16.0 = 0 ⇒ Ex = −16.0 N",
+     "Ex + 16.0 = 0 إذن Ex = −16.0 نيوتن"
+    ],
+    [
+     "Ey − 12.0 = 0 ⇒ Ey = +12.0 N",
+     "Ey − 12.0 = 0 إذن Ey = +12.0 نيوتن"
+    ],
+    [
+     "E = √(16.0² + 12.0²) = 20.0 N",
+     "المقدار = √(16.0² + 12.0²) = 20.0 نيوتن"
+    ],
+    [
+     "α = tan⁻¹(12.0 ÷ 16.0) = 36.9°",
+     "الزاوية = 36.9 درجة"
+    ]
+   ],
+   "ansText": "E = 20.0 N with components (−16.0, +12.0) N, at 36.9° above the leftward horizontal",
+   "ex": "For equilibrium each component of the extra force cancels the matching component of the resultant.",
+   "exAr": "للاتزان، كل مركبة من القوة الإضافية تلغي مركبة المحصلة اللي في نفس الاتجاه."
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "A crate pulled across a rough floor",
+   "qAr": "صندوق يُسحب على أرض خشنة",
+   "given": "m = 12.0 kg · P = 60.0 N → · at rest, enough friction",
+   "img": "mq1-08.png",
+   "steps": [
+    [
+     "W = 12.0 × 9.81 = 117.7 N",
+     "الوزن = 12.0 × 9.81 = 117.7 نيوتن"
+    ],
+    [
+     "ΣFx = 60.0 − f = 0 ⇒ f = 60.0 N",
+     "ΣFx = 60.0 − الاحتكاك = 0 إذن الاحتكاك = 60.0 نيوتن"
+    ],
+    [
+     "ΣFy = N − W = 0 ⇒ N = 117.7 N",
+     "ΣFy = قوة السطح − الوزن = 0 إذن قوة السطح = 117.7 نيوتن"
+    ]
+   ],
+   "ansText": "f = 60.0 N ← and N = 118 N ↑",
+   "ex": "At rest the friction only matches the pull; it does not jump to its maximum.",
+   "exAr": "في السكون الاحتكاك بيساوي قوة السحب بس، ومش بيطلع لأقصى قيمة على طول."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "An upward pull reducing contact force",
+   "qAr": "شد لفوق يقلل قوة السطح",
+   "given": "m = 10.0 kg · T = 35.0 N ↑ · at rest",
+   "img": "mq1-09.png",
+   "steps": [
+    [
+     "W = 10.0 × 9.81 = 98.1 N",
+     "الوزن = 10.0 × 9.81 = 98.1 نيوتن"
+    ],
+    [
+     "ΣFy = N + 35.0 − 98.1 = 0",
+     "ΣFy = قوة السطح + 35.0 − 98.1 = 0"
+    ],
+    [
+     "N = 98.1 − 35.0 = 63.1 N",
+     "قوة السطح = 98.1 − 35.0 = 63.1 نيوتن"
+    ]
+   ],
+   "ansText": "N = 63.1 N ↑",
+   "ex": "An upward rope shares the load with the floor, so the normal force drops.",
+   "exAr": "الحبل اللي لفوق بيشارك الأرض في الحمل، فقوة السطح بتقل."
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "A push that increases the normal force",
+   "qAr": "دفع يزيد قوة السطح",
+   "given": "m = 10.0 kg · P = 40.0 N at 30° below horizontal ↘ · rough floor",
+   "img": "mq1-10.png",
+   "steps": [
+    [
+     "Px = 40.0 cos 30° = +34.6 N",
+     "المركبة الأفقية = 34.6 نيوتن"
+    ],
+    [
+     "Py = −40.0 sin 30° = −20.0 N",
+     "المركبة الرأسية = −20.0 نيوتن"
+    ],
+    [
+     "ΣFx = 34.6 − f = 0 ⇒ f = 34.6 N",
+     "ΣFx = 34.6 − الاحتكاك = 0 إذن الاحتكاك = 34.6 نيوتن"
+    ],
+    [
+     "ΣFy = N − 98.1 − 20.0 = 0 ⇒ N = 118.1 N",
+     "ΣFy = قوة السطح − 98.1 − 20.0 = 0 إذن 118.1 نيوتن"
+    ]
+   ],
+   "ansText": "f = 34.6 N ← and N = 118 N ↑",
+   "ex": "A downward push adds to the floor force, the opposite of an upward pull.",
+   "exAr": "الدفع لتحت بيزوّد قوة السطح، عكس الشد لفوق."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "Equilibrium on a smooth slope",
+   "qAr": "اتزان على سطح مائل أملس",
+   "given": "m = 8.00 kg · θ = 25° · rope parallel to the slope",
+   "img": "mq1-11.png",
+   "steps": [
+    [
+     "W = 8.00 × 9.81 = 78.5 N",
+     "الوزن = 78.5 نيوتن"
+    ],
+    [
+     "Along the slope: T − W sin 25° = 0",
+     "في اتجاه السطح: الشد − الوزن sin 25° = 0"
+    ],
+    [
+     "T = 78.48 sin 25° = 33.2 N",
+     "الشد = 33.2 نيوتن"
+    ],
+    [
+     "Perpendicular: N − W cos 25° = 0 ⇒ N = 71.1 N",
+     "عموديًا: قوة السطح = 71.1 نيوتن"
+    ]
+   ],
+   "ansText": "T = 33.2 N uphill and N = 71.1 N perpendicular to the slope",
+   "ex": "On a slope, resolve along and perpendicular to the surface, not horizontally and vertically.",
+   "exAr": "على السطح المائل حلّل في اتجاه السطح وعمودي عليه، مش أفقي ورأسي."
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "A horizontal rope and an inclined rope",
+   "qAr": "حبل أفقي وحبل مائل",
+   "given": "W = 80.0 N ↓ · inclined rope at 40° above rightward horizontal",
+   "img": "mq1-12.png",
+   "steps": [
+    [
+     "ΣFy = T sin 40° − 80.0 = 0",
+     "ΣFy = الشد sin 40° − 80.0 = 0"
+    ],
+    [
+     "T = 80.0 ÷ sin 40° = 124 N",
+     "الشد = 124 نيوتن"
+    ],
+    [
+     "ΣFx = T cos 40° − H = 0",
+     "ΣFx = الشد cos 40° − القوة الأفقية = 0"
+    ],
+    [
+     "H = 124.46 cos 40° = 95.3 N",
+     "القوة الأفقية = 95.3 نيوتن"
+    ]
+   ],
+   "ansText": "T = 124 N in the inclined rope and H = 95.3 N in the horizontal rope",
+   "ex": "Start with the vertical balance because only the inclined rope has a vertical part.",
+   "exAr": "ابدأ بالاتزان الرأسي لأن الحبل المائل هو الوحيد اللي له مركبة رأسية."
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "Two ropes sharing a load symmetrically",
+   "qAr": "حبلان يتقاسمان الحمل بالتماثل",
+   "given": "W = 150 N · two ropes, each 35° above horizontal",
+   "img": "mq1-13.png",
+   "steps": [
+    [
+     "Symmetry: the same tension T in both ropes",
+     "التماثل: نفس الشد في الحبلين"
+    ],
+    [
+     "ΣFx = 0 because the horizontal parts cancel",
+     "ΣFx = 0 لأن المركبتين الأفقيتين تتلغيان"
+    ],
+    [
+     "ΣFy = 2T sin 35° − 150 = 0",
+     "ΣFy = 2 الشد sin 35° − 150 = 0"
+    ],
+    [
+     "T = 150 ÷ (2 sin 35°) = 131 N",
+     "الشد = 131 نيوتن"
+    ]
+   ],
+   "ansText": "T = 131 N in each rope",
+   "ex": "Two equal ropes each take half the load divided by sin θ, so a flatter rope carries more.",
+   "exAr": "حبلين متساويين كل واحد بياخد نص الحمل على sin الزاوية، فالحبل الأفطح بيشيل أكتر."
+  },
+  {
+   "t": "h",
+   "en": "Stage 3 · Deep Ice: Q14 to Q18",
+   "ar": "المرحلة 3 · الجليد العميق: من س14 لس18"
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "Two ropes at different angles",
+   "qAr": "حبلان بزاويتين مختلفتين",
+   "given": "W = 200 N · left rope 20° above leftward horizontal · right rope 50° above rightward horizontal",
+   "img": "mq1-14.png",
+   "steps": [
+    [
+     "ΣFx: −TL cos 20° + TR cos 50° = 0",
+     "ΣFx: −TL cos 20° + TR cos 50° = 0"
+    ],
+    [
+     "TR = (cos 20° ÷ cos 50°) TL = 1.46 TL",
+     "TR = 1.46 × TL"
+    ],
+    [
+     "ΣFy: TL sin 20° + TR sin 50° − 200 = 0",
+     "ΣFy: TL sin 20° + TR sin 50° − 200 = 0"
+    ],
+    [
+     "TL(sin 20° + 1.46 sin 50°) = 200 ⇒ TL = 137 N",
+     "TL(sin 20° + 1.46 sin 50°) = 200 إذن TL = 137 نيوتن"
+    ],
+    [
+     "TR = 1.46 × 137 = 200 N",
+     "TR = 1.46 × 137 = 200 نيوتن"
+    ],
+    [
+     "Check: ΣFx = −128.6 + 128.6 = 0 ✓",
+     "تحقّق: ΣFx = −128.6 + 128.6 = 0 ✓"
+    ]
+   ],
+   "ansText": "TL = 137 N and TR = 200 N",
+   "ex": "Eliminate one unknown by writing TR in terms of TL from the horizontal balance, then substitute.",
+   "exAr": "احذف مجهول واحد بكتابة TR بدلالة TL من الاتزان الأفقي، وبعدها عوّض."
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "Testing whether contact can remain",
+   "qAr": "اختبار بقاء التلامس",
+   "given": "m = 7.00 kg · T = 85.0 N ↑ · box touches a level floor",
+   "img": "mq1-15.png",
+   "steps": [
+    [
+     "W = 7.00 × 9.81 = 68.7 N",
+     "الوزن = 68.7 نيوتن"
+    ],
+    [
+     "Assume contact: N + 85.0 − 68.7 = 0",
+     "بافتراض التلامس: قوة السطح + 85.0 − 68.7 = 0"
+    ],
+    [
+     "N = −16.3 N, negative means impossible",
+     "قوة السطح = −16.3 نيوتن، والسالبة مستحيلة"
+    ],
+    [
+     "The box lifts off, so N = 0",
+     "الصندوق بيرتفع، إذن قوة السطح = 0"
+    ],
+    [
+     "Fnet = 85.0 − 68.7 = +16.3 N",
+     "المحصلة = 85.0 − 68.7 = +16.3 نيوتن"
+    ]
+   ],
+   "ansText": "Resting contact is impossible: N = 0 and the net force is 16.3 N ↑",
+   "ex": "A negative normal force is the signal that the contact assumption was wrong.",
+   "exAr": "قوة السطح السالبة إشارة إن افتراض التلامس كان غلط."
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "A single rope over an ideal pulley",
+   "qAr": "حبل واحد على بكرة مثالية",
+   "given": "m1 = 3.00 kg · m2 = 5.00 kg · light rope, ideal pulley, nothing else supports them",
+   "img": "mq1-16.png",
+   "steps": [
+    [
+     "Same tension T on both sides of the rope",
+     "نفس الشد على جانبي الحبل"
+    ],
+    [
+     "3.00 kg at rest: T = 3.00 × 9.81 = 29.4 N",
+     "3.00 كجم ساكنة: الشد = 29.4 نيوتن"
+    ],
+    [
+     "5.00 kg at rest: T = 5.00 × 9.81 = 49.1 N",
+     "5.00 كجم ساكنة: الشد = 49.1 نيوتن"
+    ],
+    [
+     "29.4 N ≠ 49.1 N, so both cannot rest",
+     "29.4 ≠ 49.1 إذن الاثنتين مش ممكن يبقوا ساكنتين"
+    ]
+   ],
+   "ansText": "No: both cannot be at rest, because 29.4 N ≠ 49.1 N",
+   "ex": "One rope cannot hold two different weights at once, so the system accelerates.",
+   "exAr": "حبل واحد مش بيقدر يشيل وزنيت مختلفين، فالنظام بيتسارع."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "The largest load for a stated tension limit",
+   "qAr": "أكبر حمل لشد مسموح",
+   "given": "two ropes at 25° above horizontal · Tmax = 180 N each",
+   "img": "mq1-17.png",
+   "steps": [
+    [
+     "The horizontal parts cancel by symmetry",
+     "المركبتين الأفقيتين تتلغيان بالتماثل"
+    ],
+    [
+     "W = 2T sin 25°",
+     "الوزن = 2 × الشد sin 25°"
+    ],
+    [
+     "Wmax = 2(180) sin 25° = 152 N",
+     "أقصى وزن = 2 × 180 × sin 25° = 152 نيوتن"
+    ],
+    [
+     "mmax = 152.14 ÷ 9.81 = 15.5 kg",
+     "أقصى كتلة = 15.5 كجم"
+    ]
+   ],
+   "ansText": "Wmax = 152 N and mmax = 15.5 kg",
+   "ex": "The limit sits on the tension, so put T = Tmax and solve for the weight.",
+   "exAr": "الحد على الشد، فحط الشد = أقصى شد وحل للوزن."
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "Counting forces correctly on a diagram",
+   "qAr": "عدّ القوى بشكل صحيح على الرسم",
+   "given": "a student draws W, both components of W, T and the resultant R on one free-body diagram",
+   "img": "mq1-18.png",
+   "steps": [
+    [
+     "Actual external forces: weight W and tension T",
+     "القوى الخارجية الحقيقية: الوزن والشد"
+    ],
+    [
+     "Components of W and the resultant R are derived, not new forces",
+     "مركبتا الوزن والمحصلة كميات مشتقة ومش قوى جديدة"
+    ],
+    [
+     "Vector form: W = Wx + Wy and R = T + W",
+     "بصيغة المتجهات: W = Wx + Wy و R = T + W"
+    ]
+   ],
+   "ansText": "Count only W and T; adding the components or R counts the same force twice",
+   "ex": "A free-body diagram shows only real external forces, and a resultant is a sum, not an arrow of its own.",
+   "exAr": "المخطط الحر بيوضح القوى الخارجية الحقيقية بس، والمحصلة مجموع مش سهم لوحده."
+  },
+  {
+   "t": "h",
+   "en": "Formula bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Formula",
+    "When it applies"
+   ],
+   "headAr": [
+    "القانون",
+    "امتى ينفع"
+   ],
+   "rows": [
+    [
+     "W = m g, g = 9.81 m/s²",
+     "Every weight, and the starting line of most problems",
+     "الوزن",
+     "في كل مسألة تقريبًا"
+    ],
+    [
+     "ΣF = 0",
+     "Equilibrium in each direction separately",
+     "الاتزان",
+     "في كل اتجاه لوحده"
+    ],
+    [
+     "R = √(Rx² + Ry²),  tan θ = Ry ÷ Rx",
+     "Two perpendicular parts, magnitude and angle",
+     "المحصلة",
+     "مركبتين متعامدتين"
+    ],
+    [
+     "E = −R",
+     "The equilibrant is the opposite of the resultant",
+     "الموازنة",
+     "عكس المحصلة"
+    ],
+    [
+     "Fx = F cos θ,  Fy = F sin θ",
+     "Components of an inclined force",
+     "المركبات",
+     "قوة مائلة"
+    ],
+    [
+     "Along a slope: W sin θ and W cos θ",
+     "A box on an inclined plane",
+     "على السطح المائل",
+     "الوزن على سطح مائل"
+    ],
+    [
+     "N = W − T sin θ  or  N = W + P sin θ",
+     "Normal force with an upward pull or downward push",
+     "قوة السطح",
+     "مع شد لفوق أو دفع لتحت"
+    ],
+    [
+     "2T sin θ = W",
+     "A load held symmetrically by two ropes",
+     "حبلين متماثلين",
+     "حمل على حبلين بزاوية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two habits cost marks here: adding forces without converting kN to N first, and accepting a negative normal force instead of saying contact is lost.",
+   "ar": "عادة بتضيّع درجات: جمع قوى من غير تحويل الكيلونيوتن للنيوتن، وقبول قوة سطح سالبة بدل ما تقول إن التلامس اتلغى."
+  }
+ ],
+ "mistakes": [
+  [
+   "Adding forces in different units",
+   "Convert 1.20 kN to 1200 N before adding, or the answer is wrong by a factor of 1000.",
+   "حوّل 1.20 كيلونيوتن لـ1200 نيوتن قبل الجمع، وإلا الإجابة غلط بمعامل 1000."
+  ],
+  [
+   "Using cos for the vertical part",
+   "Fy = F sin θ and Fx = F cos θ when θ is measured from the horizontal.",
+   "المركبة الرأسية بـsin والأفقية بـcos لو الزاوية من الأفق."
+  ],
+  [
+   "Setting friction to its maximum at rest",
+   "A body at rest takes only the friction it needs: f = the pull, not μN.",
+   "الجسم الساكن بياخد الاحتكاك اللي محتاجه بس، مش أقصى احتكاك."
+  ],
+  [
+   "Accepting a negative normal force",
+   "N < 0 means the contact assumption failed and the body lifts off.",
+   "قوة سطح سالبة معناها إن التلامس اتلغى والجسم طار."
+  ],
+  [
+   "Resolving a slope problem horizontally",
+   "On a slope resolve along and perpendicular to the surface.",
+   "في السطح المائل حلّل في اتجاه السطح وعمودي عليه."
+  ],
+  [
+   "Drawing the resultant as an extra force",
+   "A free-body diagram holds only real external forces.",
+   "المخطط الحر فيه القوى الخارجية الحقيقية بس."
+  ]
+ ],
+ "flash": [
+  [
+   "What are the two forces on a book resting on a table?",
+   "إيه القوتين على كتاب ساكن على منضدة؟",
+   "Weight down and the normal force up, each 7.36 N for 0.750 kg.",
+   "الوزن لتحت وقوة السطح لفوق، وكل واحدة 7.36 نيوتن لكتلة 0.750 كجم."
+  ],
+  [
+   "How do you find the equilibrant?",
+   "إزاي تجيب القوة الموازنة؟",
+   "It is equal in size and opposite in direction to the resultant: E = −R.",
+   "بنفس مقدار المحصلة وعكس اتجاهها."
+  ],
+  [
+   "When does a box lift off the floor?",
+   "امتى الصندوق يطير من الأرض؟",
+   "When the upward pull makes N negative, so contact is lost and N = 0.",
+   "لما الشد لفوق يخلي قوة السطح سالبة، فالتلامس يتلغى."
+  ],
+  [
+   "Why can two different masses not rest on one pulley?",
+   "ليه كتلتين مختلفتين مش يسكنوا على بكرة واحدة؟",
+   "One rope gives one tension, and each mass needs a different tension to rest.",
+   "الحبل بيدي شد واحد، وكل كتلة محتاجة شد مختلف عشان تسكن."
+  ],
+  [
+   "What is the fastest route into a two-rope problem?",
+   "أسرع طريق لمسألة حبلين؟",
+   "Write the vertical balance first, then use the horizontal one to link the tensions.",
+   "اكتب الاتزان الرأسي الأول، وبعدها استخدم الأفقي لتربط الشدين."
+  ],
+  [
+   "Which arrows belong on a free-body diagram?",
+   "أنهي أسهم تنتمي للمخطط الحر؟",
+   "Only real external forces: weight and contact or rope forces.",
+   "القوى الخارجية الحقيقية بس: الوزن والتلامس أو الحبل."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A 4.00 kg block rests on a level floor. Its normal force is",
+   "qAr": "بلوك 4.00 كجم ساكن على أرض أفقية. قوة السطح",
+   "opts": [
+    "0",
+    "39.2 N",
+    "19.6 N",
+    "4.00 N"
+   ],
+   "optAr": [
+    "صفر",
+    "39.2 نيوتن",
+    "19.6 نيوتن",
+    "4.00 نيوتن"
+   ],
+   "a": 1,
+   "ex": "N = W = 4.00 × 9.81 = 39.2 N.",
+   "exAr": "قوة السطح = الوزن = 39.2 نيوتن."
+  },
+  {
+   "q": "Forces of 30.0 N right and 12.0 N left act on a ring. The equilibrant is",
+   "qAr": "قوتين 30.0 نيوتن يمين و12.0 نيوتن يسار على حلقة. الموازنة",
+   "opts": [
+    "42.0 N right",
+    "18.0 N right",
+    "42.0 N left",
+    "18.0 N left"
+   ],
+   "optAr": [
+    "42.0 نيوتن يمين",
+    "18.0 نيوتن يمين",
+    "42.0 نيوتن يسار",
+    "18.0 نيوتن يسار"
+   ],
+   "a": 3,
+   "ex": "R = +18.0 N right, so E = 18.0 N left.",
+   "exAr": "المحصلة 18.0 نيوتن يمين فالموازنة يسار."
+  },
+  {
+   "q": "A 9.00 kg box is pulled up by a rope with 40.0 N while at rest. The normal force is",
+   "qAr": "صندوق 9.00 كجم مشدود لفوق بـ40.0 نيوتن وهو ساكن. قوة السطح",
+   "opts": [
+    "48.3 N",
+    "128 N",
+    "40.0 N",
+    "88.3 N"
+   ],
+   "optAr": [
+    "48.3 نيوتن",
+    "128 نيوتن",
+    "40.0 نيوتن",
+    "88.3 نيوتن"
+   ],
+   "a": 0,
+   "ex": "N = 88.29 − 40.0 = 48.3 N.",
+   "exAr": "قوة السطح = 88.29 − 40.0 = 48.3 نيوتن."
+  },
+  {
+   "q": "On a 30° smooth slope a 10.0 kg box is held by a rope parallel to the slope. The tension is",
+   "qAr": "على سطح مائل أملس 30 درجة صندوق 10.0 كجم ممسوك بحبل موازٍ للسطح. الشد",
+   "opts": [
+    "98.1 N",
+    "85.0 N",
+    "24.5 N",
+    "49.1 N"
+   ],
+   "optAr": [
+    "98.1 نيوتن",
+    "85.0 نيوتن",
+    "24.5 نيوتن",
+    "49.1 نيوتن"
+   ],
+   "a": 3,
+   "ex": "T = W sin 30° = 98.1 × 0.5 = 49.1 N.",
+   "exAr": "الشد = الوزن × sin 30 = 49.1 نيوتن."
+  },
+  {
+   "q": "A 6.00 kg box hangs from a rope that can take at most 70.0 N. Which is true?",
+   "qAr": "صندوق 6.00 كجم معلّق بحبل أقصى شدة 70.0 نيوتن. الأصح",
+   "opts": [
+    "The rope breaks, since 58.9 N is close to the limit",
+    "The box cannot hang at all",
+    "The rope holds, with 11.1 N of margin",
+    "The rope holds exactly at its limit"
+   ],
+   "optAr": [
+    "الحبل ينقطع لأن 58.9 قريب من الحد",
+    "الصندوق مش ممكن يتعلق أصلًا",
+    "الحبل يستحمل، والفارق 11.1 نيوتن",
+    "الحبل على حده بالظبط"
+   ],
+   "a": 2,
+   "ex": "W = 58.9 N against a 70.0 N limit leaves only 11 N of margin.",
+   "exAr": "الوزن 58.9 نيوتن والحد 70.0، فالفارق 11 نيوتن بس."
+  }
+ ]
 }
 };
