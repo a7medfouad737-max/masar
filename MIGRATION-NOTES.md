@@ -353,3 +353,8 @@
 - Build script `build_ans3.py`; 12 blocks: histology as the science of examination of normal tissue, the microscope definition with the three things studied, the four uses one by one, the parts in four groups (optical, illumination, mechanical, other helpful) with an optical-against-mechanical table and the condenser and diaphragm warnings, plus the memory tricks; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-s3&v=82
 - Remaining on the site: anatomy s4, q1, q2 (3). Everything else is published (59 of 62).
+
+## anatomy-s4 — Anatomy, Section 4 (The Aorta) — published, v=83
+- Build script `build_ans4.py`; 10 blocks: the heart's four chambers with the aorta arising from the left ventricle, the four sections in order with what each supplies and gives rise to, a section table, the arch branches and the thoracic branches with their nine intercostal pairs, the abdominal branches from coeliac to IMA and the common iliac ending, the memory tricks, and a warning on the coronary arteries not being a section; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-s4&v=83
+- Remaining on the site: anatomy q1 (Practical Revision), q2 (Final Revision) — 2 left. Everything else is published (60 of 62).
