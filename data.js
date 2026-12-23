@@ -31981,5 +31981,372 @@ const LESSONS = {
    "exAr": "ممنوع إعادة الاستخدام."
   }
  ]
+},
+"infection-l3": {
+ "titleAr": "مكافحة العدوى — المحاضرة 3",
+ "detail": "Infection Control, Lecture 3, Isolation Airport: transmission-based precautions as extra measures, contact precautions for touch with scabies as the example, droplet precautions for coughs with influenza, and airborne precautions with N95 for tuberculosis and measles",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Isolation Airport: three gates, each with its own gear. Transmission-based precautions are the extra measures for patients known or suspected to carry specific microorganisms, added on top of standard precautions: contact for touch, droplet for coughs and sneezes, and airborne for what floats.",
+   "ar": "مطار العزل: ثلاث بوابات ولكل واحدة معداتها. احتياطات الانتقال هي إجراءات إضافية للمرضى المعروف أو المشتبه في إصابتهم بميكروبات معينة، وتتضاف فوق الاحتياطات القياسية: تلامس للمس، ورذاذ للكحة والعطس، وهواء لللي بيفضل معلق."
+  },
+  {
+   "t": "h",
+   "en": "Boarding: the basics",
+   "ar": "الصعود: الأساسيات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Transmission-based precautions",
+     "احتياطات الانتقال",
+     "Extra measures for patients known or suspected to be infected with specific microorganisms, used in addition to standard precautions",
+     "إجراءات إضافية للمرضى المعروف أو المشتبه في إصابتهم بميكروبات معينة، وتُستخدم بالإضافة للاحتياطات القياسية"
+    ],
+    [
+     "The three types",
+     "الأنواع التلاتة",
+     "Contact, droplet and airborne",
+     "تلامس، ورذاذ، وهواء"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 1: contact precautions",
+   "ar": "البوابة 1: احتياطات التلامس"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it stops",
+     "بتمنع إيه",
+     "Germs that travel by touch",
+     "الجراثيم اللي بتنتقل باللمس"
+    ],
+    [
+     "The gear",
+     "المعدات",
+     "Gown and gloves, with hand hygiene before and after contact",
+     "معطف وقفازات، مع نظافة اليدين قبل وبعد الملامسة"
+    ],
+    [
+     "Example",
+     "مثال",
+     "Scabies",
+     "الجرب"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 2: droplet precautions",
+   "ar": "البوابة 2: احتياطات الرذاذ"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it stops",
+     "بتمنع إيه",
+     "The droplets produced by coughing and sneezing",
+     "الرذاذ الناتج عن الكحة والعطس"
+    ],
+    [
+     "The gear",
+     "المعدات",
+     "A surgical mask plus eye protection, then gown and gloves if needed",
+     "كمامة جراحية مع حماية للعين، ثم معطف وقفازات عند الحاجة"
+    ],
+    [
+     "The four steps on the poster",
+     "الخطوات الأربع على الملصق",
+     "Wear a mask and eye protection · keep a distance of six feet · give the patient a mask · use a private room",
+     "ارتدِ كمامة وحماية عين · حافظ على مسافة ستة أقدام · ادي المريض كمامة · استخدم غرفة خاصة"
+    ],
+    [
+     "Example",
+     "مثال",
+     "Influenza",
+     "الإنفلونزا"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 3: airborne precautions",
+   "ar": "البوابة 3: احتياطات الهواء"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it stops",
+     "بتمنع إيه",
+     "Microorganisms that can stay suspended in the air",
+     "الميكروبات اللي ممكن تفضل معلقة في الهوا"
+    ],
+    [
+     "The gear",
+     "المعدات",
+     "A fit-tested N95 respirator first, then eye protection, gown and gloves as needed",
+     "كمامة N95 مختبرة المقاس الأول، ثم حماية العين ومعطف وقفازات حسب الحاجة"
+    ],
+    [
+     "The room",
+     "الغرفة",
+     "The door stays closed, and hand hygiene always comes first",
+     "الباب يفضل مقفول، ونظافة اليدين دايمًا الأول"
+    ],
+    [
+     "Examples",
+     "أمثلة",
+     "Tuberculosis and measles",
+     "الدرن والحصبة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Compare the three gates",
+   "ar": "قارن بين البوابات التلاتة"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Contact and droplet",
+    "Airborne"
+   ],
+   "headAr": [
+    "التلامس والرذاذ",
+    "الهواء"
+   ],
+   "rows": [
+    [
+     "Gown and gloves · surgical mask with eye protection",
+     "Fit-tested N95 respirator, door closed",
+     "معطف وقفازات · كمامة جراحية مع حماية عين",
+     "كمامة N95 مختبرة، وباب مقفول"
+    ],
+    [
+     "Scabies · influenza",
+     "Tuberculosis · measles",
+     "الجرب · الإنفلونزا",
+     "الدرن · الحصبة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Contact: gown and gloves",
+     "التلامس: معطف وقفازات"
+    ],
+    [
+     "Droplet: mask and eye protection, plus the contact gear",
+     "الرذاذ: كمامة وحماية عين، مع معدات التلامس"
+    ],
+    [
+     "Airborne: N95 first, then eye protection, gown and gloves",
+     "الهواء: N95 أولاً، ثم حماية العين والمعطف والقفازات"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Transmission-based precautions never replace standard precautions: they are added on top, and hand hygiene still comes first at every gate.",
+   "ar": "احتياطات الانتقال مبتلغي الاحتياطات القياسية: بتتضاف فوقها، ونظافة اليدين برضه الأول في كل بوابة."
+  }
+ ],
+ "mistakes": [
+  [
+   "Using transmission precautions instead of standard ones",
+   "They are added on top of standard precautions.",
+   "بتتضاف فوق الاحتياطات القياسية."
+  ],
+  [
+   "Wearing a surgical mask for tuberculosis",
+   "Airborne needs a fit-tested N95.",
+   "الهواء محتاج N95 مختبرة المقاس."
+  ],
+  [
+   "Keeping the door open in airborne isolation",
+   "The door stays closed.",
+   "الباب يفضل مقفول."
+  ],
+  [
+   "Treating scabies as droplet",
+   "Scabies is contact: gown and gloves.",
+   "الجرب تلامس: معطف وقفازات."
+  ],
+  [
+   "Forgetting the patient's own mask",
+   "In droplet precautions the patient gets a mask too.",
+   "في الرذاذ المريض بياخد كمامة كمان."
+  ],
+  [
+   "Skipping hand hygiene when gloved",
+   "Hand hygiene before and after contact, gloves or not.",
+   "نظافة اليدين قبل وبعد الملامسة، بالقفاز أو بدونه."
+  ]
+ ],
+ "flash": [
+  [
+   "When are transmission-based precautions used?",
+   "امتى تُستخدم احتياطات الانتقال؟",
+   "For patients known or suspected to carry specific microorganisms, in addition to standard precautions.",
+   "للمرضى المعروف أو المشتبه فيهم، بالإضافة للقياسات."
+  ],
+  [
+   "What gear for contact?",
+   "إيه معدات التلامس؟",
+   "Gown and gloves.",
+   "معطف وقفازات."
+  ],
+  [
+   "What gear for droplet?",
+   "إيه معدات الرذاذ؟",
+   "Surgical mask and eye protection.",
+   "كمامة جراحية وحماية عين."
+  ],
+  [
+   "What gear for airborne?",
+   "إيه معدات الهواء؟",
+   "A fit-tested N95 respirator.",
+   "كمامة N95 مختبرة المقاس."
+  ],
+  [
+   "What is the droplet distance?",
+   "مسافة الرذاذ كام؟",
+   "Six feet.",
+   "ستة أقدام."
+  ],
+  [
+   "Which diseases are airborne?",
+   "أنهي أمراض هوائية؟",
+   "Tuberculosis and measles.",
+   "الدرن والحصبة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Transmission-based precautions are",
+   "qAr": "احتياطات الانتقال",
+   "opts": [
+    "extra measures on top of standard precautions",
+    "only for staff",
+    "a replacement for standard precautions",
+    "for all patients always"
+   ],
+   "optAr": [
+    "إجراءات إضافية فوق القياسية",
+    "للعاملين فقط",
+    "بديل للقياسات القياسية",
+    "لكل المرضى دايماً"
+   ],
+   "a": 0,
+   "ex": "Extra, not instead.",
+   "exAr": "إضافية مش بديل."
+  },
+  {
+   "q": "Contact precautions use",
+   "qAr": "احتياطات التلامس بتستخدم",
+   "opts": [
+    "a face shield only",
+    "no PPE",
+    "N95 respirator",
+    "gown and gloves"
+   ],
+   "optAr": [
+    "واقي وجه فقط",
+    "مفيش معدات",
+    "كمامة N95",
+    "معطف وقفازات"
+   ],
+   "a": 3,
+   "ex": "Touch spread needs gown and gloves.",
+   "exAr": "الانتقال باللمس محتاج معطف وقفازات."
+  },
+  {
+   "q": "Scabies requires",
+   "qAr": "الجرب محتاج",
+   "opts": [
+    "contact precautions",
+    "droplet precautions",
+    "airborne precautions",
+    "no precautions"
+   ],
+   "optAr": [
+    "احتياطات تلامس",
+    "احتياطات رذاذ",
+    "احتياطات هواء",
+    "مفيش احتياطات"
+   ],
+   "a": 0,
+   "ex": "It spreads by touch.",
+   "exAr": "بينتقل باللمس."
+  },
+  {
+   "q": "Droplet precautions include",
+   "qAr": "احتياطات الرذاذ فيها",
+   "opts": [
+    "N95 only",
+    "gown only",
+    "closed door only",
+    "surgical mask and eye protection"
+   ],
+   "optAr": [
+    "N95 بس",
+    "معطف بس",
+    "باب مقفول بس",
+    "كمامة جراحية وحماية عين"
+   ],
+   "a": 3,
+   "ex": "Mask and eyes, plus contact gear if needed.",
+   "exAr": "كمامة وعين، ومعدات التلامس عند الحاجة."
+  },
+  {
+   "q": "Tuberculosis requires",
+   "qAr": "الدرن محتاج",
+   "opts": [
+    "contact precautions only",
+    "droplet precautions only",
+    "airborne precautions with a fit-tested N95",
+    "standard precautions only"
+   ],
+   "optAr": [
+    "تلامس فقط",
+    "رذاذ فقط",
+    "احتياطات هواء بكمامة N95 مختبرة",
+    "قياسية فقط"
+   ],
+   "a": 2,
+   "ex": "It stays suspended in the air.",
+   "exAr": "بيفضل معلق في الهوا."
+  },
+  {
+   "q": "In droplet precautions the patient",
+   "qAr": "في احتياطات الرذاذ المريض",
+   "opts": [
+    "leaves the door open",
+    "is given a mask too",
+    "needs no mask",
+    "shares a room"
+   ],
+   "optAr": [
+    "يسيب الباب مفتوح",
+    "بياخد كمامة كمان",
+    "مش محتاج كمامة",
+    "بيشارك الغرفة"
+   ],
+   "a": 1,
+   "ex": "The patient's mask cuts the source.",
+   "exAr": "كمامة المريض بتقلل المصدر."
+  }
+ ]
 }
 };
