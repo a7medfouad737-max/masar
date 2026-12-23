@@ -28488,113 +28488,113 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Dignity Passport: four stops, one stamp each. What human rights are and the three words that carry the concept, the four characteristics, the long road from Cyrus to the United Nations, and the two generations of rights with what each asks of the state.",
-   "ar": "جواز سفر الكرامة: أربع محطات وختم في كل واحدة. يعني إيه حقوق إنسان والكلمات التلاتة اللي بتحمل المفهوم، والخصائص الأربع، والطريق الطويل من قورش لحد الأمم المتحدة، والجيلين بطلبات كل جيل من الدولة."
+   "en": "<bdi dir=\"rtl\">جواز سفر الكرامة: أربع محطات وختم في كل واحدة. يعني إيه حقوق إنسان والكلمات التلاتة اللي بتحمل المفهوم، والخصائص الأربع، والطريق الطويل من قورش لحد الأمم المتحدة، والجيلين بطلبات كل جيل من الدولة.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Stop 1: the concept",
-   "ar": "المحطة 1: المفهوم"
+   "en": "<bdi dir=\"rtl\">المحطة 1: المفهوم</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Human rights",
-     "حقوق الإنسان",
-     "The basic standards without which people cannot live in dignity, as human beings",
-     "المعايير الأساسية اللي من غيرها مفيش حياة بكرامة للإنسان كإنسان"
+     "<bdi dir=\"rtl\">حقوق الإنسان</bdi> <bdi dir=\"ltr\">(Human rights)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المعايير الأساسية اللي من غيرها مفيش حياة بكرامة للإنسان كإنسان</bdi>"
     ],
     [
-     "Inherent, not granted",
-     "أصيلة مش هبة",
-     "They are inherent in the person, not grants or gifts from the state or anyone else",
-     "أصيلة في الإنسان، ومش منحاً أو هبات من الدولة أو أي جهة"
+     "<bdi dir=\"rtl\">أصيلة مش هبة</bdi> <bdi dir=\"ltr\">(Inherent, not granted)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أصيلة في الإنسان، ومش منحاً أو هبات من الدولة أو أي جهة</bdi>"
     ],
     [
-     "Universal scope",
-     "شاملة للجميع",
-     "Not tied to nationality, residence, sex, origin, colour, religion or language",
-     "مش مرتبطة بالجنسية أو الإقامة أو الجنس أو الأصل أو اللون أو الدين أو اللغة"
+     "<bdi dir=\"rtl\">شاملة للجميع</bdi> <bdi dir=\"ltr\">(Universal scope)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مش مرتبطة بالجنسية أو الإقامة أو الجنس أو الأصل أو اللون أو الدين أو اللغة</bdi>"
     ],
     [
-     "Protecting dignity",
-     "حماية الكرامة",
-     "Legal guarantees protect individuals and groups from violations of basic freedoms and human dignity",
-     "ضمانات قانونية بتحمي الأفراد والجماعات من انتهاك الحريات الأساسية والكرامة الإنسانية"
+     "<bdi dir=\"rtl\">حماية الكرامة</bdi> <bdi dir=\"ltr\">(Protecting dignity)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ضمانات قانونية بتحمي الأفراد والجماعات من انتهاك الحريات الأساسية والكرامة الإنسانية</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "If a right were a gift, it could be taken back. Human rights are not: they are yours from the start.",
-   "ar": "لو الحق هدية ممكن تتسحب. حقوق الإنسان لأ، هي حقك من أصله."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">لو الحق هدية ممكن تتسحب. حقوق الإنسان لأ، هي حقك من أصله.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Stop 2: the four characteristics",
-   "ar": "المحطة 2: الخصائص الأربع"
+   "en": "<bdi dir=\"rtl\">المحطة 2: الخصائص الأربع</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Universality",
-     "العالمية",
-     "Human rights belong to every person, everywhere",
-     "حقوق الإنسان لكل إنسان، في كل مكان"
+     "<bdi dir=\"rtl\">العالمية</bdi> <bdi dir=\"ltr\">(Universality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">حقوق الإنسان لكل إنسان، في كل مكان</bdi>"
     ],
     [
-     "Inalienability",
-     "عدم القابلية للتصرف",
-     "They cannot be taken away and cannot be given up",
-     "لا يجوز سلبها ولا يجوز التخلي عنها"
+     "<bdi dir=\"rtl\">عدم القابلية للتصرف</bdi> <bdi dir=\"ltr\">(Inalienability)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لا يجوز سلبها ولا يجوز التخلي عنها</bdi>"
     ],
     [
-     "Interdependence and indivisibility",
-     "الترابط وعدم التجزئة",
-     "The rights are connected, and each affects the others",
-     "الحقوق مترابطة، وبيأثر بعضها في بعض"
+     "<bdi dir=\"rtl\">الترابط وعدم التجزئة</bdi> <bdi dir=\"ltr\">(Interdependence and indivisibility)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الحقوق مترابطة، وبيأثر بعضها في بعض</bdi>"
     ],
     [
-     "Equality and non-discrimination",
-     "المساواة وعدم التمييز",
-     "Everyone is equal in dignity and in rights",
-     "الجميع متساوون في الكرامة والحقوق"
+     "<bdi dir=\"rtl\">المساواة وعدم التمييز</bdi> <bdi dir=\"ltr\">(Equality and non-discrimination)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجميع متساوون في الكرامة والحقوق</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stop 3: how the idea grew",
-   "ar": "المحطة 3: النشأة والتطور"
+   "en": "<bdi dir=\"rtl\">المحطة 3: النشأة والتطور</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "539 BC: the Cyrus cylinder",
-     "539 ق.م: أسطوانة قورش"
+     "<bdi dir=\"rtl\">539 ق.م (539 BC): أسطوانة قورش</bdi>",
+     ""
     ],
     [
-     "1215: Magna Carta",
-     "1215: ماجنا كارتا"
+     "<bdi dir=\"rtl\">1215 (1215): ماجنا كارتا</bdi>",
+     ""
     ],
     [
-     "The 17th and 18th centuries: the Enlightenment",
-     "القرنان 17 و18: عصر التنوير"
+     "<bdi dir=\"rtl\">القرنان 17 و18 (The 17th and 18th centuries): عصر التنوير</bdi>",
+     ""
     ],
     [
-     "1776: American independence",
-     "1776: الاستقلال الأمريكي"
+     "<bdi dir=\"rtl\">1776 (1776): الاستقلال الأمريكي</bdi>",
+     ""
     ],
     [
-     "1789: the declaration of human rights",
-     "1789: إعلان حقوق الإنسان"
+     "<bdi dir=\"rtl\">1789 (1789): إعلان حقوق الإنسان</bdi>",
+     ""
     ],
     [
-     "1945 to 1948: the United Nations and the universal declaration",
-     "1945 لـ1948: الأمم المتحدة والإعلان العالمي"
+     "<bdi dir=\"rtl\">1945 لـ1948 (1945 to 1948): الأمم المتحدة والإعلان العالمي</bdi>",
+     ""
     ]
    ]
   },
@@ -28602,263 +28602,233 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "The long road",
-     "الطريق الطويل",
-     "The idea is not new: principles of justice and rights ran through many ancient civilisations, then after the Second World War came a comprehensive international recognition of rights",
-     "الفكرة مش وليدة النهارده: مبادئ العدالة والحقوق عدّت على حضارات كتير، وبعد الحرب العالمية التانية جه اعتراف دولي شامل بالحقوق"
+     "<bdi dir=\"rtl\">الطريق الطويل</bdi> <bdi dir=\"ltr\">(The long road)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفكرة مش وليدة النهارده: مبادئ العدالة والحقوق عدّت على حضارات كتير، وبعد الحرب العالمية التانية جه اعتراف دولي شامل بالحقوق</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stop 4: the two generations",
-   "ar": "المحطة 4: الجيلان"
+   "en": "<bdi dir=\"rtl\">المحطة 4: الجيلان</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "First generation",
-     "الجيل الأول",
-     "Civil and political rights: the aim is protecting the individual from arbitrariness, and the state's duty is mostly to refrain from interference",
-     "حقوق مدنية وسياسية: الهدف حماية الفرد من التعسف، والتزام الدولة غالباً الامتناع عن التدخل"
+     "<bdi dir=\"rtl\">الجيل الأول</bdi> <bdi dir=\"ltr\">(First generation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">حقوق مدنية وسياسية: الهدف حماية الفرد من التعسف، والتزام الدولة غالباً الامتناع عن التدخل</bdi>"
     ],
     [
-     "First generation examples",
-     "أمثلة الجيل الأول",
-     "Life and safety, fair trial, expression, assembly, election and candidacy",
-     "الحياة والأمان، والمحاكمة العادلة، والتعبير، والتجمع، والانتخاب والترشح"
+     "<bdi dir=\"rtl\">أمثلة الجيل الأول</bdi> <bdi dir=\"ltr\">(First generation examples)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الحياة والأمان، والمحاكمة العادلة، والتعبير، والتجمع، والانتخاب والترشح</bdi>"
     ],
     [
-     "Second generation",
-     "الجيل الثاني",
-     "Economic, social and cultural rights: the aim is dignity, welfare and social justice, and the state's duty is positive intervention with policies and resources",
-     "حقوق اقتصادية واجتماعية وثقافية: الهدف الكرامة والرفاه والعدالة الاجتماعية، والتزام الدولة تدخل إيجابي بسياسات وموارد"
+     "<bdi dir=\"rtl\">الجيل الثاني</bdi> <bdi dir=\"ltr\">(Second generation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">حقوق اقتصادية واجتماعية وثقافية: الهدف الكرامة والرفاه والعدالة الاجتماعية، والتزام الدولة تدخل إيجابي بسياسات وموارد</bdi>"
     ],
     [
-     "Second generation examples",
-     "أمثلة الجيل الثاني",
-     "Adequate housing, health, education, fair work, and cultural participation",
-     "السكن الملائم، والصحة، والتعليم، والعمل العادل، والمشاركة الثقافية"
+     "<bdi dir=\"rtl\">أمثلة الجيل الثاني</bdi> <bdi dir=\"ltr\">(Second generation examples)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">السكن الملائم، والصحة، والتعليم، والعمل العادل، والمشاركة الثقافية</bdi>"
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "First generation",
-    "Second generation"
+    "<bdi dir=\"rtl\">الجيل الأول</bdi>",
+    "<bdi dir=\"rtl\">الجيل الثاني</bdi>"
    ],
    "headAr": [
-    "الجيل الأول",
-    "الجيل الثاني"
+    "<bdi dir=\"ltr\">First generation</bdi>",
+    "<bdi dir=\"ltr\">Second generation</bdi>"
    ],
    "rows": [
     [
-     "Civil and political",
-     "Economic, social and cultural",
-     "مدنية وسياسية",
-     "اقتصادية واجتماعية وثقافية"
+     "<bdi dir=\"rtl\">مدنية وسياسية</bdi>",
+     "<bdi dir=\"rtl\">اقتصادية واجتماعية وثقافية</bdi>",
+     "<bdi dir=\"ltr\">Civil and political</bdi>",
+     "<bdi dir=\"ltr\">Economic, social and cultural</bdi>"
     ],
     [
-     "Protecting the individual from arbitrariness",
-     "Dignity, welfare and social justice",
-     "حماية الفرد من التعسف",
-     "الكرامة والرفاه والعدالة الاجتماعية"
+     "<bdi dir=\"rtl\">حماية الفرد من التعسف</bdi>",
+     "<bdi dir=\"rtl\">الكرامة والرفاه والعدالة الاجتماعية</bdi>",
+     "<bdi dir=\"ltr\">Protecting the individual from arbitrariness</bdi>",
+     "<bdi dir=\"ltr\">Dignity, welfare and social justice</bdi>"
     ],
     [
-     "The state refrains from interference",
-     "The state intervenes with policies and resources",
-     "الدولة تمتنع عن التدخل",
-     "الدولة تتدخل بسياسات وموارد"
+     "<bdi dir=\"rtl\">الدولة تمتنع عن التدخل</bdi>",
+     "<bdi dir=\"rtl\">الدولة تتدخل بسياسات وموارد</bdi>",
+     "<bdi dir=\"ltr\">The state refrains from interference</bdi>",
+     "<bdi dir=\"ltr\">The state intervenes with policies and resources</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Saying rights are gifts from the state",
-   "They are inherent in the person.",
-   "أصيلة في الإنسان."
+   "<bdi dir=\"rtl\">غلط: القول إن الحقوق هبة من الدولة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: أصيلة في الإنسان.</bdi>"
   ],
   [
-   "Tying rights to nationality or religion",
-   "They are universal, for everyone.",
-   "شاملة للجميع."
+   "<bdi dir=\"rtl\">غلط: ربط الحقوق بالجنسية أو الدين</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: شاملة للجميع.</bdi>"
   ],
   [
-   "Thinking a right can be waived",
-   "They cannot be taken away or given up.",
-   "لا تُسلب ولا يُتخلى عنها."
+   "<bdi dir=\"rtl\">غلط: الاعتقاد إن الحق يمكن التنازل عنه</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: لا تُسلب ولا يُتخلى عنها.</bdi>"
   ],
   [
-   "Treating the rights as separate",
-   "They are interdependent, and each affects the others.",
-   "مترابطة وبيأثر بعضها في بعض."
+   "<bdi dir=\"rtl\">غلط: التعامل مع الحقوق كأنها منفصلة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: مترابطة وبيأثر بعضها في بعض.</bdi>"
   ],
   [
-   "Expecting the state to abstain in the second generation",
-   "The second generation needs positive intervention and resources.",
-   "الجيل الثاني محتاج تدخل إيجابي وموارد."
+   "<bdi dir=\"rtl\">غلط: توقّع إن الدولة تمتنع في الجيل التاني</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الجيل الثاني محتاج تدخل إيجابي وموارد.</bdi>"
   ],
   [
-   "Putting 1776 before the Enlightenment",
-   "Cyrus, then Magna Carta, then the Enlightenment, then 1776, then 1789.",
-   "قورش ثم ماجنا ثم تنوير ثم 1776 ثم 1789."
+   "<bdi dir=\"rtl\">غلط: تقديم 1776 على عصر التنوير</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: قورش ثم ماجنا ثم تنوير ثم 1776 ثم 1789.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What are human rights?",
-   "إيه هي حقوق الإنسان؟",
-   "The basic standards without which people cannot live in dignity.",
-   "المعايير الأساسية اللي من غيرها مفيش حياة بكرامة."
+   "<bdi dir=\"rtl\">إيه هي حقوق الإنسان؟</bdi>",
+   "<bdi dir=\"rtl\">المعايير الأساسية اللي من غيرها مفيش حياة بكرامة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the four characteristics?",
-   "إيه الخصائص الأربع؟",
-   "Universality, inalienability, interdependence, equality and non-discrimination.",
-   "العالمية وعدم التصرف والترابط والمساواة."
+   "<bdi dir=\"rtl\">إيه الخصائص الأربع؟</bdi>",
+   "<bdi dir=\"rtl\">العالمية وعدم التصرف والترابط والمساواة.</bdi>",
+   "",
+   ""
   ],
   [
-   "When was the Cyrus cylinder?",
-   "أسطوانة قورش من سنة؟",
-   "539 BC.",
-   "539 ق.م."
+   "<bdi dir=\"rtl\">أسطوانة قورش من سنة؟</bdi>",
+   "<bdi dir=\"rtl\">539 ق.م.</bdi>",
+   "",
+   ""
   ],
   [
-   "What happened in 1789?",
-   "إيه اللي حصل في 1789؟",
-   "The declaration of human rights.",
-   "إعلان حقوق الإنسان."
+   "<bdi dir=\"rtl\">إيه اللي حصل في 1789؟</bdi>",
+   "<bdi dir=\"rtl\">إعلان حقوق الإنسان.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the first generation?",
-   "إيه الجيل الأول؟",
-   "Civil and political rights, with the state refraining from interference.",
-   "حقوق مدنية وسياسية، والدولة تمتنع عن التدخل."
+   "<bdi dir=\"rtl\">إيه الجيل الأول؟</bdi>",
+   "<bdi dir=\"rtl\">حقوق مدنية وسياسية، والدولة تمتنع عن التدخل.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the second generation?",
-   "إيه الجيل الثاني؟",
-   "Economic, social and cultural rights, needing positive intervention.",
-   "حقوق اقتصادية واجتماعية وثقافية، ومحتاجة تدخل إيجابي."
+   "<bdi dir=\"rtl\">إيه الجيل الثاني؟</bdi>",
+   "<bdi dir=\"rtl\">حقوق اقتصادية واجتماعية وثقافية، ومحتاجة تدخل إيجابي.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Human rights are inherent, which means they are",
-   "qAr": "حقوق الإنسان أصيلة، يعني هي",
+   "q": "<bdi dir=\"rtl\">حقوق الإنسان أصيلة، يعني هي</bdi>",
+   "qAr": "",
    "opts": [
-    "for citizens only",
-    "not grants or gifts",
-    "tied to nationality",
-    "a gift from the state"
+    "<bdi dir=\"rtl\">للمواطنين فقط</bdi>",
+    "<bdi dir=\"rtl\">مش منح أو هبات</bdi>",
+    "<bdi dir=\"rtl\">مرتبطة بالجنسية</bdi>",
+    "<bdi dir=\"rtl\">هبة من الدولة</bdi>"
    ],
-   "optAr": [
-    "للمواطنين فقط",
-    "مش منح أو هبات",
-    "مرتبطة بالجنسية",
-    "هبة من الدولة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Inherent means they are yours from the start.",
-   "exAr": "أصيلة يعني حقك من أصله."
+   "ex": "<bdi dir=\"rtl\">أصيلة يعني حقك من أصله.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which characteristic means for every person everywhere?",
-   "qAr": "أنهي خاصية تعني لكل إنسان في كل مكان؟",
+   "q": "<bdi dir=\"rtl\">أنهي خاصية تعني لكل إنسان في كل مكان؟</bdi>",
+   "qAr": "",
    "opts": [
-    "equality",
-    "inalienability",
-    "universality",
-    "interdependence"
+    "<bdi dir=\"rtl\">المساواة</bdi>",
+    "<bdi dir=\"rtl\">عدم التصرف</bdi>",
+    "<bdi dir=\"rtl\">العالمية</bdi>",
+    "<bdi dir=\"rtl\">الترابط</bdi>"
    ],
-   "optAr": [
-    "المساواة",
-    "عدم التصرف",
-    "العالمية",
-    "الترابط"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Universality is the scope.",
-   "exAr": "العالمية هي النطاق."
+   "ex": "<bdi dir=\"rtl\">العالمية هي النطاق.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Inalienable means",
-   "qAr": "غير قابلة للتصرف يعني",
+   "q": "<bdi dir=\"rtl\">غير قابلة للتصرف يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "it cannot be taken away or given up",
-    "the state can change it",
-    "it can be sold",
-    "it belongs to one group"
+    "<bdi dir=\"rtl\">لا يجوز سلبها أو التخلي عنها</bdi>",
+    "<bdi dir=\"rtl\">الدولة تغيّرها</bdi>",
+    "<bdi dir=\"rtl\">يجوز بيعها</bdi>",
+    "<bdi dir=\"rtl\">تخص فئة معينة</bdi>"
    ],
-   "optAr": [
-    "لا يجوز سلبها أو التخلي عنها",
-    "الدولة تغيّرها",
-    "يجوز بيعها",
-    "تخص فئة معينة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Neither taken nor waived.",
-   "exAr": "لا تُسلب ولا يُتخلى عنها."
+   "ex": "<bdi dir=\"rtl\">لا تُسلب ولا يُتخلى عنها.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The Cyrus cylinder dates to",
-   "qAr": "أسطوانة قورش ترجع لسنة",
+   "q": "<bdi dir=\"rtl\">أسطوانة قورش ترجع لسنة</bdi>",
+   "qAr": "",
    "opts": [
-    "1215",
-    "1945",
-    "1776",
-    "539 BC"
+    "<bdi dir=\"rtl\">1215</bdi>",
+    "<bdi dir=\"rtl\">1945</bdi>",
+    "<bdi dir=\"rtl\">1776</bdi>",
+    "<bdi dir=\"rtl\">539 ق.م</bdi>"
    ],
-   "optAr": [
-    "1215",
-    "1945",
-    "1776",
-    "539 ق.م"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "The oldest stop on the timeline.",
-   "exAr": "أقدم محطة في الخط الزمني."
+   "ex": "<bdi dir=\"rtl\">أقدم محطة في الخط الزمني.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which came in 1789?",
-   "qAr": "إيه اللي جه في 1789؟",
+   "q": "<bdi dir=\"rtl\">إيه اللي جه في 1789؟</bdi>",
+   "qAr": "",
    "opts": [
-    "Magna Carta",
-    "American independence",
-    "the declaration of human rights",
-    "the Enlightenment"
+    "<bdi dir=\"rtl\">ماجنا كارتا</bdi>",
+    "<bdi dir=\"rtl\">الاستقلال الأمريكي</bdi>",
+    "<bdi dir=\"rtl\">إعلان حقوق الإنسان</bdi>",
+    "<bdi dir=\"rtl\">عصر التنوير</bdi>"
    ],
-   "optAr": [
-    "ماجنا كارتا",
-    "الاستقلال الأمريكي",
-    "إعلان حقوق الإنسان",
-    "عصر التنوير"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "France, 1789.",
-   "exAr": "فرنسا 1789."
+   "ex": "<bdi dir=\"rtl\">فرنسا 1789.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Education is an example of",
-   "qAr": "التعليم مثال على",
+   "q": "<bdi dir=\"rtl\">التعليم مثال على</bdi>",
+   "qAr": "",
    "opts": [
-    "first generation rights",
-    "a state gift",
-    "a waived right",
-    "second generation rights"
+    "<bdi dir=\"rtl\">الجيل الأول</bdi>",
+    "<bdi dir=\"rtl\">هبة من الدولة</bdi>",
+    "<bdi dir=\"rtl\">حق متنازل عنه</bdi>",
+    "<bdi dir=\"rtl\">الجيل الثاني</bdi>"
    ],
-   "optAr": [
-    "الجيل الأول",
-    "هبة من الدولة",
-    "حق متنازل عنه",
-    "الجيل الثاني"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Economic, social and cultural rights.",
-   "exAr": "حقوق اقتصادية واجتماعية وثقافية."
+   "ex": "<bdi dir=\"rtl\">حقوق اقتصادية واجتماعية وثقافية.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -28868,360 +28838,330 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Declaration Tower: four floors. The Universal Declaration — who adopted it, when, where and with what legal force — then its thirty articles across six blocks, the International Bill of Rights with its three pillars, and the International Covenant on Civil and Political Rights that turned principles into binding obligations.",
-   "ar": "برج الإعلان: أربع أدوار. الإعلان العالمي — مين اعتمده وامتى وفين وقيمته القانونية — وبعدها المواد التلاتين على ست خانات، والشرعة الدولية بركائزها التلاتة، والعهد الدولي المدني والسياسي اللي حوّل المبادئ لالتزامات ملزمة."
+   "en": "<bdi dir=\"rtl\">برج الإعلان: أربع أدوار. الإعلان العالمي — مين اعتمده وامتى وفين وقيمته القانونية — وبعدها المواد التلاتين على ست خانات، والشرعة الدولية بركائزها التلاتة، والعهد الدولي المدني والسياسي اللي حوّل المبادئ لالتزامات ملزمة.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Floor 1: the Universal Declaration",
-   "ar": "الدور 1: الإعلان العالمي"
+   "en": "<bdi dir=\"rtl\">الدور 1: الإعلان العالمي</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "What it is",
-     "إيه هو",
-     "The cornerstone of the whole tower, covering both civil and political rights and economic, social and cultural rights",
-     "حجر الأساس في البرج كله، وبيغطي الحقوق المدنية والسياسية والاقتصادية والاجتماعية والثقافية"
+     "<bdi dir=\"rtl\">إيه هو</bdi> <bdi dir=\"ltr\">(What it is)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">حجر الأساس في البرج كله، وبيغطي الحقوق المدنية والسياسية والاقتصادية والاجتماعية والثقافية</bdi>"
     ],
     [
-     "Who, when, where",
-     "مين وامتى وفين",
-     "The United Nations General Assembly · 10 December 1948 · Paris",
-     "الجمعية العامة للأمم المتحدة · 10 ديسمبر 1948 · باريس"
+     "<bdi dir=\"rtl\">مين وامتى وفين</bdi> <bdi dir=\"ltr\">(Who, when, where)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجمعية العامة للأمم المتحدة · 10 ديسمبر 1948 · باريس</bdi>"
     ],
     [
-     "Its legal value",
-     "قيمته القانونية",
-     "It was issued as a resolution, not a treaty, so it was not binding as a treaty when issued · its principles gained moral, political and legal weight over time",
-     "صدر في صورة قرار مش معاهدة، فكان غير ملزم كمعاهدة عند صدوره · ومبادئه اكتسبت أهمية أخلاقية وسياسية وقانونية مع الوقت"
+     "<bdi dir=\"rtl\">قيمته القانونية</bdi> <bdi dir=\"ltr\">(Its legal value)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">صدر في صورة قرار مش معاهدة، فكان غير ملزم كمعاهدة عند صدوره · ومبادئه اكتسبت أهمية أخلاقية وسياسية وقانونية مع الوقت</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 2: the thirty articles",
-   "ar": "الدور 2: المواد التلاتين"
+   "en": "<bdi dir=\"rtl\">الدور 2: المواد التلاتين</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Articles 1 and 2",
-     "المادتان 1 و2",
-     "The founding principles: all people are born free and equal in dignity and rights, with reason and conscience, and everyone is entitled to the rights without distinction",
-     "المبادئ التأسيسية: كل الناس يولدون أحراراً ومتساوين في الكرامة والحقوق، بالعقل والضمير، ولكل إنسان الحقوق بدون تمييز"
+     "<bdi dir=\"rtl\">المادتان 1 و2</bdi> <bdi dir=\"ltr\">(Articles 1 and 2)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المبادئ التأسيسية: كل الناس يولدون أحراراً ومتساوين في الكرامة والحقوق، بالعقل والضمير، ولكل إنسان الحقوق بدون تمييز</bdi>"
     ],
     [
-     "Articles 3 to 5",
-     "المواد 3 لـ5",
-     "Safety: life, liberty and personal security · the prohibition of slavery and the slave trade · the prohibition of torture and cruel, inhuman or degrading treatment",
-     "السلامة: الحياة والحرية والأمان · حظر الرق وتجارة الرقيق · حظر التعذيب والمعاملة القاسية أو المهينة"
+     "<bdi dir=\"rtl\">المواد 3 لـ5</bdi> <bdi dir=\"ltr\">(Articles 3 to 5)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">السلامة: الحياة والحرية والأمان · حظر الرق وتجارة الرقيق · حظر التعذيب والمعاملة القاسية أو المهينة</bdi>"
     ],
     [
-     "Articles 6 to 11",
-     "المواد 6 لـ11",
-     "Justice: legal personality, equality before the law, access to the courts, the prohibition of arbitrary arrest, and a fair trial",
-     "العدالة: الشخصية القانونية، والمساواة أمام القانون، واللجوء للمحاكم، وحظر الاعتقال التعسفي، والمحاكمة العادلة"
+     "<bdi dir=\"rtl\">المواد 6 لـ11</bdi> <bdi dir=\"ltr\">(Articles 6 to 11)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">العدالة: الشخصية القانونية، والمساواة أمام القانون، واللجوء للمحاكم، وحظر الاعتقال التعسفي، والمحاكمة العادلة</bdi>"
     ],
     [
-     "Articles 12 to 17",
-     "المواد 12 لـ17",
-     "The individual and society: privacy, family, home and correspondence · freedom of movement and leaving and returning to any country · asylum · nationality · marriage and property",
-     "الفرد والمجتمع: الخصوصية والأسرة والمسكن والمراسلات · حرية التنقل ومغادرة البلد والعودة · الملجأ · الجنسية · الزواج والملكية"
+     "<bdi dir=\"rtl\">المواد 12 لـ17</bdi> <bdi dir=\"ltr\">(Articles 12 to 17)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفرد والمجتمع: الخصوصية والأسرة والمسكن والمراسلات · حرية التنقل ومغادرة البلد والعودة · الملجأ · الجنسية · الزواج والملكية</bdi>"
     ],
     [
-     "Articles 18 to 21",
-     "المواد 18 لـ21",
-     "Freedoms: thought, religion and worship · opinion and expression and receiving and imparting information · peaceful assembly and association · participation and elections",
-     "الحريات: الفكر والدين والشعائر · الرأي والتعبير وتلقي المعلومات ونقلها · التجمع السلمي وتكوين الجمعيات · المشاركة والانتخابات"
+     "<bdi dir=\"rtl\">المواد 18 لـ21</bdi> <bdi dir=\"ltr\">(Articles 18 to 21)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الحريات: الفكر والدين والشعائر · الرأي والتعبير وتلقي المعلومات ونقلها · التجمع السلمي وتكوين الجمعيات · المشاركة والانتخابات</bdi>"
     ],
     [
-     "Articles 22 to 27",
-     "المواد 22 لـ27",
-     "Economic, social and cultural: social security, work and fair conditions and equal pay, rest and leisure, an adequate standard of living, education, and cultural life",
-     "الاقتصادية والاجتماعية والثقافية: الضمان الاجتماعي، والعمل وشروطه العادلة والأجر المتساوي، والراحة، ومستوى معيشة ملائم، والتعليم، والحياة الثقافية"
+     "<bdi dir=\"rtl\">المواد 22 لـ27</bdi> <bdi dir=\"ltr\">(Articles 22 to 27)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الاقتصادية والاجتماعية والثقافية: الضمان الاجتماعي، والعمل وشروطه العادلة والأجر المتساوي، والراحة، ومستوى معيشة ملائم، والتعليم، والحياة الثقافية</bdi>"
     ],
     [
-     "Articles 28 to 30",
-     "المواد 28 لـ30",
-     "The closing provisions: a social and international order in which the rights are realised · duties to the community · no interpretation that destroys the rights",
-     "الأحكام الختامية: نظام اجتماعي ودولي تتحقق فيه الحقوق · واجبات الفرد نحو المجتمع · لا تفسير يهدم الحقوق"
+     "<bdi dir=\"rtl\">المواد 28 لـ30</bdi> <bdi dir=\"ltr\">(Articles 28 to 30)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الأحكام الختامية: نظام اجتماعي ودولي تتحقق فيه الحقوق · واجبات الفرد نحو المجتمع · لا تفسير يهدم الحقوق</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 3: the International Bill of Rights",
-   "ar": "الدور 3: الشرعة الدولية"
+   "en": "<bdi dir=\"rtl\">الدور 3: الشرعة الدولية</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The charter",
-     "الشرعة",
-     "The complete set, made of three pillars: the Universal Declaration, the covenant on civil and political rights, and the covenant on economic, social and cultural rights",
-     "المجموعة الكاملة من تلات ركائز: الإعلان العالمي، والعهد المدني والسياسي، والعهد الاقتصادي والاجتماعي والثقافي"
+     "<bdi dir=\"rtl\">الشرعة</bdi> <bdi dir=\"ltr\">(The charter)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المجموعة الكاملة من تلات ركائز: الإعلان العالمي، والعهد المدني والسياسي، والعهد الاقتصادي والاجتماعي والثقافي</bdi>"
     ],
     [
-     "Why covenants came",
-     "ليه جاءت العهود",
-     "The declaration is principles; the covenants turn many of those principles into treaty obligations for the states party to them",
-     "الإعلان مبادئ، والعهود بتحوّل كثير منها لالتزامات تعاهدية على الدول الأطراف"
+     "<bdi dir=\"rtl\">ليه جاءت العهود</bdi> <bdi dir=\"ltr\">(Why covenants came)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الإعلان مبادئ، والعهود بتحوّل كثير منها لالتزامات تعاهدية على الدول الأطراف</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 4: the ICCPR",
-   "ar": "الدور 4: العهد المدني والسياسي"
+   "en": "<bdi dir=\"rtl\">الدور 4: العهد المدني والسياسي</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Adoption",
-     "الاعتماد",
-     "Adopted by the UN General Assembly on 16 December 1966",
-     "اعتمده الجمعية العامة للأمم المتحدة في 16 ديسمبر 1966"
+     "<bdi dir=\"rtl\">الاعتماد</bdi> <bdi dir=\"ltr\">(Adoption)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">اعتمده الجمعية العامة للأمم المتحدة في 16 ديسمبر 1966</bdi>"
     ],
     [
-     "Entry into force",
-     "بدء التنفيذ",
-     "It entered into force in 1976",
-     "دخل حيز التنفيذ عام 1976"
+     "<bdi dir=\"rtl\">بدء التنفيذ</bdi> <bdi dir=\"ltr\">(Entry into force)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">دخل حيز التنفيذ عام 1976</bdi>"
     ],
     [
-     "Its nature",
-     "طبيعته",
-     "A binding international treaty for the states that join it, converting a number of the declaration's principles into legal obligations",
-     "معاهدة دولية ملزمة للدول اللي بتنضم إليها، وبتحوّل عدد من مبادئ الإعلان لالتزامات قانونية"
+     "<bdi dir=\"rtl\">طبيعته</bdi> <bdi dir=\"ltr\">(Its nature)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">معاهدة دولية ملزمة للدول اللي بتنضم إليها، وبتحوّل عدد من مبادئ الإعلان لالتزامات قانونية</bdi>"
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "The declaration",
-    "The covenant"
+    "<bdi dir=\"rtl\">الإعلان</bdi>",
+    "<bdi dir=\"rtl\">العهد</bdi>"
    ],
    "headAr": [
-    "الإعلان",
-    "العهد"
+    "<bdi dir=\"ltr\">The declaration</bdi>",
+    "<bdi dir=\"ltr\">The covenant</bdi>"
    ],
    "rows": [
     [
-     "A resolution of the General Assembly",
-     "An international treaty",
-     "قرار عن الجمعية العامة",
-     "معاهدة دولية"
+     "<bdi dir=\"rtl\">قرار عن الجمعية العامة</bdi>",
+     "<bdi dir=\"rtl\">معاهدة دولية</bdi>",
+     "<bdi dir=\"ltr\">A resolution of the General Assembly</bdi>",
+     "<bdi dir=\"ltr\">An international treaty</bdi>"
     ],
     [
-     "Not binding as a treaty when issued",
-     "Binding on the states that join",
-     "غير ملزم كمعاهدة عند صدوره",
-     "ملزم للدول المنضمة"
+     "<bdi dir=\"rtl\">غير ملزم كمعاهدة عند صدوره</bdi>",
+     "<bdi dir=\"rtl\">ملزم للدول المنضمة</bdi>",
+     "<bdi dir=\"ltr\">Not binding as a treaty when issued</bdi>",
+     "<bdi dir=\"ltr\">Binding on the states that join</bdi>"
     ],
     [
-     "10 December 1948",
-     "16 December 1966, in force 1976",
-     "10 ديسمبر 1948",
-     "16 ديسمبر 1966، ونفّذ 1976"
+     "<bdi dir=\"rtl\">10 ديسمبر 1948</bdi>",
+     "<bdi dir=\"rtl\">16 ديسمبر 1966، ونفّذ 1976</bdi>",
+     "<bdi dir=\"ltr\">10 December 1948</bdi>",
+     "<bdi dir=\"ltr\">16 December 1966, in force 1976</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Eighteen years between the declaration and the covenant, and ten more before the covenant entered into force: principles first, obligations later.",
-   "ar": "تمانية عشر سنة بين الإعلان والعهد، وعشر سنين كمان لحد ما العهد دخل حيز التنفيذ: المبادئ الأول وبعدها الالتزامات."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">تمانية عشر سنة بين الإعلان والعهد، وعشر سنين كمان لحد ما العهد دخل حيز التنفيذ: المبادئ الأول وبعدها الالتزامات.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Calling the declaration a binding treaty",
-   "It was issued as a resolution and was not binding as a treaty.",
-   "صدر كقرار وكان غير ملزم كمعاهدة."
+   "<bdi dir=\"rtl\">غلط: تسمية الإعلان معاهدة ملزمة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: صدر كقرار وكان غير ملزم كمعاهدة.</bdi>"
   ],
   [
-   "Saying the Security Council adopted it",
-   "The General Assembly adopted it.",
-   "الجمعية العامة هي اللي اعتمدته."
+   "<bdi dir=\"rtl\">غلط: القول إن مجلس الأمن هو اللي تبنّاه</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الجمعية العامة هي اللي اعتمدته.</bdi>"
   ],
   [
-   "Putting the place wrong",
-   "Paris, 10 December 1948.",
-   "باريس، 10 ديسمبر 1948."
+   "<bdi dir=\"rtl\">غلط: غلط في مكان الإعلان</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: باريس، 10 ديسمبر 1948.</bdi>"
   ],
   [
-   "Mixing the declaration with the covenant",
-   "The declaration is a resolution; the covenant is a binding treaty.",
-   "الإعلان قرار والعهد معاهدة ملزمة."
+   "<bdi dir=\"rtl\">غلط: خلط الإعلان بالعهد</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الإعلان قرار والعهد معاهدة ملزمة.</bdi>"
   ],
   [
-   "Giving the charter two pillars",
-   "Three: the declaration and two covenants.",
-   "ثلاثة: الإعلان وعهدان."
+   "<bdi dir=\"rtl\">غلط: إدّي الميثاق ركنين</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: ثلاثة: الإعلان وعهدان.</bdi>"
   ],
   [
-   "Putting the covenant's entry into force in 1966",
-   "Adopted 1966, in force 1976.",
-   "اعتُمد 1966 ودخل التنفيذ 1976."
+   "<bdi dir=\"rtl\">غلط: تحديد نفاذ العهد في 1966</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: اعتُمد 1966 ودخل التنفيذ 1976.</bdi>"
   ]
  ],
  "flash": [
   [
-   "Who adopted the Universal Declaration?",
-   "مين اعتمد الإعلان العالمي؟",
-   "The UN General Assembly.",
-   "الجمعية العامة للأمم المتحدة."
+   "<bdi dir=\"rtl\">مين اعتمد الإعلان العالمي؟</bdi>",
+   "<bdi dir=\"rtl\">الجمعية العامة للأمم المتحدة.</bdi>",
+   "",
+   ""
   ],
   [
-   "When and where?",
-   "امتى وفين؟",
-   "10 December 1948, Paris.",
-   "10 ديسمبر 1948، باريس."
+   "<bdi dir=\"rtl\">امتى وفين؟</bdi>",
+   "<bdi dir=\"rtl\">10 ديسمبر 1948، باريس.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many articles?",
-   "كام مادة؟",
-   "Thirty.",
-   "تلاتين."
+   "<bdi dir=\"rtl\">كام مادة؟</bdi>",
+   "<bdi dir=\"rtl\">تلاتين.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the three pillars of the charter?",
-   "إيه ركائز الشرعة التلاتة؟",
-   "The declaration and the two covenants.",
-   "الإعلان والعهدان."
+   "<bdi dir=\"rtl\">إيه ركائز الشرعة التلاتة؟</bdi>",
+   "<bdi dir=\"rtl\">الإعلان والعهدان.</bdi>",
+   "",
+   ""
   ],
   [
-   "When was the ICCPR adopted?",
-   "امتى اعتُمد العهد المدني والسياسي؟",
-   "16 December 1966, in force 1976.",
-   "16 ديسمبر 1966، ونفّذ 1976."
+   "<bdi dir=\"rtl\">امتى اعتُمد العهد المدني والسياسي؟</bdi> <bdi dir=\"ltr\">(ICCPR)</bdi>",
+   "<bdi dir=\"rtl\">16 ديسمبر 1966، ونفّذ 1976.</bdi>",
+   "",
+   ""
   ],
   [
-   "What does Article 5 prohibit?",
-   "المادة 5 بتحظر إيه؟",
-   "Torture and cruel, inhuman or degrading treatment.",
-   "التعذيب والمعاملة القاسية أو المهينة."
+   "<bdi dir=\"rtl\">المادة 5 بتحظر إيه؟</bdi>",
+   "<bdi dir=\"rtl\">التعذيب والمعاملة القاسية أو المهينة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "The Universal Declaration was adopted by",
-   "qAr": "الإعلان العالمي اعتمدته",
+   "q": "<bdi dir=\"rtl\">الإعلان العالمي اعتمدته</bdi>",
+   "qAr": "",
    "opts": [
-    "the General Assembly",
-    "the Court of Justice",
-    "the Security Council",
-    "the Labour Organisation"
+    "<bdi dir=\"rtl\">الجمعية العامة</bdi>",
+    "<bdi dir=\"rtl\">محكمة العدل</bdi>",
+    "<bdi dir=\"rtl\">مجلس الأمن</bdi>",
+    "<bdi dir=\"rtl\">منظمة العمل</bdi>"
    ],
-   "optAr": [
-    "الجمعية العامة",
-    "محكمة العدل",
-    "مجلس الأمن",
-    "منظمة العمل"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "A resolution of the General Assembly.",
-   "exAr": "قرار عن الجمعية العامة."
+   "ex": "<bdi dir=\"rtl\">قرار عن الجمعية العامة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "It was adopted in",
-   "qAr": "اعتُمد في",
+   "q": "<bdi dir=\"rtl\">اعتُمد في</bdi>",
+   "qAr": "",
    "opts": [
-    "New York",
-    "Geneva",
-    "London",
-    "Paris"
+    "<bdi dir=\"rtl\">نيويورك</bdi>",
+    "<bdi dir=\"rtl\">جنيف</bdi>",
+    "<bdi dir=\"rtl\">لندن</bdi>",
+    "<bdi dir=\"rtl\">باريس</bdi>"
    ],
-   "optAr": [
-    "نيويورك",
-    "جنيف",
-    "لندن",
-    "باريس"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "10 December 1948, Paris.",
-   "exAr": "10 ديسمبر 1948، باريس."
+   "ex": "<bdi dir=\"rtl\">10 ديسمبر 1948، باريس.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The declaration was issued as",
-   "qAr": "الإعلان صدر في صورة",
+   "q": "<bdi dir=\"rtl\">الإعلان صدر في صورة</bdi>",
+   "qAr": "",
    "opts": [
-    "a binding treaty",
-    "a national law",
-    "a resolution of the General Assembly",
-    "a court ruling"
+    "<bdi dir=\"rtl\">معاهدة ملزمة</bdi>",
+    "<bdi dir=\"rtl\">قانون وطني</bdi>",
+    "<bdi dir=\"rtl\">قرار عن الجمعية العامة</bdi>",
+    "<bdi dir=\"rtl\">حكم قضائي</bdi>"
    ],
-   "optAr": [
-    "معاهدة ملزمة",
-    "قانون وطني",
-    "قرار عن الجمعية العامة",
-    "حكم قضائي"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Not binding as a treaty when issued.",
-   "exAr": "غير ملزم كمعاهدة عند صدوره."
+   "ex": "<bdi dir=\"rtl\">غير ملزم كمعاهدة عند صدوره.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which article prohibits torture?",
-   "qAr": "أنهي مادة بتحظر التعذيب؟",
+   "q": "<bdi dir=\"rtl\">أنهي مادة بتحظر التعذيب؟</bdi>",
+   "qAr": "",
    "opts": [
-    "Article 12",
-    "Article 3",
-    "Article 26",
-    "Article 5"
+    "<bdi dir=\"rtl\">المادة 12</bdi>",
+    "<bdi dir=\"rtl\">المادة 3</bdi>",
+    "<bdi dir=\"rtl\">المادة 26</bdi>",
+    "<bdi dir=\"rtl\">المادة 5</bdi>"
    ],
-   "optAr": [
-    "المادة 12",
-    "المادة 3",
-    "المادة 26",
-    "المادة 5"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Article 5 covers torture and degrading treatment.",
-   "exAr": "المادة 5 للتعذيب والمعاملة المهينة."
+   "ex": "<bdi dir=\"rtl\">المادة 5 للتعذيب والمعاملة المهينة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The International Bill of Rights has",
-   "qAr": "الشرعة الدولية فيها",
+   "q": "<bdi dir=\"rtl\">الشرعة الدولية فيها</bdi>",
+   "qAr": "",
    "opts": [
-    "four pillars",
-    "two pillars",
-    "five pillars",
-    "three pillars"
+    "<bdi dir=\"rtl\">أربع ركائز</bdi>",
+    "<bdi dir=\"rtl\">ركيزتان</bdi>",
+    "<bdi dir=\"rtl\">خمس ركائز</bdi>",
+    "<bdi dir=\"rtl\">ثلاث ركائز</bdi>"
    ],
-   "optAr": [
-    "أربع ركائز",
-    "ركيزتان",
-    "خمس ركائز",
-    "ثلاث ركائز"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "The declaration and the two covenants.",
-   "exAr": "الإعلان والعهدان."
+   "ex": "<bdi dir=\"rtl\">الإعلان والعهدان.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The ICCPR entered into force in",
-   "qAr": "العهد المدني والسياسي دخل التنفيذ في",
+   "q": "<bdi dir=\"rtl\">العهد المدني والسياسي دخل التنفيذ في</bdi>",
+   "qAr": "",
    "opts": [
-    "1989",
-    "1948",
-    "1966",
-    "1976"
+    "<bdi dir=\"rtl\">1989</bdi>",
+    "<bdi dir=\"rtl\">1948</bdi>",
+    "<bdi dir=\"rtl\">1966</bdi>",
+    "<bdi dir=\"rtl\">1976</bdi>"
    ],
-   "optAr": [
-    "1989",
-    "1948",
-    "1966",
-    "1976"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Adopted 1966, in force 1976.",
-   "exAr": "اعتُمد 1966 ونفّذ 1976."
+   "ex": "<bdi dir=\"rtl\">اعتُمد 1966 ونفّذ 1976.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -29231,346 +29171,316 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Dignity Garden: five beds, each watered. The covenant on economic, social and cultural rights and its dates, progressive realisation, the six core rights with their conditions, how implementation is monitored, and the three specialised treaties for women, children and against torture.",
-   "ar": "حديقة الكرامة: خمس أحواض وكل واحد بيتسقى. العهد الاقتصادي والاجتماعي والثقافي وتواريخه، والإعمال التدريجي، والحقوق الستة الأساسية بشروطها، ومتابعة التنفيذ، والاتفاقيات المتخصصة التلاتة للمرأة والطفل ومناهضة التعذيب."
+   "en": "<bdi dir=\"rtl\">حديقة الكرامة: خمس أحواض وكل واحد بيتسقى. العهد الاقتصادي والاجتماعي والثقافي وتواريخه، والإعمال التدريجي، والحقوق الستة الأساسية بشروطها، ومتابعة التنفيذ، والاتفاقيات المتخصصة التلاتة للمرأة والطفل ومناهضة التعذيب.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Bed 1: the covenant",
-   "ar": "الحوض 1: العهد"
+   "en": "<bdi dir=\"rtl\">الحوض 1: العهد</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "ICESCR",
-     "العهد الاقتصادي والاجتماعي والثقافي",
-     "The covenant that guarantees welfare and dignity: conditions that help a person live",
-     "العهد اللي بيضمن الرفاهية والكرامة: ظروف تساعد الإنسان يعيش"
+     "<bdi dir=\"rtl\">العهد الاقتصادي والاجتماعي والثقافي</bdi> <bdi dir=\"ltr\">(ICESCR)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">العهد اللي بيضمن الرفاهية والكرامة: ظروف تساعد الإنسان يعيش</bdi>"
     ],
     [
-     "Adoption and force",
-     "الاعتماد والتنفيذ",
-     "Adopted 16 December 1966, entered into force in 1976",
-     "اعتُمد 16 ديسمبر 1966 ودخل حيز التنفيذ 1976"
+     "<bdi dir=\"rtl\">الاعتماد والتنفيذ</bdi> <bdi dir=\"ltr\">(Adoption and force)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">اعتُمد 16 ديسمبر 1966 ودخل حيز التنفيذ 1976</bdi>"
     ],
     [
-     "The file's example",
-     "مثال الملف",
-     "A child who does not go to school because basic education is unavailable: the problem is not only education, it is the opportunities behind it",
-     "طفل مش بيروح المدرسة لأن التعليم الأساسي غير متوافر: المشكلة مش في التعليم بس، بل في الفرص اللي وراه"
+     "<bdi dir=\"rtl\">مثال الملف</bdi> <bdi dir=\"ltr\">(The file's example)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">طفل مش بيروح المدرسة لأن التعليم الأساسي غير متوافر: المشكلة مش في التعليم بس، بل في الفرص اللي وراه</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Bed 2: progressive realisation",
-   "ar": "الحوض 2: الإعمال التدريجي"
+   "en": "<bdi dir=\"rtl\">الحوض 2: الإعمال التدريجي</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Progressive realisation",
-     "الإعمال التدريجي",
-     "Some rights need funding, infrastructure and long plans, so they are realised step by step: continuous steps to the maximum of the available resources, which never means neglecting the right",
-     "بعض الحقوق محتاجة تمويل وبنية تحتية وخطط طويلة، فبتتحقق خطوة خطوة: خطوات مستمرة بأقصى ما تسمح به الموارد، ومش معناها إهمال الحق"
+     "<bdi dir=\"rtl\">الإعمال التدريجي</bdi> <bdi dir=\"ltr\">(Progressive realisation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بعض الحقوق محتاجة تمويل وبنية تحتية وخطط طويلة، فبتتحقق خطوة خطوة: خطوات مستمرة بأقصى ما تسمح به الموارد، ومش معناها إهمال الحق</bdi>"
     ],
     [
-     "What counts",
-     "إيه اللي بيتحسب",
-     "Real steps and a continuing plan, not mere promises",
-     "خطوات حقيقية وخطة مستمرة، مش مجرد وعود"
+     "<bdi dir=\"rtl\">إيه اللي بيتحسب</bdi> <bdi dir=\"ltr\">(What counts)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطوات حقيقية وخطة مستمرة، مش مجرد وعود</bdi>"
     ],
     [
-     "An example",
-     "مثال",
-     "Equipping health units in the neediest areas, then widening the services gradually",
-     "تجهيز وحدات صحية في المناطق الأكثر احتياجاً، ثم توسيع الخدمات تدريجياً"
+     "<bdi dir=\"rtl\">مثال</bdi> <bdi dir=\"ltr\">(An example)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تجهيز وحدات صحية في المناطق الأكثر احتياجاً، ثم توسيع الخدمات تدريجياً</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Bed 3: the six core rights",
-   "ar": "الحوض 3: الحقوق الستة"
+   "en": "<bdi dir=\"rtl\">الحوض 3: الحقوق الستة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The right to work",
-     "الحق في العمل",
-     "Everyone has the chance to earn a living by work they freely choose or accept, with a fair wage, suitable hours, rest, and equal pay for equal work",
-     "لكل شخص فرصة يكسب رزقه من عمل يختاره بحرية، بأجر منصف وساعات مناسبة وراحة ومساواة في الأجر عند العمل المتساوي"
+     "<bdi dir=\"rtl\">الحق في العمل</bdi> <bdi dir=\"ltr\">(The right to work)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لكل شخص فرصة يكسب رزقه من عمل يختاره بحرية، بأجر منصف وساعات مناسبة وراحة ومساواة في الأجر عند العمل المتساوي</bdi>"
     ],
     [
-     "Social security and the family",
-     "الضمان الاجتماعي والأسرة",
-     "Support at retirement or injury at work, easing conditions that stop a person earning; and protecting the family, mothers and children",
-     "مساعدة عند التقاعد أو الإصابة، وتخفيف الظروف اللي بتمنع كسب الدخل، وحماية الأسرة والأطفال"
+     "<bdi dir=\"rtl\">الضمان الاجتماعي والأسرة</bdi> <bdi dir=\"ltr\">(Social security and the family)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مساعدة عند التقاعد أو الإصابة، وتخفيف الظروف اللي بتمنع كسب الدخل، وحماية الأسرة والأطفال</bdi>"
     ],
     [
-     "A decent standard of living",
-     "مستوى المعيشة اللائق",
-     "Adequate food, clothing, suitable housing, and continuous work to improve living conditions",
-     "غذاء كافٍ، وملبس، ومسكن ملائم، وعمل مستمر على تحسين ظروف المعيشة"
+     "<bdi dir=\"rtl\">مستوى المعيشة اللائق</bdi> <bdi dir=\"ltr\">(A decent standard of living)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">غذاء كافٍ، وملبس، ومسكن ملائم، وعمل مستمر على تحسين ظروف المعيشة</bdi>"
     ],
     [
-     "The right to health",
-     "الحق في الصحة",
-     "Seeking the highest attainable level of physical and mental health: medical services, fighting epidemics, and improving the work environment",
-     "السعي لأعلى مستوى ممكن من الصحة البدنية والعقلية: خدمات طبية، ومكافحة الأوبئة، وتحسين بيئة العمل"
+     "<bdi dir=\"rtl\">الحق في الصحة</bdi> <bdi dir=\"ltr\">(The right to health)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">السعي لأعلى مستوى ممكن من الصحة البدنية والعقلية: خدمات طبية، ومكافحة الأوبئة، وتحسين بيئة العمل</bdi>"
     ],
     [
-     "The right to education",
-     "الحق في التعليم",
-     "Education develops the person and their capacities; primary education is compulsory and free, and the higher stages are made available gradually",
-     "التعليم بينمّي الشخصية والقدرات، والابتدائي إلزامي ومجاني، والمراحل الأعلى بتتاح تدريجياً"
+     "<bdi dir=\"rtl\">الحق في التعليم</bdi> <bdi dir=\"ltr\">(The right to education)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التعليم بينمّي الشخصية والقدرات، والابتدائي إلزامي ومجاني، والمراحل الأعلى بتتاح تدريجياً</bdi>"
     ],
     [
-     "Cultural life",
-     "الحياة الثقافية",
-     "Taking part in cultural life and enjoying its benefits",
-     "المشاركة في الحياة الثقافية والانتفاع بثمارها"
+     "<bdi dir=\"rtl\">الحياة الثقافية</bdi> <bdi dir=\"ltr\">(Cultural life)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المشاركة في الحياة الثقافية والانتفاع بثمارها</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Bed 4: monitoring",
-   "ar": "الحوض 4: المتابعة"
+   "en": "<bdi dir=\"rtl\">الحوض 4: المتابعة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Periodic reports",
-     "التقارير الدورية",
-     "States submit reports showing the steps they took and the progress made, and the committee on economic, social and cultural rights reviews them",
-     "الدول بتقدم تقارير توضح الخطوات اللي اتخذتها والتقدم اللي حصل، ولجنة الحقوق الاقتصادية والاجتماعية والثقافية بتراجعها"
+     "<bdi dir=\"rtl\">التقارير الدورية</bdi> <bdi dir=\"ltr\">(Periodic reports)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الدول بتقدم تقارير توضح الخطوات اللي اتخذتها والتقدم اللي حصل، ولجنة الحقوق الاقتصادية والاجتماعية والثقافية بتراجعها</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Bed 5: the specialised treaties",
-   "ar": "الحوض 5: الاتفاقيات المتخصصة"
+   "en": "<bdi dir=\"rtl\">الحوض 5: الاتفاقيات المتخصصة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "CEDAW",
-     "اتفاقية القضاء على التمييز ضد المرأة",
-     "Real equality between women and men in political, social and economic life, and confronting all forms of discrimination against women",
-     "مساواة فعلية بين المرأة والرجل في الحياة السياسية والاجتماعية والاقتصادية، ومواجهة كل صور التمييز ضدها"
+     "<bdi dir=\"rtl\">اتفاقية القضاء على التمييز ضد المرأة</bdi> <bdi dir=\"ltr\">(CEDAW)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مساواة فعلية بين المرأة والرجل في الحياة السياسية والاجتماعية والاقتصادية، ومواجهة كل صور التمييز ضدها</bdi>"
     ],
     [
-     "CRC",
-     "اتفاقية حقوق الطفل",
-     "The child's survival, growth and protection, and in any decision about a child's education or care the child's safety and needs come first",
-     "بقاء الطفل ونموه وحمايته، وفي أي قرار عن تعليمه أو رعايته سلامته واحتياجاته تيجي الأول"
+     "<bdi dir=\"rtl\">اتفاقية حقوق الطفل</bdi> <bdi dir=\"ltr\">(CRC)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بقاء الطفل ونموه وحمايته، وفي أي قرار عن تعليمه أو رعايته سلامته واحتياجاته تيجي الأول</bdi>"
     ],
     [
-     "CAT",
-     "اتفاقية مناهضة التعذيب",
-     "Preventing torture and other cruel, inhuman or degrading treatment or punishment · torture cannot be justified by exceptional circumstances such as war",
-     "منع التعذيب وغيره من المعاملة أو العقوبة القاسية أو المهينة · والتعذيب مبيتبررش بظروف استثنائية زي الحرب"
+     "<bdi dir=\"rtl\">اتفاقية مناهضة التعذيب</bdi> <bdi dir=\"ltr\">(CAT)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">منع التعذيب وغيره من المعاملة أو العقوبة القاسية أو المهينة · والتعذيب مبيتبررش بظروف استثنائية زي الحرب</bdi>"
     ],
     [
-     "Why specialised treaties",
-     "ليه اتفاقيات متخصصة",
-     "The general covenants are the big garden; the specialised treaties are beds for particular groups, with more precise obligations",
-     "العهود العامة هي الحديقة الكبيرة، والاتفاقيات المتخصصة أحواض لفئات معينة بالتزامات أدق"
+     "<bdi dir=\"rtl\">ليه اتفاقيات متخصصة</bdi> <bdi dir=\"ltr\">(Why specialised treaties)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">العهود العامة هي الحديقة الكبيرة، والاتفاقيات المتخصصة أحواض لفئات معينة بالتزامات أدق</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Reading progressive realisation as postponing the right",
-   "It means real continuous steps with the maximum available resources.",
-   "خطوات فعلية مستمرة بأقصى الموارد المتاحة."
+   "<bdi dir=\"rtl\">غلط: فهم الإعمال التدريجي إنه تأجيل للحق</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: خطوات فعلية مستمرة بأقصى الموارد المتاحة.</bdi>"
   ],
   [
-   "Making primary education gradual",
-   "Primary education is compulsory and free.",
-   "الابتدائي إلزامي ومجاني."
+   "<bdi dir=\"rtl\">غلط: خلي التعليم الابتدائي تدريجي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الابتدائي إلزامي ومجاني.</bdi>"
   ],
   [
-   "Putting the covenant's adoption in 1948",
-   "Adopted 1966, in force 1976.",
-   "اعتُمد 1966 ونفّذ 1976."
+   "<bdi dir=\"rtl\">غلط: تحديد اعتماد العهد في 1948</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: اعتُمد 1966 ونفّذ 1976.</bdi>"
   ],
   [
-   "Justifying torture in war",
-   "Torture is never justified by exceptional circumstances.",
-   "التعذيب مبيتبررش بظروف استثنائية."
+   "<bdi dir=\"rtl\">غلط: تبرير التعذيب في الحرب</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: التعذيب مبيتبررش بظروف استثنائية.</bdi>"
   ],
   [
-   "Calling the committee the Security Council",
-   "The committee on economic, social and cultural rights reviews the reports.",
-   "لجنة الحقوق الاقتصادية والاجتماعية والثقافية هي اللي بتراجع."
+   "<bdi dir=\"rtl\">غلط: تسمية اللجنة مجلس الأمن</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: لجنة الحقوق الاقتصادية والاجتماعية والثقافية هي اللي بتراجع.</bdi>"
   ],
   [
-   "Treating the specialised treaties as replacements",
-   "They sit beside the general covenants for particular groups.",
-   "بيجوا جنب العهود العامة لفئات معينة."
+   "<bdi dir=\"rtl\">غلط: اعتبار المعاهدات المتخصصة بدائل</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بيجوا جنب العهود العامة لفئات معينة.</bdi>"
   ]
  ],
  "flash": [
   [
-   "When was the ICESCR adopted?",
-   "امتى اعتُمد العهد الاقتصادي والاجتماعي؟",
-   "16 December 1966, in force 1976.",
-   "16 ديسمبر 1966، ونفّذ 1976."
+   "<bdi dir=\"rtl\">امتى اعتُمد العهد الاقتصادي والاجتماعي؟</bdi> <bdi dir=\"ltr\">(ICESCR)</bdi>",
+   "<bdi dir=\"rtl\">16 ديسمبر 1966، ونفّذ 1976.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is progressive realisation?",
-   "إيه الإعمال التدريجي؟",
-   "Continuous steps to the maximum of available resources, not neglect.",
-   "خطوات مستمرة بأقصى الموارد، مش إهمال."
+   "<bdi dir=\"rtl\">إيه الإعمال التدريجي؟</bdi>",
+   "<bdi dir=\"rtl\">خطوات مستمرة بأقصى الموارد، مش إهمال.</bdi>",
+   "",
+   ""
   ],
   [
-   "What does the covenant say about primary education?",
-   "العهد بيقول إيه عن التعليم الابتدائي؟",
-   "It is compulsory and free.",
-   "إلزامي ومجاني."
+   "<bdi dir=\"rtl\">العهد بيقول إيه عن التعليم الابتدائي؟</bdi>",
+   "<bdi dir=\"rtl\">إلزامي ومجاني.</bdi>",
+   "",
+   ""
   ],
   [
-   "Who reviews the states' reports?",
-   "مين بيراجع تقارير الدول؟",
-   "The committee on economic, social and cultural rights.",
-   "لجنة الحقوق الاقتصادية والاجتماعية والثقافية."
+   "<bdi dir=\"rtl\">مين بيراجع تقارير الدول؟</bdi>",
+   "<bdi dir=\"rtl\">لجنة الحقوق الاقتصادية والاجتماعية والثقافية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is CEDAW about?",
-   "اتفاقية المرأة عن إيه؟",
-   "Real equality and confronting discrimination against women.",
-   "مساواة فعلية ومواجهة التمييز ضد المرأة."
+   "<bdi dir=\"rtl\">اتفاقية المرأة عن إيه؟</bdi> <bdi dir=\"ltr\">(CEDAW)</bdi>",
+   "<bdi dir=\"rtl\">مساواة فعلية ومواجهة التمييز ضد المرأة.</bdi>",
+   "",
+   ""
   ],
   [
-   "Can war justify torture?",
-   "الحرب بتبرر التعذيب؟",
-   "No, never.",
-   "لا، أبداً."
+   "<bdi dir=\"rtl\">الحرب بتبرر التعذيب؟</bdi>",
+   "<bdi dir=\"rtl\">لا، أبداً.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "The ICESCR was adopted in",
-   "qAr": "العهد الاقتصادي والاجتماعي اعتُمد في",
+   "q": "<bdi dir=\"rtl\">العهد الاقتصادي والاجتماعي اعتُمد في</bdi>",
+   "qAr": "",
    "opts": [
-    "1948",
-    "1989",
-    "1966",
-    "1976"
+    "<bdi dir=\"rtl\">1948</bdi>",
+    "<bdi dir=\"rtl\">1989</bdi>",
+    "<bdi dir=\"rtl\">1966</bdi>",
+    "<bdi dir=\"rtl\">1976</bdi>"
    ],
-   "optAr": [
-    "1948",
-    "1989",
-    "1966",
-    "1976"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "16 December 1966, in force 1976.",
-   "exAr": "16 ديسمبر 1966، ونفّذ 1976."
+   "ex": "<bdi dir=\"rtl\">16 ديسمبر 1966، ونفّذ 1976.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Progressive realisation means",
-   "qAr": "الإعمال التدريجي يعني",
+   "q": "<bdi dir=\"rtl\">الإعمال التدريجي يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "continuous steps with the maximum available resources",
-    "neglecting the right",
-    "promises only",
-    "postponing without a plan"
+    "<bdi dir=\"rtl\">خطوات مستمرة بأقصى الموارد المتاحة</bdi>",
+    "<bdi dir=\"rtl\">إهمال الحق</bdi>",
+    "<bdi dir=\"rtl\">وعود فقط</bdi>",
+    "<bdi dir=\"rtl\">تأجيل بلا خطة</bdi>"
    ],
-   "optAr": [
-    "خطوات مستمرة بأقصى الموارد المتاحة",
-    "إهمال الحق",
-    "وعود فقط",
-    "تأجيل بلا خطة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Real steps and a continuing plan.",
-   "exAr": "خطوات حقيقية وخطة مستمرة."
+   "ex": "<bdi dir=\"rtl\">خطوات حقيقية وخطة مستمرة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Primary education in the covenant is",
-   "qAr": "التعليم الابتدائي في العهد",
+   "q": "<bdi dir=\"rtl\">التعليم الابتدائي في العهد</bdi>",
+   "qAr": "",
    "opts": [
-    "not mentioned",
-    "optional and paid",
-    "compulsory and free",
-    "gradual"
+    "<bdi dir=\"rtl\">غير مذكور</bdi>",
+    "<bdi dir=\"rtl\">اختياري ومدفوع</bdi>",
+    "<bdi dir=\"rtl\">إلزامي ومجاني</bdi>",
+    "<bdi dir=\"rtl\">تدريجي</bdi>"
    ],
-   "optAr": [
-    "غير مذكور",
-    "اختياري ومدفوع",
-    "إلزامي ومجاني",
-    "تدريجي"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "The covenant states it clearly.",
-   "exAr": "العهد بينص على كده."
+   "ex": "<bdi dir=\"rtl\">العهد بينص على كده.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Social security helps a person",
-   "qAr": "الضمان الاجتماعي بيساعد الشخص",
+   "q": "<bdi dir=\"rtl\">الضمان الاجتماعي بيساعد الشخص</bdi>",
+   "qAr": "",
    "opts": [
-    "in organising competition",
-    "at retirement or injury",
-    "in appointing judges",
-    "in raising taxes"
+    "<bdi dir=\"rtl\">في تنظيم المنافسة</bdi>",
+    "<bdi dir=\"rtl\">عند التقاعد أو الإصابة</bdi>",
+    "<bdi dir=\"rtl\">في تعيين القضاة</bdi>",
+    "<bdi dir=\"rtl\">في رفع الضرائب</bdi>"
    ],
-   "optAr": [
-    "في تنظيم المنافسة",
-    "عند التقاعد أو الإصابة",
-    "في تعيين القضاة",
-    "في رفع الضرائب"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "It eases conditions that stop earning.",
-   "exAr": "بيخفف الظروف اللي بتمنع كسب الدخل."
+   "ex": "<bdi dir=\"rtl\">بيخفف الظروف اللي بتمنع كسب الدخل.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The right to health means seeking",
-   "qAr": "الحق في الصحة يعني السعي لـ",
+   "q": "<bdi dir=\"rtl\">الحق في الصحة يعني السعي لـ</bdi>",
+   "qAr": "",
    "opts": [
-    "physical health only",
-    "private treatment only",
-    "the lowest level",
-    "the highest attainable level of physical and mental health"
+    "<bdi dir=\"rtl\">الصحة البدنية فقط</bdi>",
+    "<bdi dir=\"rtl\">العلاج الخاص فقط</bdi>",
+    "<bdi dir=\"rtl\">أدنى مستوى</bdi>",
+    "<bdi dir=\"rtl\">أعلى مستوى ممكن من الصحة البدنية والعقلية</bdi>"
    ],
-   "optAr": [
-    "الصحة البدنية فقط",
-    "العلاج الخاص فقط",
-    "أدنى مستوى",
-    "أعلى مستوى ممكن من الصحة البدنية والعقلية"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Physical and mental, to the highest attainable level.",
-   "exAr": "بدنية وعقلية لأعلى مستوى ممكن."
+   "ex": "<bdi dir=\"rtl\">بدنية وعقلية لأعلى مستوى ممكن.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Torture in exceptional circumstances is",
-   "qAr": "التعذيب في الظروف الاستثنائية",
+   "q": "<bdi dir=\"rtl\">التعذيب في الظروف الاستثنائية</bdi>",
+   "qAr": "",
    "opts": [
-    "sometimes justified",
-    "up to the state",
-    "always justified",
-    "never justified"
+    "<bdi dir=\"rtl\">مبرر أحياناً</bdi>",
+    "<bdi dir=\"rtl\">حسب الدولة</bdi>",
+    "<bdi dir=\"rtl\">مبرر دائماً</bdi>",
+    "<bdi dir=\"rtl\">مبيتبررش أبداً</bdi>"
    ],
-   "optAr": [
-    "مبرر أحياناً",
-    "حسب الدولة",
-    "مبرر دائماً",
-    "مبيتبررش أبداً"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "CAT forbids any justification, even war.",
-   "exAr": "اتفاقية مناهضة التعذيب بتمنع أي تبرير حتى الحرب."
+   "ex": "<bdi dir=\"rtl\">اتفاقية مناهضة التعذيب بتمنع أي تبرير حتى الحرب.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -29580,333 +29490,303 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "Captain Dignity, issue four: five episodes, one right each. Life and human dignity, liberty and personal security with the three detainee guarantees, expression and assembly and belief with their limits, justice and equality with the elements of a fair trial, then the economic and social rights and how they all connect.",
-   "ar": "الكابتن كرامة، العدد الرابع: خمس حلقات، حق في كل واحدة. الحياة والكرامة الإنسانية، والحرية والأمان الشخصي بضمانات المحتجز التلاتة، والتعبير والتجمع والاعتقاد بحدودها، والعدالة والمساواة بعناصر المحاكمة العادلة، وبعدها الحقوق الاقتصادية والاجتماعية وترابطها."
+   "en": "<bdi dir=\"rtl\">الكابتن كرامة، العدد الرابع: خمس حلقات، حق في كل واحدة. الحياة والكرامة الإنسانية، والحرية والأمان الشخصي بضمانات المحتجز التلاتة، والتعبير والتجمع والاعتقاد بحدودها، والعدالة والمساواة بعناصر المحاكمة العادلة، وبعدها الحقوق الاقتصادية والاجتماعية وترابطها.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Episode 1: life and dignity",
-   "ar": "الحلقة 1: الحياة والكرامة"
+   "en": "<bdi dir=\"rtl\">الحلقة 1: الحياة والكرامة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The right to life",
-     "الحق في الحياة",
-     "An inherent, fundamental right protected by the state and society through the law: it includes preventing killing and protecting people from violence",
-     "حق أصيل وأساسي بتحميه الدولة والمجتمع بالقانون: ويشمل منع القتل وحماية الأفراد من العنف"
+     "<bdi dir=\"rtl\">الحق في الحياة</bdi> <bdi dir=\"ltr\">(The right to life)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">حق أصيل وأساسي بتحميه الدولة والمجتمع بالقانون: ويشمل منع القتل وحماية الأفراد من العنف</bdi>"
     ],
     [
-     "Human dignity",
-     "الكرامة الإنسانية",
-     "Every person has value in themselves, not as a tool for someone else's end, and must be respected and never degraded",
-     "لكل إنسان قيمة في ذاته، مش أداة لغاية حد تاني، ولازم يُحترم وميتذلش"
+     "<bdi dir=\"rtl\">الكرامة الإنسانية</bdi> <bdi dir=\"ltr\">(Human dignity)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لكل إنسان قيمة في ذاته، مش أداة لغاية حد تاني، ولازم يُحترم وميتذلش</bdi>"
     ],
     [
-     "Dignity behind bars",
-     "الكرامة حتى مع المحتجز",
-     "No insult, no humiliation, and no physical or psychological torture, even for a detained person",
-     "لا إهانة ولا إذلال ولا تعذيب جسدي أو نفسي، حتى لو الشخص محتجز"
+     "<bdi dir=\"rtl\">الكرامة حتى مع المحتجز</bdi> <bdi dir=\"ltr\">(Dignity behind bars)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لا إهانة ولا إذلال ولا تعذيب جسدي أو نفسي، حتى لو الشخص محتجز</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Episode 2: liberty and security",
-   "ar": "الحلقة 2: الحرية والأمان"
+   "en": "<bdi dir=\"rtl\">الحلقة 2: الحرية والأمان</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "No arbitrary arrest",
-     "حظر القبض التعسفي",
-     "No person may be arrested, imprisoned or exiled arbitrarily: arrest and detention procedures must follow the law",
-     "لا يجوز القبض على أي إنسان أو حبسه أو نفيه تعسفياً: وإجراءات القبض والاحتجاز لازم تكون وفق القانون"
+     "<bdi dir=\"rtl\">حظر القبض التعسفي</bdi> <bdi dir=\"ltr\">(No arbitrary arrest)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لا يجوز القبض على أي إنسان أو حبسه أو نفيه تعسفياً: وإجراءات القبض والاحتجاز لازم تكون وفق القانون</bdi>"
     ],
     [
-     "The three guarantees",
-     "ضمانات المحتجز التلاتة",
-     "Knowing the reasons for detention, appearing before an independent and impartial judge, and contacting a lawyer",
-     "معرفة أسباب التوقيف، والمثول أمام قاضٍ مستقل ومحايد، والتواصل مع محامٍ"
+     "<bdi dir=\"rtl\">ضمانات المحتجز التلاتة</bdi> <bdi dir=\"ltr\">(The three guarantees)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">معرفة أسباب التوقيف، والمثول أمام قاضٍ مستقل ومحايد، والتواصل مع محامٍ</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Episode 3: expression, assembly, belief",
-   "ar": "الحلقة 3: التعبير والتجمع والاعتقاد"
+   "en": "<bdi dir=\"rtl\">الحلقة 3: التعبير والتجمع والاعتقاد</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Freedom of expression",
-     "حرية الرأي والتعبير",
-     "Seeking, receiving and imparting information and opinions by any means: oral, written or electronic",
-     "طلب المعلومات وتلقيها ونقلها بأي وسيلة: شفوية أو كتابية أو إلكترونية"
+     "<bdi dir=\"rtl\">حرية الرأي والتعبير</bdi> <bdi dir=\"ltr\">(Freedom of expression)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">طلب المعلومات وتلقيها ونقلها بأي وسيلة: شفوية أو كتابية أو إلكترونية</bdi>"
     ],
     [
-     "Its limits",
-     "حدودها",
-     "It is not absolute: it is exercised with respect for the rights and reputations of others and within the legal limits related to national security",
-     "مش مطلقة: بتُمارَس مع احترام حقوق الآخرين وسمعتهم، وفي الحدود القانونية المتعلقة بالأمن القومي"
+     "<bdi dir=\"rtl\">حدودها</bdi> <bdi dir=\"ltr\">(Its limits)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مش مطلقة: بتُمارَس مع احترام حقوق الآخرين وسمعتهم، وفي الحدود القانونية المتعلقة بالأمن القومي</bdi>"
     ],
     [
-     "Assembly and belief",
-     "التجمع والاعتقاد",
-     "Peaceful assembly and participation in meetings and demonstrations, and freedom of thought, religion and conscience, held and shown individually or collectively",
-     "التجمع السلمي والمشاركة في الاجتماعات والتظاهرات، وحرية الفكر والدين والوجدان، فردياً أو جماعياً"
+     "<bdi dir=\"rtl\">التجمع والاعتقاد</bdi> <bdi dir=\"ltr\">(Assembly and belief)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التجمع السلمي والمشاركة في الاجتماعات والتظاهرات، وحرية الفكر والدين والوجدان، فردياً أو جماعياً</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Episode 4: justice and equality",
-   "ar": "الحلقة 4: العدالة والمساواة"
+   "en": "<bdi dir=\"rtl\">الحلقة 4: العدالة والمساواة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Equality",
-     "المساواة",
-     "Legal protection for everyone equally, with no discrimination by race, sex, language or religion",
-     "حماية قانونية للكل بالتساوي، بدون تمييز بالعرق أو الجنس أو اللغة أو الدين"
+     "<bdi dir=\"rtl\">المساواة</bdi> <bdi dir=\"ltr\">(Equality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">حماية قانونية للكل بالتساوي، بدون تمييز بالعرق أو الجنس أو اللغة أو الدين</bdi>"
     ],
     [
-     "The presumption of innocence",
-     "قرينة البراءة",
-     "The accused is innocent until proven guilty, and is not treated as convicted before the ruling",
-     "المتهم بريء حتى تثبت إدانته، ومش بيتعامل كمدان قبل الحكم"
+     "<bdi dir=\"rtl\">قرينة البراءة</bdi> <bdi dir=\"ltr\">(The presumption of innocence)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المتهم بريء حتى تثبت إدانته، ومش بيتعامل كمدان قبل الحكم</bdi>"
     ],
     [
-     "The fair trial",
-     "المحاكمة العادلة",
-     "The presumption of innocence, defending oneself, a public trial, and the right to appeal",
-     "قرينة البراءة، والدفاع عن النفس، والمحاكمة العلنية، والاستئناف"
+     "<bdi dir=\"rtl\">المحاكمة العادلة</bdi> <bdi dir=\"ltr\">(The fair trial)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">قرينة البراءة، والدفاع عن النفس، والمحاكمة العلنية، والاستئناف</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Episode 5: the economic and social rights",
-   "ar": "الحلقة 5: الحقوق الاقتصادية والاجتماعية"
+   "en": "<bdi dir=\"rtl\">الحلقة 5: الحقوق الاقتصادية والاجتماعية</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Education",
-     "التعليم",
-     "Free and compulsory education in the basic stages",
-     "تعليم مجاني وإلزامي في المراحل الأساسية"
+     "<bdi dir=\"rtl\">التعليم</bdi> <bdi dir=\"ltr\">(Education)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تعليم مجاني وإلزامي في المراحل الأساسية</bdi>"
     ],
     [
-     "Health",
-     "الصحة",
-     "Enjoying the highest attainable level of physical and mental health",
-     "التمتع بأعلى مستوى ممكن من الصحة البدنية والعقلية"
+     "<bdi dir=\"rtl\">الصحة</bdi> <bdi dir=\"ltr\">(Health)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التمتع بأعلى مستوى ممكن من الصحة البدنية والعقلية</bdi>"
     ],
     [
-     "Connected rights",
-     "الحقوق مترابطة",
-     "Life and dignity are the base, and the rest of the rights move with them, integrated and interdependent",
-     "الحياة والكرامة هما الأساس، وباقي الحقوق ماشية معاهم متكاملة ومترابطة"
+     "<bdi dir=\"rtl\">الحقوق مترابطة</bdi> <bdi dir=\"ltr\">(Connected rights)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الحياة والكرامة هما الأساس، وباقي الحقوق ماشية معاهم متكاملة ومترابطة</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Expression is not absolute, and dignity does not stop at the prison door: a detained person keeps their value and their protection from torture.",
-   "ar": "التعبير مش مطلق، والكرامة مبتوقفش عند باب السجن: المحتجز محتفظ بقيمته وحمايته من التعذيب."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">التعبير مش مطلق، والكرامة مبتوقفش عند باب السجن: المحتجز محتفظ بقيمته وحمايته من التعذيب.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Treating expression as absolute",
-   "It is exercised with respect for others' rights and the legal limits.",
-   "بتُمارَس مع احترام حقوق الآخرين والحدود القانونية."
+   "<bdi dir=\"rtl\">غلط: اعتبار التعبير مطلق</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بتُمارَس مع احترام حقوق الآخرين والحدود القانونية.</bdi>"
   ],
   [
-   "Allowing torture of a suspect",
-   "No insult or torture, even for a detained person.",
-   "لا إهانة ولا تعذيب حتى للمحتجز."
+   "<bdi dir=\"rtl\">غلط: السماح بتعذيب مشتبه فيه</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: لا إهانة ولا تعذيب حتى للمحتجز.</bdi>"
   ],
   [
-   "Holding someone without a reason",
-   "Detention follows the law, with reasons, a judge and a lawyer.",
-   "الاحتجاز وفق القانون، بسبب وقاضٍ ومحامٍ."
+   "<bdi dir=\"rtl\">غلط: حبس حد من غير سبب</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الاحتجاز وفق القانون، بسبب وقاضٍ ومحامٍ.</bdi>"
   ],
   [
-   "Treating the accused as convicted",
-   "The presumption of innocence protects them until the ruling.",
-   "قرينة البراءة بتحميه لحد الحكم."
+   "<bdi dir=\"rtl\">غلط: التعامل مع المتهم كأنه مُدان</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: قرينة البراءة بتحميه لحد الحكم.</bdi>"
   ],
   [
-   "Thinking dignity belongs only to the innocent",
-   "Every person has value in themselves.",
-   "لكل إنسان قيمة في ذاته."
+   "<bdi dir=\"rtl\">غلط: الاعتقاد إن الكرامة للمبريء بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: لكل إنسان قيمة في ذاته.</bdi>"
   ],
   [
-   "Separating the rights from each other",
-   "They are integrated and interdependent, with life and dignity as the base.",
-   "متكاملة ومترابطة، والحياة والكرامة الأساس."
+   "<bdi dir=\"rtl\">غلط: فصل الحقوق عن بعضها</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: متكاملة ومترابطة، والحياة والكرامة الأساس.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What does human dignity mean?",
-   "الكرامة الإنسانية معناها إيه؟",
-   "Every person has value in themselves, not as a means to an end.",
-   "لكل إنسان قيمة في ذاته، مش وسيلة لغاية."
+   "<bdi dir=\"rtl\">الكرامة الإنسانية معناها إيه؟</bdi>",
+   "<bdi dir=\"rtl\">لكل إنسان قيمة في ذاته، مش وسيلة لغاية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the three detainee guarantees?",
-   "إيه ضمانات المحتجز التلاتة؟",
-   "Knowing the reasons, appearing before a judge, and contacting a lawyer.",
-   "معرفة السبب، والمثول أمام قاضٍ، والتواصل مع محامٍ."
+   "<bdi dir=\"rtl\">إيه ضمانات المحتجز التلاتة؟</bdi>",
+   "<bdi dir=\"rtl\">معرفة السبب، والمثول أمام قاضٍ، والتواصل مع محامٍ.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the limits of expression?",
-   "إيه حدود التعبير؟",
-   "Respecting others' rights and reputation, and the legal limits of national security.",
-   "احترام حقوق الآخرين والحدود القانونية للأمن القومي."
+   "<bdi dir=\"rtl\">إيه حدود التعبير؟</bdi>",
+   "<bdi dir=\"rtl\">احترام حقوق الآخرين والحدود القانونية للأمن القومي.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the presumption of innocence?",
-   "إيه قرينة البراءة؟",
-   "The accused is innocent until proven guilty.",
-   "المتهم بريء حتى تثبت إدانته."
+   "<bdi dir=\"rtl\">إيه قرينة البراءة؟</bdi>",
+   "<bdi dir=\"rtl\">المتهم بريء حتى تثبت إدانته.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the fair trial elements?",
-   "إيه عناصر المحاكمة العادلة؟",
-   "Innocence, defence, a public trial, and appeal.",
-   "البراءة، والدفاع، والعلنية، والاستئناف."
+   "<bdi dir=\"rtl\">إيه عناصر المحاكمة العادلة؟</bdi>",
+   "<bdi dir=\"rtl\">البراءة، والدفاع، والعلنية، والاستئناف.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the base of the connected rights?",
-   "إيه أساس الحقوق المترابطة؟",
-   "Life and dignity.",
-   "الحياة والكرامة."
+   "<bdi dir=\"rtl\">إيه أساس الحقوق المترابطة؟</bdi>",
+   "<bdi dir=\"rtl\">الحياة والكرامة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Which right is inherent and fundamental?",
-   "qAr": "أنهي حق أصيل وأساسي؟",
+   "q": "<bdi dir=\"rtl\">أنهي حق أصيل وأساسي؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the right to life",
-    "the right to housing",
-    "the right to education",
-    "the right to work"
+    "<bdi dir=\"rtl\">الحق في الحياة</bdi>",
+    "<bdi dir=\"rtl\">الحق في السكن</bdi>",
+    "<bdi dir=\"rtl\">الحق في التعليم</bdi>",
+    "<bdi dir=\"rtl\">الحق في العمل</bdi>"
    ],
-   "optAr": [
-    "الحق في الحياة",
-    "الحق في السكن",
-    "الحق في التعليم",
-    "الحق في العمل"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Life comes before the rest.",
-   "exAr": "الحياة قبل الباقي."
+   "ex": "<bdi dir=\"rtl\">الحياة قبل الباقي.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Human dignity means",
-   "qAr": "الكرامة الإنسانية معناها",
+   "q": "<bdi dir=\"rtl\">الكرامة الإنسانية معناها</bdi>",
+   "qAr": "",
    "opts": [
-    "everyone must agree",
-    "every person has value in themselves",
-    "a detainee may be humiliated",
-    "rights belong to the innocent only"
+    "<bdi dir=\"rtl\">لازم الكل يوافق</bdi>",
+    "<bdi dir=\"rtl\">لكل إنسان قيمة في ذاته</bdi>",
+    "<bdi dir=\"rtl\">يجوز إهانة المحتجز</bdi>",
+    "<bdi dir=\"rtl\">الحقوق للأبرياء فقط</bdi>"
    ],
-   "optAr": [
-    "لازم الكل يوافق",
-    "لكل إنسان قيمة في ذاته",
-    "يجوز إهانة المحتجز",
-    "الحقوق للأبرياء فقط"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Value in oneself, not as a tool.",
-   "exAr": "قيمة في الذات مش أداة."
+   "ex": "<bdi dir=\"rtl\">قيمة في الذات مش أداة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which practice contradicts human dignity?",
-   "qAr": "أنهي ممارسة تتعارض مع الكرامة؟",
+   "q": "<bdi dir=\"rtl\">أنهي ممارسة تتعارض مع الكرامة؟</bdi>",
+   "qAr": "",
    "opts": [
-    "legal defence",
-    "peaceful assembly",
-    "torture and degrading treatment",
-    "education"
+    "<bdi dir=\"rtl\">الدفاع القانوني</bdi>",
+    "<bdi dir=\"rtl\">التجمع السلمي</bdi>",
+    "<bdi dir=\"rtl\">التعذيب والمعاملة المهينة</bdi>",
+    "<bdi dir=\"rtl\">التعليم</bdi>"
    ],
-   "optAr": [
-    "الدفاع القانوني",
-    "التجمع السلمي",
-    "التعذيب والمعاملة المهينة",
-    "التعليم"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Torture attacks dignity itself.",
-   "exAr": "التعذيب بيمس الكرامة نفسها."
+   "ex": "<bdi dir=\"rtl\">التعذيب بيمس الكرامة نفسها.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Arrest and detention must be",
-   "qAr": "القبض والاحتجاز لازم يكونوا",
+   "q": "<bdi dir=\"rtl\">القبض والاحتجاز لازم يكونوا</bdi>",
+   "qAr": "",
    "opts": [
-    "by opinion only",
-    "in accordance with the law",
-    "without stating a reason",
-    "arbitrary"
+    "<bdi dir=\"rtl\">بالرأي فقط</bdi>",
+    "<bdi dir=\"rtl\">وفق القانون</bdi>",
+    "<bdi dir=\"rtl\">بدون ذكر سبب</bdi>",
+    "<bdi dir=\"rtl\">تعسفياً</bdi>"
    ],
-   "optAr": [
-    "بالرأي فقط",
-    "وفق القانون",
-    "بدون ذكر سبب",
-    "تعسفياً"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Arbitrary detention is forbidden.",
-   "exAr": "الاحتجاز التعسفي ممنوع."
+   "ex": "<bdi dir=\"rtl\">الاحتجاز التعسفي ممنوع.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is a guarantee for a detainee?",
-   "qAr": "أنهي واحد من ضمانات المحتجز؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد من ضمانات المحتجز؟</bdi>",
+   "qAr": "",
    "opts": [
-    "secret punishment",
-    "automatic conviction",
-    "being denied a judge",
-    "contacting a lawyer"
+    "<bdi dir=\"rtl\">العقاب السري</bdi>",
+    "<bdi dir=\"rtl\">الإدانة التلقائية</bdi>",
+    "<bdi dir=\"rtl\">الحرمان من المثول أمام قاضٍ</bdi>",
+    "<bdi dir=\"rtl\">التواصل مع محامٍ</bdi>"
    ],
-   "optAr": [
-    "العقاب السري",
-    "الإدانة التلقائية",
-    "الحرمان من المثول أمام قاضٍ",
-    "التواصل مع محامٍ"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Reason, judge, lawyer.",
-   "exAr": "سبب وقاضٍ ومحامٍ."
+   "ex": "<bdi dir=\"rtl\">سبب وقاضٍ ومحامٍ.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Freedom of expression is",
-   "qAr": "حرية التعبير",
+   "q": "<bdi dir=\"rtl\">حرية التعبير</bdi>",
+   "qAr": "",
    "opts": [
-    "absolute in every case",
-    "exercised with respect for others' rights and legal limits",
-    "forbidden electronically",
-    "for officials only"
+    "<bdi dir=\"rtl\">مطلقة في كل الظروف</bdi>",
+    "<bdi dir=\"rtl\">بتُمارَس مع احترام حقوق الآخرين والحدود القانونية</bdi>",
+    "<bdi dir=\"rtl\">ممنوعة إلكترونياً</bdi>",
+    "<bdi dir=\"rtl\">للمسؤولين فقط</bdi>"
    ],
-   "optAr": [
-    "مطلقة في كل الظروف",
-    "بتُمارَس مع احترام حقوق الآخرين والحدود القانونية",
-    "ممنوعة إلكترونياً",
-    "للمسؤولين فقط"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Not absolute, but protected within limits.",
-   "exAr": "مش مطلقة لكن محمية داخل الحدود."
+   "ex": "<bdi dir=\"rtl\">مش مطلقة لكن محمية داخل الحدود.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -29916,352 +29796,322 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Protection Board Game: five stops, one mechanism each. The Human Rights Council with 47 states and its universal periodic review, the High Commissioner's office as the executive arm, the treaty bodies and their four steps, the special rapporteurs and individual complaints, and fact-finding missions ending in international justice.",
-   "ar": "لعبة لوحة الحماية: خمس محطات، آلية في كل واحدة. مجلس حقوق الإنسان بـ47 دولة والاستعراض الدوري الشامل، والمفوضية السامية كذراع تنفيذي، وهيئات المعاهدات بخطواتها الأربع، والمقررون الخواص والشكاوى الفردية، ولجان التقصي اللي بتوصل للقضاء الدولي."
+   "en": "<bdi dir=\"rtl\">لعبة لوحة الحماية: خمس محطات، آلية في كل واحدة. مجلس حقوق الإنسان بـ47 دولة والاستعراض الدوري الشامل، والمفوضية السامية كذراع تنفيذي، وهيئات المعاهدات بخطواتها الأربع، والمقررون الخواص والشكاوى الفردية، ولجان التقصي اللي بتوصل للقضاء الدولي.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Stop 1: the Council and the review",
-   "ar": "المحطة 1: المجلس والاستعراض"
+   "en": "<bdi dir=\"rtl\">المحطة 1: المجلس والاستعراض</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Human Rights Council",
-     "مجلس حقوق الإنسان",
-     "An intergovernmental body inside the UN system, made of 47 states elected by the General Assembly",
-     "هيئة حكومية دولية داخل منظومة الأمم المتحدة، من 47 دولة تنتخبها الجمعية العامة"
+     "<bdi dir=\"rtl\">مجلس حقوق الإنسان</bdi> <bdi dir=\"ltr\">(Human Rights Council)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">هيئة حكومية دولية داخل منظومة الأمم المتحدة، من 47 دولة تنتخبها الجمعية العامة</bdi>"
     ],
     [
-     "Universal periodic review",
-     "الاستعراض الدوري الشامل",
-     "The mechanism by which the Council reviews the human rights record of UN member states: all 193 members, once every four and a half years",
-     "الآلية اللي بيراجع بها المجلس سجل حقوق الإنسان للدول الأعضاء: كل الـ193 دولة، مرة كل أربع سنين ونص"
+     "<bdi dir=\"rtl\">الاستعراض الدوري الشامل</bdi> <bdi dir=\"ltr\">(Universal periodic review)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الآلية اللي بيراجع بها المجلس سجل حقوق الإنسان للدول الأعضاء: كل الـ193 دولة، مرة كل أربع سنين ونص</bdi>"
     ],
     [
-     "What it is not",
-     "إيه اللي مش هو",
-     "The Council is not the High Commissioner's office: it discusses and reviews, while the office works on the ground",
-     "المجلس مش المفوضية: المجلس بيناقش ويراجع، والمفوضية بتشتغل على الأرض"
+     "<bdi dir=\"rtl\">إيه اللي مش هو</bdi> <bdi dir=\"ltr\">(What it is not)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المجلس مش المفوضية: المجلس بيناقش ويراجع، والمفوضية بتشتغل على الأرض</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stop 2: the High Commissioner",
-   "ar": "المحطة 2: المفوضية السامية"
+   "en": "<bdi dir=\"rtl\">المحطة 2: المفوضية السامية</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "OHCHR",
-     "المفوضية السامية لحقوق الإنسان",
-     "The UN's executive arm for human rights: technical support to states, monitoring violations in the field, and publishing reports",
-     "الذراع التنفيذي للأمم المتحدة في حقوق الإنسان: دعم فني للدول، ورصد الانتهاكات ميدانياً، ونشر التقارير"
+     "<bdi dir=\"rtl\">المفوضية السامية لحقوق الإنسان</bdi> <bdi dir=\"ltr\">(OHCHR)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الذراع التنفيذي للأمم المتحدة في حقوق الإنسان: دعم فني للدول، ورصد الانتهاكات ميدانياً، ونشر التقارير</bdi>"
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "The Council",
-    "The High Commissioner"
+    "<bdi dir=\"rtl\">المجلس</bdi>",
+    "<bdi dir=\"rtl\">المفوضية</bdi>"
    ],
    "headAr": [
-    "المجلس",
-    "المفوضية"
+    "<bdi dir=\"ltr\">The Council</bdi>",
+    "<bdi dir=\"ltr\">The High Commissioner</bdi>"
    ],
    "rows": [
     [
-     "Discusses issues and runs the periodic review",
-     "Gives technical support and monitors violations",
-     "بيناقش القضايا وبيجري الاستعراض الدوري",
-     "بتقدم الدعم الفني وترصد الانتهاكات"
+     "<bdi dir=\"rtl\">بيناقش القضايا وبيجري الاستعراض الدوري</bdi>",
+     "<bdi dir=\"rtl\">بتقدم الدعم الفني وترصد الانتهاكات</bdi>",
+     "<bdi dir=\"ltr\">Discusses issues and runs the periodic review</bdi>",
+     "<bdi dir=\"ltr\">Gives technical support and monitors violations</bdi>"
     ],
     [
-     "47 states elected by the General Assembly",
-     "The UN's executive arm",
-     "47 دولة تنتخبها الجمعية العامة",
-     "الذراع التنفيذي للأمم المتحدة"
+     "<bdi dir=\"rtl\">47 دولة تنتخبها الجمعية العامة</bdi>",
+     "<bdi dir=\"rtl\">الذراع التنفيذي للأمم المتحدة</bdi>",
+     "<bdi dir=\"ltr\">47 states elected by the General Assembly</bdi>",
+     "<bdi dir=\"ltr\">The UN's executive arm</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stop 3: the treaty bodies",
-   "ar": "المحطة 3: هيئات المعاهدات"
+   "en": "<bdi dir=\"rtl\">المحطة 3: هيئات المعاهدات</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Treaty bodies",
-     "هيئات المعاهدات",
-     "Committees of independent experts that monitor a treaty once a state ratifies it",
-     "لجان خبراء مستقلين بتراقب الاتفاقية أول ما دولة تصدّق عليها"
+     "<bdi dir=\"rtl\">هيئات المعاهدات</bdi> <bdi dir=\"ltr\">(Treaty bodies)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لجان خبراء مستقلين بتراقب الاتفاقية أول ما دولة تصدّق عليها</bdi>"
     ],
     [
-     "The four steps",
-     "الخطوات الأربع",
-     "Ratification, then the state's report, then the committee's assessment, then the concluding observations with strengths, weaknesses and reform",
-     "التصديق، ثم تقرير الدولة، ثم تقييم اللجنة، ثم الملاحظات الختامية بالقوة والضعف والإصلاح"
+     "<bdi dir=\"rtl\">الخطوات الأربع</bdi> <bdi dir=\"ltr\">(The four steps)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التصديق، ثم تقرير الدولة، ثم تقييم اللجنة، ثم الملاحظات الختامية بالقوة والضعف والإصلاح</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stop 4: rapporteurs and complaints",
-   "ar": "المحطة 4: المقررون والشكاوى"
+   "en": "<bdi dir=\"rtl\">المحطة 4: المقررون والشكاوى</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Special rapporteurs",
-     "المقررون الخواص",
-     "Independent experts working in a voluntary capacity, appointed by the Human Rights Council to examine specific issues",
-     "خبراء مستقلون بيشتغلوا بصفة طوعية، بيعيّنهم مجلس حقوق الإنسان لبحث قضايا معينة"
+     "<bdi dir=\"rtl\">المقررون الخواص</bdi> <bdi dir=\"ltr\">(Special rapporteurs)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خبراء مستقلون بيشتغلوا بصفة طوعية، بيعيّنهم مجلس حقوق الإنسان لبحث قضايا معينة</bdi>"
     ],
     [
-     "Thematic mandate",
-     "ولاية موضوعية",
-     "Focused on one issue or right, such as the right to education or the fight against torture",
-     "بتركز على قضية أو حق محدد، زي الحق في التعليم أو مناهضة التعذيب"
+     "<bdi dir=\"rtl\">ولاية موضوعية</bdi> <bdi dir=\"ltr\">(Thematic mandate)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بتركز على قضية أو حق محدد، زي الحق في التعليم أو مناهضة التعذيب</bdi>"
     ],
     [
-     "Country mandate",
-     "ولاية قطرية",
-     "Follows the human rights situation in a particular state going through a sharp crisis",
-     "بتتابع حالة حقوق الإنسان في دولة معينة بتعاني من أزمة حادة"
+     "<bdi dir=\"rtl\">ولاية قطرية</bdi> <bdi dir=\"ltr\">(Country mandate)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بتتابع حالة حقوق الإنسان في دولة معينة بتعاني من أزمة حادة</bdi>"
     ],
     [
-     "Individual complaints",
-     "الشكاوى الفردية",
-     "Some treaties let an individual complain directly to the competent committee, after exhausting the national remedies first",
-     "بعض المعاهدات بتسمح للفرد بشكوى مباشرة للجنة المختصة، بعد استنفاد سبل التقاضي الوطنية الأول"
+     "<bdi dir=\"rtl\">الشكاوى الفردية</bdi> <bdi dir=\"ltr\">(Individual complaints)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بعض المعاهدات بتسمح للفرد بشكوى مباشرة للجنة المختصة، بعد استنفاد سبل التقاضي الوطنية الأول</bdi>"
     ],
     [
-     "Exhausting local remedies",
-     "استنفاد سبل التقاضي",
-     "Start with the national path, then, if no fairness is found locally, the international mechanism under the treaty's conditions",
-     "ابدأ بالمسار الوطني، ولو مفيش إنصاف محلياً تروح للآلية الدولية بشروط المعاهدة"
+     "<bdi dir=\"rtl\">استنفاد سبل التقاضي</bdi> <bdi dir=\"ltr\">(Exhausting local remedies)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ابدأ بالمسار الوطني، ولو مفيش إنصاف محلياً تروح للآلية الدولية بشروط المعاهدة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stop 5: fact-finding and justice",
-   "ar": "المحطة 5: التقصي والقضاء"
+   "en": "<bdi dir=\"rtl\">المحطة 5: التقصي والقضاء</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Fact-finding",
-     "لجان التقصي",
-     "Used in conflicts or grave violations: the Council may send missions to collect evidence and document what happened",
-     "بتُستخدم في النزاعات أو الانتهاكات الجسيمة: المجلس ممكن يبعت بعثات تجمع الأدلة وتوثق"
+     "<bdi dir=\"rtl\">لجان التقصي</bdi> <bdi dir=\"ltr\">(Fact-finding)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بتُستخدم في النزاعات أو الانتهاكات الجسيمة: المجلس ممكن يبعت بعثات تجمع الأدلة وتوثق</bdi>"
     ],
     [
-     "International justice",
-     "القضاء الدولي",
-     "In extreme cases the International Criminal Court may intervene and try the individuals responsible, for example for war crimes and crimes against humanity",
-     "في الحالات القصوى المحكمة الجنائية الدولية ممكن تتدخل وتحاكم الأفراد المسؤولين، زي جرائم الحرب والجرائم ضد الإنسانية"
+     "<bdi dir=\"rtl\">القضاء الدولي</bdi> <bdi dir=\"ltr\">(International justice)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">في الحالات القصوى المحكمة الجنائية الدولية ممكن تتدخل وتحاكم الأفراد المسؤولين، زي جرائم الحرب والجرائم ضد الإنسانية</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Keep the numbers apart: the Council has 47 states, the United Nations has 193 members, and the review covers all 193 every four and a half years.",
-   "ar": "افصل الأرقام: المجلس 47 دولة، والأمم المتحدة 193 عضو، والاستعراض بيغطي الـ193 كلهم كل أربع سنين ونص."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">افصل الأرقام: المجلس 47 دولة، والأمم المتحدة 193 عضو، والاستعراض بيغطي الـ193 كلهم كل أربع سنين ونص.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Treating the Council as the High Commissioner's office",
-   "The Council discusses and reviews; the office is the executive arm.",
-   "المجلس بيناقش ويراجع، والمفوضية الذراع التنفيذي."
+   "<bdi dir=\"rtl\">غلط: خلط المجلس بمكتب المفوضية السامية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: المجلس بيناقش ويراجع، والمفوضية الذراع التنفيذي.</bdi>"
   ],
   [
-   "Saying the Council has 193 states",
-   "It has 47, while the UN has 193 members.",
-   "المجلس 47، والأمم المتحدة 193."
+   "<bdi dir=\"rtl\">غلط: القول إن المجلس فيه 193 دولة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: المجلس 47، والأمم المتحدة 193.</bdi>"
   ],
   [
-   "Giving individual complaints no condition",
-   "National remedies must be exhausted first.",
-   "لازم استنفاد سبل التقاضي الوطنية الأول."
+   "<bdi dir=\"rtl\">غلط: سيب الشكاوى الفردية من غير شرط</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: لازم استنفاد سبل التقاضي الوطنية الأول.</bdi>"
   ],
   [
-   "Mixing thematic with country mandates",
-   "Thematic is an issue, country is a state in crisis.",
-   "الموضوعية قضية، والقطرية دولة في أزمة."
+   "<bdi dir=\"rtl\">غلط: خلط الولايات الموضوعية بالقطرية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الموضوعية قضية، والقطرية دولة في أزمة.</bdi>"
   ],
   [
-   "Skipping the concluding observations",
-   "They carry the strengths, weaknesses and reform recommendations.",
-   "فيها القوة والضعف وتوصيات الإصلاح."
+   "<bdi dir=\"rtl\">غلط: تخطّي الملاحظات الختامية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: فيها القوة والضعف وتوصيات الإصلاح.</bdi>"
   ],
   [
-   "Sending every case to the criminal court",
-   "It is for extreme cases such as war crimes and crimes against humanity.",
-   "بتتدخل في الحالات القصوى زي جرائم الحرب."
+   "<bdi dir=\"rtl\">غلط: إرسال كل قضية للمحكمة الجنائية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بتتدخل في الحالات القصوى زي جرائم الحرب.</bdi>"
   ]
  ],
  "flash": [
   [
-   "How many states are in the Council?",
-   "كام دولة في المجلس؟",
-   "47, elected by the General Assembly.",
-   "47، تنتخبهم الجمعية العامة."
+   "<bdi dir=\"rtl\">كام دولة في المجلس؟</bdi>",
+   "<bdi dir=\"rtl\">47، تنتخبهم الجمعية العامة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the UPR?",
-   "إيه هو الاستعراض الدوري الشامل؟",
-   "The review of every UN member's human rights record, all 193, every four and a half years.",
-   "مراجعة سجل كل الدول الأعضاء الـ193 كل أربع سنين ونص."
+   "<bdi dir=\"rtl\">إيه هو الاستعراض الدوري الشامل؟</bdi> <bdi dir=\"ltr\">(UPR)</bdi>",
+   "<bdi dir=\"rtl\">مراجعة سجل كل الدول الأعضاء الـ193 كل أربع سنين ونص.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the High Commissioner's role?",
-   "دور المفوضية إيه؟",
-   "Technical support, field monitoring, and reports.",
-   "دعم فني ورصد ميداني وتقارير."
+   "<bdi dir=\"rtl\">دور المفوضية إيه؟</bdi>",
+   "<bdi dir=\"rtl\">دعم فني ورصد ميداني وتقارير.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the four treaty-body steps?",
-   "إيه خطوات هيئات المعاهدات الأربع؟",
-   "Ratify, report, assess, observe.",
-   "صدّق، قدّم تقرير، قيّم، لاحظ."
+   "<bdi dir=\"rtl\">إيه خطوات هيئات المعاهدات الأربع؟</bdi>",
+   "<bdi dir=\"rtl\">صدّق، قدّم تقرير، قيّم، لاحظ.</bdi>",
+   "",
+   ""
   ],
   [
-   "What must precede an individual complaint?",
-   "إيه اللي لازم يسبق الشكوى الفردية؟",
-   "Exhausting national remedies.",
-   "استنفاد سبل التقاضي الوطنية."
+   "<bdi dir=\"rtl\">إيه اللي لازم يسبق الشكوى الفردية؟</bdi>",
+   "<bdi dir=\"rtl\">استنفاد سبل التقاضي الوطنية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the two mandate types?",
-   "إيه نوعا الولايات؟",
-   "Thematic for an issue, country for a state.",
-   "موضوعية لقضية، وقطرية لدولة."
+   "<bdi dir=\"rtl\">إيه نوعا الولايات؟</bdi>",
+   "<bdi dir=\"rtl\">موضوعية لقضية، وقطرية لدولة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "The Human Rights Council is made of",
-   "qAr": "مجلس حقوق الإنسان بيتكوّن من",
+   "q": "<bdi dir=\"rtl\">مجلس حقوق الإنسان بيتكوّن من</bdi>",
+   "qAr": "",
    "opts": [
-    "47 states",
-    "53 states",
-    "193 states",
-    "30 states"
+    "<bdi dir=\"rtl\">47 دولة</bdi>",
+    "<bdi dir=\"rtl\">53 دولة</bdi>",
+    "<bdi dir=\"rtl\">193 دولة</bdi>",
+    "<bdi dir=\"rtl\">30 دولة</bdi>"
    ],
-   "optAr": [
-    "47 دولة",
-    "53 دولة",
-    "193 دولة",
-    "30 دولة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "47, elected by the General Assembly.",
-   "exAr": "47، تنتخبهم الجمعية العامة."
+   "ex": "<bdi dir=\"rtl\">47، تنتخبهم الجمعية العامة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The UPR abbreviation stands for",
-   "qAr": "اختصار UPR معناه",
+   "q": "<bdi dir=\"rtl\">اختصار UPR معناه</bdi>",
+   "qAr": "",
    "opts": [
-    "UN protection report",
-    "universal periodic review",
-    "universal protection regime",
-    "united periodic review"
+    "<bdi dir=\"rtl\">تقرير حماية الأمم</bdi>",
+    "<bdi dir=\"rtl\">الاستعراض الدوري الشامل</bdi>",
+    "<bdi dir=\"rtl\">نظام حماية شامل</bdi>",
+    "<bdi dir=\"rtl\">استعراض دوري موحد</bdi>"
    ],
-   "optAr": [
-    "تقرير حماية الأمم",
-    "الاستعراض الدوري الشامل",
-    "نظام حماية شامل",
-    "استعراض دوري موحد"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "The Council's review tool.",
-   "exAr": "أداة المراجعة بتاعة المجلس."
+   "ex": "<bdi dir=\"rtl\">أداة المراجعة بتاعة المجلس.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "UN member states number",
-   "qAr": "عدد الدول الأعضاء في الأمم المتحدة",
+   "q": "<bdi dir=\"rtl\">عدد الدول الأعضاء في الأمم المتحدة</bdi>",
+   "qAr": "",
    "opts": [
-    "30",
-    "47",
-    "193",
-    "100"
+    "<bdi dir=\"rtl\">30</bdi>",
+    "<bdi dir=\"rtl\">47</bdi>",
+    "<bdi dir=\"rtl\">193</bdi>",
+    "<bdi dir=\"rtl\">100</bdi>"
    ],
-   "optAr": [
-    "30",
-    "47",
-    "193",
-    "100"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "The review covers all of them.",
-   "exAr": "الاستعراض بيغطيهم كلهم."
+   "ex": "<bdi dir=\"rtl\">الاستعراض بيغطيهم كلهم.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The executive arm of the UN for human rights is",
-   "qAr": "الذراع التنفيذي للأمم المتحدة في حقوق الإنسان هو",
+   "q": "<bdi dir=\"rtl\">الذراع التنفيذي للأمم المتحدة في حقوق الإنسان هو</bdi>",
+   "qAr": "",
    "opts": [
-    "the General Assembly",
-    "the Security Council",
-    "the High Commissioner's office",
-    "the treaty bodies"
+    "<bdi dir=\"rtl\">الجمعية العامة</bdi>",
+    "<bdi dir=\"rtl\">مجلس الأمن</bdi>",
+    "<bdi dir=\"rtl\">المفوضية السامية</bdi>",
+    "<bdi dir=\"rtl\">هيئات المعاهدات</bdi>"
    ],
-   "optAr": [
-    "الجمعية العامة",
-    "مجلس الأمن",
-    "المفوضية السامية",
-    "هيئات المعاهدات"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "It works on the ground and publishes reports.",
-   "exAr": "بتشتغل على الأرض وبتنشر تقارير."
+   "ex": "<bdi dir=\"rtl\">بتشتغل على الأرض وبتنشر تقارير.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "A mandate focused on the right to education is",
-   "qAr": "ولاية تركز على الحق في التعليم هي",
+   "q": "<bdi dir=\"rtl\">ولاية تركز على الحق في التعليم هي</bdi>",
+   "qAr": "",
    "opts": [
-    "country",
-    "electoral",
-    "thematic",
-    "financial"
+    "<bdi dir=\"rtl\">قطرية</bdi>",
+    "<bdi dir=\"rtl\">انتخابية</bdi>",
+    "<bdi dir=\"rtl\">موضوعية</bdi>",
+    "<bdi dir=\"rtl\">مالية</bdi>"
    ],
-   "optAr": [
-    "قطرية",
-    "انتخابية",
-    "موضوعية",
-    "مالية"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Thematic mandates take an issue or a right.",
-   "exAr": "الموضوعية بتاخد قضية أو حق."
+   "ex": "<bdi dir=\"rtl\">الموضوعية بتاخد قضية أو حق.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Before an individual complaint, the person must",
-   "qAr": "قبل الشكوى الفردية لازم الشخص",
+   "q": "<bdi dir=\"rtl\">قبل الشكوى الفردية لازم الشخص</bdi>",
+   "qAr": "",
    "opts": [
-    "exhaust national remedies",
-    "obtain a government approval",
-    "pay a fee",
-    "avoid any court"
+    "<bdi dir=\"rtl\">يستنفد سبل التقاضي الوطنية</bdi>",
+    "<bdi dir=\"rtl\">يحصل على موافقة حكومية</bdi>",
+    "<bdi dir=\"rtl\">يدفع رسماً</bdi>",
+    "<bdi dir=\"rtl\">يتجنب أي محكمة</bdi>"
    ],
-   "optAr": [
-    "يستنفد سبل التقاضي الوطنية",
-    "يحصل على موافقة حكومية",
-    "يدفع رسماً",
-    "يتجنب أي محكمة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Local first, then international.",
-   "exAr": "المحلي الأول وبعده الدولي."
+   "ex": "<bdi dir=\"rtl\">المحلي الأول وبعده الدولي.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -30271,323 +30121,293 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Rescue Lighthouse: four ports in a storm. What a violation is — an act or an omission by the state or its bodies — then its four types, why it happens, and the three levels of rescue: national, international, and the individual's own legal awareness.",
-   "ar": "منارة الإنقاذ: أربعة موانئ في عاصفة. يعني إيه انتهاك — فعل أو امتناع عن فعل من الدولة أو جهاتها — وبعدها أنواعه الأربعة، وليه بيحصل، ومستويات الإنقاذ التلاتة: الوطني والدولي والوعي القانوني للفرد."
+   "en": "<bdi dir=\"rtl\">منارة الإنقاذ: أربعة موانئ في عاصفة. يعني إيه انتهاك — فعل أو امتناع عن فعل من الدولة أو جهاتها — وبعدها أنواعه الأربعة، وليه بيحصل، ومستويات الإنقاذ التلاتة: الوطني والدولي والوعي القانوني للفرد.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Port 1: what a violation is",
-   "ar": "الميناء 1: يعني إيه انتهاك"
+   "en": "<bdi dir=\"rtl\">الميناء 1: يعني إيه انتهاك</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "A violation",
-     "الانتهاك",
-     "Any act or omission by the state or the bodies affiliated to it that touches the rights and freedoms the law protects",
-     "أي فعل أو امتناع عن فعل من الدولة أو الجهات التابعة لها، ويمس الحقوق والحريات اللي بيحميها القانون"
+     "<bdi dir=\"rtl\">الانتهاك</bdi> <bdi dir=\"ltr\">(A violation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أي فعل أو امتناع عن فعل من الدولة أو الجهات التابعة لها، ويمس الحقوق والحريات اللي بيحميها القانون</bdi>"
     ],
     [
-     "An act",
-     "الفعل",
-     "The state does something that touches the right",
-     "الدولة بتعمل حاجة بتمس الحق"
+     "<bdi dir=\"rtl\">الفعل</bdi> <bdi dir=\"ltr\">(An act)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الدولة بتعمل حاجة بتمس الحق</bdi>"
     ],
     [
-     "An omission",
-     "الامتناع",
-     "The state does not take a required measure, for example not acting to protect a person",
-     "الدولة مش بتتخذ إجراءً مطلوب، زي إنها متحميش شخص"
+     "<bdi dir=\"rtl\">الامتناع</bdi> <bdi dir=\"ltr\">(An omission)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الدولة مش بتتخذ إجراءً مطلوب، زي إنها متحميش شخص</bdi>"
     ],
     [
-     "The result",
-     "النتيجة",
-     "A violation in both cases",
-     "انتهاك في الحالتين"
+     "<bdi dir=\"rtl\">النتيجة</bdi> <bdi dir=\"ltr\">(The result)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">انتهاك في الحالتين</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Port 2: the four types",
-   "ar": "الميناء 2: الأنواع الأربعة"
+   "en": "<bdi dir=\"rtl\">الميناء 2: الأنواع الأربعة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Physical safety",
-     "السلامة الجسدية",
-     "Extrajudicial killing, torture, arbitrary detention, and enforced disappearance",
-     "القتل خارج القضاء، والتعذيب، والاحتجاز التعسفي، والاختفاء القسري"
+     "<bdi dir=\"rtl\">السلامة الجسدية</bdi> <bdi dir=\"ltr\">(Physical safety)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القتل خارج القضاء، والتعذيب، والاحتجاز التعسفي، والاختفاء القسري</bdi>"
     ],
     [
-     "Public freedoms",
-     "الحريات العامة",
-     "Suppressing peaceful demonstrations, censoring or restricting the press, closing civil-society institutions, and restricting religious practice",
-     "قمع المظاهرات السلمية، والرقابة على الصحافة، وإغلاق مؤسسات المجتمع المدني، وتقييد ممارسة الشعائر"
+     "<bdi dir=\"rtl\">الحريات العامة</bdi> <bdi dir=\"ltr\">(Public freedoms)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">قمع المظاهرات السلمية، والرقابة على الصحافة، وإغلاق مؤسسات المجتمع المدني، وتقييد ممارسة الشعائر</bdi>"
     ],
     [
-     "Economic and social",
-     "الاقتصادية والاجتماعية",
-     "Discrimination in job opportunities, denial of basic health care, forced eviction without compensation, and not providing compulsory education",
-     "التمييز في فرص العمل، والحرمان من الرعاية الصحية الأساسية، والإخلاء القسري بدون تعويض، وعدم توفير التعليم الإلزامي"
+     "<bdi dir=\"rtl\">الاقتصادية والاجتماعية</bdi> <bdi dir=\"ltr\">(Economic and social)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التمييز في فرص العمل، والحرمان من الرعاية الصحية الأساسية، والإخلاء القسري بدون تعويض، وعدم توفير التعليم الإلزامي</bdi>"
     ],
     [
-     "Collective",
-     "الجماعية",
-     "Ethnic cleansing, genocide, and systematic discrimination against minorities: they target groups and communities, not one individual",
-     "التطهير العرقي، والإبادة الجماعية، والتمييز المنهجي ضد الأقليات: بتستهدف جماعات ومجتمعات مش فرد واحد"
+     "<bdi dir=\"rtl\">الجماعية</bdi> <bdi dir=\"ltr\">(Collective)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التطهير العرقي، والإبادة الجماعية، والتمييز المنهجي ضد الأقليات: بتستهدف جماعات ومجتمعات مش فرد واحد</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Port 3: why violations happen",
-   "ar": "الميناء 3: ليه بتحصل"
+   "en": "<bdi dir=\"rtl\">الميناء 3: ليه بتحصل</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "No rule of law",
-     "غياب سيادة القانون",
-     "The authorities act as if above the law, with no independent judicial oversight",
-     "السلطات بتتصرف كأنها فوق القانون، مع غياب رقابة قضائية مستقلة"
+     "<bdi dir=\"rtl\">غياب سيادة القانون</bdi> <bdi dir=\"ltr\">(No rule of law)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">السلطات بتتصرف كأنها فوق القانون، مع غياب رقابة قضائية مستقلة</bdi>"
     ],
     [
-     "Impunity",
-     "الإفلات من العقاب",
-     "No accountability for those responsible, so the practice repeats",
-     "مفيش محاسبة للمسؤولين، فالممارسة بتتكرر"
+     "<bdi dir=\"rtl\">الإفلات من العقاب</bdi> <bdi dir=\"ltr\">(Impunity)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مفيش محاسبة للمسؤولين، فالممارسة بتتكرر</bdi>"
     ],
     [
-     "Crisis",
-     "الأزمة",
-     "Conflict and emergency conditions that push the state past the limits",
-     "النزاعات والظروف الاستثنائية اللي بتدفع الدولة لتجاوز الحدود"
+     "<bdi dir=\"rtl\">الأزمة</bdi> <bdi dir=\"ltr\">(Crisis)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">النزاعات والظروف الاستثنائية اللي بتدفع الدولة لتجاوز الحدود</bdi>"
     ],
     [
-     "Poverty",
-     "الفقر",
-     "Scarcity that leaves the economic and social rights unmet",
-     "الشح اللي بيسيب الحقوق الاقتصادية والاجتماعية من غير تلبية"
+     "<bdi dir=\"rtl\">الفقر</bdi> <bdi dir=\"ltr\">(Poverty)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الشح اللي بيسيب الحقوق الاقتصادية والاجتماعية من غير تلبية</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Port 4: how to respond",
-   "ar": "الميناء 4: كيف نواجه"
+   "en": "<bdi dir=\"rtl\">الميناء 4: كيف نواجه</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "National level: an independent judiciary that gives victims justice and remedies, and national institutions such as the national council for human rights",
-     "المستوى الوطني: قضاء مستقل بيوصل الضحايا للعدالة وسبل الانتصاف، ومؤسسات وطنية زي المجلس القومي لحقوق الإنسان"
+     "<bdi dir=\"rtl\">المستوى الوطني (National level): قضاء مستقل بيوصل الضحايا للعدالة وسبل الانتصاف، ومؤسسات وطنية زي المجلس القومي لحقوق الإنسان</bdi>",
+     ""
     ],
     [
-     "International level: documenting violations and reporting to international organisations, and using the complaint mechanisms of the treaty bodies",
-     "المستوى الدولي: توثيق الانتهاكات والتقرير للمنظمات الدولية، واستخدام آليات الشكاوى في هيئات المعاهدات"
+     "<bdi dir=\"rtl\">المستوى الدولي (International level): توثيق الانتهاكات والتقرير للمنظمات الدولية، واستخدام آليات الشكاوى في هيئات المعاهدات</bdi>",
+     ""
     ],
     [
-     "Individual level: legal awareness and knowing the available remedies and the bodies to turn to",
-     "المستوى الفردي: الوعي القانوني ومعرفة سبل الانتصاف المتاحة والجهات اللي نلجأ لها"
+     "<bdi dir=\"rtl\">المستوى الفردي (Individual level): الوعي القانوني ومعرفة سبل الانتصاف المتاحة والجهات اللي نلجأ لها</bdi>",
+     ""
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "No single boat is enough: the national, the international and the individual level work together, and awareness is the first weapon.",
-   "ar": "مفيش قارب واحد بيكفي: الوطني والدولي والفردي بيشتغلوا مع بعض، والوعي هو السلاح الأول."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">مفيش قارب واحد بيكفي: الوطني والدولي والفردي بيشتغلوا مع بعض، والوعي هو السلاح الأول.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Saying a violation is only an act",
-   "An omission counts too.",
-   "الامتناع كمان انتهاك."
+   "<bdi dir=\"rtl\">غلط: القول إن الانتهاك فعل بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الامتناع كمان انتهاك.</bdi>"
   ],
   [
-   "Filing torture under public freedoms",
-   "Torture is a violation of physical safety.",
-   "التعذيب من انتهاكات السلامة الجسدية."
+   "<bdi dir=\"rtl\">غلط: تصنيف التعذيب تحت الحريات العامة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: التعذيب من انتهاكات السلامة الجسدية.</bdi>"
   ],
   [
-   "Treating forced eviction as collective",
-   "It sits with the economic and social violations.",
-   "الإخلاء القسري من الاقتصادية والاجتماعية."
+   "<bdi dir=\"rtl\">غلط: اعتبار الإخلاء القسري جماعي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الإخلاء القسري من الاقتصادية والاجتماعية.</bdi>"
   ],
   [
-   "Expecting one level to fix it alone",
-   "National, international and individual levels work together.",
-   "التلات مستويات بيشتغلوا مع بعض."
+   "<bdi dir=\"rtl\">غلط: توقّع إن مستوى واحد يحل المشكلة لوحده</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: التلات مستويات بيشتغلوا مع بعض.</bdi>"
   ],
   [
-   "Limiting violations to individuals",
-   "Collective violations target groups and communities.",
-   "الجماعية بتستهدف جماعات ومجتمعات."
+   "<bdi dir=\"rtl\">غلط: حصر الانتهاكات في الأفراد</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الجماعية بتستهدف جماعات ومجتمعات.</bdi>"
   ],
   [
-   "Assuming the law alone prevents violations",
-   "Impunity and the absence of independent oversight let them repeat.",
-   "الإفلات من العقاب وغياب الرقابة بيخلواها تتكرر."
+   "<bdi dir=\"rtl\">غلط: افتراض إن القانون لوحده بيمنع الانتهاكات</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الإفلات من العقاب وغياب الرقابة بيخلواها تتكرر.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What is a human rights violation?",
-   "إيه هو انتهاك حقوق الإنسان؟",
-   "An act or an omission by the state or its bodies that touches protected rights.",
-   "فعل أو امتناع من الدولة أو جهاتها بيمس الحقوق المحمية."
+   "<bdi dir=\"rtl\">إيه هو انتهاك حقوق الإنسان؟</bdi>",
+   "<bdi dir=\"rtl\">فعل أو امتناع من الدولة أو جهاتها بيمس الحقوق المحمية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the four types?",
-   "إيه الأنواع الأربعة؟",
-   "Physical safety, public freedoms, economic and social, collective.",
-   "السلامة الجسدية، والحريات العامة، والاقتصادية والاجتماعية، والجماعية."
+   "<bdi dir=\"rtl\">إيه الأنواع الأربعة؟</bdi>",
+   "<bdi dir=\"rtl\">السلامة الجسدية، والحريات العامة، والاقتصادية والاجتماعية، والجماعية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is extrajudicial killing?",
-   "إيه القتل خارج القضاء؟",
-   "Taking a life outside the legal judicial procedures.",
-   "إزهاق روح خارج الإجراءات القضائية القانونية."
+   "<bdi dir=\"rtl\">إيه القتل خارج القضاء؟</bdi>",
+   "<bdi dir=\"rtl\">إزهاق روح خارج الإجراءات القضائية القانونية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the reasons behind violations?",
-   "إيه أسباب الانتهاكات؟",
-   "No rule of law, impunity, crisis, and poverty.",
-   "غياب سيادة القانون، والإفلات من العقاب، والأزمة، والفقر."
+   "<bdi dir=\"rtl\">إيه أسباب الانتهاكات؟</bdi>",
+   "<bdi dir=\"rtl\">غياب سيادة القانون، والإفلات من العقاب، والأزمة، والفقر.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the three levels of response?",
-   "إيه مستويات المواجهة التلاتة؟",
-   "National, international, individual.",
-   "وطني، ودولي، وفردي."
+   "<bdi dir=\"rtl\">إيه مستويات المواجهة التلاتة؟</bdi>",
+   "<bdi dir=\"rtl\">وطني، ودولي، وفردي.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the individual's first weapon?",
-   "إيه سلاح الفرد الأول؟",
-   "Legal awareness.",
-   "الوعي القانوني."
+   "<bdi dir=\"rtl\">إيه سلاح الفرد الأول؟</bdi>",
+   "<bdi dir=\"rtl\">الوعي القانوني.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "A violation can be",
-   "qAr": "الانتهاك ممكن يكون",
+   "q": "<bdi dir=\"rtl\">الانتهاك ممكن يكون</bdi>",
+   "qAr": "",
    "opts": [
-    "an omission only",
-    "an act or an omission",
-    "an act only",
-    "a personal opinion"
+    "<bdi dir=\"rtl\">امتناع فقط</bdi>",
+    "<bdi dir=\"rtl\">فعل أو امتناع</bdi>",
+    "<bdi dir=\"rtl\">فعل فقط</bdi>",
+    "<bdi dir=\"rtl\">رأي شخصي</bdi>"
    ],
-   "optAr": [
-    "امتناع فقط",
-    "فعل أو امتناع",
-    "فعل فقط",
-    "رأي شخصي"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Both count as violations.",
-   "exAr": "الاتنين انتهاك."
+   "ex": "<bdi dir=\"rtl\">الاتنين انتهاك.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Torture is a violation of",
-   "qAr": "التعذيب انتهاك لـ",
+   "q": "<bdi dir=\"rtl\">التعذيب انتهاك لـ</bdi>",
+   "qAr": "",
    "opts": [
-    "economic rights",
-    "physical safety",
-    "collective rights",
-    "public freedoms"
+    "<bdi dir=\"rtl\">الحقوق الاقتصادية</bdi>",
+    "<bdi dir=\"rtl\">السلامة الجسدية</bdi>",
+    "<bdi dir=\"rtl\">الحقوق الجماعية</bdi>",
+    "<bdi dir=\"rtl\">الحريات العامة</bdi>"
    ],
-   "optAr": [
-    "الحقوق الاقتصادية",
-    "السلامة الجسدية",
-    "الحقوق الجماعية",
-    "الحريات العامة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "It attacks the body and the person.",
-   "exAr": "بيمس الجسد والشخص."
+   "ex": "<bdi dir=\"rtl\">بيمس الجسد والشخص.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Enforced disappearance relates to",
-   "qAr": "الاختفاء القسري مرتبط بـ",
+   "q": "<bdi dir=\"rtl\">الاختفاء القسري مرتبط بـ</bdi>",
+   "qAr": "",
    "opts": [
-    "hiding the fate or place of a detained person",
-    "forced eviction",
-    "compulsory education",
-    "press freedom"
+    "<bdi dir=\"rtl\">إخفاء مصير أو مكان محتجز</bdi>",
+    "<bdi dir=\"rtl\">الإخلاء التعسفي</bdi>",
+    "<bdi dir=\"rtl\">التعليم الإلزامي</bdi>",
+    "<bdi dir=\"rtl\">حرية الصحافة</bdi>"
    ],
-   "optAr": [
-    "إخفاء مصير أو مكان محتجز",
-    "الإخلاء التعسفي",
-    "التعليم الإلزامي",
-    "حرية الصحافة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "It is a physical safety violation.",
-   "exAr": "من انتهاكات السلامة الجسدية."
+   "ex": "<bdi dir=\"rtl\">من انتهاكات السلامة الجسدية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Censoring the press is a violation of",
-   "qAr": "الرقابة على الصحافة انتهاك لـ",
+   "q": "<bdi dir=\"rtl\">الرقابة على الصحافة انتهاك لـ</bdi>",
+   "qAr": "",
    "opts": [
-    "economic rights",
-    "physical safety",
-    "public freedoms",
-    "collective rights"
+    "<bdi dir=\"rtl\">الحقوق الاقتصادية</bdi>",
+    "<bdi dir=\"rtl\">السلامة الجسدية</bdi>",
+    "<bdi dir=\"rtl\">الحريات العامة</bdi>",
+    "<bdi dir=\"rtl\">الحقوق الجماعية</bdi>"
    ],
-   "optAr": [
-    "الحقوق الاقتصادية",
-    "السلامة الجسدية",
-    "الحريات العامة",
-    "الحقوق الجماعية"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Expression belongs to public freedoms.",
-   "exAr": "التعبير من الحريات العامة."
+   "ex": "<bdi dir=\"rtl\">التعبير من الحريات العامة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Genocide is a",
-   "qAr": "الإبادة الجماعية",
+   "q": "<bdi dir=\"rtl\">الإبادة الجماعية</bdi>",
+   "qAr": "",
    "opts": [
-    "collective violation",
-    "economic violation",
-    "physical safety violation only",
-    "public freedom"
+    "<bdi dir=\"rtl\">انتهاك جماعي</bdi>",
+    "<bdi dir=\"rtl\">انتهاك اقتصادي</bdi>",
+    "<bdi dir=\"rtl\">انتهاك للسلامة الجسدية فقط</bdi>",
+    "<bdi dir=\"rtl\">حرية عامة</bdi>"
    ],
-   "optAr": [
-    "انتهاك جماعي",
-    "انتهاك اقتصادي",
-    "انتهاك للسلامة الجسدية فقط",
-    "حرية عامة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "It targets groups and communities.",
-   "exAr": "بتستهدف جماعات ومجتمعات."
+   "ex": "<bdi dir=\"rtl\">بتستهدف جماعات ومجتمعات.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is a national-level response?",
-   "qAr": "أنهي واحد مواجهة على المستوى الوطني؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد مواجهة على المستوى الوطني؟</bdi>",
+   "qAr": "",
    "opts": [
-    "an independent judiciary and national institutions",
-    "reporting to treaty bodies",
-    "legal awareness only",
-    "the International Criminal Court"
+    "<bdi dir=\"rtl\">قضاء مستقل ومؤسسات وطنية</bdi>",
+    "<bdi dir=\"rtl\">التقرير لهيئات المعاهدات</bdi>",
+    "<bdi dir=\"rtl\">الوعي القانوني فقط</bdi>",
+    "<bdi dir=\"rtl\">المحكمة الجنائية الدولية</bdi>"
    ],
-   "optAr": [
-    "قضاء مستقل ومؤسسات وطنية",
-    "التقرير لهيئات المعاهدات",
-    "الوعي القانوني فقط",
-    "المحكمة الجنائية الدولية"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Courts and national councils first.",
-   "exAr": "المحاكم والمجالس الوطنية الأول."
+   "ex": "<bdi dir=\"rtl\">المحاكم والمجالس الوطنية الأول.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -30597,340 +30417,310 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Rights App: six windows, one notification each. Technology and privacy with algorithmic bias and hate speech, refugees and the non-refoulement principle, conflict and the security-freedom balance, globalisation with the right to a clean environment, then the seventh chapter on awareness, institutions and the duties that come with every right.",
-   "ar": "تطبيق الحقوق: ست نوافذ وإشعار في كل واحدة. التكنولوجيا والخصوصية مع التحيز الخوارزمي وخطاب الكراهية، واللاجئون ومبدأ عدم الرد القسري، والنزاعات وميزان الأمن والحرية، والعولمة والحق في بيئة نظيفة، وبعدها الفصل السابع عن الوعي والمؤسسات والواجبات اللي مع كل حق."
+   "en": "<bdi dir=\"rtl\">تطبيق الحقوق: ست نوافذ وإشعار في كل واحدة. التكنولوجيا والخصوصية مع التحيز الخوارزمي وخطاب الكراهية، واللاجئون ومبدأ عدم الرد القسري، والنزاعات وميزان الأمن والحرية، والعولمة والحق في بيئة نظيفة، وبعدها الفصل السابع عن الوعي والمؤسسات والواجبات اللي مع كل حق.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Window 1: technology and privacy",
-   "ar": "النافذة 1: التكنولوجيا والخصوصية"
+   "en": "<bdi dir=\"rtl\">النافذة 1: التكنولوجيا والخصوصية</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The digital shift",
-     "الطفرة الرقمية",
-     "It brought a leap in communication but created unprecedented threats, including digital surveillance and data breaches",
-     "عملت طفرة في التواصل لكنها خلقت مهددات غير مسبوقة، منها التجسس الرقمي واختراق البيانات"
+     "<bdi dir=\"rtl\">الطفرة الرقمية</bdi> <bdi dir=\"ltr\">(The digital shift)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">عملت طفرة في التواصل لكنها خلقت مهددات غير مسبوقة، منها التجسس الرقمي واختراق البيانات</bdi>"
     ],
     [
-     "The right to privacy",
-     "الحق في الخصوصية",
-     "Under big data, digital surveillance and the breach of personal data became a direct threat to privacy",
-     "في ظل البيانات الضخمة، التجسس الرقمي واختراق البيانات الشخصية بقوا تهديداً مباشراً للخصوصية"
+     "<bdi dir=\"rtl\">الحق في الخصوصية</bdi> <bdi dir=\"ltr\">(The right to privacy)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">في ظل البيانات الضخمة، التجسس الرقمي واختراق البيانات الشخصية بقوا تهديداً مباشراً للخصوصية</bdi>"
     ],
     [
-     "Algorithmic bias",
-     "التحيز الخوارزمي",
-     "An algorithm is not always neutral: its decisions can carry bias and discriminate against particular groups, in hiring or in justice",
-     "الخوارزمية مش دايماً محايدة: قراراتها ممكن تبقى فيها تحيز وتمييز ضد فئات معينة، في التوظيف أو العدالة"
+     "<bdi dir=\"rtl\">التحيز الخوارزمي</bdi> <bdi dir=\"ltr\">(Algorithmic bias)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الخوارزمية مش دايماً محايدة: قراراتها ممكن تبقى فيها تحيز وتمييز ضد فئات معينة، في التوظيف أو العدالة</bdi>"
     ],
     [
-     "Expression against hate speech",
-     "التعبير مقابل خطاب الكراهية",
-     "The challenge is drawing the line between freedom of opinion and spreading rumours or incitement to violence on social platforms",
-     "التحدي وضع حد فاصل بين حرية الرأي ونشر الشائعات أو التحريض على العنف على منصات التواصل"
+     "<bdi dir=\"rtl\">التعبير مقابل خطاب الكراهية</bdi> <bdi dir=\"ltr\">(Expression against hate speech)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التحدي وضع حد فاصل بين حرية الرأي ونشر الشائعات أو التحريض على العنف على منصات التواصل</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Window 2: refugees and the displaced",
-   "ar": "النافذة 2: اللاجئون والنازحون"
+   "en": "<bdi dir=\"rtl\">النافذة 2: اللاجئون والنازحون</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Why people flee",
-     "ليه الناس بتهرب",
-     "Armed conflict and climate change have produced the largest waves of displacement the world has seen",
-     "النزاعات المسلحة والتغير المناخي عملوا أكبر موجات نزوح في العالم"
+     "<bdi dir=\"rtl\">ليه الناس بتهرب</bdi> <bdi dir=\"ltr\">(Why people flee)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">النزاعات المسلحة والتغير المناخي عملوا أكبر موجات نزوح في العالم</bdi>"
     ],
     [
-     "Non-refoulement",
-     "عدم الرد القسري",
-     "An international obligation that prevents returning a refugee to a country where their life may be at risk",
-     "التزام دولي بيمنع إعادة اللاجئ لبلد ممكن تتعرض فيه حياته للخطر"
+     "<bdi dir=\"rtl\">عدم الرد القسري</bdi> <bdi dir=\"ltr\">(Non-refoulement)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التزام دولي بيمنع إعادة اللاجئ لبلد ممكن تتعرض فيه حياته للخطر</bdi>"
     ],
     [
-     "Rights in the camps",
-     "الحقوق في المخيمات",
-     "Education, health, work and social security are needed by millions in a temporary situation that lasts for years",
-     "التعليم والصحة والعمل والضمان محتاجهم ملايين في وضع مؤقت بيمتد سنين"
+     "<bdi dir=\"rtl\">الحقوق في المخيمات</bdi> <bdi dir=\"ltr\">(Rights in the camps)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التعليم والصحة والعمل والضمان محتاجهم ملايين في وضع مؤقت بيمتد سنين</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Window 3: conflict and terrorism",
-   "ar": "النافذة 3: النزاعات والإرهاب"
+   "en": "<bdi dir=\"rtl\">النافذة 3: النزاعات والإرهاب</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Counter-terrorism laws",
-     "قوانين مكافحة الإرهاب",
-     "Exceptional legislation some states resort to, which can press on rights and freedoms",
-     "تشريعات استثنائية بتلجأ لها بعض الدول، وممكن تضغط على الحقوق والحريات"
+     "<bdi dir=\"rtl\">قوانين مكافحة الإرهاب</bdi> <bdi dir=\"ltr\">(Counter-terrorism laws)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تشريعات استثنائية بتلجأ لها بعض الدول، وممكن تضغط على الحقوق والحريات</bdi>"
     ],
     [
-     "The dilemma",
-     "المعضلة",
-     "Finding a balance between security and freedom: neither side can simply cancel the other",
-     "إيجاد توازن بين الأمن والحرية: مفيش طرف يلغي التاني"
+     "<bdi dir=\"rtl\">المعضلة</bdi> <bdi dir=\"ltr\">(The dilemma)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إيجاد توازن بين الأمن والحرية: مفيش طرف يلغي التاني</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Window 4: globalisation and the environment",
-   "ar": "النافذة 4: العولمة والبيئة"
+   "en": "<bdi dir=\"rtl\">النافذة 4: العولمة والبيئة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Transnational companies",
-     "الشركات عابرة القارات",
-     "The world became one village and the big companies cross borders, so the question is how they are held accountable when they violate a right",
-     "العالم بقى قرية واحدة والشركات الكبيرة بتعدي الحدود، فالسؤال إزاي بتُحاسَب لما تنتهك حق"
+     "<bdi dir=\"rtl\">الشركات عابرة القارات</bdi> <bdi dir=\"ltr\">(Transnational companies)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">العالم بقى قرية واحدة والشركات الكبيرة بتعدي الحدود، فالسؤال إزاي بتُحاسَب لما تنتهك حق</bdi>"
     ],
     [
-     "The right to the environment",
-     "الحق في البيئة",
-     "A clean, sustainable environment is a condition for the right to life and for the right to health, and its importance grows with the climate crisis",
-     "بيئة نظيفة ومستدامة شرط للحق في الحياة وشرط للحق في الصحة، وأهميتها بتزيد مع أزمة التغير المناخي"
+     "<bdi dir=\"rtl\">الحق في البيئة</bdi> <bdi dir=\"ltr\">(The right to the environment)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بيئة نظيفة ومستدامة شرط للحق في الحياة وشرط للحق في الصحة، وأهميتها بتزيد مع أزمة التغير المناخي</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Chapter 7: awareness and duties",
-   "ar": "الفصل 7: الوعي والواجبات"
+   "en": "<bdi dir=\"rtl\">الفصل 7: الوعي والواجبات</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Awareness",
-     "الوعي",
-     "Spreading the culture of human rights is no less important than the laws: whoever does not know their right cannot defend it",
-     "نشر ثقافة حقوق الإنسان مش أقل أهمية من القوانين: اللي مايعرفش حقه ما يقدرش يدافع عنه"
+     "<bdi dir=\"rtl\">الوعي</bdi> <bdi dir=\"ltr\">(Awareness)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نشر ثقافة حقوق الإنسان مش أقل أهمية من القوانين: اللي مايعرفش حقه ما يقدرش يدافع عنه</bdi>"
     ],
     [
-     "Governments",
-     "الحكومات",
-     "The first and last party responsible for enforcement",
-     "المسؤول الأول والأخير عن الإنفاذ"
+     "<bdi dir=\"rtl\">الحكومات</bdi> <bdi dir=\"ltr\">(Governments)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المسؤول الأول والأخير عن الإنفاذ</bdi>"
     ],
     [
-     "Civil society",
-     "المجتمع المدني",
-     "The watcher: it monitors and documents, and presses for change",
-     "الرقيب: بيرصد ويوثق، وبيضغط من أجل التغيير"
+     "<bdi dir=\"rtl\">المجتمع المدني</bdi> <bdi dir=\"ltr\">(Civil society)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الرقيب: بيرصد ويوثق، وبيضغط من أجل التغيير</bdi>"
     ],
     [
-     "Active citizenship",
-     "المواطنة الفاعلة",
-     "Respecting others' rights, not practising discrimination, and taking part positively in public life",
-     "احترام حقوق الآخرين، وعدم التمييز، والمشاركة الإيجابية في الشأن العام"
+     "<bdi dir=\"rtl\">المواطنة الفاعلة</bdi> <bdi dir=\"ltr\">(Active citizenship)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">احترام حقوق الآخرين، وعدم التمييز، والمشاركة الإيجابية في الشأن العام</bdi>"
     ],
     [
-     "Rights and duties",
-     "الحقوق والواجبات",
-     "Every right has a duty facing it: the right to expression carries the duty to respect others' privacy, and the right to security the duty to respect the law",
-     "لكل حق واجب مقابله: حقك في التعبير واجبه احترام خصوصية الآخرين، وحقك في الأمن واجبه احترام القانون"
+     "<bdi dir=\"rtl\">الحقوق والواجبات</bdi> <bdi dir=\"ltr\">(Rights and duties)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لكل حق واجب مقابله: حقك في التعبير واجبه احترام خصوصية الآخرين، وحقك في الأمن واجبه احترام القانون</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Believing algorithms are always neutral",
-   "They can carry bias and discriminate against groups.",
-   "ممكن تتحيز وتميز ضد فئات."
+   "<bdi dir=\"rtl\">غلط: الاعتقاد إن الخوارزميات محايدة دايمًا</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: ممكن تتحيز وتميز ضد فئات.</bdi>"
   ],
   [
-   "Reading non-refoulement as allowing return",
-   "It forbids returning a refugee to a country where their life is at risk.",
-   "بيمنع إعادة اللاجئ لبلد خطر."
+   "<bdi dir=\"rtl\">غلط: فهم عدم الإعادة إنها بتسمح بالترحيل</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بيمنع إعادة اللاجئ لبلد خطر.</bdi>"
   ],
   [
-   "Treating counter-terrorism as above rights",
-   "Exceptional laws still meet the security-freedom balance.",
-   "القوانين الاستثنائية برضه بتقابل ميزان الأمن والحرية."
+   "<bdi dir=\"rtl\">غلط: اعتبار مكافحة الإرهاب فوق الحقوق</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: القوانين الاستثنائية برضه بتقابل ميزان الأمن والحرية.</bdi>"
   ],
   [
-   "Seeing awareness as optional",
-   "Whoever does not know their right cannot defend it.",
-   "اللي مايعرفش حقه ما يقدرش يدافع عنه."
+   "<bdi dir=\"rtl\">غلط: شوف التوعية حاجة اختيارية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: اللي مايعرفش حقه ما يقدرش يدافع عنه.</bdi>"
   ],
   [
-   "Forgetting that rights carry duties",
-   "Every right has a facing duty.",
-   "لكل حق واجب مقابله."
+   "<bdi dir=\"rtl\">غلط: نسيان إن الحقوق معاها واجبات</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: لكل حق واجب مقابله.</bdi>"
   ],
   [
-   "Leaving enforcement to civil society",
-   "The government is the first and last responsible for enforcement.",
-   "الحكومة المسؤول الأول والأخير عن الإنفاذ."
+   "<bdi dir=\"rtl\">غلط: سايب التطبيق للمجتمع المدني بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الحكومة المسؤول الأول والأخير عن الإنفاذ.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What threatens privacy in the digital age?",
-   "إيه اللي بيهدد الخصوصية في العصر الرقمي؟",
-   "Digital surveillance and data breaches.",
-   "التجسس الرقمي واختراق البيانات."
+   "<bdi dir=\"rtl\">إيه اللي بيهدد الخصوصية في العصر الرقمي؟</bdi>",
+   "<bdi dir=\"rtl\">التجسس الرقمي واختراق البيانات.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is algorithmic bias?",
-   "إيه هو التحيز الخوارزمي؟",
-   "Discrimination against particular groups by automated decisions.",
-   "تمييز ضد فئات معينة بقرارات آلية."
+   "<bdi dir=\"rtl\">إيه هو التحيز الخوارزمي؟</bdi>",
+   "<bdi dir=\"rtl\">تمييز ضد فئات معينة بقرارات آلية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What does non-refoulement forbid?",
-   "عدم الرد القسري بيمنع إيه؟",
-   "Returning a refugee to a country where their life is at risk.",
-   "إعادة اللاجئ لبلد حياته فيه في خطر."
+   "<bdi dir=\"rtl\">عدم الرد القسري بيمنع إيه؟</bdi>",
+   "<bdi dir=\"rtl\">إعادة اللاجئ لبلد حياته فيه في خطر.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the security dilemma?",
-   "إيه معضلة الأمن؟",
-   "Balancing security against freedom.",
-   "التوازن بين الأمن والحرية."
+   "<bdi dir=\"rtl\">إيه معضلة الأمن؟</bdi>",
+   "<bdi dir=\"rtl\">التوازن بين الأمن والحرية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the right to the environment?",
-   "إيه الحق في البيئة؟",
-   "A clean sustainable environment as a condition for life and health.",
-   "بيئة نظيفة مستدامة كشرط للحياة والصحة."
+   "<bdi dir=\"rtl\">إيه الحق في البيئة؟</bdi>",
+   "<bdi dir=\"rtl\">بيئة نظيفة مستدامة كشرط للحياة والصحة.</bdi>",
+   "",
+   ""
   ],
   [
-   "Who is responsible for enforcement?",
-   "مين المسؤول عن الإنفاذ؟",
-   "Governments first and last, with civil society watching.",
-   "الحكومات أولاً وأخيراً، والمجتمع المدني بيراقب."
+   "<bdi dir=\"rtl\">مين المسؤول عن الإنفاذ؟</bdi>",
+   "<bdi dir=\"rtl\">الحكومات أولاً وأخيراً، والمجتمع المدني بيراقب.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "The main threat to privacy in the digital age is",
-   "qAr": "أكبر تهديد للخصوصية في العصر الرقمي هو",
+   "q": "<bdi dir=\"rtl\">أكبر تهديد للخصوصية في العصر الرقمي هو</bdi>",
+   "qAr": "",
    "opts": [
-    "digital surveillance and data breaches",
-    "too much information",
-    "slow networks",
-    "the lack of technology"
+    "<bdi dir=\"rtl\">التجسس الرقمي واختراق البيانات</bdi>",
+    "<bdi dir=\"rtl\">كثرة المعلومات</bdi>",
+    "<bdi dir=\"rtl\">بطء الشبكات</bdi>",
+    "<bdi dir=\"rtl\">نقص التكنولوجيا</bdi>"
    ],
-   "optAr": [
-    "التجسس الرقمي واختراق البيانات",
-    "كثرة المعلومات",
-    "بطء الشبكات",
-    "نقص التكنولوجيا"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Big data made both a direct threat.",
-   "exAr": "البيانات الضخمة خلّت الاتنين تهديداً مباشراً."
+   "ex": "<bdi dir=\"rtl\">البيانات الضخمة خلّت الاتنين تهديداً مباشراً.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Algorithmic bias means",
-   "qAr": "التحيز الخوارزمي يعني",
+   "q": "<bdi dir=\"rtl\">التحيز الخوارزمي يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "discrimination against particular groups",
-    "the accuracy of algorithms",
-    "the cost of data",
-    "the speed of processing"
+    "<bdi dir=\"rtl\">تمييز ضد فئات معينة</bdi>",
+    "<bdi dir=\"rtl\">دقة الخوارزميات</bdi>",
+    "<bdi dir=\"rtl\">تكلفة البيانات</bdi>",
+    "<bdi dir=\"rtl\">سرعة المعالجة</bdi>"
    ],
-   "optAr": [
-    "تمييز ضد فئات معينة",
-    "دقة الخوارزميات",
-    "تكلفة البيانات",
-    "سرعة المعالجة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "It appears in hiring and in justice.",
-   "exAr": "بيظهر في التوظيف وفي العدالة."
+   "ex": "<bdi dir=\"rtl\">بيظهر في التوظيف وفي العدالة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Non-refoulement means",
-   "qAr": "عدم الرد القسري يعني",
+   "q": "<bdi dir=\"rtl\">عدم الرد القسري يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "refusing education",
-    "preventing the return of a refugee to a dangerous country",
-    "returning the refugee by force",
-    "closing the camps"
+    "<bdi dir=\"rtl\">منع التعليم</bdi>",
+    "<bdi dir=\"rtl\">منع إعادة اللاجئ لبلد خطر</bdi>",
+    "<bdi dir=\"rtl\">إعادة اللاجئ قسرياً</bdi>",
+    "<bdi dir=\"rtl\">إغلاق المخيمات</bdi>"
    ],
-   "optAr": [
-    "منع التعليم",
-    "منع إعادة اللاجئ لبلد خطر",
-    "إعادة اللاجئ قسرياً",
-    "إغلاق المخيمات"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "An international obligation.",
-   "exAr": "التزام دولي."
+   "ex": "<bdi dir=\"rtl\">التزام دولي.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The conflict dilemma is balancing",
-   "qAr": "معضلة النزاعات هي التوازن بين",
+   "q": "<bdi dir=\"rtl\">معضلة النزاعات هي التوازن بين</bdi>",
+   "qAr": "",
    "opts": [
-    "prices and wages",
-    "cities and villages",
-    "security and freedom",
-    "schools and hospitals"
+    "<bdi dir=\"rtl\">الأسعار والأجور</bdi>",
+    "<bdi dir=\"rtl\">المدن والقرى</bdi>",
+    "<bdi dir=\"rtl\">الأمن والحرية</bdi>",
+    "<bdi dir=\"rtl\">المدارس والمستشفيات</bdi>"
    ],
-   "optAr": [
-    "الأسعار والأجور",
-    "المدن والقرى",
-    "الأمن والحرية",
-    "المدارس والمستشفيات"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Neither side cancels the other.",
-   "exAr": "مفيش طرف يلغي التاني."
+   "ex": "<bdi dir=\"rtl\">مفيش طرف يلغي التاني.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The right to the environment is a condition for",
-   "qAr": "الحق في البيئة شرط لـ",
+   "q": "<bdi dir=\"rtl\">الحق في البيئة شرط لـ</bdi>",
+   "qAr": "",
    "opts": [
-    "the right to vote",
-    "the right to own property",
-    "the right to travel",
-    "the right to life and health"
+    "<bdi dir=\"rtl\">الحق في الانتخاب</bdi>",
+    "<bdi dir=\"rtl\">الحق في الملكية</bdi>",
+    "<bdi dir=\"rtl\">الحق في السفر</bdi>",
+    "<bdi dir=\"rtl\">الحق في الحياة والصحة</bdi>"
    ],
-   "optAr": [
-    "الحق في الانتخاب",
-    "الحق في الملكية",
-    "الحق في السفر",
-    "الحق في الحياة والصحة"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "A clean environment protects life and health.",
-   "exAr": "البيئة النظيفة بتحمي الحياة والصحة."
+   "ex": "<bdi dir=\"rtl\">البيئة النظيفة بتحمي الحياة والصحة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Enforcement of rights is the responsibility of",
-   "qAr": "إنفاذ الحقوق مسؤولية",
+   "q": "<bdi dir=\"rtl\">إنفاذ الحقوق مسؤولية</bdi>",
+   "qAr": "",
    "opts": [
-    "international companies",
-    "governments first and last",
-    "civil society alone",
-    "individuals alone"
+    "<bdi dir=\"rtl\">الشركات الدولية</bdi>",
+    "<bdi dir=\"rtl\">الحكومات أولاً وأخيراً</bdi>",
+    "<bdi dir=\"rtl\">المجتمع المدني وحده</bdi>",
+    "<bdi dir=\"rtl\">الأفراد وحدهم</bdi>"
    ],
-   "optAr": [
-    "الشركات الدولية",
-    "الحكومات أولاً وأخيراً",
-    "المجتمع المدني وحده",
-    "الأفراد وحدهم"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Civil society watches and presses, but the state enforces.",
-   "exAr": "المجتمع المدني بيراقب، والدولة بتنفذ."
+   "ex": "<bdi dir=\"rtl\">المجتمع المدني بيراقب، والدولة بتنفذ.</bdi>",
+   "exAr": ""
   }
  ]
 },
