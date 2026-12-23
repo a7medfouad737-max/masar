@@ -66,7 +66,7 @@
         <circle cx="42" cy="42" r="${r}" fill="none" stroke="#EFB53A" stroke-width="7" stroke-linecap="round"
           stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/>
       </svg>
-      <div class="val">${ar(value)}٪<small>الترم</small></div>
+      <div class="val">${ar(value)}%<small>الترم</small></div>
     </div>`;
   }
 
@@ -83,7 +83,7 @@
     const term = termPct();
     const hero = $('#hero');
     if (hero) {
-      hero.innerHTML = `<p class="kicker">أهلًا أحمد · ${new Date().toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+      hero.innerHTML = `<p class="kicker">أهلًا أحمد · ${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
         <h1>كمّل من حيث وقفت</h1>
         <div class="hero-row">
           ${ringHTML(term, 96)}
@@ -98,8 +98,8 @@
     const st = $('#stats');
     if (st) {
       st.innerHTML = [
-        stat('نسبة الترم', ar(term) + '٪', term, 'var(--terra)'),
-        stat('متوسط الكويزات', ar(quizAvg()) + '٪', quizAvg(), 'var(--green)'),
+        stat('نسبة الترم', ar(term) + '%', term, 'var(--terra)'),
+        stat('متوسط الكويزات', ar(quizAvg()) + '%', quizAvg(), 'var(--green)'),
         stat('بطاقات مستحقة', ar(dueCards()), dueCards() ? 45 : 0, 'var(--mustard)'),
         stat('سلسلة الأيام', ar(streak()) + '<small>يوم</small>', Math.min(100, streak() * 14), 'var(--ink)')
       ].join('');
@@ -117,7 +117,7 @@
           <span class="swatch" style="background:${s.color}"></span>
           <span class="body">
             <span class="n">${s.name}</span>
-            <span class="m"><span>${s.code}</span><span>${fs.length ? ar(fs.length) + ' ملف' : 'لسه فاضي'}</span>${fs.length ? `<span class="p">${ar(p)}٪</span>` : ''}</span>
+            <span class="m"><span>${s.code}</span><span>${fs.length ? ar(fs.length) + ' ملف' : 'لسه فاضي'}</span>${fs.length ? `<span class="p">${ar(p)}%</span>` : ''}</span>
             <span class="bar"><i style="width:${p}%;background:${s.color}"></i></span>
           </span>
           <span class="go">›</span>
@@ -384,7 +384,7 @@
         <div class="big">${ar(score)} / ${ar(Q.length)}</div>
         <div class="lbl">${p >= 80 ? 'ممتاز، المحاضرة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع المحاضرة وبعدها أعِد الكويز'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
-        <div class="lbl">أعلى نتيجة ليك: ${ar(rec.best)}٪</div>
+        <div class="lbl">أعلى نتيجة ليك: ${ar(rec.best)}%</div>
         <div style="display:flex;gap:10px;margin-top:18px">
           <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع المحاضرة</a>
           <button class="btn" style="flex:1" id="again">أعِد الكويز</button>
