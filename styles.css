@@ -485,3 +485,22 @@ body.leaving{opacity:0;transform:translateY(-6px);transition:opacity .17s ease,t
 .warn .en b{color:#B4543A}
 .warn .ar{font-size:13px;line-height:1.9;margin:6px 0 0;color:var(--ink-soft)}
 @media (prefers-reduced-motion: reduce){.lv .lead,.lv .def,.lv .cmp{box-shadow:none}}
+
+/* ===== v4: solved-question blocks ===== */
+.lv .qa{background:#FFFDF9;border:1px solid var(--line);border-radius:16px;padding:15px 16px;box-shadow:0 6px 20px rgba(35,32,58,.05)}
+.lv .qah{display:flex;gap:11px;align-items:flex-start}
+.lv .qah .qn{flex:0 0 auto;background:var(--acc-soft,#FBEAE3);color:var(--acc,#D9553A);font-size:12px;font-weight:800;padding:4px 9px;border-radius:9px;margin-top:2px}
+.lv .qah b{display:block;font-size:14.5px;line-height:1.55;color:var(--ink);font-weight:700}
+.lv .qah i{display:block;font-style:normal;font-size:12.5px;line-height:1.85;color:var(--ink-soft);margin-top:3px}
+.lv .qol{margin-top:11px;display:grid;gap:7px}
+.lv .qo{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:9px 12px;background:#fff}
+.lv .qo .ol{flex:0 0 auto;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:#F3F1EC;color:var(--ink-soft);font-size:11.5px;font-weight:800}
+.lv .qo .ot b{display:block;font-size:13px;line-height:1.5;color:var(--ink);font-weight:600}
+.lv .qo .ot i{display:block;font-style:normal;font-size:12px;line-height:1.75;color:var(--ink-soft);margin-top:2px}
+.lv .qo.ok{border-color:rgba(62,142,90,.55);background:#F2FAF4}
+.lv .qo.ok .ol{background:#3E8E5A;color:#fff}
+.lv .qan{display:flex;gap:10px;align-items:flex-start;margin-top:11px;padding-top:11px;border-top:1px dashed var(--line)}
+.lv .qan .tk{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#3E8E5A;color:#fff;font-size:12px;font-weight:800}
+.lv .qan .ansb{display:block;font-size:12px;font-weight:800;color:#3E8E5A;letter-spacing:.02em}
+.lv .qan p.en{font-size:13px;line-height:1.7;color:var(--ink);margin:4px 0 0}
+.lv .qan p.ar{font-size:12.5px;line-height:1.85;color:var(--ink-soft);margin:3px 0 0}
