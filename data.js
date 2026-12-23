@@ -5516,7 +5516,7 @@ const LESSONS = {
    ],
    "a": "B",
    "ex": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
-   "exAr": "6.0 أوم",
+   "exAr": "القنطرة المتزنة بتخليك تشيل المقاومة اللي في النص، وبعدها الجانبين بيبقوا توازي بسيط.",
    "given": "R1 = 12 Ω · R2 = 6 Ω · R5 = 10 Ω · R3 = 6 Ω · R4 = 3 Ω",
    "img": "q2c-p1.jpg",
    "steps": [
@@ -5564,7 +5564,7 @@ const LESSONS = {
    ],
    "a": "A",
    "ex": "The switch only decides whether the lower branch conducts; everything else stays the same.",
-   "exAr": "مفتوح 13 | مقفول 11",
+   "exAr": "المفتاح بيحدد بس إذا كان الفرع السفلي بيوصل ولا لأ، والباقي زي ما هو.",
    "given": "R1 = 4 Ω · R2 = 6 Ω · R3 = 12 Ω · R4 = 3 Ω",
    "img": "q2c-p2.jpg",
    "steps": [
@@ -5612,7 +5612,7 @@ const LESSONS = {
    ],
    "a": "C",
    "ex": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
-   "exAr": "14.0 أوم",
+   "exAr": "التوازي الأول وبعدين نجمع المتوالي: الترتيب ده بيخلي الحساب بسيط.",
    "given": "R_in = 2 Ω · R1 = 15 Ω · R2 = 10 Ω · R3 = 30 Ω · R_out = 7 Ω",
    "img": "q2c-p3.jpg",
    "steps": [
@@ -5660,7 +5660,7 @@ const LESSONS = {
    ],
    "a": "C",
    "ex": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
-   "exAr": "18.0 أوم",
+   "exAr": "في السلم بتبدأ من الفروع النازلة: بتجمعهم وبعدين تحسبهم توازي مع الخط اللي فوقهم.",
    "given": "R1 = 8 Ω · R2 = 12 Ω · R5 = 4 Ω · R3 = 6 Ω · R4 = 6 Ω",
    "img": "q2c-p4.jpg",
    "steps": [
@@ -5708,7 +5708,7 @@ const LESSONS = {
    ],
    "a": "B",
    "ex": "A zero-resistance path always wins: current takes the wire and the resistor beside it carries nothing.",
-   "exAr": "12.0 أوم",
+   "exAr": "مسار مقاومته صفر بيكسب دايمًا: التيار بيمشي في السلك والمقاومة اللي جنبه مبيعديش فيها حاجة.",
    "given": "R1 = 6 Ω · R2 = 12 Ω · R3 = 6 Ω · bypass wire R = 0",
    "img": "q2c-p5.jpg",
    "steps": [
@@ -5756,7 +5756,7 @@ const LESSONS = {
    ],
    "a": "B",
    "ex": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
-   "exAr": "10.0 أوم",
+   "exAr": "الأذرع المتساوية معناها الجهد في النقطتين الوسطانيين متساوي، فمفيش حاجة بتعدي في القنطرة.",
    "given": "R1 = R2 = R3 = R4 = 10 Ω · R5 = 5 Ω",
    "img": "q2c-p6.jpg",
    "steps": [
@@ -5958,7 +5958,7 @@ const LESSONS = {
    ],
    "a": "A",
    "ex": "Same switch logic as the resistor case: open kills the branch, closed makes it a parallel pair.",
-   "exAr": "مفتوح 0.8 | مقفول 0.4",
+   "exAr": "نفس منطق المفتاح في المقاومات: مفتوح بيقطع الفرع، ومقفول بيخليه توازي.",
    "given": "L1 = 0.1 H · L2 = 0.6 H · L3 = 0.3 H · L4 = 0.1 H",
    "img": "q2c-p10.jpg",
    "steps": [
@@ -6289,7 +6289,7 @@ const LESSONS = {
    ],
    "a": 1,
    "ex": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
-   "exAr": "6.0 أوم"
+   "exAr": "القنطرة المتزنة بتخليك تشيل المقاومة اللي في النص، وبعدها الجانبين بيبقوا توازي بسيط."
   },
   {
    "q": "The circuit has an ideal switch K in a parallel branch. Find Req between A and B when K is open and when K is closed.",
@@ -6308,7 +6308,7 @@ const LESSONS = {
    ],
    "a": 1,
    "ex": "The switch only decides whether the lower branch conducts; everything else stays the same.",
-   "exAr": "مفتوح 13 | مقفول 11"
+   "exAr": "المفتاح بيحدد بس إذا كان الفرع السفلي بيوصل ولا لأ، والباقي زي ما هو."
   },
   {
    "q": "Three parallel branches sit between an input lead resistor and an output exit resistor. Find the total equivalent resistance between A and B.",
@@ -6327,7 +6327,7 @@ const LESSONS = {
    ],
    "a": 2,
    "ex": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
-   "exAr": "14.0 أوم"
+   "exAr": "التوازي الأول وبعدين نجمع المتوالي: الترتيب ده بيخلي الحساب بسيط."
   },
   {
    "q": "A two-stage ladder network has series top rails and parallel shunt cross-arms. Find the equivalent resistance Req between A and B.",
@@ -6346,7 +6346,7 @@ const LESSONS = {
    ],
    "a": 0,
    "ex": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
-   "exAr": "18.0 أوم"
+   "exAr": "في السلم بتبدأ من الفروع النازلة: بتجمعهم وبعدين تحسبهم توازي مع الخط اللي فوقهم."
   },
   {
    "q": "A symmetric bridge has four identical 10 Ω outer resistors and a 5 Ω central bridge resistor. Find the equivalent resistance between A and B.",
@@ -6365,7 +6365,7 @@ const LESSONS = {
    ],
    "a": 0,
    "ex": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
-   "exAr": "10.0 أوم"
+   "exAr": "الأذرع المتساوية معناها الجهد في النقطتين الوسطانيين متساوي، فمفيش حاجة بتعدي في القنطرة."
   },
   {
    "q": "Five inductors of negligible resistance form a Wheatstone bridge between A and B. Find the total equivalent self-inductance Leq.",
