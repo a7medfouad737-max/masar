@@ -34651,5 +34651,349 @@ const LESSONS = {
    "exAr": "في الحفرة المرفقية."
   }
  ]
+},
+"anatomy-s2": {
+ "titleAr": "أناتومي — سكشن 2",
+ "detail": "Anatomy Section 2: blood sampling (phlebotomy) and the superficial veins of the arm, the three arm veins and their sides, why the median cubital is the venipuncture site, the eight tools, the ten steps with the 15-to-30 degree needle angle, and the common mistakes",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Blood sampling, phlebotomy, and the superficial veins of the arm: the three veins and which side each sits on, why the median cubital is the star, the eight tools of the tray, the ten steps in order with the 15-to-30 degree needle angle, and the mistakes that ruin a draw.",
+   "ar": "سحب الدم، الفلبوتومي، والأوردة السطحية في الذراع: التلات أوردة وكل واحد على أنهي ناحية، وليه الميديان كيوبيتال هو النجم، وأدوات الصينية التمانية، والخطوات العشرة بالترتيب بزاوية الإبرة من ١٥ لـ ٣٠ درجة، والأغلاط اللي بتخرب السحب."
+  },
+  {
+   "t": "h",
+   "en": "The superficial veins of the arm",
+   "ar": "الأوردة السطحية في الذراع"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Cephalic vein",
+     "الوريد السيفاليك",
+     "On the lateral, thumb side of the arm; visible under the skin and a main site for blood collection",
+     "على الناحية الوحشية ناحية الإبهام؛ بيبان تحت الجلد ومكان أساسي للسحب"
+    ],
+    [
+     "Basilic vein",
+     "الوريد البازيليك",
+     "On the medial, little finger side of the arm",
+     "على الناحية الإنسية ناحية الصباع الصغير"
+    ],
+    [
+     "Median cubital vein",
+     "الوريد الميديان كيوبيتال",
+     "In the cubital fossa at the front of the elbow; the most commonly used vein for venipuncture because it is large, stable and away from major nerves and arteries",
+     "في الحفرة المرفقية قدّام الكوع؛ أكتر وريد بيتستخدم في السحب لأنه كبير وثابت وبعيد عن الأعصاب والشرايين الكبيرة"
+    ],
+    [
+     "Where the blood comes from",
+     "الدم بيتسحب منين",
+     "From the superficial veins, mostly the median cubital vein",
+     "من الأوردة السطحية، وأغلبها الميديان كيوبيتال"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The eight tools",
+   "ar": "الأدوات التمانية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1 and 2",
+     "1 و2",
+     "Gloves, and the syringe or Vacutainer system",
+     "جوانتي، وسرنجة أو نظام الفاكيوتينر"
+    ],
+    [
+     "3 and 4",
+     "3 و4",
+     "Tourniquet, and an alcohol swab",
+     "تورنيكيه رباط الضغط، وقطنة كحول"
+    ],
+    [
+     "5 and 6",
+     "5 و6",
+     "Blood collection tubes, and cotton",
+     "أنابيب سحب الدم، وقطن"
+    ],
+    [
+     "7 and 8",
+     "7 و8",
+     "Plaster or bandage, and a sharps container",
+     "لزقة أو ضمادة، وعلبة الأدوات الحادة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The ten steps",
+   "ar": "الخطوات العشرة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Steps 1 to 3",
+     "الخطوات 1 لـ3",
+     "Perform hand hygiene, wear gloves, and identify the patient",
+     "نظافة الإيدين، ولبس الجوانتي، والتأكد من هوية المريض"
+    ],
+    [
+     "Steps 4 to 6",
+     "الخطوات 4 لـ6",
+     "Apply the tourniquet, select the appropriate vein, and disinfect the skin",
+     "ترك التورنيكيه، واختيار الوريد المناسب، وتعقيم الجلد"
+    ],
+    [
+     "Steps 7 to 10",
+     "الخطوات 7 لـ10",
+     "Collect the blood with the needle at 15 to 30 degrees, apply cotton to the puncture site, apply a plaster, and dispose of the needle and materials properly",
+     "سحب الدم والإبرة بزاوية 15 لـ30 درجة، وقطن على مكان الوخز، ولزقة، وتخلص صحيح من الإبرة والمواد"
+    ],
+    [
+     "The needle angle",
+     "زاوية الإبرة",
+     "The needle must be 15 to 30 degrees away from the skin: a shallow angle, low and not steep",
+     "الإبرة لازم تبقى بزاوية 15 لـ30 درجة عن الجلد: زاوية قليلة، منخفضة مش حادة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Hygiene is first and disposal is last. Skip either one and the ten steps are not a procedure any more.",
+   "ar": "النظافة أول خطوة والتخلص آخر خطوة. لو سبت واحدة منهم، الخطوات العشرة مش إجراء سليم."
+  },
+  {
+   "t": "h",
+   "en": "Mistakes and memory tricks",
+   "ar": "الأغلاط وحيل الحفظ"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Side of the arm",
+     "ناحية الذراع",
+     "Cephalic is lateral on the thumb side, basilic is medial on the little finger side",
+     "السيفاليك وحشي ناحية الإبهام، والبازيليك إنسي ناحية الصباع الصغير"
+    ],
+    [
+     "Where the star vein is",
+     "مكان الوريد النجم",
+     "The median cubital is not on the side of the arm, it is in the cubital fossa at the front of the elbow",
+     "الميديان كيوبيتال مش على جنب الذراع، هو في الحفرة المرفقية قدّام الكوع"
+    ],
+    [
+     "B = Baby",
+     "B = Baby",
+     "Basilic is on the baby, little finger side",
+     "البازيليك ناحية الصباع الصغير زي الطفل الصغير"
+    ],
+    [
+     "C = Cool thumb",
+     "C = Cool thumb",
+     "Cephalic is the thumb side, the thumbs-up vein",
+     "السيفاليك ناحية الإبهام زي علامة الإعجاب"
+    ],
+    [
+     "M = Most used",
+     "M = Most used",
+     "Median cubital is the most used for venipuncture",
+     "الميديان كيوبيتال أكتر واحد بيتستخدم في السحب"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Mixing up the cephalic and basilic sides",
+   "Cephalic is lateral thumb side, basilic is medial little finger side.",
+   "السيفاليك ناحية الإبهام والبازيليك ناحية الصباع الصغير."
+  ],
+  [
+   "Putting the median cubital on the side of the arm",
+   "It lies in the cubital fossa at the front of the elbow.",
+   "هو في الحفرة المرفقية قدّام الكوع."
+  ],
+  [
+   "Holding the needle steep",
+   "15 to 30 degrees from the skin, shallow and low.",
+   "من 15 لـ30 درجة عن الجلد، قليلة ومنخفضة."
+  ],
+  [
+   "Disinfecting before selecting the vein",
+   "Select the vein first, then disinfect the skin.",
+   "اختار الوريد الأول وبعدها عقّم الجلد."
+  ],
+  [
+   "Reusing or recapping the needle",
+   "Dispose of it in the sharps container as the last step.",
+   "تتخلص منه في علبة الحادة كآخر خطوة."
+  ],
+  [
+   "Skipping patient identification",
+   "Confirm the patient before the tourniquet.",
+   "اتأكد من المريض قبل التورنيكيه."
+  ]
+ ],
+ "flash": [
+  [
+   "What is blood sampling called?",
+   "سحب الدم اسمه إيه؟",
+   "Phlebotomy.",
+   "فلبوتومي."
+  ],
+  [
+   "Where is the cephalic vein?",
+   "فين السيفاليك؟",
+   "Lateral, thumb side of the arm.",
+   "الناحية الوحشية ناحية الإبهام."
+  ],
+  [
+   "Where is the basilic vein?",
+   "فين البازيليك؟",
+   "Medial, little finger side of the arm.",
+   "الناحية الإنسية ناحية الصباع الصغير."
+  ],
+  [
+   "What needle angle is used?",
+   "زاوية الإبرة كام؟",
+   "15 to 30 degrees from the skin.",
+   "من 15 لـ30 درجة عن الجلد."
+  ],
+  [
+   "What is the first step?",
+   "أول خطوة إيه؟",
+   "Perform hand hygiene.",
+   "نظافة الإيدين."
+  ],
+  [
+   "How many tools does the lecture list?",
+   "الأدوات كام في المحاضرة؟",
+   "Eight.",
+   "تمانية."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Blood sampling is also called",
+   "qAr": "سحب الدم اسمه كمان",
+   "opts": [
+    "phlebotomy",
+    "angiography",
+    "dialysis",
+    "transfusion"
+   ],
+   "optAr": [
+    "فلبوتومي",
+    "تصوير الأوعية",
+    "غسيل الكلى",
+    "نقل الدم"
+   ],
+   "a": 0,
+   "ex": "One word, one procedure.",
+   "exAr": "اسم واحد وإجراء واحد."
+  },
+  {
+   "q": "The cephalic vein is on the",
+   "qAr": "السيفاليك على",
+   "opts": [
+    "medial little finger side",
+    "lateral thumb side",
+    "front of the elbow",
+    "back of the hand"
+   ],
+   "optAr": [
+    "الناحية الإنسية ناحية الخنصر",
+    "الناحية الوحشية ناحية الإبهام",
+    "قدّام الكوع",
+    "ظهر اليد"
+   ],
+   "a": 1,
+   "ex": "Thumbs up.",
+   "exAr": "علامة الإعجاب."
+  },
+  {
+   "q": "The most commonly used vein for venipuncture is",
+   "qAr": "أكتر وريد مستخدم في السحب",
+   "opts": [
+    "the cephalic vein",
+    "the brachial vein",
+    "the median cubital vein",
+    "the basilic vein"
+   ],
+   "optAr": [
+    "السيفاليك",
+    "العضدي",
+    "الميديان كيوبيتال",
+    "البازيليك"
+   ],
+   "a": 2,
+   "ex": "Large, stable, away from nerves.",
+   "exAr": "كبير وثابت وبعيد عن الأعصاب."
+  },
+  {
+   "q": "The needle must be at",
+   "qAr": "الإبرة لازم تكون بزاوية",
+   "opts": [
+    "90 degrees",
+    "5 degrees",
+    "45 to 60 degrees",
+    "15 to 30 degrees"
+   ],
+   "optAr": [
+    "90 درجة",
+    "5 درجات",
+    "45 لـ60 درجة",
+    "15 لـ30 درجة"
+   ],
+   "a": 3,
+   "ex": "Shallow, not steep.",
+   "exAr": "قليلة مش حادة."
+  },
+  {
+   "q": "The first step of the procedure is",
+   "qAr": "أول خطوة في الإجراء",
+   "opts": [
+    "the tourniquet",
+    "wearing gloves",
+    "skin disinfection",
+    "hand hygiene"
+   ],
+   "optAr": [
+    "التورنيكيه",
+    "لبس الجوانتي",
+    "تعقيم الجلد",
+    "نظافة الإيدين"
+   ],
+   "a": 3,
+   "ex": "Clean hands before anything.",
+   "exAr": "إيدين نظيفة قبل أي حاجة."
+  },
+  {
+   "q": "The last step of the procedure is",
+   "qAr": "آخر خطوة في الإجراء",
+   "opts": [
+    "proper disposal of the needle and materials",
+    "applying cotton",
+    "selecting the vein",
+    "applying the plaster"
+   ],
+   "optAr": [
+    "التخلص الصحيح من الإبرة والمواد",
+    "وضع القطن",
+    "اختيار الوريد",
+    "وضع اللزقة"
+   ],
+   "a": 0,
+   "ex": "Disposal closes the ten steps.",
+   "exAr": "التخلص بيقفل الخطوات العشرة."
+  }
+ ]
 }
 };
