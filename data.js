@@ -3599,5 +3599,289 @@ const LESSONS = {
     "exAr": "هو أداة تشخيصية بترسم إشارة كهربية على شاشة."
    }
   ]
+ },
+"physics-s1": {
+  "titleAr": "السعة الحرارية النوعية لتلات معادن",
+  "detail": "Experiment 1: specific heat of aluminum, iron and brass with a calorimeter and the Cobra SMARTsense sensor",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "Three metal blocks, one calorimeter, one hot water bath. Heat each block, drop it in cold water, and read the final mixture temperature: from that single number you get the specific heat capacity of the metal. This is Experiment 1 of the Foundry: aim, theory, equipment, the six steps, then the results.",
+    "ar": "تلات قطع معدن، ومسعر واحد، وحمام مية مغلية. سخّن كل قطعة، غطّسها في مية باردة، واقرا درجة حرارة الخليط النهائية: من الرقم الواحد ده بتطلع السعة الحرارية النوعية للمعدن. دي تجربة 1 في المسبك: الهدف والنظرية والأدوات والست خطوات وبعدين النتائج."
+   },
+   {
+    "t": "h",
+    "en": "The aim of the experiment",
+    "ar": "هدف التجربة"
+   },
+   {
+    "t": "text",
+    "en": "To measure the specific heat capacity of three metals, aluminum, iron and brass, using a calorimeter and the Cobra SMARTsense temperature sensor.",
+    "ar": "قياس السعة الحرارية النوعية لتلات معادن: الألومنيوم والحديد والنحاس الأصفر، باستخدام مسعر حراري ومجس حرارة كوبرا سمارت سنس."
+   },
+   {
+    "t": "h",
+    "en": "The principle: heat flow and equilibrium",
+    "ar": "المبدأ: انتقال الحرارة والاتزان"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Thermal energy transfer", "انتقال الطاقة الحرارية", "Heat moves from the hotter body to the colder one on its own.", "الحرارة بتمشي من الجسم الأسخن للأبرد لوحدها."],
+     ["Thermal equilibrium", "الاتزان الحراري", "The state both bodies reach when they have one shared temperature and heat stops flowing.", "الحالة اللي الجسمين بيوصلوا لها لما تبقى درجة حرارتهم واحدة والحرارة تبطّل تمشي."],
+     ["Calorimeter", "المسعر الحراري", "An insulated container that keeps the heat exchange inside it, so almost nothing is lost to the room.", "إناء معزول بيحفظ تبادل الحرارة جواه، فتقريبًا مفيش حرارة بتضيع للأوضة."],
+     ["Mixture temperature", "درجة حرارة الخليط", "The final shared temperature of the metal and the water, written T mixture.", "درجة الحرارة النهائية المشتركة للمعدن والمية، وبتتكتب T mixture."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The heat balance equation",
+    "ar": "معادلة اتزان الحرارة"
+   },
+   {
+    "t": "text",
+    "en": "Assuming no heat is lost to the room or to the calorimeter walls, the heat released by the hot metal equals the heat absorbed by the cold water: Q metal = Q water.",
+    "ar": "بافتراض إن مفيش حرارة بتضيع للأوضة ولا لجسم المسعر، الحرارة اللي المعدن السخن بيطلّعها بتساوي الحرارة اللي المية الباردة بتاخدها: Q metal = Q water."
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Each side is mass × specific heat × temperature change: m × c × ΔT.", "كل ناحية هي الكتلة × السعة الحرارية × التغير في الحرارة: m × c × ΔT."],
+     ["Metal side: it cools, so its change is T metal minus T mixture.", "ناحية المعدن: هو بيبرد، فالتغير بتاعه T metal ناقص T mixture."],
+     ["Water side: it warms, so its change is T mixture minus T water.", "ناحية المية: هي بتسخن، فالتغير بتاعها T mixture ناقص T water."],
+     ["So: m metal × C metal × (T metal − T mixture) = m water × C water × (T mixture − T water).", "يعني: m metal × C metal × (T metal − T mixture) = m water × C water × (T mixture − T water)."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Solving for C metal",
+    "ar": "حل المعادلة لإيجاد C metal"
+   },
+   {
+    "t": "text",
+    "en": "Rearranged, the specific heat of the metal is C metal = (m water × C water × (T mixture − T water)) ÷ (m metal × (T metal − T mixture)). Three temperatures and two masses are all you need.",
+    "ar": "بعد الترتيب، السعة الحرارية للمعدن هي C metal = (m water × C water × (T mixture − T water)) ÷ (m metal × (T metal − T mixture)). تلات درجات حرارة وكتلتين وخلاص."
+   },
+   {
+    "t": "h",
+    "en": "The parameters",
+    "ar": "المعطيات"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["C water", "C water", "Specific heat capacity of water = 4.2 J per (g·°C).", "السعة الحرارية النوعية للمية = 4.2 جول لكل (جم·°C)."],
+     ["m water", "m water", "Mass of water inside the calorimeter = 150 g.", "كتلة المية جوه المسعر = 150 جم."],
+     ["m metal", "m metal", "Mass of each metal block = 60 g.", "كتلة كل قطعة معدن = 60 جم."],
+     ["T water", "T water", "Initial temperature of the water in the calorimeter.", "درجة حرارة المية الأولية في المسعر."],
+     ["T mixture", "T mixture", "The final peak mixture temperature at thermal equilibrium.", "أعلى درجة حرارة نهائية للخليط عند الاتزان الحراري."],
+     ["T metal", "T metal", "Initial temperature of the heated metal = the boiling water temperature, about 100 °C.", "درجة حرارة المعدن الأولية = درجة حرارة المية المغلية، حوالي 100 °C."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Memory trick: give, take, fair",
+    "ar": "حيلة للحفظ: بيدّي، بياخد، عدل"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["GIVE: hot metal gives heat, and Q metal is what it gives.", "بيدّي: المعدن السخن بيدّي حرارة، وQ metal هي اللي بيدّيها."],
+     ["TAKE: cold water takes heat, and Q water is what it takes.", "بياخد: المية الباردة بتاخد حرارة، وQ water هي اللي بتاخدها."],
+     ["FAIR: give equals take, a fair swap, so Q metal = Q water.", "عدل: اللي اتدّى يساوي اللي اتاخد، تبادل عادل، فـ Q metal = Q water."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Worked solution 1: iron",
+    "ar": "حل خطوة بخطوة 1: الحديد"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Iron block: T water = 20.0 °C, T mixture = 23.3 °C, T metal = 100 °C. Write the formula for C metal.", "قطعة حديد: T water = 20.0 °C و T mixture = 23.3 °C و T metal = 100 °C. اكتب قانون C metal."],
+     ["Put in the numbers: water warmed by 3.3 degrees, the metal cooled by 76.7 degrees.", "عوّض بالأرقام: المية سخنت 3.3 درجة، والمعدن برد 76.7 درجة."],
+     ["150 over 60 is 2.5, times 4.2 is 10.5.", "150 على 60 تساوي 2.5، وفي 4.2 تساوي 10.5."],
+     ["10.5 times 3.3 divided by 76.7 gives about 0.45 J per (g·°C). That is iron.", "10.5 في 3.3 على 76.7 بيدّي حوالي 0.45 جول لكل (جم·°C). ده الحديد."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Worked solution 2: aluminum",
+    "ar": "حل خطوة بخطوة 2: الألومنيوم"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Aluminum block: T water = 20.0 °C, T mixture = 26.3 °C, T metal = 100 °C.", "قطعة ألومنيوم: T water = 20.0 °C و T mixture = 26.3 °C و T metal = 100 °C."],
+     ["Water warms by 6.3 degrees.", "المية سخنت 6.3 درجة."],
+     ["The metal cools by 73.7 degrees, and the factor 10.5 is the same as before.", "المعدن برد 73.7 درجة، ومعامل 10.5 هو نفسه زي المرة اللي فاتت."],
+     ["10.5 times 6.3 divided by 73.7 gives about 0.90 J per (g·°C). That is aluminum.", "10.5 في 6.3 على 73.7 بيدّي حوالي 0.90 جول لكل (جم·°C). ده الألومنيوم."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The equipment",
+    "ar": "الأدوات"
+   },
+   {
+    "t": "fig",
+    "src": "s1-calorimeter.jpg",
+    "cap": "The calorimeter: lid, sensor, thermometer and the insulated body that keeps the heat in.",
+    "capAr": "المسعر: الغطا والمجس والترمومتر والجسم المعزول اللي بيحفظ الحرارة."
+   },
+   {
+    "t": "fig",
+    "src": "s1-burner.jpg",
+    "cap": "The gas burner that keeps the water bath boiling.",
+    "capAr": "موقد الغاز اللي بيخلّي حمام المية مغلي."
+   },
+   {
+    "t": "fig",
+    "src": "s1-cylinder.jpg",
+    "cap": "The graduated cylinder measures the 150 ml of water.",
+    "capAr": "المخبار المدرّج بيقيس الـ 150 مل مية."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Temperature sensor & software", "المجس والبرنامج", "Cobra SMARTsense temperature sensor connected by Bluetooth and paired with the measureApp software.", "مجس حرارة كوبرا سمارت سنس متوصل بلوتوث ومتظبط مع برنامج measureApp."],
+     ["Calorimeter assembly", "تجميعة المسعر", "Two borosilicate glass beakers (250 ml inner, 400 ml outer), two felt sheets for insulation, a lid and an agitator rod.", "كوبايتين إزاز بوروسيليكات (250 مل جوه و400 مل بره)، ورقتي لباد للعزل، وغطا وقضيب تقليب."],
+     ["Metal bodies set", "مجموعة الأجسام المعدنية", "Brass, iron and aluminum blocks, 60 g each.", "قطع نحاس أصفر وحديد وألومنيوم، 60 جم لكل واحدة."],
+     ["Heating system", "نظام التسخين", "250 ml Erlenmeyer flask, boiling beads, butane burner with stand, wire gauze with ceramic centre and a universal clamp.", "دورق إرلنماير 250 مل، وخرز غليان، وموقد بوتاجاز بقاعدة، وشبكة سلك بمنتصف سيراميك، ومشبك عام."],
+     ["Measuring tools", "أدوات القياس", "100 ml graduated cylinder, pipette with rubber bulb, and fishing line to hang the metal blocks.", "مخبار مدرّج 100 مل، وماصة ببصلة مطاط، وخيط صنارة لتعليق قطع المعدن."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The six steps",
+    "ar": "الست خطوات"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["1. Water bath setup: tie fishing line to each block, hang them in the flask with 250 ml water and boiling beads, keep them off the bottom and walls, and heat to boiling.", "1. تجهيز حمام المية: اربط خيط صنارة في كل قطعة، علّقهم في الدورق مع 250 مل مية وخرز غليان، خلّيهم مش لامسين القاع ولا الجوانب، وسخّن لحد الغليان."],
+     ["2. Calorimeter preparation: assemble the two beakers with the felt insulation, measure 150 ml (150 g) of room-temperature water, pour it in the inner beaker and seal the lid.", "2. تجهيز المسعر: ركّب الكوبايتين مع لباد العزل، قيس 150 مل (150 جم) مية بحرارة الأوضة، صبّها في الكوباية الجوانية واقفل الغطا."],
+     ["3. Baseline temperature: put the sensor in the water, run measureApp at 1 Hz, and record until T water stays constant for at least 100 seconds.", "3. قياس الحرارة الأساسية: حط المجس في المية، شغّل measureApp على 1 هرتز، وسجّل لحد ما T water تثبت 100 ثانية على الأقل."],
+     ["4. Thermal transfer: quickly move one hot block from the boiling bath into the calorimeter and close the lid immediately.", "4. نقل الحرارة: انقل بسرعة قطعة سخنة من حمام الغليان للمسعر واقفل الغطا فورًا."],
+     ["5. Equilibrium recording: stir gently with the agitator rod and watch the temperature until it peaks at T mixture, then save the graph.", "5. تسجيل الاتزان: حرّك بهدوء بقضيب التقليب وراقب الحرارة لحد ما توصل لأعلى قيمة T mixture، وبعدين احفظ الرسم."],
+     ["6. Repetition: repeat the same steps for the other two metals.", "6. التكرار: كرّر نفس الخطوات مع المعدنين التانيين."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Expected results",
+    "ar": "النتائج المتوقعة"
+   },
+   {
+    "t": "cmp",
+    "head": ["Aluminum", "Iron", "Brass"],
+    "headAr": ["ألومنيوم", "حديد", "نحاس أصفر"],
+    "rows": [
+     ["Expected c: 0.89 - 0.90", "Expected c: 0.45 - 0.46", "Expected c: 0.38 - 0.39", "المتوقعة: 0.89 لـ 0.90", "المتوقعة: 0.45 لـ 0.46", "المتوقعة: 0.38 لـ 0.39"],
+     ["Highest heat capacity", "Moderate heat capacity", "Lowest heat capacity", "أعلى سعة حرارية", "سعة حرارية متوسطة", "أقل سعة حرارية"],
+     ["Largest temperature rise in the water", "Intermediate temperature rise", "Smallest temperature rise", "أكبر ارتفاع حرارة في المية", "ارتفاع متوسط", "أصغر ارتفاع حرارة"]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "The order is easy to flip: aluminum has the highest specific heat, so it is the one that pushes the water temperature up the most, and brass has the lowest.",
+    "ar": "الترتيب سهل تخلط فيه: الألومنيوم أعلى سعة حرارية، فهو اللي بيرفع حرارة المية أكتر، والنحاس الأصفر أقلهم."
+   }
+  ],
+  "mistakes": [
+   ["Aluminum is not the smallest", "People expect aluminum to have the lowest specific heat. It has the highest of the three.", "الناس بتتوقع الألومنيوم أقلهم، وهو في الحقيقة أعلى التلاتة."],
+   ["Give and take are the same heat", "Q metal = Q water, because there is no loss to the room.", "Q metal = Q water، لأن مفيش فقد للأوضة."],
+   ["Which temperature change", "The metal cools (T metal − T mixture); the water warms (T mixture − T water).", "المعدن بيبرد (T metal − T mixture) والمية بتسخن (T mixture − T water)."],
+   ["Reading the peak too early", "T mixture is the highest value the graph reaches, after the water is stirred.", "T mixture هي أعلى قيمة على الرسم، وبعد التقليب."],
+   ["The blocks must not touch the flask", "They hang in the water by the fishing line, clear of the bottom and walls.", "القطع بتتعلق في المية بالخيط، بعيد عن القاع والجوانب."]
+  ],
+  "flash": [
+   ["What does the experiment measure?", "The specific heat capacity of three metals", "التجربة بتقيس إيه؟", "السعة الحرارية النوعية لتلات معادن"],
+   ["Which three metals?", "Aluminum, iron and brass", "أنهي تلات معادن؟", "ألومنيوم وحديد ونحاس أصفر"],
+   ["C water?", "4.2 J per (g·°C)", "C water؟", "4.2 جول لكل (جم·°C)"],
+   ["m water?", "150 g", "m water؟", "150 جم"],
+   ["m metal?", "60 g", "m metal؟", "60 جم"],
+   ["T metal?", "About 100 °C, the boiling water", "T metal؟", "حوالي 100 °C، مية مغلية"],
+   ["Heat balance?", "Q metal = Q water", "اتزان الحرارة؟", "Q metal = Q water"],
+   ["Expected c of iron?", "0.45 - 0.46 J per (g·°C)", "c المتوقعة للحديد؟", "0.45 لـ 0.46 جول لكل (جم·°C)"],
+   ["Expected c of aluminum?", "0.89 - 0.90 J per (g·°C)", "c المتوقعة للألومنيوم؟", "0.89 لـ 0.90 جول لكل (جم·°C)"],
+   ["Expected c of brass?", "0.38 - 0.39 J per (g·°C)", "c المتوقعة للنحاس الأصفر؟", "0.38 لـ 0.39 جول لكل (جم·°C)"],
+   ["Which metal raises the water most?", "Aluminum, the highest specific heat", "أنهي معدن بيرفع حرارة المية أكتر؟", "الألومنيوم، أعلى سعة حرارية"]
+  ],
+  "quiz": [
+   {
+    "q": "What is the principle the experiment relies on?",
+    "qAr": "التجربة مبنية على أنهي مبدأ؟",
+    "opts": ["Heat transfer and thermal equilibrium", "Light reflection", "Electric resistance", "Pressure change"],
+    "optAr": ["انتقال الحرارة والاتزان الحراري", "انعكاس الضوء", "المقاومة الكهربية", "تغير الضغط"],
+    "a": 0,
+    "ex": "Heat flows from the hot metal to the cold water until both reach one temperature.",
+    "exAr": "الحرارة بتمشي من المعدن السخن للمية الباردة لحد ما الاتنين يوصلوا لدرجة واحدة."
+   },
+   {
+    "q": "In the heat balance, the heat released by the metal equals...",
+    "qAr": "في اتزان الحرارة، الحرارة اللي المعدن بيطلّعها بتساوي...",
+    "opts": ["the heat absorbed by the water", "the mass of the metal", "the boiling point", "the volume of the calorimeter"],
+    "optAr": ["الحرارة اللي المية بتاخدها", "كتلة المعدن", "درجة الغليان", "حجم المسعر"],
+    "a": 0,
+    "ex": "No heat is lost to the surroundings, so Q metal = Q water.",
+    "exAr": "مفيش حرارة بتضيع للمحيط، فـ Q metal = Q water."
+   },
+   {
+    "q": "Which temperature change belongs to the metal side?",
+    "qAr": "أنهي تغير في الحرارة بيخص ناحية المعدن؟",
+    "opts": ["T metal − T mixture", "T mixture − T water", "T water − T mixture", "T metal + T water"],
+    "optAr": ["T metal − T mixture", "T mixture − T water", "T water − T mixture", "T metal + T water"],
+    "a": 0,
+    "ex": "The metal cools from its starting temperature down to the mixture temperature.",
+    "exAr": "المعدن بيبرد من درجة حرارته الأولية لحد درجة حرارة الخليط."
+   },
+   {
+    "q": "The specific heat capacity of water used here is...",
+    "qAr": "السعة الحرارية النوعية للمية المستخدمة هنا هي...",
+    "opts": ["4.2 J per (g·°C)", "0.45 J per (g·°C)", "1.0 J per (g·°C)", "9.8 J per (g·°C)"],
+    "optAr": ["4.2 جول لكل (جم·°C)", "0.45 جول لكل (جم·°C)", "1.0 جول لكل (جم·°C)", "9.8 جول لكل (جم·°C)"],
+    "a": 0,
+    "ex": "C water = 4.2 J per (g·°C), and the mass inside the calorimeter is 150 g.",
+    "exAr": "C water = 4.2 جول لكل (جم·°C)، والكتلة جوه المسعر 150 جم."
+   },
+   {
+    "q": "The iron block gives about 0.45 J per (g·°C). What is the aluminum result?",
+    "qAr": "الحديد بيدّي حوالي 0.45 جول لكل (جم·°C). نتيجة الألومنيوم قد إيه؟",
+    "opts": ["About 0.90", "About 0.38", "About 0.45", "About 4.2"],
+    "optAr": ["حوالي 0.90", "حوالي 0.38", "حوالي 0.45", "حوالي 4.2"],
+    "a": 0,
+    "ex": "Aluminum is about 0.90, the highest of the three.",
+    "exAr": "الألومنيوم حوالي 0.90، وهو أعلى التلاتة."
+   },
+   {
+    "q": "Why is the water stirred in step 5?",
+    "qAr": "ليه بنحرّك المية في الخطوة 5؟",
+    "opts": ["To spread the heat evenly through the water", "To heat the water faster", "To cool the metal", "To clean the beaker"],
+    "optAr": ["عشان الحرارة تتوزع بالتساوي في المية", "عشان المية تسخن أسرع", "عشان المعدن يبرد", "عشان الكوباية تتنضف"],
+    "a": 0,
+    "ex": "Stirring gives one even temperature, so the peak T mixture is a true reading.",
+    "exAr": "التقليب بيخلّي درجة الحرارة واحدة ومتساوية، فأعلى T mixture تبقى قراية حقيقية."
+   },
+   {
+    "q": "How long must T water stay constant in step 3?",
+    "qAr": "T water لازم تثبت قد إيه في الخطوة 3؟",
+    "opts": ["At least 100 seconds", "10 seconds", "5 minutes exactly", "No time at all"],
+    "optAr": ["100 ثانية على الأقل", "10 ثواني", "5 دقايق بالظبط", "مش مهم خالص"],
+    "a": 0,
+    "ex": "Recording until it is steady for at least 100 seconds fixes the baseline temperature.",
+    "exAr": "التسجيل لحد ما تثبت 100 ثانية على الأقل هو اللي بيثبّت درجة الحرارة الأساسية."
+   },
+   {
+    "q": "Which metal raises the water temperature the most?",
+    "qAr": "أنهي معدن بيرفع حرارة المية أكتر؟",
+    "opts": ["Aluminum", "Iron", "Brass", "All the same"],
+    "optAr": ["الألومنيوم", "الحديد", "النحاس الأصفر", "كلهم زي بعض"],
+    "a": 0,
+    "ex": "Aluminum has the highest specific heat, so it gives the largest rise.",
+    "exAr": "الألومنيوم أعلى سعة حرارية، فبيدّي أكبر ارتفاع."
+   }
+  ]
  }
 };
