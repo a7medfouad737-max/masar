@@ -737,7 +737,7 @@
     d.id = 'dock';
     d.className = 'dock';
     d.innerHTML = `
-      <button class="dock-b" id="timerBtn" title="مؤقت مذاكرة ٢٥/٥"><span>⏱</span><i id="timerTxt">٢٥:٠٠</i></button>
+      <button class="dock-b" id="timerBtn" title="مؤقت مذاكرة ٢٥/٥"><span>⏱</span><i id="timerTxt" dir="ltr">25:00</i></button>
       <a class="dock-b" href="quickreview.html" title="مراجعة سريعة"><span>👎</span><i id="unsureCount">0</i></a>
       <button class="dock-b" id="badgeBtn" title="شارات"><span>🏅</span></button>`;
     document.documentElement.appendChild(d);
@@ -788,7 +788,7 @@
     }
     lastTick = now;
     const T = S.timer;
-    if (!T) { t.textContent = '٢٥:٠٠'; return; }
+    if (!T) { t.textContent = '25:00'; return; }
     const m = Math.floor(Math.max(0, T.left) / 60), sec = Math.max(0, T.left) % 60;
     const str = String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
     t.textContent = str;
