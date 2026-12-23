@@ -229,16 +229,16 @@
   function renderBlocks(L) {
     let n = 0;
     return `<div class="reading lv">${L.blocks.map(b => {
-      if (b.t === 'lead') return `<div class="lead a1 reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
-      if (b.t === 'h') { n++; return `<div class="bh a${(n % 5) + 1} reveal"><span class="bn">${ar(n)}</span><h3>${b.en}<small>${b.ar || ''}</small></h3></div>`; }
+      if (b.t === 'lead') return `<div class="lead a1 reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
+      if (b.t === 'h') { n++; return `<div class="bh a${(n % 5) + 1} reveal"><span class="bn">${ar(n)}</span><h3><bdi dir="ltr">${b.en}</bdi><small><bdi dir="rtl">${b.ar || ''}</bdi></small></h3></div>`; }
       if (b.t === 'fig') return `<figure class="fig reveal">
         <img src="${b.src}" alt="${b.cap || ''}" ${b.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
-        <figcaption><span class="cen">${b.cap}</span><span class="car">${b.capAr || ''}</span></figcaption>
+        <figcaption><span class="cen"><bdi dir="ltr">${b.cap}</bdi></span><span class="car"><bdi dir="rtl">${b.capAr || ''}</bdi></span></figcaption>
       </figure>`;
-      if (b.t === 'text') return `<div class="tx reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
-      if (b.t === 'defs') return `<div class="defs a2 reveal">${b.items.map(d => `<div class="def"><span class="dh"><b>${d[0]}</b>${d[1] ? `<i>${d[1]}</i>` : ''}</span>${d[2] ? `<span class="en">${d[2]}</span>` : ''}${d[3] ? `<span class="ar">${d[3]}</span>` : ''}</div>`).join('')}</div>`;
-      if (b.t === 'steps') return `<ol class="dsteps a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b>${s[0]}</b>${s[1] ? `<i>${s[1]}</i>` : ''}</div></li>`).join('')}</ol>`;
-      if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span>${b.head[0]}${b.headAr ? `<i>${b.headAr[0]}</i>` : ''}</span><span>${b.head[1]}${b.headAr ? `<i>${b.headAr[1]}</i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k">${r[0]}${r[2] ? `<i>${r[2]}</i>` : ''}</span><span class="v">${r[1]}${r[3] ? `<i>${r[3]}</i>` : ''}</span></div>`).join('')}</div>`;
+      if (b.t === 'text') return `<div class="tx reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
+      if (b.t === 'defs') return `<div class="defs a2 reveal">${b.items.map(d => `<div class="def"><span class="dh"><b><bdi dir="ltr">${d[0]}</bdi></b>${d[1] ? `<i><bdi dir="rtl">${d[1]}</bdi></i>` : ''}</span>${d[2] ? `<span class="en"><bdi dir="ltr">${d[2]}</bdi></span>` : ''}${d[3] ? `<span class="ar"><bdi dir="rtl">${d[3]}</bdi></span>` : ''}</div>`).join('')}</div>`;
+      if (b.t === 'steps') return `<ol class="dsteps a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`;
+      if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span><bdi dir="ltr">${b.head[0]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[0]}</bdi></i>` : ''}</span><span><bdi dir="ltr">${b.head[1]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[1]}</bdi></i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k"><bdi dir="ltr">${r[0]}</bdi>${r[2] ? `<i><bdi dir="rtl">${r[2]}</bdi></i>` : ''}</span><span class="v"><bdi dir="ltr">${r[1]}</bdi>${r[3] ? `<i><bdi dir="rtl">${r[3]}</bdi></i>` : ''}</span></div>`).join('')}</div>`;
       return '';
     }).join('')}</div>`;
   }
@@ -300,15 +300,15 @@
         <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · اضغط على أي كارت تشوف إجابته</span></div>
         <div class="cards reveal" id="cards">
           ${L.flash.map((c, i) => `<div class="card a${(i % 5) + 1}" data-i="${i}">
-            <div class="q">${c[0]}${c[2] ? `<i>${c[2]}</i>` : ''}</div>
-            <div class="a">${c[1]}${c[3] ? `<i>${c[3]}</i>` : ''}</div>
+            <div class="q"><bdi dir="ltr">${c[0]}</bdi>${c[2] ? `<i><bdi dir="rtl">${c[2]}</bdi></i>` : ''}</div>
+            <div class="a"><bdi dir="ltr">${c[1]}</bdi>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>
           </div>`).join('')}
         </div>
 
         <div class="section-head reveal"><h2>غلط شائع</h2></div>
         <div class="reading mistakes reveal">
-          ${L.mistakes.map(m => `<div class="warn"><p class="en"><b>${m[0]}</b> — ${m[1]}</p>
-            <p class="ar">${m[2]}</p></div>`).join('')}
+          ${L.mistakes.map(m => `<div class="warn"><p class="en"><b><bdi dir="ltr">${m[0]}</bdi></b> — <bdi dir="ltr">${m[1]}</bdi></p>
+            <p class="ar"><bdi dir="rtl">${m[2]}</bdi></p></div>`).join('')}
         </div>
 
         <div class="section-head reveal"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
@@ -373,10 +373,10 @@
         <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
-          <h2>${q.q}</h2>
-          <p class="qar">${q.qAr}</p>
+          <h2><bdi dir="ltr">${q.q}</bdi></h2>
+          <p class="qar"><bdi dir="rtl">${q.qAr}</bdi></p>
           <div id="opts">${q.opts.map((o, k) =>
-            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot">${o}${q.optAr && q.optAr[k] ? `<i>${q.optAr[k]}</i>` : ''}</span></button>`).join('')}</div>
+            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
           <div id="fb"></div>
           <div class="qfoot"><span>الإجابة بتتسجّل أول ما تختار</span><span id="nxt"></span></div>
         </div>`;
@@ -397,7 +397,7 @@
       });
       $('#fb').innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}">
         <b>${ok ? 'إجابة صحيحة' : 'الإجابة الصح: ' + 'ABCD'[q.a]}</b>
-        <div class="exen">${q.ex}</div><div class="ar">${q.exAr}</div></div>`;
+        <div class="exen"><bdi dir="ltr">${q.ex}</bdi></div><div class="ar"><bdi dir="rtl">${q.exAr}</bdi></div></div>`;
       $('#nxt').innerHTML = `<button class="btn" id="nextBtn">${i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
       $('#nextBtn').onclick = () => { i++; paint(); };
     }
