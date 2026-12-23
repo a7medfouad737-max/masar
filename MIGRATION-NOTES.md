@@ -271,3 +271,19 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l8&v=65
 - QUALITY IS COMPLETE: l1..l8 (8 of 8).
 - Remaining site work: rights l1..l4, l6..l8 (7); infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry and quality are done.
+
+## rights-l1 — Human Rights, Lecture 1 (The Dignity Passport) — published, v=66
+- Build script `build_rights1.py`; 14 blocks: the concept with its three words (inherent, universal, protecting dignity), the four characteristics one by one, the six-stop timeline from the Cyrus cylinder 539 BC to the United Nations 1945-1948, and the two generations with a comparison table of aim and state duty; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l1&v=66
+- Remaining rights: l2, l3, l4, l6, l7, l8 (6). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
+
+## rights-l2 — Human Rights, Lecture 2 (The Declaration Tower) — published, v=67
+- Build script `build_rights2.py`; 14 blocks: the Universal Declaration with its adopting body, date, place and legal value, the thirty articles in six blocks (1-2 founding, 3-5 safety, 6-11 justice, 12-17 individual and society, 18-21 freedoms, 22-27 economic and social, 28-30 closing), the International Bill of Rights with its three pillars, and the ICCPR adopted 1966 and in force 1976, plus a declaration-against-covenant table and the eighteen-year warning; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l2&v=67
+- Remaining rights: l3, l4, l6, l7, l8 (5). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
+
+## rights-l3 — Human Rights, Lecture 3 (The Dignity Garden) — published, v=68
+- Build script `build_rights3.py`; 13 blocks: the ICESCR with its dates and the file's school example, progressive realisation with what counts and a health-units example, the six core rights (work, social security and family, decent living, health, education, cultural life), the periodic reports and the committee, and the three specialised treaties (CEDAW, CRC, CAT) with why they exist; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l3&v=68
+- Remaining rights: l4, l6, l7, l8 (4). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
+- Deploy note: a five-file HTML upload sometimes commits with only some files (the list shows all five, the commit keeps four). Verify every page's data.js version with curl after each commit, and re-upload the missing ones.
