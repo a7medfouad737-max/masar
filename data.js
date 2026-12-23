@@ -29817,5 +29817,341 @@ const LESSONS = {
    "exAr": "اتفاقية مناهضة التعذيب بتمنع أي تبرير حتى الحرب."
   }
  ]
+},
+"rights-l4": {
+ "titleAr": "حقوق الإنسان — المحاضرة 4",
+ "detail": "Human Rights, Lecture 4, Captain Dignity issue four: life and human dignity, liberty and personal security with the three detainee guarantees, expression and its limits, assembly and belief, justice and equality with the fair trial, and the economic and social rights",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Captain Dignity, issue four: five episodes, one right each. Life and human dignity, liberty and personal security with the three detainee guarantees, expression and assembly and belief with their limits, justice and equality with the elements of a fair trial, then the economic and social rights and how they all connect.",
+   "ar": "الكابتن كرامة، العدد الرابع: خمس حلقات، حق في كل واحدة. الحياة والكرامة الإنسانية، والحرية والأمان الشخصي بضمانات المحتجز التلاتة، والتعبير والتجمع والاعتقاد بحدودها، والعدالة والمساواة بعناصر المحاكمة العادلة، وبعدها الحقوق الاقتصادية والاجتماعية وترابطها."
+  },
+  {
+   "t": "h",
+   "en": "Episode 1: life and dignity",
+   "ar": "الحلقة 1: الحياة والكرامة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The right to life",
+     "الحق في الحياة",
+     "An inherent, fundamental right protected by the state and society through the law: it includes preventing killing and protecting people from violence",
+     "حق أصيل وأساسي بتحميه الدولة والمجتمع بالقانون: ويشمل منع القتل وحماية الأفراد من العنف"
+    ],
+    [
+     "Human dignity",
+     "الكرامة الإنسانية",
+     "Every person has value in themselves, not as a tool for someone else's end, and must be respected and never degraded",
+     "لكل إنسان قيمة في ذاته، مش أداة لغاية حد تاني، ولازم يُحترم وميتذلش"
+    ],
+    [
+     "Dignity behind bars",
+     "الكرامة حتى مع المحتجز",
+     "No insult, no humiliation, and no physical or psychological torture, even for a detained person",
+     "لا إهانة ولا إذلال ولا تعذيب جسدي أو نفسي، حتى لو الشخص محتجز"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Episode 2: liberty and security",
+   "ar": "الحلقة 2: الحرية والأمان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "No arbitrary arrest",
+     "حظر القبض التعسفي",
+     "No person may be arrested, imprisoned or exiled arbitrarily: arrest and detention procedures must follow the law",
+     "لا يجوز القبض على أي إنسان أو حبسه أو نفيه تعسفياً: وإجراءات القبض والاحتجاز لازم تكون وفق القانون"
+    ],
+    [
+     "The three guarantees",
+     "ضمانات المحتجز التلاتة",
+     "Knowing the reasons for detention, appearing before an independent and impartial judge, and contacting a lawyer",
+     "معرفة أسباب التوقيف، والمثول أمام قاضٍ مستقل ومحايد، والتواصل مع محامٍ"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Episode 3: expression, assembly, belief",
+   "ar": "الحلقة 3: التعبير والتجمع والاعتقاد"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Freedom of expression",
+     "حرية الرأي والتعبير",
+     "Seeking, receiving and imparting information and opinions by any means: oral, written or electronic",
+     "طلب المعلومات وتلقيها ونقلها بأي وسيلة: شفوية أو كتابية أو إلكترونية"
+    ],
+    [
+     "Its limits",
+     "حدودها",
+     "It is not absolute: it is exercised with respect for the rights and reputations of others and within the legal limits related to national security",
+     "مش مطلقة: بتُمارَس مع احترام حقوق الآخرين وسمعتهم، وفي الحدود القانونية المتعلقة بالأمن القومي"
+    ],
+    [
+     "Assembly and belief",
+     "التجمع والاعتقاد",
+     "Peaceful assembly and participation in meetings and demonstrations, and freedom of thought, religion and conscience, held and shown individually or collectively",
+     "التجمع السلمي والمشاركة في الاجتماعات والتظاهرات، وحرية الفكر والدين والوجدان، فردياً أو جماعياً"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Episode 4: justice and equality",
+   "ar": "الحلقة 4: العدالة والمساواة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Equality",
+     "المساواة",
+     "Legal protection for everyone equally, with no discrimination by race, sex, language or religion",
+     "حماية قانونية للكل بالتساوي، بدون تمييز بالعرق أو الجنس أو اللغة أو الدين"
+    ],
+    [
+     "The presumption of innocence",
+     "قرينة البراءة",
+     "The accused is innocent until proven guilty, and is not treated as convicted before the ruling",
+     "المتهم بريء حتى تثبت إدانته، ومش بيتعامل كمدان قبل الحكم"
+    ],
+    [
+     "The fair trial",
+     "المحاكمة العادلة",
+     "The presumption of innocence, defending oneself, a public trial, and the right to appeal",
+     "قرينة البراءة، والدفاع عن النفس، والمحاكمة العلنية، والاستئناف"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Episode 5: the economic and social rights",
+   "ar": "الحلقة 5: الحقوق الاقتصادية والاجتماعية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Education",
+     "التعليم",
+     "Free and compulsory education in the basic stages",
+     "تعليم مجاني وإلزامي في المراحل الأساسية"
+    ],
+    [
+     "Health",
+     "الصحة",
+     "Enjoying the highest attainable level of physical and mental health",
+     "التمتع بأعلى مستوى ممكن من الصحة البدنية والعقلية"
+    ],
+    [
+     "Connected rights",
+     "الحقوق مترابطة",
+     "Life and dignity are the base, and the rest of the rights move with them, integrated and interdependent",
+     "الحياة والكرامة هما الأساس، وباقي الحقوق ماشية معاهم متكاملة ومترابطة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Expression is not absolute, and dignity does not stop at the prison door: a detained person keeps their value and their protection from torture.",
+   "ar": "التعبير مش مطلق، والكرامة مبتوقفش عند باب السجن: المحتجز محتفظ بقيمته وحمايته من التعذيب."
+  }
+ ],
+ "mistakes": [
+  [
+   "Treating expression as absolute",
+   "It is exercised with respect for others' rights and the legal limits.",
+   "بتُمارَس مع احترام حقوق الآخرين والحدود القانونية."
+  ],
+  [
+   "Allowing torture of a suspect",
+   "No insult or torture, even for a detained person.",
+   "لا إهانة ولا تعذيب حتى للمحتجز."
+  ],
+  [
+   "Holding someone without a reason",
+   "Detention follows the law, with reasons, a judge and a lawyer.",
+   "الاحتجاز وفق القانون، بسبب وقاضٍ ومحامٍ."
+  ],
+  [
+   "Treating the accused as convicted",
+   "The presumption of innocence protects them until the ruling.",
+   "قرينة البراءة بتحميه لحد الحكم."
+  ],
+  [
+   "Thinking dignity belongs only to the innocent",
+   "Every person has value in themselves.",
+   "لكل إنسان قيمة في ذاته."
+  ],
+  [
+   "Separating the rights from each other",
+   "They are integrated and interdependent, with life and dignity as the base.",
+   "متكاملة ومترابطة، والحياة والكرامة الأساس."
+  ]
+ ],
+ "flash": [
+  [
+   "What does human dignity mean?",
+   "الكرامة الإنسانية معناها إيه؟",
+   "Every person has value in themselves, not as a means to an end.",
+   "لكل إنسان قيمة في ذاته، مش وسيلة لغاية."
+  ],
+  [
+   "What are the three detainee guarantees?",
+   "إيه ضمانات المحتجز التلاتة؟",
+   "Knowing the reasons, appearing before a judge, and contacting a lawyer.",
+   "معرفة السبب، والمثول أمام قاضٍ، والتواصل مع محامٍ."
+  ],
+  [
+   "What are the limits of expression?",
+   "إيه حدود التعبير؟",
+   "Respecting others' rights and reputation, and the legal limits of national security.",
+   "احترام حقوق الآخرين والحدود القانونية للأمن القومي."
+  ],
+  [
+   "What is the presumption of innocence?",
+   "إيه قرينة البراءة؟",
+   "The accused is innocent until proven guilty.",
+   "المتهم بريء حتى تثبت إدانته."
+  ],
+  [
+   "What are the fair trial elements?",
+   "إيه عناصر المحاكمة العادلة؟",
+   "Innocence, defence, a public trial, and appeal.",
+   "البراءة، والدفاع، والعلنية، والاستئناف."
+  ],
+  [
+   "What is the base of the connected rights?",
+   "إيه أساس الحقوق المترابطة؟",
+   "Life and dignity.",
+   "الحياة والكرامة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which right is inherent and fundamental?",
+   "qAr": "أنهي حق أصيل وأساسي؟",
+   "opts": [
+    "the right to life",
+    "the right to housing",
+    "the right to education",
+    "the right to work"
+   ],
+   "optAr": [
+    "الحق في الحياة",
+    "الحق في السكن",
+    "الحق في التعليم",
+    "الحق في العمل"
+   ],
+   "a": 0,
+   "ex": "Life comes before the rest.",
+   "exAr": "الحياة قبل الباقي."
+  },
+  {
+   "q": "Human dignity means",
+   "qAr": "الكرامة الإنسانية معناها",
+   "opts": [
+    "everyone must agree",
+    "every person has value in themselves",
+    "a detainee may be humiliated",
+    "rights belong to the innocent only"
+   ],
+   "optAr": [
+    "لازم الكل يوافق",
+    "لكل إنسان قيمة في ذاته",
+    "يجوز إهانة المحتجز",
+    "الحقوق للأبرياء فقط"
+   ],
+   "a": 1,
+   "ex": "Value in oneself, not as a tool.",
+   "exAr": "قيمة في الذات مش أداة."
+  },
+  {
+   "q": "Which practice contradicts human dignity?",
+   "qAr": "أنهي ممارسة تتعارض مع الكرامة؟",
+   "opts": [
+    "legal defence",
+    "peaceful assembly",
+    "torture and degrading treatment",
+    "education"
+   ],
+   "optAr": [
+    "الدفاع القانوني",
+    "التجمع السلمي",
+    "التعذيب والمعاملة المهينة",
+    "التعليم"
+   ],
+   "a": 2,
+   "ex": "Torture attacks dignity itself.",
+   "exAr": "التعذيب بيمس الكرامة نفسها."
+  },
+  {
+   "q": "Arrest and detention must be",
+   "qAr": "القبض والاحتجاز لازم يكونوا",
+   "opts": [
+    "by opinion only",
+    "in accordance with the law",
+    "without stating a reason",
+    "arbitrary"
+   ],
+   "optAr": [
+    "بالرأي فقط",
+    "وفق القانون",
+    "بدون ذكر سبب",
+    "تعسفياً"
+   ],
+   "a": 1,
+   "ex": "Arbitrary detention is forbidden.",
+   "exAr": "الاحتجاز التعسفي ممنوع."
+  },
+  {
+   "q": "Which is a guarantee for a detainee?",
+   "qAr": "أنهي واحد من ضمانات المحتجز؟",
+   "opts": [
+    "secret punishment",
+    "automatic conviction",
+    "being denied a judge",
+    "contacting a lawyer"
+   ],
+   "optAr": [
+    "العقاب السري",
+    "الإدانة التلقائية",
+    "الحرمان من المثول أمام قاضٍ",
+    "التواصل مع محامٍ"
+   ],
+   "a": 3,
+   "ex": "Reason, judge, lawyer.",
+   "exAr": "سبب وقاضٍ ومحامٍ."
+  },
+  {
+   "q": "Freedom of expression is",
+   "qAr": "حرية التعبير",
+   "opts": [
+    "absolute in every case",
+    "exercised with respect for others' rights and legal limits",
+    "forbidden electronically",
+    "for officials only"
+   ],
+   "optAr": [
+    "مطلقة في كل الظروف",
+    "بتُمارَس مع احترام حقوق الآخرين والحدود القانونية",
+    "ممنوعة إلكترونياً",
+    "للمسؤولين فقط"
+   ],
+   "a": 1,
+   "ex": "Not absolute, but protected within limits.",
+   "exAr": "مش مطلقة لكن محمية داخل الحدود."
+  }
+ ]
 }
 };
