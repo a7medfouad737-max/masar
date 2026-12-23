@@ -147,3 +147,15 @@
 - Source: `/downloads/masar-src/mechq1/q1.txt` (per-slide text, English and Arabic paired). Deck media map: slides 4–8 → image5/7/9/11/13, 10–17 → image15–22, 19–23 → image24–28.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-q1&v=46
 - Remaining: mechanics q2, q3; chem l1..l3 + s1..s4 + q1..q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## mechanics-q2 — Final revision (Harbor Lantern) — published, v=47
+- Build script `build_mechq2.py`; 35 `qa` blocks in the deck's five groups (C1 Q1–7, C2 Q8–18, C3 Q19–24, C4 Q25–31, MIX Q32–35), diagrams `mq2-01.png` … `mq2-35.png` taken from the pptx media in slide order.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-q2&v=47
+- Gotcha found here: `raw.githubusercontent.com` serves a stale copy for a few minutes after a commit; check the real file with the GitHub contents API (`api.github.com/repos/<owner>/<repo>/contents/data.js`) before re-uploading anything.
+
+## mechanics-q3 — Circular motion question bank (Rotor Atlas) — published, v=48 — mechanics complete
+- Build script `build_mechq3.py`; 22 `qa` blocks in the deck's four sections (geometry Q1–4, timing and speed Q5–11, centripetal force Q12–14, proportional reasoning Q15–22), plus the law summary (`cmp`) and the symbol table (`defs`).
+- This deck's pptx media are decorative photos only, so the six figures are drawn: `draw_q3.py` → `q3-geometry.jpg`, `q3-arrows.jpg`, `q3-measure.jpg`, `q3-timing.jpg`, `q3-rotor.jpg`, `q3-scaling.jpg` (1000x760, each checked visually).
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-q3&v=48
+- Mechanics is now complete: l1–l7, q1–q3.
+- Remaining across the site: chem l1..l3 + s1..s4 + q1..q2 (9); quality l1..l8 (8); rights l1..l4, l6..l8 (7); infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
