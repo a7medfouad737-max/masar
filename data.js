@@ -26904,5 +26904,499 @@ const LESSONS = {
    "exAr": "الخارج فيه الفرص والمخاطر."
   }
  ]
+},
+"quality-l5": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 5",
+ "detail": "Introduction to Quality, Lecture 5, the Self-Study Construction Site: the definition and self-evaluation, the purpose and path, the five goals, the two sections, SWOT with its benefits, the two data kinds and five field tools, and the ten accreditation standards",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Self-Study Construction Site: eight floors, one building. The definition and self-evaluation, the general purpose and the path, the five goals as bricks, the two sections and the study team, SWOT with its three levels of benefit, the two kinds of data and the five field tools, and the ten accreditation standards.",
+   "ar": "ورشة بناء الدراسة الذاتية: تمانية طوابير ومبنى واحد. التعريف والتقويم الذاتي، والغرض العام والمسار، والأهداف الخمسة كقراميد، والقسمين وفريق الدراسة، وSWOT بفوائده التلاتة، ونوعي البيانات والأدوات الميدانية الخمسة، والمعايير العشرة للاعتماد."
+  },
+  {
+   "t": "h",
+   "en": "Floor 1: what the self-study is",
+   "ar": "الطابق 1: يعني إيه دراسة ذاتية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Self-study",
+     "الدراسة الذاتية",
+     "A tool for describing and diagnosing the institution's current state, revealing its strengths and the weaknesses that affect its performance, then setting a future plan",
+     "أداة لتوصيف وتشخيص الوضع الحالي، فتكشف عناصر القوة ومجالات الضعف اللي بتأثر على الأداء، ثم تضع خطة مستقبلية"
+    ],
+    [
+     "Self-evaluation",
+     "التقويم الذاتي",
+     "The institution evaluating its own performance to define the strengths and weaknesses of its institutional capacity and its educational effectiveness",
+     "المؤسسة بتقوّم أدائها بنفسها لتحدد نقاط القوة والضعف في قدرتها المؤسسية وفاعليتها التعليمية"
+    ],
+    [
+     "Its weight",
+     "وزنها",
+     "The first and most important step in evaluation and accreditation",
+     "الخطوة الأولى والأهم في التقويم والاعتماد"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 2: the purpose and the path",
+   "ar": "الطابق 2: الغرض والمسار"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The general purpose",
+     "الغرض العام",
+     "Helping prepare the institution's future plan and improve its quality, by analysing the current state against the evaluation and accreditation standards of the national authority",
+     "مساعدة المؤسسة في إعداد خطتها المستقبلية وتحسين جودتها، بتحليل الوضع الراهن وفق معايير التقويم والاعتماد"
+    ],
+    [
+     "The path",
+     "المسار",
+     "Strengths and weaknesses, then the future plan for continuous development, then evaluation and follow-up, then improved and reinforced quality",
+     "نقاط القوة والضعف، ثم الخطة المستقبلية للتطوير المستمر، ثم التقويم والمتابعة، ثم تحسين الجودة وتعزيزها"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 3: the five goals",
+   "ar": "الطابق 3: الأهداف الخمسة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The foundation",
+     "الأساس",
+     "An essential step in strategic planning for quality assurance and continuous improvement",
+     "خطوة أساسية في التخطيط الاستراتيجي لضمان الجودة والتحسين المستمر"
+    ],
+    [
+     "The priority",
+     "الأولوية",
+     "Deciding what to treat first in the improvement",
+     "تحديد الأولويات اللي لازم نركز عليها في التحسين"
+    ],
+    [
+     "The honesty",
+     "الأمانة",
+     "Accuracy, objectivity, and the principle of evidence and proof: no claim without evidence",
+     "الدقة والموضوعية ومبدأ الأدلة والبراهين: مفيش كلام بدون دليل"
+    ],
+    [
+     "The culture",
+     "الثقافة",
+     "Spreading the quality culture by applying the quality standards",
+     "نشر ثقافة الجودة بتطبيق معايير الجودة"
+    ],
+    [
+     "The participation",
+     "المشاركة",
+     "Giving every unit of the institution the chance to take part",
+     "إتاحة الفرصة لكل وحدات المؤسسة للمشاركة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 4: the two sections and the team",
+   "ar": "الطابق 4: القسمان والفريق"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Section 1",
+     "القسم الأول",
+     "Descriptive data about the institution: its type, nature and size, with its quantitative indicators",
+     "بيانات وصفية عن المؤسسة: نوعها وطبيعتها وحجمها ومؤشراتها الكمية"
+    ],
+    [
+     "Section 2",
+     "القسم الثاني",
+     "The self-evaluation process against the authority's rules and the accreditation standards",
+     "عملية التقويم الذاتي وفق قواعد الهيئة ومعايير الاعتماد"
+    ],
+    [
+     "The structure and the team",
+     "الهيكل والفريق",
+     "The study structure is designed to achieve its goals according to the authority's model, and the team follows the applied practices of the standards and indicators",
+     "هيكل الدراسة بيتصمم لتحقيق أهدافها حسب نموذج الهيئة، والفريق بيسترشد بالممارسات التطبيقية للمعايير والمؤشرات"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 5: SWOT",
+   "ar": "الطابق 5: تحليل SWOT"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it is",
+     "إيه هو",
+     "Part of the self-study: the analysis of the environment that brings the inside and the outside together, a simple but effective strategic planning tool",
+     "جزء من الدراسة الذاتية: تحليل البيئة اللي بيجمع الداخل والخارج، أداة تخطيط استراتيجي بسيطة وفعالة"
+    ],
+    [
+     "The inside",
+     "الداخل",
+     "Strengths and weaknesses",
+     "نقاط القوة ونقاط الضعف"
+    ],
+    [
+     "The outside",
+     "الخارج",
+     "Opportunities available and the threats",
+     "الفرص المتاحة والمخاطر والتهديدات"
+    ],
+    [
+     "The gap",
+     "الفجوة",
+     "What is trained on against the actual reality",
+     "اللي بيتم التدريب عليه مقابل الواقع الفعلي"
+    ],
+    [
+     "Where it goes",
+     "بيروح فين",
+     "It feeds the strategic plan, the mission and the vision; the matrix is not for hanging on the wall",
+     "بيغذي الخطة الاستراتيجية والرسالة والرؤية، والمصفوفة مش للتعليق على الحيطة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "On planning and decisions: a clear vision, decisions built on reality, defined priorities, fewer risks",
+     "على مستوى التخطيط والقرار: رؤية واضحة، وقرارات مبنية على الواقع، وتحديد أولويات، وتقليل المخاطر"
+    ],
+    [
+     "On the team and the institution: cooperative work with all management taking part, and easier use of resources",
+     "على مستوى الفريق والمؤسسة: عمل تعاوني بمشاركة كل الإدارة، وسهولة استخدام الموارد"
+    ],
+    [
+     "On the practical level: fast, simple and inexpensive",
+     "على المستوى العملي: سريع وبسيط وغير مكلف"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 6 and 7: the data and the tools",
+   "ar": "الطابق 6 و7: البيانات والأدوات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Documentary data",
+     "البيانات الوثائقية",
+     "Documents available, published or not, all about quality assurance: the decisions establishing the institution, the regulations organising the work, internal and external audit reports, and the authority's external review visit report",
+     "وثائق متاحة منشورة أو لا وكلها عن ضمان الجودة: قرارات الإنشاء واللوائح وتقارير المراجعة الداخلية والخارجية وتقرير زيارة الهيئة"
+    ],
+    [
+     "Field data",
+     "البيانات الميدانية",
+     "Brainstorming, interviews, questionnaires, the peer reviewers' report, and the national authority's standards",
+     "عصف ذهني، ومقابلات، واستبيانات، وتقرير المراجعين النظراء، ومعايير الهيئة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Brainstorming: used heavily to develop the indicators, elements and characteristics of each standard, with the quantitative and qualitative weights and the requirement lists",
+     "العصف الذهني: استُخدم بكثافة لتنمية المؤشرات والعناصر والخصائص والمقاييس والأوزان وقوائم المتطلبات"
+    ],
+    [
+     "Group interviews: to develop more characteristics to measure, with the suitable edits and additions",
+     "المقابلات الجماعية: لتنمية خصائص أكتر للقياس مع التعديلات والإضافات"
+    ],
+    [
+     "Official and field visits: peer reviewers and civil-society parties invited to review the standards, and their reports used in the edits",
+     "الزيارات الرسمية والميدانية: دعوة مراجعين نظراء وأطراف مجتمع مدني لمراجعة المعايير والاستفادة من تقاريرهم"
+    ],
+    [
+     "The beneficiaries' survey: the quality assurance unit shows the final draft to the beneficiaries and collects their impressions",
+     "استطلاع المستفيدين: وحدة ضمان الجودة بتعرض المسودة النهائية عليهم وتجمع انطباعاتهم"
+    ],
+    [
+     "Review and audit: every part is checked at its stages before the final picture",
+     "المراجعة والتدقيق: كل جزء بيتراجع في مراحله قبل الصورة النهائية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 8: the ten accreditation standards",
+   "ar": "الطابق 8: معايير الاعتماد العشرة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1 · Strategic planning",
+     "1 · التخطيط الاستراتيجي",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "2 · Leadership, governance and self-management",
+     "2 · القيادة والحوكمة والإدارة الذاتية",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "3 · The administrative apparatus",
+     "3 · الجهاز الإداري",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "4 · Financial, material and technological resources",
+     "4 · الموارد المالية والمادية والبنية التكنولوجية",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "5 · Community responsibility",
+     "5 · المسؤولية المجتمعية",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "6 · Quality assurance and evaluation",
+     "6 · ضمان الجودة والتقويم",
+     "Institutional capacity",
+     "القدرة المؤسسية"
+    ],
+    [
+     "7 · Faculty and the supporting staff",
+     "7 · أعضاء هيئة التدريس والهيئة المعاونة",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ],
+    [
+     "8 · Students and graduates",
+     "8 · الطلاب والخريجون",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ],
+    [
+     "9 · Teaching and learning",
+     "9 · التعليم والتعلم",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ],
+    [
+     "10 · Scientific research and community service",
+     "10 · البحث العلمي وخدمة المجتمع",
+     "Educational effectiveness",
+     "الفاعلية التعليمية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Six standards for institutional capacity and four for educational effectiveness: ten in all, and both halves are needed before accreditation.",
+   "ar": "ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية: عشرة في الإجمالي، والنصين مطلوبين قبل الاعتماد."
+  }
+ ],
+ "mistakes": [
+  [
+   "Letting an outside party run the self-study",
+   "The institution evaluates its own performance.",
+   "المؤسسة نفسها بتقوّم أداءها."
+  ],
+  [
+   "Writing only the strengths",
+   "Strengths and weaknesses together, then a future improvement plan.",
+   "القوة والضعف معاً، ثم خطة مستقبلية للتحسين."
+  ],
+  [
+   "Writing by personal opinion",
+   "Accuracy, objectivity and evidence.",
+   "الدقة والموضوعية والأدلة."
+  ],
+  [
+   "Hanging SWOT on the wall",
+   "It feeds the strategic plan, the mission and the vision.",
+   "بيغذي الخطة الاستراتيجية والرسالة والرؤية."
+  ],
+  [
+   "Counting the standards wrong",
+   "Six for institutional capacity and four for educational effectiveness.",
+   "ستة للقدرة المؤسسية وأربعة للفاعلية التعليمية."
+  ],
+  [
+   "Mixing the two data kinds",
+   "Documents and regulations are documentary; brainstorming, interviews and questionnaires are field.",
+   "الوثائق واللوائح وثائقية، والعصف والمقابلات والاستبيانات ميدانية."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the self-study?",
+   "إيه هي الدراسة الذاتية؟",
+   "A tool that describes and diagnoses the current state: strengths, weaknesses, and a future plan.",
+   "أداة توصيف وتشخيص للوضع الحالي: قوة وضعف وخطة مستقبلية."
+  ],
+  [
+   "What are the five goals?",
+   "إيه الأهداف الخمسة؟",
+   "Strategic planning, priorities, accuracy and evidence, spreading the quality culture, and participation.",
+   "التخطيط الاستراتيجي، والأولويات، والدقة والأدلة، ونشر الثقافة، والمشاركة."
+  ],
+  [
+   "What is the gap in SWOT?",
+   "إيه الفجوة في SWOT؟",
+   "The distance between what is trained on and the actual reality.",
+   "المسافة بين التدريب والواقع الفعلي."
+  ],
+  [
+   "How many field tools are there?",
+   "كام أداة ميدانية؟",
+   "Five: brainstorming, interviews, questionnaires, peer reviewers, the authority's standards.",
+   "خمسة: عصف ومقابلات واستبيانات ونظراء ومعايير الهيئة."
+  ],
+  [
+   "How many institutional-capacity standards?",
+   "كام معيار للقدرة المؤسسية؟",
+   "Six.",
+   "ستة."
+  ],
+  [
+   "How many educational-effectiveness standards?",
+   "كام معيار للفاعلية التعليمية؟",
+   "Four.",
+   "أربعة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "In self-evaluation the performance is assessed by",
+   "qAr": "في التقويم الذاتي مين بيقيّم؟",
+   "opts": [
+    "the students only",
+    "the institution itself",
+    "another ministry",
+    "an outside party only"
+   ],
+   "optAr": [
+    "الطلاب فقط",
+    "المؤسسة نفسها",
+    "وزارة أخرى",
+    "جهة خارجية فقط"
+   ],
+   "a": 1,
+   "ex": "The institution measures itself.",
+   "exAr": "المؤسسة بتقيس نفسها."
+  },
+  {
+   "q": "The external environment in SWOT is",
+   "qAr": "البيئة الخارجية في SWOT هي",
+   "opts": [
+    "weaknesses",
+    "strengths",
+    "opportunities and threats",
+    "internal regulations"
+   ],
+   "optAr": [
+    "نقاط الضعف",
+    "نقاط القوة",
+    "الفرص والمخاطر",
+    "اللوائح الداخلية"
+   ],
+   "a": 2,
+   "ex": "The inside holds strengths and weaknesses.",
+   "exAr": "الداخل فيه القوة والضعف."
+  },
+  {
+   "q": "A SWOT benefit on the practical level is that it is",
+   "qAr": "من فوائد SWOT عملياً إنه",
+   "opts": [
+    "prevents participation",
+    "fast, simple and inexpensive",
+    "slow",
+    "complex and costly"
+   ],
+   "optAr": [
+    "بيمنع المشاركة",
+    "سريع وبسيط وغير مكلف",
+    "بطيء",
+    "معقد ومكلف"
+   ],
+   "a": 1,
+   "ex": "Simplicity is why it is used widely.",
+   "exAr": "البساطة هي سبب انتشاره."
+  },
+  {
+   "q": "The accreditation standards are divided into",
+   "qAr": "معايير الاعتماد بتتقسم لـ",
+   "opts": [
+    "ten capacity only",
+    "six capacity and four effectiveness",
+    "four capacity and six effectiveness",
+    "five and five"
+   ],
+   "optAr": [
+    "عشرة قدرة فقط",
+    "ستة قدرة وأربعة فاعلية",
+    "أربعة قدرة وستة فاعلية",
+    "خمسة وخمسة"
+   ],
+   "a": 1,
+   "ex": "Six institutional capacity, four educational effectiveness.",
+   "exAr": "ستة للقدرة المؤسسية وأربعة للفاعلية التعليمية."
+  },
+  {
+   "q": "Who shows the final draft to the beneficiaries?",
+   "qAr": "مين بيعرض المسودة النهائية على المستفيدين؟",
+   "opts": [
+    "the national authority",
+    "the exam committee",
+    "the quality assurance unit",
+    "the students"
+   ],
+   "optAr": [
+    "الهيئة القومية",
+    "لجنة الامتحانات",
+    "وحدة ضمان الجودة",
+    "الطلاب"
+   ],
+   "a": 2,
+   "ex": "The unit collects their impressions before the final picture.",
+   "exAr": "الوحدة بتجمع انطباعاتهم قبل الصورة النهائية."
+  },
+  {
+   "q": "Which goal stresses evidence and proof?",
+   "qAr": "أنهي هدف بيؤكد على الأدلة والبراهين؟",
+   "opts": [
+    "pricing",
+    "participation for all",
+    "accuracy and objectivity",
+    "spreading the quality culture"
+   ],
+   "optAr": [
+    "التسعير",
+    "المشاركة للجميع",
+    "الدقة والموضوعية",
+    "نشر ثقافة الجودة"
+   ],
+   "a": 2,
+   "ex": "Accuracy and objectivity is the evidence goal.",
+   "exAr": "الدقة والموضوعية هو هدف الأدلة."
+  }
+ ]
 }
 };
