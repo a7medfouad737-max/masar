@@ -10848,11 +10848,8 @@ const LESSONS = {
  ]
 },
 "mechanics-l4": {
- "id": "mechanics-l4",
- "title": "Forces and Equilibrium",
  "titleAr": "القوى والاتزان",
- "sub": "Dawn Lift · Mechanics 4",
- "subAr": "إقلاع الفجر · ميكانيكا 4",
+ "detail": "Dawn Lift: Mechanics Lecture 4 — equilibrium and motion, the five common forces, free-body diagrams, resultants along one line, perpendicular forces, and an angled pull against an opposing force, with three solved practice problems and a ten-question exam",
  "blocks": [
   {
    "t": "lead",
@@ -11053,54 +11050,42 @@ const LESSONS = {
   {
    "t": "cmp",
    "head": [
-    "Force",
-    "Symbol",
+    "Force and symbol",
     "Direction on the object"
    ],
    "headAr": [
-    "القوة",
-    "الرمز",
+    "القوة ورمزها",
     "الاتجاه على الجسم"
    ],
    "rows": [
     [
-     "Weight",
-     "W",
+     "Weight  W",
      "Vertically downward",
-     "الوزن",
-     "W",
+     "الوزن  W",
      "رأسيًا لتحت"
     ],
     [
-     "Normal contact",
-     "N",
+     "Normal contact  N",
      "Perpendicular to the surface, away",
-     "التلامس العمودي",
-     "N",
+     "التلامس العمودي  N",
      "عمودية على السطح وبعيدة"
     ],
     [
-     "Tension",
-     "T",
+     "Tension  T",
      "Along a taut rope, away",
-     "الشد",
-     "T",
+     "الشد  T",
      "على طول الحبل وبعيدة"
     ],
     [
-     "Applied",
-     "P or F",
+     "Applied  P or F",
      "In the stated direction",
-     "مؤثرة",
-     "P أو F",
+     "مؤثرة  P أو F",
      "في الاتجاه المذكور"
     ],
     [
-     "Friction",
-     "f",
+     "Friction  f",
      "Along the surface, opposing sliding",
-     "الاحتكاك",
-     "f",
+     "الاحتكاك  f",
      "على السطح ومقاومة للانزلاق"
     ]
    ]
@@ -11408,6 +11393,38 @@ const LESSONS = {
    "en": "Flashcards",
    "ar": "بطاقات المراجعة"
   }
+ ],
+ "mistakes": [
+  [
+   "Treating zero velocity as equilibrium",
+   "At the top of a throw the ball stops for an instant, but its acceleration is g downward, so the forces do not balance.",
+   "في أعلى نقطة الكرة بتقف لحظة، لكن عجلتها g لتحت، فالقوى مش متوازنة."
+  ],
+  [
+   "Calling W and N an action-reaction pair",
+   "Both act on the same object, which is exactly why they can balance; a pair acts on two different objects.",
+   "الاتنين على نفس الجسم، وعشان كده ينفع يتوازنوا؛ الزوج بيأثر على جسمين مختلفين."
+  ],
+  [
+   "Dropping the sign on one line",
+   "Left is negative, not just smaller: +17.0 + 8.00 − 12.0 = +13.0 N.",
+   "اليسار سالب ومش أصغر بس: المحصلة = +13.0 نيوتن."
+  ],
+  [
+   "Adding newtons to kilonewtons",
+   "One force unit throughout: 1 kN = 1000 N, so convert before adding.",
+   "وحدة قوة واحدة: الكيلونيوتن = 1000 نيوتن، فحوّل قبل الجمع."
+  ],
+  [
+   "Adding perpendicular forces as numbers",
+   "30.0 N east and 40.0 N north give 50.0 N by Pythagoras, never 70.0 N.",
+   "30.0 شرق و40.0 شمال محصلتهم 50.0 بفيثاغورس، مش 70.0."
+  ],
+  [
+   "Giving an angle with no reference axis",
+   "53.1° alone says nothing: write north of east, or the angle from +x.",
+   "53.1 لوحدها مش بتقول حاجة: اكتب شمال الشرق أو الزاوية من المحور الموجب."
+  ]
  ],
  "flash": [
   [
