@@ -26452,5 +26452,457 @@ const LESSONS = {
    "exAr": "مقارنة مع الأفضل أداءً."
   }
  ]
+},
+"quality-l4": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 4",
+ "detail": "Introduction to Quality, Lecture 4, the Self-Study Clinic: self-evaluation and the self-study, the five goals, the two-part model, SWOT and the gap, documentary and field data with five tools, and the six-step methodology",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Self-Study Clinic: a full check-up of the institution in six files. What self-evaluation and the self-study are, the five goals, the two-part authority model, the SWOT matrix and the gap, the documentary and field data with their five tools, and the methodology that ends in a reviewed final draft.",
+   "ar": "عيادة الدراسة الذاتية: فحص شامل للمؤسسة في ست ملفات. يعني إيه تقويم ذاتي ودراسة ذاتية، والأهداف الخمسة، ونموذج الهيئة بقسميه، ومصفوفة SWOT والفجوة، والبيانات الوثائقية والميدانية وأدواتها الخمسة، والمنهجية اللي بتنتهي بمسودة نهائية مراجعة."
+  },
+  {
+   "t": "h",
+   "en": "File 1: what the self-study is",
+   "ar": "الملف 1: يعني إيه دراسة ذاتية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Self-evaluation",
+     "التقويم الذاتي",
+     "The institution evaluates its own performance to identify the strengths and weaknesses in its institutional capacity and its educational effectiveness, so it can achieve its mission",
+     "المؤسسة بتقوّم أداءها بنفسها لتحدد نقاط القوة والضعف في قدراتها المؤسسية وفاعليتها التعليمية، عشان تحقق رسالتها"
+    ],
+    [
+     "Self-study",
+     "الدراسة الذاتية",
+     "A tool that describes and diagnoses the institution's current state: its strengths, the weaknesses that harm its performance, then a future plan of possible activities to treat the weakness",
+     "أداة بتصف وتشخّص الوضع الحالي: عناصر القوة، ومجالات الضعف اللي بتضر الأداء، وبعدها خطة مستقبلية بأنشطة ممكنة للعلاج"
+    ],
+    [
+     "Its place in the journey",
+     "موقعها في الرحلة",
+     "Preparing it is the first and most important step in evaluation and accreditation",
+     "إعدادها الخطوة الأولى والأكثر أهمية في التقويم والاعتماد"
+    ],
+    [
+     "The care pathway",
+     "مسار العلاج",
+     "Describe the current state with its strengths and weaknesses, write the future plan, then evaluate and follow up the improvement",
+     "وصف الوضع الراهن بقوته وضعفه، ثم الخطة المستقبلية، ثم التقييم والمتابعة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 2: the five goals",
+   "ar": "الملف 2: الأهداف الخمسة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "An essential step in strategic planning for quality assurance and continuous improvement",
+     "خطوة أساسية في التخطيط الاستراتيجي لضمان الجودة والتحسين المستمر"
+    ],
+    [
+     "Identify the priorities to focus the improvement on",
+     "تحديد الأولويات اللي نركز عليها في التحسين"
+    ],
+    [
+     "Confirm accuracy, objectivity, and the principle of using evidence and proof",
+     "التأكيد على الدقة والموضوعية ومبدأ استخدام الأدلة والبراهين"
+    ],
+    [
+     "Spread the quality culture in practice by applying the quality standards",
+     "نشر ثقافة الجودة عملياً بتطبيق معايير الجودة"
+    ],
+    [
+     "Give every unit of the institution the chance to take part in the evaluation",
+     "إتاحة الفرصة لكل وحدات المؤسسة للمشاركة في التقويم"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 3: the authority's model",
+   "ar": "الملف 3: نموذج الهيئة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Section 1",
+     "القسم الأول",
+     "Descriptive data about the institution: its type, nature and size, with its quantitative indicators · like the patient's ID card before the examination",
+     "بيانات وصفية عن المؤسسة: نوعها وطبيعتها وحجمها، مع مؤشراتها الكمية · زي بطاقة المريض قبل الكشف"
+    ],
+    [
+     "Section 2",
+     "القسم الثاني",
+     "The institution's self-evaluation report against the accreditation standards set by the national authority for quality assurance and accreditation",
+     "تقرير التقويم الذاتي وفق معايير الاعتماد اللي وضعتها الهيئة القومية لضمان جودة التعليم والاعتماد"
+    ],
+    [
+     "The team's duty",
+     "واجب الفريق",
+     "The self-study team follows the applied practices of the standards and indicators of evaluation and accreditation",
+     "فريق الدراسة بيسترشد بالممارسات التطبيقية لمعايير ومؤشرات التقويم والاعتماد"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 4: SWOT and the gap",
+   "ar": "الملف 4: SWOT والفجوة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Environmental scan",
+     "مسح البيئة",
+     "The frame that reads the inside and the outside together before any plan",
+     "الإطار اللي بيقرأ الداخل والخارج مع بعض قبل أي خطة"
+    ],
+    [
+     "The inside",
+     "الداخل",
+     "Strengths and weaknesses",
+     "نقاط القوة ونقاط الضعف"
+    ],
+    [
+     "The outside",
+     "الخارج",
+     "Opportunities available and threats",
+     "الفرص المتاحة والمخاطر أو التهديدات"
+    ],
+    [
+     "Where the results go",
+     "النتائج بتروح فين",
+     "SWOT feeds the strategic plan, the mission and the vision; it is not filed away",
+     "نتائج التحليل بتغذي الخطة الاستراتيجية والرسالة والرؤية، مش بتتحط في درج"
+    ],
+    [
+     "The gap",
+     "الفجوة",
+     "The distance between what was trained on and the actual reality: the clinic's most dangerous disease",
+     "المسافة بين اللي اتدربنا عليه والواقع الفعلي: أخطر مرض في العيادة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Inside the institution",
+    "Outside the institution"
+   ],
+   "headAr": [
+    "جوه المؤسسة",
+    "برّه المؤسسة"
+   ],
+   "rows": [
+    [
+     "Strengths and weaknesses",
+     "Opportunities and threats",
+     "نقاط القوة والضعف",
+     "الفرص والمخاطر"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 5: the data and its tools",
+   "ar": "الملف 5: البيانات وأدواتها"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Documentary data",
+     "البيانات الوثائقية",
+     "Decisions on establishing the institution, the regulations organising the work, internal and external audit reports, and the authority's external review visit report if any · published or not",
+     "قرارات إنشاء المؤسسة واللوائح والقوانين المنظمة، وتقارير المراجعة الداخلية والخارجية، وتقرير زيارة المراجعة الخارجية إن وجد · منشورة أو لا"
+    ],
+    [
+     "Field data",
+     "البيانات الميدانية",
+     "Collected from people and from reality, not from papers",
+     "بتتجمع من الناس والواقع، مش من الورق"
+    ],
+    [
+     "The five field tools",
+     "الأدوات الميدانية الخمسة",
+     "Brainstorming sessions · in-depth interviews and group meetings · questionnaires · the peer reviewers' report · the national authority's standards",
+     "جلسات العصف الذهني · المقابلات واللقاءات الجماعية · الاستبيانات · تقرير المراجعين النظراء · معايير الهيئة القومية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 6: the methodology",
+   "ar": "الملف 6: المنهجية"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The objectives and the target sectors",
+     "الأهداف والقطاعات المستهدفة"
+    ],
+    [
+     "Design the study structure",
+     "تصميم هيكل الدراسة"
+    ],
+    [
+     "The types and methods of collecting data",
+     "أنواع وطرق جمع البيانات"
+    ],
+    [
+     "The beneficiaries' opinion survey",
+     "استطلاع رأي المستفيدين"
+    ],
+    [
+     "Review and audit",
+     "المراجعة والتدقيق"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The approach",
+     "المنهج",
+     "A quantitative and descriptive approach covering institutional capacity and educational effectiveness, to apply for accreditation and to improve the quality",
+     "أسلوب كمي ووصفي شامل للقدرة المؤسسية والفاعلية التعليمية، للتقدم للاعتماد وتحسين الجودة"
+    ],
+    [
+     "Brainstorming",
+     "العصف الذهني",
+     "Used heavily to develop the indicators, elements and characteristics of each standard, the quantitative and qualitative weights, and the requirement lists, with leaders taking part",
+     "استُخدم بكثافة لتنمية المؤشرات والعناصر والخصائص والمقاييس والأوزان وقوائم المتطلبات، بمشاركة قيادات"
+    ],
+    [
+     "Group interviews",
+     "المقابلات الجماعية",
+     "Used to develop more characteristics to measure, with the appropriate edits and additions",
+     "استُخدمت لتنمية خصائص أكتر للقياس مع التعديلات والإضافات"
+    ],
+    [
+     "Official visits",
+     "الزيارات الرسمية",
+     "Peer reviewers and civil-society parties were invited to review the developed standards, and their reports fed the edits",
+     "دعوة رسمية لمراجعين نظراء وأطراف مجتمع مدني لمراجعة المعايير، وتقاريرهم أفادت في التعديل"
+    ],
+    [
+     "The beneficiaries' survey",
+     "استطلاع المستفيدين",
+     "The final draft is shown to the beneficiaries by the quality assurance unit, and their impressions are collected",
+     "وحدة ضمان الجودة بتعرض المسودة النهائية على المستفيدين وتجمع انطباعاتهم"
+    ],
+    [
+     "Review and audit",
+     "المراجعة والتدقيق",
+     "Every part of the study is reviewed at its stages by the study team and the internal review committee",
+     "كل محتوى الدراسة بيتراجع في مراحله من فريق الدراسة ولجنة المراجعة الداخلية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The self-study is done by the institution itself, states weaknesses as well as strengths, and rests on evidence, not personal opinion.",
+   "ar": "الدراسة الذاتية بتعملها المؤسسة بنفسها، وبتذكر الضعف زي القوة، وبتعتمد على الأدلة مش على الرأي الشخصي."
+  }
+ ],
+ "mistakes": [
+  [
+   "Letting an outside party write the self-study",
+   "The institution evaluates its own performance.",
+   "المؤسسة نفسها هي اللي بتقوّم أداءها."
+  ],
+  [
+   "Listing only the strengths",
+   "Strengths and weaknesses both, with a future plan to treat the weakness.",
+   "القوة والضعف مع خطة مستقبلية لعلاج الضعف."
+  ],
+  [
+   "Relying on personal opinion",
+   "The study rests on evidence and proof.",
+   "الدراسة بتعتمد على الأدلة والبراهين."
+  ],
+  [
+   "Mixing documentary with field data",
+   "Documents and regulations are documentary; brainstorming, interviews and questionnaires are field.",
+   "الوثائق واللوائح وثائقية، والعصف والمقابلات والاستبيانات ميدانية."
+  ],
+  [
+   "Filing the SWOT results away",
+   "They feed the strategic plan, the mission and the vision.",
+   "بينتقلوا للخطة الاستراتيجية والرسالة والرؤية."
+  ],
+  [
+   "Treating the self-study as the last step",
+   "It is the first and most important step in evaluation and accreditation.",
+   "هي الخطوة الأولى والأكثر أهمية في التقويم والاعتماد."
+  ]
+ ],
+ "flash": [
+  [
+   "Who evaluates the institution in self-evaluation?",
+   "مين بيقوّم المؤسسة في التقويم الذاتي؟",
+   "The institution itself.",
+   "المؤسسة نفسها."
+  ],
+  [
+   "How many sections does the authority's model have?",
+   "كام قسم في نموذج الهيئة؟",
+   "Two: descriptive data, then the self-evaluation report.",
+   "قسمان: بيانات وصفية ثم تقرير التقويم الذاتي."
+  ],
+  [
+   "What does SWOT stand for?",
+   "SWOT معناه إيه؟",
+   "Strengths, weaknesses, opportunities, threats.",
+   "القوة والضعف والفرص والمخاطر."
+  ],
+  [
+   "What is the gap?",
+   "إيه هي الفجوة؟",
+   "The distance between what was trained on and the actual reality.",
+   "المسافة بين التدريب والواقع الفعلي."
+  ],
+  [
+   "Name the five field tools.",
+   "اذكر الأدوات الميدانية الخمسة.",
+   "Brainstorming, interviews, questionnaires, peer reviewers, the authority's standards.",
+   "العصف والمقابلات والاستبيانات والمراجعون النظراء ومعايير الهيئة."
+  ],
+  [
+   "Who shows the final draft to the beneficiaries?",
+   "مين بيعرض المسودة النهائية على المستفيدين؟",
+   "The quality assurance unit.",
+   "وحدة ضمان الجودة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "In self-evaluation, the performance is assessed by",
+   "qAr": "في التقويم الذاتي، مين بيقيّم الأداء؟",
+   "opts": [
+    "an outside party only",
+    "the institution itself",
+    "the students only",
+    "another ministry"
+   ],
+   "optAr": [
+    "جهة خارجية فقط",
+    "المؤسسة نفسها",
+    "الطلاب فقط",
+    "وزارة أخرى"
+   ],
+   "a": 1,
+   "ex": "Self-evaluation means the institution measures itself.",
+   "exAr": "التقويم الذاتي معناه إن المؤسسة بتقيس نفسها."
+  },
+  {
+   "q": "The self-study is, in evaluation and accreditation",
+   "qAr": "الدراسة الذاتية في التقويم والاعتماد هي",
+   "opts": [
+    "the last step",
+    "a step of no value",
+    "an optional step",
+    "the first and most important step"
+   ],
+   "optAr": [
+    "الخطوة الأخيرة",
+    "خطوة بلا قيمة",
+    "خطوة اختيارية",
+    "الخطوة الأولى والأكثر أهمية"
+   ],
+   "a": 3,
+   "ex": "It starts the whole journey.",
+   "exAr": "هي بداية الرحلة كلها."
+  },
+  {
+   "q": "The authority's model has",
+   "qAr": "نموذج الهيئة فيه",
+   "opts": [
+    "one section",
+    "two sections",
+    "four sections",
+    "three sections"
+   ],
+   "optAr": [
+    "قسم واحد",
+    "قسمان",
+    "أربعة أقسام",
+    "ثلاثة أقسام"
+   ],
+   "a": 1,
+   "ex": "Descriptive data, then the self-evaluation report.",
+   "exAr": "بيانات وصفية ثم تقرير التقويم."
+  },
+  {
+   "q": "The first letter of SWOT means",
+   "qAr": "أول حرف في SWOT يعني",
+   "opts": [
+    "strengths",
+    "students",
+    "standards",
+    "services"
+   ],
+   "optAr": [
+    "نقاط القوة",
+    "الطلاب",
+    "المعايير",
+    "الخدمات"
+   ],
+   "a": 0,
+   "ex": "S is strengths, the internal positives.",
+   "exAr": "S هي القوة، الإيجابيات الداخلية."
+  },
+  {
+   "q": "Which is a field data tool?",
+   "qAr": "أنهي واحد أداة ميدانية؟",
+   "opts": [
+    "the regulations of work",
+    "questionnaires",
+    "external audit reports",
+    "the decision establishing the institution"
+   ],
+   "optAr": [
+    "اللوائح المنظمة للعمل",
+    "الاستبيانات",
+    "تقارير المراجعة الخارجية",
+    "قرار إنشاء المؤسسة"
+   ],
+   "a": 1,
+   "ex": "Questionnaires are collected from people and reality.",
+   "exAr": "الاستبيانات بتتجمع من الناس والواقع."
+  },
+  {
+   "q": "The inside of the SWOT matrix is",
+   "qAr": "الداخل في مصفوفة SWOT هو",
+   "opts": [
+    "opportunities and threats",
+    "mission and vision",
+    "strengths and weaknesses",
+    "prices and costs"
+   ],
+   "optAr": [
+    "الفرص والمخاطر",
+    "الرسالة والرؤية",
+    "القوة والضعف",
+    "الأسعار والتكاليف"
+   ],
+   "a": 2,
+   "ex": "The outside holds the opportunities and threats.",
+   "exAr": "الخارج فيه الفرص والمخاطر."
+  }
+ ]
 }
 };
