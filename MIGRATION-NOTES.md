@@ -171,3 +171,36 @@
 - Open item to confirm with Ahmed: the source slide titled «Aldonic acid» actually shows glucuronic acid; the lesson flags it as a `warn` block rather than picking a side.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-l1&v=49
 - Remaining: chem l2, l3, s1..s4, q1, q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## chem-l2 — Alkanes (Chain Works) — published, v=50
+- Build script `build_cheml2.py`; 21 blocks (foundations and carbon classes, IUPAC name factory, the 8 naming rules, propyl/butyl parts shop, three preparations), 6 flashcards, 6 mistakes, 6-question exam.
+- Figures from the deck: `cl2-naming.png` (3-methylhexane worked example), `cl2-butyl.png` (the four butyls). The deck's slide 20 figure (longest-chain rule) has overlapping text of its own, so it was left out.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-l2&v=50
+- Note: the GitHub contents API can report CRAWL_NOT_FOUND for a file that is already on `raw.githubusercontent.com`; check raw before re-uploading.
+- Next: chem-l3 (Oasis Trek, 139 slides) — source already extracted to `/downloads/masar-src/cheml3/l3.txt`.
+
+## chem-l3 — Solutions and concentration (Oasis Trek) — published, v=51
+- Build script `build_cheml3.py`; 25 blocks across the five legs (solution basics, polarity and electrolytes, solubility and its factors, the concentration units with the four drills, the look-alikes), 6 flashcards, 6 mistakes, 6-question exam.
+- Figures from the deck: `cl3-curves.png` (solid vs gas solubility curves), `cl3-mtriangle.png` (molarity triangle plus the flask filled to the mark). The M-vs-m figure was left out because the deck clips its own bottom captions.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-l3&v=51
+- Gotcha: a cloud browser lease can drop mid-run ("no active browser session"); acquire a fresh one and re-run the batch, the earlier failed batches made no commits.
+- Remaining chemistry: s1..s4, q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## chem-s1 — Carbohydrates practical (Glucosmos, Section 1) — published, v=52
+- Build script `build_chems1.py`; 18 blocks in the deck's four parts (classification, physical properties, the six chemical tests with procedures and observations, writing the practical sheet), 6 flashcards, 6 mistakes, 6-question exam.
+- Real photos from the deck: `cs1-molisch.png` (Molish violet ring in tubes) and `cs1-reducing.png` (blue vs red precipitate). The deck's other media are mascot icons and background patterns.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-s1&v=52
+- Remaining chemistry: s2, s3, s4, q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## chem-s2 — Identifying unknown organic compounds (Identity Gate, Section 2) — published, v=53
+- Build script `build_chems2.py`; 26 blocks: how the gate works, the physical exam, then gates 1–5 (carboxylic acids, salts, aldehydes, ketones, alcohols) each with its test, observation and stamp, plus the full tree; 6 flashcards, 6 mistakes, 6-question exam.
+- Photos from the deck: `cs2-litmus.jpg` (litmus strips), `cs2-benzoic.jpg` (benzoic acid crystals from benzaldehyde autoxidation).
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-s2&v=53
+- Reminder: the renderer only supports 2-column `cmp` blocks; a 3-column comparison builds fine but empties the page, so keep the third value inside the second cell.
+- Remaining chemistry: s3, s4, q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## chem-s3 — Analytical Chemistry, the Solution Café (Section 1) — published, v=54
+- Build script `build_chems3.py`; 20 blocks: what analytical chemistry is (qualitative vs quantitative), solution / solute / solvent, molarity (formula, 5 steps, the 5.85 g NaCl in 500 mL example), molality (glucose 18 g in 200 g example), M vs m comparison, the percentage trio with three worked examples, and a formula bank; 6 mistakes, 6 flashcards, 6-question exam.
+- Photos from the deck: `cs3-salt.jpg` (salt crystals, the solute), `cs3-lab.jpg` (six beakers, the volume in every formula).
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-s3&v=54
+- Remaining chemistry: s4, q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
