@@ -27888,5 +27888,419 @@ const LESSONS = {
    "exAr": "الطلاب والخريجون هو المعيار الثامن."
   }
  ]
+},
+"quality-l7": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 7",
+ "detail": "Introduction to Quality, Lecture 7, Strategic Planning Quest: the describe-measure-manage chain, ideas against innovation, what a plan is, planning as a system of inputs, processes and outputs, the five questions, why we plan with the internal and external variables, and strategic against operational planning",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Strategic Planning Quest: six stages and a final boss. The chain from describing to improving, ideas against innovation, change as a necessity, what a plan is, planning as a system of inputs, processes and outputs, the five planning questions, why we plan and what forces us to, then strategic against operational planning.",
+   "ar": "مغامرة الخطة: ست مراحل وزعيم أخير. سلسلة الوصف والقياس والتحسين، والأفكار مقابل الابتكار، والتغيير كضرورة، وإيه هي الخطة، والتخطيط كنظام من مدخلات وعمليات ومخرجات، وأسئلة التخطيط الخمسة، وليه بنخطط وإيه اللي بيفرض علينا، وبعدها الاستراتيجي مقابل التشغيلي."
+  },
+  {
+   "t": "h",
+   "en": "Stage 1: the chain",
+   "ar": "المرحلة 1: السلسلة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "What you cannot describe, you cannot measure",
+     "ما لا تستطيع وصفه، لا تستطيع قياسه"
+    ],
+    [
+     "What you cannot measure, you cannot manage",
+     "وما لا تستطيع قياسه، لا تستطيع إدارته"
+    ],
+    [
+     "What you cannot manage, you cannot improve",
+     "وما لا تستطيع إدارته، لا تستطيع تحسينه"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Ideas and innovation",
+     "الأفكار والابتكار",
+     "Creative ideas come from individuals, but innovation usually comes through institutions and organisations",
+     "الأفكار الإبداعية بتصدر من الأفراد، لكن الابتكار غالباً بييجي من خلال المؤسسات والمنظمات"
+    ],
+    [
+     "Change is a must",
+     "التغيير ضرورة",
+     "Change is inevitable: whoever does not advance falls behind, and management needs a clear vision to reach the goals",
+     "التغيير حتمي: من لم يتقدم يتقادم، والإدارة محتاجة رؤية واضحة تحقق بها الأهداف"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stage 2: what a plan is",
+   "ar": "المرحلة 2: إيه هي الخطة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The plan",
+     "الخطة",
+     "The main output of planning activity: a statement of the objectives to be achieved, with the mechanisms, alternatives, resources, priorities and timings",
+     "المخرج الرئيسي للنشاط التخطيطي: بيان بالأهداف المطلوب تحقيقها وآليات تحقيقها، مع البدائل والموارد والأولويات والتوقيتات"
+    ],
+    [
+     "Planning as a system",
+     "التخطيط كنظام",
+     "Inputs, then processes, then outputs: like a game where you enter the commands, the game runs, and the score comes out",
+     "مدخلات ثم عمليات ثم مخرجات: زي لعبة بتدخل الأوامر، اللعبة تشتغل، والنتيجة تطلع"
+    ],
+    [
+     "The inputs",
+     "المدخلات",
+     "Objectives, policies, data, human resources, material capabilities, the organisation's values, and expectations",
+     "أهداف وسياسات وبيانات وموارد بشرية وإمكانيات مادية وقيم المنظمة وتوقعات"
+    ],
+    [
+     "The processes",
+     "العمليات",
+     "Diagnose the current state, analyse the data, analyse the objectives, think of alternatives, evaluate them, choose the best, allocate resources, programme the activities, then feed back",
+     "تشخيص الوضع الحالي، وتحليل البيانات، وتحليل الأهداف، والتفكير في البدائل، وتقييمها، واختيار الأمثل، وتخصيص الموارد، وبرمجة الأنشطة، وتغذية مرتدة"
+    ],
+    [
+     "The outputs",
+     "المخرجات",
+     "Work plans, standard criteria for implementation, indicators for follow-up and control, and planning information",
+     "خطط عمل، ومعايير قياسية للتنفيذ، ومؤشرات للمتابعة والرقابة، ومعلومات تخطيطية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Nobody plans to fail, but there are those who fail to plan. That difference is the whole lecture.",
+   "ar": "لا أحد يخطط للفشل، ولكن هناك من يفشل في التخطيط. الفرق ده هو المحاضرة كلها."
+  },
+  {
+   "t": "h",
+   "en": "Stage 3: the concept of planning",
+   "ar": "المرحلة 3: مفهوم التخطيط"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Planning",
+     "التخطيط",
+     "Defining the work to be done in the future, in the right way and at the right time, to achieve certain accomplishments or objectives",
+     "تحديد الأعمال اللي هتتنفذ في المستقبل، بالكيفية والوقت المناسبين، لتحقيق إنجازات أو أهداف معينة"
+    ],
+    [
+     "A smart process",
+     "عملية ذكية",
+     "Thinking before acting, and working within the facts instead of guessing",
+     "التفكير قبل العمل، والعمل ضمن الحقائق بدل التخمين"
+    ],
+    [
+     "Decision-making",
+     "اتخاذ قرارات",
+     "Planning is a decision process that sets the future direction: where are we now, where do we want to reach, and how do we get there",
+     "التخطيط عملية اتخاذ قرارات لتحديد اتجاه المستقبل: أين نحن الآن، وأين نريد الوصول، وكيف نصل"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "What? · لماذا نخطط: ماذا نعمل",
+     "ماذا؟"
+    ],
+    [
+     "Why? · لماذا نخطط",
+     "لماذا؟"
+    ],
+    [
+     "How? · كيف نعمل",
+     "كيف؟"
+    ],
+    [
+     "Who? · من ينفذ",
+     "من؟"
+    ],
+    [
+     "When? · متى ننفذ",
+     "متى؟"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stage 4: why we plan",
+   "ar": "المرحلة 4: ليه بنخطط"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The reason",
+     "السبب",
+     "Planning is tied to the future, and the future is not clear because of the many variables",
+     "التخطيط متعلق بالمستقبل، والمستقبل غير واضح بسبب كثرة المتغيرات"
+    ],
+    [
+     "Internal variables",
+     "المتغيرات الداخلية",
+     "Wider business, the need to manage processes effectively, the need for monitoring and measuring, new products or services, growing staff numbers, and a nature of work that keeps changing",
+     "اتساع الأعمال، والحاجة لإدارة العمليات بفعالية، والحاجة للمراقبة والقياس، ومنتجات جديدة، وزيادة الموظفين، وطبيعة عمل متغيرة"
+    ],
+    [
+     "External variables",
+     "المتغيرات الخارجية",
+     "Technological change, changes in government policies and legislation, changes in competition, changes in human, financial and natural resources, and economic changes such as prices and unemployment",
+     "التغير التكنولوجي، وتغير السياسات والقوانين، وتغير المنافسة، وتغير الموارد البشرية والمالية والطبيعية، وتغيرات اقتصادية زي الأسعار والبطالة"
+    ],
+    [
+     "Institutional innovation",
+     "الابتكار المؤسسي",
+     "A complete system of policies, strategies, processes and tools that lets managers and staff cooperate: the team's secret weapon, not a single move",
+     "منظومة متكاملة من السياسات والاستراتيجيات والعمليات والأدوات بتسمح للمديرين والعاملين بالتعاون: سلاح الفريق السري مش حركة واحدة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The final boss: strategic planning",
+   "ar": "الزعيم الأخير: التخطيط الاستراتيجي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Mission and vision",
+     "الرسالة والرؤية",
+     "The institution has a clear announced mission and vision, drawn up with the stakeholders, expressing its educational, research and community role",
+     "للمؤسسة رسالة ورؤية واضحتان ومعلنتان بمشاركة الأطراف، بتعبّران عن دورها التعليمي والبحثي والمجتمعي"
+    ],
+    [
+     "The strategic plan",
+     "الخطة الاستراتيجية",
+     "Consistent with the sustainable development goals, and it is the bridge over the gap between the starting point and the ending point",
+     "متوافقة مع أهداف التنمية المستدامة، وهي الجسر فوق الفجوة بين نقطة البداية ونقطة النهاية"
+    ],
+    [
+     "The gap",
+     "الفجوة",
+     "The distance between the current state with its history and the state we want to be in",
+     "المسافة بين الوضع الحالي بتاريخه والوضع اللي عايزين نكون فيه"
+    ],
+    [
+     "Strategic planning",
+     "التخطيط الاستراتيجي",
+     "A long-range plan: five years or more",
+     "خطة بعيدة المدى: خمس سنوات أو أكتر"
+    ],
+    [
+     "Operational planning",
+     "التخطيط التشغيلي",
+     "A short-range plan: one year",
+     "خطة قصيرة المدى: سنة واحدة"
+    ],
+    [
+     "The levels",
+     "المستويات",
+     "The ministry or university strategy, then the college strategy, then the scientific departments' plans, then the administrative units' plans",
+     "استراتيجية الوزارة أو الجامعة، ثم استراتيجية الكلية، ثم خطط الأقسام العلمية، ثم خطط الوحدات الإدارية"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Taking the plan to be the objectives only",
+   "A plan is objectives, mechanisms, alternatives, resources, priorities and timings.",
+   "الخطة أهداف وآليات وبدائل وموارد وأولويات وتوقيتات."
+  ],
+  [
+   "Making planning a two-stage system",
+   "It is inputs, processes and outputs.",
+   "مدخلات وعمليات ومخرجات."
+  ],
+  [
+   "Planning on guesswork",
+   "Planning works within the facts.",
+   "التخطيط بيمشي بالحقائق مش بالتخمين."
+  ],
+  [
+   "Mixing individual ideas with innovation",
+   "Ideas come from individuals; innovation usually comes through institutions.",
+   "الأفكار من الأفراد والابتكار من المؤسسات."
+  ],
+  [
+   "Giving strategic planning one year",
+   "Strategic is five years or more; operational is one year.",
+   "الاستراتيجي خمس سنوات أو أكتر، والتشغيلي سنة."
+  ],
+  [
+   "Counting staff growth as an external variable",
+   "Growing staff is internal; technology and legislation are external.",
+   "زيادة الموظفين داخلية، والتكنولوجيا والتشريعات خارجية."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the main output of planning?",
+   "إيه المخرج الرئيسي للتخطيط؟",
+   "The plan.",
+   "الخطة."
+  ],
+  [
+   "What are the three parts of the planning system?",
+   "إيه أجزاء النظام التخطيطي؟",
+   "Inputs, processes, outputs.",
+   "مدخلات وعمليات ومخرجات."
+  ],
+  [
+   "What are the five planning questions?",
+   "إيه أسئلة التخطيط الخمسة؟",
+   "What, why, how, who, when.",
+   "ماذا ولماذا وكيف ومن ومتى."
+  ],
+  [
+   "Where do creative ideas come from?",
+   "الأفكار الإبداعية بتيجي منين؟",
+   "From individuals; innovation comes through institutions.",
+   "من الأفراد، والابتكار من المؤسسات."
+  ],
+  [
+   "How long is strategic planning?",
+   "مدة التخطيط الاستراتيجي؟",
+   "Five years or more.",
+   "خمس سنوات أو أكتر."
+  ],
+  [
+   "What is the gap?",
+   "إيه الفجوة؟",
+   "The distance between the start point and the end point, and the plan is the bridge.",
+   "المسافة بين البداية والنهاية، والخطة هي الجسر."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The main output of planning activity is",
+   "qAr": "المخرج الرئيسي للنشاط التخطيطي هو",
+   "opts": [
+    "the report",
+    "the plan",
+    "the budget",
+    "the regulation"
+   ],
+   "optAr": [
+    "التقرير",
+    "الخطة",
+    "الميزانية",
+    "اللائحة"
+   ],
+   "a": 1,
+   "ex": "The plan carries the objectives, mechanisms and timings.",
+   "exAr": "الخطة فيها الأهداف والآليات والتوقيتات."
+  },
+  {
+   "q": "Planning as a system is made of",
+   "qAr": "التخطيط كنظام بيتكوّن من",
+   "opts": [
+    "processes only",
+    "outputs only",
+    "inputs only",
+    "inputs, processes, outputs"
+   ],
+   "optAr": [
+    "عمليات فقط",
+    "مخرجات فقط",
+    "مدخلات فقط",
+    "مدخلات وعمليات ومخرجات"
+   ],
+   "a": 3,
+   "ex": "Three boxes, like a game.",
+   "exAr": "ثلاث خانات زي اللعبة."
+  },
+  {
+   "q": "Which is an output of the planning system?",
+   "qAr": "أنهي واحد من مخرجات النظام؟",
+   "opts": [
+    "the organisation's values",
+    "work plans",
+    "data analysis",
+    "resource allocation"
+   ],
+   "optAr": [
+    "قيم المنظمة",
+    "خطط العمل",
+    "تحليل البيانات",
+    "تخصيص الموارد"
+   ],
+   "a": 1,
+   "ex": "The outputs are plans, criteria, indicators and information.",
+   "exAr": "المخرجات خطط ومعايير ومؤشرات ومعلومات."
+  },
+  {
+   "q": "Which is an input of the planning system?",
+   "qAr": "أنهي واحد من المدخلات؟",
+   "opts": [
+    "work plans",
+    "feedback",
+    "follow-up indicators",
+    "objectives, policies and data"
+   ],
+   "optAr": [
+    "خطط العمل",
+    "التغذية المرتدة",
+    "مؤشرات المتابعة",
+    "الأهداف والسياسات والبيانات"
+   ],
+   "a": 3,
+   "ex": "Inputs come before the processes.",
+   "exAr": "المدخلات بتيجي قبل العمليات."
+  },
+  {
+   "q": "Strategic planning lasts",
+   "qAr": "التخطيط الاستراتيجي مدته",
+   "opts": [
+    "one month",
+    "one week",
+    "five years or more",
+    "one year"
+   ],
+   "optAr": [
+    "شهر",
+    "أسبوع",
+    "خمس سنوات أو أكتر",
+    "سنة واحدة"
+   ],
+   "a": 2,
+   "ex": "Operational planning is the one-year plan.",
+   "exAr": "التشغيلي هو خطة السنة."
+  },
+  {
+   "q": "Which is an external variable that forces planning?",
+   "qAr": "أنهي واحد متغير خارجي؟",
+   "opts": [
+    "technological change",
+    "a new service the institution adds",
+    "the institution's finances",
+    "growing staff numbers"
+   ],
+   "optAr": [
+    "التغير التكنولوجي",
+    "خدمة جديدة تضيفها المؤسسة",
+    "مالية المؤسسة",
+    "زيادة أعداد الموظفين"
+   ],
+   "a": 0,
+   "ex": "Technology and legislation come from outside.",
+   "exAr": "التكنولوجيا والتشريعات بتيجي من برّه."
+  }
+ ]
 }
 };
