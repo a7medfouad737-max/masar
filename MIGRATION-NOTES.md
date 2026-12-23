@@ -431,3 +431,10 @@
 - نسخة رجوع جوه الريبو: `index.preflip.html` · `subject.preflip.html` · `lesson.preflip.html` · `quiz.preflip.html` · `app.preflip.js` · `styles.preflip.css`. الرجوع = رفعهم بأسمائهم الأصلية.
 - إصلاح بعد القلب: الدرج مكانش بيفتح لأن `body.nav-open .drawer` مبقاش ينطبق (الدرج اتنقل لـ`documentElement`) — بقى `.drawer.open` / `.scrim.open`.
 - تحقق: ٦٢/٦٢ ملف فيهم محتوى (أقل ملف ١٥ بلوك / ٥١٠٩ حرف)، الهيدر والدرج في كل الصفحات، الدرج من اليمين ١٠ عناصر، البحث رجّع نتايج، الكويز مفيش شرح قبل الإجابة، و٣٩٠px مفيش خروج أفقي في الأربع صفحات.
+
+## تصحيحات الموبايل (بعد القلب)
+- الشريط العائم على ٦٤٠px وتحت: شريط سفلي أفقي (`.dock` flex-direction:row) + `body{padding-bottom:78px}`.
+- الهيدر على الموبايل أصغر، و`body{padding-top:calc(var(--hdr) + 14px)}`.
+- لوحات المؤقت والشارات بقت `left/right:12px` على الموبايل.
+- جملة الكويز: «الإجابة تظهر أول ما تختار».
+- التحقق: viewport حقيقي ٣٩٠×٨٤٤ (`cloud_browser set-viewport --preset mobile`)، scrollWidth = clientWidth = 390 في الرئيسية والدرس.

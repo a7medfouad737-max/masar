@@ -25287,106 +25287,106 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Pioneers Museum: seven halls, one board per idea. Why quality assurance appeared, the myth that price means quality, then Shewhart and Deming, Feigenbaum, Juran, Crosby and Ishikawa, with the PDCA wheel and the fishbone that came out of it.",
-   "ar": "متحف رواد الجودة: سبع قاعات، لوحة لكل فكرة. ليه ظهر ضمان الجودة، وأسطورة السعر والجودة، وبعدها شوهارت وديمنج، وفيجنبوم، وجوران، وكروسبي، وإيشيكاوا، ومعاهم عجلة PDCA وهيكل السمكة."
+   "en": "<bdi dir=\"rtl\">متحف رواد الجودة: سبع قاعات، لوحة لكل فكرة. ليه ظهر ضمان الجودة، وأسطورة السعر والجودة، وبعدها شوهارت وديمنج، وفيجنبوم، وجوران، وكروسبي، وإيشيكاوا، ومعاهم عجلة PDCA وهيكل السمكة.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Hall 1: why quality assurance appeared",
-   "ar": "القاعة 1: ليه ظهر ضمان الجودة"
+   "en": "<bdi dir=\"rtl\">القاعة 1: ليه ظهر ضمان الجودة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Quality assurance",
-     "ضمان الجودة",
-     "Organised procedures in management and evaluation that guarantee reaching a certain level of quality, or raising it, and increase the stakeholders' confidence in the system and its outcomes",
-     "إجراءات منظمة في الإدارة والتقييم تضمن الوصول لمستوى معين من الجودة أو الارتقاء به، وتزيد ثقة المعنيين في النظام ومخرجاته"
+     "<bdi dir=\"rtl\">ضمان الجودة</bdi> <bdi dir=\"ltr\">(Quality assurance)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إجراءات منظمة في الإدارة والتقييم تضمن الوصول لمستوى معين من الجودة أو الارتقاء به، وتزيد ثقة المعنيين في النظام ومخرجاته</bdi>"
     ],
     [
-     "The procedural definition",
-     "التعريف الإجرائي",
-     "All the activities needed to guarantee commitment to standards and procedures, so the outcomes meet them",
-     "كل الأنشطة اللازمة لضمان الالتزام بالمعايير والإجراءات حتى تحققها المخرجات"
+     "<bdi dir=\"rtl\">التعريف الإجرائي</bdi> <bdi dir=\"ltr\">(The procedural definition)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">كل الأنشطة اللازمة لضمان الالتزام بالمعايير والإجراءات حتى تحققها المخرجات</bdi>"
     ],
     [
-     "The other name",
-     "الاسم التاني",
-     "Institutional effectiveness, the term many American universities prefer",
-     "الفاعلية المؤسسية، المصطلح اللي تفضله جامعات أمريكية كتير"
+     "<bdi dir=\"rtl\">الاسم التاني</bdi> <bdi dir=\"ltr\">(The other name)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية المؤسسية، المصطلح اللي تفضله جامعات أمريكية كتير</bdi>"
     ],
     [
-     "Why it appeared",
-     "ليه ظهر",
-     "International competition, changing market needs, growing student numbers, and shrinking funding",
-     "المنافسة الدولية، واحتياجات السوق المتغيرة، وتضخم أعداد الطلبة، وتراجع التمويل"
+     "<bdi dir=\"rtl\">ليه ظهر</bdi> <bdi dir=\"ltr\">(Why it appeared)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المنافسة الدولية، واحتياجات السوق المتغيرة، وتضخم أعداد الطلبة، وتراجع التمويل</bdi>"
     ],
     [
-     "What it does",
-     "بيعمل إيه",
-     "Raises professional practice, gets the most out of resources, and produces high-quality outcomes",
-     "بيرتقي بالممارسات المهنية، وبيستفيد بأقصى قدر من الموارد، وبيطلع مخرجات عالية الجودة"
+     "<bdi dir=\"rtl\">بيعمل إيه</bdi> <bdi dir=\"ltr\">(What it does)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بيرتقي بالممارسات المهنية، وبيستفيد بأقصى قدر من الموارد، وبيطلع مخرجات عالية الجودة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Hall 2: the price myth",
-   "ar": "القاعة 2: أسطورة السعر"
+   "en": "<bdi dir=\"rtl\">القاعة 2: أسطورة السعر</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The belief",
-     "الاعتقاد الشائع",
-     "An expensive product must be a high-quality product",
-     "السلعة الغالية يبقى جودتها عالية"
+     "<bdi dir=\"rtl\">الاعتقاد الشائع</bdi> <bdi dir=\"ltr\">(The belief)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">السلعة الغالية يبقى جودتها عالية</bdi>"
     ],
     [
-     "The truth",
-     "الحقيقة",
-     "A high price is not evidence of quality: quality is one thing and price is another",
-     "ارتفاع السعر مش دليل على الجودة، فالجودة شيء والسعر شيء تاني"
+     "<bdi dir=\"rtl\">الحقيقة</bdi> <bdi dir=\"ltr\">(The truth)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ارتفاع السعر مش دليل على الجودة، فالجودة شيء والسعر شيء تاني</bdi>"
     ],
     [
-     "What competition does",
-     "المنافسة بتعمل إيه",
-     "The consumer chooses with awareness, companies compete, and quality rises while prices fall",
-     "المستهلك بيختار بوعي، والشركات بتتنافس، فالجودة ترتفع والأسعار تنخفض"
+     "<bdi dir=\"rtl\">المنافسة بتعمل إيه</bdi> <bdi dir=\"ltr\">(What competition does)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المستهلك بيختار بوعي، والشركات بتتنافس، فالجودة ترتفع والأسعار تنخفض</bdi>"
     ],
     [
-     "The hall's slogan",
-     "شعار القاعة",
-     "High quality, low price",
-     "جودة عالية بأسعار منخفضة"
+     "<bdi dir=\"rtl\">شعار القاعة</bdi> <bdi dir=\"ltr\">(The hall's slogan)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جودة عالية بأسعار منخفضة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Hall 3: Shewhart and Deming",
-   "ar": "القاعة 3: شوهارت وديمنج"
+   "en": "<bdi dir=\"rtl\">القاعة 3: شوهارت وديمنج</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "Plan: prepare the changes and the data, define the customer and their needs, set clear objectives",
-     "خطط: جهّز التغييرات والبيانات، وحدد الزبائن واحتياجاتهم، وضع أهدافاً محددة"
+     "<bdi dir=\"rtl\">خطط (Plan): جهّز التغييرات والبيانات، وحدد الزبائن واحتياجاتهم، وضع أهدافاً محددة</bdi>",
+     ""
     ],
     [
-     "Do: the team sets a schedule, estimates the resources and trains the people for the move",
-     "نفذ: الفريق يعدّ جدولاً زمنياً، ويقدّر الموارد، ويدرّب العاملين"
+     "<bdi dir=\"rtl\">نفذ (Do): الفريق يعدّ جدولاً زمنياً، ويقدّر الموارد، ويدرّب العاملين</bdi>",
+     ""
     ],
     [
-     "Check: collect the data after applying the solutions and compare the old state with the new",
-     "افحص: اجمع البيانات بعد الحلول وقارن القديم بالجديد"
+     "<bdi dir=\"rtl\">افحص (Check): اجمع البيانات بعد الحلول وقارن القديم بالجديد</bdi>",
+     ""
     ],
     [
-     "Act: adopt the improvements as the future standard and apply them to other processes",
-     "اتخذ إجراءً: اعتمد التحسينات كمعيار للمستقبل وطبقها على عمليات تانية"
+     "<bdi dir=\"rtl\">اتخذ إجراءً (Act): اعتمد التحسينات كمعيار للمستقبل وطبقها على عمليات تانية</bdi>",
+     ""
     ]
    ]
   },
@@ -25394,90 +25394,90 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "Deming on quality",
-     "ديمنج عن الجودة",
-     "Achieving high quality while meeting the consumer's desires; another wording: meeting the customer's requirements as they wish, 1986",
-     "الحصول على جودة عالية مع تحقيق رغبات المستهلك؛ وبتعريف تاني: تحقيق متطلبات العميل لما يرغب ويريد، 1986"
+     "<bdi dir=\"rtl\">ديمنج عن الجودة</bdi> <bdi dir=\"ltr\">(Deming on quality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الحصول على جودة عالية مع تحقيق رغبات المستهلك؛ وبتعريف تاني: تحقيق متطلبات العميل لما يرغب ويريد، 1986</bdi>"
     ],
     [
-     "Deming's three points",
-     "نقاط ديمنج",
-     "Quality is defined within the customer's requirements · it has several dimensions, so one property cannot define it · the degree of quality is not the same in every case",
-     "الجودة تُعرّف في حدود متطلبات الزبون · ولها أبعاد كتير فخاصية واحدة مش كفاية · ودرجتها مش متساوية في كل الأحوال"
+     "<bdi dir=\"rtl\">نقاط ديمنج</bdi> <bdi dir=\"ltr\">(Deming's three points)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة تُعرّف في حدود متطلبات الزبون · ولها أبعاد كتير فخاصية واحدة مش كفاية · ودرجتها مش متساوية في كل الأحوال</bdi>"
     ],
     [
-     "Deming's cycle",
-     "دورة ديمنج",
-     "Design the product, make it, check it, sell it, then a field study of the market feeds the plan for the next cycle",
-     "تصميم المنتج، وتصنيه، وفحصه، وبيعه، وبعدها دراسة ميدانية للسوق تغذي تخطيط الدورة الجديدة"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "en": "Hall 4: Feigenbaum",
-   "ar": "القاعة 4: فيجنبوم"
-  },
-  {
-   "t": "defs",
-   "items": [
-    [
-     "Who decides",
-     "مين صاحب القرار",
-     "The real decision maker is the consumer, not the factory manager",
-     "صاحب القرار الحقيقي هو المستهلك، مش مدير المصنع"
-    ],
-    [
-     "His definition",
-     "تعريفه",
-     "Quality is defining the consumer's needs and requirements as they want them, not as management decides",
-     "الجودة هي تحديد احتياجات ومتطلبات المستهلك لما يريد، مش ما تحدده الإدارة"
-    ],
-    [
-     "His warning",
-     "تحذيره",
-     "Consumer needs change over time, so quality engineers must keep their plans in step with those changes",
-     "احتياجات المستهلك بتتغير، فلازم مهندسي الجودة يواكبوا التغيرات دي"
+     "<bdi dir=\"rtl\">دورة ديمنج</bdi> <bdi dir=\"ltr\">(Deming's cycle)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تصميم المنتج، وتصنيه، وفحصه، وبيعه، وبعدها دراسة ميدانية للسوق تغذي تخطيط الدورة الجديدة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Hall 5: Juran",
-   "ar": "القاعة 5: جوران"
+   "en": "<bdi dir=\"rtl\">القاعة 4: فيجنبوم</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Juran on quality",
-     "جوران عن الجودة",
-     "Quality covers every aspect of the product that meets the consumer's needs, and it is the absence of defect: fitness for use",
-     "الجودة تشمل كل مظاهر المنتج اللي تحقق احتياجات المستهلك، وهي غياب الخلل: الملاءمة في الاستخدام"
+     "<bdi dir=\"rtl\">مين صاحب القرار</bdi> <bdi dir=\"ltr\">(Who decides)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">صاحب القرار الحقيقي هو المستهلك، مش مدير المصنع</bdi>"
     ],
     [
-     "The customer",
-     "الزبون",
-     "Anything or anyone affected by the product's procedures: goods, services or software",
-     "أي شيء أو شخص يتأثر بإجراءات المنتج: بضائع أو خدمات أو برامج"
+     "<bdi dir=\"rtl\">تعريفه</bdi> <bdi dir=\"ltr\">(His definition)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة هي تحديد احتياجات ومتطلبات المستهلك لما يريد، مش ما تحدده الإدارة</bdi>"
     ],
     [
-     "The customer's two requirements",
-     "متطلبا الزبون",
-     "The appearance of the product, and freedom from defects",
-     "مظهر المنتج، وخلوّه من العيوب"
+     "<bdi dir=\"rtl\">تحذيره</bdi> <bdi dir=\"ltr\">(His warning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">احتياجات المستهلك بتتغير، فلازم مهندسي الجودة يواكبوا التغيرات دي</bdi>"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "<bdi dir=\"rtl\">القاعة 5: جوران</bdi>",
+   "ar": ""
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "<bdi dir=\"rtl\">جوران عن الجودة</bdi> <bdi dir=\"ltr\">(Juran on quality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة تشمل كل مظاهر المنتج اللي تحقق احتياجات المستهلك، وهي غياب الخلل: الملاءمة في الاستخدام</bdi>"
     ],
     [
-     "The famous quote",
-     "المقولة الشهيرة",
-     "Quality does not happen by chance; it must be planned",
-     "الجودة لا تحدث بالصدفة، بل يجب أن تكون مخططاً لها"
+     "<bdi dir=\"rtl\">الزبون</bdi> <bdi dir=\"ltr\">(The customer)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أي شيء أو شخص يتأثر بإجراءات المنتج: بضائع أو خدمات أو برامج</bdi>"
     ],
     [
-     "The message",
-     "الرسالة",
-     "Quality is top management's responsibility, improvement never ends, improvement aims at lower cost, and projects come one after another",
-     "الجودة مسؤولية الإدارة العليا، والتحسين هدف مستمر، ويستهدف تخفيض التكلفة، والمشروعات خطوة بعد خطوة"
+     "<bdi dir=\"rtl\">متطلبا الزبون</bdi> <bdi dir=\"ltr\">(The customer's two requirements)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مظهر المنتج، وخلوّه من العيوب</bdi>"
+    ],
+    [
+     "<bdi dir=\"rtl\">المقولة الشهيرة</bdi> <bdi dir=\"ltr\">(The famous quote)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة لا تحدث بالصدفة، بل يجب أن تكون مخططاً لها</bdi>"
+    ],
+    [
+     "<bdi dir=\"rtl\">الرسالة</bdi> <bdi dir=\"ltr\">(The message)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة مسؤولية الإدارة العليا، والتحسين هدف مستمر، ويستهدف تخفيض التكلفة، والمشروعات خطوة بعد خطوة</bdi>"
     ]
    ]
   },
@@ -25485,101 +25485,101 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Create awareness of the need to improve, and give people the chance",
-     "اخلق الوعي بالحاجة للتحسين وأتح الفرصة للعاملين"
+     "<bdi dir=\"rtl\">اخلق الوعي بالحاجة للتحسين وأتح الفرصة للعاملين</bdi>",
+     ""
     ],
     [
-     "Set the objectives of the improvement process",
-     "ضع أهدافاً لعملية التحسين"
+     "<bdi dir=\"rtl\">ضع أهدافاً لعملية التحسين</bdi>",
+     ""
     ],
     [
-     "Design the organisation that reaches those objectives",
-     "صمم التنظيم المناسب للوصول للأهداف"
+     "<bdi dir=\"rtl\">صمم التنظيم المناسب للوصول للأهداف</bdi>",
+     ""
     ],
     [
-     "Develop the training capacity",
-     "طوّر إمكانات التدريب"
+     "<bdi dir=\"rtl\">طوّر إمكانات التدريب</bdi>",
+     ""
     ],
     [
-     "Carry out problem-solving projects inside the organisation",
-     "أنجز مشاريع حل المشاكل داخل المنظمة"
+     "<bdi dir=\"rtl\">أنجز مشاريع حل المشاكل داخل المنظمة</bdi>",
+     ""
     ],
     [
-     "Record progress reports and document what was achieved",
-     "سجل تقارير التقدم ووثق ما تحقق"
+     "<bdi dir=\"rtl\">سجل تقارير التقدم ووثق ما تحقق</bdi>",
+     ""
     ],
     [
-     "Honour and encourage the distinguished",
-     "كرّم المتميزين وشجّعهم"
+     "<bdi dir=\"rtl\">كرّم المتميزين وشجّعهم</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Hall 6: Crosby",
-   "ar": "القاعة 6: كروسبي"
+   "en": "<bdi dir=\"rtl\">القاعة 6: كروسبي</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Crosby on quality",
-     "كروسبي عن الجودة",
-     "Conformance to requirements, 1979, with a target of zero defects",
-     "التطابق مع الاحتياجات أو المواصفات، 1979، وهدفها صفر عيوب"
+     "<bdi dir=\"rtl\">كروسبي عن الجودة</bdi> <bdi dir=\"ltr\">(Crosby on quality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التطابق مع الاحتياجات أو المواصفات، 1979، وهدفها صفر عيوب</bdi>"
     ],
     [
-     "His call",
-     "دعوته",
-     "He was the first to call for making it without defects, and urged institutions to keep fighting for zero errors",
-     "أول من نادى بفكرة صناعة بلا عيوب، وحثّ المؤسسات على الكفاح المستمر لصفر أخطاء"
+     "<bdi dir=\"rtl\">دعوته</bdi> <bdi dir=\"ltr\">(His call)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أول من نادى بفكرة صناعة بلا عيوب، وحثّ المؤسسات على الكفاح المستمر لصفر أخطاء</bdi>"
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "Crosby",
-    "Juran"
+    "<bdi dir=\"rtl\">كروسبي</bdi>",
+    "<bdi dir=\"rtl\">جوران</bdi>"
    ],
    "headAr": [
-    "كروسبي",
-    "جوران"
+    "<bdi dir=\"ltr\">Crosby</bdi>",
+    "<bdi dir=\"ltr\">Juran</bdi>"
    ],
    "rows": [
     [
-     "Conformance to requirements",
-     "Fitness for use",
-     "التطابق مع الاحتياجات أو المواصفات",
-     "الملاءمة في الاستخدام"
+     "<bdi dir=\"rtl\">التطابق مع الاحتياجات أو المواصفات</bdi>",
+     "<bdi dir=\"rtl\">الملاءمة في الاستخدام</bdi>",
+     "<bdi dir=\"ltr\">Conformance to requirements</bdi>",
+     "<bdi dir=\"ltr\">Fitness for use</bdi>"
     ],
     [
-     "Zero defects is the goal",
-     "The customer's view is the measure",
-     "صفر عيوب هو الهدف",
-     "نظرة المستفيد هي المقياس"
+     "<bdi dir=\"rtl\">صفر عيوب هو الهدف</bdi>",
+     "<bdi dir=\"rtl\">نظرة المستفيد هي المقياس</bdi>",
+     "<bdi dir=\"ltr\">Zero defects is the goal</bdi>",
+     "<bdi dir=\"ltr\">The customer's view is the measure</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Hall 7: Ishikawa",
-   "ar": "القاعة 7: إيشيكاوا"
+   "en": "<bdi dir=\"rtl\">القاعة 7: إيشيكاوا</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Ishikawa",
-     "إيشيكاوا",
-     "A Japanese professor known in North America for the cause-and-effect map, also called the fishbone diagram, used to analyse industrial processes",
-     "أستاذ جامعي ياباني معروف بخريطة السبب والنتيجة، وتسمى هيكل السمكة، وتُستخدم في تحليل العملية الصناعية"
+     "<bdi dir=\"rtl\">إيشيكاوا</bdi> <bdi dir=\"ltr\">(Ishikawa)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أستاذ جامعي ياباني معروف بخريطة السبب والنتيجة، وتسمى هيكل السمكة، وتُستخدم في تحليل العملية الصناعية</bdi>"
     ],
     [
-     "His contributions",
-     "إسهاماته",
-     "Continuous quality improvement across the whole institution (CQI), and the seven tools that help workers improve the process",
-     "التحسين المستمر للجودة في كل المؤسسة، والأدوات السبعة اللي بتساعد العاملين على تحسين العملية"
+     "<bdi dir=\"rtl\">إسهاماته</bdi> <bdi dir=\"ltr\">(His contributions)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التحسين المستمر للجودة في كل المؤسسة، والأدوات السبعة اللي بتساعد العاملين على تحسين العملية</bdi> <bdi dir=\"ltr\">(CQI)</bdi>"
     ]
    ]
   },
@@ -25587,20 +25587,20 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Write the main problem in the head of the fish",
-     "سجّل المشكلة الرئيسية في رأس السمكة"
+     "<bdi dir=\"rtl\">سجّل المشكلة الرئيسية في رأس السمكة</bdi>",
+     ""
     ],
     [
-     "Write the main causes on the slanted bones",
-     "سجّل الأسباب الرئيسية على العظام المائلة"
+     "<bdi dir=\"rtl\">سجّل الأسباب الرئيسية على العظام المائلة</bdi>",
+     ""
     ],
     [
-     "Write the secondary causes on the branching horizontal bones",
-     "سجّل الأسباب الثانوية على العظام الأفقية المتفرعة"
+     "<bdi dir=\"rtl\">سجّل الأسباب الثانوية على العظام الأفقية المتفرعة</bdi>",
+     ""
     ],
     [
-     "Collect evidence and data to support the sub-causes",
-     "اجمع الأدلة والبيانات لتدعيم الأسباب الفرعية"
+     "<bdi dir=\"rtl\">اجمع الأدلة والبيانات لتدعيم الأسباب الفرعية</bdi>",
+     ""
     ]
    ]
   },
@@ -25608,216 +25608,186 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "The fishbone's six causes",
-     "أسباب هيكل السمكة",
-     "Workers, materials, machines and equipment, environment, methods and procedures, information",
-     "العمال، المواد، الماكينات والمعدات، البيئة، الطرق والإجراءات، المعلومات"
+     "<bdi dir=\"rtl\">أسباب هيكل السمكة</bdi> <bdi dir=\"ltr\">(The fishbone's six causes)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">العمال، المواد، الماكينات والمعدات، البيئة، الطرق والإجراءات، المعلومات</bdi>"
     ],
     [
-     "The wall of definitions",
-     "جدار التعريفات",
-     "Feigenbaum 1956 total customer satisfaction · Crosby 1979 conformance to requirements · Juran 1989 fitness for use as the beneficiary sees it · Deming 1986 meeting the customer's requirements",
-     "فيجنبوم 1956 الرضا التام · كروسبي 1979 المطابقة · جوران 1989 دقة الاستخدام · ديمنج 1986 تحقيق المتطلبات"
+     "<bdi dir=\"rtl\">جدار التعريفات</bdi> <bdi dir=\"ltr\">(The wall of definitions)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">فيجنبوم 1956 الرضا التام · كروسبي 1979 المطابقة · جوران 1989 دقة الاستخدام · ديمنج 1986 تحقيق المتطلبات</bdi>"
     ],
     [
-     "The everyday view",
-     "النظرة اليومية",
-     "Many people take quality to mean good grade or original material, the how against the how many",
-     "كتير بيفهموا الجودة على أنها النوعية الجيدة أو الخامة الأصلية، أي الكيف مقابل الكم"
+     "<bdi dir=\"rtl\">النظرة اليومية</bdi> <bdi dir=\"ltr\">(The everyday view)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">كتير بيفهموا الجودة على أنها النوعية الجيدة أو الخامة الأصلية، أي الكيف مقابل الكم</bdi>"
     ],
     [
-     "Total quality",
-     "الجودة الشاملة",
-     "A management style that guarantees value for the internal and external customer through continuous improvement of the processes, from the first time and every time",
-     "أسلوب إداري يضمن تقديم قيمة للعميل الداخلي والخارجي بتحسين وتطوير مستمرين للعمليات من أول مرة وفي كل مرة"
+     "<bdi dir=\"rtl\">الجودة الشاملة</bdi> <bdi dir=\"ltr\">(Total quality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أسلوب إداري يضمن تقديم قيمة للعميل الداخلي والخارجي بتحسين وتطوير مستمرين للعمليات من أول مرة وفي كل مرة</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Assuming a high price means high quality",
-   "Price is not evidence of quality; competition brings quality up and prices down.",
-   "السعر مش دليل جودة، والمنافسة بترفع الجودة وتنزل السعر."
+   "<bdi dir=\"rtl\">غلط: افتراض إن السعر العالي يبقى جودة عالية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: السعر مش دليل جودة، والمنافسة بترفع الجودة وتنزل السعر.</bdi>"
   ],
   [
-   "Letting management decide what quality is",
-   "Feigenbaum and Deming: the consumer's requirements decide.",
-   "فيجنبوم وديمنج: متطلبات المستهلك هي اللي تحدد."
+   "<bdi dir=\"rtl\">غلط: سايب الإدارة هي اللي تحدد الجودة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: فيجنبوم وديمنج: متطلبات المستهلك هي اللي تحدد.</bdi>"
   ],
   [
-   "Mixing Juran's trilogy with PDCA",
-   "The trilogy is planning, control and improvement, not plan-do-check.",
-   "الثلاثية تخطيط وضبط وتحسين، مش خطط نفذ افحص."
+   "<bdi dir=\"rtl\">غلط: خلط ثلاثية جوران بـ PDCA</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الثلاثية تخطيط وضبط وتحسين، مش خطط نفذ افحص.</bdi>"
   ],
   [
-   "Saying Crosby wanted fewer errors",
-   "His target is zero defects.",
-   "هدفه صفر أخطاء."
+   "<bdi dir=\"rtl\">غلط: القول إن كروسبي عايز أخطاء أقل</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: هدفه صفر أخطاء.</bdi>"
   ],
   [
-   "Mixing Juran with Crosby",
-   "Juran is fitness for use; Crosby is conformance to requirements.",
-   "جوران ملاءمة الاستخدام، وكروسبي المطابقة مع المواصفات."
+   "<bdi dir=\"rtl\">غلط: خلط جوران بكروسبي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: جوران ملاءمة الاستخدام، وكروسبي المطابقة مع المواصفات.</bdi>"
   ],
   [
-   "Reading the fishbone as a timeline",
-   "It is a cause-and-effect map: problem in the head, causes on the bones.",
-   "خريطة سبب ونتيجة: المشكلة في الرأس والأسباب على العظام."
+   "<bdi dir=\"rtl\">غلط: قراءة هيكل السمكة كخط زمني</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: خريطة سبب ونتيجة: المشكلة في الرأس والأسباب على العظام.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What is quality assurance?",
-   "إيه هو ضمان الجودة؟",
-   "Organised procedures that guarantee reaching a level of quality or raising it.",
-   "إجراءات منظمة تضمن الوصول لمستوى جودة أو الارتقاء به."
+   "<bdi dir=\"rtl\">إيه هو ضمان الجودة؟</bdi>",
+   "<bdi dir=\"rtl\">إجراءات منظمة تضمن الوصول لمستوى جودة أو الارتقاء به.</bdi>",
+   "",
+   ""
   ],
   [
-   "Is a high price proof of quality?",
-   "السعر العالي دليل جودة؟",
-   "No: quality and price are two different things.",
-   "لا، الجودة والسعر حاجتين مختلفتين."
+   "<bdi dir=\"rtl\">السعر العالي دليل جودة؟</bdi>",
+   "<bdi dir=\"rtl\">لا، الجودة والسعر حاجتين مختلفتين.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the PDCA stages?",
-   "مراحل PDCA إيه؟",
-   "Plan, Do, Check, Act.",
-   "خطط، نفذ، افحص، اتخذ إجراءً."
+   "<bdi dir=\"rtl\">مراحل PDCA إيه؟</bdi>",
+   "<bdi dir=\"rtl\">خطط، نفذ، افحص، اتخذ إجراءً.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is Juran's trilogy?",
-   "إيه ثلاثية جوران؟",
-   "Quality planning, quality control, quality improvement.",
-   "تخطيط الجودة، وضبط الجودة، وتحسين الجودة."
+   "<bdi dir=\"rtl\">إيه ثلاثية جوران؟</bdi>",
+   "<bdi dir=\"rtl\">تخطيط الجودة، وضبط الجودة، وتحسين الجودة.</bdi>",
+   "",
+   ""
   ],
   [
-   "How does Crosby define quality?",
-   "كروسبي بيعرّف الجودة إزاي؟",
-   "Conformance to requirements, with zero defects.",
-   "التطابق مع الاحتياجات أو المواصفات، بصفر عيوب."
+   "<bdi dir=\"rtl\">كروسبي بيعرّف الجودة إزاي؟</bdi>",
+   "<bdi dir=\"rtl\">التطابق مع الاحتياجات أو المواصفات، بصفر عيوب.</bdi>",
+   "",
+   ""
   ],
   [
-   "What did Ishikawa invent?",
-   "إيشيكاوا ابتكر إيه؟",
-   "The cause-and-effect map, the fishbone diagram.",
-   "خريطة السبب والنتيجة، هيكل السمكة."
+   "<bdi dir=\"rtl\">إيشيكاوا ابتكر إيه؟</bdi>",
+   "<bdi dir=\"rtl\">خريطة السبب والنتيجة، هيكل السمكة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Quality does not happen by chance is the quote of",
-   "qAr": "الجودة لا تحدث بالصدفة مقولة",
+   "q": "<bdi dir=\"rtl\">الجودة لا تحدث بالصدفة مقولة</bdi>",
+   "qAr": "",
    "opts": [
-    "Feigenbaum",
-    "Crosby",
-    "Ishikawa",
-    "Juran"
+    "<bdi dir=\"rtl\">فيجنبوم</bdi>",
+    "<bdi dir=\"rtl\">كروسبي</bdi>",
+    "<bdi dir=\"rtl\">إيشيكاوا</bdi>",
+    "<bdi dir=\"rtl\">جوران</bdi>"
    ],
-   "optAr": [
-    "فيجنبوم",
-    "كروسبي",
-    "إيشيكاوا",
-    "جوران"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "That is Juran's famous line.",
-   "exAr": "دي مقولة جوران الشهيرة."
+   "ex": "<bdi dir=\"rtl\">دي مقولة جوران الشهيرة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Who created the fishbone diagram?",
-   "qAr": "مين ابتكر هيكل السمكة؟",
+   "q": "<bdi dir=\"rtl\">مين ابتكر هيكل السمكة؟</bdi>",
+   "qAr": "",
    "opts": [
-    "Juran",
-    "Ishikawa",
-    "Shewhart",
-    "Deming"
+    "<bdi dir=\"rtl\">جوران</bdi>",
+    "<bdi dir=\"rtl\">إيشيكاوا</bdi>",
+    "<bdi dir=\"rtl\">شوهارت</bdi>",
+    "<bdi dir=\"rtl\">ديمنج</bdi>"
    ],
-   "optAr": [
-    "جوران",
-    "إيشيكاوا",
-    "شوهارت",
-    "ديمنج"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Ishikawa's cause-and-effect map.",
-   "exAr": "خريطة السبب والنتيجة لإيشيكاوا."
+   "ex": "<bdi dir=\"rtl\">خريطة السبب والنتيجة لإيشيكاوا.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is not part of Juran's trilogy?",
-   "qAr": "أنهي واحد مش من ثلاثية جوران؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد مش من ثلاثية جوران؟</bdi>",
+   "qAr": "",
    "opts": [
-    "quality improvement",
-    "quality pricing",
-    "quality control",
-    "quality planning"
+    "<bdi dir=\"rtl\">تحسين الجودة</bdi>",
+    "<bdi dir=\"rtl\">تسعير الجودة</bdi>",
+    "<bdi dir=\"rtl\">ضبط الجودة</bdi>",
+    "<bdi dir=\"rtl\">تخطيط الجودة</bdi>"
    ],
-   "optAr": [
-    "تحسين الجودة",
-    "تسعير الجودة",
-    "ضبط الجودة",
-    "تخطيط الجودة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "The trilogy is planning, control and improvement.",
-   "exAr": "الثلاثية تخطيط وضبط وتحسين."
+   "ex": "<bdi dir=\"rtl\">الثلاثية تخطيط وضبط وتحسين.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The quality-and-price slogan is",
-   "qAr": "شعار الجودة والسعر هو",
+   "q": "<bdi dir=\"rtl\">شعار الجودة والسعر هو</bdi>",
+   "qAr": "",
    "opts": [
-    "low quality at low prices",
-    "a high price proves quality",
-    "one price for all qualities",
-    "high quality at low prices"
+    "<bdi dir=\"rtl\">جودة منخفضة بسعر منخفض</bdi>",
+    "<bdi dir=\"rtl\">السعر العالي دليل الجودة</bdi>",
+    "<bdi dir=\"rtl\">سعر واحد لكل الجودات</bdi>",
+    "<bdi dir=\"rtl\">جودة عالية بأسعار منخفضة</bdi>"
    ],
-   "optAr": [
-    "جودة منخفضة بسعر منخفض",
-    "السعر العالي دليل الجودة",
-    "سعر واحد لكل الجودات",
-    "جودة عالية بأسعار منخفضة"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "That is what the consumer looks for and the companies race towards.",
-   "exAr": "ده اللي المستهلك بيدور عليه والشركات بتتسابق عليه."
+   "ex": "<bdi dir=\"rtl\">ده اللي المستهلك بيدور عليه والشركات بتتسابق عليه.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Crosby defined quality as",
-   "qAr": "كروسبي عرّف الجودة بأنها",
+   "q": "<bdi dir=\"rtl\">كروسبي عرّف الجودة بأنها</bdi>",
+   "qAr": "",
    "opts": [
-    "conformance to requirements",
-    "total customer satisfaction",
-    "fitness for use",
-    "luxury grade"
+    "<bdi dir=\"rtl\">التطابق مع الاحتياجات أو المواصفات</bdi>",
+    "<bdi dir=\"rtl\">الرضا التام للعميل</bdi>",
+    "<bdi dir=\"rtl\">ملاءمة الاستعمال</bdi>",
+    "<bdi dir=\"rtl\">النوعية الفاخرة</bdi>"
    ],
-   "optAr": [
-    "التطابق مع الاحتياجات أو المواصفات",
-    "الرضا التام للعميل",
-    "ملاءمة الاستعمال",
-    "النوعية الفاخرة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Conformance to requirements, with zero defects.",
-   "exAr": "التطابق مع المواصفات، بصفر عيوب."
+   "ex": "<bdi dir=\"rtl\">التطابق مع المواصفات، بصفر عيوب.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "According to Deming, the degree of quality depends on",
-   "qAr": "عند ديمنج، درجة الجودة بتتحدد حسب",
+   "q": "<bdi dir=\"rtl\">عند ديمنج، درجة الجودة بتتحدد حسب</bdi>",
+   "qAr": "",
    "opts": [
-    "the factory manager's decision",
-    "the consumer's requirements",
-    "the product's price",
-    "the production volume"
+    "<bdi dir=\"rtl\">قرار مدير المصنع</bdi>",
+    "<bdi dir=\"rtl\">متطلبات المستهلك</bdi>",
+    "<bdi dir=\"rtl\">سعر المنتج</bdi>",
+    "<bdi dir=\"rtl\">حجم الإنتاج</bdi>"
    ],
-   "optAr": [
-    "قرار مدير المصنع",
-    "متطلبات المستهلك",
-    "سعر المنتج",
-    "حجم الإنتاج"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "That is why it is not the same in every case.",
-   "exAr": "وعشان كده مش متساوية في كل الأحوال."
+   "ex": "<bdi dir=\"rtl\">وعشان كده مش متساوية في كل الأحوال.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -25827,52 +25797,52 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "Mission Planet Quality: six planets, one idea each. What quality means and the four pioneer definitions, the seven dimensions behind PRDSAFQ, the six principles and the quality policy, the university's glossary of terms, the maps from plan to vision, and the accreditation journey.",
-   "ar": "مهمة كوكب الجودة: ستة كواكب، فكرة في كل واحد. معنى الجودة وتعريفات الرواد الأربعة، والأبعاد السبعة في كلمة PRDSAFQ، والمبادئ الستة وسياسة الجودة، وقاموس مصطلحات الجامعة، والخرائط من الخطة للرؤية، ورحلة الاعتماد."
+   "en": "<bdi dir=\"rtl\">مهمة كوكب الجودة: ستة كواكب، فكرة في كل واحد. معنى الجودة وتعريفات الرواد الأربعة، والأبعاد السبعة في كلمة PRDSAFQ، والمبادئ الستة وسياسة الجودة، وقاموس مصطلحات الجامعة، والخرائط من الخطة للرؤية، ورحلة الاعتماد.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Planet 1: what quality means",
-   "ar": "الكوكب 1: يعني إيه جودة"
+   "en": "<bdi dir=\"rtl\">الكوكب 1: يعني إيه جودة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The everyday view",
-     "النظرة الشائعة",
-     "Many people take quality to mean good grade or original material: the how, not the how many",
-     "كتير بيفهموا الجودة على أنها النوعية الجيدة أو الخامة الأصلية: الكيف مش الكم"
+     "<bdi dir=\"rtl\">النظرة الشائعة</bdi> <bdi dir=\"ltr\">(The everyday view)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">كتير بيفهموا الجودة على أنها النوعية الجيدة أو الخامة الأصلية: الكيف مش الكم</bdi>"
     ],
     [
-     "Feigenbaum 1956",
-     "فيجنبوم 1956",
-     "Total customer satisfaction",
-     "الرضا التام للعميل"
+     "<bdi dir=\"rtl\">فيجنبوم 1956</bdi> <bdi dir=\"ltr\">(Feigenbaum 1956)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الرضا التام للعميل</bdi>"
     ],
     [
-     "Crosby 1979",
-     "كروسبي 1979",
-     "Conformance with requirements",
-     "المطابقة مع المتطلبات"
+     "<bdi dir=\"rtl\">كروسبي 1979</bdi> <bdi dir=\"ltr\">(Crosby 1979)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المطابقة مع المتطلبات</bdi>"
     ],
     [
-     "Juran 1989",
-     "جوران 1989",
-     "Accuracy of use as the beneficiary sees it",
-     "دقة الاستخدام كما يراها المستفيد"
+     "<bdi dir=\"rtl\">جوران 1989</bdi> <bdi dir=\"ltr\">(Juran 1989)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">دقة الاستخدام كما يراها المستفيد</bdi>"
     ],
     [
-     "Deming 1986",
-     "ديمنج 1986",
-     "Meeting the customer's requirements as they wish and want",
-     "تحقيق متطلبات العميل لما يرغب ويريد"
+     "<bdi dir=\"rtl\">ديمنج 1986</bdi> <bdi dir=\"ltr\">(Deming 1986)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تحقيق متطلبات العميل لما يرغب ويريد</bdi>"
     ],
     [
-     "The combined definition",
-     "التعريف الجامع",
-     "Quality is meeting the customer's needs and reasonable expectations",
-     "الجودة هي تلبية احتياجات العميل وتوقعاته المعقولة"
+     "<bdi dir=\"rtl\">التعريف الجامع</bdi> <bdi dir=\"ltr\">(The combined definition)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة هي تلبية احتياجات العميل وتوقعاته المعقولة</bdi>"
     ]
    ]
   },
@@ -25880,73 +25850,73 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "The customer expects a certain performance",
-     "العميل بيتوقع أداءً معيناً"
+     "<bdi dir=\"rtl\">العميل بيتوقع أداءً معيناً</bdi>",
+     ""
     ],
     [
-     "The product delivers an actual performance",
-     "المنتج بيقدّم أداءً فعلياً"
+     "<bdi dir=\"rtl\">المنتج بيقدّم أداءً فعلياً</bdi>",
+     ""
     ],
     [
-     "Compare the two and judge: quality or poor quality",
-     "قارن الاتنين واحكم: جودة أو رداءة"
+     "<bdi dir=\"rtl\">قارن الاتنين واحكم (Compare the two and judge): جودة أو رداءة</bdi>",
+     ""
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "The judgement comes from the customer's side, not the factory's. Juran looks at use, Deming looks at desire, and both put the customer's eye on the product.",
-   "ar": "الحكم بيطلع من ناحية العميل مش من ناحية المصنع. جوران بينظر للاستخدام وديمنج للرغبة، والاتنين بيحطوا عين العميل على المنتج."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">الحكم بيطلع من ناحية العميل مش من ناحية المصنع. جوران بينظر للاستخدام وديمنج للرغبة، والاتنين بيحطوا عين العميل على المنتج.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Planet 2: the seven dimensions",
-   "ar": "الكوكب 2: الأبعاد السبعة"
+   "en": "<bdi dir=\"rtl\">الكوكب 2: الأبعاد السبعة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "P · Performance",
-     "الأداء",
-     "How well the product does the functions required of it",
-     "مدى قدرة المنتج على القيام بالوظائف المطلوبة"
+     "<bdi dir=\"rtl\">الأداء</bdi> <bdi dir=\"ltr\">(P · Performance)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مدى قدرة المنتج على القيام بالوظائف المطلوبة</bdi>"
     ],
     [
-     "R · Reliability",
-     "الصلاحية",
-     "The longest time the product stays fit for use",
-     "أقصى مدة يظل فيها المنتج صالحاً للاستخدام"
+     "<bdi dir=\"rtl\">الصلاحية</bdi> <bdi dir=\"ltr\">(R · Reliability)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أقصى مدة يظل فيها المنتج صالحاً للاستخدام</bdi>"
     ],
     [
-     "D · Durability",
-     "الصمود",
-     "The longest life the product can live",
-     "أقصى مدة يمكن أن يعيشها المنتج"
+     "<bdi dir=\"rtl\">الصمود</bdi> <bdi dir=\"ltr\">(D · Durability)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أقصى مدة يمكن أن يعيشها المنتج</bdi>"
     ],
     [
-     "S · Serviceability",
-     "خدمة المنتج",
-     "How easily the product is repaired and brought back to work",
-     "مدى سهولة إصلاح المنتج وإعادته لحالته"
+     "<bdi dir=\"rtl\">خدمة المنتج</bdi> <bdi dir=\"ltr\">(S · Serviceability)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مدى سهولة إصلاح المنتج وإعادته لحالته</bdi>"
     ],
     [
-     "A · Aesthetics",
-     "المظهر",
-     "How elegant and attractive the product is",
-     "مدى أناقة المنتج وجاذبيته"
+     "<bdi dir=\"rtl\">المظهر</bdi> <bdi dir=\"ltr\">(A · Aesthetics)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مدى أناقة المنتج وجاذبيته</bdi>"
     ],
     [
-     "F · Features",
-     "المزايا",
-     "The ability to add new functions that update and develop the product",
-     "إمكانية إضافة وظائف جديدة لتحديث المنتج وتطويره"
+     "<bdi dir=\"rtl\">المزايا</bdi> <bdi dir=\"ltr\">(F · Features)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إمكانية إضافة وظائف جديدة لتحديث المنتج وتطويره</bdi>"
     ],
     [
-     "Q · Perceived quality",
-     "السمعة",
-     "The reputation of the company that made the product",
-     "سمعة الشركة المصنّعة للمنتج"
+     "<bdi dir=\"rtl\">السمعة</bdi> <bdi dir=\"ltr\">(Q · Perceived quality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">سمعة الشركة المصنّعة للمنتج</bdi>"
     ]
    ]
   },
@@ -25954,50 +25924,50 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "Conformance to standards",
-     "الالتزام بالمواصفات",
-     "The factory commits to the standard specifications, so the consumer's requirements are met before the product is launched",
-     "المصنع بيلتزم بالمواصفات القياسية، فتتحقق متطلبات المستهلك قبل طرح المنتج"
+     "<bdi dir=\"rtl\">الالتزام بالمواصفات</bdi> <bdi dir=\"ltr\">(Conformance to standards)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المصنع بيلتزم بالمواصفات القياسية، فتتحقق متطلبات المستهلك قبل طرح المنتج</bdi>"
     ],
     [
-     "Total quality management",
-     "إدارة الجودة الشاملة",
-     "Applying quality to every employee in the institution, which lowers expected costs and raises profitability",
-     "تطبيق الجودة على كل موظفي المؤسسة، وده بيقلل التكاليف المتوقعة ويزيد الربحية"
+     "<bdi dir=\"rtl\">إدارة الجودة الشاملة</bdi> <bdi dir=\"ltr\">(Total quality management)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تطبيق الجودة على كل موظفي المؤسسة، وده بيقلل التكاليف المتوقعة ويزيد الربحية</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Planet 3: the six principles and the policy",
-   "ar": "الكوكب 3: المبادئ الستة والسياسة"
+   "en": "<bdi dir=\"rtl\">الكوكب 3: المبادئ الستة والسياسة</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "Quality is a cumulative, continuous process",
-     "الجودة عملية تراكمية متواصلة"
+     "<bdi dir=\"rtl\">الجودة عملية تراكمية متواصلة</bdi>",
+     ""
     ],
     [
-     "Quality is teamwork that every employee takes part in",
-     "الجودة عمل جماعي يشارك فيه كل العاملين"
+     "<bdi dir=\"rtl\">الجودة عمل جماعي يشارك فيه كل العاملين</bdi>",
+     ""
     ],
     [
-     "Quality covers every aspect of the institution",
-     "الجودة تشمل جميع نواحي المؤسسة"
+     "<bdi dir=\"rtl\">الجودة تشمل جميع نواحي المؤسسة</bdi>",
+     ""
     ],
     [
-     "The beneficiaries decide whether quality is effective",
-     "المستفيدون هم من يقرّرون فاعلية الجودة"
+     "<bdi dir=\"rtl\">المستفيدون هم من يقرّرون فاعلية الجودة</bdi>",
+     ""
     ],
     [
-     "Quality improves when employees are given the authority to find and solve problems",
-     "الجودة بتتحسن لما نمنح العاملين صلاحيات لتحديد المشكلات وحلها"
+     "<bdi dir=\"rtl\">الجودة بتتحسن لما نمنح العاملين صلاحيات لتحديد المشكلات وحلها</bdi>",
+     ""
     ],
     [
-     "Collective management at every level is the engine of total quality",
-     "الإدارة الجماعية بكل مستوياتها هي قاطرة الجودة الشاملة"
+     "<bdi dir=\"rtl\">الإدارة الجماعية بكل مستوياتها هي قاطرة الجودة الشاملة</bdi>",
+     ""
     ]
    ]
   },
@@ -26005,98 +25975,98 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "Quality policy",
-     "سياسة الجودة",
-     "A declaration of the institution's intentions towards quality, announced formally by top management · it frames the quality objectives and their review",
-     "إعلان نوايا المؤسسة تجاه الجودة تعلنه الإدارة العليا رسمياً · وبيكوّن إطاراً لأهداف الجودة ومراجعتها"
+     "<bdi dir=\"rtl\">سياسة الجودة</bdi> <bdi dir=\"ltr\">(Quality policy)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إعلان نوايا المؤسسة تجاه الجودة تعلنه الإدارة العليا رسمياً · وبيكوّن إطاراً لأهداف الجودة ومراجعتها</bdi>"
     ],
     [
-     "Why it matters",
-     "أهميتها",
-     "The institution uses its resources within that frame, and the results written into the policy are the ones that must be achieved",
-     "المؤسسة بتستغل مواردها في الإطار ده، والنتائج المكتوبة في السياسة هي اللي لازم تتحقق"
+     "<bdi dir=\"rtl\">أهميتها</bdi> <bdi dir=\"ltr\">(Why it matters)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المؤسسة بتستغل مواردها في الإطار ده، والنتائج المكتوبة في السياسة هي اللي لازم تتحقق</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Planet 4: the glossary",
-   "ar": "الكوكب 4: قاموس المصطلحات"
+   "en": "<bdi dir=\"rtl\">الكوكب 4: قاموس المصطلحات</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Quality",
-     "الجودة",
-     "The degree to which the customer's expectations are met, or what was agreed with them",
-     "درجة تحقيق ما يتوقعه العميل، أو ما اتفقنا عليه معه"
+     "<bdi dir=\"rtl\">الجودة</bdi> <bdi dir=\"ltr\">(Quality)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">درجة تحقيق ما يتوقعه العميل، أو ما اتفقنا عليه معه</bdi>"
     ],
     [
-     "Quality management system",
-     "نظام إدارة الجودة",
-     "Setting a quality policy and objectives, then achieving them, to lead the institution",
-     "نضع سياسة وأهدافاً للجودة ثم نحققها لنقود المؤسسة"
+     "<bdi dir=\"rtl\">نظام إدارة الجودة</bdi> <bdi dir=\"ltr\">(Quality management system)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نضع سياسة وأهدافاً للجودة ثم نحققها لنقود المؤسسة</bdi>"
     ],
     [
-     "Quality control",
-     "ضبط الجودة",
-     "Part of quality management: meeting the quality standards",
-     "جزء من إدارة الجودة همه تلبية معايير الجودة"
+     "<bdi dir=\"rtl\">ضبط الجودة</bdi> <bdi dir=\"ltr\">(Quality control)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جزء من إدارة الجودة همه تلبية معايير الجودة</bdi>"
     ],
     [
-     "Quality improvement",
-     "تحسين الجودة",
-     "Part of quality management: increasing and raising our ability to reach the standards continuously",
-     "جزء من إدارة الجودة همه زيادة قدرتنا على بلوغ المعايير والارتقاء بها"
+     "<bdi dir=\"rtl\">تحسين الجودة</bdi> <bdi dir=\"ltr\">(Quality improvement)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جزء من إدارة الجودة همه زيادة قدرتنا على بلوغ المعايير والارتقاء بها</bdi>"
     ],
     [
-     "Quality planning",
-     "تخطيط الجودة",
-     "Part of quality management: setting the quality objectives and describing the means to reach them",
-     "جزء من إدارة الجودة همه وضع أهداف الجودة ووصف وسائل بلوغها"
+     "<bdi dir=\"rtl\">تخطيط الجودة</bdi> <bdi dir=\"ltr\">(Quality planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جزء من إدارة الجودة همه وضع أهداف الجودة ووصف وسائل بلوغها</bdi>"
     ],
     [
-     "Quality assurance",
-     "ضمان الجودة",
-     "The means by which we confirm that the academic standards derived from the mission are set and met, and that learning, research and community opportunities are suitable",
-     "وسيلة نتأكد بها أن المعايير الأكاديمية المشتقة من الرسالة حُددت وتحققت، وأن فرص التعلم والبحث والمشاركة ملائمة"
+     "<bdi dir=\"rtl\">ضمان الجودة</bdi> <bdi dir=\"ltr\">(Quality assurance)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">وسيلة نتأكد بها أن المعايير الأكاديمية المشتقة من الرسالة حُددت وتحققت، وأن فرص التعلم والبحث والمشاركة ملائمة</bdi>"
     ],
     [
-     "Accreditation",
-     "الاعتماد",
-     "The body's acknowledgement that the institution or programme has reached a defined standard level, and has effective systems for assuring and improving quality",
-     "إقرار الهيئة بأن المؤسسة أو البرنامج بلغ مستوى معيارياً محدداً، وعنده نظم فعالة لضمان الجودة وتحسينها"
+     "<bdi dir=\"rtl\">الاعتماد</bdi> <bdi dir=\"ltr\">(Accreditation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إقرار الهيئة بأن المؤسسة أو البرنامج بلغ مستوى معيارياً محدداً، وعنده نظم فعالة لضمان الجودة وتحسينها</bdi>"
     ],
     [
-     "Subject and academic accreditation",
-     "الاعتماد التخصصي والأكاديمي",
-     "Subject accreditation looks at each specialised academic programme on its own; academic accreditation confirms the programmes reached the required level of efficiency and quality",
-     "التخصصي بيهتم بكل برنامج أكاديمي لوحده، والأكاديمي بيعترف بأن البرامج وصلت للحد المطلوب"
+     "<bdi dir=\"rtl\">الاعتماد التخصصي والأكاديمي</bdi> <bdi dir=\"ltr\">(Subject and academic accreditation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التخصصي بيهتم بكل برنامج أكاديمي لوحده، والأكاديمي بيعترف بأن البرامج وصلت للحد المطلوب</bdi>"
     ],
     [
-     "Mission and vision",
-     "الرسالة والرؤية",
-     "The mission is the institution's declared constitution, its task and targeted outcomes; the vision is its image, ambitions and long-term goals",
-     "الرسالة دستور المؤسسة المعلن ومهمتها ومخرجاتها، والرؤية صورتها وطموحاتها وأهدافها البعيدة"
+     "<bdi dir=\"rtl\">الرسالة والرؤية</bdi> <bdi dir=\"ltr\">(Mission and vision)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الرسالة دستور المؤسسة المعلن ومهمتها ومخرجاتها، والرؤية صورتها وطموحاتها وأهدافها البعيدة</bdi>"
     ],
     [
-     "Credibility and criterion",
-     "المصداقية والمعيار",
-     "Credibility is the institution's ability to honour its obligations to its students; a criterion is the basis something is measured against",
-     "المصداقية قدرة المؤسسة على الوفاء بالتزاماتها، والمعيار الأساس اللي بيقاس عليه"
+     "<bdi dir=\"rtl\">المصداقية والمعيار</bdi> <bdi dir=\"ltr\">(Credibility and criterion)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المصداقية قدرة المؤسسة على الوفاء بالتزاماتها، والمعيار الأساس اللي بيقاس عليه</bdi>"
     ],
     [
-     "NARS and ARS",
-     "المعايير القومية والمرجعية",
-     "NARS are the national academic reference standards with the minimum knowledge and skills a graduate should gain; ARS are the reference points a programme's quality is measured against",
-     "القومية فيها الحد الأدنى من المعرفة والمهارات للخريج، والمرجعية نقاط نقارن بها جودة البرنامج"
+     "<bdi dir=\"rtl\">المعايير القومية والمرجعية</bdi> <bdi dir=\"ltr\">(NARS and ARS)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القومية فيها الحد الأدنى من المعرفة والمهارات للخريج، والمرجعية نقاط نقارن بها جودة البرنامج</bdi> <bdi dir=\"ltr\">(NARS · ARS)</bdi>"
     ],
     [
-     "Site visit",
-     "الزيارة الميدانية",
-     "A visit by outside reviewers to confirm the self-study the institution submitted is accurate",
-     "زيارة من مراجعين خارجيين للتأكد من صحة الدراسة الذاتية"
+     "<bdi dir=\"rtl\">الزيارة الميدانية</bdi> <bdi dir=\"ltr\">(Site visit)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">زيارة من مراجعين خارجيين للتأكد من صحة الدراسة الذاتية</bdi>"
     ]
    ]
   },
@@ -26104,84 +26074,84 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "Programme and ILOs",
-     "البرنامج والمخرجات",
-     "An educational programme is the set of courses a student studies for a degree; the ILOs are the knowledge, understanding and skills the institution wants students to gain, written as outcomes not as a syllabus",
-     "البرنامج مجموعة مقررات لنيل درجة، والمخرجات هي المعرفة والمهارات المطلوب اكتسابها، وتُصاغ كنتائج مش كمنهج"
+     "<bdi dir=\"rtl\">البرنامج والمخرجات</bdi> <bdi dir=\"ltr\">(Programme and ILOs)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">البرنامج مجموعة مقررات لنيل درجة، والمخرجات هي المعرفة والفهم والمهارات المطلوب اكتسابها، وتُصاغ كنتائج مش كمنهج</bdi>"
     ],
     [
-     "Course file",
-     "ملف المقرر",
-     "The file the teacher keeps to follow the course: description, term activities, student survey, exam results, pass or withdrawal",
-     "ملف بيعده القائم بالتدريس: التوصيف وأنشطة الفصل والاستطلاع ونتائج الامتحانات"
+     "<bdi dir=\"rtl\">ملف المقرر</bdi> <bdi dir=\"ltr\">(Course file)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ملف بيعده القائم بالتدريس: التوصيف وأنشطة الفصل والاستطلاع ونتائج الامتحانات والنجاح أو الانسحاب</bdi>"
     ],
     [
-     "Graduate attributes and work environment",
-     "مواصفات الخريج وبيئة العمل",
-     "The attributes a graduate must carry: knowledge, concepts and professional and ethical skills; the work environment is the place and conditions around the job",
-     "صفات لازم تتوافر في الخريج: معلومات ومفاهيم ومهارات مهنية وأخلاقية، وبيئة العمل هي المكان والظروف المحيطة"
+     "<bdi dir=\"rtl\">مواصفات الخريج وبيئة العمل</bdi> <bdi dir=\"ltr\">(Graduate attributes and work environment)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">صفات لازم تتوافر في الخريج: معلومات ومفاهيم ومهارات مهنية وأخلاقية، وبيئة العمل هي المكان والظروف المحيطة</bdi>"
     ],
     [
-     "Process capability and peer reviewer",
-     "قدرة العملية والمراجع النظير",
-     "Process capability is a statistical measure of how well a process meets its requirements; a peer reviewer is someone from the same profession but outside the institution",
-     "قدرة العملية مقياس إحصائي للوفاء بالمتطلبات، والمراجع النظير من نفس المهنة لكن من خارج المؤسسة"
+     "<bdi dir=\"rtl\">قدرة العملية والمراجع النظير</bdi> <bdi dir=\"ltr\">(Process capability and peer reviewer)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">قدرة العملية مقياس إحصائي للوفاء بالمتطلبات، والمراجع النظير من نفس المهنة لكن من خارج المؤسسة</bdi>"
     ],
     [
-     "Plan and strategy",
-     "الخطة والاستراتيجية",
-     "A plan is a sequence of activities with a time ceiling that serves the mission then the vision; strategy is the art of using the means to reach the goals; strategic planning is the systematic process that adopts them",
-     "الخطة أنشطة بسقف زمني تخدم الرسالة ثم الرؤية، والاستراتيجية فن استخدام الوسائل، والتخطيط الاستراتيجي العملية المنهجية"
+     "<bdi dir=\"rtl\">الخطة والاستراتيجية</bdi> <bdi dir=\"ltr\">(Plan and strategy)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الخطة أنشطة بسقف زمني تخدم الرسالة ثم الرؤية، والاستراتيجية فن استخدام الوسائل، والتخطيط الاستراتيجي العملية المنهجية</bdi>"
     ],
     [
-     "Assessment and evaluation",
-     "التقييم والتقويم",
-     "Assessment is a qualitative judgement on the quality of performance, aimed at future improvement; evaluation collects and analyses data, then issues the ruling: continue and develop, or stop",
-     "التقييم حكم كيفي هدفه التحسين، والتقويم تجميع بيانات وتحليلها ثم إصدار الحكم"
+     "<bdi dir=\"rtl\">التقييم والتقويم</bdi> <bdi dir=\"ltr\">(Assessment and evaluation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التقييم حكم كيفي هدفه التحسين، والتقويم تجميع بيانات وتحليلها ثم إصدار الحكم</bdi>"
     ],
     [
-     "Stakeholders and strategic objectives",
-     "المستفيدون والأهداف الاستراتيجية",
-     "Stakeholders are the parties with a legitimate interest: students, graduates, staff, boards, employers, sponsors; strategic objectives come out of the mission and set the medium-term direction",
-     "المستفيدون: طلبة وخريجون وهيئة تدريس ومجالس وجهات توظيف ورعاة، والأهداف الاستراتيجية تخرج من الرسالة وتحدد الاتجاه المتوسط"
+     "<bdi dir=\"rtl\">المستفيدون والأهداف الاستراتيجية</bdi> <bdi dir=\"ltr\">(Stakeholders and strategic objectives)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المستفيدون: طلبة وخريجون وهيئة تدريس ومجالس وجهات توظيف ورعاة، والأهداف الاستراتيجية تخرج من الرسالة وتحدد الاتجاه المتوسط</bdi>"
     ],
     [
-     "Benchmarking",
-     "المقارنة المرجعية",
-     "Comparing performance with high-performing organisations",
-     "مقارنة الأداء بمنظمات عالية الأداء"
+     "<bdi dir=\"rtl\">المقارنة المرجعية</bdi> <bdi dir=\"ltr\">(Benchmarking)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مقارنة الأداء بمنظمات عالية الأداء</bdi>"
     ],
     [
-     "TQM and the annual report",
-     "الجودة الشاملة والتقرير السنوي",
-     "TQM is a continuous means that includes every component and every person; the annual report is the college's yearly self-assessment report built on its programmes' reports",
-     "الجودة الشاملة وسيلة مستمرة تضم كل مكون وكل فرد، والتقرير السنوي تقرير التقييم الذاتي السنوي"
+     "<bdi dir=\"rtl\">الجودة الشاملة والتقرير السنوي</bdi> <bdi dir=\"ltr\">(TQM and the annual report)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الجودة الشاملة وسيلة مستمرة تضم كل مكون وكل فرد، والتقرير السنوي تقرير التقييم الذاتي السنوي المبني على تقارير البرامج</bdi> <bdi dir=\"ltr\">(TQM)</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Planet 5: the maps",
-   "ar": "الكوكب 5: الخرائط"
+   "en": "<bdi dir=\"rtl\">الكوكب 5: الخرائط</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "The plan and its successive activities",
-     "الخطة وأنشطتها المتتالية"
+     "<bdi dir=\"rtl\">الخطة وأنشطتها المتتالية</bdi>",
+     ""
     ],
     [
-     "The defined objectives are achieved",
-     "تتحقق الأهداف المحددة"
+     "<bdi dir=\"rtl\">تتحقق الأهداف المحددة</bdi>",
+     ""
     ],
     [
-     "The mission is achieved",
-     "فتتحقق الرسالة"
+     "<bdi dir=\"rtl\">فتتحقق الرسالة</bdi>",
+     ""
     ],
     [
-     "And in the end the vision is achieved",
-     "وفي النهاية تتحقق الرؤية"
+     "<bdi dir=\"rtl\">وفي النهاية تتحقق الرؤية</bdi>",
+     ""
     ]
    ]
   },
@@ -26189,233 +26159,203 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "The institution runs a self-study: strengths, weaknesses, improvement",
-     "المؤسسة بتجري دراسة ذاتية: قوة وضعف وتحسين"
+     "<bdi dir=\"rtl\">المؤسسة بتجري دراسة ذاتية: قوة وضعف وتحسين</bdi>",
+     ""
     ],
     [
-     "It applies for accreditation and submits the study",
-     "بتتقدم للاعتماد وتقدم دراستها"
+     "<bdi dir=\"rtl\">بتتقدم للاعتماد وتقدم دراستها</bdi>",
+     ""
     ],
     [
-     "Outside reviewers visit the site to confirm it",
-     "مراجعون خارجيون بيزوروا الموقع للتأكد"
+     "<bdi dir=\"rtl\">مراجعون خارجيون بيزوروا الموقع للتأكد</bdi>",
+     ""
     ],
     [
-     "The body rules that the requirements are met",
-     "الهيئة بتقرّ استيفاء المتطلبات"
+     "<bdi dir=\"rtl\">الهيئة بتقرّ استيفاء المتطلبات</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "Assessment",
-    "Evaluation"
+    "<bdi dir=\"rtl\">التقييم</bdi>",
+    "<bdi dir=\"rtl\">التقويم</bdi>"
    ],
    "headAr": [
-    "التقييم",
-    "التقويم"
+    "<bdi dir=\"ltr\">Assessment</bdi>",
+    "<bdi dir=\"ltr\">Evaluation</bdi>"
    ],
    "rows": [
     [
-     "A qualitative judgement on the quality of performance across the institution",
-     "Collecting and analysing the data, then issuing the ruling",
-     "حكم كيفي على جودة الأداء في كل الأنشطة",
-     "تجميع البيانات وتحليلها ثم إصدار الحكم"
+     "<bdi dir=\"rtl\">حكم كيفي على جودة الأداء في كل الأنشطة</bdi>",
+     "<bdi dir=\"rtl\">تجميع البيانات وتحليلها ثم إصدار الحكم</bdi>",
+     "<bdi dir=\"ltr\">A qualitative judgement on the quality of performance across the institution</bdi>",
+     "<bdi dir=\"ltr\">Collecting and analysing the data, then issuing the ruling</bdi>"
     ],
     [
-     "Its aim is continuous future improvement",
-     "Its outcome is continue and develop, or stop",
-     "هدفه التحسين المستمر مستقبلاً",
-     "نتيجته الاستمرار والتطوير أو الإيقاف"
+     "<bdi dir=\"rtl\">هدفه التحسين المستمر مستقبلاً</bdi>",
+     "<bdi dir=\"rtl\">نتيجته الاستمرار والتطوير أو الإيقاف</bdi>",
+     "<bdi dir=\"ltr\">Its aim is continuous future improvement</bdi>",
+     "<bdi dir=\"ltr\">Its outcome is continue and develop, or stop</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Taking quality to mean expensive material only",
-   "The customer and their expectations are the judge, and quality has seven dimensions.",
-   "العميل وتوقعاته هم الحكم، وللجودة سبعة أبعاد."
+   "<bdi dir=\"rtl\">غلط: فهم الجودة إنها مادة غالية بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: العميل وتوقعاته هم الحكم، وللجودة سبعة أبعاد.</bdi>"
   ],
   [
-   "Giving Juran's definition to Crosby",
-   "Crosby is conformance to requirements; accuracy of use is Juran.",
-   "كروسبي المطابقة مع المتطلبات، ودقة الاستخدام لجوران."
+   "<bdi dir=\"rtl\">غلط: نسبة تعريف جوران لكروسبي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: كروسبي المطابقة مع المتطلبات، ودقة الاستخدام لجوران.</bdi>"
   ],
   [
-   "Mixing assessment with evaluation",
-   "Assessment judges performance; evaluation collects and analyses, then rules.",
-   "التقييم يحكم على الأداء، والتقويم يجمع ويحلل ثم يحكم."
+   "<bdi dir=\"rtl\">غلط: خلط التقييم بالتقويم</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: التقييم يحكم على الأداء، والتقويم يجمع ويحلل ثم يحكم.</bdi>"
   ],
   [
-   "Saying quality is one department's job",
-   "Quality is collective and covers every part of the institution.",
-   "الجودة جماعية وتشمل كل نواحي المؤسسة."
+   "<bdi dir=\"rtl\">غلط: القول إن الجودة شغل قسم واحد</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الجودة جماعية وتشمل كل نواحي المؤسسة.</bdi>"
   ],
   [
-   "Treating the mission as a plan",
-   "The mission is the declared constitution; the plan is the activities that serve it.",
-   "الرسالة دستور معلن، والخطة أنشطة تخدمها."
+   "<bdi dir=\"rtl\">غلط: التعامل مع الرسالة كأنها خطة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الرسالة دستور معلن، والخطة أنشطة تخدمها.</bdi>"
   ],
   [
-   "Reading accreditation as a price tag",
-   "Accreditation is the body's acknowledgement of a defined standard level.",
-   "الاعتماد إقرار الهيئة ببلوغ مستوى معياري محدد."
+   "<bdi dir=\"rtl\">غلط: قراءة الاعتماد كأنه سعر</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الاعتماد إقرار الهيئة ببلوغ مستوى معياري محدد.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What is the combined definition of quality?",
-   "إيه التعريف الجامع للجودة؟",
-   "Meeting the customer's needs and reasonable expectations.",
-   "تلبية احتياجات العميل وتوقعاته المعقولة."
+   "<bdi dir=\"rtl\">إيه التعريف الجامع للجودة؟</bdi>",
+   "<bdi dir=\"rtl\">تلبية احتياجات العميل وتوقعاته المعقولة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What does PRDSAFQ stand for?",
-   "كلمة PRDSAFQ معناها إيه؟",
-   "Performance, reliability, durability, serviceability, aesthetics, features, perceived quality.",
-   "الأداء والصلاحية والصمود وخدمة المنتج والمظهر والمزايا والسمعة."
+   "<bdi dir=\"rtl\">كلمة PRDSAFQ معناها إيه؟</bdi>",
+   "<bdi dir=\"rtl\">الأداء والصلاحية والصمود وخدمة المنتج والمظهر والمزايا والسمعة.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many quality principles are there?",
-   "كام مبدأ للجودة؟",
-   "Six, and the first is that quality is cumulative and continuous.",
-   "ستة، وأولها أن الجودة عملية تراكمية متواصلة."
+   "<bdi dir=\"rtl\">كام مبدأ للجودة؟</bdi>",
+   "<bdi dir=\"rtl\">ستة، وأولها أن الجودة عملية تراكمية متواصلة.</bdi>",
+   "",
+   ""
   ],
   [
-   "Who announces the quality policy?",
-   "مين بيعلن سياسة الجودة؟",
-   "Top management, formally.",
-   "الإدارة العليا رسمياً."
+   "<bdi dir=\"rtl\">مين بيعلن سياسة الجودة؟</bdi>",
+   "<bdi dir=\"rtl\">الإدارة العليا رسمياً.</bdi>",
+   "",
+   ""
   ],
   [
-   "What happens in a site visit?",
-   "بيحصل إيه في الزيارة الميدانية؟",
-   "Outside reviewers confirm the self-study is accurate.",
-   "مراجعون خارجيون بيتأكدوا من صحة الدراسة الذاتية."
+   "<bdi dir=\"rtl\">بيحصل إيه في الزيارة الميدانية؟</bdi>",
+   "<bdi dir=\"rtl\">مراجعون خارجيون بيتأكدوا من صحة الدراسة الذاتية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the ambition ladder?",
-   "إيه سلّم الطموح؟",
-   "Plan, then objectives, then mission, then vision.",
-   "خطة ثم أهداف ثم رسالة ثم رؤية."
+   "<bdi dir=\"rtl\">إيه سلّم الطموح؟</bdi>",
+   "<bdi dir=\"rtl\">خطة ثم أهداف ثم رسالة ثم رؤية.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Conformance with requirements is the definition of",
-   "qAr": "المطابقة مع المتطلبات تعريف",
+   "q": "<bdi dir=\"rtl\">المطابقة مع المتطلبات تعريف</bdi>",
+   "qAr": "",
    "opts": [
-    "Deming",
-    "Crosby",
-    "Feigenbaum",
-    "Juran"
+    "<bdi dir=\"rtl\">ديمنج</bdi>",
+    "<bdi dir=\"rtl\">كروسبي</bdi>",
+    "<bdi dir=\"rtl\">فيجنبوم</bdi>",
+    "<bdi dir=\"rtl\">جوران</bdi>"
    ],
-   "optAr": [
-    "ديمنج",
-    "كروسبي",
-    "فيجنبوم",
-    "جوران"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Crosby 1979.",
-   "exAr": "كروسبي 1979."
+   "ex": "<bdi dir=\"rtl\">كروسبي 1979.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which dimension is the longest time the product stays fit for use?",
-   "qAr": "أنهي بُعد هو أقصى مدة يظل المنتج صالحاً للاستخدام؟",
+   "q": "<bdi dir=\"rtl\">أنهي بُعد هو أقصى مدة يظل المنتج صالحاً للاستخدام؟</bdi>",
+   "qAr": "",
    "opts": [
-    "aesthetics",
-    "features",
-    "reliability",
-    "durability"
+    "<bdi dir=\"rtl\">المظهر</bdi>",
+    "<bdi dir=\"rtl\">المزايا</bdi>",
+    "<bdi dir=\"rtl\">الصلاحية</bdi>",
+    "<bdi dir=\"rtl\">الصمود</bdi>"
    ],
-   "optAr": [
-    "المظهر",
-    "المزايا",
-    "الصلاحية",
-    "الصمود"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Reliability is fitness for use over time.",
-   "exAr": "الصلاحية هي صلاحية الاستخدام عبر الزمن."
+   "ex": "<bdi dir=\"rtl\">الصلاحية هي صلاحية الاستخدام عبر الزمن.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The letter A in PRDSAFQ means",
-   "qAr": "حرف A في PRDSAFQ يعني",
+   "q": "<bdi dir=\"rtl\">حرف A في PRDSAFQ يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "durability",
-    "perceived quality",
-    "performance",
-    "aesthetics"
+    "<bdi dir=\"rtl\">الصمود</bdi>",
+    "<bdi dir=\"rtl\">السمعة</bdi>",
+    "<bdi dir=\"rtl\">الأداء</bdi>",
+    "<bdi dir=\"rtl\">المظهر</bdi>"
    ],
-   "optAr": [
-    "الصمود",
-    "السمعة",
-    "الأداء",
-    "المظهر"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "A is aesthetics, the elegance and attraction of the product.",
-   "exAr": "A هي المظهر، أناقة المنتج وجاذبيته."
+   "ex": "<bdi dir=\"rtl\">A هي المظهر، أناقة المنتج وجاذبيته.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is not one of the six quality principles?",
-   "qAr": "أنهي واحد مش من المبادئ الستة؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد مش من المبادئ الستة؟</bdi>",
+   "qAr": "",
    "opts": [
-    "quality is one department's responsibility",
-    "beneficiaries decide whether it is effective",
-    "quality is teamwork",
-    "quality is a cumulative continuous process"
+    "<bdi dir=\"rtl\">الجودة مسؤولية قسم واحد</bdi>",
+    "<bdi dir=\"rtl\">المستفيدون يقررون الفاعلية</bdi>",
+    "<bdi dir=\"rtl\">الجودة عمل جماعي</bdi>",
+    "<bdi dir=\"rtl\">الجودة عملية تراكمية</bdi>"
    ],
-   "optAr": [
-    "الجودة مسؤولية قسم واحد",
-    "المستفيدون يقررون الفاعلية",
-    "الجودة عمل جماعي",
-    "الجودة عملية تراكمية"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Quality covers every part of the institution.",
-   "exAr": "الجودة تشمل كل نواحي المؤسسة."
+   "ex": "<bdi dir=\"rtl\">الجودة تشمل كل نواحي المؤسسة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Who carries out the site visit?",
-   "qAr": "مين بيجري الزيارة الميدانية؟",
+   "q": "<bdi dir=\"rtl\">مين بيجري الزيارة الميدانية؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the exam committee",
-    "outside reviewers",
-    "the programme's students",
-    "the institution's own management"
+    "<bdi dir=\"rtl\">لجنة الامتحانات</bdi>",
+    "<bdi dir=\"rtl\">مراجعون خارجيون</bdi>",
+    "<bdi dir=\"rtl\">طلاب البرنامج</bdi>",
+    "<bdi dir=\"rtl\">إدارة المؤسسة</bdi>"
    ],
-   "optAr": [
-    "لجنة الامتحانات",
-    "مراجعون خارجيون",
-    "طلاب البرنامج",
-    "إدارة المؤسسة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Outside reviewers confirm the self-study.",
-   "exAr": "مراجعون خارجيون بيتأكدوا من الدراسة الذاتية."
+   "ex": "<bdi dir=\"rtl\">مراجعون خارجيون بيتأكدوا من الدراسة الذاتية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Benchmarking means",
-   "qAr": "المقارنة المرجعية تعني",
+   "q": "<bdi dir=\"rtl\">المقارنة المرجعية تعني</bdi>",
+   "qAr": "",
    "opts": [
-    "choosing the team leader",
-    "preparing the exam",
-    "comparing performance with high-performing organisations",
-    "writing the annual report"
+    "<bdi dir=\"rtl\">اختيار قائد الفريق</bdi>",
+    "<bdi dir=\"rtl\">إعداد الامتحان</bdi>",
+    "<bdi dir=\"rtl\">مقارنة الأداء بمنظمات عالية الأداء</bdi>",
+    "<bdi dir=\"rtl\">كتابة التقرير السنوي</bdi>"
    ],
-   "optAr": [
-    "اختيار قائد الفريق",
-    "إعداد الامتحان",
-    "مقارنة الأداء بمنظمات عالية الأداء",
-    "كتابة التقرير السنوي"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "It is a comparison against the best performers.",
-   "exAr": "مقارنة مع الأفضل أداءً."
+   "ex": "<bdi dir=\"rtl\">مقارنة مع الأفضل أداءً.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -26425,215 +26365,215 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Self-Study Clinic: a full check-up of the institution in six files. What self-evaluation and the self-study are, the five goals, the two-part authority model, the SWOT matrix and the gap, the documentary and field data with their five tools, and the methodology that ends in a reviewed final draft.",
-   "ar": "عيادة الدراسة الذاتية: فحص شامل للمؤسسة في ست ملفات. يعني إيه تقويم ذاتي ودراسة ذاتية، والأهداف الخمسة، ونموذج الهيئة بقسميه، ومصفوفة SWOT والفجوة، والبيانات الوثائقية والميدانية وأدواتها الخمسة، والمنهجية اللي بتنتهي بمسودة نهائية مراجعة."
+   "en": "<bdi dir=\"rtl\">عيادة الدراسة الذاتية: فحص شامل للمؤسسة في ست ملفات. يعني إيه تقويم ذاتي ودراسة ذاتية، والأهداف الخمسة، ونموذج الهيئة بقسميه، ومصفوفة SWOT والفجوة، والبيانات الوثائقية والميدانية وأدواتها الخمسة، والمنهجية اللي بتنتهي بمسودة نهائية مراجعة.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "File 1: what the self-study is",
-   "ar": "الملف 1: يعني إيه دراسة ذاتية"
+   "en": "<bdi dir=\"rtl\">الملف 1: يعني إيه دراسة ذاتية</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Self-evaluation",
-     "التقويم الذاتي",
-     "The institution evaluates its own performance to identify the strengths and weaknesses in its institutional capacity and its educational effectiveness, so it can achieve its mission",
-     "المؤسسة بتقوّم أداءها بنفسها لتحدد نقاط القوة والضعف في قدراتها المؤسسية وفاعليتها التعليمية، عشان تحقق رسالتها"
+     "<bdi dir=\"rtl\">التقويم الذاتي</bdi> <bdi dir=\"ltr\">(Self-evaluation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المؤسسة بتقوّم أداءها بنفسها لتحدد نقاط القوة والضعف في قدراتها المؤسسية وفاعليتها التعليمية، عشان تحقق رسالتها</bdi>"
     ],
     [
-     "Self-study",
-     "الدراسة الذاتية",
-     "A tool that describes and diagnoses the institution's current state: its strengths, the weaknesses that harm its performance, then a future plan of possible activities to treat the weakness",
-     "أداة بتصف وتشخّص الوضع الحالي: عناصر القوة، ومجالات الضعف اللي بتضر الأداء، وبعدها خطة مستقبلية بأنشطة ممكنة للعلاج"
+     "<bdi dir=\"rtl\">الدراسة الذاتية</bdi> <bdi dir=\"ltr\">(Self-study)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أداة بتصف وتشخّص الوضع الحالي: عناصر القوة، ومجالات الضعف اللي بتضر الأداء، وبعدها خطة مستقبلية بأنشطة ممكنة للعلاج</bdi>"
     ],
     [
-     "Its place in the journey",
-     "موقعها في الرحلة",
-     "Preparing it is the first and most important step in evaluation and accreditation",
-     "إعدادها الخطوة الأولى والأكثر أهمية في التقويم والاعتماد"
+     "<bdi dir=\"rtl\">موقعها في الرحلة</bdi> <bdi dir=\"ltr\">(Its place in the journey)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إعدادها الخطوة الأولى والأكثر أهمية في التقويم والاعتماد</bdi>"
     ],
     [
-     "The care pathway",
-     "مسار العلاج",
-     "Describe the current state with its strengths and weaknesses, write the future plan, then evaluate and follow up the improvement",
-     "وصف الوضع الراهن بقوته وضعفه، ثم الخطة المستقبلية، ثم التقييم والمتابعة"
+     "<bdi dir=\"rtl\">مسار العلاج</bdi> <bdi dir=\"ltr\">(The care pathway)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">وصف الوضع الراهن بقوته وضعفه، ثم الخطة المستقبلية، ثم التقييم والمتابعة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 2: the five goals",
-   "ar": "الملف 2: الأهداف الخمسة"
+   "en": "<bdi dir=\"rtl\">الملف 2: الأهداف الخمسة</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "An essential step in strategic planning for quality assurance and continuous improvement",
-     "خطوة أساسية في التخطيط الاستراتيجي لضمان الجودة والتحسين المستمر"
+     "<bdi dir=\"rtl\">خطوة أساسية في التخطيط الاستراتيجي لضمان الجودة والتحسين المستمر</bdi>",
+     ""
     ],
     [
-     "Identify the priorities to focus the improvement on",
-     "تحديد الأولويات اللي نركز عليها في التحسين"
+     "<bdi dir=\"rtl\">تحديد الأولويات اللي نركز عليها في التحسين</bdi>",
+     ""
     ],
     [
-     "Confirm accuracy, objectivity, and the principle of using evidence and proof",
-     "التأكيد على الدقة والموضوعية ومبدأ استخدام الأدلة والبراهين"
+     "<bdi dir=\"rtl\">التأكيد على الدقة والموضوعية ومبدأ استخدام الأدلة والبراهين</bdi>",
+     ""
     ],
     [
-     "Spread the quality culture in practice by applying the quality standards",
-     "نشر ثقافة الجودة عملياً بتطبيق معايير الجودة"
+     "<bdi dir=\"rtl\">نشر ثقافة الجودة عملياً بتطبيق معايير الجودة</bdi>",
+     ""
     ],
     [
-     "Give every unit of the institution the chance to take part in the evaluation",
-     "إتاحة الفرصة لكل وحدات المؤسسة للمشاركة في التقويم"
+     "<bdi dir=\"rtl\">إتاحة الفرصة لكل وحدات المؤسسة للمشاركة في التقويم</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 3: the authority's model",
-   "ar": "الملف 3: نموذج الهيئة"
+   "en": "<bdi dir=\"rtl\">الملف 3: نموذج الهيئة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Section 1",
-     "القسم الأول",
-     "Descriptive data about the institution: its type, nature and size, with its quantitative indicators · like the patient's ID card before the examination",
-     "بيانات وصفية عن المؤسسة: نوعها وطبيعتها وحجمها، مع مؤشراتها الكمية · زي بطاقة المريض قبل الكشف"
+     "<bdi dir=\"rtl\">القسم الأول</bdi> <bdi dir=\"ltr\">(Section 1)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بيانات وصفية عن المؤسسة: نوعها وطبيعتها وحجمها، مع مؤشراتها الكمية · زي بطاقة المريض قبل الكشف</bdi>"
     ],
     [
-     "Section 2",
-     "القسم الثاني",
-     "The institution's self-evaluation report against the accreditation standards set by the national authority for quality assurance and accreditation",
-     "تقرير التقويم الذاتي وفق معايير الاعتماد اللي وضعتها الهيئة القومية لضمان جودة التعليم والاعتماد"
+     "<bdi dir=\"rtl\">القسم الثاني</bdi> <bdi dir=\"ltr\">(Section 2)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تقرير التقويم الذاتي وفق معايير الاعتماد اللي وضعتها الهيئة القومية لضمان جودة التعليم والاعتماد</bdi>"
     ],
     [
-     "The team's duty",
-     "واجب الفريق",
-     "The self-study team follows the applied practices of the standards and indicators of evaluation and accreditation",
-     "فريق الدراسة بيسترشد بالممارسات التطبيقية لمعايير ومؤشرات التقويم والاعتماد"
+     "<bdi dir=\"rtl\">واجب الفريق</bdi> <bdi dir=\"ltr\">(The team's duty)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">فريق الدراسة بيسترشد بالممارسات التطبيقية لمعايير ومؤشرات التقويم والاعتماد</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 4: SWOT and the gap",
-   "ar": "الملف 4: SWOT والفجوة"
+   "en": "<bdi dir=\"rtl\">الملف 4: SWOT والفجوة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Environmental scan",
-     "مسح البيئة",
-     "The frame that reads the inside and the outside together before any plan",
-     "الإطار اللي بيقرأ الداخل والخارج مع بعض قبل أي خطة"
+     "<bdi dir=\"rtl\">مسح البيئة</bdi> <bdi dir=\"ltr\">(Environmental scan)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الإطار اللي بيقرأ الداخل والخارج مع بعض قبل أي خطة</bdi>"
     ],
     [
-     "The inside",
-     "الداخل",
-     "Strengths and weaknesses",
-     "نقاط القوة ونقاط الضعف"
+     "<bdi dir=\"rtl\">الداخل</bdi> <bdi dir=\"ltr\">(The inside)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نقاط القوة ونقاط الضعف</bdi>"
     ],
     [
-     "The outside",
-     "الخارج",
-     "Opportunities available and threats",
-     "الفرص المتاحة والمخاطر أو التهديدات"
+     "<bdi dir=\"rtl\">الخارج</bdi> <bdi dir=\"ltr\">(The outside)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفرص المتاحة والمخاطر أو التهديدات</bdi>"
     ],
     [
-     "Where the results go",
-     "النتائج بتروح فين",
-     "SWOT feeds the strategic plan, the mission and the vision; it is not filed away",
-     "نتائج التحليل بتغذي الخطة الاستراتيجية والرسالة والرؤية، مش بتتحط في درج"
+     "<bdi dir=\"rtl\">النتائج بتروح فين</bdi> <bdi dir=\"ltr\">(Where the results go)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نتائج التحليل بتغذي الخطة الاستراتيجية والرسالة والرؤية، مش بتتحط في درج</bdi> <bdi dir=\"ltr\">(SWOT)</bdi>"
     ],
     [
-     "The gap",
-     "الفجوة",
-     "The distance between what was trained on and the actual reality: the clinic's most dangerous disease",
-     "المسافة بين اللي اتدربنا عليه والواقع الفعلي: أخطر مرض في العيادة"
+     "<bdi dir=\"rtl\">الفجوة</bdi> <bdi dir=\"ltr\">(The gap)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المسافة بين اللي اتدربنا عليه والواقع الفعلي: أخطر مرض في العيادة</bdi>"
     ]
    ]
   },
   {
    "t": "cmp",
    "head": [
-    "Inside the institution",
-    "Outside the institution"
+    "<bdi dir=\"rtl\">جوه المؤسسة</bdi>",
+    "<bdi dir=\"rtl\">برّه المؤسسة</bdi>"
    ],
    "headAr": [
-    "جوه المؤسسة",
-    "برّه المؤسسة"
+    "<bdi dir=\"ltr\">Inside the institution</bdi>",
+    "<bdi dir=\"ltr\">Outside the institution</bdi>"
    ],
    "rows": [
     [
-     "Strengths and weaknesses",
-     "Opportunities and threats",
-     "نقاط القوة والضعف",
-     "الفرص والمخاطر"
+     "<bdi dir=\"rtl\">نقاط القوة والضعف</bdi>",
+     "<bdi dir=\"rtl\">الفرص والمخاطر</bdi>",
+     "<bdi dir=\"ltr\">Strengths and weaknesses</bdi>",
+     "<bdi dir=\"ltr\">Opportunities and threats</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 5: the data and its tools",
-   "ar": "الملف 5: البيانات وأدواتها"
+   "en": "<bdi dir=\"rtl\">الملف 5: البيانات وأدواتها</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Documentary data",
-     "البيانات الوثائقية",
-     "Decisions on establishing the institution, the regulations organising the work, internal and external audit reports, and the authority's external review visit report if any · published or not",
-     "قرارات إنشاء المؤسسة واللوائح والقوانين المنظمة، وتقارير المراجعة الداخلية والخارجية، وتقرير زيارة المراجعة الخارجية إن وجد · منشورة أو لا"
+     "<bdi dir=\"rtl\">البيانات الوثائقية</bdi> <bdi dir=\"ltr\">(Documentary data)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">قرارات إنشاء المؤسسة واللوائح والقوانين المنظمة، وتقارير المراجعة الداخلية والخارجية، وتقرير زيارة المراجعة الخارجية إن وجد · منشورة أو لا</bdi>"
     ],
     [
-     "Field data",
-     "البيانات الميدانية",
-     "Collected from people and from reality, not from papers",
-     "بتتجمع من الناس والواقع، مش من الورق"
+     "<bdi dir=\"rtl\">البيانات الميدانية</bdi> <bdi dir=\"ltr\">(Field data)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بتتجمع من الناس والواقع، مش من الورق</bdi>"
     ],
     [
-     "The five field tools",
-     "الأدوات الميدانية الخمسة",
-     "Brainstorming sessions · in-depth interviews and group meetings · questionnaires · the peer reviewers' report · the national authority's standards",
-     "جلسات العصف الذهني · المقابلات واللقاءات الجماعية · الاستبيانات · تقرير المراجعين النظراء · معايير الهيئة القومية"
+     "<bdi dir=\"rtl\">الأدوات الميدانية الخمسة</bdi> <bdi dir=\"ltr\">(The five field tools)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جلسات العصف الذهني · المقابلات واللقاءات الجماعية · الاستبيانات · تقرير المراجعين النظراء · معايير الهيئة القومية</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 6: the methodology",
-   "ar": "الملف 6: المنهجية"
+   "en": "<bdi dir=\"rtl\">الملف 6: المنهجية</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "The objectives and the target sectors",
-     "الأهداف والقطاعات المستهدفة"
+     "<bdi dir=\"rtl\">الأهداف والقطاعات المستهدفة</bdi>",
+     ""
     ],
     [
-     "Design the study structure",
-     "تصميم هيكل الدراسة"
+     "<bdi dir=\"rtl\">تصميم هيكل الدراسة</bdi>",
+     ""
     ],
     [
-     "The types and methods of collecting data",
-     "أنواع وطرق جمع البيانات"
+     "<bdi dir=\"rtl\">أنواع وطرق جمع البيانات</bdi>",
+     ""
     ],
     [
-     "The beneficiaries' opinion survey",
-     "استطلاع رأي المستفيدين"
+     "<bdi dir=\"rtl\">استطلاع رأي المستفيدين</bdi>",
+     ""
     ],
     [
-     "Review and audit",
-     "المراجعة والتدقيق"
+     "<bdi dir=\"rtl\">المراجعة والتدقيق</bdi>",
+     ""
     ]
    ]
   },
@@ -26641,233 +26581,203 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "The approach",
-     "المنهج",
-     "A quantitative and descriptive approach covering institutional capacity and educational effectiveness, to apply for accreditation and to improve the quality",
-     "أسلوب كمي ووصفي شامل للقدرة المؤسسية والفاعلية التعليمية، للتقدم للاعتماد وتحسين الجودة"
+     "<bdi dir=\"rtl\">المنهج</bdi> <bdi dir=\"ltr\">(The approach)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أسلوب كمي ووصفي شامل للقدرة المؤسسية والفاعلية التعليمية، للتقدم للاعتماد وتحسين الجودة</bdi>"
     ],
     [
-     "Brainstorming",
-     "العصف الذهني",
-     "Used heavily to develop the indicators, elements and characteristics of each standard, the quantitative and qualitative weights, and the requirement lists, with leaders taking part",
-     "استُخدم بكثافة لتنمية المؤشرات والعناصر والخصائص والمقاييس والأوزان وقوائم المتطلبات، بمشاركة قيادات"
+     "<bdi dir=\"rtl\">العصف الذهني</bdi> <bdi dir=\"ltr\">(Brainstorming)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">استُخدم بكثافة لتنمية المؤشرات والعناصر والخصائص والمقاييس والأوزان وقوائم المتطلبات، بمشاركة قيادات</bdi>"
     ],
     [
-     "Group interviews",
-     "المقابلات الجماعية",
-     "Used to develop more characteristics to measure, with the appropriate edits and additions",
-     "استُخدمت لتنمية خصائص أكتر للقياس مع التعديلات والإضافات"
+     "<bdi dir=\"rtl\">المقابلات الجماعية</bdi> <bdi dir=\"ltr\">(Group interviews)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">استُخدمت لتنمية خصائص أكتر للقياس مع التعديلات والإضافات</bdi>"
     ],
     [
-     "Official visits",
-     "الزيارات الرسمية",
-     "Peer reviewers and civil-society parties were invited to review the developed standards, and their reports fed the edits",
-     "دعوة رسمية لمراجعين نظراء وأطراف مجتمع مدني لمراجعة المعايير، وتقاريرهم أفادت في التعديل"
+     "<bdi dir=\"rtl\">الزيارات الرسمية</bdi> <bdi dir=\"ltr\">(Official visits)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">دعوة رسمية لمراجعين نظراء وأطراف مجتمع مدني لمراجعة المعايير، وتقاريرهم أفادت في التعديل</bdi>"
     ],
     [
-     "The beneficiaries' survey",
-     "استطلاع المستفيدين",
-     "The final draft is shown to the beneficiaries by the quality assurance unit, and their impressions are collected",
-     "وحدة ضمان الجودة بتعرض المسودة النهائية على المستفيدين وتجمع انطباعاتهم"
+     "<bdi dir=\"rtl\">استطلاع المستفيدين</bdi> <bdi dir=\"ltr\">(The beneficiaries' survey)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">وحدة ضمان الجودة بتعرض المسودة النهائية على المستفيدين وتجمع انطباعاتهم</bdi>"
     ],
     [
-     "Review and audit",
-     "المراجعة والتدقيق",
-     "Every part of the study is reviewed at its stages by the study team and the internal review committee",
-     "كل محتوى الدراسة بيتراجع في مراحله من فريق الدراسة ولجنة المراجعة الداخلية"
+     "<bdi dir=\"rtl\">المراجعة والتدقيق</bdi> <bdi dir=\"ltr\">(Review and audit)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">كل محتوى الدراسة بيتراجع في مراحله من فريق الدراسة ولجنة المراجعة الداخلية</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "The self-study is done by the institution itself, states weaknesses as well as strengths, and rests on evidence, not personal opinion.",
-   "ar": "الدراسة الذاتية بتعملها المؤسسة بنفسها، وبتذكر الضعف زي القوة، وبتعتمد على الأدلة مش على الرأي الشخصي."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">الدراسة الذاتية بتعملها المؤسسة بنفسها، وبتذكر الضعف زي القوة، وبتعتمد على الأدلة مش على الرأي الشخصي.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Letting an outside party write the self-study",
-   "The institution evaluates its own performance.",
-   "المؤسسة نفسها هي اللي بتقوّم أداءها."
+   "<bdi dir=\"rtl\">غلط: سايب طرف خارجي يكتب الدراسة الذاتية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: المؤسسة نفسها هي اللي بتقوّم أداءها.</bdi>"
   ],
   [
-   "Listing only the strengths",
-   "Strengths and weaknesses both, with a future plan to treat the weakness.",
-   "القوة والضعف مع خطة مستقبلية لعلاج الضعف."
+   "<bdi dir=\"rtl\">غلط: سرد نقاط القوة بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: القوة والضعف مع خطة مستقبلية لعلاج الضعف.</bdi>"
   ],
   [
-   "Relying on personal opinion",
-   "The study rests on evidence and proof.",
-   "الدراسة بتعتمد على الأدلة والبراهين."
+   "<bdi dir=\"rtl\">غلط: الاعتماد على الرأي الشخصي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الدراسة بتعتمد على الأدلة والبراهين.</bdi>"
   ],
   [
-   "Mixing documentary with field data",
-   "Documents and regulations are documentary; brainstorming, interviews and questionnaires are field.",
-   "الوثائق واللوائح وثائقية، والعصف والمقابلات والاستبيانات ميدانية."
+   "<bdi dir=\"rtl\">غلط: خلط البيانات الوثائقية بالميدانية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الوثائق واللوائح وثائقية، والعصف والمقابلات والاستبيانات ميدانية.</bdi>"
   ],
   [
-   "Filing the SWOT results away",
-   "They feed the strategic plan, the mission and the vision.",
-   "بينتقلوا للخطة الاستراتيجية والرسالة والرؤية."
+   "<bdi dir=\"rtl\">غلط: حفظ نتائج SWOT في الدرج</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بينتقلوا للخطة الاستراتيجية والرسالة والرؤية.</bdi>"
   ],
   [
-   "Treating the self-study as the last step",
-   "It is the first and most important step in evaluation and accreditation.",
-   "هي الخطوة الأولى والأكثر أهمية في التقويم والاعتماد."
+   "<bdi dir=\"rtl\">غلط: اعتبار الدراسة الذاتية آخر خطوة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: هي الخطوة الأولى والأكثر أهمية في التقويم والاعتماد.</bdi>"
   ]
  ],
  "flash": [
   [
-   "Who evaluates the institution in self-evaluation?",
-   "مين بيقوّم المؤسسة في التقويم الذاتي؟",
-   "The institution itself.",
-   "المؤسسة نفسها."
+   "<bdi dir=\"rtl\">مين بيقوّم المؤسسة في التقويم الذاتي؟</bdi>",
+   "<bdi dir=\"rtl\">المؤسسة نفسها.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many sections does the authority's model have?",
-   "كام قسم في نموذج الهيئة؟",
-   "Two: descriptive data, then the self-evaluation report.",
-   "قسمان: بيانات وصفية ثم تقرير التقويم الذاتي."
+   "<bdi dir=\"rtl\">كام قسم في نموذج الهيئة؟</bdi>",
+   "<bdi dir=\"rtl\">قسمان: بيانات وصفية ثم تقرير التقويم الذاتي.</bdi>",
+   "",
+   ""
   ],
   [
-   "What does SWOT stand for?",
-   "SWOT معناه إيه؟",
-   "Strengths, weaknesses, opportunities, threats.",
-   "القوة والضعف والفرص والمخاطر."
+   "<bdi dir=\"rtl\">SWOT معناه إيه؟</bdi>",
+   "<bdi dir=\"rtl\">القوة والضعف والفرص والمخاطر.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the gap?",
-   "إيه هي الفجوة؟",
-   "The distance between what was trained on and the actual reality.",
-   "المسافة بين التدريب والواقع الفعلي."
+   "<bdi dir=\"rtl\">إيه هي الفجوة؟</bdi>",
+   "<bdi dir=\"rtl\">المسافة بين التدريب والواقع الفعلي.</bdi>",
+   "",
+   ""
   ],
   [
-   "Name the five field tools.",
-   "اذكر الأدوات الميدانية الخمسة.",
-   "Brainstorming, interviews, questionnaires, peer reviewers, the authority's standards.",
-   "العصف والمقابلات والاستبيانات والمراجعون النظراء ومعايير الهيئة."
+   "<bdi dir=\"rtl\">اذكر الأدوات الميدانية الخمسة.</bdi>",
+   "<bdi dir=\"rtl\">العصف والمقابلات والاستبيانات والمراجعون النظراء ومعايير الهيئة.</bdi>",
+   "",
+   ""
   ],
   [
-   "Who shows the final draft to the beneficiaries?",
-   "مين بيعرض المسودة النهائية على المستفيدين؟",
-   "The quality assurance unit.",
-   "وحدة ضمان الجودة."
+   "<bdi dir=\"rtl\">مين بيعرض المسودة النهائية على المستفيدين؟</bdi>",
+   "<bdi dir=\"rtl\">وحدة ضمان الجودة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "In self-evaluation, the performance is assessed by",
-   "qAr": "في التقويم الذاتي، مين بيقيّم الأداء؟",
+   "q": "<bdi dir=\"rtl\">في التقويم الذاتي، مين بيقيّم الأداء؟</bdi>",
+   "qAr": "",
    "opts": [
-    "an outside party only",
-    "the institution itself",
-    "the students only",
-    "another ministry"
+    "<bdi dir=\"rtl\">جهة خارجية فقط</bdi>",
+    "<bdi dir=\"rtl\">المؤسسة نفسها</bdi>",
+    "<bdi dir=\"rtl\">الطلاب فقط</bdi>",
+    "<bdi dir=\"rtl\">وزارة أخرى</bdi>"
    ],
-   "optAr": [
-    "جهة خارجية فقط",
-    "المؤسسة نفسها",
-    "الطلاب فقط",
-    "وزارة أخرى"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Self-evaluation means the institution measures itself.",
-   "exAr": "التقويم الذاتي معناه إن المؤسسة بتقيس نفسها."
+   "ex": "<bdi dir=\"rtl\">التقويم الذاتي معناه إن المؤسسة بتقيس نفسها.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The self-study is, in evaluation and accreditation",
-   "qAr": "الدراسة الذاتية في التقويم والاعتماد هي",
+   "q": "<bdi dir=\"rtl\">الدراسة الذاتية في التقويم والاعتماد هي</bdi>",
+   "qAr": "",
    "opts": [
-    "the last step",
-    "a step of no value",
-    "an optional step",
-    "the first and most important step"
+    "<bdi dir=\"rtl\">الخطوة الأخيرة</bdi>",
+    "<bdi dir=\"rtl\">خطوة بلا قيمة</bdi>",
+    "<bdi dir=\"rtl\">خطوة اختيارية</bdi>",
+    "<bdi dir=\"rtl\">الخطوة الأولى والأكثر أهمية</bdi>"
    ],
-   "optAr": [
-    "الخطوة الأخيرة",
-    "خطوة بلا قيمة",
-    "خطوة اختيارية",
-    "الخطوة الأولى والأكثر أهمية"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "It starts the whole journey.",
-   "exAr": "هي بداية الرحلة كلها."
+   "ex": "<bdi dir=\"rtl\">هي بداية الرحلة كلها.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The authority's model has",
-   "qAr": "نموذج الهيئة فيه",
+   "q": "<bdi dir=\"rtl\">نموذج الهيئة فيه</bdi>",
+   "qAr": "",
    "opts": [
-    "one section",
-    "two sections",
-    "four sections",
-    "three sections"
+    "<bdi dir=\"rtl\">قسم واحد</bdi>",
+    "<bdi dir=\"rtl\">قسمان</bdi>",
+    "<bdi dir=\"rtl\">أربعة أقسام</bdi>",
+    "<bdi dir=\"rtl\">ثلاثة أقسام</bdi>"
    ],
-   "optAr": [
-    "قسم واحد",
-    "قسمان",
-    "أربعة أقسام",
-    "ثلاثة أقسام"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Descriptive data, then the self-evaluation report.",
-   "exAr": "بيانات وصفية ثم تقرير التقويم."
+   "ex": "<bdi dir=\"rtl\">بيانات وصفية ثم تقرير التقويم.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The first letter of SWOT means",
-   "qAr": "أول حرف في SWOT يعني",
+   "q": "<bdi dir=\"rtl\">أول حرف في SWOT يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "strengths",
-    "students",
-    "standards",
-    "services"
+    "<bdi dir=\"rtl\">نقاط القوة</bdi>",
+    "<bdi dir=\"rtl\">الطلاب</bdi>",
+    "<bdi dir=\"rtl\">المعايير</bdi>",
+    "<bdi dir=\"rtl\">الخدمات</bdi>"
    ],
-   "optAr": [
-    "نقاط القوة",
-    "الطلاب",
-    "المعايير",
-    "الخدمات"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "S is strengths, the internal positives.",
-   "exAr": "S هي القوة، الإيجابيات الداخلية."
+   "ex": "<bdi dir=\"rtl\">S هي القوة، الإيجابيات الداخلية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is a field data tool?",
-   "qAr": "أنهي واحد أداة ميدانية؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد أداة ميدانية؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the regulations of work",
-    "questionnaires",
-    "external audit reports",
-    "the decision establishing the institution"
+    "<bdi dir=\"rtl\">اللوائح المنظمة للعمل</bdi>",
+    "<bdi dir=\"rtl\">الاستبيانات</bdi>",
+    "<bdi dir=\"rtl\">تقارير المراجعة الخارجية</bdi>",
+    "<bdi dir=\"rtl\">قرار إنشاء المؤسسة</bdi>"
    ],
-   "optAr": [
-    "اللوائح المنظمة للعمل",
-    "الاستبيانات",
-    "تقارير المراجعة الخارجية",
-    "قرار إنشاء المؤسسة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Questionnaires are collected from people and reality.",
-   "exAr": "الاستبيانات بتتجمع من الناس والواقع."
+   "ex": "<bdi dir=\"rtl\">الاستبيانات بتتجمع من الناس والواقع.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The inside of the SWOT matrix is",
-   "qAr": "الداخل في مصفوفة SWOT هو",
+   "q": "<bdi dir=\"rtl\">الداخل في مصفوفة SWOT هو</bdi>",
+   "qAr": "",
    "opts": [
-    "opportunities and threats",
-    "mission and vision",
-    "strengths and weaknesses",
-    "prices and costs"
+    "<bdi dir=\"rtl\">الفرص والمخاطر</bdi>",
+    "<bdi dir=\"rtl\">الرسالة والرؤية</bdi>",
+    "<bdi dir=\"rtl\">القوة والضعف</bdi>",
+    "<bdi dir=\"rtl\">الأسعار والتكاليف</bdi>"
    ],
-   "optAr": [
-    "الفرص والمخاطر",
-    "الرسالة والرؤية",
-    "القوة والضعف",
-    "الأسعار والتكاليف"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "The outside holds the opportunities and threats.",
-   "exAr": "الخارج فيه الفرص والمخاطر."
+   "ex": "<bdi dir=\"rtl\">الخارج فيه الفرص والمخاطر.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -26877,164 +26787,164 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Self-Study Construction Site: eight floors, one building. The definition and self-evaluation, the general purpose and the path, the five goals as bricks, the two sections and the study team, SWOT with its three levels of benefit, the two kinds of data and the five field tools, and the ten accreditation standards.",
-   "ar": "ورشة بناء الدراسة الذاتية: تمانية طوابير ومبنى واحد. التعريف والتقويم الذاتي، والغرض العام والمسار، والأهداف الخمسة كقراميد، والقسمين وفريق الدراسة، وSWOT بفوائده التلاتة، ونوعي البيانات والأدوات الميدانية الخمسة، والمعايير العشرة للاعتماد."
+   "en": "<bdi dir=\"rtl\">ورشة بناء الدراسة الذاتية: تمانية طوابير ومبنى واحد. التعريف والتقويم الذاتي، والغرض العام والمسار، والأهداف الخمسة كقراميد، والقسمين وفريق الدراسة، وSWOT بفوائده التلاتة، ونوعي البيانات والأدوات الميدانية الخمسة، والمعايير العشرة للاعتماد.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Floor 1: what the self-study is",
-   "ar": "الطابق 1: يعني إيه دراسة ذاتية"
+   "en": "<bdi dir=\"rtl\">الطابق 1: يعني إيه دراسة ذاتية</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Self-study",
-     "الدراسة الذاتية",
-     "A tool for describing and diagnosing the institution's current state, revealing its strengths and the weaknesses that affect its performance, then setting a future plan",
-     "أداة لتوصيف وتشخيص الوضع الحالي، فتكشف عناصر القوة ومجالات الضعف اللي بتأثر على الأداء، ثم تضع خطة مستقبلية"
+     "<bdi dir=\"rtl\">الدراسة الذاتية</bdi> <bdi dir=\"ltr\">(Self-study)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أداة لتوصيف وتشخيص الوضع الحالي، فتكشف عناصر القوة ومجالات الضعف اللي بتأثر على الأداء، ثم تضع خطة مستقبلية</bdi>"
     ],
     [
-     "Self-evaluation",
-     "التقويم الذاتي",
-     "The institution evaluating its own performance to define the strengths and weaknesses of its institutional capacity and its educational effectiveness",
-     "المؤسسة بتقوّم أدائها بنفسها لتحدد نقاط القوة والضعف في قدرتها المؤسسية وفاعليتها التعليمية"
+     "<bdi dir=\"rtl\">التقويم الذاتي</bdi> <bdi dir=\"ltr\">(Self-evaluation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المؤسسة بتقوّم أدائها بنفسها لتحدد نقاط القوة والضعف في قدرتها المؤسسية وفاعليتها التعليمية</bdi>"
     ],
     [
-     "Its weight",
-     "وزنها",
-     "The first and most important step in evaluation and accreditation",
-     "الخطوة الأولى والأهم في التقويم والاعتماد"
+     "<bdi dir=\"rtl\">وزنها</bdi> <bdi dir=\"ltr\">(Its weight)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الخطوة الأولى والأهم في التقويم والاعتماد</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 2: the purpose and the path",
-   "ar": "الطابق 2: الغرض والمسار"
+   "en": "<bdi dir=\"rtl\">الطابق 2: الغرض والمسار</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The general purpose",
-     "الغرض العام",
-     "Helping prepare the institution's future plan and improve its quality, by analysing the current state against the evaluation and accreditation standards of the national authority",
-     "مساعدة المؤسسة في إعداد خطتها المستقبلية وتحسين جودتها، بتحليل الوضع الراهن وفق معايير التقويم والاعتماد"
+     "<bdi dir=\"rtl\">الغرض العام</bdi> <bdi dir=\"ltr\">(The general purpose)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مساعدة المؤسسة في إعداد خطتها المستقبلية وتحسين جودتها، بتحليل الوضع الراهن وفق معايير التقويم والاعتماد</bdi>"
     ],
     [
-     "The path",
-     "المسار",
-     "Strengths and weaknesses, then the future plan for continuous development, then evaluation and follow-up, then improved and reinforced quality",
-     "نقاط القوة والضعف، ثم الخطة المستقبلية للتطوير المستمر، ثم التقويم والمتابعة، ثم تحسين الجودة وتعزيزها"
+     "<bdi dir=\"rtl\">المسار</bdi> <bdi dir=\"ltr\">(The path)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نقاط القوة والضعف، ثم الخطة المستقبلية للتطوير المستمر، ثم التقويم والمتابعة، ثم تحسين الجودة وتعزيزها</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 3: the five goals",
-   "ar": "الطابق 3: الأهداف الخمسة"
+   "en": "<bdi dir=\"rtl\">الطابق 3: الأهداف الخمسة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The foundation",
-     "الأساس",
-     "An essential step in strategic planning for quality assurance and continuous improvement",
-     "خطوة أساسية في التخطيط الاستراتيجي لضمان الجودة والتحسين المستمر"
+     "<bdi dir=\"rtl\">الأساس</bdi> <bdi dir=\"ltr\">(The foundation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطوة أساسية في التخطيط الاستراتيجي لضمان الجودة والتحسين المستمر</bdi>"
     ],
     [
-     "The priority",
-     "الأولوية",
-     "Deciding what to treat first in the improvement",
-     "تحديد الأولويات اللي لازم نركز عليها في التحسين"
+     "<bdi dir=\"rtl\">الأولوية</bdi> <bdi dir=\"ltr\">(The priority)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تحديد الأولويات اللي لازم نركز عليها في التحسين</bdi>"
     ],
     [
-     "The honesty",
-     "الأمانة",
-     "Accuracy, objectivity, and the principle of evidence and proof: no claim without evidence",
-     "الدقة والموضوعية ومبدأ الأدلة والبراهين: مفيش كلام بدون دليل"
+     "<bdi dir=\"rtl\">الأمانة</bdi> <bdi dir=\"ltr\">(The honesty)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الدقة والموضوعية ومبدأ الأدلة والبراهين: مفيش كلام بدون دليل</bdi>"
     ],
     [
-     "The culture",
-     "الثقافة",
-     "Spreading the quality culture by applying the quality standards",
-     "نشر ثقافة الجودة بتطبيق معايير الجودة"
+     "<bdi dir=\"rtl\">الثقافة</bdi> <bdi dir=\"ltr\">(The culture)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نشر ثقافة الجودة بتطبيق معايير الجودة</bdi>"
     ],
     [
-     "The participation",
-     "المشاركة",
-     "Giving every unit of the institution the chance to take part",
-     "إتاحة الفرصة لكل وحدات المؤسسة للمشاركة"
+     "<bdi dir=\"rtl\">المشاركة</bdi> <bdi dir=\"ltr\">(The participation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إتاحة الفرصة لكل وحدات المؤسسة للمشاركة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 4: the two sections and the team",
-   "ar": "الطابق 4: القسمان والفريق"
+   "en": "<bdi dir=\"rtl\">الطابق 4: القسمان والفريق</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Section 1",
-     "القسم الأول",
-     "Descriptive data about the institution: its type, nature and size, with its quantitative indicators",
-     "بيانات وصفية عن المؤسسة: نوعها وطبيعتها وحجمها ومؤشراتها الكمية"
+     "<bdi dir=\"rtl\">القسم الأول</bdi> <bdi dir=\"ltr\">(Section 1)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بيانات وصفية عن المؤسسة: نوعها وطبيعتها وحجمها ومؤشراتها الكمية</bdi>"
     ],
     [
-     "Section 2",
-     "القسم الثاني",
-     "The self-evaluation process against the authority's rules and the accreditation standards",
-     "عملية التقويم الذاتي وفق قواعد الهيئة ومعايير الاعتماد"
+     "<bdi dir=\"rtl\">القسم الثاني</bdi> <bdi dir=\"ltr\">(Section 2)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">عملية التقويم الذاتي وفق قواعد الهيئة ومعايير الاعتماد</bdi>"
     ],
     [
-     "The structure and the team",
-     "الهيكل والفريق",
-     "The study structure is designed to achieve its goals according to the authority's model, and the team follows the applied practices of the standards and indicators",
-     "هيكل الدراسة بيتصمم لتحقيق أهدافها حسب نموذج الهيئة، والفريق بيسترشد بالممارسات التطبيقية للمعايير والمؤشرات"
+     "<bdi dir=\"rtl\">الهيكل والفريق</bdi> <bdi dir=\"ltr\">(The structure and the team)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">هيكل الدراسة بيتصمم لتحقيق أهدافها حسب نموذج الهيئة، والفريق بيسترشد بالممارسات التطبيقية للمعايير والمؤشرات</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 5: SWOT",
-   "ar": "الطابق 5: تحليل SWOT"
+   "en": "<bdi dir=\"rtl\">الطابق 5: تحليل SWOT</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "What it is",
-     "إيه هو",
-     "Part of the self-study: the analysis of the environment that brings the inside and the outside together, a simple but effective strategic planning tool",
-     "جزء من الدراسة الذاتية: تحليل البيئة اللي بيجمع الداخل والخارج، أداة تخطيط استراتيجي بسيطة وفعالة"
+     "<bdi dir=\"rtl\">إيه هو</bdi> <bdi dir=\"ltr\">(What it is)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">جزء من الدراسة الذاتية: تحليل البيئة اللي بيجمع الداخل والخارج، أداة تخطيط استراتيجي بسيطة وفعالة</bdi>"
     ],
     [
-     "The inside",
-     "الداخل",
-     "Strengths and weaknesses",
-     "نقاط القوة ونقاط الضعف"
+     "<bdi dir=\"rtl\">الداخل</bdi> <bdi dir=\"ltr\">(The inside)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نقاط القوة ونقاط الضعف</bdi>"
     ],
     [
-     "The outside",
-     "الخارج",
-     "Opportunities available and the threats",
-     "الفرص المتاحة والمخاطر والتهديدات"
+     "<bdi dir=\"rtl\">الخارج</bdi> <bdi dir=\"ltr\">(The outside)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفرص المتاحة والمخاطر والتهديدات</bdi>"
     ],
     [
-     "The gap",
-     "الفجوة",
-     "What is trained on against the actual reality",
-     "اللي بيتم التدريب عليه مقابل الواقع الفعلي"
+     "<bdi dir=\"rtl\">الفجوة</bdi> <bdi dir=\"ltr\">(The gap)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">اللي بيتم التدريب عليه مقابل الواقع الفعلي</bdi>"
     ],
     [
-     "Where it goes",
-     "بيروح فين",
-     "It feeds the strategic plan, the mission and the vision; the matrix is not for hanging on the wall",
-     "بيغذي الخطة الاستراتيجية والرسالة والرؤية، والمصفوفة مش للتعليق على الحيطة"
+     "<bdi dir=\"rtl\">بيروح فين</bdi> <bdi dir=\"ltr\">(Where it goes)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بيغذي الخطة الاستراتيجية والرسالة والرؤية، والمصفوفة مش للتعليق على الحيطة</bdi>"
     ]
    ]
   },
@@ -27042,38 +26952,38 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "On planning and decisions: a clear vision, decisions built on reality, defined priorities, fewer risks",
-     "على مستوى التخطيط والقرار: رؤية واضحة، وقرارات مبنية على الواقع، وتحديد أولويات، وتقليل المخاطر"
+     "<bdi dir=\"rtl\">على مستوى التخطيط والقرار (On planning and decisions): رؤية واضحة، وقرارات مبنية على الواقع، وتحديد أولويات، وتقليل المخاطر</bdi>",
+     ""
     ],
     [
-     "On the team and the institution: cooperative work with all management taking part, and easier use of resources",
-     "على مستوى الفريق والمؤسسة: عمل تعاوني بمشاركة كل الإدارة، وسهولة استخدام الموارد"
+     "<bdi dir=\"rtl\">على مستوى الفريق والمؤسسة (On the team and the institution): عمل تعاوني بمشاركة كل الإدارة، وسهولة استخدام الموارد</bdi>",
+     ""
     ],
     [
-     "On the practical level: fast, simple and inexpensive",
-     "على المستوى العملي: سريع وبسيط وغير مكلف"
+     "<bdi dir=\"rtl\">على المستوى العملي (On the practical level): سريع وبسيط وغير مكلف</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 6 and 7: the data and the tools",
-   "ar": "الطابق 6 و7: البيانات والأدوات"
+   "en": "<bdi dir=\"rtl\">الطابق 6 و7: البيانات والأدوات</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Documentary data",
-     "البيانات الوثائقية",
-     "Documents available, published or not, all about quality assurance: the decisions establishing the institution, the regulations organising the work, internal and external audit reports, and the authority's external review visit report",
-     "وثائق متاحة منشورة أو لا وكلها عن ضمان الجودة: قرارات الإنشاء واللوائح وتقارير المراجعة الداخلية والخارجية وتقرير زيارة الهيئة"
+     "<bdi dir=\"rtl\">البيانات الوثائقية</bdi> <bdi dir=\"ltr\">(Documentary data)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">وثائق متاحة منشورة أو لا وكلها عن ضمان الجودة: قرارات الإنشاء واللوائح وتقارير المراجعة الداخلية والخارجية وتقرير زيارة الهيئة</bdi>"
     ],
     [
-     "Field data",
-     "البيانات الميدانية",
-     "Brainstorming, interviews, questionnaires, the peer reviewers' report, and the national authority's standards",
-     "عصف ذهني، ومقابلات، واستبيانات، وتقرير المراجعين النظراء، ومعايير الهيئة"
+     "<bdi dir=\"rtl\">البيانات الميدانية</bdi> <bdi dir=\"ltr\">(Field data)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">عصف ذهني، ومقابلات، واستبيانات، وتقرير المراجعين النظراء، ومعايير الهيئة</bdi>"
     ]
    ]
   },
@@ -27081,287 +26991,257 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Brainstorming: used heavily to develop the indicators, elements and characteristics of each standard, with the quantitative and qualitative weights and the requirement lists",
-     "العصف الذهني: استُخدم بكثافة لتنمية المؤشرات والعناصر والخصائص والمقاييس والأوزان وقوائم المتطلبات"
+     "<bdi dir=\"rtl\">العصف الذهني (Brainstorming): استُخدم بكثافة لتنمية المؤشرات والعناصر والخصائص والمقاييس والأوزان وقوائم المتطلبات</bdi>",
+     ""
     ],
     [
-     "Group interviews: to develop more characteristics to measure, with the suitable edits and additions",
-     "المقابلات الجماعية: لتنمية خصائص أكتر للقياس مع التعديلات والإضافات"
+     "<bdi dir=\"rtl\">المقابلات الجماعية (Group interviews): لتنمية خصائص أكتر للقياس مع التعديلات والإضافات</bdi>",
+     ""
     ],
     [
-     "Official and field visits: peer reviewers and civil-society parties invited to review the standards, and their reports used in the edits",
-     "الزيارات الرسمية والميدانية: دعوة مراجعين نظراء وأطراف مجتمع مدني لمراجعة المعايير والاستفادة من تقاريرهم"
+     "<bdi dir=\"rtl\">الزيارات الرسمية والميدانية (Official and field visits): دعوة مراجعين نظراء وأطراف مجتمع مدني لمراجعة المعايير والاستفادة من تقاريرهم</bdi>",
+     ""
     ],
     [
-     "The beneficiaries' survey: the quality assurance unit shows the final draft to the beneficiaries and collects their impressions",
-     "استطلاع المستفيدين: وحدة ضمان الجودة بتعرض المسودة النهائية عليهم وتجمع انطباعاتهم"
+     "<bdi dir=\"rtl\">استطلاع المستفيدين (The beneficiaries' survey): وحدة ضمان الجودة بتعرض المسودة النهائية عليهم وتجمع انطباعاتهم</bdi>",
+     ""
     ],
     [
-     "Review and audit: every part is checked at its stages before the final picture",
-     "المراجعة والتدقيق: كل جزء بيتراجع في مراحله قبل الصورة النهائية"
+     "<bdi dir=\"rtl\">المراجعة والتدقيق (Review and audit): كل جزء بيتراجع في مراحله قبل الصورة النهائية</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Floor 8: the ten accreditation standards",
-   "ar": "الطابق 8: معايير الاعتماد العشرة"
+   "en": "<bdi dir=\"rtl\">الطابق 8: معايير الاعتماد العشرة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "1 · Strategic planning",
-     "1 · التخطيط الاستراتيجي",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">1 · التخطيط الاستراتيجي</bdi> <bdi dir=\"ltr\">(1 · Strategic planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "2 · Leadership, governance and self-management",
-     "2 · القيادة والحوكمة والإدارة الذاتية",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">2 · القيادة والحوكمة والإدارة الذاتية</bdi> <bdi dir=\"ltr\">(2 · Leadership, governance and self-management)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "3 · The administrative apparatus",
-     "3 · الجهاز الإداري",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">3 · الجهاز الإداري</bdi> <bdi dir=\"ltr\">(3 · The administrative apparatus)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "4 · Financial, material and technological resources",
-     "4 · الموارد المالية والمادية والبنية التكنولوجية",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">4 · الموارد المالية والمادية والبنية التكنولوجية</bdi> <bdi dir=\"ltr\">(4 · Financial, material and technological resources)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "5 · Community responsibility",
-     "5 · المسؤولية المجتمعية",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">5 · المسؤولية المجتمعية</bdi> <bdi dir=\"ltr\">(5 · Community responsibility)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "6 · Quality assurance and evaluation",
-     "6 · ضمان الجودة والتقويم",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">6 · ضمان الجودة والتقويم</bdi> <bdi dir=\"ltr\">(6 · Quality assurance and evaluation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "7 · Faculty and the supporting staff",
-     "7 · أعضاء هيئة التدريس والهيئة المعاونة",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">7 · أعضاء هيئة التدريس والهيئة المعاونة</bdi> <bdi dir=\"ltr\">(7 · Faculty and the supporting staff)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ],
     [
-     "8 · Students and graduates",
-     "8 · الطلاب والخريجون",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">8 · الطلاب والخريجون</bdi> <bdi dir=\"ltr\">(8 · Students and graduates)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ],
     [
-     "9 · Teaching and learning",
-     "9 · التعليم والتعلم",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">9 · التعليم والتعلم</bdi> <bdi dir=\"ltr\">(9 · Teaching and learning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ],
     [
-     "10 · Scientific research and community service",
-     "10 · البحث العلمي وخدمة المجتمع",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">10 · البحث العلمي وخدمة المجتمع</bdi> <bdi dir=\"ltr\">(10 · Scientific research and community service)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Six standards for institutional capacity and four for educational effectiveness: ten in all, and both halves are needed before accreditation.",
-   "ar": "ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية: عشرة في الإجمالي، والنصين مطلوبين قبل الاعتماد."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية: عشرة في الإجمالي، والنصين مطلوبين قبل الاعتماد.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Letting an outside party run the self-study",
-   "The institution evaluates its own performance.",
-   "المؤسسة نفسها بتقوّم أداءها."
+   "<bdi dir=\"rtl\">غلط: سايب طرف خارجي يدير الدراسة الذاتية</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: المؤسسة نفسها بتقوّم أداءها.</bdi>"
   ],
   [
-   "Writing only the strengths",
-   "Strengths and weaknesses together, then a future improvement plan.",
-   "القوة والضعف معاً، ثم خطة مستقبلية للتحسين."
+   "<bdi dir=\"rtl\">غلط: كتابة نقاط القوة بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: القوة والضعف معاً، ثم خطة مستقبلية للتحسين.</bdi>"
   ],
   [
-   "Writing by personal opinion",
-   "Accuracy, objectivity and evidence.",
-   "الدقة والموضوعية والأدلة."
+   "<bdi dir=\"rtl\">غلط: الكتابة بالرأي الشخصي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الدقة والموضوعية والأدلة.</bdi>"
   ],
   [
-   "Hanging SWOT on the wall",
-   "It feeds the strategic plan, the mission and the vision.",
-   "بيغذي الخطة الاستراتيجية والرسالة والرؤية."
+   "<bdi dir=\"rtl\">غلط: تعليق SWOT على الحيطة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بيغذي الخطة الاستراتيجية والرسالة والرؤية.</bdi>"
   ],
   [
-   "Counting the standards wrong",
-   "Six for institutional capacity and four for educational effectiveness.",
-   "ستة للقدرة المؤسسية وأربعة للفاعلية التعليمية."
+   "<bdi dir=\"rtl\">غلط: عدّ المعايير غلط</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: ستة للقدرة المؤسسية وأربعة للفاعلية التعليمية.</bdi>"
   ],
   [
-   "Mixing the two data kinds",
-   "Documents and regulations are documentary; brainstorming, interviews and questionnaires are field.",
-   "الوثائق واللوائح وثائقية، والعصف والمقابلات والاستبيانات ميدانية."
+   "<bdi dir=\"rtl\">غلط: خلط النوعين بتوع البيانات</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الوثائق واللوائح وثائقية، والعصف والمقابلات والاستبيانات ميدانية.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What is the self-study?",
-   "إيه هي الدراسة الذاتية؟",
-   "A tool that describes and diagnoses the current state: strengths, weaknesses, and a future plan.",
-   "أداة توصيف وتشخيص للوضع الحالي: قوة وضعف وخطة مستقبلية."
+   "<bdi dir=\"rtl\">إيه هي الدراسة الذاتية؟</bdi>",
+   "<bdi dir=\"rtl\">أداة توصيف وتشخيص للوضع الحالي: قوة وضعف وخطة مستقبلية.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the five goals?",
-   "إيه الأهداف الخمسة؟",
-   "Strategic planning, priorities, accuracy and evidence, spreading the quality culture, and participation.",
-   "التخطيط الاستراتيجي، والأولويات، والدقة والأدلة، ونشر الثقافة، والمشاركة."
+   "<bdi dir=\"rtl\">إيه الأهداف الخمسة؟</bdi>",
+   "<bdi dir=\"rtl\">التخطيط الاستراتيجي، والأولويات، والدقة والأدلة، ونشر الثقافة، والمشاركة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the gap in SWOT?",
-   "إيه الفجوة في SWOT؟",
-   "The distance between what is trained on and the actual reality.",
-   "المسافة بين التدريب والواقع الفعلي."
+   "<bdi dir=\"rtl\">إيه الفجوة في SWOT؟</bdi>",
+   "<bdi dir=\"rtl\">المسافة بين التدريب والواقع الفعلي.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many field tools are there?",
-   "كام أداة ميدانية؟",
-   "Five: brainstorming, interviews, questionnaires, peer reviewers, the authority's standards.",
-   "خمسة: عصف ومقابلات واستبيانات ونظراء ومعايير الهيئة."
+   "<bdi dir=\"rtl\">كام أداة ميدانية؟</bdi>",
+   "<bdi dir=\"rtl\">خمسة: عصف ومقابلات واستبيانات ونظراء ومعايير الهيئة.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many institutional-capacity standards?",
-   "كام معيار للقدرة المؤسسية؟",
-   "Six.",
-   "ستة."
+   "<bdi dir=\"rtl\">كام معيار للقدرة المؤسسية؟</bdi>",
+   "<bdi dir=\"rtl\">ستة.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many educational-effectiveness standards?",
-   "كام معيار للفاعلية التعليمية؟",
-   "Four.",
-   "أربعة."
+   "<bdi dir=\"rtl\">كام معيار للفاعلية التعليمية؟</bdi>",
+   "<bdi dir=\"rtl\">أربعة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "In self-evaluation the performance is assessed by",
-   "qAr": "في التقويم الذاتي مين بيقيّم؟",
+   "q": "<bdi dir=\"rtl\">في التقويم الذاتي مين بيقيّم؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the students only",
-    "the institution itself",
-    "another ministry",
-    "an outside party only"
+    "<bdi dir=\"rtl\">الطلاب فقط</bdi>",
+    "<bdi dir=\"rtl\">المؤسسة نفسها</bdi>",
+    "<bdi dir=\"rtl\">وزارة أخرى</bdi>",
+    "<bdi dir=\"rtl\">جهة خارجية فقط</bdi>"
    ],
-   "optAr": [
-    "الطلاب فقط",
-    "المؤسسة نفسها",
-    "وزارة أخرى",
-    "جهة خارجية فقط"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "The institution measures itself.",
-   "exAr": "المؤسسة بتقيس نفسها."
+   "ex": "<bdi dir=\"rtl\">المؤسسة بتقيس نفسها.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The external environment in SWOT is",
-   "qAr": "البيئة الخارجية في SWOT هي",
+   "q": "<bdi dir=\"rtl\">البيئة الخارجية في SWOT هي</bdi>",
+   "qAr": "",
    "opts": [
-    "weaknesses",
-    "strengths",
-    "opportunities and threats",
-    "internal regulations"
+    "<bdi dir=\"rtl\">نقاط الضعف</bdi>",
+    "<bdi dir=\"rtl\">نقاط القوة</bdi>",
+    "<bdi dir=\"rtl\">الفرص والمخاطر</bdi>",
+    "<bdi dir=\"rtl\">اللوائح الداخلية</bdi>"
    ],
-   "optAr": [
-    "نقاط الضعف",
-    "نقاط القوة",
-    "الفرص والمخاطر",
-    "اللوائح الداخلية"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "The inside holds strengths and weaknesses.",
-   "exAr": "الداخل فيه القوة والضعف."
+   "ex": "<bdi dir=\"rtl\">الداخل فيه القوة والضعف.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "A SWOT benefit on the practical level is that it is",
-   "qAr": "من فوائد SWOT عملياً إنه",
+   "q": "<bdi dir=\"rtl\">من فوائد SWOT عملياً إنه</bdi>",
+   "qAr": "",
    "opts": [
-    "prevents participation",
-    "fast, simple and inexpensive",
-    "slow",
-    "complex and costly"
+    "<bdi dir=\"rtl\">بيمنع المشاركة</bdi>",
+    "<bdi dir=\"rtl\">سريع وبسيط وغير مكلف</bdi>",
+    "<bdi dir=\"rtl\">بطيء</bdi>",
+    "<bdi dir=\"rtl\">معقد ومكلف</bdi>"
    ],
-   "optAr": [
-    "بيمنع المشاركة",
-    "سريع وبسيط وغير مكلف",
-    "بطيء",
-    "معقد ومكلف"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Simplicity is why it is used widely.",
-   "exAr": "البساطة هي سبب انتشاره."
+   "ex": "<bdi dir=\"rtl\">البساطة هي سبب انتشاره.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The accreditation standards are divided into",
-   "qAr": "معايير الاعتماد بتتقسم لـ",
+   "q": "<bdi dir=\"rtl\">معايير الاعتماد بتتقسم لـ</bdi>",
+   "qAr": "",
    "opts": [
-    "ten capacity only",
-    "six capacity and four effectiveness",
-    "four capacity and six effectiveness",
-    "five and five"
+    "<bdi dir=\"rtl\">عشرة قدرة فقط</bdi>",
+    "<bdi dir=\"rtl\">ستة قدرة وأربعة فاعلية</bdi>",
+    "<bdi dir=\"rtl\">أربعة قدرة وستة فاعلية</bdi>",
+    "<bdi dir=\"rtl\">خمسة وخمسة</bdi>"
    ],
-   "optAr": [
-    "عشرة قدرة فقط",
-    "ستة قدرة وأربعة فاعلية",
-    "أربعة قدرة وستة فاعلية",
-    "خمسة وخمسة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Six institutional capacity, four educational effectiveness.",
-   "exAr": "ستة للقدرة المؤسسية وأربعة للفاعلية التعليمية."
+   "ex": "<bdi dir=\"rtl\">ستة للقدرة المؤسسية وأربعة للفاعلية التعليمية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Who shows the final draft to the beneficiaries?",
-   "qAr": "مين بيعرض المسودة النهائية على المستفيدين؟",
+   "q": "<bdi dir=\"rtl\">مين بيعرض المسودة النهائية على المستفيدين؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the national authority",
-    "the exam committee",
-    "the quality assurance unit",
-    "the students"
+    "<bdi dir=\"rtl\">الهيئة القومية</bdi>",
+    "<bdi dir=\"rtl\">لجنة الامتحانات</bdi>",
+    "<bdi dir=\"rtl\">وحدة ضمان الجودة</bdi>",
+    "<bdi dir=\"rtl\">الطلاب</bdi>"
    ],
-   "optAr": [
-    "الهيئة القومية",
-    "لجنة الامتحانات",
-    "وحدة ضمان الجودة",
-    "الطلاب"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "The unit collects their impressions before the final picture.",
-   "exAr": "الوحدة بتجمع انطباعاتهم قبل الصورة النهائية."
+   "ex": "<bdi dir=\"rtl\">الوحدة بتجمع انطباعاتهم قبل الصورة النهائية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which goal stresses evidence and proof?",
-   "qAr": "أنهي هدف بيؤكد على الأدلة والبراهين؟",
+   "q": "<bdi dir=\"rtl\">أنهي هدف بيؤكد على الأدلة والبراهين؟</bdi>",
+   "qAr": "",
    "opts": [
-    "pricing",
-    "participation for all",
-    "accuracy and objectivity",
-    "spreading the quality culture"
+    "<bdi dir=\"rtl\">التسعير</bdi>",
+    "<bdi dir=\"rtl\">المشاركة للجميع</bdi>",
+    "<bdi dir=\"rtl\">الدقة والموضوعية</bdi>",
+    "<bdi dir=\"rtl\">نشر ثقافة الجودة</bdi>"
    ],
-   "optAr": [
-    "التسعير",
-    "المشاركة للجميع",
-    "الدقة والموضوعية",
-    "نشر ثقافة الجودة"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Accuracy and objectivity is the evidence goal.",
-   "exAr": "الدقة والموضوعية هو هدف الأدلة."
+   "ex": "<bdi dir=\"rtl\">الدقة والموضوعية هو هدف الأدلة.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -27371,116 +27251,116 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Standards Cup Final: ten players and one referee. Six standards of institutional capacity, four of educational effectiveness, then the first standard in detail — mission, vision, the strategic plan and the executive plans with performance indicators — with priorities, SWOT examples, the six-level documents pyramid and the evidence table.",
-   "ar": "نهائي كأس المعايير: عشرة لاعبين وحكم واحد. ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية، وبعدها المعيار الأول بالتفصيل — الرسالة والرؤية والخطة الاستراتيجية والخطط التنفيذية بمؤشرات أداء — مع الأولويات وأمثلة التحليل الرباعي وهرم الوثائق بستة مستويات وجدول الشواهد."
+   "en": "<bdi dir=\"rtl\">نهائي كأس المعايير: عشرة لاعبين وحكم واحد. ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية، وبعدها المعيار الأول بالتفصيل — الرسالة والرؤية والخطة الاستراتيجية والخطط التنفيذية بمؤشرات أداء — مع الأولويات وأمثلة التحليل الرباعي وهرم الوثائق بستة مستويات وجدول الشواهد.</bdi> <bdi dir=\"ltr\">(SWOT)</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "The line-up: ten standards",
-   "ar": "التشكيلة: عشرة معايير"
+   "en": "<bdi dir=\"rtl\">التشكيلة: عشرة معايير</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "1 · Strategic planning",
-     "1 · التخطيط الاستراتيجي",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">1 · التخطيط الاستراتيجي</bdi> <bdi dir=\"ltr\">(1 · Strategic planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "2 · Leadership, governance and self-management",
-     "2 · القيادة والحوكمة والإدارة الذاتية",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">2 · القيادة والحوكمة والإدارة الذاتية</bdi> <bdi dir=\"ltr\">(2 · Leadership, governance and self-management)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "3 · The administrative apparatus",
-     "3 · الجهاز الإداري",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">3 · الجهاز الإداري</bdi> <bdi dir=\"ltr\">(3 · The administrative apparatus)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "4 · Financial, material and technological resources",
-     "4 · الموارد المالية والمادية والبنية التكنولوجية",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">4 · الموارد المالية والمادية والبنية التكنولوجية</bdi> <bdi dir=\"ltr\">(4 · Financial, material and technological resources)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "5 · Community responsibility and sustainability",
-     "5 · المسؤولية المجتمعية والاستدامة",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">5 · المسؤولية المجتمعية والاستدامة</bdi> <bdi dir=\"ltr\">(5 · Community responsibility and sustainability)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "6 · Quality management and development",
-     "6 · إدارة الجودة والتطوير",
-     "Institutional capacity",
-     "القدرة المؤسسية"
+     "<bdi dir=\"rtl\">6 · إدارة الجودة والتطوير</bdi> <bdi dir=\"ltr\">(6 · Quality management and development)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية</bdi>"
     ],
     [
-     "7 · Faculty members and the supporting staff",
-     "7 · أعضاء هيئة التدريس والهيئة المعاونة",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">7 · أعضاء هيئة التدريس والهيئة المعاونة</bdi> <bdi dir=\"ltr\">(7 · Faculty members and the supporting staff)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ],
     [
-     "8 · Students and graduates",
-     "8 · الطلاب والخريجون",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">8 · الطلاب والخريجون</bdi> <bdi dir=\"ltr\">(8 · Students and graduates)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ],
     [
-     "9 · Teaching and training",
-     "9 · التعليم والتدريب",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">9 · التعليم والتدريب</bdi> <bdi dir=\"ltr\">(9 · Teaching and training)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ],
     [
-     "10 · Scientific research and activities",
-     "10 · البحث العلمي والأنشطة",
-     "Educational effectiveness",
-     "الفاعلية التعليمية"
+     "<bdi dir=\"rtl\">10 · البحث العلمي والأنشطة</bdi> <bdi dir=\"ltr\">(10 · Scientific research and activities)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الفاعلية التعليمية</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Standard 1: mission, vision and plans",
-   "ar": "المعيار 1: الرسالة والرؤية والخطط"
+   "en": "<bdi dir=\"rtl\">المعيار 1: الرسالة والرؤية والخطط</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Mission and vision",
-     "الرسالة والرؤية",
-     "The institution has a clear, announced mission and vision, drawn up with the stakeholders, and the mission expresses its role in its field",
-     "للمؤسسة رسالة ورؤية واضحتان ومعلنتان شارك في وضعهما الأطراف المعنية، والرسالة بتعبّر عن دورها في مجالها"
+     "<bdi dir=\"rtl\">الرسالة والرؤية</bdi> <bdi dir=\"ltr\">(Mission and vision)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">للمؤسسة رسالة ورؤية واضحتان ومعلنتان شارك في وضعهما الأطراف المعنية، والرسالة بتعبّر عن دورها في مجالها</bdi>"
     ],
     [
-     "The strategic plan",
-     "الخطة الاستراتيجية",
-     "A realistic, implementable plan with specific objectives, consistent with the state's strategy, approved by the board of directors",
-     "خطة واقعية قابلة للتنفيذ بأهداف محددة، ومتسقة مع استراتيجية الدولة، ومعتمدة من مجلس الإدارة"
+     "<bdi dir=\"rtl\">الخطة الاستراتيجية</bdi> <bdi dir=\"ltr\">(The strategic plan)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة واقعية قابلة للتنفيذ بأهداف محددة، ومتسقة مع استراتيجية الدولة، ومعتمدة من مجلس الإدارة</bdi>"
     ],
     [
-     "The executive plans",
-     "الخطط التنفيذية",
-     "Detailed plans whose implementation is followed up against defined performance indicators, with continuous improvement",
-     "خطط مفصلة بتُتابع بمؤشرات أداء محددة، مع تحسين مستمر"
+     "<bdi dir=\"rtl\">الخطط التنفيذية</bdi> <bdi dir=\"ltr\">(The executive plans)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطط مفصلة بتُتابع بمؤشرات أداء محددة، مع تحسين مستمر</bdi>"
     ],
     [
-     "The seven indicators of the self-assessment sheet",
-     "مؤشرات وثيقة التقييم الذاتي السبعة",
-     "An approved announced mission and vision with stakeholder participation · a clear mission reflecting the educational role and community responsibility · a complete approved strategic plan · an internal and external environmental analysis by multiple means",
-     "رسالة ورؤية معتمدتان بمشاركة الأطراف · رسالة واضحة تعكس الدور التعليمي والمسؤولية المجتمعية · خطة استراتيجية معتمدة ومكتملة · تحليل بيئي داخلي وخارجي بوسائل متعددة"
+     "<bdi dir=\"rtl\">مؤشرات وثيقة التقييم الذاتي السبعة</bdi> <bdi dir=\"ltr\">(The seven indicators of the self-assessment sheet)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">رسالة ورؤية معتمدتان بمشاركة الأطراف · رسالة واضحة تعكس الدور التعليمي والمسؤولية المجتمعية · خطة استراتيجية معتمدة ومكتملة · تحليل بيئي داخلي وخارجي بوسائل متعددة</bdi>"
     ],
     [
-     "Priorities",
-     "الأولويات",
-     "Prioritising is ordering the activities, which leads to allocating resources to selected programmes and activities, and it is tied to the financial and material resources",
-     "تحديد الأولويات ترتيب للأنشطة، بيؤدي لتخصيص الموارد لبرامج مختارة، ومرتبط بالموارد المالية والمادية"
+     "<bdi dir=\"rtl\">الأولويات</bdi> <bdi dir=\"ltr\">(Priorities)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تحديد الأولويات ترتيب للأنشطة، بيؤدي لتخصيص الموارد لبرامج مختارة، ومرتبط بالموارد المالية والمادية</bdi>"
     ]
    ]
   },
@@ -27488,154 +27368,154 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "The mission of the Egypt branch matches the mission of the institution abroad, because education changes people's lives",
-     "رسالة الفرع في مصر تتطابق مع رسالة المؤسسة بالخارج، لأن التعليم بيغيّر حياة الشعوب"
+     "<bdi dir=\"rtl\">رسالة الفرع في مصر تتطابق مع رسالة المؤسسة بالخارج، لأن التعليم بيغيّر حياة الشعوب</bdi>",
+     ""
     ],
     [
-     "Strategic goals: high-quality educational and training services in a safe environment, marketing the competitive advantages, and a paperless institution through digital transformation within three years",
-     "أهداف استراتيجية: خدمات تعليمية وتدريبية عالية الجودة في بيئة آمنة، وتسويق المميزات التنافسية، ومؤسسة خالية من الأوراق بالتحول الرقمي خلال ثلاث سنين"
+     "<bdi dir=\"rtl\">أهداف استراتيجية (Strategic goals): خدمات تعليمية وتدريبية عالية الجودة في بيئة آمنة، وتسويق المميزات التنافسية، ومؤسسة خالية من الأوراق بالتحول الرقمي خلال ثلاث سنين</bdi>",
+     ""
     ],
     [
-     "College example: leadership and governance provides resources and training for the board, an ethics charter and a staff discipline regulation",
-     "مثال كلية: القيادة والحوكمة بتوفر الموارد والتدريب للمجلس، وميثاق أخلاقيات ولائحة انضباط"
+     "<bdi dir=\"rtl\">مثال كلية (College example): القيادة والحوكمة بتوفر الموارد والتدريب للمجلس، وميثاق أخلاقيات ولائحة انضباط</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "The file's SWOT examples",
-   "ar": "أمثلة التحليل الرباعي من الملف"
+   "en": "<bdi dir=\"rtl\">أمثلة التحليل الرباعي من الملف</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Strengths",
-     "نقاط القوة",
-     "A first strategic plan for 2021 to 2023, electronic databases, mechanisms to grow self-resources, internal review and continuous evaluation, and a leadership training plan",
-     "خطة استراتيجية أولى 2021 لـ2023، وقواعد بيانات إلكترونية، وآليات لتنمية الموارد الذاتية، ومراجعة داخلية وتقييم مستمر، وخطة لتدريب القيادات"
+     "<bdi dir=\"rtl\">نقاط القوة</bdi> <bdi dir=\"ltr\">(Strengths)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة استراتيجية أولى 2021 لـ2023، وقواعد بيانات إلكترونية، وآليات لتنمية الموارد الذاتية، ومراجعة داخلية وتقييم مستمر، وخطة لتدريب القيادات</bdi>"
     ],
     [
-     "Weaknesses",
-     "نقاط الضعف",
-     "The weak points recorded in the same analysis and treated in the improvement plan",
-     "نقاط الضعف المسجلة في نفس التحليل والمعالجة في خطة التحسين"
+     "<bdi dir=\"rtl\">نقاط الضعف</bdi> <bdi dir=\"ltr\">(Weaknesses)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نقاط الضعف المسجلة في نفس التحليل والمعالجة في خطة التحسين</bdi>"
     ],
     [
-     "Opportunities",
-     "الفرص",
-     "The state treating education as a national strategic project, material support to improve services, and multiple sources of external contracts",
-     "اهتمام الدولة بالتعليم مشروعاً قومياً، ودعم مادي لتحسين الخدمات، ومصادر متعددة للتعاقدات الخارجية"
+     "<bdi dir=\"rtl\">الفرص</bdi> <bdi dir=\"ltr\">(Opportunities)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">اهتمام الدولة بالتعليم مشروعاً قومياً، ودعم مادي لتحسين الخدمات، ومصادر متعددة للتعاقدات الخارجية</bdi>"
     ],
     [
-     "Threats",
-     "التهديدات",
-     "Crises or disasters such as epidemics, and some parties delaying the payment of dues",
-     "أزمات أو كوارث زي الأوبئة، وتأخر بعض الجهات عن دفع المستحقات"
+     "<bdi dir=\"rtl\">التهديدات</bdi> <bdi dir=\"ltr\">(Threats)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أزمات أو كوارث زي الأوبئة، وتأخر بعض الجهات عن دفع المستحقات</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Standards 2 to 6: the defence",
-   "ar": "المعايير 2 لـ6: الدفاع"
+   "en": "<bdi dir=\"rtl\">المعايير 2 لـ6: الدفاع</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "2 · Leadership and governance",
-     "2 · القيادة والحوكمة",
-     "An organisational structure and governing boards committed to transparency, credibility, integrity and accountability, to professional values, and to organisational, administrative and financial independence",
-     "هيكل تنظيمي ومجالس حاكمة ملتزمة بالشفافية والمصداقية والنزاهة والمساءلة، وبالقيم المهنية، وباستقلالية تنظيمية وإدارية ومالية"
+     "<bdi dir=\"rtl\">2 · القيادة والحوكمة</bdi> <bdi dir=\"ltr\">(2 · Leadership and governance)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">هيكل تنظيمي ومجالس حاكمة ملتزمة بالشفافية والمصداقية والنزاهة والمساءلة، وبالقيم المهنية، وباستقلالية تنظيمية وإدارية ومالية</bdi>"
     ],
     [
-     "3 · The administrative apparatus",
-     "3 · الجهاز الإداري",
-     "Appropriate to the size and nature of the institution, efficient, and supporting the mission, the objectives and staff development",
-     "ملائم لحجم وطبيعة المؤسسة وكفء، ويدعم الرسالة والأهداف وتطوير العاملين"
+     "<bdi dir=\"rtl\">3 · الجهاز الإداري</bdi> <bdi dir=\"ltr\">(3 · The administrative apparatus)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ملائم لحجم وطبيعة المؤسسة وكفء، ويدعم الرسالة والأهداف وتطوير العاملين</bdi>"
     ],
     [
-     "4 · Resources and technology",
-     "4 · الموارد والبنية التكنولوجية",
-     "Financial, material and technological resources suited to the activity and size, used efficiently and developed",
-     "موارد مالية ومادية وبنية تكنولوجية ملائمة للنشاط والحجم، بكفاءة استخدام وتنمية"
+     "<bdi dir=\"rtl\">4 · الموارد والبنية التكنولوجية</bdi> <bdi dir=\"ltr\">(4 · Resources and technology)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">موارد مالية ومادية وبنية تكنولوجية ملائمة للنشاط والحجم، بكفاءة استخدام وتنمية</bdi>"
     ],
     [
-     "5 · Community responsibility",
-     "5 · المسؤولية المجتمعية",
-     "The institution sets its community's priorities, meets its needs, activates community participation in decision-making, and has policies for sustainable development",
-     "بتحدد أولويات مجتمعها وتلبي احتياجاته وتفعّل المشاركة في صنع القرار، ولها سياسات للتنمية المستدامة"
+     "<bdi dir=\"rtl\">5 · المسؤولية المجتمعية</bdi> <bdi dir=\"ltr\">(5 · Community responsibility)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">بتحدد أولويات مجتمعها وتلبي احتياجاته وتفعّل المشاركة في صنع القرار، ولها سياسات للتنمية المستدامة</bdi>"
     ],
     [
-     "6 · Quality management",
-     "6 · إدارة الجودة",
-     "A supported quality management system, a comprehensive continuous self-evaluation, internal and external reviews, and results used for improvement",
-     "نظام إدارة جودة مدعوم، وتقويم ذاتي شامل ومستمر، ومراجعات داخلية وخارجية، ونتائج بتُستخدم في التحسين"
+     "<bdi dir=\"rtl\">6 · إدارة الجودة</bdi> <bdi dir=\"ltr\">(6 · Quality management)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">نظام إدارة جودة مدعوم، وتقويم ذاتي شامل ومستمر، ومراجعات داخلية وخارجية، ونتائج بتُستخدم في التحسين</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Standards 7 to 10: the attack",
-   "ar": "المعايير 7 لـ10: الهجوم"
+   "en": "<bdi dir=\"rtl\">المعايير 7 لـ10: الهجوم</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "7 · Faculty",
-     "7 · هيئة التدريس",
-     "Enough qualified faculty and supporting staff for the programmes, with attention to hierarchy, capacity development and performance evaluation",
-     "عدد كافٍ ومؤهل من هيئة التدريس والمعاونين بما يناسب البرامج، مع التدرج وتنمية القدرات وتقييم الأداء"
+     "<bdi dir=\"rtl\">7 · هيئة التدريس</bdi> <bdi dir=\"ltr\">(7 · Faculty)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">عدد كافٍ ومؤهل من هيئة التدريس والمعاونين بما يناسب البرامج، مع التدرج وتنمية القدرات وتقييم الأداء</bdi>"
     ],
     [
-     "8 · Students and graduates",
-     "8 · الطلاب والخريجون",
-     "Fair announced admission rules reviewed periodically, support and student activities, participation in decision-making, and continued contact with graduates",
-     "قواعد قبول عادلة ومعلنة تُراجع دورياً، ودعم وأنشطة طلابية، ومشاركة في القرار، وتواصل مستمر مع الخريجين"
+     "<bdi dir=\"rtl\">8 · الطلاب والخريجون</bdi> <bdi dir=\"ltr\">(8 · Students and graduates)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">قواعد قبول عادلة ومعلنة تُراجع دورياً، ودعم وأنشطة طلابية، ومشاركة في القرار، وتواصل مستمر مع الخريجين</bdi>"
     ],
     [
-     "9 · Teaching and training",
-     "9 · التعليم والتدريب",
-     "Varied programmes consistent with the mission and objectives, meeting community and job-market needs, with declared policies",
-     "برامج متنوعة متفقة مع الرسالة والأهداف وتلبي احتياجات المجتمع وسوق العمل، بسياسات معلنة"
+     "<bdi dir=\"rtl\">9 · التعليم والتدريب</bdi> <bdi dir=\"ltr\">(9 · Teaching and training)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">برامج متنوعة متفقة مع الرسالة والأهداف وتلبي احتياجات المجتمع وسوق العمل، بسياسات معلنة</bdi>"
     ],
     [
-     "10 · Research and activities",
-     "10 · البحث والأنشطة",
-     "An approved research plan serving national directions and community needs, with the resources provided, interdisciplinary cooperation encouraged, and research ethics and intellectual property respected",
-     "خطة بحثية معتمدة تخدم التوجهات القومية واحتياجات المجتمع، بموارد متاحة وتعاون بين التخصصات، مع أخلاقيات البحث وحماية الملكية الفكرية"
+     "<bdi dir=\"rtl\">10 · البحث والأنشطة</bdi> <bdi dir=\"ltr\">(10 · Research and activities)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة بحثية معتمدة تخدم التوجهات القومية واحتياجات المجتمع، بموارد متاحة وتعاون بين التخصصات، مع أخلاقيات البحث وحماية الملكية الفكرية</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "The documents pyramid and the evidence table",
-   "ar": "هرم الوثائق وجدول الشواهد"
+   "en": "<bdi dir=\"rtl\">هرم الوثائق وجدول الشواهد</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "Level 1: vision, mission and values — strategic planning",
-     "المستوى 1: الرؤية والرسالة والقيم — التخطيط الاستراتيجي"
+     "<bdi dir=\"rtl\">المستوى 1 (Level 1): الرؤية والرسالة والقيم — التخطيط الاستراتيجي</bdi>",
+     ""
     ],
     [
-     "Level 2: the quality policy — management directions",
-     "المستوى 2: سياسة الجودة — توجهات الإدارة"
+     "<bdi dir=\"rtl\">المستوى 2 (Level 2): سياسة الجودة — توجهات الإدارة</bdi>",
+     ""
     ],
     [
-     "Level 3: the quality manual, describing the general policies",
-     "المستوى 3: دليل الجودة اللي بيصف السياسات العامة"
+     "<bdi dir=\"rtl\">المستوى 3 (Level 3): دليل الجودة اللي بيصف السياسات العامة</bdi>",
+     ""
     ],
     [
-     "Level 4: quality procedures, describing the work",
-     "المستوى 4: إجراءات الجودة اللي بتصف العمل"
+     "<bdi dir=\"rtl\">المستوى 4 (Level 4): إجراءات الجودة اللي بتصف العمل</bdi>",
+     ""
     ],
     [
-     "Level 5 and 6: records and evidence that prove the practice was applied",
-     "المستوى 5 و6: السجلات والأدلة اللي بتثبت التطبيق"
+     "<bdi dir=\"rtl\">المستوى 5 و6 (Level 5 and 6): السجلات والأدلة اللي بتثبت التطبيق</bdi>",
+     ""
     ]
    ]
   },
@@ -27643,215 +27523,185 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "The evidence table",
-     "جدول الشواهد",
-     "Every practice has a code, a witness and a responsible party, and the judgement looks at the evidence",
-     "لكل ممارسة رمز وشاهد وجهة مسؤولة، والحكم بيشوف الدليل"
+     "<bdi dir=\"rtl\">جدول الشواهد</bdi> <bdi dir=\"ltr\">(The evidence table)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">لكل ممارسة رمز وشاهد وجهة مسؤولة، والحكم بيشوف الدليل</bdi>"
     ],
     [
-     "The three indicator grades",
-     "درجات المؤشر",
-     "Fully met, partially met, not met: like green, yellow and red",
-     "مستوفى وجزئياً وغير مستوفى: زي أخضر وأصفر وأحمر"
+     "<bdi dir=\"rtl\">درجات المؤشر</bdi> <bdi dir=\"ltr\">(The three indicator grades)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مستوفى وجزئياً وغير مستوفى: زي أخضر وأصفر وأحمر</bdi>"
     ],
     [
-     "The file's three priorities",
-     "أولويات الملف الثلاث",
-     "Invest, develop, increase",
-     "استثمر، طوّر، زِد"
+     "<bdi dir=\"rtl\">أولويات الملف الثلاث</bdi> <bdi dir=\"ltr\">(The file's three priorities)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">استثمر، طوّر، زِد</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Six standards of institutional capacity and four of educational effectiveness: the four are effectiveness, not capacity, and the strategic plan must be approved by the board with a known date.",
-   "ar": "ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية: الأربعة للفاعلية مش للقدرة، والخطة الاستراتيجية لازم تكون معتمدة من المجلس بتاريخ معلوم."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">ستة معايير للقدرة المؤسسية وأربعة للفاعلية التعليمية: الأربعة للفاعلية مش للقدرة، والخطة الاستراتيجية لازم تكون معتمدة من المجلس بتاريخ معلوم.</bdi>",
+   "ar": ""
   }
  ],
  "mistakes": [
   [
-   "Saying institutional capacity has four standards",
-   "It has six; the four are educational effectiveness.",
-   "القدرة ستة، والأربعة هي الفاعلية التعليمية."
+   "<bdi dir=\"rtl\">غلط: القول إن القدرة المؤسسية أربع معايير</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: القدرة ستة، والأربعة هي الفاعلية التعليمية.</bdi>"
   ],
   [
-   "Leaving the strategic plan unapproved",
-   "It is approved by the board of directors on a known date.",
-   "معتمدة من مجلس الإدارة بتاريخ معلوم."
+   "<bdi dir=\"rtl\">غلط: سايب الخطة الاستراتيجية من غير اعتماد</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: معتمدة من مجلس الإدارة بتاريخ معلوم.</bdi>"
   ],
   [
-   "Treating prioritising as deleting activities",
-   "It orders the activities so resources go to selected programmes.",
-   "بترتب الأنشطة لتخصيص الموارد لبرامج مختارة."
+   "<bdi dir=\"rtl\">غلط: فهم الأولويات إنها حذف أنشطة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بترتب الأنشطة لتخصيص الموارد لبرامج مختارة.</bdi>"
   ],
   [
-   "Giving the indicator two grades",
-   "Three: fully met, partially met, not met.",
-   "ثلاث: مستوفى وجزئياً وغير مستوفى."
+   "<bdi dir=\"rtl\">غلط: إدّي المؤشر درجتين</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: ثلاث: مستوفى وجزئياً وغير مستوفى.</bdi>"
   ],
   [
-   "Starting the documents pyramid at the procedures",
-   "Level 1 is the vision, mission and values.",
-   "المستوى الأول هو الرؤية والرسالة والقيم."
+   "<bdi dir=\"rtl\">غلط: بدء هرم الوثائق بالإجراءات</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: المستوى الأول هو الرؤية والرسالة والقيم.</bdi>"
   ],
   [
-   "Reading records as policies",
-   "Records are the evidence that the practice was applied.",
-   "السجلات دليل على إن التطبيق حصل."
+   "<bdi dir=\"rtl\">غلط: قراءة السجلات كأنها سياسات</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: السجلات دليل على إن التطبيق حصل.</bdi>"
   ]
  ],
  "flash": [
   [
-   "How many institutional-capacity standards?",
-   "كام معيار للقدرة المؤسسية؟",
-   "Six.",
-   "ستة."
+   "<bdi dir=\"rtl\">كام معيار للقدرة المؤسسية؟</bdi>",
+   "<bdi dir=\"rtl\">ستة.</bdi>",
+   "",
+   ""
   ],
   [
-   "Which standard holds the mission and the strategic plan?",
-   "أنهي معيار فيه الرسالة والخطة الاستراتيجية؟",
-   "Strategic planning, the first.",
-   "التخطيط الاستراتيجي، الأول."
+   "<bdi dir=\"rtl\">أنهي معيار فيه الرسالة والخطة الاستراتيجية؟</bdi>",
+   "<bdi dir=\"rtl\">التخطيط الاستراتيجي، الأول.</bdi>",
+   "",
+   ""
   ],
   [
-   "Who approves the strategic plan?",
-   "مين بيعتمد الخطة الاستراتيجية؟",
-   "The institution's board of directors.",
-   "مجلس إدارة المؤسسة."
+   "<bdi dir=\"rtl\">مين بيعتمد الخطة الاستراتيجية؟</bdi>",
+   "<bdi dir=\"rtl\">مجلس إدارة المؤسسة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the three indicator grades?",
-   "إيه درجات المؤشر التلاتة؟",
-   "Fully met, partially met, not met.",
-   "مستوفى وجزئياً وغير مستوفى."
+   "<bdi dir=\"rtl\">إيه درجات المؤشر التلاتة؟</bdi>",
+   "<bdi dir=\"rtl\">مستوفى وجزئياً وغير مستوفى.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is prioritising?",
-   "إيه تحديد الأولويات؟",
-   "Ordering activities to allocate resources to selected programmes.",
-   "ترتيب الأنشطة لتخصيص الموارد لبرامج مختارة."
+   "<bdi dir=\"rtl\">إيه تحديد الأولويات؟</bdi>",
+   "<bdi dir=\"rtl\">ترتيب الأنشطة لتخصيص الموارد لبرامج مختارة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is level 1 of the documents pyramid?",
-   "إيه المستوى الأول في هرم الوثائق؟",
-   "Vision, mission and values.",
-   "الرؤية والرسالة والقيم."
+   "<bdi dir=\"rtl\">إيه المستوى الأول في هرم الوثائق؟</bdi>",
+   "<bdi dir=\"rtl\">الرؤية والرسالة والقيم.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Institutional capacity has",
-   "qAr": "القدرة المؤسسية فيها",
+   "q": "<bdi dir=\"rtl\">القدرة المؤسسية فيها</bdi>",
+   "qAr": "",
    "opts": [
-    "three standards",
-    "six standards",
-    "ten standards",
-    "four standards"
+    "<bdi dir=\"rtl\">ثلاثة معايير</bdi>",
+    "<bdi dir=\"rtl\">ستة معايير</bdi>",
+    "<bdi dir=\"rtl\">عشرة معايير</bdi>",
+    "<bdi dir=\"rtl\">أربعة معايير</bdi>"
    ],
-   "optAr": [
-    "ثلاثة معايير",
-    "ستة معايير",
-    "عشرة معايير",
-    "أربعة معايير"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Six capacity and four effectiveness.",
-   "exAr": "ستة للقدرة وأربعة للفاعلية."
+   "ex": "<bdi dir=\"rtl\">ستة للقدرة وأربعة للفاعلية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which standard includes the mission, vision and strategic plan?",
-   "qAr": "أنهي معيار فيه الرسالة والرؤية والخطة؟",
+   "q": "<bdi dir=\"rtl\">أنهي معيار فيه الرسالة والرؤية والخطة؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the administrative apparatus",
-    "strategic planning",
-    "scientific research",
-    "teaching"
+    "<bdi dir=\"rtl\">الجهاز الإداري</bdi>",
+    "<bdi dir=\"rtl\">التخطيط الاستراتيجي</bdi>",
+    "<bdi dir=\"rtl\">البحث العلمي</bdi>",
+    "<bdi dir=\"rtl\">التعليم</bdi>"
    ],
-   "optAr": [
-    "الجهاز الإداري",
-    "التخطيط الاستراتيجي",
-    "البحث العلمي",
-    "التعليم"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Planning comes first.",
-   "exAr": "التخطيط هو الأول."
+   "ex": "<bdi dir=\"rtl\">التخطيط هو الأول.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The strategic plan is approved by",
-   "qAr": "الخطة الاستراتيجية بيعتمدها",
+   "q": "<bdi dir=\"rtl\">الخطة الاستراتيجية بيعتمدها</bdi>",
+   "qAr": "",
    "opts": [
-    "the exam committee",
-    "the board of directors",
-    "the students",
-    "the graduates"
+    "<bdi dir=\"rtl\">لجنة الامتحانات</bdi>",
+    "<bdi dir=\"rtl\">مجلس الإدارة</bdi>",
+    "<bdi dir=\"rtl\">الطلاب</bdi>",
+    "<bdi dir=\"rtl\">الخريجون</bdi>"
    ],
-   "optAr": [
-    "لجنة الامتحانات",
-    "مجلس الإدارة",
-    "الطلاب",
-    "الخريجون"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Board approval with a known date.",
-   "exAr": "اعتماد المجلس بتاريخ معلوم."
+   "ex": "<bdi dir=\"rtl\">اعتماد المجلس بتاريخ معلوم.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The indicator grades are",
-   "qAr": "درجات المؤشر",
+   "q": "<bdi dir=\"rtl\">درجات المؤشر</bdi>",
+   "qAr": "",
    "opts": [
-    "two",
-    "five",
-    "none",
-    "three"
+    "<bdi dir=\"rtl\">اثنتان</bdi>",
+    "<bdi dir=\"rtl\">خمس</bdi>",
+    "<bdi dir=\"rtl\">مفيش</bdi>",
+    "<bdi dir=\"rtl\">ثلاث</bdi>"
    ],
-   "optAr": [
-    "اثنتان",
-    "خمس",
-    "مفيش",
-    "ثلاث"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Fully met, partially, not met.",
-   "exAr": "مستوفى وجزئياً وغير مستوفى."
+   "ex": "<bdi dir=\"rtl\">مستوفى وجزئياً وغير مستوفى.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Prioritising means",
-   "qAr": "تحديد الأولويات يعني",
+   "q": "<bdi dir=\"rtl\">تحديد الأولويات يعني</bdi>",
+   "qAr": "",
    "opts": [
-    "changing the mission",
-    "raising fees",
-    "deleting activities",
-    "ordering activities to allocate resources"
+    "<bdi dir=\"rtl\">تغيير الرسالة</bdi>",
+    "<bdi dir=\"rtl\">زيادة الرسوم</bdi>",
+    "<bdi dir=\"rtl\">حذف الأنشطة</bdi>",
+    "<bdi dir=\"rtl\">ترتيب الأنشطة لتخصيص الموارد</bdi>"
    ],
-   "optAr": [
-    "تغيير الرسالة",
-    "زيادة الرسوم",
-    "حذف الأنشطة",
-    "ترتيب الأنشطة لتخصيص الموارد"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Order, then allocate.",
-   "exAr": "ترتيب ثم تخصيص."
+   "ex": "<bdi dir=\"rtl\">ترتيب ثم تخصيص.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which belongs to educational effectiveness?",
-   "qAr": "أنهي واحد من الفاعلية التعليمية؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد من الفاعلية التعليمية؟</bdi>",
+   "qAr": "",
    "opts": [
-    "financial resources",
-    "strategic planning",
-    "the administrative apparatus",
-    "students and graduates"
+    "<bdi dir=\"rtl\">الموارد المالية</bdi>",
+    "<bdi dir=\"rtl\">التخطيط الاستراتيجي</bdi>",
+    "<bdi dir=\"rtl\">الجهاز الإداري</bdi>",
+    "<bdi dir=\"rtl\">الطلاب والخريجون</bdi>"
    ],
-   "optAr": [
-    "الموارد المالية",
-    "التخطيط الاستراتيجي",
-    "الجهاز الإداري",
-    "الطلاب والخريجون"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Students and graduates is standard 8.",
-   "exAr": "الطلاب والخريجون هو المعيار الثامن."
+   "ex": "<bdi dir=\"rtl\">الطلاب والخريجون هو المعيار الثامن.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -27861,28 +27711,28 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "Strategic Planning Quest: six stages and a final boss. The chain from describing to improving, ideas against innovation, change as a necessity, what a plan is, planning as a system of inputs, processes and outputs, the five planning questions, why we plan and what forces us to, then strategic against operational planning.",
-   "ar": "مغامرة الخطة: ست مراحل وزعيم أخير. سلسلة الوصف والقياس والتحسين، والأفكار مقابل الابتكار، والتغيير كضرورة، وإيه هي الخطة، والتخطيط كنظام من مدخلات وعمليات ومخرجات، وأسئلة التخطيط الخمسة، وليه بنخطط وإيه اللي بيفرض علينا، وبعدها الاستراتيجي مقابل التشغيلي."
+   "en": "<bdi dir=\"rtl\">مغامرة الخطة: ست مراحل وزعيم أخير. سلسلة الوصف والقياس والتحسين، والأفكار مقابل الابتكار، والتغيير كضرورة، وإيه هي الخطة، والتخطيط كنظام من مدخلات وعمليات ومخرجات، وأسئلة التخطيط الخمسة، وليه بنخطط وإيه اللي بيفرض علينا، وبعدها الاستراتيجي مقابل التشغيلي.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Stage 1: the chain",
-   "ar": "المرحلة 1: السلسلة"
+   "en": "<bdi dir=\"rtl\">المرحلة 1: السلسلة</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "What you cannot describe, you cannot measure",
-     "ما لا تستطيع وصفه، لا تستطيع قياسه"
+     "<bdi dir=\"rtl\">ما لا تستطيع وصفه، لا تستطيع قياسه</bdi>",
+     ""
     ],
     [
-     "What you cannot measure, you cannot manage",
-     "وما لا تستطيع قياسه، لا تستطيع إدارته"
+     "<bdi dir=\"rtl\">وما لا تستطيع قياسه، لا تستطيع إدارته</bdi>",
+     ""
     ],
     [
-     "What you cannot manage, you cannot improve",
-     "وما لا تستطيع إدارته، لا تستطيع تحسينه"
+     "<bdi dir=\"rtl\">وما لا تستطيع إدارته، لا تستطيع تحسينه</bdi>",
+     ""
     ]
    ]
   },
@@ -27890,89 +27740,89 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "Ideas and innovation",
-     "الأفكار والابتكار",
-     "Creative ideas come from individuals, but innovation usually comes through institutions and organisations",
-     "الأفكار الإبداعية بتصدر من الأفراد، لكن الابتكار غالباً بييجي من خلال المؤسسات والمنظمات"
+     "<bdi dir=\"rtl\">الأفكار والابتكار</bdi> <bdi dir=\"ltr\">(Ideas and innovation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الأفكار الإبداعية بتصدر من الأفراد، لكن الابتكار غالباً بييجي من خلال المؤسسات والمنظمات</bdi>"
     ],
     [
-     "Change is a must",
-     "التغيير ضرورة",
-     "Change is inevitable: whoever does not advance falls behind, and management needs a clear vision to reach the goals",
-     "التغيير حتمي: من لم يتقدم يتقادم، والإدارة محتاجة رؤية واضحة تحقق بها الأهداف"
+     "<bdi dir=\"rtl\">التغيير ضرورة</bdi> <bdi dir=\"ltr\">(Change is a must)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التغيير حتمي: من لم يتقدم يتقادم، والإدارة محتاجة رؤية واضحة تحقق بها الأهداف</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stage 2: what a plan is",
-   "ar": "المرحلة 2: إيه هي الخطة"
+   "en": "<bdi dir=\"rtl\">المرحلة 2: إيه هي الخطة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The plan",
-     "الخطة",
-     "The main output of planning activity: a statement of the objectives to be achieved, with the mechanisms, alternatives, resources, priorities and timings",
-     "المخرج الرئيسي للنشاط التخطيطي: بيان بالأهداف المطلوب تحقيقها وآليات تحقيقها، مع البدائل والموارد والأولويات والتوقيتات"
+     "<bdi dir=\"rtl\">الخطة</bdi> <bdi dir=\"ltr\">(The plan)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المخرج الرئيسي للنشاط التخطيطي: بيان بالأهداف المطلوب تحقيقها وآليات تحقيقها، مع البدائل والموارد والأولويات والتوقيتات</bdi>"
     ],
     [
-     "Planning as a system",
-     "التخطيط كنظام",
-     "Inputs, then processes, then outputs: like a game where you enter the commands, the game runs, and the score comes out",
-     "مدخلات ثم عمليات ثم مخرجات: زي لعبة بتدخل الأوامر، اللعبة تشتغل، والنتيجة تطلع"
+     "<bdi dir=\"rtl\">التخطيط كنظام</bdi> <bdi dir=\"ltr\">(Planning as a system)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مدخلات ثم عمليات ثم مخرجات: زي لعبة بتدخل الأوامر، اللعبة تشتغل، والنتيجة تطلع</bdi>"
     ],
     [
-     "The inputs",
-     "المدخلات",
-     "Objectives, policies, data, human resources, material capabilities, the organisation's values, and expectations",
-     "أهداف وسياسات وبيانات وموارد بشرية وإمكانيات مادية وقيم المنظمة وتوقعات"
+     "<bdi dir=\"rtl\">المدخلات</bdi> <bdi dir=\"ltr\">(The inputs)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أهداف وسياسات وبيانات وموارد بشرية وإمكانيات مادية وقيم المنظمة وتوقعات</bdi>"
     ],
     [
-     "The processes",
-     "العمليات",
-     "Diagnose the current state, analyse the data, analyse the objectives, think of alternatives, evaluate them, choose the best, allocate resources, programme the activities, then feed back",
-     "تشخيص الوضع الحالي، وتحليل البيانات، وتحليل الأهداف، والتفكير في البدائل، وتقييمها، واختيار الأمثل، وتخصيص الموارد، وبرمجة الأنشطة، وتغذية مرتدة"
+     "<bdi dir=\"rtl\">العمليات</bdi> <bdi dir=\"ltr\">(The processes)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تشخيص الوضع الحالي، وتحليل البيانات، وتحليل الأهداف، والتفكير في البدائل، وتقييمها، واختيار الأمثل، وتخصيص الموارد، وبرمجة الأنشطة، وتغذية مرتدة</bdi>"
     ],
     [
-     "The outputs",
-     "المخرجات",
-     "Work plans, standard criteria for implementation, indicators for follow-up and control, and planning information",
-     "خطط عمل، ومعايير قياسية للتنفيذ، ومؤشرات للمتابعة والرقابة، ومعلومات تخطيطية"
+     "<bdi dir=\"rtl\">المخرجات</bdi> <bdi dir=\"ltr\">(The outputs)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطط عمل، ومعايير قياسية للتنفيذ، ومؤشرات للمتابعة والرقابة، ومعلومات تخطيطية</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Nobody plans to fail, but there are those who fail to plan. That difference is the whole lecture.",
-   "ar": "لا أحد يخطط للفشل، ولكن هناك من يفشل في التخطيط. الفرق ده هو المحاضرة كلها."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">لا أحد يخطط للفشل، ولكن هناك من يفشل في التخطيط. الفرق ده هو المحاضرة كلها.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "Stage 3: the concept of planning",
-   "ar": "المرحلة 3: مفهوم التخطيط"
+   "en": "<bdi dir=\"rtl\">المرحلة 3: مفهوم التخطيط</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Planning",
-     "التخطيط",
-     "Defining the work to be done in the future, in the right way and at the right time, to achieve certain accomplishments or objectives",
-     "تحديد الأعمال اللي هتتنفذ في المستقبل، بالكيفية والوقت المناسبين، لتحقيق إنجازات أو أهداف معينة"
+     "<bdi dir=\"rtl\">التخطيط</bdi> <bdi dir=\"ltr\">(Planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تحديد الأعمال اللي هتتنفذ في المستقبل، بالكيفية والوقت المناسبين، لتحقيق إنجازات أو أهداف معينة</bdi>"
     ],
     [
-     "A smart process",
-     "عملية ذكية",
-     "Thinking before acting, and working within the facts instead of guessing",
-     "التفكير قبل العمل، والعمل ضمن الحقائق بدل التخمين"
+     "<bdi dir=\"rtl\">عملية ذكية</bdi> <bdi dir=\"ltr\">(A smart process)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التفكير قبل العمل، والعمل ضمن الحقائق بدل التخمين</bdi>"
     ],
     [
-     "Decision-making",
-     "اتخاذ قرارات",
-     "Planning is a decision process that sets the future direction: where are we now, where do we want to reach, and how do we get there",
-     "التخطيط عملية اتخاذ قرارات لتحديد اتجاه المستقبل: أين نحن الآن، وأين نريد الوصول، وكيف نصل"
+     "<bdi dir=\"rtl\">اتخاذ قرارات</bdi> <bdi dir=\"ltr\">(Decision-making)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التخطيط عملية اتخاذ قرارات لتحديد اتجاه المستقبل: أين نحن الآن، وأين نريد الوصول، وكيف نصل</bdi>"
     ]
    ]
   },
@@ -27980,292 +27830,262 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "What? · لماذا نخطط: ماذا نعمل",
-     "ماذا؟"
+     "<bdi dir=\"rtl\">ماذا؟</bdi>",
+     ""
     ],
     [
-     "Why? · لماذا نخطط",
-     "لماذا؟"
+     "<bdi dir=\"rtl\">لماذا؟</bdi>",
+     ""
     ],
     [
-     "How? · كيف نعمل",
-     "كيف؟"
+     "<bdi dir=\"rtl\">كيف؟</bdi>",
+     ""
     ],
     [
-     "Who? · من ينفذ",
-     "من؟"
+     "<bdi dir=\"rtl\">من؟</bdi>",
+     ""
     ],
     [
-     "When? · متى ننفذ",
-     "متى؟"
+     "<bdi dir=\"rtl\">متى؟</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "Stage 4: why we plan",
-   "ar": "المرحلة 4: ليه بنخطط"
+   "en": "<bdi dir=\"rtl\">المرحلة 4: ليه بنخطط</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The reason",
-     "السبب",
-     "Planning is tied to the future, and the future is not clear because of the many variables",
-     "التخطيط متعلق بالمستقبل، والمستقبل غير واضح بسبب كثرة المتغيرات"
+     "<bdi dir=\"rtl\">السبب</bdi> <bdi dir=\"ltr\">(The reason)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التخطيط متعلق بالمستقبل، والمستقبل غير واضح بسبب كثرة المتغيرات</bdi>"
     ],
     [
-     "Internal variables",
-     "المتغيرات الداخلية",
-     "Wider business, the need to manage processes effectively, the need for monitoring and measuring, new products or services, growing staff numbers, and a nature of work that keeps changing",
-     "اتساع الأعمال، والحاجة لإدارة العمليات بفعالية، والحاجة للمراقبة والقياس، ومنتجات جديدة، وزيادة الموظفين، وطبيعة عمل متغيرة"
+     "<bdi dir=\"rtl\">المتغيرات الداخلية</bdi> <bdi dir=\"ltr\">(Internal variables)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">اتساع الأعمال، والحاجة لإدارة العمليات بفعالية، والحاجة للمراقبة والقياس، ومنتجات جديدة، وزيادة الموظفين، وطبيعة عمل متغيرة</bdi>"
     ],
     [
-     "External variables",
-     "المتغيرات الخارجية",
-     "Technological change, changes in government policies and legislation, changes in competition, changes in human, financial and natural resources, and economic changes such as prices and unemployment",
-     "التغير التكنولوجي، وتغير السياسات والقوانين، وتغير المنافسة، وتغير الموارد البشرية والمالية والطبيعية، وتغيرات اقتصادية زي الأسعار والبطالة"
+     "<bdi dir=\"rtl\">المتغيرات الخارجية</bdi> <bdi dir=\"ltr\">(External variables)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">التغير التكنولوجي، وتغير السياسات والقوانين، وتغير المنافسة، وتغير الموارد البشرية والمالية والطبيعية، وتغيرات اقتصادية زي الأسعار والبطالة</bdi>"
     ],
     [
-     "Institutional innovation",
-     "الابتكار المؤسسي",
-     "A complete system of policies, strategies, processes and tools that lets managers and staff cooperate: the team's secret weapon, not a single move",
-     "منظومة متكاملة من السياسات والاستراتيجيات والعمليات والأدوات بتسمح للمديرين والعاملين بالتعاون: سلاح الفريق السري مش حركة واحدة"
+     "<bdi dir=\"rtl\">الابتكار المؤسسي</bdi> <bdi dir=\"ltr\">(Institutional innovation)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">منظومة متكاملة من السياسات والاستراتيجيات والعمليات والأدوات بتسمح للمديرين والعاملين بالتعاون: سلاح الفريق السري مش حركة واحدة</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "The final boss: strategic planning",
-   "ar": "الزعيم الأخير: التخطيط الاستراتيجي"
+   "en": "<bdi dir=\"rtl\">الزعيم الأخير: التخطيط الاستراتيجي</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Mission and vision",
-     "الرسالة والرؤية",
-     "The institution has a clear announced mission and vision, drawn up with the stakeholders, expressing its educational, research and community role",
-     "للمؤسسة رسالة ورؤية واضحتان ومعلنتان بمشاركة الأطراف، بتعبّران عن دورها التعليمي والبحثي والمجتمعي"
+     "<bdi dir=\"rtl\">الرسالة والرؤية</bdi> <bdi dir=\"ltr\">(Mission and vision)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">للمؤسسة رسالة ورؤية واضحتان ومعلنتان بمشاركة الأطراف، بتعبّران عن دورها التعليمي والبحثي والمجتمعي</bdi>"
     ],
     [
-     "The strategic plan",
-     "الخطة الاستراتيجية",
-     "Consistent with the sustainable development goals, and it is the bridge over the gap between the starting point and the ending point",
-     "متوافقة مع أهداف التنمية المستدامة، وهي الجسر فوق الفجوة بين نقطة البداية ونقطة النهاية"
+     "<bdi dir=\"rtl\">الخطة الاستراتيجية</bdi> <bdi dir=\"ltr\">(The strategic plan)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">متوافقة مع أهداف التنمية المستدامة، وهي الجسر فوق الفجوة بين نقطة البداية ونقطة النهاية</bdi>"
     ],
     [
-     "The gap",
-     "الفجوة",
-     "The distance between the current state with its history and the state we want to be in",
-     "المسافة بين الوضع الحالي بتاريخه والوضع اللي عايزين نكون فيه"
+     "<bdi dir=\"rtl\">الفجوة</bdi> <bdi dir=\"ltr\">(The gap)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">المسافة بين الوضع الحالي بتاريخه والوضع اللي عايزين نكون فيه</bdi>"
     ],
     [
-     "Strategic planning",
-     "التخطيط الاستراتيجي",
-     "A long-range plan: five years or more",
-     "خطة بعيدة المدى: خمس سنوات أو أكتر"
+     "<bdi dir=\"rtl\">التخطيط الاستراتيجي</bdi> <bdi dir=\"ltr\">(Strategic planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة بعيدة المدى: خمس سنوات أو أكتر</bdi>"
     ],
     [
-     "Operational planning",
-     "التخطيط التشغيلي",
-     "A short-range plan: one year",
-     "خطة قصيرة المدى: سنة واحدة"
+     "<bdi dir=\"rtl\">التخطيط التشغيلي</bdi> <bdi dir=\"ltr\">(Operational planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة قصيرة المدى: سنة واحدة</bdi>"
     ],
     [
-     "The levels",
-     "المستويات",
-     "The ministry or university strategy, then the college strategy, then the scientific departments' plans, then the administrative units' plans",
-     "استراتيجية الوزارة أو الجامعة، ثم استراتيجية الكلية، ثم خطط الأقسام العلمية، ثم خطط الوحدات الإدارية"
+     "<bdi dir=\"rtl\">المستويات</bdi> <bdi dir=\"ltr\">(The levels)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">استراتيجية الوزارة أو الجامعة، ثم استراتيجية الكلية، ثم خطط الأقسام العلمية، ثم خطط الوحدات الإدارية</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Taking the plan to be the objectives only",
-   "A plan is objectives, mechanisms, alternatives, resources, priorities and timings.",
-   "الخطة أهداف وآليات وبدائل وموارد وأولويات وتوقيتات."
+   "<bdi dir=\"rtl\">غلط: اعتبار الخطة أهداف بس</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الخطة أهداف وآليات وبدائل وموارد وأولويات وتوقيتات.</bdi>"
   ],
   [
-   "Making planning a two-stage system",
-   "It is inputs, processes and outputs.",
-   "مدخلات وعمليات ومخرجات."
+   "<bdi dir=\"rtl\">غلط: تقسيم التخطيط لنظام مرحلتين</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: مدخلات وعمليات ومخرجات.</bdi>"
   ],
   [
-   "Planning on guesswork",
-   "Planning works within the facts.",
-   "التخطيط بيمشي بالحقائق مش بالتخمين."
+   "<bdi dir=\"rtl\">غلط: التخطيط بالتخمين</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: التخطيط بيمشي بالحقائق مش بالتخمين.</bdi>"
   ],
   [
-   "Mixing individual ideas with innovation",
-   "Ideas come from individuals; innovation usually comes through institutions.",
-   "الأفكار من الأفراد والابتكار من المؤسسات."
+   "<bdi dir=\"rtl\">غلط: خلط الأفكار الفردية بالابتكار</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الأفكار من الأفراد والابتكار من المؤسسات.</bdi>"
   ],
   [
-   "Giving strategic planning one year",
-   "Strategic is five years or more; operational is one year.",
-   "الاستراتيجي خمس سنوات أو أكتر، والتشغيلي سنة."
+   "<bdi dir=\"rtl\">غلط: إدّي التخطيط الاستراتيجي سنة واحدة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الاستراتيجي خمس سنوات أو أكتر، والتشغيلي سنة.</bdi>"
   ],
   [
-   "Counting staff growth as an external variable",
-   "Growing staff is internal; technology and legislation are external.",
-   "زيادة الموظفين داخلية، والتكنولوجيا والتشريعات خارجية."
+   "<bdi dir=\"rtl\">غلط: عدّ نمو العاملين عامل خارجي</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: زيادة الموظفين داخلية، والتكنولوجيا والتشريعات خارجية.</bdi>"
   ]
  ],
  "flash": [
   [
-   "What is the main output of planning?",
-   "إيه المخرج الرئيسي للتخطيط؟",
-   "The plan.",
-   "الخطة."
+   "<bdi dir=\"rtl\">إيه المخرج الرئيسي للتخطيط؟</bdi>",
+   "<bdi dir=\"rtl\">الخطة.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the three parts of the planning system?",
-   "إيه أجزاء النظام التخطيطي؟",
-   "Inputs, processes, outputs.",
-   "مدخلات وعمليات ومخرجات."
+   "<bdi dir=\"rtl\">إيه أجزاء النظام التخطيطي؟</bdi>",
+   "<bdi dir=\"rtl\">مدخلات وعمليات ومخرجات.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the five planning questions?",
-   "إيه أسئلة التخطيط الخمسة؟",
-   "What, why, how, who, when.",
-   "ماذا ولماذا وكيف ومن ومتى."
+   "<bdi dir=\"rtl\">إيه أسئلة التخطيط الخمسة؟</bdi>",
+   "<bdi dir=\"rtl\">ماذا ولماذا وكيف ومن ومتى.</bdi>",
+   "",
+   ""
   ],
   [
-   "Where do creative ideas come from?",
-   "الأفكار الإبداعية بتيجي منين؟",
-   "From individuals; innovation comes through institutions.",
-   "من الأفراد، والابتكار من المؤسسات."
+   "<bdi dir=\"rtl\">الأفكار الإبداعية بتيجي منين؟</bdi>",
+   "<bdi dir=\"rtl\">من الأفراد، والابتكار من المؤسسات.</bdi>",
+   "",
+   ""
   ],
   [
-   "How long is strategic planning?",
-   "مدة التخطيط الاستراتيجي؟",
-   "Five years or more.",
-   "خمس سنوات أو أكتر."
+   "<bdi dir=\"rtl\">مدة التخطيط الاستراتيجي؟</bdi>",
+   "<bdi dir=\"rtl\">خمس سنوات أو أكتر.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is the gap?",
-   "إيه الفجوة؟",
-   "The distance between the start point and the end point, and the plan is the bridge.",
-   "المسافة بين البداية والنهاية، والخطة هي الجسر."
+   "<bdi dir=\"rtl\">إيه الفجوة؟</bdi>",
+   "<bdi dir=\"rtl\">المسافة بين البداية والنهاية، والخطة هي الجسر.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "The main output of planning activity is",
-   "qAr": "المخرج الرئيسي للنشاط التخطيطي هو",
+   "q": "<bdi dir=\"rtl\">المخرج الرئيسي للنشاط التخطيطي هو</bdi>",
+   "qAr": "",
    "opts": [
-    "the report",
-    "the plan",
-    "the budget",
-    "the regulation"
+    "<bdi dir=\"rtl\">التقرير</bdi>",
+    "<bdi dir=\"rtl\">الخطة</bdi>",
+    "<bdi dir=\"rtl\">الميزانية</bdi>",
+    "<bdi dir=\"rtl\">اللائحة</bdi>"
    ],
-   "optAr": [
-    "التقرير",
-    "الخطة",
-    "الميزانية",
-    "اللائحة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "The plan carries the objectives, mechanisms and timings.",
-   "exAr": "الخطة فيها الأهداف والآليات والتوقيتات."
+   "ex": "<bdi dir=\"rtl\">الخطة فيها الأهداف والآليات والتوقيتات.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Planning as a system is made of",
-   "qAr": "التخطيط كنظام بيتكوّن من",
+   "q": "<bdi dir=\"rtl\">التخطيط كنظام بيتكوّن من</bdi>",
+   "qAr": "",
    "opts": [
-    "processes only",
-    "outputs only",
-    "inputs only",
-    "inputs, processes, outputs"
+    "<bdi dir=\"rtl\">عمليات فقط</bdi>",
+    "<bdi dir=\"rtl\">مخرجات فقط</bdi>",
+    "<bdi dir=\"rtl\">مدخلات فقط</bdi>",
+    "<bdi dir=\"rtl\">مدخلات وعمليات ومخرجات</bdi>"
    ],
-   "optAr": [
-    "عمليات فقط",
-    "مخرجات فقط",
-    "مدخلات فقط",
-    "مدخلات وعمليات ومخرجات"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Three boxes, like a game.",
-   "exAr": "ثلاث خانات زي اللعبة."
+   "ex": "<bdi dir=\"rtl\">ثلاث خانات زي اللعبة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is an output of the planning system?",
-   "qAr": "أنهي واحد من مخرجات النظام؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد من مخرجات النظام؟</bdi>",
+   "qAr": "",
    "opts": [
-    "the organisation's values",
-    "work plans",
-    "data analysis",
-    "resource allocation"
+    "<bdi dir=\"rtl\">قيم المنظمة</bdi>",
+    "<bdi dir=\"rtl\">خطط العمل</bdi>",
+    "<bdi dir=\"rtl\">تحليل البيانات</bdi>",
+    "<bdi dir=\"rtl\">تخصيص الموارد</bdi>"
    ],
-   "optAr": [
-    "قيم المنظمة",
-    "خطط العمل",
-    "تحليل البيانات",
-    "تخصيص الموارد"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "The outputs are plans, criteria, indicators and information.",
-   "exAr": "المخرجات خطط ومعايير ومؤشرات ومعلومات."
+   "ex": "<bdi dir=\"rtl\">المخرجات خطط ومعايير ومؤشرات ومعلومات.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is an input of the planning system?",
-   "qAr": "أنهي واحد من المدخلات؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد من المدخلات؟</bdi>",
+   "qAr": "",
    "opts": [
-    "work plans",
-    "feedback",
-    "follow-up indicators",
-    "objectives, policies and data"
+    "<bdi dir=\"rtl\">خطط العمل</bdi>",
+    "<bdi dir=\"rtl\">التغذية المرتدة</bdi>",
+    "<bdi dir=\"rtl\">مؤشرات المتابعة</bdi>",
+    "<bdi dir=\"rtl\">الأهداف والسياسات والبيانات</bdi>"
    ],
-   "optAr": [
-    "خطط العمل",
-    "التغذية المرتدة",
-    "مؤشرات المتابعة",
-    "الأهداف والسياسات والبيانات"
-   ],
+   "optAr": [],
    "a": 3,
-   "ex": "Inputs come before the processes.",
-   "exAr": "المدخلات بتيجي قبل العمليات."
+   "ex": "<bdi dir=\"rtl\">المدخلات بتيجي قبل العمليات.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Strategic planning lasts",
-   "qAr": "التخطيط الاستراتيجي مدته",
+   "q": "<bdi dir=\"rtl\">التخطيط الاستراتيجي مدته</bdi>",
+   "qAr": "",
    "opts": [
-    "one month",
-    "one week",
-    "five years or more",
-    "one year"
+    "<bdi dir=\"rtl\">شهر</bdi>",
+    "<bdi dir=\"rtl\">أسبوع</bdi>",
+    "<bdi dir=\"rtl\">خمس سنوات أو أكتر</bdi>",
+    "<bdi dir=\"rtl\">سنة واحدة</bdi>"
    ],
-   "optAr": [
-    "شهر",
-    "أسبوع",
-    "خمس سنوات أو أكتر",
-    "سنة واحدة"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Operational planning is the one-year plan.",
-   "exAr": "التشغيلي هو خطة السنة."
+   "ex": "<bdi dir=\"rtl\">التشغيلي هو خطة السنة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which is an external variable that forces planning?",
-   "qAr": "أنهي واحد متغير خارجي؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد متغير خارجي؟</bdi>",
+   "qAr": "",
    "opts": [
-    "technological change",
-    "a new service the institution adds",
-    "the institution's finances",
-    "growing staff numbers"
+    "<bdi dir=\"rtl\">التغير التكنولوجي</bdi>",
+    "<bdi dir=\"rtl\">خدمة جديدة تضيفها المؤسسة</bdi>",
+    "<bdi dir=\"rtl\">مالية المؤسسة</bdi>",
+    "<bdi dir=\"rtl\">زيادة أعداد الموظفين</bdi>"
    ],
-   "optAr": [
-    "التغير التكنولوجي",
-    "خدمة جديدة تضيفها المؤسسة",
-    "مالية المؤسسة",
-    "زيادة أعداد الموظفين"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Technology and legislation come from outside.",
-   "exAr": "التكنولوجيا والتشريعات بتيجي من برّه."
+   "ex": "<bdi dir=\"rtl\">التكنولوجيا والتشريعات بتيجي من برّه.</bdi>",
+   "exAr": ""
   }
  ]
 },
@@ -28275,203 +28095,203 @@ const LESSONS = {
  "blocks": [
   {
    "t": "lead",
-   "en": "The Case File: today's case is the university's plan, and four evidence files close it. Planning levels and the ten-step strategic cycle, the business model and the critical success indicators, SWOT with its four boxes, the eight elements of the internal environment, the general and specific forces outside, then building the plan with the gap analysis and the two axes of the standards.",
-   "ar": "ملف القضية: قضية اليوم خطة الجامعة، وأربع ملفات أدلة بتقفلها. مستويات التخطيط ودورة الإدارة الاستراتيجية بعشر خطوات، والنموذج الاستراتيجي ومؤشرات النجاح الحاسمة، والتحليل الرباعي بخاناته الأربع، وعناصر البيئة الداخلية التمانية، والقوى العامة والنوعية في الخارج، وبعدها بناء الخطة بتحليل الفجوة ومحوري المعايير."
+   "en": "<bdi dir=\"rtl\">ملف القضية: قضية اليوم خطة الجامعة، وأربع ملفات أدلة بتقفلها. مستويات التخطيط ودورة الإدارة الاستراتيجية بعشر خطوات، والنموذج الاستراتيجي ومؤشرات النجاح الحاسمة، والتحليل الرباعي بخاناته الأربع، وعناصر البيئة الداخلية التمانية، والقوى العامة والنوعية في الخارج، وبعدها بناء الخطة بتحليل الفجوة ومحوري المعايير.</bdi> <bdi dir=\"ltr\">(SWOT)</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "File 1: the map and the cycle",
-   "ar": "الملف 1: الخريطة والدورة"
+   "en": "<bdi dir=\"rtl\">الملف 1: الخريطة والدورة</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Strategic planning",
-     "التخطيط الاستراتيجي",
-     "A long-range plan: five years or more",
-     "خطة بعيدة المدى: خمس سنوات أو أكتر"
+     "<bdi dir=\"rtl\">التخطيط الاستراتيجي</bdi> <bdi dir=\"ltr\">(Strategic planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة بعيدة المدى: خمس سنوات أو أكتر</bdi>"
     ],
     [
-     "Operational planning",
-     "التخطيط التشغيلي",
-     "A short-range plan: one year",
-     "خطة قصيرة المدى: سنة واحدة"
+     "<bdi dir=\"rtl\">التخطيط التشغيلي</bdi> <bdi dir=\"ltr\">(Operational planning)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">خطة قصيرة المدى: سنة واحدة</bdi>"
     ],
     [
-     "The levels",
-     "المستويات",
-     "The ministry or university strategy, then the college strategy, then the scientific departments, then the administrative units",
-     "استراتيجية الوزارة أو الجامعة، ثم الكلية، ثم الأقسام العلمية، ثم الوحدات الإدارية"
+     "<bdi dir=\"rtl\">المستويات</bdi> <bdi dir=\"ltr\">(The levels)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">استراتيجية الوزارة أو الجامعة، ثم الكلية، ثم الأقسام العلمية، ثم الوحدات الإدارية</bdi>"
     ],
     [
-     "The cycle",
-     "الدورة",
-     "Ten steps in order: planning for planning, monitoring the environment, reviewing the values, the mission, the vision, the business model, the critical success indicators, the strategic objectives, the strategic plan, then implementation and evaluation",
-     "عشر خطوات بالترتيب: التخطيط للتخطيط، ومراقبة البيئة، واستعراض القيم، والرسالة، والرؤية، ونموذج العمل، ومؤشرات النجاح الحاسمة، والأهداف الاستراتيجية، والخطة، ثم التنفيذ والتقويم"
+     "<bdi dir=\"rtl\">الدورة</bdi> <bdi dir=\"ltr\">(The cycle)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">عشر خطوات بالترتيب: التخطيط للتخطيط، ومراقبة البيئة، واستعراض القيم، والرسالة، والرؤية، ونموذج العمل، ومؤشرات النجاح الحاسمة، والأهداف الاستراتيجية، والخطة، ثم التنفيذ والتقويم</bdi>"
     ],
     [
-     "The business model",
-     "النموذج الاستراتيجي",
-     "From the vision down to a SWOT study for each field: vision, fields of work, strategic business units, critical success indicators, then SWOT per field",
-     "من الرؤية لحد دراسة SWOT لكل مجال: الرؤية، ومجالات العمل، ووحدات العمل الاستراتيجية، ومؤشرات النجاح الحاسمة، ثم SWOT لكل مجال"
+     "<bdi dir=\"rtl\">النموذج الاستراتيجي</bdi> <bdi dir=\"ltr\">(The business model)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">من الرؤية لحد دراسة SWOT لكل مجال: الرؤية، ومجالات العمل، ووحدات العمل الاستراتيجية، ومؤشرات النجاح الحاسمة، ثم SWOT لكل مجال</bdi>"
     ],
     [
-     "The indicator chain",
-     "سلسلة المؤشرات",
-     "Vision and mission, strategic plans, annual plans, objectives, then indicators · with four scorecard sides: financial, customers, internal processes, learning and growth",
-     "الرؤية والرسالة، والخطط الاستراتيجية، والخطط السنوية، والأهداف، ثم المؤشرات · بأربعة أوجه: المالية والعملاء والعمليات الداخلية والتعلم والنمو"
+     "<bdi dir=\"rtl\">سلسلة المؤشرات</bdi> <bdi dir=\"ltr\">(The indicator chain)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">الرؤية والرسالة، والخطط الاستراتيجية، والخطط السنوية، والأهداف، ثم المؤشرات · بأربعة أوجه: المالية والعملاء والعمليات الداخلية والتعلم والنمو</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 2: the four boxes of SWOT",
-   "ar": "الملف 2: خانات التحليل الرباعي"
+   "en": "<bdi dir=\"rtl\">الملف 2: خانات التحليل الرباعي</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "Diagnosis",
-     "التشخيص",
-     "Studying and analysing the internal and external environmental variables and the factors that affect the institution's performance or its competitiveness",
-     "دراسة وتحليل المتغيرات البيئية الداخلية والخارجية والعوامل اللي بتأثر على أداء المؤسسة أو قدرتها التنافسية"
+     "<bdi dir=\"rtl\">التشخيص</bdi> <bdi dir=\"ltr\">(Diagnosis)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">دراسة وتحليل المتغيرات البيئية الداخلية والخارجية والعوامل اللي بتأثر على أداء المؤسسة أو قدرتها التنافسية</bdi>"
     ],
     [
-     "Strengths",
-     "نقاط القوة",
-     "Permanent internal capabilities that help exploit the available opportunities and resist the threats: what are we good at, what are our resources, why do we exist, how do competitors see us",
-     "إمكانيات داخلية دائمة تساعد على استغلال الفرص ومقاومة التهديدات: في إيه بنجيده، وإيه مصادرنا، وليه إحنا موجودين، والمنافسون بيشوفونا إزاي"
+     "<bdi dir=\"rtl\">نقاط القوة</bdi> <bdi dir=\"ltr\">(Strengths)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">إمكانيات داخلية دائمة تساعد على استغلال الفرص ومقاومة التهديدات: في إيه بنجيده، وإيه مصادرنا، وليه إحنا موجودين، والمنافسون بيشوفونا إزاي</bdi>"
     ],
     [
-     "Weaknesses",
-     "نقاط الضعف",
-     "Any internal conditions that hinder or reduce the institution's ability to exploit opportunities: where are the shortfalls",
-     "أي ظروف داخلية بتعيق أو بتقلل قدرة المؤسسة على استغلال الفرص: فين مواطن القصور"
+     "<bdi dir=\"rtl\">نقاط الضعف</bdi> <bdi dir=\"ltr\">(Weaknesses)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أي ظروف داخلية بتعيق أو بتقلل قدرة المؤسسة على استغلال الفرص: فين مواطن القصور</bdi>"
     ],
     [
-     "Opportunities",
-     "الفرص",
-     "External conditions or trends with a positive effect: what outside changes will help us improve the college's reality",
-     "ظروف أو اتجاهات خارجية تأثيرها إيجابي: إيه التغيرات الخارجية اللي هتساعدنا نحسن واقع الكلية"
+     "<bdi dir=\"rtl\">الفرص</bdi> <bdi dir=\"ltr\">(Opportunities)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ظروف أو اتجاهات خارجية تأثيرها إيجابي: إيه التغيرات الخارجية اللي هتساعدنا نحسن واقع الكلية</bdi>"
     ],
     [
-     "Threats",
-     "التهديدات",
-     "External conditions or trends with a negative effect: what future factors and changes affect the college",
-     "ظروف أو اتجاهات خارجية تأثيرها سلبي: إيه العوامل والتغيرات المستقبلية اللي بتأثر على الكلية"
+     "<bdi dir=\"rtl\">التهديدات</bdi> <bdi dir=\"ltr\">(Threats)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">ظروف أو اتجاهات خارجية تأثيرها سلبي: إيه العوامل والتغيرات المستقبلية اللي بتأثر على الكلية</bdi>"
     ]
    ]
   },
   {
-   "t": "warn",
-   "en": "Weakness is inside and threat is outside; opportunities are external conditions the institution catches, not something it manufactures.",
-   "ar": "الضعف جوّه والتهديد برّه، والفرص ظروف خارجية المؤسسة بتلتقطها مش بتصنعها."
+   "t": "text",
+   "en": "<bdi dir=\"rtl\">الضعف جوّه والتهديد برّه، والفرص ظروف خارجية المؤسسة بتلتقطها مش بتصنعها.</bdi>",
+   "ar": ""
   },
   {
    "t": "h",
-   "en": "File 3: the eight internal elements",
-   "ar": "الملف 3: عناصر البيئة الداخلية التمانية"
+   "en": "<bdi dir=\"rtl\">الملف 3: عناصر البيئة الداخلية التمانية</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "The organisational structure: how management distributes work, responsibilities and authority, defines relations and sets coordination and communication tools",
-     "الهيكل التنظيمي: إزاي الإدارة بتوزع الأعمال والمسؤوليات والسلطات وتحدد العلاقات وأدوات التنسيق والاتصال"
+     "<bdi dir=\"rtl\">الهيكل التنظيمي (The organisational structure): إزاي الإدارة بتوزع الأعمال والمسؤوليات والسلطات وتحدد العلاقات وأدوات التنسيق والاتصال</bdi>",
+     ""
     ],
     [
-     "Human resources: the workforce structure, selection and appointment, training and development",
-     "الموارد البشرية: هيكل القوى العاملة، ونظم الاختيار والتعيين، والتدريب والتطوير"
+     "<bdi dir=\"rtl\">الموارد البشرية (Human resources): هيكل القوى العاملة، ونظم الاختيار والتعيين، والتدريب والتطوير</bdi>",
+     ""
     ],
     [
-     "Philosophy and management style: the binding direction, where top management sets a strategic vision binding on everyone, or the adaptive one that reacts to problems",
-     "الفلسفة والأسلوب الإداري: الاتجاه الملزم بوضع الإدارة العليا رؤية ملزمة للجميع، أو التكيفي اللي بيتفاعل مع المشكلات"
+     "<bdi dir=\"rtl\">الفلسفة والأسلوب الإداري (Philosophy and management style): الاتجاه الملزم بوضع الإدارة العليا رؤية ملزمة للجميع، أو التكيفي اللي بيتفاعل مع المشكلات</bdi>",
+     ""
     ],
     [
-     "Administrative and information systems: rules and regulations, documentation and data retrieval, and communication and reporting systems",
-     "النظم الإدارية والمعلوماتية: اللوائح والنماذج، والتوثيق واسترجاع البيانات، ونظم الاتصالات والتقارير"
+     "<bdi dir=\"rtl\">النظم الإدارية والمعلوماتية: اللوائح والنماذج، والتوثيق واسترجاع البيانات، ونظم الاتصالات والتقارير</bdi>",
+     ""
     ],
     [
-     "Service delivery tools and methods: buildings and laboratories, and the teaching, learning and training methods with academic standards and programmes",
-     "أدوات وأساليب تقديم الخدمة: المباني والمعامل، وأساليب التعليم والتعلم والتدريب بمعايير وبرامج"
+     "<bdi dir=\"rtl\">أدوات وأساليب تقديم الخدمة: المباني والمعامل، وأساليب التعليم والتعلم والتدريب بمعايير وبرامج</bdi>",
+     ""
     ],
     [
-     "Financial resources: adequacy for the size of activity, good use of resources, and the appropriate cost",
-     "الموارد المالية: كفاية الموارد لحجم النشاط، وحسن استغلالها، والتكلفة المناسبة"
+     "<bdi dir=\"rtl\">الموارد المالية (Financial resources): كفاية الموارد لحجم النشاط، وحسن استغلالها، والتكلفة المناسبة</bdi>",
+     ""
     ],
     [
-     "Shared values: what is acceptable and what is rejected, and what is ethical and what is not",
-     "القيم المشتركة: إيه المقبول وإيه المرفوض، وإيه أخلاقي وإيه غير أخلاقي"
+     "<bdi dir=\"rtl\">القيم المشتركة (Shared values): إيه المقبول وإيه المرفوض، وإيه أخلاقي وإيه غير أخلاقي</bdi>",
+     ""
     ],
     [
-     "Internal quality systems: is there an integrated quality system, continuous self-evaluation, indicators, and comparison of results across periods",
-     "نظم الجودة الداخلية: هل فيه نظام متكامل، وتقويم ذاتي مستمر، ومؤشرات، ومقارنة نتائج عبر فترات"
+     "<bdi dir=\"rtl\">نظم الجودة الداخلية (Internal quality systems): هل فيه نظام متكامل، وتقويم ذاتي مستمر، ومؤشرات، ومقارنة نتائج عبر فترات</bdi>",
+     ""
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 3 continued: the outside",
-   "ar": "الملف 3 تكملة: الخارج"
+   "en": "<bdi dir=\"rtl\">الملف 3 تكملة: الخارج</bdi>",
+   "ar": ""
   },
   {
    "t": "defs",
    "items": [
     [
-     "The external environment",
-     "البيئة الخارجية",
-     "The forces and conditions around the institution: general forces affecting every institution, and specific forces for its field",
-     "القوى والظروف المحيطة بالمؤسسة: قوى عامة بتأثر على كل المؤسسات، وقوى نوعية لمجال عملها"
+     "<bdi dir=\"rtl\">البيئة الخارجية</bdi> <bdi dir=\"ltr\">(The external environment)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القوى والظروف المحيطة بالمؤسسة: قوى عامة بتأثر على كل المؤسسات، وقوى نوعية لمجال عملها</bdi>"
     ],
     [
-     "The general forces",
-     "القوى العامة",
-     "Four, known as PEST: political and legal, economic, social, and technological",
-     "أربعة معروفة بـPEST: سياسية وقانونية، واقتصادية، واجتماعية، وتكنولوجية"
+     "<bdi dir=\"rtl\">القوى العامة</bdi> <bdi dir=\"ltr\">(The general forces)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أربعة معروفة بـPEST: سياسية وقانونية، واقتصادية، واجتماعية، وتكنولوجية</bdi>"
     ],
     [
-     "The specific forces",
-     "القوى النوعية",
-     "Parents, the university education system, partners, unions and alliances, national and international accreditation bodies, and the community",
-     "أولياء الأمور، ونظام التعليم الجامعي، والشركاء، والنقابات والتحالفات، وهيئات الاعتماد، والمجتمع"
+     "<bdi dir=\"rtl\">القوى النوعية</bdi> <bdi dir=\"ltr\">(The specific forces)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">أولياء الأمور، ونظام التعليم الجامعي، والشركاء، والنقابات والتحالفات، وهيئات الاعتماد، والمجتمع</bdi>"
     ],
     [
-     "The purpose",
-     "الغرض",
-     "Knowing the available opportunities to exploit them and anticipating the threats",
-     "معرفة الفرص المتاحة لاستغلالها واستباق التهديدات"
+     "<bdi dir=\"rtl\">الغرض</bdi> <bdi dir=\"ltr\">(The purpose)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">معرفة الفرص المتاحة لاستغلالها واستباق التهديدات</bdi>"
     ]
    ]
   },
   {
    "t": "h",
-   "en": "File 4: building the plan",
-   "ar": "الملف 4: بناء الخطة"
+   "en": "<bdi dir=\"rtl\">الملف 4: بناء الخطة</bdi>",
+   "ar": ""
   },
   {
    "t": "steps",
    "items": [
     [
-     "Form a team to prepare the plan",
-     "تشكيل فريق لإعداد الخطة"
+     "<bdi dir=\"rtl\">تشكيل فريق لإعداد الخطة</bdi>",
+     ""
     ],
     [
-     "Analyse the internal and external environment",
-     "تحليل البيئة الداخلية والخارجية"
+     "<bdi dir=\"rtl\">تحليل البيئة الداخلية والخارجية</bdi>",
+     ""
     ],
     [
-     "Set a clear future vision, then translate it into a mission",
-     "وضع رؤية واضحة ومستقبلية، ثم ترجمتها لرسالة"
+     "<bdi dir=\"rtl\">وضع رؤية واضحة ومستقبلية، ثم ترجمتها لرسالة</bdi>",
+     ""
     ],
     [
-     "Define the institutional objectives and the strategic objectives",
-     "تحديد الأهداف المؤسسية والأهداف الاستراتيجية"
+     "<bdi dir=\"rtl\">تحديد الأهداف المؤسسية والأهداف الاستراتيجية</bdi>",
+     ""
     ],
     [
-     "Then the gap analysis and the future plan for continuous development",
-     "وبعدها تحليل الفجوة والخطة المستقبلية للتطوير المستمر"
+     "<bdi dir=\"rtl\">وبعدها تحليل الفجوة والخطة المستقبلية للتطوير المستمر</bdi>",
+     ""
     ]
    ]
   },
@@ -28479,216 +28299,186 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "The plan's elements",
-     "عناصر الخطة",
-     "An introduction to the institution, the internal analysis, the external analysis, its distinguishing features, the relative weight of the environmental factors, the gap analysis, and the strategic objectives",
-     "مقدمة عن المؤسسة، وتحليل داخلي، وتحليل خارجي، والسمات المميزة، والوزن النسبي لعوامل البيئة، وتحليل الفجوة، والأهداف الاستراتيجية"
+     "<bdi dir=\"rtl\">عناصر الخطة</bdi> <bdi dir=\"ltr\">(The plan's elements)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">مقدمة عن المؤسسة، وتحليل داخلي، وتحليل خارجي، والسمات المميزة، والوزن النسبي لعوامل البيئة، وتحليل الفجوة، والأهداف الاستراتيجية</bdi>"
     ],
     [
-     "Gap analysis",
-     "تحليل الفجوة",
-     "Identifying the differences between the current state and the target state, the negative effects of each gap, the activities needed to cross it, and the solutions and mechanisms",
-     "تحديد الفروق بين الوضع الحالي والمستهدف، والآثار السلبية لكل فجوة، والأنشطة اللازمة لتجاوزها، والحلول والآليات"
+     "<bdi dir=\"rtl\">تحليل الفجوة</bdi> <bdi dir=\"ltr\">(Gap analysis)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">تحديد الفروق بين الوضع الحالي والمستهدف، والآثار السلبية لكل فجوة، والأنشطة اللازمة لتجاوزها، والحلول والآليات</bdi>"
     ],
     [
-     "The design system",
-     "منظومة التصميم",
-     "SWOT of the environment, then vision, mission, objectives and values, then the gap analysis, then the future plan for continuous development",
-     "SWOT للبيئة، ثم الرؤية والرسالة والأهداف والقيم، ثم تحليل الفجوة، ثم الخطة المستقبلية للتطوير"
+     "<bdi dir=\"rtl\">منظومة التصميم</bdi> <bdi dir=\"ltr\">(The design system)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">SWOT للبيئة، ثم الرؤية والرسالة والأهداف والقيم، ثم تحليل الفجوة، ثم الخطة المستقبلية للتطوير</bdi>"
     ],
     [
-     "The two axes",
-     "المحوران",
-     "Institutional capacity with six standards, and educational effectiveness with four",
-     "القدرة المؤسسية بستة معايير، والفاعلية التعليمية بأربعة"
+     "<bdi dir=\"rtl\">المحوران</bdi> <bdi dir=\"ltr\">(The two axes)</bdi>",
+     "",
+     "",
+     "<bdi dir=\"rtl\">القدرة المؤسسية بستة معايير، والفاعلية التعليمية بأربعة</bdi>"
     ]
    ]
   }
  ],
  "mistakes": [
   [
-   "Calling a weakness a threat",
-   "Weakness is internal and threat is external.",
-   "الضعف داخلي والتهديد خارجي."
+   "<bdi dir=\"rtl\">غلط: تسمية الضعف تهديد</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الضعف داخلي والتهديد خارجي.</bdi>"
   ],
   [
-   "Saying the institution creates opportunities",
-   "Opportunities are external conditions the institution catches.",
-   "الفرص ظروف خارجية المؤسسة بتلتقطها."
+   "<bdi dir=\"rtl\">غلط: القول إن المؤسسة هي اللي بتخلق الفرص</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الفرص ظروف خارجية المؤسسة بتلتقطها.</bdi>"
   ],
   [
-   "Taking SWOT for the four general forces",
-   "The general forces are PEST: political, economic, social, technological.",
-   "القوى العامة هي PEST مش SWOT."
+   "<bdi dir=\"rtl\">غلط: اعتبار SWOT القوى الأربع العامة</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: القوى العامة هي PEST مش SWOT.</bdi>"
   ],
   [
-   "Counting the internal elements wrong",
-   "There are eight, and the first is the organisational structure.",
-   "تمانينة، وأولهم الهيكل التنظيمي."
+   "<bdi dir=\"rtl\">غلط: عدّ العناصر الداخلية غلط</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: تمانينة، وأولهم الهيكل التنظيمي.</bdi>"
   ],
   [
-   "Mixing the two planning durations",
-   "Strategic is five years or more; operational is one year.",
-   "الاستراتيجي خمس سنوات أو أكتر والتشغيلي سنة."
+   "<bdi dir=\"rtl\">غلط: خلط المديين الزمنيين للتخطيط</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: الاستراتيجي خمس سنوات أو أكتر والتشغيلي سنة.</bdi>"
   ],
   [
-   "Reading gap analysis as a competitor comparison",
-   "It compares the current state with the target state.",
-   "بيتقارن الوضع الحالي بالمستهدف."
+   "<bdi dir=\"rtl\">غلط: قراءة تحليل الفجوة كأنه مقارنة منافسين</bdi>",
+   "",
+   "<bdi dir=\"rtl\">الصح: بيتقارن الوضع الحالي بالمستهدف.</bdi>"
   ]
  ],
  "flash": [
   [
-   "How long is strategic planning?",
-   "مدة التخطيط الاستراتيجي؟",
-   "Five years or more, against one year for operational.",
-   "خمس سنوات أو أكتر، مقابل سنة للتشغيلي."
+   "<bdi dir=\"rtl\">مدة التخطيط الاستراتيجي؟</bdi>",
+   "<bdi dir=\"rtl\">خمس سنوات أو أكتر، مقابل سنة للتشغيلي.</bdi>",
+   "",
+   ""
   ],
   [
-   "What is PEST?",
-   "إيه هي PEST؟",
-   "The four general forces: political, economic, social, technological.",
-   "القوى العامة الأربع: سياسية واقتصادية واجتماعية وتكنولوجية."
+   "<bdi dir=\"rtl\">إيه هي PEST؟</bdi>",
+   "<bdi dir=\"rtl\">القوى العامة الأربع: سياسية واقتصادية واجتماعية وتكنولوجية.</bdi>",
+   "",
+   ""
   ],
   [
-   "How many internal environment elements?",
-   "كام عنصر للبيئة الداخلية؟",
-   "Eight, starting with the organisational structure.",
-   "تمانينة، وأولهم الهيكل التنظيمي."
+   "<bdi dir=\"rtl\">كام عنصر للبيئة الداخلية؟</bdi>",
+   "<bdi dir=\"rtl\">تمانينة، وأولهم الهيكل التنظيمي.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the critical success indicators abbreviated to?",
-   "مؤشرات النجاح الحاسمة اختصارها إيه؟",
-   "CSI.",
-   "CSI."
+   "<bdi dir=\"rtl\">مؤشرات النجاح الحاسمة اختصارها إيه؟</bdi> <bdi dir=\"ltr\">(CSI)</bdi>",
+   "<bdi dir=\"rtl\">مؤشرات النجاح الحاسمة اختصارها إيه؟</bdi>",
+   "",
+   ""
   ],
   [
-   "What does gap analysis compare?",
-   "تحليل الفجوة بيقارن إيه؟",
-   "The current state with the target state.",
-   "الوضع الحالي بالوضع المستهدف."
+   "<bdi dir=\"rtl\">تحليل الفجوة بيقارن إيه؟</bdi>",
+   "<bdi dir=\"rtl\">الوضع الحالي بالوضع المستهدف.</bdi>",
+   "",
+   ""
   ],
   [
-   "What are the two axes of the standards?",
-   "إيه محوري المعايير؟",
-   "Institutional capacity with six, educational effectiveness with four.",
-   "القدرة المؤسسية بستة، والفاعلية التعليمية بأربعة."
+   "<bdi dir=\"rtl\">إيه محوري المعايير؟</bdi>",
+   "<bdi dir=\"rtl\">القدرة المؤسسية بستة، والفاعلية التعليمية بأربعة.</bdi>",
+   "",
+   ""
   ]
  ],
  "quiz": [
   {
-   "q": "Strategic planning lasts",
-   "qAr": "التخطيط الاستراتيجي مدته",
+   "q": "<bdi dir=\"rtl\">التخطيط الاستراتيجي مدته</bdi>",
+   "qAr": "",
    "opts": [
-    "three months",
-    "five years or more",
-    "ten years",
-    "one year"
+    "<bdi dir=\"rtl\">ثلاثة أشهر</bdi>",
+    "<bdi dir=\"rtl\">خمس سنوات أو أكتر</bdi>",
+    "<bdi dir=\"rtl\">عشر سنوات</bdi>",
+    "<bdi dir=\"rtl\">سنة</bdi>"
    ],
-   "optAr": [
-    "ثلاثة أشهر",
-    "خمس سنوات أو أكتر",
-    "عشر سنوات",
-    "سنة"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Operational is the one-year plan.",
-   "exAr": "التشغيلي خطة سنة."
+   "ex": "<bdi dir=\"rtl\">التشغيلي خطة سنة.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Which belongs to the internal environment?",
-   "qAr": "أنهي واحد من البيئة الداخلية؟",
+   "q": "<bdi dir=\"rtl\">أنهي واحد من البيئة الداخلية؟</bdi>",
+   "qAr": "",
    "opts": [
-    "threats",
-    "opportunities",
-    "weaknesses",
-    "political forces"
+    "<bdi dir=\"rtl\">التهديدات</bdi>",
+    "<bdi dir=\"rtl\">الفرص</bdi>",
+    "<bdi dir=\"rtl\">نقاط الضعف</bdi>",
+    "<bdi dir=\"rtl\">القوى السياسية</bdi>"
    ],
-   "optAr": [
-    "التهديدات",
-    "الفرص",
-    "نقاط الضعف",
-    "القوى السياسية"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Weakness is inside, the rest are outside.",
-   "exAr": "الضعف جوّه، والباقي برّه."
+   "ex": "<bdi dir=\"rtl\">الضعف جوّه، والباقي برّه.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The general forces are known as",
-   "qAr": "القوى العامة تُعرف باسم",
+   "q": "<bdi dir=\"rtl\">القوى العامة تُعرف باسم</bdi>",
+   "qAr": "",
    "opts": [
-    "SWOT",
-    "PEST",
-    "CSI",
-    "LOB"
+    "<bdi dir=\"rtl\">SWOT</bdi>",
+    "<bdi dir=\"rtl\">PEST</bdi>",
+    "<bdi dir=\"rtl\">CSI</bdi>",
+    "<bdi dir=\"rtl\">LOB</bdi>"
    ],
-   "optAr": [
-    "SWOT",
-    "PEST",
-    "CSI",
-    "LOB"
-   ],
+   "optAr": [],
    "a": 1,
-   "ex": "Political, economic, social, technological.",
-   "exAr": "سياسية واقتصادية واجتماعية وتكنولوجية."
+   "ex": "<bdi dir=\"rtl\">سياسية واقتصادية واجتماعية وتكنولوجية.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The number of internal environment elements is",
-   "qAr": "عدد عناصر البيئة الداخلية",
+   "q": "<bdi dir=\"rtl\">عدد عناصر البيئة الداخلية</bdi>",
+   "qAr": "",
    "opts": [
-    "seven",
-    "six",
-    "eight",
-    "ten"
+    "<bdi dir=\"rtl\">سبعة</bdi>",
+    "<bdi dir=\"rtl\">ستة</bdi>",
+    "<bdi dir=\"rtl\">ثمانية</bdi>",
+    "<bdi dir=\"rtl\">عشرة</bdi>"
    ],
-   "optAr": [
-    "سبعة",
-    "ستة",
-    "ثمانية",
-    "عشرة"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "Structure first, then resources, philosophy and the rest.",
-   "exAr": "الهيكل الأول، وبعده الموارد والفلسفة والباقي."
+   "ex": "<bdi dir=\"rtl\">الهيكل الأول، وبعده الموارد والفلسفة والباقي.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "The first internal element analysed is",
-   "qAr": "أول عنصر بيتحلل في البيئة الداخلية",
+   "q": "<bdi dir=\"rtl\">أول عنصر بيتحلل في البيئة الداخلية</bdi>",
+   "qAr": "",
    "opts": [
-    "the organisational structure",
-    "quality systems",
-    "financial resources",
-    "shared values"
+    "<bdi dir=\"rtl\">الهيكل التنظيمي</bdi>",
+    "<bdi dir=\"rtl\">نظم الجودة</bdi>",
+    "<bdi dir=\"rtl\">الموارد المالية</bdi>",
+    "<bdi dir=\"rtl\">القيم المشتركة</bdi>"
    ],
-   "optAr": [
-    "الهيكل التنظيمي",
-    "نظم الجودة",
-    "الموارد المالية",
-    "القيم المشتركة"
-   ],
+   "optAr": [],
    "a": 0,
-   "ex": "Structure comes first.",
-   "exAr": "الهيكل بييجي الأول."
+   "ex": "<bdi dir=\"rtl\">الهيكل بييجي الأول.</bdi>",
+   "exAr": ""
   },
   {
-   "q": "Gap analysis compares",
-   "qAr": "تحليل الفجوة بيقارن",
+   "q": "<bdi dir=\"rtl\">تحليل الفجوة بيقارن</bdi>",
+   "qAr": "",
    "opts": [
-    "the inside with the outside",
-    "the institution with its competitor",
-    "the current state with the target state",
-    "the past with the present"
+    "<bdi dir=\"rtl\">الداخل بالخارج</bdi>",
+    "<bdi dir=\"rtl\">المؤسسة بالمنافس</bdi>",
+    "<bdi dir=\"rtl\">الوضع الحالي بالمستهدف</bdi>",
+    "<bdi dir=\"rtl\">الماضي بالحاضر</bdi>"
    ],
-   "optAr": [
-    "الداخل بالخارج",
-    "المؤسسة بالمنافس",
-    "الوضع الحالي بالمستهدف",
-    "الماضي بالحاضر"
-   ],
+   "optAr": [],
    "a": 2,
-   "ex": "The target state is the destination.",
-   "exAr": "الوضع المستهدف هو الوجهة."
+   "ex": "<bdi dir=\"rtl\">الوضع المستهدف هو الوجهة.</bdi>",
+   "exAr": ""
   }
  ]
 },
