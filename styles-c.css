@@ -472,3 +472,19 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
 /* الدرج بيتفتح بالكلاس على نفسه (لأنه بره body) */
 .drawer.open{transform:translateX(0)}
 .scrim.open{opacity:1;pointer-events:auto}
+
+/* ---- موبايل: الشريط العائم شريط سفلي + مسافات آمنة ---- */
+@media(max-width:640px){
+  body{padding-top:calc(var(--hdr) + 14px);padding-bottom:78px}
+  .hdr{padding:0 10px;gap:6px}
+  .hlogo{font-size:20px}
+  .hall{font-size:12px;padding:4px 11px}
+  .burger{width:40px;height:40px;border-radius:12px}
+  .dock{left:12px;right:12px;bottom:12px;flex-direction:row;justify-content:center;gap:8px}
+  .dock-b{width:auto;flex:1;flex-direction:row;gap:6px;padding:7px 8px;justify-content:center}
+  .dock-b .dl{font-size:10.5px}
+  .timer-panel,.badge-panel{left:12px;right:12px;bottom:74px;width:auto}
+  .pause-btn{font-size:12px;padding:7px 12px}
+  .ltools{gap:6px}
+  .lt-b{font-size:12px;padding:4px 9px}
+}

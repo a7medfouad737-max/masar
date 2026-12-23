@@ -529,7 +529,7 @@
           <div id="opts">${q.opts.map((o, k) =>
             `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
           <div id="fb"></div>
-          <div class="qfoot"><span>الإجابة بتتسجّل أول ما تختار</span><span id="nxt"></span></div>
+          <div class="qfoot"><span>الإجابة تظهر أول ما تختار</span><span id="nxt"></span></div>
         </div>`;
       answered = false;
       $$('#opts .opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
