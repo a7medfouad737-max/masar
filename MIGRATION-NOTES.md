@@ -424,3 +424,10 @@
 ## فاضل
 - المرحلة (ج) و(د) لسه على صفحات المعاينة `preview-c-real-*` + `quickreview.html`. القلب على الصفحات الحقيقية لسه.
 - ١٤ صفحة عربي-أول (quality l2–l8, rights l1–l4, l6–l8) مؤجلة بقرار من الأب.
+
+## القلب (٢٤ ديسمبر ١٢:٢٠ ص)
+- الموقع الحقيقي بقى على C: `index.html` · `subject.html` · `lesson.html` · `quiz.html` بيحمّلوا `styles-c.css` + `app-c.js` بدل `styles.css` + `app.js`.
+- «مراجعة سريعة» في الدرج بقت على `quickreview.html` (كانت index.html#review).
+- نسخة رجوع جوه الريبو: `index.preflip.html` · `subject.preflip.html` · `lesson.preflip.html` · `quiz.preflip.html` · `app.preflip.js` · `styles.preflip.css`. الرجوع = رفعهم بأسمائهم الأصلية.
+- إصلاح بعد القلب: الدرج مكانش بيفتح لأن `body.nav-open .drawer` مبقاش ينطبق (الدرج اتنقل لـ`documentElement`) — بقى `.drawer.open` / `.scrim.open`.
+- تحقق: ٦٢/٦٢ ملف فيهم محتوى (أقل ملف ١٥ بلوك / ٥١٠٩ حرف)، الهيدر والدرج في كل الصفحات، الدرج من اليمين ١٠ عناصر، البحث رجّع نتايج، الكويز مفيش شرح قبل الإجابة، و٣٩٠px مفيش خروج أفقي في الأربع صفحات.
