@@ -358,3 +358,8 @@
 - Build script `build_ans4.py`; 10 blocks: the heart's four chambers with the aorta arising from the left ventricle, the four sections in order with what each supplies and gives rise to, a section table, the arch branches and the thoracic branches with their nine intercostal pairs, the abdominal branches from coeliac to IMA and the common iliac ending, the memory tricks, and a warning on the coronary arteries not being a section; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-s4&v=83
 - Remaining on the site: anatomy q1 (Practical Revision), q2 (Final Revision) — 2 left. Everything else is published (60 of 62).
+
+## anatomy-q1 — Anatomy, Practical Revision (52 solved questions) — published, v=84
+- Build script `build_anq1.py`, which parses the deck's text and emits one hidden-answer `qa` card per question; 59 blocks: the lead, a three-row guide (five stations, how to use it, the missing number 12), then five station headers with all 52 questions from Q1 to Q53, each keeping its options, its correct letter, the reason and the Arabic reason.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-q1&v=84
+- Remaining on the site: anatomy q2 (Final Revision) — 1 left. Everything else is published (61 of 62).
