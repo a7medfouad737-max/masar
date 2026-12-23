@@ -29105,5 +29105,368 @@ const LESSONS = {
    "exAr": "حقوق اقتصادية واجتماعية وثقافية."
   }
  ]
+},
+"rights-l2": {
+ "titleAr": "حقوق الإنسان — المحاضرة 2",
+ "detail": "Human Rights, Lecture 2, the Declaration Tower: the Universal Declaration with its adoption date, place and legal value, its thirty articles in six blocks, the International Bill of Rights, and the International Covenant on Civil and Political Rights",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Declaration Tower: four floors. The Universal Declaration — who adopted it, when, where and with what legal force — then its thirty articles across six blocks, the International Bill of Rights with its three pillars, and the International Covenant on Civil and Political Rights that turned principles into binding obligations.",
+   "ar": "برج الإعلان: أربع أدوار. الإعلان العالمي — مين اعتمده وامتى وفين وقيمته القانونية — وبعدها المواد التلاتين على ست خانات، والشرعة الدولية بركائزها التلاتة، والعهد الدولي المدني والسياسي اللي حوّل المبادئ لالتزامات ملزمة."
+  },
+  {
+   "t": "h",
+   "en": "Floor 1: the Universal Declaration",
+   "ar": "الدور 1: الإعلان العالمي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it is",
+     "إيه هو",
+     "The cornerstone of the whole tower, covering both civil and political rights and economic, social and cultural rights",
+     "حجر الأساس في البرج كله، وبيغطي الحقوق المدنية والسياسية والاقتصادية والاجتماعية والثقافية"
+    ],
+    [
+     "Who, when, where",
+     "مين وامتى وفين",
+     "The United Nations General Assembly · 10 December 1948 · Paris",
+     "الجمعية العامة للأمم المتحدة · 10 ديسمبر 1948 · باريس"
+    ],
+    [
+     "Its legal value",
+     "قيمته القانونية",
+     "It was issued as a resolution, not a treaty, so it was not binding as a treaty when issued · its principles gained moral, political and legal weight over time",
+     "صدر في صورة قرار مش معاهدة، فكان غير ملزم كمعاهدة عند صدوره · ومبادئه اكتسبت أهمية أخلاقية وسياسية وقانونية مع الوقت"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 2: the thirty articles",
+   "ar": "الدور 2: المواد التلاتين"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Articles 1 and 2",
+     "المادتان 1 و2",
+     "The founding principles: all people are born free and equal in dignity and rights, with reason and conscience, and everyone is entitled to the rights without distinction",
+     "المبادئ التأسيسية: كل الناس يولدون أحراراً ومتساوين في الكرامة والحقوق، بالعقل والضمير، ولكل إنسان الحقوق بدون تمييز"
+    ],
+    [
+     "Articles 3 to 5",
+     "المواد 3 لـ5",
+     "Safety: life, liberty and personal security · the prohibition of slavery and the slave trade · the prohibition of torture and cruel, inhuman or degrading treatment",
+     "السلامة: الحياة والحرية والأمان · حظر الرق وتجارة الرقيق · حظر التعذيب والمعاملة القاسية أو المهينة"
+    ],
+    [
+     "Articles 6 to 11",
+     "المواد 6 لـ11",
+     "Justice: legal personality, equality before the law, access to the courts, the prohibition of arbitrary arrest, and a fair trial",
+     "العدالة: الشخصية القانونية، والمساواة أمام القانون، واللجوء للمحاكم، وحظر الاعتقال التعسفي، والمحاكمة العادلة"
+    ],
+    [
+     "Articles 12 to 17",
+     "المواد 12 لـ17",
+     "The individual and society: privacy, family, home and correspondence · freedom of movement and leaving and returning to any country · asylum · nationality · marriage and property",
+     "الفرد والمجتمع: الخصوصية والأسرة والمسكن والمراسلات · حرية التنقل ومغادرة البلد والعودة · الملجأ · الجنسية · الزواج والملكية"
+    ],
+    [
+     "Articles 18 to 21",
+     "المواد 18 لـ21",
+     "Freedoms: thought, religion and worship · opinion and expression and receiving and imparting information · peaceful assembly and association · participation and elections",
+     "الحريات: الفكر والدين والشعائر · الرأي والتعبير وتلقي المعلومات ونقلها · التجمع السلمي وتكوين الجمعيات · المشاركة والانتخابات"
+    ],
+    [
+     "Articles 22 to 27",
+     "المواد 22 لـ27",
+     "Economic, social and cultural: social security, work and fair conditions and equal pay, rest and leisure, an adequate standard of living, education, and cultural life",
+     "الاقتصادية والاجتماعية والثقافية: الضمان الاجتماعي، والعمل وشروطه العادلة والأجر المتساوي، والراحة، ومستوى معيشة ملائم، والتعليم، والحياة الثقافية"
+    ],
+    [
+     "Articles 28 to 30",
+     "المواد 28 لـ30",
+     "The closing provisions: a social and international order in which the rights are realised · duties to the community · no interpretation that destroys the rights",
+     "الأحكام الختامية: نظام اجتماعي ودولي تتحقق فيه الحقوق · واجبات الفرد نحو المجتمع · لا تفسير يهدم الحقوق"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 3: the International Bill of Rights",
+   "ar": "الدور 3: الشرعة الدولية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The charter",
+     "الشرعة",
+     "The complete set, made of three pillars: the Universal Declaration, the covenant on civil and political rights, and the covenant on economic, social and cultural rights",
+     "المجموعة الكاملة من تلات ركائز: الإعلان العالمي، والعهد المدني والسياسي، والعهد الاقتصادي والاجتماعي والثقافي"
+    ],
+    [
+     "Why covenants came",
+     "ليه جاءت العهود",
+     "The declaration is principles; the covenants turn many of those principles into treaty obligations for the states party to them",
+     "الإعلان مبادئ، والعهود بتحوّل كثير منها لالتزامات تعاهدية على الدول الأطراف"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Floor 4: the ICCPR",
+   "ar": "الدور 4: العهد المدني والسياسي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Adoption",
+     "الاعتماد",
+     "Adopted by the UN General Assembly on 16 December 1966",
+     "اعتمده الجمعية العامة للأمم المتحدة في 16 ديسمبر 1966"
+    ],
+    [
+     "Entry into force",
+     "بدء التنفيذ",
+     "It entered into force in 1976",
+     "دخل حيز التنفيذ عام 1976"
+    ],
+    [
+     "Its nature",
+     "طبيعته",
+     "A binding international treaty for the states that join it, converting a number of the declaration's principles into legal obligations",
+     "معاهدة دولية ملزمة للدول اللي بتنضم إليها، وبتحوّل عدد من مبادئ الإعلان لالتزامات قانونية"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "The declaration",
+    "The covenant"
+   ],
+   "headAr": [
+    "الإعلان",
+    "العهد"
+   ],
+   "rows": [
+    [
+     "A resolution of the General Assembly",
+     "An international treaty",
+     "قرار عن الجمعية العامة",
+     "معاهدة دولية"
+    ],
+    [
+     "Not binding as a treaty when issued",
+     "Binding on the states that join",
+     "غير ملزم كمعاهدة عند صدوره",
+     "ملزم للدول المنضمة"
+    ],
+    [
+     "10 December 1948",
+     "16 December 1966, in force 1976",
+     "10 ديسمبر 1948",
+     "16 ديسمبر 1966، ونفّذ 1976"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Eighteen years between the declaration and the covenant, and ten more before the covenant entered into force: principles first, obligations later.",
+   "ar": "تمانية عشر سنة بين الإعلان والعهد، وعشر سنين كمان لحد ما العهد دخل حيز التنفيذ: المبادئ الأول وبعدها الالتزامات."
+  }
+ ],
+ "mistakes": [
+  [
+   "Calling the declaration a binding treaty",
+   "It was issued as a resolution and was not binding as a treaty.",
+   "صدر كقرار وكان غير ملزم كمعاهدة."
+  ],
+  [
+   "Saying the Security Council adopted it",
+   "The General Assembly adopted it.",
+   "الجمعية العامة هي اللي اعتمدته."
+  ],
+  [
+   "Putting the place wrong",
+   "Paris, 10 December 1948.",
+   "باريس، 10 ديسمبر 1948."
+  ],
+  [
+   "Mixing the declaration with the covenant",
+   "The declaration is a resolution; the covenant is a binding treaty.",
+   "الإعلان قرار والعهد معاهدة ملزمة."
+  ],
+  [
+   "Giving the charter two pillars",
+   "Three: the declaration and two covenants.",
+   "ثلاثة: الإعلان وعهدان."
+  ],
+  [
+   "Putting the covenant's entry into force in 1966",
+   "Adopted 1966, in force 1976.",
+   "اعتُمد 1966 ودخل التنفيذ 1976."
+  ]
+ ],
+ "flash": [
+  [
+   "Who adopted the Universal Declaration?",
+   "مين اعتمد الإعلان العالمي؟",
+   "The UN General Assembly.",
+   "الجمعية العامة للأمم المتحدة."
+  ],
+  [
+   "When and where?",
+   "امتى وفين؟",
+   "10 December 1948, Paris.",
+   "10 ديسمبر 1948، باريس."
+  ],
+  [
+   "How many articles?",
+   "كام مادة؟",
+   "Thirty.",
+   "تلاتين."
+  ],
+  [
+   "What are the three pillars of the charter?",
+   "إيه ركائز الشرعة التلاتة؟",
+   "The declaration and the two covenants.",
+   "الإعلان والعهدان."
+  ],
+  [
+   "When was the ICCPR adopted?",
+   "امتى اعتُمد العهد المدني والسياسي؟",
+   "16 December 1966, in force 1976.",
+   "16 ديسمبر 1966، ونفّذ 1976."
+  ],
+  [
+   "What does Article 5 prohibit?",
+   "المادة 5 بتحظر إيه؟",
+   "Torture and cruel, inhuman or degrading treatment.",
+   "التعذيب والمعاملة القاسية أو المهينة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The Universal Declaration was adopted by",
+   "qAr": "الإعلان العالمي اعتمدته",
+   "opts": [
+    "the General Assembly",
+    "the Court of Justice",
+    "the Security Council",
+    "the Labour Organisation"
+   ],
+   "optAr": [
+    "الجمعية العامة",
+    "محكمة العدل",
+    "مجلس الأمن",
+    "منظمة العمل"
+   ],
+   "a": 0,
+   "ex": "A resolution of the General Assembly.",
+   "exAr": "قرار عن الجمعية العامة."
+  },
+  {
+   "q": "It was adopted in",
+   "qAr": "اعتُمد في",
+   "opts": [
+    "New York",
+    "Geneva",
+    "London",
+    "Paris"
+   ],
+   "optAr": [
+    "نيويورك",
+    "جنيف",
+    "لندن",
+    "باريس"
+   ],
+   "a": 3,
+   "ex": "10 December 1948, Paris.",
+   "exAr": "10 ديسمبر 1948، باريس."
+  },
+  {
+   "q": "The declaration was issued as",
+   "qAr": "الإعلان صدر في صورة",
+   "opts": [
+    "a binding treaty",
+    "a national law",
+    "a resolution of the General Assembly",
+    "a court ruling"
+   ],
+   "optAr": [
+    "معاهدة ملزمة",
+    "قانون وطني",
+    "قرار عن الجمعية العامة",
+    "حكم قضائي"
+   ],
+   "a": 2,
+   "ex": "Not binding as a treaty when issued.",
+   "exAr": "غير ملزم كمعاهدة عند صدوره."
+  },
+  {
+   "q": "Which article prohibits torture?",
+   "qAr": "أنهي مادة بتحظر التعذيب؟",
+   "opts": [
+    "Article 12",
+    "Article 3",
+    "Article 26",
+    "Article 5"
+   ],
+   "optAr": [
+    "المادة 12",
+    "المادة 3",
+    "المادة 26",
+    "المادة 5"
+   ],
+   "a": 3,
+   "ex": "Article 5 covers torture and degrading treatment.",
+   "exAr": "المادة 5 للتعذيب والمعاملة المهينة."
+  },
+  {
+   "q": "The International Bill of Rights has",
+   "qAr": "الشرعة الدولية فيها",
+   "opts": [
+    "four pillars",
+    "two pillars",
+    "five pillars",
+    "three pillars"
+   ],
+   "optAr": [
+    "أربع ركائز",
+    "ركيزتان",
+    "خمس ركائز",
+    "ثلاث ركائز"
+   ],
+   "a": 3,
+   "ex": "The declaration and the two covenants.",
+   "exAr": "الإعلان والعهدان."
+  },
+  {
+   "q": "The ICCPR entered into force in",
+   "qAr": "العهد المدني والسياسي دخل التنفيذ في",
+   "opts": [
+    "1989",
+    "1948",
+    "1966",
+    "1976"
+   ],
+   "optAr": [
+    "1989",
+    "1948",
+    "1966",
+    "1976"
+   ],
+   "a": 3,
+   "ex": "Adopted 1966, in force 1976.",
+   "exAr": "اعتُمد 1966 ونفّذ 1976."
+  }
+ ]
 }
 };
