@@ -237,7 +237,8 @@
       </figure>`;
       if (b.t === 'text') return `<div class="tx reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
       if (b.t === 'defs') return `<div class="defs a2 reveal">${b.items.map(d => `<div class="def"><span class="dh"><b><bdi dir="ltr">${d[0]}</bdi></b>${d[1] ? `<i><bdi dir="rtl">${d[1]}</bdi></i>` : ''}</span>${d[2] ? `<span class="en"><bdi dir="ltr">${d[2]}</bdi></span>` : ''}${d[3] ? `<span class="ar"><bdi dir="rtl">${d[3]}</bdi></span>` : ''}</div>`).join('')}</div>`;
-      if (b.t === 'steps') return `<ol class="dsteps a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`;
+      if (b.t === 'steps') { const sh = b.items.every(x => (x[0] || '').length <= 46 && (x[1] || '').length <= 46);
+        return `<ol class="dsteps${sh ? ' dsteps-short' : ''} a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`; }
       if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span><bdi dir="ltr">${b.head[0]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[0]}</bdi></i>` : ''}</span><span><bdi dir="ltr">${b.head[1]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[1]}</bdi></i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k"><bdi dir="ltr">${r[0]}</bdi>${r[2] ? `<i><bdi dir="rtl">${r[2]}</bdi></i>` : ''}</span><span class="v"><bdi dir="ltr">${r[1]}</bdi>${r[3] ? `<i><bdi dir="rtl">${r[3]}</bdi></i>` : ''}</span></div>`).join('')}</div>`;
       return '';
     }).join('')}</div>`;
