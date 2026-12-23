@@ -16363,5 +16363,603 @@ const LESSONS = {
    "exAr": "السرعة والعجلة زي ما هما و F = ma فالقوة بتتضاعف."
   }
  ]
+},
+"chem-l1": {
+ "titleAr": "الكربوهيدرات — المحاضرة الأولى",
+ "detail": "General Chemistry Lecture 1: Carbohydrates — the fuel and the formula, monosaccharide rings, the isomer family, reactions and tests, and the three disaccharides, with the exam must-know list",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Carbohydrates in five laps: the fuel and the formula, the rings of monosaccharides, the isomer family, the reactions and tests, then the three disaccharides. Every lap ends with the sentence the exam asks for.",
+   "ar": "الكربوهيدرات في خمس لفات: الوقود والصيغة، وحلقات السكريات الأحادية، وعائلة المتماكبات، والتفاعلات والاختبارات، وبعدها السكريات الثنائية الثلاثة. كل لفة بتخلص بالجملة اللي بيسألها الامتحان."
+  },
+  {
+   "t": "h",
+   "en": "Lap 1: the fuel and the formula",
+   "ar": "اللفة 1: الوقود والصيغة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Carbohydrate",
+     "الكربوهيدرات",
+     "Made of carbon, hydrogen and oxygen · general form Cn(H2O)n · the empirical formula is (CH2O)n",
+     "من الكربون والهيدروجين والأكسجين · الصيغة العامة Cn(H2O)n · والصيغة الأولية (CH2O)n"
+    ],
+    [
+     "Saccharide",
+     "ساكاريد",
+     "From the Latin for sugar, literally sweet sand · the word used for every sugar unit",
+     "من اللاتينية بمعنى سكر أي رمل حلو · الكلمة المستخدمة لكل وحدة سكر"
+    ],
+    [
+     "Where they come from",
+     "من أين تأتي",
+     "Plants build them by photosynthesis · respiration releases the energy back",
+     "النباتات بتبنيها بالبناء الضوئي · والتنفس بيحرر الطاقة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Photosynthesis: 6CO2 + 6H2O + energy gives C6H12O6 + 6O2",
+     "البناء الضوئي: 6CO2 + 6H2O + طاقة تعطي C6H12O6 + 6O2"
+    ],
+    [
+     "Count the atoms on both sides: C 6 = 6, H 12 = 12, O 18 = 18",
+     "عد الذرات على الجانبين: كربون 6 = 6، هيدروجين 12 = 12، أكسجين 18 = 18"
+    ],
+    [
+     "Respiration runs the equation backwards and releases the energy",
+     "التنفس بيمشي المعادلة بالعكس ويحرر الطاقة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Class",
+    "Size"
+   ],
+   "headAr": [
+    "القسم",
+    "الحجم"
+   ],
+   "rows": [
+    [
+     "Simple: monosaccharides",
+     "One sugar unit, e.g. glucose",
+     "بسيطة: أحادية",
+     "وحدة سكر واحدة مثل الجلوكوز"
+    ],
+    [
+     "Complex: disaccharides",
+     "Two sugar units, e.g. lactose and maltose",
+     "معقدة: ثنائية",
+     "وحدتين مثل اللاكتوز والمالتوز"
+    ],
+    [
+     "Complex: oligosaccharides",
+     "Up to 9 sugar units",
+     "معقدة: قليلة التعدد",
+     "حتى 9 وحدات"
+    ],
+    [
+     "Complex: polysaccharides",
+     "Up to 10,000 sugar units",
+     "معقدة: متعددة",
+     "حتى 10,000 وحدة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Lap 2: rings of monosaccharides",
+   "ar": "اللفة 2: حلقات السكريات الأحادية"
+  },
+  {
+   "t": "fig",
+   "src": "cl1-rings.png",
+   "cap": "Glucose closes into a six-membered pyranose ring; fructose into a five-membered furanose ring.",
+   "capAr": "الجلوكوز بيقفل على حلقة سداسية بيرانوز، والفركتوز على حلقة خماسية فيورانوز."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Hemiacetal",
+     "هيمي أسيتال",
+     "An OH and an OR on the same carbon · made from an aldehyde plus an alcohol · unstable on its own",
+     "هيدروكسيل وألكوكسي على نفس الكربون · من ألدهيد مع كحول · وغير ثابت لوحده"
+    ],
+    [
+     "Hemiketal",
+     "هيمي كيتال",
+     "The same arrangement starting from a ketone instead of an aldehyde",
+     "نفس الترتيب لكن من كيتون بدل الألدهيد"
+    ],
+    [
+     "Cyclic hemiacetal",
+     "هيمي أسيتال حلقي",
+     "Forms readily when the OH and the carbonyl sit in the same molecule, as in 4-hydroxypentanal",
+     "بيتكون بسهولة لما الهيدروكسيل والكربونيل في نفس الجزيء، زي 4-هيدروكسي بنتانال"
+    ],
+    [
+     "Pyranose",
+     "بيرانوز",
+     "The six-membered Haworth ring, as in glucose",
+     "الحلقة السداسية في تركيب هاورث، زي الجلوكوز"
+    ],
+    [
+     "Furanose",
+     "فيورانوز",
+     "The five-membered Haworth ring, as in fructose",
+     "الحلقة الخماسية في تركيب هاورث، زي الفركتوز"
+    ],
+    [
+     "Anomeric carbon",
+     "الكربون الأنوميري",
+     "C1 in an aldose · the carbon that carries the two options alpha and beta",
+     "الكربون الأول في الألدوز · الكربون اللي بيحمل الاختيارين ألفا وبيتا"
+    ],
+    [
+     "Chair and boat",
+     "الكرسي والقارب",
+     "Two shapes of the same ring · the chair is the more stable one",
+     "شكلين لنفس الحلقة · والكرسي هو الأكثر ثباتًا"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cl1-anomers.png",
+   "cap": "Same ring, only the OH on C1 moves: down is alpha, up is beta.",
+   "capAr": "نفس الحلقة، اللي بيتغير هو الهيدروكسيل على الكربون الأول: لتحت ألفا ولفوق بيتا."
+  },
+  {
+   "t": "warn",
+   "en": "Alpha and beta are not mirror images: they differ at one carbon only, the anomeric carbon, so they are anomers and not enantiomers.",
+   "ar": "ألفا وبيتا مش صورتين مرآة: بيختلفوا في كربون واحد بس هو الأنوميري، فهم أنوميران ومش متناظرين مرآتيين."
+  },
+  {
+   "t": "h",
+   "en": "Lap 3: the isomer family",
+   "ar": "اللفة 3: عائلة المتماكبات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Structural isomers: aldose against ketose, the C=O at the end or inside",
+     "متماكبات بنائية: ألدوز مقابل كيتوز، الكربونيل في الطرف أو في الداخل"
+    ],
+    [
+     "Stereoisomers: D and L, the OH on the right or on the left",
+     "متماكبات فراغية: دي وإل، الهيدروكسيل يمين أو يسار"
+    ],
+    [
+     "Optical: d(+) turns light right, l(-) turns it left, dl is a racemic tie",
+     "ضوئي: d(+) بيلف الضوء يمين، l(-) شمال، و dl مزيج راسيمي متعادل"
+    ],
+    [
+     "Epimers: one carbon differs, galactose at C-4 and mannose at C-2",
+     "متناظرات فوقية: كربون واحد مختلف، الجالاكتوز عند الرابع والمانوز عند الثاني"
+    ],
+    [
+     "Anomers: they differ at the anomeric carbon, C-1",
+     "أنوميرات: بيختلفوا عند الكربون الأنوميري الأول"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Aldose and ketose",
+     "ألدوز وكيتوز",
+     "Glucose carries the C=O at the end, fructose carries it inside · same formula, different arrangement",
+     "الجلوكوز كربونيله في الطرف والفركتوز في الداخل · نفس الصيغة وترتيب مختلف"
+    ],
+    [
+     "Polarimeter",
+     "البولاريميتر",
+     "Light passes through the sugar solution and its plane turns right or left",
+     "الضوء بيعدي في محلول السكر فيلف مستواه يمين أو شمال"
+    ],
+    [
+     "Epimer",
+     "متناظر فوقي",
+     "Two sugars that differ at exactly one carbon · galactose is the C-4 epimer of glucose, mannose the C-2 epimer",
+     "سكرين بيختلفوا في كربون واحد بس · الجالاكتوز عند الرابع والمانوز عند الثاني"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Lap 4: reactions and tests",
+   "ar": "اللفة 4: التفاعلات والاختبارات"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Test",
+    "What happens"
+   ],
+   "headAr": [
+    "الاختبار",
+    "بيحصل إيه"
+   ],
+   "rows": [
+    [
+     "Molisch and Seliwanoff",
+     "Strong acid removes 3 H2O and gives a furfural derivative, which colours with a phenolic compound",
+     "موليش وسيليوانوف",
+     "حمض قوي بينزع 3 ماء ويعطي مشتق فورفورال، وبيتلون مع مركب فينولي"
+    ],
+    [
+     "Benedict and Fehling",
+     "In alkali the sugar forms an enediol, Cu2+ is reduced and red Cu2O precipitates",
+     "بنديكت وفهلنج",
+     "في القلوي بيتكون إينديول، النحاس بيختزل وراسب أحمر"
+    ],
+    [
+     "Osazone",
+     "Phenylhydrazine gives yellow crystals, but only with reducing sugars",
+     "الأوزازون",
+     "فينيل هيدرازين بيدي بلورات صفراء، مع السكريات المختزلة بس"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Enediol switch",
+     "مفتاح الإينديول",
+     "In alkali glucose, fructose and mannose interconvert through an enediol · shifting hydrogen is tautomerization",
+     "في القلوي الجلوكوز والفركتوز والمانوز بيتحولوا لبعض عبر إينديول · وانتقال الهيدروجين تحول توتومري"
+    ],
+    [
+     "Oxidation products",
+     "نواتج الأكسدة",
+     "Aldonic acid with hydrobromous reagent (gluconic), saccharic or aldaric with HNO3 (glucosaccharic), uronic with enzymes (glucuronic)",
+     "ألدونيك بالهيدروبروموس (جلوكونيك)، وساكاريك أو ألداريك بحمض النيتريك، ويورونيك بالإنزيمات (جلوكورونيك)"
+    ],
+    [
+     "Sugar alcohols",
+     "كحولات سكرية",
+     "Sorbitol, mannitol, dulcitol and ribitol come from reduction",
+     "السوربيتول والمانيتول والدولسيتول والريبيتول من الاختزال"
+    ],
+    [
+     "Osazone crystals",
+     "بلورات الأوزازون",
+     "Glucosazone gives needles, maltosazone sunflower petals, lactosazone a cotton ball",
+     "جلوكوزازون إبر، ومالتوزازون بتلات عباد الشمس، ولاكتوزازون كرة قطنية"
+    ],
+    [
+     "Glycoside bond",
+     "رابطة الجليكوسيد",
+     "O- or N-glycosidic · alpha points down and beta points up",
+     "أكسجينية أو نيتروجينية · ألفا لتحت وبيتا لفوق"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "Glucose, fructose and mannose give the same osazone because the lower four carbons are identical; sucrose gives none, because it has no free anomeric carbon.",
+   "ar": "الجلوكوز والفركتوز والمانوز بيدّوا نفس الأوزازون لأن الأربع كربونات السفلية متطابقة، والسكروز مش بيدي حاجة لأنه مفيهوش كربون أنوميري حر."
+  },
+  {
+   "t": "h",
+   "en": "Lap 5: the three disaccharides",
+   "ar": "اللفة 5: السكريات الثنائية الثلاثة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Monosaccharide plus monosaccharide",
+     "سكر أحادي مع سكر أحادي"
+    ],
+    [
+     "Dehydration loses one H2O between two hydroxyls",
+     "نزع الماء بين مجموعتي هيدروكسيل"
+    ],
+    [
+     "A glycosidic bond forms, and hydrolysis breaks it back",
+     "تتكون رابطة جليكوسيدية والتحلل المائي بيكسرها"
+    ],
+    [
+     "The anomeric carbon carries the most reactive OH, C1 in an aldose",
+     "الكربون الأنوميري فيه أنشط هيدروكسيل، وهو الأول في الألدوز"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cl1-bonds.png",
+   "cap": "Four bonds side by side: maltose alpha(1-4), cellobiose beta(1-4), lactose beta(1-4), sucrose alpha,beta-1,2.",
+   "capAr": "أربع روابط جنب بعض: مالتوز ألفا 1-4، وسيلوبيوز بيتا 1-4، ولاكتوز بيتا 1-4، وسكروز ألفا وبيتا 1-2."
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Sugar",
+    "What it is"
+   ],
+   "headAr": [
+    "السكر",
+    "إيه هو"
+   ],
+   "rows": [
+    [
+     "Maltose",
+     "Malt sugar from starch breakdown · glucose + glucose · alpha(1-4) · reducing",
+     "المالتوز",
+     "سكر الشعير من تكسير النشا · جلوكوز + جلوكوز · ألفا 1-4 · مختزل"
+    ],
+    [
+     "Lactose",
+     "Milk sugar · glucose + galactose · beta(1-4) · reducing · hydrolysed by lactase",
+     "اللاكتوز",
+     "سكر الحليب · جلوكوز + جالاكتوز · بيتا 1-4 · مختزل · بيتحلل باللاكتيز"
+    ],
+    [
+     "Sucrose",
+     "Table sugar · glucose + fructose · alpha,beta-1,2 · non-reducing · hydrolysed by sucrase or invertase",
+     "السكروز",
+     "سكر المائدة · جلوكوز + فركتوز · ألفا وبيتا 1-2 · غير مختزل · بيتحلل بالسكراز أو الإنفرتيز"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Reducing sugar",
+     "سكر مختزل",
+     "Has a free anomeric carbon, so it opens, forms an enediol and gives the red Cu2O with Benedict's",
+     "عنده كربون أنوميري حر، فبيفتح ويعطي إينديول وراسب أحمر مع بنديكت"
+    ],
+    [
+     "Non-reducing sugar",
+     "سكر غير مختزل",
+     "Both anomeric carbons are tied in the glycosidic bond, as in sucrose, so nothing opens and no red appears",
+     "الكربونين الأنوميريين مربوطين في الرابطة الجليكوسيدية زي السكروز، فمفيش فتح ومفيش أحمر"
+    ],
+    [
+     "Sugar cane and beet",
+     "قصب السكر والبنجر",
+     "Table sugar comes from cane at about 20% by mass, or from beets at about 15%",
+     "سكر المائدة من القصب حوالي 20% بالكتلة أو من البنجر حوالي 15%"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Exam must-know",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Empirical formula (CH2O)n, made by photosynthesis",
+     "الصيغة الأولية (CH2O)n، وبتتكون بالبناء الضوئي"
+    ],
+    [
+     "Aldehyde + alcohol gives hemiacetal; ketone + alcohol gives hemiketal",
+     "ألدهيد + كحول = هيمي أسيتال، وكيتون + كحول = هيمي كيتال"
+    ],
+    [
+     "The anomeric carbon is C1 in an aldose, and alpha and beta are anomers",
+     "الكربون الأنوميري هو الأول في الألدوز، وألفا وبيتا أنوميران"
+    ],
+    [
+     "Epimers of glucose: galactose at C-4, mannose at C-2",
+     "متناظرات الجلوكوز: الجالاكتوز عند الرابع والمانوز عند الثاني"
+    ],
+    [
+     "Maltose glucose+glucose alpha(1-4) reducing · lactose glucose+galactose beta(1-4) reducing · sucrose glucose+fructose alpha,beta-1,2 non-reducing",
+     "مالتوز ولاكتوز مختزلين، والسكروز غير مختزل"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "One line in the source deck is titled Aldonic but shows glucuronic acid; treat uronic acid as the enzyme-made product used in detoxification, and check that title with the doctor before the exam.",
+   "ar": "في الديك سطر عنوانه ألدونيك لكن الرسم بيوضح الجلوكورونيك؛ اعتبر اليورونيك هو الناتج الإنزيمي المستخدم في إزالة السموم، وراجع العنوان ده مع الدكتور قبل الامتحان."
+  }
+ ],
+ "mistakes": [
+  [
+   "Sucrose is a reducing sugar",
+   "It is non-reducing: both anomeric carbons are tied in the glycosidic bond.",
+   "السكروز غير مختزل لأن الكربونين الأنوميريين مربوطين."
+  ],
+  [
+   "Alpha and beta are enantiomers",
+   "They differ at C1 only, so they are anomers.",
+   "بيختلفوا عند الأول بس، فهم أنوميران."
+  ],
+  [
+   "Galactose differs from glucose at C-2",
+   "Galactose is the C-4 epimer; mannose is the C-2 epimer.",
+   "الجالاكتوز عند الرابع والمانوز عند الثاني."
+  ],
+  [
+   "Sucrose gives an osazone",
+   "Only reducing sugars form osazones.",
+   "السكريات المختزلة بس بتكوّن أوزازون."
+  ],
+  [
+   "Mixing up pyranose and furanose",
+   "Pyranose is the six-membered ring of glucose, furanose the five-membered ring of fructose.",
+   "بيرانوز حلقة الجلوكوز السداسية وفيورانوز حلقة الفركتوز الخماسية."
+  ],
+  [
+   "Reading alpha and beta as D and L",
+   "Alpha and beta are about the OH direction on C1; D and L are about the whole molecule's mirror form.",
+   "ألفا وبيتا عن اتجاه الهيدروكسيل على الأول، ودي وإل عن صورة المرآة للجزيء كله."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the empirical formula of carbohydrates?",
+   "إيه الصيغة الأولية للكربوهيدرات؟",
+   "(CH2O)n, and the general form is Cn(H2O)n.",
+   "‎(CH2O)n والصيغة العامة Cn(H2O)n."
+  ],
+  [
+   "What makes a cyclic hemiacetal form so easily?",
+   "إيه اللي بيخلي الهيمي أسيتال الحلقي يتكون بسهولة؟",
+   "The OH and the carbonyl are in the same molecule, so they react with each other.",
+   "الهيدروكسيل والكربونيل في نفس الجزيء فبيتفاعلوا مع بعض."
+  ],
+  [
+   "Which carbon is anomeric in glucose?",
+   "أنهي كربون هو الأنوميري في الجلوكوز؟",
+   "C1, the one that came from the carbonyl carbon.",
+   "الأول، اللي كان كربون الكربونيل."
+  ],
+  [
+   "Why does sucrose not reduce Benedict's?",
+   "ليه السكروز مش بيختزل بنديكت؟",
+   "Both anomeric carbons are used in the glycosidic bond, so no free ring can open.",
+   "الكربونين الأنوميريين مستخدمين في الرابطة فمفيش حلقة حرة تفتح."
+  ],
+  [
+   "Which sugars give the same osazone?",
+   "أنهي سكريات بتدي نفس الأوزازون؟",
+   "Glucose, fructose and mannose, because their lower four carbons match.",
+   "الجلوكوز والفركتوز والمانوز لأن الأربع كربونات السفلية متطابقة."
+  ],
+  [
+   "What does alpha(1-4) tell you?",
+   "الرمز ألفا 1-4 بيقولك إيه؟",
+   "The anomeric configuration and the two carbons joined by the bond.",
+   "الشكل الأنوميري والكربونين المرتبطين بالرابطة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The empirical formula used for carbohydrates is",
+   "qAr": "الصيغة الأولية المستخدمة للكربوهيدرات",
+   "opts": [
+    "(CH2O)n",
+    "(C2H4O)n",
+    "C6H12O6",
+    "CnH2n"
+   ],
+   "optAr": [
+    "‎(CH2O)n",
+    "(C2H4O)n",
+    "C6H12O6",
+    "CnH2n"
+   ],
+   "a": 0,
+   "ex": "The general ratio of C, H and O is (CH2O)n.",
+   "exAr": "النسبة العامة للكربون والهيدروجين والأكسجين (CH2O)n."
+  },
+  {
+   "q": "Carbohydrates form in plants mainly by",
+   "qAr": "الكربوهيدرات بتتكون في النباتات أساسًا بـ",
+   "opts": [
+    "condensation of two sugars",
+    "respiration",
+    "photosynthesis",
+    "hydrolysis"
+   ],
+   "optAr": [
+    "تكثف سكرين",
+    "التنفس",
+    "البناء الضوئي",
+    "التحلل المائي"
+   ],
+   "a": 2,
+   "ex": "Photosynthesis uses CO2, water and energy.",
+   "exAr": "البناء الضوئي بيستخدم ثاني أكسيد الكربون والماء والطاقة."
+  },
+  {
+   "q": "A hemiacetal has",
+   "qAr": "الهيمي أسيتال فيه",
+   "opts": [
+    "a glycosidic bond",
+    "an OH and an OR on the same carbon",
+    "a carboxyl and an amino group",
+    "two OH on adjacent carbons"
+   ],
+   "optAr": [
+    "رابطة جليكوسيدية",
+    "هيدروكسيل وألكوكسي على نفس الكربون",
+    "كربوكسيل وأمين",
+    "هيدروكسيلان على كربونين متجاورين"
+   ],
+   "a": 1,
+   "ex": "Aldehyde plus alcohol puts OH and OR on one carbon.",
+   "exAr": "ألدهيد مع كحول بيحط هيدروكسيل وألكوكسي على كربون واحد."
+  },
+  {
+   "q": "Alpha and beta forms of a cyclic sugar are",
+   "qAr": "الشكلان ألفا وبيتا للسكر الحلقي هما",
+   "opts": [
+    "enantiomers",
+    "structural isomers",
+    "anomers differing at C1",
+    "functional-group isomers"
+   ],
+   "optAr": [
+    "متناظران مرآتيان",
+    "متماكبان بنائيان",
+    "أنوميران يختلفان عند الأول",
+    "متماكبان وظيفيان"
+   ],
+   "a": 2,
+   "ex": "They differ at the anomeric carbon only.",
+   "exAr": "بيختلفوا عند الكربون الأنوميري بس."
+  },
+  {
+   "q": "Maltose is built from",
+   "qAr": "المالتوز بيتبني من",
+   "opts": [
+    "fructose + galactose",
+    "glucose + fructose",
+    "glucose + glucose",
+    "glucose + galactose"
+   ],
+   "optAr": [
+    "فركتوز + جالاكتوز",
+    "جلوكوز + فركتوز",
+    "جلوكوز + جلوكوز",
+    "جلوكوز + جالاكتوز"
+   ],
+   "a": 2,
+   "ex": "Two glucose rings joined alpha(1-4).",
+   "exAr": "حلقتين جلوكوز برابطة ألفا 1-4."
+  },
+  {
+   "q": "Sucrose is non-reducing because",
+   "qAr": "السكروز غير مختزل لأن",
+   "opts": [
+    "it contains no oxygen",
+    "both anomeric carbons are tied in the bond",
+    "it has no hydroxyl groups",
+    "it cannot be hydrolysed"
+   ],
+   "optAr": [
+    "مفيهوش أكسجين",
+    "الكربونين الأنوميريين مربوطين في الرابطة",
+    "مفيهوش هيدروكسيل",
+    "مش بيتحلل"
+   ],
+   "a": 1,
+   "ex": "With no free anomeric carbon the ring cannot open.",
+   "exAr": "من غير كربون أنوميري حر الحلقة مش بتفتح."
+  }
+ ]
 }
 };
