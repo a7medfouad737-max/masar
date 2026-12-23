@@ -28302,5 +28302,428 @@ const LESSONS = {
    "exAr": "التكنولوجيا والتشريعات بتيجي من برّه."
   }
  ]
+},
+"quality-l8": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 8",
+ "detail": "Introduction to Quality, Lecture 8, the Case File: planning levels and the ten-step cycle, the business model and the indicator chain, the four boxes of SWOT, the eight internal elements, PEST and the specific forces, then building the plan with the gap analysis and the two axes",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Case File: today's case is the university's plan, and four evidence files close it. Planning levels and the ten-step strategic cycle, the business model and the critical success indicators, SWOT with its four boxes, the eight elements of the internal environment, the general and specific forces outside, then building the plan with the gap analysis and the two axes of the standards.",
+   "ar": "ملف القضية: قضية اليوم خطة الجامعة، وأربع ملفات أدلة بتقفلها. مستويات التخطيط ودورة الإدارة الاستراتيجية بعشر خطوات، والنموذج الاستراتيجي ومؤشرات النجاح الحاسمة، والتحليل الرباعي بخاناته الأربع، وعناصر البيئة الداخلية التمانية، والقوى العامة والنوعية في الخارج، وبعدها بناء الخطة بتحليل الفجوة ومحوري المعايير."
+  },
+  {
+   "t": "h",
+   "en": "File 1: the map and the cycle",
+   "ar": "الملف 1: الخريطة والدورة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Strategic planning",
+     "التخطيط الاستراتيجي",
+     "A long-range plan: five years or more",
+     "خطة بعيدة المدى: خمس سنوات أو أكتر"
+    ],
+    [
+     "Operational planning",
+     "التخطيط التشغيلي",
+     "A short-range plan: one year",
+     "خطة قصيرة المدى: سنة واحدة"
+    ],
+    [
+     "The levels",
+     "المستويات",
+     "The ministry or university strategy, then the college strategy, then the scientific departments, then the administrative units",
+     "استراتيجية الوزارة أو الجامعة، ثم الكلية، ثم الأقسام العلمية، ثم الوحدات الإدارية"
+    ],
+    [
+     "The cycle",
+     "الدورة",
+     "Ten steps in order: planning for planning, monitoring the environment, reviewing the values, the mission, the vision, the business model, the critical success indicators, the strategic objectives, the strategic plan, then implementation and evaluation",
+     "عشر خطوات بالترتيب: التخطيط للتخطيط، ومراقبة البيئة، واستعراض القيم، والرسالة، والرؤية، ونموذج العمل، ومؤشرات النجاح الحاسمة، والأهداف الاستراتيجية، والخطة، ثم التنفيذ والتقويم"
+    ],
+    [
+     "The business model",
+     "النموذج الاستراتيجي",
+     "From the vision down to a SWOT study for each field: vision, fields of work, strategic business units, critical success indicators, then SWOT per field",
+     "من الرؤية لحد دراسة SWOT لكل مجال: الرؤية، ومجالات العمل، ووحدات العمل الاستراتيجية، ومؤشرات النجاح الحاسمة، ثم SWOT لكل مجال"
+    ],
+    [
+     "The indicator chain",
+     "سلسلة المؤشرات",
+     "Vision and mission, strategic plans, annual plans, objectives, then indicators · with four scorecard sides: financial, customers, internal processes, learning and growth",
+     "الرؤية والرسالة، والخطط الاستراتيجية، والخطط السنوية، والأهداف، ثم المؤشرات · بأربعة أوجه: المالية والعملاء والعمليات الداخلية والتعلم والنمو"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 2: the four boxes of SWOT",
+   "ar": "الملف 2: خانات التحليل الرباعي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Diagnosis",
+     "التشخيص",
+     "Studying and analysing the internal and external environmental variables and the factors that affect the institution's performance or its competitiveness",
+     "دراسة وتحليل المتغيرات البيئية الداخلية والخارجية والعوامل اللي بتأثر على أداء المؤسسة أو قدرتها التنافسية"
+    ],
+    [
+     "Strengths",
+     "نقاط القوة",
+     "Permanent internal capabilities that help exploit the available opportunities and resist the threats: what are we good at, what are our resources, why do we exist, how do competitors see us",
+     "إمكانيات داخلية دائمة تساعد على استغلال الفرص ومقاومة التهديدات: في إيه بنجيده، وإيه مصادرنا، وليه إحنا موجودين، والمنافسون بيشوفونا إزاي"
+    ],
+    [
+     "Weaknesses",
+     "نقاط الضعف",
+     "Any internal conditions that hinder or reduce the institution's ability to exploit opportunities: where are the shortfalls",
+     "أي ظروف داخلية بتعيق أو بتقلل قدرة المؤسسة على استغلال الفرص: فين مواطن القصور"
+    ],
+    [
+     "Opportunities",
+     "الفرص",
+     "External conditions or trends with a positive effect: what outside changes will help us improve the college's reality",
+     "ظروف أو اتجاهات خارجية تأثيرها إيجابي: إيه التغيرات الخارجية اللي هتساعدنا نحسن واقع الكلية"
+    ],
+    [
+     "Threats",
+     "التهديدات",
+     "External conditions or trends with a negative effect: what future factors and changes affect the college",
+     "ظروف أو اتجاهات خارجية تأثيرها سلبي: إيه العوامل والتغيرات المستقبلية اللي بتأثر على الكلية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Weakness is inside and threat is outside; opportunities are external conditions the institution catches, not something it manufactures.",
+   "ar": "الضعف جوّه والتهديد برّه، والفرص ظروف خارجية المؤسسة بتلتقطها مش بتصنعها."
+  },
+  {
+   "t": "h",
+   "en": "File 3: the eight internal elements",
+   "ar": "الملف 3: عناصر البيئة الداخلية التمانية"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The organisational structure: how management distributes work, responsibilities and authority, defines relations and sets coordination and communication tools",
+     "الهيكل التنظيمي: إزاي الإدارة بتوزع الأعمال والمسؤوليات والسلطات وتحدد العلاقات وأدوات التنسيق والاتصال"
+    ],
+    [
+     "Human resources: the workforce structure, selection and appointment, training and development",
+     "الموارد البشرية: هيكل القوى العاملة، ونظم الاختيار والتعيين، والتدريب والتطوير"
+    ],
+    [
+     "Philosophy and management style: the binding direction, where top management sets a strategic vision binding on everyone, or the adaptive one that reacts to problems",
+     "الفلسفة والأسلوب الإداري: الاتجاه الملزم بوضع الإدارة العليا رؤية ملزمة للجميع، أو التكيفي اللي بيتفاعل مع المشكلات"
+    ],
+    [
+     "Administrative and information systems: rules and regulations, documentation and data retrieval, and communication and reporting systems",
+     "النظم الإدارية والمعلوماتية: اللوائح والنماذج، والتوثيق واسترجاع البيانات، ونظم الاتصالات والتقارير"
+    ],
+    [
+     "Service delivery tools and methods: buildings and laboratories, and the teaching, learning and training methods with academic standards and programmes",
+     "أدوات وأساليب تقديم الخدمة: المباني والمعامل، وأساليب التعليم والتعلم والتدريب بمعايير وبرامج"
+    ],
+    [
+     "Financial resources: adequacy for the size of activity, good use of resources, and the appropriate cost",
+     "الموارد المالية: كفاية الموارد لحجم النشاط، وحسن استغلالها، والتكلفة المناسبة"
+    ],
+    [
+     "Shared values: what is acceptable and what is rejected, and what is ethical and what is not",
+     "القيم المشتركة: إيه المقبول وإيه المرفوض، وإيه أخلاقي وإيه غير أخلاقي"
+    ],
+    [
+     "Internal quality systems: is there an integrated quality system, continuous self-evaluation, indicators, and comparison of results across periods",
+     "نظم الجودة الداخلية: هل فيه نظام متكامل، وتقويم ذاتي مستمر، ومؤشرات، ومقارنة نتائج عبر فترات"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 3 continued: the outside",
+   "ar": "الملف 3 تكملة: الخارج"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The external environment",
+     "البيئة الخارجية",
+     "The forces and conditions around the institution: general forces affecting every institution, and specific forces for its field",
+     "القوى والظروف المحيطة بالمؤسسة: قوى عامة بتأثر على كل المؤسسات، وقوى نوعية لمجال عملها"
+    ],
+    [
+     "The general forces",
+     "القوى العامة",
+     "Four, known as PEST: political and legal, economic, social, and technological",
+     "أربعة معروفة بـPEST: سياسية وقانونية، واقتصادية، واجتماعية، وتكنولوجية"
+    ],
+    [
+     "The specific forces",
+     "القوى النوعية",
+     "Parents, the university education system, partners, unions and alliances, national and international accreditation bodies, and the community",
+     "أولياء الأمور، ونظام التعليم الجامعي، والشركاء، والنقابات والتحالفات، وهيئات الاعتماد، والمجتمع"
+    ],
+    [
+     "The purpose",
+     "الغرض",
+     "Knowing the available opportunities to exploit them and anticipating the threats",
+     "معرفة الفرص المتاحة لاستغلالها واستباق التهديدات"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "File 4: building the plan",
+   "ar": "الملف 4: بناء الخطة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Form a team to prepare the plan",
+     "تشكيل فريق لإعداد الخطة"
+    ],
+    [
+     "Analyse the internal and external environment",
+     "تحليل البيئة الداخلية والخارجية"
+    ],
+    [
+     "Set a clear future vision, then translate it into a mission",
+     "وضع رؤية واضحة ومستقبلية، ثم ترجمتها لرسالة"
+    ],
+    [
+     "Define the institutional objectives and the strategic objectives",
+     "تحديد الأهداف المؤسسية والأهداف الاستراتيجية"
+    ],
+    [
+     "Then the gap analysis and the future plan for continuous development",
+     "وبعدها تحليل الفجوة والخطة المستقبلية للتطوير المستمر"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The plan's elements",
+     "عناصر الخطة",
+     "An introduction to the institution, the internal analysis, the external analysis, its distinguishing features, the relative weight of the environmental factors, the gap analysis, and the strategic objectives",
+     "مقدمة عن المؤسسة، وتحليل داخلي، وتحليل خارجي، والسمات المميزة، والوزن النسبي لعوامل البيئة، وتحليل الفجوة، والأهداف الاستراتيجية"
+    ],
+    [
+     "Gap analysis",
+     "تحليل الفجوة",
+     "Identifying the differences between the current state and the target state, the negative effects of each gap, the activities needed to cross it, and the solutions and mechanisms",
+     "تحديد الفروق بين الوضع الحالي والمستهدف، والآثار السلبية لكل فجوة، والأنشطة اللازمة لتجاوزها، والحلول والآليات"
+    ],
+    [
+     "The design system",
+     "منظومة التصميم",
+     "SWOT of the environment, then vision, mission, objectives and values, then the gap analysis, then the future plan for continuous development",
+     "SWOT للبيئة، ثم الرؤية والرسالة والأهداف والقيم، ثم تحليل الفجوة، ثم الخطة المستقبلية للتطوير"
+    ],
+    [
+     "The two axes",
+     "المحوران",
+     "Institutional capacity with six standards, and educational effectiveness with four",
+     "القدرة المؤسسية بستة معايير، والفاعلية التعليمية بأربعة"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Calling a weakness a threat",
+   "Weakness is internal and threat is external.",
+   "الضعف داخلي والتهديد خارجي."
+  ],
+  [
+   "Saying the institution creates opportunities",
+   "Opportunities are external conditions the institution catches.",
+   "الفرص ظروف خارجية المؤسسة بتلتقطها."
+  ],
+  [
+   "Taking SWOT for the four general forces",
+   "The general forces are PEST: political, economic, social, technological.",
+   "القوى العامة هي PEST مش SWOT."
+  ],
+  [
+   "Counting the internal elements wrong",
+   "There are eight, and the first is the organisational structure.",
+   "تمانينة، وأولهم الهيكل التنظيمي."
+  ],
+  [
+   "Mixing the two planning durations",
+   "Strategic is five years or more; operational is one year.",
+   "الاستراتيجي خمس سنوات أو أكتر والتشغيلي سنة."
+  ],
+  [
+   "Reading gap analysis as a competitor comparison",
+   "It compares the current state with the target state.",
+   "بيتقارن الوضع الحالي بالمستهدف."
+  ]
+ ],
+ "flash": [
+  [
+   "How long is strategic planning?",
+   "مدة التخطيط الاستراتيجي؟",
+   "Five years or more, against one year for operational.",
+   "خمس سنوات أو أكتر، مقابل سنة للتشغيلي."
+  ],
+  [
+   "What is PEST?",
+   "إيه هي PEST؟",
+   "The four general forces: political, economic, social, technological.",
+   "القوى العامة الأربع: سياسية واقتصادية واجتماعية وتكنولوجية."
+  ],
+  [
+   "How many internal environment elements?",
+   "كام عنصر للبيئة الداخلية؟",
+   "Eight, starting with the organisational structure.",
+   "تمانينة، وأولهم الهيكل التنظيمي."
+  ],
+  [
+   "What are the critical success indicators abbreviated to?",
+   "مؤشرات النجاح الحاسمة اختصارها إيه؟",
+   "CSI.",
+   "CSI."
+  ],
+  [
+   "What does gap analysis compare?",
+   "تحليل الفجوة بيقارن إيه؟",
+   "The current state with the target state.",
+   "الوضع الحالي بالوضع المستهدف."
+  ],
+  [
+   "What are the two axes of the standards?",
+   "إيه محوري المعايير؟",
+   "Institutional capacity with six, educational effectiveness with four.",
+   "القدرة المؤسسية بستة، والفاعلية التعليمية بأربعة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Strategic planning lasts",
+   "qAr": "التخطيط الاستراتيجي مدته",
+   "opts": [
+    "three months",
+    "five years or more",
+    "ten years",
+    "one year"
+   ],
+   "optAr": [
+    "ثلاثة أشهر",
+    "خمس سنوات أو أكتر",
+    "عشر سنوات",
+    "سنة"
+   ],
+   "a": 1,
+   "ex": "Operational is the one-year plan.",
+   "exAr": "التشغيلي خطة سنة."
+  },
+  {
+   "q": "Which belongs to the internal environment?",
+   "qAr": "أنهي واحد من البيئة الداخلية؟",
+   "opts": [
+    "threats",
+    "opportunities",
+    "weaknesses",
+    "political forces"
+   ],
+   "optAr": [
+    "التهديدات",
+    "الفرص",
+    "نقاط الضعف",
+    "القوى السياسية"
+   ],
+   "a": 2,
+   "ex": "Weakness is inside, the rest are outside.",
+   "exAr": "الضعف جوّه، والباقي برّه."
+  },
+  {
+   "q": "The general forces are known as",
+   "qAr": "القوى العامة تُعرف باسم",
+   "opts": [
+    "SWOT",
+    "PEST",
+    "CSI",
+    "LOB"
+   ],
+   "optAr": [
+    "SWOT",
+    "PEST",
+    "CSI",
+    "LOB"
+   ],
+   "a": 1,
+   "ex": "Political, economic, social, technological.",
+   "exAr": "سياسية واقتصادية واجتماعية وتكنولوجية."
+  },
+  {
+   "q": "The number of internal environment elements is",
+   "qAr": "عدد عناصر البيئة الداخلية",
+   "opts": [
+    "seven",
+    "six",
+    "eight",
+    "ten"
+   ],
+   "optAr": [
+    "سبعة",
+    "ستة",
+    "ثمانية",
+    "عشرة"
+   ],
+   "a": 2,
+   "ex": "Structure first, then resources, philosophy and the rest.",
+   "exAr": "الهيكل الأول، وبعده الموارد والفلسفة والباقي."
+  },
+  {
+   "q": "The first internal element analysed is",
+   "qAr": "أول عنصر بيتحلل في البيئة الداخلية",
+   "opts": [
+    "the organisational structure",
+    "quality systems",
+    "financial resources",
+    "shared values"
+   ],
+   "optAr": [
+    "الهيكل التنظيمي",
+    "نظم الجودة",
+    "الموارد المالية",
+    "القيم المشتركة"
+   ],
+   "a": 0,
+   "ex": "Structure comes first.",
+   "exAr": "الهيكل بييجي الأول."
+  },
+  {
+   "q": "Gap analysis compares",
+   "qAr": "تحليل الفجوة بيقارن",
+   "opts": [
+    "the inside with the outside",
+    "the institution with its competitor",
+    "the current state with the target state",
+    "the past with the present"
+   ],
+   "optAr": [
+    "الداخل بالخارج",
+    "المؤسسة بالمنافس",
+    "الوضع الحالي بالمستهدف",
+    "الماضي بالحاضر"
+   ],
+   "a": 2,
+   "ex": "The target state is the destination.",
+   "exAr": "الوضع المستهدف هو الوجهة."
+  }
+ ]
 }
 };
