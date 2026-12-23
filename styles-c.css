@@ -469,3 +469,6 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
 .dock-b{flex-direction:column;gap:1px;width:66px;padding:6px 4px}
 .dock-b .dl{font-size:9px;font-weight:900;color:var(--ink-soft);line-height:1}
 .dock-b i:empty{display:none}
+/* الدرج بيتفتح بالكلاس على نفسه (لأنه بره body) */
+.drawer.open{transform:translateX(0)}
+.scrim.open{opacity:1;pointer-events:auto}

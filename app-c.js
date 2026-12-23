@@ -134,8 +134,8 @@
     document.documentElement.appendChild(host);
 
     const drawer = $('#drawer'), scrim = $('#scrim');
-    const open = () => { document.body.classList.add('nav-open'); drawer.setAttribute('aria-hidden', 'false'); };
-    const close = () => { document.body.classList.remove('nav-open'); drawer.setAttribute('aria-hidden', 'true'); };
+    const open = () => { document.body.classList.add('nav-open'); drawer.classList.add('open'); scrim.classList.add('open'); drawer.setAttribute('aria-hidden', 'false'); };
+    const close = () => { document.body.classList.remove('nav-open'); drawer.classList.remove('open'); scrim.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); };
     $('#burger').onclick = open;
     $('#dclose').onclick = close;
     scrim.onclick = close;
