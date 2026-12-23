@@ -33292,5 +33292,505 @@ const LESSONS = {
    "exAr": "أجزاء الجسم باثولوجية."
   }
  ]
+},
+"infection-l7": {
+ "titleAr": "مكافحة العدوى — المحاضرة 7",
+ "detail": "Infection Control, Lecture 7, superbug seas: antimicrobial resistance defined and how it happens, selective pressure and beta-lactam resistance, the causes and the patient advice, the food chain and veterinary use, the wastewater cycle and its treatments, the beta-lactams with penicillins and cephalosporins, and what infection control does for AMR",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Superbug seas: antimicrobial resistance across five islands. How microorganisms learn to resist the drugs designed to kill them, the selective pressure that picks the survivors, the causes behind it and what the patient should do, the food chain and the farms, the wastewater cycle that carries resistance back to people, and the beta-lactams with the penicillin and cephalosporin families.",
+   "ar": "بحار الجراثيم المقاومة: مقاومة مضادات الميكروبات عبر خمس جزر. إزاي الميكروبات بتتعلم تقاوم الأدوية المصممة لقتلها، والضغط الانتقائي اللي بيكسب الناجين، والأسباب اللي وراها واللي المفروض يعمله المريض، وسلسلة الغذاء والمزارع، ودورة مياه الصرف اللي بترجع المقاومة للناس، والبيتا لاكتام بعائلتي البنسلينات والسيفالوسبورينات."
+  },
+  {
+   "t": "h",
+   "en": "Island 1: what AMR is",
+   "ar": "الجزيرة 1: يعني إيه مقاومة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "AMR",
+     "مقاومة مضادات الميكروبات",
+     "Microorganisms such as bacteria, viruses, fungi and parasites develop the ability to resist the drugs designed to kill them or stop their growth",
+     "الميكروبات زي البكتيريا والفيروسات والفطريات والطفيليات بتكتسب القدرة على مقاومة الأدوية المصممة لقتلها أو إيقاف نموها"
+    ],
+    [
+     "The consequence",
+     "النتيجة",
+     "The resistant microorganisms survive, multiply and spread, so infections become harder to treat",
+     "الميكروبات المقاومة بتنجو وتتكاثر وتنتشر، فتصعب معالجة العدوى"
+    ],
+    [
+     "How it happens",
+     "إزاي بيحصل",
+     "Antimicrobials are used to treat infections, some microorganisms develop genetic changes that help them survive, the resistant ones survive while the others die, and they multiply and spread",
+     "المضادات بتستخدم لعلاج العدوى، وبعض الميكروبات بتطور تغيرات جينية تساعدها على البقاء، فالمقاومة تنجو والباقي يموت، وبعدها تتكاثر وتنتشر"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. A harmful colony",
+     "1. مستعمرة ضارة",
+     "A colony of harmful bacteria is growing",
+     "مستعمرة بكتيريا ضارة بتنمو"
+    ],
+    [
+     "2. A mutation",
+     "2. طفرة",
+     "A mutation creates one antibiotic-resistant cell",
+     "طفرة بتصنع خلية واحدة مقاومة للمضاد"
+    ],
+    [
+     "3. Selective pressure",
+     "3. ضغط انتقائي",
+     "The antibiotic kills the non-resistant cells",
+     "المضاد بيقتل الخلايا غير المقاومة"
+    ],
+    [
+     "4. Survival and spread",
+     "4. النجاة والانتشار",
+     "The resistant cells survive and proliferate",
+     "الخلايا المقاومة بتنجو وتتكاثر"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Beta-lactam resistance",
+     "مقاومة البيتا لاكتام",
+     "A resistance gene in the bacterium mutates the gene that encodes the penicillin-binding protein, so the protein is altered and the beta-lactam cannot bind",
+     "جين مقاومة في البكتيريا بيعمل طفرة في الجين المشفر لبروتين الارتباط بالبنسلين، فيتغير البروتين وميقدرش البيتا لاكتام يرتبط بيه"
+    ],
+    [
+     "Why that matters",
+     "ليه ده مهم",
+     "The cell wall is still built normally, so the antibiotic has nothing to block",
+     "الجدار الخلوي بيتكون عادي، فالمضاد ملقاش حاجة يمنعها"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Island 2: causes and advice",
+   "ar": "الجزيرة 2: الأسباب والنصيحة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The main causes",
+     "الأسباب الرئيسية",
+     "Overuse and misuse of antibiotics, taking them without medical advice, not using them correctly, and excessive use in agriculture and animal production",
+     "الإفراط في المضادات وسوء استخدامها، وتناولها بدون استشارة طبية، وعدم استخدامها صح، والإفراط في الزراعة والإنتاج الحيواني"
+    ],
+    [
+     "The five in the chart",
+     "الخمسة في الرسم",
+     "Over-prescription, patients not finishing treatment, overuse in livestock and fish farms, poor infection control in hospitals and clinics, and misdiagnosis of viral infections",
+     "وصف مفرط، ومرضى ميكملوش العلاج، وإفراط في الماشية ومزارع الأسماك، وضعف مكافحة العدوى في المستشفيات والعيادات، وتشخيص خاطئ للعدوى الفيروسية"
+    ],
+    [
+     "What the WHO poster says",
+     "ملصق منظمة الصحة بيقول إيه",
+     "Taking antibiotics when they are not needed speeds up resistance, one of the biggest threats to global health, and overuse can make bacteria resistant so current treatments no longer work",
+     "تناول المضاد بدون حاجة بيسرّع المقاومة، وهي من أكبر تهديدات الصحة العالمية، والإفراط بيخلي البكتيريا مقاومة فالعلاجات الحالية متبقاش تنفع"
+    ],
+    [
+     "If you stop early",
+     "لو وقفت بدري",
+     "Some bacteria stay alive and become stronger and harder to treat, which is antibiotic resistance",
+     "بعض البكتيريا تفضل حية وتبقى أقوى وأصعب في العلاج، ودي المقاومة"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Take as prescribed",
+     "خد زي ما اتوصف",
+     "Take your antibiotics exactly as prescribed",
+     "خد مضاداتك تماماً زي ما اتوصفت"
+    ],
+    [
+     "Finish the course",
+     "كمّل الكورس",
+     "Complete the full course, even if you feel better",
+     "كمّل الكورس كامل حتى لو حسيت بتحسن"
+    ],
+    [
+     "Never share",
+     "ماتشاركش",
+     "Never share antibiotics with friends or family",
+     "ماتشاركش المضادات مع الأصدقاء أو العائلة"
+    ],
+    [
+     "Never self-medicate",
+     "ماتعالجش نفسك",
+     "Do not buy or use antibiotics without proper medical advice",
+     "ماتشتريش أو تستخدم مضادات بدون استشارة طبية مناسبة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Feeling better does not always mean the infection is completely gone. That gap is exactly where resistance is born.",
+   "ar": "الإحساس بالتحسن مش معناه دايماً إن العدوى خلصت تماماً. الفرق ده هو بالظبط مكان ولادة المقاومة."
+  },
+  {
+   "t": "h",
+   "en": "Island 3: the food chain",
+   "ar": "الجزيرة 3: سلسلة الغذاء"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The chain in six steps",
+     "السلسلة في ست خطوات",
+     "Antimicrobials are given to food-producing animals, drug-resistant bacteria develop in them, they spread to the environment and to food, they are transferred to people by eating that food, and the infections can be more severe and harder to treat",
+     "المضادات بتدي للحيوانات المنتجة للغذاء، فتتكون بكتيريا مقاومة فيها، وتنتشر للبيئة وللطعام، وتنتقل للناس بأكل الطعام، والعدوى تبقى أشد وأصعب علاجاً"
+    ],
+    [
+     "One Health",
+     "الصحة الواحدة",
+     "The WHO supports optimizing antimicrobial use in humans and animals through a One Health approach",
+     "منظمة الصحة بتدعم ترشيد استخدام المضادات في الإنسان والحيوان بنهج الصحة الواحدة"
+    ],
+    [
+     "Veterinary use, 2020 to 2030",
+     "الاستخدام البيطري 2020 إلى 2030",
+     "China uses the most in farming, and Pakistan is set for the highest growth at 44 percent, then Australia 16 percent, Brazil, Mexico and Russia 13 percent each, and Thailand 12 percent",
+     "الصين الأكثر استخداماً في المزارع، وباكستان الأعلى نمواً بـ44 بالمئة، ثم أستراليا 16 بالمئة، والبرازيل والمكسيك وروسيا 13 بالمئة لكل منها، وتايلاند 12 بالمئة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Island 4: the environment",
+   "ar": "الجزيرة 4: البيئة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Environmental impact",
+     "الأثر البيئي",
+     "Wastewater from hospitals and pharmaceutical industries may contain antimicrobial residues and resistant microorganisms, which enter rivers and water bodies, and the environment becomes a reservoir for resistant bacteria",
+     "مياه صرف المستشفيات وصناعة الأدوية قد تحتوي بقايا مضادات وميكروبات مقاومة، فتدخل الأنهار والمياه، والبيئة تبقى مستودع للبكتيريا المقاومة"
+    ],
+    [
+     "Six sources in wastewater",
+     "ستة مصادر في مياه الصرف",
+     "Agricultural waste, hospital waste, domestic waste, animal farm waste, aquaculture waste and the pharmaceutical industry",
+     "مخلفات زراعية، ومخلفات مستشفيات، ومخلفات منزلية، ومخلفات مزارع الحيوان، ومخلفات الاستزراع السمكي، وصناعة الأدوية"
+    ],
+    [
+     "Four treatments",
+     "أربع معالجات",
+     "Adsorption, photocatalysis, filtration and oxidation",
+     "الامتزاز، والتحفيز الضوئي، والترشيح، والأكسدة"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The cycle, steps 1 to 4",
+     "الدورة، من 1 لـ4",
+     "Antibiotics discharged from hospital wastewater into treatment plants, effluents released into watersheds, surface water carrying resistant bacteria used for irrigation, and activated sludge used as fertilizer",
+     "مضادات بتصرف من مياه المستشفى لمحطات المعالجة، والمياه المعالجة بتطلق في المجاري المائية، ومياه سطحية ببكتيريا مقاومة تستخدم للري، والحمأة المنشطة تستخدم سماداً"
+    ],
+    [
+     "The cycle, steps 5 to 8",
+     "الدورة، من 5 لـ8",
+     "Resistant bacteria on food crops are eaten by people, contaminated water is used for domestic purposes, human faeces carrying resistant bacteria return to the plant, and overuse of antibiotics creates resistant bacteria in the gut",
+     "البكتيريا المقاومة على المحاصيل بيأكلها الإنسان، والمياه الملوثة تستخدم منزلياً، والبراز البشري بالبكتيريا المقاومة بيرجع للمحطة، والإفراط في المضادات بيكوّن بكتيريا مقاومة في الأمعاء"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Island 5: antibiotics and control",
+   "ar": "الجزيرة 5: المضادات والمكافحة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Beta-lactams",
+     "البيتا لاكتام",
+     "A highly used family worldwide including penicillins, amoxicillin, ampicillin and flucloxacillin, acting by killing bacteria through inhibiting cell wall formation",
+     "عائلة كثيرة الاستخدام عالمياً وتشمل البنسلينات والأموكسيسيلين والأمبيسيلين والفلوكلوكساسيلين، وبتقتل البكتيريا بمنع تكوين الجدار الخلوي"
+    ],
+    [
+     "Penicillins and their use",
+     "البنسلينات واستخدامها",
+     "Amoxicillin for respiratory, ampicillin for systemic, flucloxacillin for skin, penicillin V for throat, piperacillin for severe, cloxacillin for staphylococcal",
+     "أموكسيسيللين للتنفسي، وأمبيسيللين للجهازي، وفلوكلوكساسيللين للجلد، وبنسلين في للحلق، وبيبراسيللين للشديدة، وكلوكساسيللين للعنقودية"
+    ],
+    [
+     "Cephalosporins and their use",
+     "السيفالوسبورينات واستخدامها",
+     "Ceftriaxone for severe, cefixime for typhoid, cefuroxime for respiratory, ceftazidime for pseudomonal, cefotaxime for meningitis, cefpodoxime for respiratory",
+     "سيفترياكسون للشديدة، وسيفكسيم للتيفويد، وسيفوروكسيم للتنفسي، وسيفتازيديم للزائفة، وسيفوتاكسيم للسحايا، وسيفبودوكسيم للتنفسي"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Penicillins",
+    "Cephalosporins"
+   ],
+   "headAr": [
+    "البنسلينات",
+    "السيفالوسبورينات"
+   ],
+   "rows": [
+    [
+     "Spectrum: narrow to broad",
+     "Spectrum: broad",
+     "الطيف: من ضيق إلى واسع",
+     "الطيف: واسع"
+    ],
+    [
+     "Allergy: more",
+     "Allergy: less",
+     "الحساسية: أكثر",
+     "الحساسية: أقل"
+    ],
+    [
+     "Cross allergy: common",
+     "Cross allergy: possible",
+     "الحساسية المتقاطعة: شائعة",
+     "الحساسية المتقاطعة: ممكنة"
+    ],
+    [
+     "Example: amoxicillin",
+     "Example: ceftriaxone",
+     "مثال: أموكسيسيللين",
+     "مثال: سيفترياكسون"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. Stops the spread",
+     "1. بيوقف الانتشار",
+     "Prevents resistant microorganisms spreading between patients, healthcare workers and the environment",
+     "بيمنع انتشار الميكروبات المقاومة بين المرضى والعاملين والبيئة"
+    ],
+    [
+     "2. Fewer HAIs",
+     "2. عدوى أقل",
+     "Reduces healthcare-associated infections that patients get while receiving care",
+     "بيقلل العدوى المكتسبة من الرعاية الصحية أثناء تلقي الرعاية"
+    ],
+    [
+     "3. Keeps drugs working",
+     "3. بيحافظ على فعالية الأدوية",
+     "Preserves the effectiveness of antimicrobials by reducing unnecessary use and resistance",
+     "بيحافظ على فعالية المضادات بتقليل الاستخدام غير الضروري والمقاومة"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Stopping the antibiotic when you feel better",
+   "Complete the full course.",
+   "كمّل الكورس كامل."
+  ],
+  [
+   "Sharing antibiotics with family",
+   "Never share them.",
+   "ماتشاركهاش أبداً."
+  ],
+  [
+   "Buying antibiotics without advice",
+   "Only with proper medical advice.",
+   "باستشارة طبية مناسبة بس."
+  ],
+  [
+   "Calling a viral infection bacterial",
+   "Misdiagnosis is itself a cause of resistance.",
+   "التشخيص الخاطئ نفسه سبب للمقاومة."
+  ],
+  [
+   "Thinking resistance is the patient's body resisting",
+   "It is the microorganism that resists the drug.",
+   "الميكروب هو اللي بيقاوم الدواء."
+  ],
+  [
+   "Ignoring hospital wastewater",
+   "It carries residues and resistant organisms into rivers.",
+   "بتحمل بقايا وميكروبات مقاومة للأنهار."
+  ]
+ ],
+ "flash": [
+  [
+   "What is AMR?",
+   "إيه هي المقاومة؟",
+   "Microorganisms develop the ability to resist the drugs designed to kill them.",
+   "الميكروبات بتكتسب قدرة على مقاومة الأدوية المصممة لقتلها."
+  ],
+  [
+   "What is selective pressure?",
+   "إيه هو الضغط الانتقائي؟",
+   "The antibiotic kills non-resistant cells, so the resistant ones survive and multiply.",
+   "المضاد بيقتل غير المقاومة، فالمقاومة تنجو وتتكاثر."
+  ],
+  [
+   "How does beta-lactam resistance work?",
+   "إزاي مقاومة البيتا لاكتام بتحصل؟",
+   "The penicillin-binding protein is altered, so the beta-lactam cannot bind.",
+   "بروتين الارتباط بالبنسلين بيتغير فميقدرش البيتا لاكتام يرتبط."
+  ],
+  [
+   "How do beta-lactams kill bacteria?",
+   "البيتا لاكتام بتقتل البكتيريا إزاي؟",
+   "By inhibiting cell wall formation.",
+   "بمنع تكوين الجدار الخلوي."
+  ],
+  [
+   "What does the WHO advise?",
+   "منظمة الصحة بتنصح بإيه؟",
+   "Do not take antibiotics when they are not needed, and finish the course.",
+   "ماتاخدش مضادات بدون حاجة، وكمّل الكورس."
+  ],
+  [
+   "What does infection control do for AMR?",
+   "مكافحة العدوى بتعمل إيه للمقاومة؟",
+   "It stops the spread, cuts HAIs, and keeps antimicrobials effective.",
+   "بتوقف الانتشار وتقلل العدوى وتحافظ على فعالية المضادات."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "AMR means microorganisms resist",
+   "qAr": "المقاومة معناها إن الميكروبات تقاوم",
+   "opts": [
+    "disinfectants only",
+    "the drugs designed to kill them",
+    "vaccines only",
+    "hand hygiene"
+   ],
+   "optAr": [
+    "المطهرات فقط",
+    "الأدوية المصممة لقتلها",
+    "التطعيمات فقط",
+    "نظافة اليدين"
+   ],
+   "a": 1,
+   "ex": "The drug, not the host.",
+   "exAr": "الدواء مش جسم المريض."
+  },
+  {
+   "q": "Selective pressure leaves",
+   "qAr": "الضغط الانتقائي بيسيب",
+   "opts": [
+    "no cells at all",
+    "all cells dead",
+    "the resistant cells alive",
+    "only viruses"
+   ],
+   "optAr": [
+    "مفيش خلايا",
+    "كل الخلايا ميتة",
+    "الخلايا المقاومة حية",
+    "الفيروسات فقط"
+   ],
+   "a": 2,
+   "ex": "Survival of the resistant.",
+   "exAr": "نجاة المقاومة."
+  },
+  {
+   "q": "Beta-lactams act by",
+   "qAr": "البيتا لاكتام بتعمل إيه؟",
+   "opts": [
+    "blocking DNA only",
+    "killing viruses",
+    "inhibiting cell wall formation",
+    "raising immunity"
+   ],
+   "optAr": [
+    "منع DNA فقط",
+    "قتل الفيروسات",
+    "منع تكوين الجدار الخلوي",
+    "رفع المناعة"
+   ],
+   "a": 2,
+   "ex": "No wall, no bacterium.",
+   "exAr": "مفيش جدار مفيش بكتيريا."
+  },
+  {
+   "q": "Which is a cause of AMR?",
+   "qAr": "أي مما يلي سبب للمقاومة؟",
+   "opts": [
+    "finishing the course",
+    "overuse of antibiotics in livestock",
+    "washing hands",
+    "covering a wound"
+   ],
+   "optAr": [
+    "إكمال الكورس",
+    "الإفراط في المضادات في الماشية",
+    "غسل اليدين",
+    "تغطية الجرح"
+   ],
+   "a": 1,
+   "ex": "Farms are in the chain.",
+   "exAr": "المزارع جزء من السلسلة."
+  },
+  {
+   "q": "If you feel better, you should",
+   "qAr": "لو حسيت بتحسن، المفروض",
+   "opts": [
+    "stop at once",
+    "finish the full course",
+    "share the rest",
+    "save them for later"
+   ],
+   "optAr": [
+    "توقف فوراً",
+    "تكمّل الكورس كامل",
+    "تشارك الباقي",
+    "تحوشهم لبعدين"
+   ],
+   "a": 1,
+   "ex": "Better is not cured.",
+   "exAr": "التحسن مش شفاء."
+  },
+  {
+   "q": "Hospital wastewater can carry",
+   "qAr": "مياه صرف المستشفيات قد تحمل",
+   "opts": [
+    "vaccines",
+    "clean water only",
+    "residues and resistant microorganisms",
+    "nothing harmful"
+   ],
+   "optAr": [
+    "تطعيمات",
+    "مياه نظيفة فقط",
+    "بقايا وميكروبات مقاومة",
+    "لا شيء ضار"
+   ],
+   "a": 2,
+   "ex": "It becomes a reservoir.",
+   "exAr": "بتبقى مستودع."
+  }
+ ]
 }
 };
