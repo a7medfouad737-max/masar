@@ -71,3 +71,11 @@ h1{font-size:46px;line-height:1.1;margin:18px 0 10px;font-weight:900;letter-spac
 .cta{margin:28px 0}
 .btn{display:inline-block;background:var(--orange);border:3px solid var(--ink);border-radius:99px;padding:11px 26px;color:#fff;text-decoration:none;font-weight:900;box-shadow:5px 5px 0 var(--ink)}
 .foot{margin-top:46px;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:12px;text-align:center;font-weight:800;font-size:13px;box-shadow:5px 5px 0 var(--ink)}
+
+/* lesson view: English line then Arabic line, like the real site */
+.lead .en,.lead .ar{display:block}
+.lead .en{font-weight:600}
+.lead .ar{opacity:.86;margin-top:6px}
+.blk li b i{display:block;font-style:normal;font-weight:400;opacity:.8;font-size:.86em}
+.blk li span em{display:block;font-style:normal}
+.blk li span u{display:block;text-decoration:none;opacity:.86;margin-top:3px;font-size:.95em}

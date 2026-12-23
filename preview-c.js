@@ -81,7 +81,7 @@ if (page === 'lesson') {
   const f = FILES.find(x => x.id === id) || FILES[0];
   const L = LESSONS[f.id] || { blocks: [], quiz: [], flash: [] };
   const lead = (L.blocks.find(b => b.t === 'lead') || {});
-  const leadText = lead.ar || lead.en || '';
+  const leadText = (lead.en ? `<span class="en">${lead.en}</span>` : '') + (lead.ar ? `<span class="ar">${lead.ar}</span>` : '');
   const defs = L.blocks.filter(b => b.t === 'defs').slice(0, 2);
   app.innerHTML = `<div class="wrap">
     <a class="back" href="preview-c-subject.html?s=${f.subject}">→ ${subjectOf(f).name}</a>
@@ -93,7 +93,7 @@ if (page === 'lesson') {
     </header>
     <article class="lead">${leadText}</article>
     ${defs.map(d => `<section class="blk"><h2>${(d.items[0] || [''])[1] || (d.items[0] || [''])[0] || ''}</h2>
-      <ul>${d.items.map(it => `<li><b>${it[1] || it[0]}</b><span>${it[3] || it[2] || ''}</span></li>`).join('')}</ul></section>`).join('')}
+      <ul>${d.items.map(it => `<li><b>${(it[0] ? it[0] : '')}${it[1] ? `<i>${it[1]}</i>` : ''}</b><span>${(it[2] ? `<em>${it[2]}</em>` : '')}${it[3] ? `<u>${it[3]}</u>` : ''}</span></li>`).join('')}</ul></section>`).join('')}
     <div class="cta"><a class="btn" href="preview-c-subject.html?s=${f.subject}">ارجع للمادة</a></div>
     <footer class="foot">صنعه أحمد فؤاد · Created By Ahmed Fouad</footer></div>`;
 }
