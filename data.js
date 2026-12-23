@@ -30834,5 +30834,348 @@ const LESSONS = {
    "exAr": "المحاكم والمجالس الوطنية الأول."
   }
  ]
+},
+"rights-l8": {
+ "titleAr": "حقوق الإنسان — المحاضرة 8",
+ "detail": "Human Rights, Lecture 8, the Rights App: technology, privacy, algorithmic bias and hate speech, refugees and non-refoulement, conflict and the security-freedom balance, globalisation and the right to a clean environment, then awareness, institutions, active citizenship and duties",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Rights App: six windows, one notification each. Technology and privacy with algorithmic bias and hate speech, refugees and the non-refoulement principle, conflict and the security-freedom balance, globalisation with the right to a clean environment, then the seventh chapter on awareness, institutions and the duties that come with every right.",
+   "ar": "تطبيق الحقوق: ست نوافذ وإشعار في كل واحدة. التكنولوجيا والخصوصية مع التحيز الخوارزمي وخطاب الكراهية، واللاجئون ومبدأ عدم الرد القسري، والنزاعات وميزان الأمن والحرية، والعولمة والحق في بيئة نظيفة، وبعدها الفصل السابع عن الوعي والمؤسسات والواجبات اللي مع كل حق."
+  },
+  {
+   "t": "h",
+   "en": "Window 1: technology and privacy",
+   "ar": "النافذة 1: التكنولوجيا والخصوصية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The digital shift",
+     "الطفرة الرقمية",
+     "It brought a leap in communication but created unprecedented threats, including digital surveillance and data breaches",
+     "عملت طفرة في التواصل لكنها خلقت مهددات غير مسبوقة، منها التجسس الرقمي واختراق البيانات"
+    ],
+    [
+     "The right to privacy",
+     "الحق في الخصوصية",
+     "Under big data, digital surveillance and the breach of personal data became a direct threat to privacy",
+     "في ظل البيانات الضخمة، التجسس الرقمي واختراق البيانات الشخصية بقوا تهديداً مباشراً للخصوصية"
+    ],
+    [
+     "Algorithmic bias",
+     "التحيز الخوارزمي",
+     "An algorithm is not always neutral: its decisions can carry bias and discriminate against particular groups, in hiring or in justice",
+     "الخوارزمية مش دايماً محايدة: قراراتها ممكن تبقى فيها تحيز وتمييز ضد فئات معينة، في التوظيف أو العدالة"
+    ],
+    [
+     "Expression against hate speech",
+     "التعبير مقابل خطاب الكراهية",
+     "The challenge is drawing the line between freedom of opinion and spreading rumours or incitement to violence on social platforms",
+     "التحدي وضع حد فاصل بين حرية الرأي ونشر الشائعات أو التحريض على العنف على منصات التواصل"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Window 2: refugees and the displaced",
+   "ar": "النافذة 2: اللاجئون والنازحون"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Why people flee",
+     "ليه الناس بتهرب",
+     "Armed conflict and climate change have produced the largest waves of displacement the world has seen",
+     "النزاعات المسلحة والتغير المناخي عملوا أكبر موجات نزوح في العالم"
+    ],
+    [
+     "Non-refoulement",
+     "عدم الرد القسري",
+     "An international obligation that prevents returning a refugee to a country where their life may be at risk",
+     "التزام دولي بيمنع إعادة اللاجئ لبلد ممكن تتعرض فيه حياته للخطر"
+    ],
+    [
+     "Rights in the camps",
+     "الحقوق في المخيمات",
+     "Education, health, work and social security are needed by millions in a temporary situation that lasts for years",
+     "التعليم والصحة والعمل والضمان محتاجهم ملايين في وضع مؤقت بيمتد سنين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Window 3: conflict and terrorism",
+   "ar": "النافذة 3: النزاعات والإرهاب"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Counter-terrorism laws",
+     "قوانين مكافحة الإرهاب",
+     "Exceptional legislation some states resort to, which can press on rights and freedoms",
+     "تشريعات استثنائية بتلجأ لها بعض الدول، وممكن تضغط على الحقوق والحريات"
+    ],
+    [
+     "The dilemma",
+     "المعضلة",
+     "Finding a balance between security and freedom: neither side can simply cancel the other",
+     "إيجاد توازن بين الأمن والحرية: مفيش طرف يلغي التاني"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Window 4: globalisation and the environment",
+   "ar": "النافذة 4: العولمة والبيئة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Transnational companies",
+     "الشركات عابرة القارات",
+     "The world became one village and the big companies cross borders, so the question is how they are held accountable when they violate a right",
+     "العالم بقى قرية واحدة والشركات الكبيرة بتعدي الحدود، فالسؤال إزاي بتُحاسَب لما تنتهك حق"
+    ],
+    [
+     "The right to the environment",
+     "الحق في البيئة",
+     "A clean, sustainable environment is a condition for the right to life and for the right to health, and its importance grows with the climate crisis",
+     "بيئة نظيفة ومستدامة شرط للحق في الحياة وشرط للحق في الصحة، وأهميتها بتزيد مع أزمة التغير المناخي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Chapter 7: awareness and duties",
+   "ar": "الفصل 7: الوعي والواجبات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Awareness",
+     "الوعي",
+     "Spreading the culture of human rights is no less important than the laws: whoever does not know their right cannot defend it",
+     "نشر ثقافة حقوق الإنسان مش أقل أهمية من القوانين: اللي مايعرفش حقه ما يقدرش يدافع عنه"
+    ],
+    [
+     "Governments",
+     "الحكومات",
+     "The first and last party responsible for enforcement",
+     "المسؤول الأول والأخير عن الإنفاذ"
+    ],
+    [
+     "Civil society",
+     "المجتمع المدني",
+     "The watcher: it monitors and documents, and presses for change",
+     "الرقيب: بيرصد ويوثق، وبيضغط من أجل التغيير"
+    ],
+    [
+     "Active citizenship",
+     "المواطنة الفاعلة",
+     "Respecting others' rights, not practising discrimination, and taking part positively in public life",
+     "احترام حقوق الآخرين، وعدم التمييز، والمشاركة الإيجابية في الشأن العام"
+    ],
+    [
+     "Rights and duties",
+     "الحقوق والواجبات",
+     "Every right has a duty facing it: the right to expression carries the duty to respect others' privacy, and the right to security the duty to respect the law",
+     "لكل حق واجب مقابله: حقك في التعبير واجبه احترام خصوصية الآخرين، وحقك في الأمن واجبه احترام القانون"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Believing algorithms are always neutral",
+   "They can carry bias and discriminate against groups.",
+   "ممكن تتحيز وتميز ضد فئات."
+  ],
+  [
+   "Reading non-refoulement as allowing return",
+   "It forbids returning a refugee to a country where their life is at risk.",
+   "بيمنع إعادة اللاجئ لبلد خطر."
+  ],
+  [
+   "Treating counter-terrorism as above rights",
+   "Exceptional laws still meet the security-freedom balance.",
+   "القوانين الاستثنائية برضه بتقابل ميزان الأمن والحرية."
+  ],
+  [
+   "Seeing awareness as optional",
+   "Whoever does not know their right cannot defend it.",
+   "اللي مايعرفش حقه ما يقدرش يدافع عنه."
+  ],
+  [
+   "Forgetting that rights carry duties",
+   "Every right has a facing duty.",
+   "لكل حق واجب مقابله."
+  ],
+  [
+   "Leaving enforcement to civil society",
+   "The government is the first and last responsible for enforcement.",
+   "الحكومة المسؤول الأول والأخير عن الإنفاذ."
+  ]
+ ],
+ "flash": [
+  [
+   "What threatens privacy in the digital age?",
+   "إيه اللي بيهدد الخصوصية في العصر الرقمي؟",
+   "Digital surveillance and data breaches.",
+   "التجسس الرقمي واختراق البيانات."
+  ],
+  [
+   "What is algorithmic bias?",
+   "إيه هو التحيز الخوارزمي؟",
+   "Discrimination against particular groups by automated decisions.",
+   "تمييز ضد فئات معينة بقرارات آلية."
+  ],
+  [
+   "What does non-refoulement forbid?",
+   "عدم الرد القسري بيمنع إيه؟",
+   "Returning a refugee to a country where their life is at risk.",
+   "إعادة اللاجئ لبلد حياته فيه في خطر."
+  ],
+  [
+   "What is the security dilemma?",
+   "إيه معضلة الأمن؟",
+   "Balancing security against freedom.",
+   "التوازن بين الأمن والحرية."
+  ],
+  [
+   "What is the right to the environment?",
+   "إيه الحق في البيئة؟",
+   "A clean sustainable environment as a condition for life and health.",
+   "بيئة نظيفة مستدامة كشرط للحياة والصحة."
+  ],
+  [
+   "Who is responsible for enforcement?",
+   "مين المسؤول عن الإنفاذ؟",
+   "Governments first and last, with civil society watching.",
+   "الحكومات أولاً وأخيراً، والمجتمع المدني بيراقب."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The main threat to privacy in the digital age is",
+   "qAr": "أكبر تهديد للخصوصية في العصر الرقمي هو",
+   "opts": [
+    "digital surveillance and data breaches",
+    "too much information",
+    "slow networks",
+    "the lack of technology"
+   ],
+   "optAr": [
+    "التجسس الرقمي واختراق البيانات",
+    "كثرة المعلومات",
+    "بطء الشبكات",
+    "نقص التكنولوجيا"
+   ],
+   "a": 0,
+   "ex": "Big data made both a direct threat.",
+   "exAr": "البيانات الضخمة خلّت الاتنين تهديداً مباشراً."
+  },
+  {
+   "q": "Algorithmic bias means",
+   "qAr": "التحيز الخوارزمي يعني",
+   "opts": [
+    "discrimination against particular groups",
+    "the accuracy of algorithms",
+    "the cost of data",
+    "the speed of processing"
+   ],
+   "optAr": [
+    "تمييز ضد فئات معينة",
+    "دقة الخوارزميات",
+    "تكلفة البيانات",
+    "سرعة المعالجة"
+   ],
+   "a": 0,
+   "ex": "It appears in hiring and in justice.",
+   "exAr": "بيظهر في التوظيف وفي العدالة."
+  },
+  {
+   "q": "Non-refoulement means",
+   "qAr": "عدم الرد القسري يعني",
+   "opts": [
+    "refusing education",
+    "preventing the return of a refugee to a dangerous country",
+    "returning the refugee by force",
+    "closing the camps"
+   ],
+   "optAr": [
+    "منع التعليم",
+    "منع إعادة اللاجئ لبلد خطر",
+    "إعادة اللاجئ قسرياً",
+    "إغلاق المخيمات"
+   ],
+   "a": 1,
+   "ex": "An international obligation.",
+   "exAr": "التزام دولي."
+  },
+  {
+   "q": "The conflict dilemma is balancing",
+   "qAr": "معضلة النزاعات هي التوازن بين",
+   "opts": [
+    "prices and wages",
+    "cities and villages",
+    "security and freedom",
+    "schools and hospitals"
+   ],
+   "optAr": [
+    "الأسعار والأجور",
+    "المدن والقرى",
+    "الأمن والحرية",
+    "المدارس والمستشفيات"
+   ],
+   "a": 2,
+   "ex": "Neither side cancels the other.",
+   "exAr": "مفيش طرف يلغي التاني."
+  },
+  {
+   "q": "The right to the environment is a condition for",
+   "qAr": "الحق في البيئة شرط لـ",
+   "opts": [
+    "the right to vote",
+    "the right to own property",
+    "the right to travel",
+    "the right to life and health"
+   ],
+   "optAr": [
+    "الحق في الانتخاب",
+    "الحق في الملكية",
+    "الحق في السفر",
+    "الحق في الحياة والصحة"
+   ],
+   "a": 3,
+   "ex": "A clean environment protects life and health.",
+   "exAr": "البيئة النظيفة بتحمي الحياة والصحة."
+  },
+  {
+   "q": "Enforcement of rights is the responsibility of",
+   "qAr": "إنفاذ الحقوق مسؤولية",
+   "opts": [
+    "international companies",
+    "governments first and last",
+    "civil society alone",
+    "individuals alone"
+   ],
+   "optAr": [
+    "الشركات الدولية",
+    "الحكومات أولاً وأخيراً",
+    "المجتمع المدني وحده",
+    "الأفراد وحدهم"
+   ],
+   "a": 1,
+   "ex": "Civil society watches and presses, but the state enforces.",
+   "exAr": "المجتمع المدني بيراقب، والدولة بتنفذ."
+  }
+ ]
 }
 };
