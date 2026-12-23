@@ -282,3 +282,5 @@ html,body{overflow-x:hidden}
 .lhead .chip{color:var(--ink)}
 .lec .body .s{display:inline-block;margin-inline-start:6px}
 .lec .body .t{display:inline}
+.hero-facts b,.hero-facts strong{color:var(--ink);font-weight:900}
+.hero-facts div{color:var(--ink-soft);font-weight:700}
