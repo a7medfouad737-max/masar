@@ -113,7 +113,10 @@
             <div><span class="dot"></span><b>${ar(SUBJECTS.length)}</b> مواد في الترم</div>
             <div><span class="dot"></span>آخر مادة: <b>${lastSubjectName()}</b></div>
           </div>
-        </div>`;
+        </div>
+        <div class="tbar"><i style="width:${term}%"></i></div>
+        <div class="tmeta">خلصت <b>${ar(Object.keys(S.done).length)}</b> من <b>${ar(FILES.length)}</b> ملف · ${ar(term)}%</div>
+        <a class="resume" href="${resumeHref()}">تابع من حيث وقفت ←</a>`;
     }
 
     const st = $('#stats');
@@ -153,6 +156,12 @@
       <div class="bar"><i style="width:${Math.max(3, Math.min(100, barPct))}%;background:${color}"></i></div></div>`;
   }
 
+  function resumeHref() {
+    const id = S.last && fileById(S.last) ? S.last : null;
+    if (id) { const f = fileById(id); return `lesson.html?subject=${f.subject}&id=${f.id}`; }
+    const first = FILES.find(x => filesOf(x.subject).length);
+    return first ? `subject.html?subject=${first.subject}` : 'index.html';
+  }
   function lastSubjectName() {
     const doneIds = Object.keys(S.done);
     if (!doneIds.length) return 'لسه بدأت';
@@ -224,19 +233,31 @@
     const tabs = $('#tabs');
     const list = $('#list');
     let active = parts.length ? parts[0][0] : 'lectures';
+    let mapMode = false;
 
     function paint() {
       tabs.innerHTML = parts.map(([k, label]) =>
-        `<button class="${k === active ? 'on' : ''}" data-k="${k}">${label}</button>`).join('');
-      $$('#tabs button').forEach(b => b.onclick = () => { active = b.dataset.k; paint(); });
+        `<button class="${k === active && !mapMode ? 'on' : ''}" data-k="${k}">${label}</button>`).join('')
+        + `<button class="${mapMode ? 'on' : ''}" data-map="1">خريطة</button>`;
+      $$('#tabs button').forEach(b => b.onclick = () => {
+        if (b.dataset.map) { mapMode = !mapMode; } else { mapMode = false; active = b.dataset.k; }
+        paint();
+      });
 
       const rows = fs.filter(f => f.part === active);
+      if (mapMode) {
+        list.className = 'map';
+        list.innerHTML = fs.map((f, i) => `<a class="mtile${S.done[f.id] ? ' done' : ''}" style="--c:${s.color}" href="lesson.html?subject=${f.subject}&id=${f.id}">
+          <span class="mn">${ar(i + 1)}</span><span class="mt">${f.title}</span></a>`).join('');
+        return;
+      }
+      list.className = '';
       list.innerHTML = rows.length ? rows.map((f, i) => `
         <div class="lec ${S.done[f.id] ? 'done' : ''}" style="--c:${s.color}">
           ${thumbHTML(f, i)}
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
             <span class="t">${f.title}</span>
-            <span class="s">${ar(f.slides)} سلايد${S.done[f.id] ? ' · خلصتها' : ''}</span>
+            <span class="s">${ar(f.slides)} سلايد · ${ar(((LESSONS[f.id] || {}).quiz || []).length)} سؤال${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
         </div>`).join('')
@@ -281,6 +302,7 @@
     const s = subj(f.subject);
     const L = LESSONS[f.id];
     document.title = f.title + ' · مسار';
+    S.last = f.id; save();
     document.body.dataset.subject = f.subject;
 
     const siblings = filesOf(f.subject).filter(x => x.part === f.part);
@@ -374,10 +396,32 @@
         </a>`;
     }
 
+    buildSideIndex(f);
     const nav = $('#lnav');
     nav.innerHTML = `${prev ? `<a class="btn ghost" href="lesson.html?subject=${f.subject}&id=${prev.id}">→ السابق</a>` : '<span></span>'}
       ${next ? `<a class="btn" href="lesson.html?subject=${f.subject}&id=${next.id}">التالي ←</a>` : '<span></span>'}`;
     $('#lfoot').innerHTML = footerHTML();
+  }
+
+
+  function buildSideIndex(f) {
+    const old = document.getElementById('lside');
+    if (old) old.remove();
+    const heads = Array.from(document.querySelectorAll('.reading .bh h3'));
+    if (heads.length < 3) return;
+    const side = document.createElement('nav');
+    side.id = 'lside';
+    side.className = 'lside';
+    side.innerHTML = '<div class="lh">فهرس الدرس</div>' + heads.map((h, i) => {
+      const label = (h.textContent || '').trim().slice(0, 40);
+      return `<a href="#s${i}" data-i="${i}">${label}</a>`;
+    }).join('');
+    document.body.appendChild(side);
+    side.querySelectorAll('a').forEach(a => a.onclick = ev => {
+      ev.preventDefault();
+      const h = heads[+a.dataset.i];
+      if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   }
 
   /* ---------------- quiz ---------------- */
