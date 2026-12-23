@@ -454,9 +454,9 @@ body.leaving{opacity:0;transform:translateY(-6px);transition:opacity .17s ease,t
 .lv .def span.en{display:block;font-size:13px;color:var(--ink-soft);line-height:1.7;margin-top:4px;direction:ltr;text-align:left}
 .lv .def span.ar{display:block;font-size:12.5px;line-height:1.85;color:var(--ink-soft);opacity:.85;margin-top:3px}
 .lv .dsteps{list-style:none;margin:0;padding:0;position:relative}
-.lv .dsteps li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;position:relative}
-.lv .dsteps li:before{content:"";position:absolute;inset-inline-start:13px;top:34px;bottom:-2px;width:1.5px;background:var(--line)}
-.lv .dsteps li:last-child:before{display:none}
+.lv .dsteps li{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;position:relative;background:linear-gradient(180deg,#FFFDF9,#FDFBF6);border:1px solid var(--line);border-inline-start:3px solid var(--acc,var(--terra));border-radius:14px;margin-top:9px}
+.lv .dsteps li:before{display:none}
+.lv .dsteps li:first-child{margin-top:0}
 .lv .dsteps .sn{
   flex:0 0 auto;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;
   background:var(--acc-soft,#fff);border:1.5px solid var(--acc-line,rgba(196,106,74,.35));color:var(--acc,var(--terra));
