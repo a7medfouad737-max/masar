@@ -267,3 +267,11 @@ html,body{overflow-x:hidden}
 
 .section-head h2{font-family:'Cairo',sans-serif;font-weight:900;font-size:20px}
 .section-head span{font-weight:700;color:var(--ink-soft)}
+
+/* الحلقة: SVG فوق خلفية فاتحة، بدون ::after */
+.ring{background:#FFFDF5;border:3px solid var(--line);border-radius:50%;box-shadow:4px 4px 0 var(--line);display:grid;place-items:center}
+.ring::after{display:none}
+.ring svg{width:100%;height:100%}
+.ring .val{font-family:'Cairo',sans-serif;font-weight:900;color:var(--ink);font-size:17px}
+.ring .val small{color:var(--ink-soft);font-weight:700}
+.hero-row .ring{width:92px;height:92px}
