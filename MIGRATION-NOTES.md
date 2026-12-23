@@ -254,3 +254,9 @@
 - Build script `build_qual5.py`; 20 blocks: the definition and self-evaluation, the general purpose and the four-step path, the five goals, the two sections and the study team, SWOT with the gap and its three levels of benefit, documentary against field data with the five field tools spelled out, and the ten accreditation standards (six institutional capacity, four educational effectiveness) with a warning block on the split; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l5&v=62
 - Remaining quality: l6..l8 (3). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l6 — Introduction to Quality, Lecture 6 (The Standards Cup Final) — published, v=63
+- Build script `build_qual6.py`; 18 blocks: the ten standards listed with their split, standard 1 in detail (mission and vision, the strategic plan and the executive plans, the seven indicators of the self-assessment sheet, prioritising), the file's SWOT examples (strengths, opportunities, threats), standards 2 to 6 and 7 to 10 one by one, the six-level documents pyramid, the evidence table with the three indicator grades and the three priorities; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l6&v=63
+- Deploy note: data.js uploads of about 1 MB can sit at "Uploading 1 of 1 files" for a minute; do not click commit until that line clears, and if the commit page returns to /upload/main, check raw.githubusercontent before assuming it landed.
+- Remaining quality: l7, l8 (2). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
