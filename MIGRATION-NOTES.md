@@ -348,3 +348,8 @@
 - Build script `build_ans1.py`; 12 blocks: the circulatory system's three parts and what blood vessels do with the artery-to-vein tree, the structure and function of the artery, capillary and vein with an artery-against-vein table and the route, the classification of veins, the superficial arm veins (cephalic, basilic, median cubital) and the deep ones (radial, ulnar, brachial in pairs), plus the mnemonics; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-s1&v=80
 - Remaining on the site: anatomy s2, s3, s4, q1, q2 (5). Everything else is published (57 of 62).
+
+## anatomy-s3 — Anatomy, Section 3 (Histology & The Light Microscope) — published, v=82
+- Build script `build_ans3.py`; 12 blocks: histology as the science of examination of normal tissue, the microscope definition with the three things studied, the four uses one by one, the parts in four groups (optical, illumination, mechanical, other helpful) with an optical-against-mechanical table and the condenser and diaphragm warnings, plus the memory tricks; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-s3&v=82
+- Remaining on the site: anatomy s4, q1, q2 (3). Everything else is published (59 of 62).
