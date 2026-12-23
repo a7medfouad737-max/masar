@@ -34247,5 +34247,409 @@ const LESSONS = {
    "exAr": "سنوياً قبل الموسم."
   }
  ]
+},
+"anatomy-s1": {
+ "titleAr": "أناتومي — سكشن 1",
+ "detail": "Anatomy Section 1: the circulatory system and the role of blood vessels, the vascular tree from artery to vein, the structure and function of the artery, capillary and vein, the classification of veins, and the superficial and deep veins of the arm with the venipuncture site",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The circulatory system and the role of blood vessels: the three parts of the system, what the vascular tree looks like from artery to vein, the structure and function of the artery, capillary and vein, then the classification of veins and the superficial and deep veins of the arm that decide where blood is drawn.",
+   "ar": "الجهاز الدوري ودور الأوعية الدموية: الأجزاء التلاتة للجهاز، وشكل شجرة الأوعية من الشريان للوريد، وتركيب ووظيفة الشريان والشعيرة والوريد، وبعدها تصنيف الأوردة والأوردة السطحية والعميقة في الذراع اللي بتحدد مكان سحب الدم."
+  },
+  {
+   "t": "h",
+   "en": "The circulatory system",
+   "ar": "الجهاز الدوري"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The three parts",
+     "الأجزاء التلاتة",
+     "The circulatory system consists of the heart, blood and blood vessels",
+     "الجهاز الدوري بيتكوّن من القلب والدم والأوعية الدموية"
+    ],
+    [
+     "What blood vessels do",
+     "الأوعية الدموية بتعمل إيه",
+     "They circulate blood throughout the body and help deliver oxygen to vital organs and tissues",
+     "بتنقل الدم في كل الجسم وبتساعد في توصيل الأكسجين للأعضاء والأنسجة الحيوية"
+    ],
+    [
+     "The three types",
+     "الأنواع التلاتة",
+     "Veins, arteries and capillaries, each with its own purpose in the body",
+     "الأوردة والشرايين والشعيرات الدموية، ولكل نوع وظيفته في الجسم"
+    ],
+    [
+     "The vascular tree",
+     "شجرة الأوعية",
+     "Arteries lead to arterioles, which lead to capillaries, the exchange site, which lead to venules, which lead to veins",
+     "الشرايين بتوصل للشرايين الصغيرة، اللي بتوصل للشعيرات وهي مكان التبادل، اللي بتوصل للأوردة الصغيرة، اللي بتوصل للأوردة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Structure and function of the three vessels",
+   "ar": "تركيب ووظيفة الأوعية التلاتة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Artery",
+     "الشريان",
+     "It has the thickest wall of all three, which lets it withstand the high pressure created by the heart, and it carries blood away from the heart",
+     "جداره أتخن واحد في التلاتة، وده بيخليه يتحمل الضغط العالي اللي بيعمله القلب، وبياخد الدم بعيد عن القلب"
+    ],
+    [
+     "Capillary",
+     "الشعيرة الدموية",
+     "It has the thinnest wall, and it assists in the exchange of substances between the blood and the tissues",
+     "جداره أرق واحد، وبيساعد في تبادل المواد بين الدم والأنسجة"
+    ],
+    [
+     "Vein",
+     "الوريد",
+     "Its wall is thinner than an artery's, less muscular and stretchy, its lumen is larger and it is equipped with valves, and it carries blood back towards the heart",
+     "جداره أرق من الشريان، وأقل عضلات ومرونة، وتجويفه أوسع، وفيه صمامات، وبياخد الدم راجع للقلب"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Artery",
+    "Vein"
+   ],
+   "headAr": [
+    "الشريان",
+    "الوريد"
+   ],
+   "rows": [
+    [
+     "Thickest wall of all three",
+     "Thinner than an artery",
+     "أتخن جدار في التلاتة",
+     "أرق من الشريان"
+    ],
+    [
+     "Withstands the high pressure of the heart",
+     "Less muscular and less stretchy",
+     "بيتحمل ضغط القلب العالي",
+     "أقل عضلات ومرونة"
+    ],
+    [
+     "Carries blood away from the heart",
+     "Larger lumen, equipped with valves",
+     "بياخد الدم بعيد عن القلب",
+     "تجويف أوسع وفيه صمامات"
+    ],
+    [
+     "Then arterioles, then capillaries",
+     "Carries blood back towards the heart",
+     "وبعده الشرايين الصغيرة فالشعيرات",
+     "بيرجّع الدم للقلب"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The route",
+     "المسار",
+     "Artery out of the heart, capillaries in the middle as the exchange site, and the vein back to the heart",
+     "الشريان خارج من القلب، والشعيرات في النص كمكان التبادل، والوريد راجع للقلب"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The capillary is the thinnest wall of all three, and it is the only place where substances are exchanged with the tissues.",
+   "ar": "الشعيرة أرق جدار في التلاتة، وهي المكان الوحيد اللي بيحصل فيه تبادل المواد مع الأنسجة."
+  },
+  {
+   "t": "h",
+   "en": "Veins: classification and the arm",
+   "ar": "الأوردة: التصنيف والذراع"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Veins in general",
+     "الأوردة عموماً",
+     "They carry deoxygenated blood back to the heart",
+     "بتنقل الدم غير المؤكسج راجع للقلب"
+    ],
+    [
+     "Superficial veins",
+     "الأوردة السطحية",
+     "Closer to the skin",
+     "أقرب للجلد"
+    ],
+    [
+     "Deep veins",
+     "الأوردة العميقة",
+     "They accompany the arteries",
+     "بتمشي مع الشرايين"
+    ],
+    [
+     "Perforating veins",
+     "الأوردة المثقبة",
+     "Small veins that connect the superficial veins with the deep ones",
+     "أوردة صغيرة بتوصل السطحية بالعميقة"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Cephalic vein",
+     "الوريد الكيفاليك",
+     "On the lateral, thumb side of the arm",
+     "على الناحية الوحشية، ناحية الإبهام"
+    ],
+    [
+     "Basilic vein",
+     "الوريد البازيليك",
+     "On the medial, little finger side of the arm",
+     "على الناحية الإنسية، ناحية الخنصر"
+    ],
+    [
+     "Median cubital vein",
+     "الوريد الميديان كيوبيتال",
+     "In the cubital fossa at the front of the elbow, and the most commonly used vein for venipuncture",
+     "في الحفرة المرفقية قدّام الكوع، وأكتر وريد بيتستخدم في سحب الدم"
+    ],
+    [
+     "Deep veins of the arm",
+     "الأوردة العميقة في الذراع",
+     "Radial, ulnar and brachial veins, each accompanying an artery and usually in pairs",
+     "الأوردة الكعبرية والزندية والعضدية، وكل واحدة بتمشي مع شريان وبتيجي غالباً أزواج"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "A = Away",
+     "A = Away",
+     "Artery carries blood away from the heart",
+     "الشريان بياخد الدم بعيد عن القلب"
+    ],
+    [
+     "Return",
+     "الرجوع",
+     "Veins bring the blood back to the heart",
+     "الوريد بيرجّع الدم للقلب"
+    ],
+    [
+     "Thumb",
+     "الإبهام",
+     "Cephalic is on the thumb side and basilic on the little finger side",
+     "الكيفاليك مع الإبهام والبازيليك مع الخنصر"
+    ],
+    [
+     "Pairs",
+     "الأزواج",
+     "Deep veins run with the artery and usually come in twos",
+     "العميقة بتمشي مع الشريان وغالباً اتنين مع بعض"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Saying the vein wall is thicker than the artery wall",
+   "The vein is thinner and less muscular, but its lumen is larger and it has valves.",
+   "الوريد أرق وأقل عضلات، بس تجويفه أوسع وفيه صمامات."
+  ],
+  [
+   "Putting the cephalic vein on the little finger side",
+   "Cephalic is on the lateral thumb side, basilic on the medial side.",
+   "الكيفاليك ناحية الإبهام والبازيليك ناحية الخنصر."
+  ],
+  [
+   "Calling the capillary the thickest wall",
+   "The artery is thickest, the capillary thinnest.",
+   "الشريان أتخن والشعيرة أرق."
+  ],
+  [
+   "Thinking veins carry oxygenated blood",
+   "Veins carry deoxygenated blood back to the heart.",
+   "الأوردة بتنقل دم غير مؤكسج راجع للقلب."
+  ],
+  [
+   "Drawing blood from a deep vein of the arm",
+   "The median cubital vein in the cubital fossa is the usual site.",
+   "الميديان كيوبيتال في الحفرة المرفقية هو المكان المعتاد."
+  ],
+  [
+   "Treating deep veins as single vessels",
+   "They accompany arteries and usually occur in pairs.",
+   "بتمشي مع الشرايين وبتيجي غالباً أزواج."
+  ]
+ ],
+ "flash": [
+  [
+   "What are the three parts of the circulatory system?",
+   "إيه أجزاء الجهاز الدوري التلاتة؟",
+   "The heart, blood and blood vessels.",
+   "القلب والدم والأوعية الدموية."
+  ],
+  [
+   "Which vessel has the thickest wall?",
+   "أي وعاء له أتخن جدار؟",
+   "The artery.",
+   "الشريان."
+  ],
+  [
+   "Which vessel has the thinnest wall?",
+   "أي وعاء له أرق جدار؟",
+   "The capillary.",
+   "الشعيرة الدموية."
+  ],
+  [
+   "What do veins have that arteries do not?",
+   "إيه اللي في الوريد ومش في الشريان؟",
+   "Valves, and a larger lumen.",
+   "صمامات وتجويف أوسع."
+  ],
+  [
+   "What are the three classes of veins?",
+   "إيه تصنيفات الأوردة التلاتة؟",
+   "Superficial, deep and perforating.",
+   "سطحية وعميقة ومثقبة."
+  ],
+  [
+   "Which vein is most used for venipuncture?",
+   "أي وريد أكتر استخداماً في سحب الدم؟",
+   "The median cubital vein in the cubital fossa.",
+   "الميديان كيوبيتال في الحفرة المرفقية."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The circulatory system consists of",
+   "qAr": "الجهاز الدوري بيتكوّن من",
+   "opts": [
+    "the heart, lungs and blood",
+    "blood vessels and nerves",
+    "the heart, blood and blood vessels",
+    "the heart and lymph"
+   ],
+   "optAr": [
+    "القلب والرئتين والدم",
+    "الأوعية والأعصاب",
+    "القلب والدم والأوعية الدموية",
+    "القلب واللمف"
+   ],
+   "a": 2,
+   "ex": "Three parts.",
+   "exAr": "تلات أجزاء."
+  },
+  {
+   "q": "Which vessel carries blood away from the heart?",
+   "qAr": "أي وعاء بياخد الدم بعيد عن القلب؟",
+   "opts": [
+    "Vein",
+    "Capillary",
+    "Artery",
+    "Venule"
+   ],
+   "optAr": [
+    "الوريد",
+    "الشعيرة",
+    "الشريان",
+    "الوريد الصغير"
+   ],
+   "a": 2,
+   "ex": "A = Away.",
+   "exAr": "A = Away."
+  },
+  {
+   "q": "The thinnest wall belongs to",
+   "qAr": "أرق جدار لـ",
+   "opts": [
+    "the arteriole",
+    "the vein",
+    "the artery",
+    "the capillary"
+   ],
+   "optAr": [
+    "الشريان الصغير",
+    "الوريد",
+    "الشريان",
+    "الشعيرة الدموية"
+   ],
+   "a": 3,
+   "ex": "Exchange needs thin walls.",
+   "exAr": "التبادل محتاج جدار رقيق."
+  },
+  {
+   "q": "Veins are equipped with",
+   "qAr": "الأوردة فيها",
+   "opts": [
+    "arterioles",
+    "valves and a larger lumen",
+    "the thickest wall",
+    "no endothelium"
+   ],
+   "optAr": [
+    "شرايين صغيرة",
+    "صمامات وتجويف أوسع",
+    "أتخن جدار",
+    "بدون بطانة"
+   ],
+   "a": 1,
+   "ex": "Valves keep flow one way.",
+   "exAr": "الصمامات بتخلي الاتجاه واحد."
+  },
+  {
+   "q": "The cephalic vein lies on the",
+   "qAr": "الوريد الكيفاليك على",
+   "opts": [
+    "lateral thumb side",
+    "back of the knee",
+    "dorsum of the foot",
+    "medial little finger side"
+   ],
+   "optAr": [
+    "الناحية الوحشية ناحية الإبهام",
+    "خلف الركبة",
+    "ظهر القدم",
+    "الناحية الإنسية ناحية الخنصر"
+   ],
+   "a": 0,
+   "ex": "Cephalic with the thumb.",
+   "exAr": "الكيفاليك مع الإبهام."
+  },
+  {
+   "q": "The most used vein for venipuncture is",
+   "qAr": "أكتر وريد مستخدم في سحب الدم هو",
+   "opts": [
+    "the brachial vein",
+    "the cephalic vein",
+    "the basilic vein",
+    "the median cubital vein"
+   ],
+   "optAr": [
+    "العضدي",
+    "الكيفاليك",
+    "البازيليك",
+    "الميديان كيوبيتال"
+   ],
+   "a": 3,
+   "ex": "In the cubital fossa.",
+   "exAr": "في الحفرة المرفقية."
+  }
+ ]
 }
 };
