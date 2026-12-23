@@ -8088,20 +8088,20 @@ const LESSONS = {
  "flash": [
   [
    "What does specific heat capacity mean?",
-   "إيه معنى السعة الحرارية النوعية؟",
    "The heat needed to raise 1 g of a material by 1 °C, in J/(g·°C).",
+   "إيه معنى السعة الحرارية النوعية؟",
    "الحرارة اللازمة لرفع 1 جم من المادة درجة واحدة، ووحدتها جول/(جم·°C)."
   ],
   [
    "What is the mechanical equivalent of heat?",
-   "إيه المكافئ الميكانيكي للحرارة؟",
    "The ratio W ÷ Q; in SI units it comes out exactly 1.00.",
+   "إيه المكافئ الميكانيكي للحرارة؟",
    "نسبة الشغل للحرارة، وفي الوحدات الدولية بتطلع 1.00 بالظبط."
   ],
   [
    "What does a spherometer measure?",
-   "السبيروميتر بيقيس إيه؟",
    "The tiny sagitta h, which gives the radius of curvature R = a²/2h + h/2.",
+   "السبيروميتر بيقيس إيه؟",
    "السهم الصغير h، ومنه بيطلع نصف القطر R = a²/2h + h/2."
   ]
  ],
@@ -9017,26 +9017,26 @@ const LESSONS = {
  "flash": [
   [
    "What is the difference between distance and displacement?",
-   "إيه الفرق بين المسافة والإزاحة؟",
    "Distance is the total path length, a scalar in meters. Displacement is the shortest straight line from start to end, a vector in meters.",
+   "إيه الفرق بين المسافة والإزاحة؟",
    "المسافة طول المسار كله، قياسية بالمتر. والإزاحة أقصر خط مستقيم من البداية للنهاية، متجهة بالمتر."
   ],
   [
    "Which quantity needs a direction, speed or velocity?",
-   "مين اللي محتاج اتجاه: السرعة ولا السرعة المتجهة؟",
    "Velocity. Speed is distance over time, velocity is displacement over time, and both are in m/s.",
+   "مين اللي محتاج اتجاه: السرعة ولا السرعة المتجهة؟",
    "السرعة المتجهة. السرعة مسافة على زمن، والسرعة المتجهة إزاحة على زمن، والاتنين بمتر/ثانية."
   ],
   [
    "What does a negative acceleration mean?",
-   "العجلة السالبة معناها إيه؟",
    "The body is slowing down. Acceleration is the rate of change of velocity, in m/s².",
+   "العجلة السالبة معناها إيه؟",
    "الجسم بيبطأ. والعجلة هي معدل تغير السرعة، ووحدتها متر/ثانية تربيع."
   ],
   [
    "What is the unit of force, and what is it made of?",
-   "وحدة القوة إيه، ومبنية من إيه؟",
    "The newton, and 1 N = 1 kg·m/s²: a derived unit built from mass, length and time.",
+   "وحدة القوة إيه، ومبنية من إيه؟",
    "النيوتن، و 1 نيوتن = 1 كجم·م/ث²: وحدة مشتقة مبنية من الكتلة والطول والزمن."
   ]
  ],
@@ -9784,32 +9784,32 @@ const LESSONS = {
  "flash": [
   [
    "What is Newton's second law?",
-   "إيه قانون نيوتن التاني؟",
    "ΣF = m × a: the net force equals the mass times the acceleration, with ΣF in newtons.",
+   "إيه قانون نيوتن التاني؟",
    "القوة المحصلة = الكتلة × العجلة، والقوة بالنيوتن."
   ],
   [
    "What is the weight of 10 kg?",
-   "وزن 10 كجم كام؟",
    "W = m·g = 10 × 9.8 = 98 N, always downward.",
+   "وزن 10 كجم كام؟",
    "الوزن = 10 × 9.8 = 98 نيوتن، ودايمًا لتحت."
   ],
   [
    "Which force is perpendicular to the surface?",
-   "أنهي قوة عمودية على السطح؟",
    "The normal force N, and on a flat surface it equals the weight.",
+   "أنهي قوة عمودية على السطح؟",
    "القوة العمودية، وعلى سطح مستوي بتساوي الوزن."
   ],
   [
    "How do you split a force?",
-   "إزاي تحلل قوة؟",
    "Fx = F cos θ and Fy = F sin θ, with θ measured from the horizontal.",
+   "إزاي تحلل قوة؟",
    "الأفقية = القوة × جيب تمام الزاوية، والرأسية بالجيب، والزاوية من الأفقي."
   ],
   [
    "What are the four steps of a free-body diagram?",
-   "إيه خطوات مخطط الجسم الحر الأربعة؟",
    "Box, an arrow for every force, axes and resolution, then the law on each axis.",
+   "إيه خطوات مخطط الجسم الحر الأربعة؟",
    "مربع، وسهم لكل قوة، ومحاور وتحليل، وبعدين القانون على كل محور."
   ]
  ],
@@ -10625,32 +10625,32 @@ const LESSONS = {
  "flash": [
   [
    "Statics or dynamics?",
-   "استاتيكا ولا ديناميكا؟",
    "Statics is the object in equilibrium, dynamics is the object moving with the forces explaining it.",
+   "استاتيكا ولا ديناميكا؟",
    "الاستاتيكا الجسم في اتزان، والديناميكا الجسم بيتحرك والقوى بتفسر الحركة."
   ],
   [
    "How do you convert units?",
-   "إزاي تحول الوحدات؟",
    "Multiply by a ratio that equals one: 250 cm = 2.50 m, 1800 g = 1.80 kg, km/h ÷ 3.6 = m/s.",
+   "إزاي تحول الوحدات؟",
    "اضرب في نسبة بتساوي واحد: 250 سم = 2.50 متر، و1800 جرام = 1.80 كجم، وكم/ساعة ÷ 3.6 = م/ث."
   ],
   [
    "Mass or weight?",
-   "كتلة ولا وزن؟",
    "Mass is the inertia, a scalar in kg. Weight is the gravitational force, a vector in N, W = m·g.",
+   "كتلة ولا وزن؟",
    "الكتلة قصور، قياسية بالكيلوجرام. والوزن قوة جذب، متجهة بالنيوتن، والوزن = الكتلة × g."
   ],
   [
    "Scalar or vector?",
-   "قياسي ولا متجه؟",
    "A scalar has magnitude only, a vector has magnitude and direction, and the direction is part of the answer.",
+   "قياسي ولا متجه؟",
    "القياسي مقدار بس، والمتجه مقدار واتجاه، والاتجاه جزء من الإجابة."
   ],
   [
    "How do you split a force?",
-   "إزاي تحلل قوة؟",
    "Fx = F cos θ and Fy = F sin θ from the horizontal; from the vertical the two swap.",
+   "إزاي تحلل قوة؟",
    "الأفقية بالقانون مع جيب التمام والرأسية بالجيب، ومن الزاوية الرأسية بيتعكسوا."
   ]
  ],
@@ -11429,38 +11429,38 @@ const LESSONS = {
  "flash": [
   [
    "What does equilibrium mean?",
-   "يعني إيه اتزان؟",
    "Zero acceleration: ΣFx = 0 and ΣFy = 0. At rest, or at constant velocity.",
+   "يعني إيه اتزان؟",
    "عجلة صفر: مجموع القوى في المحورين = صفر. ساكن أو بسرعة ثابتة."
   ],
   [
    "Name the five common forces",
-   "اذكر القوى الخمسة",
    "Weight W down, normal N away from the surface, tension T along the rope away, applied P or F, friction f along the surface.",
+   "اذكر القوى الخمسة",
    "الوزن لتحت، والعمودي بعيد عن السطح، والشد على الحبل بعيد، والمؤثرة، والاحتكاك على السطح."
   ],
   [
    "Why can W and N balance?",
-   "ليه الوزن والعمودي بيتوازنوا؟",
    "Both act on the same object, and two forces on one object can balance. A pair acts on two objects.",
+   "ليه الوزن والعمودي بيتوازنوا؟",
    "الاتنين على نفس الجسم، وقوتين على جسم واحد ينفع يتوازنوا. الزوج بيأثر على جسمين."
   ],
   [
    "How do you add forces on one line?",
-   "إزاي تجمع قوى على خط واحد؟",
    "Pick a positive direction, add with signs: +17.0 + 8.00 − 12.0 = +13.0 N, and the equilibrant is −13.0 N.",
+   "إزاي تجمع قوى على خط واحد؟",
    "اختار اتجاه موجب واجمع بالإشارات، والموازنة معاكسة."
   ],
   [
    "How do you combine perpendicular forces?",
-   "إزاي تجمع قوى متعامدة؟",
    "R = √(Rx² + Ry²), then θ = tan⁻¹(Ry/Rx) from +x: 30.0 and 40.0 give 50.0 N at 53.1° north of east.",
+   "إزاي تجمع قوى متعامدة؟",
    "بفيثاغورس للمقدار، والزاوية من المحور الموجب."
   ],
   [
    "What do you do with an angled pull?",
-   "تعمل إيه مع قوة مايلة؟",
    "Split it into F cos θ and F sin θ, add the x parts with signs, then recombine with Pythagoras.",
+   "تعمل إيه مع قوة مايلة؟",
    "حلّلها لمركبتين، واجمع الأفقي بالإشارات، وبعدين ارجع للمحصلة بفيثاغورس."
   ]
  ],
@@ -12089,38 +12089,38 @@ const LESSONS = {
  "flash": [
   [
    "What is a moment?",
-   "إيه هو العزم؟",
    "M = F d⊥, the force times the perpendicular distance, in N·m and never J. Counterclockwise is positive.",
+   "إيه هو العزم؟",
    "العزم = القوة × المسافة العمودية، بالنيوتن·متر ومش جول. عكس عقارب الساعة موجب."
   ],
   [
    "What is d⊥?",
-   "إيه هي المسافة العمودية؟",
    "The shortest distance from the pivot O to the line of action, so it never exceeds r.",
+   "إيه هي المسافة العمودية؟",
    "أقصر مسافة من الارتكاز O لخط عمل القوة، فمش بتزيد عن r."
   ],
   [
    "How do you handle an angled force?",
-   "إزاي تتعامل مع قوة مائلة؟",
    "Use d⊥ = r sin θ or F⊥ = F sin θ, one route only: 80.0 N at 30° on 0.500 m gives +20.0 N·m.",
+   "إزاي تتعامل مع قوة مائلة؟",
    "استخدم r sin θ أو F sin θ، طريق واحد بس: القوة المائلة على 0.500 متر بتدي +20.0 نيوتن·متر."
   ],
   [
    "How do you find the force from a moment?",
-   "إزاي تجيب القوة من العزم؟",
    "F = M ÷ d⊥, after converting mm and cm to metres: 24.0 ÷ 0.400 = 60.0 N.",
+   "إزاي تجيب القوة من العزم؟",
    "القوة = العزم ÷ المسافة، بعد تحويل المليمتر والسم للمتر."
   ],
   [
    "What is a couple?",
-   "إيه هو الزوجان؟",
    "Two equal, opposite, parallel forces a distance d apart: C = F d, the same about every point, with a zero resultant.",
+   "إيه هو الزوجان؟",
    "قوتين متساويتين ومتعاكستين ومتوازيتين بينهم مسافة d: العزم = القوة × المسافة، ومحصلة صفر."
   ],
   [
    "How do you solve a lever?",
-   "إزاي تحل العتلة؟",
    "Take moments about the pivot so the reaction drops out, solve for the effort, then use ΣFy = 0 for the reaction.",
+   "إزاي تحل العتلة؟",
    "خد العزوم حول الارتكاز عشان رد الفعل يختفي، وهات المجهود، وبعدها مجموع القوى لرد الفعل."
   ]
  ],
@@ -12687,38 +12687,38 @@ const LESSONS = {
  "flash": [
   [
    "How are N and f directed?",
-   "إزاي يتوجهوا العمودية والاحتكاك؟",
    "N perpendicular to the surface, a push only; f parallel to the surface, opposing sliding. On a horizontal surface with nothing else vertical, N = W.",
+   "إزاي يتوجهوا العمودية والاحتكاك؟",
    "العمودية عمودية على السطح ودفع بس، والاحتكاك موازي ومعاكس للانزلاق. أفقيًا العمودية = الوزن."
   ],
   [
    "What is the friction limit?",
-   "إيه هو حد الاحتكاك؟",
    "fs,max = μs R, and 0 ≤ |fs| ≤ fs,max: the actual value is whatever balance needs.",
+   "إيه هو حد الاحتكاك؟",
    "الحد الأقصى = μs × R، والقيمة الفعلية قد ما يحتاجه الاتزان."
   ],
   [
    "How do you decide rest or slip?",
-   "إزاي تحدد ساكن ولا بينزلق؟",
    "Find R, then μs R, then the friction balance needs: smaller means rest, bigger means slip.",
+   "إزاي تحدد ساكن ولا بينزلق؟",
    "هات العمودية، وبعدها الحد الأقصى، وبعدها الاحتكاك المطلوب: أصغر ساكن وأكبر بينزلق."
   ],
   [
    "Which way does friction point?",
-   "في أي اتجاه بيأثر الاحتكاك؟",
    "Opposite the tendency to slip, found by taking the net of the other forces without friction.",
+   "في أي اتجاه بيأثر الاحتكاك؟",
    "عكس اتجاه الانزلاق المحتمل، وبتعرفه من محصلة القوى التانية بدون احتكاك."
   ],
   [
    "Pull up or push down?",
-   "سحب لأعلى ولا دفع لأسفل؟",
    "A pull lowers R and the limit, so it needs less force: 73.6 N up against 118 N down.",
+   "سحب لأعلى ولا دفع لأسفل؟",
    "السحب بيقلل العمودية والحد فيحتاج قوة أقل: 73.6 لأعلى مقابل 118 لأسفل."
   ],
   [
    "What changes on a ramp?",
-   "إيه اللي بيتغير على المنحدر؟",
    "W∥ = W sin θ down the slope, W⊥ = W cos θ into it, and R = W cos θ, smaller than the weight.",
+   "إيه اللي بيتغير على المنحدر؟",
    "المركبة الموازية = W sin θ والعمودية = W cos θ، ورد الفعل أصغر من الوزن."
   ]
  ],
@@ -13266,38 +13266,38 @@ const LESSONS = {
  "flash": [
   [
    "What are r, T and one revolution?",
-   "إيه هي r و T واللفة الكاملة؟",
    "r runs from the axis to the object, T is the time of one revolution, and one revolution is 2πr of path.",
+   "إيه هي r و T واللفة الكاملة؟",
    "نصف القطر من المحور للجسم، والدورة زمن اللفة، واللفة 2πr من المسار."
   ],
   [
    "How do you change rpm to hertz?",
-   "إزاي تحول لفة كل دقيقة لهرتز؟",
    "f = rpm ÷ 60: 1,200 rpm is 20 Hz, and then T = 1 ÷ f = 0.050 s.",
+   "إزاي تحول لفة كل دقيقة لهرتز؟",
    "التردد = لفة كل دقيقة ÷ 60: 1200 تعني 20 هرتز، والدورة 0.050 ثانية."
   ],
   [
    "What is the path speed?",
-   "إيه هي سرعة المسار؟",
    "v = 2πrf, tangent to the circle: 0.10 m at 8.0 Hz gives about 5.0 m/s.",
+   "إيه هي سرعة المسار؟",
    "السرعة = 2π × نصف القطر × التردد، ومماسية: 0.10 متر بتردد 8 هرتز بتدي حوالي 5.0 متر لكل ثانية."
   ],
   [
    "Why is there an acceleration at constant speed?",
-   "ليه فيه تسارع والمقدار ثابت؟",
    "The velocity direction keeps turning, and any change of velocity is an acceleration: a = v² ÷ r, at 90° to v.",
+   "ليه فيه تسارع والمقدار ثابت؟",
    "اتجاه السرعة بيلف باستمرار، وأي تغير تسارع: التسارع = مربع السرعة ÷ نصف القطر، وعمودي على السرعة."
   ],
   [
    "What is the centripetal force?",
-   "إيه هي القوة الجاذبة المركزية؟",
    "The inward resultant, Fc = m v² ÷ r, never an extra arrow: name the contact, tension or friction that provides it.",
+   "إيه هي القوة الجاذبة المركزية؟",
    "المحصلة للداخل، ومش سهم إضافي: سمّي التلامس أو الشد أو الاحتكاك اللي بيديها."
   ],
   [
    "What sets a safe rotor speed?",
-   "إيه اللي بيحدد سرعة الروتور الآمنة؟",
    "The manufacturer manual and the lab procedure, never a classroom calculation.",
+   "إيه اللي بيحدد سرعة الروتور الآمنة؟",
    "الكتالوج وإجراءات المعمل، مش حساب في الفصل."
   ]
  ],
@@ -14094,38 +14094,38 @@ const LESSONS = {
  "flash": [
   [
    "What are the two forces on a book resting on a table?",
-   "إيه القوتين على كتاب ساكن على منضدة؟",
    "Weight down and the normal force up, each 7.36 N for 0.750 kg.",
+   "إيه القوتين على كتاب ساكن على منضدة؟",
    "الوزن لتحت وقوة السطح لفوق، وكل واحدة 7.36 نيوتن لكتلة 0.750 كجم."
   ],
   [
    "How do you find the equilibrant?",
-   "إزاي تجيب القوة الموازنة؟",
    "It is equal in size and opposite in direction to the resultant: E = −R.",
+   "إزاي تجيب القوة الموازنة؟",
    "بنفس مقدار المحصلة وعكس اتجاهها."
   ],
   [
    "When does a box lift off the floor?",
-   "امتى الصندوق يطير من الأرض؟",
    "When the upward pull makes N negative, so contact is lost and N = 0.",
+   "امتى الصندوق يطير من الأرض؟",
    "لما الشد لفوق يخلي قوة السطح سالبة، فالتلامس يتلغى."
   ],
   [
    "Why can two different masses not rest on one pulley?",
-   "ليه كتلتين مختلفتين مش يسكنوا على بكرة واحدة؟",
    "One rope gives one tension, and each mass needs a different tension to rest.",
+   "ليه كتلتين مختلفتين مش يسكنوا على بكرة واحدة؟",
    "الحبل بيدي شد واحد، وكل كتلة محتاجة شد مختلف عشان تسكن."
   ],
   [
    "What is the fastest route into a two-rope problem?",
-   "أسرع طريق لمسألة حبلين؟",
    "Write the vertical balance first, then use the horizontal one to link the tensions.",
+   "أسرع طريق لمسألة حبلين؟",
    "اكتب الاتزان الرأسي الأول، وبعدها استخدم الأفقي لتربط الشدين."
   ],
   [
    "Which arrows belong on a free-body diagram?",
-   "أنهي أسهم تنتمي للمخطط الحر؟",
    "Only real external forces: weight and contact or rope forces.",
+   "أنهي أسهم تنتمي للمخطط الحر؟",
    "القوى الخارجية الحقيقية بس: الوزن والتلامس أو الحبل."
   ]
  ],
@@ -15327,38 +15327,38 @@ const LESSONS = {
  "flash": [
   [
    "When is the actual friction below the limit?",
-   "امتى الاحتكاك الفعلي أقل من الحد؟",
    "Whenever the body is still at rest: the friction takes only the value needed.",
+   "امتى الاحتكاك الفعلي أقل من الحد؟",
    "طول ما الجسم ساكن: الاحتكاك بياخد القيمة اللي تلزم بس."
   ],
   [
    "What does the sign of a moment tell you?",
-   "إشارة العزم بتقولك إيه؟",
    "The turning direction: positive counterclockwise, negative clockwise.",
+   "إشارة العزم بتقولك إيه؟",
    "اتجاه اللف: موجب عكس عقارب الساعة وسالب مع عقاربها."
   ],
   [
    "How do you spot a lost contact?",
-   "إزاي تعرف إن التلامس ضاع؟",
    "The balance gives a negative normal force, so N becomes 0 and the body lifts.",
+   "إزاي تعرف إن التلامس ضاع؟",
    "الاتزان بيدي قوة سطح سالبة، فبتصير صفر والجسم بيطير."
   ],
   [
    "What splits on a ramp?",
-   "إيه اللي بيتحلل على المنحدر؟",
    "The weight: W sin θ along the slope and W cos θ into it.",
+   "إيه اللي بيتحلل على المنحدر؟",
    "الوزن: W sin θ على السطح و W cos θ داخله."
   ],
   [
    "Why can a couple break equilibrium alone?",
-   "ليه الزوجان يكسر الاتزان لوحده؟",
    "It gives zero resultant but a nonzero moment.",
+   "ليه الزوجان يكسر الاتزان لوحده؟",
    "بيدي محصلة صفر وعزم مش صفر."
   ],
   [
    "What is the fastest way to replace two forces with one?",
-   "أسرع طريقة لاستبدال قوتين بقوة واحدة؟",
    "Match the resultant and the moment about a chosen point.",
+   "أسرع طريقة لاستبدال قوتين بقوة واحدة؟",
    "ساوي المحصلة والعزم حول نقطة تختارها."
   ]
  ],
@@ -16231,38 +16231,38 @@ const LESSONS = {
  "flash": [
   [
    "What is the first step in any rotor question?",
-   "إيه أول خطوة في أي سؤال دوّار؟",
    "Convert rpm to hertz with f = rpm ÷ 60.",
+   "إيه أول خطوة في أي سؤال دوّار؟",
    "حوّل اللفات لهرتز بـ f = rpm ÷ 60."
   ],
   [
    "Which way does the velocity point?",
-   "السرعة بتشاور على فين؟",
    "Tangent to the circle, at 90° to the radius.",
+   "السرعة بتشاور على فين؟",
    "مماسية للدايرة وبزاوية 90 على نصف القطر."
   ],
   [
    "Which way does the acceleration point?",
-   "العجلة بتشاور على فين؟",
    "Inward, toward the axis, and it only changes the direction.",
+   "العجلة بتشاور على فين؟",
    "ناحية الداخل ناحية المحور، وبتغير الاتجاه بس."
   ],
   [
    "What doubles when v doubles?",
-   "إيه اللي بيتضاعف لما السرعة تتضاعف؟",
    "The acceleration and the force become four times larger.",
+   "إيه اللي بيتضاعف لما السرعة تتضاعف؟",
    "العجلة والقوة بيبقوا أربع أضعاف."
   ],
   [
    "What happens when the radius doubles at fixed f?",
-   "بيحصل إيه لو نصف القطر اتضاعف عند تردد ثابت؟",
    "Both v and a double, because each carries r once.",
+   "بيحصل إيه لو نصف القطر اتضاعف عند تردد ثابت؟",
    "السرعة والعجلة الاتنين بيتضاعفوا، لأن كل قانون فيهم فيه نصف القطر مرة."
   ],
   [
    "What happens when the period doubles?",
-   "بيحصل إيه لو الزمن الدوري اتضاعف؟",
    "f halves, v halves, and a falls to a quarter.",
+   "بيحصل إيه لو الزمن الدوري اتضاعف؟",
    "التردد والسرعة بيقلوا للنص، والعجلة للربع."
   ]
  ],
@@ -16810,38 +16810,38 @@ const LESSONS = {
  "flash": [
   [
    "What is the empirical formula of carbohydrates?",
-   "إيه الصيغة الأولية للكربوهيدرات؟",
    "(CH2O)n, and the general form is Cn(H2O)n.",
+   "إيه الصيغة الأولية للكربوهيدرات؟",
    "‎(CH2O)n والصيغة العامة Cn(H2O)n."
   ],
   [
    "What makes a cyclic hemiacetal form so easily?",
-   "إيه اللي بيخلي الهيمي أسيتال الحلقي يتكون بسهولة؟",
    "The OH and the carbonyl are in the same molecule, so they react with each other.",
+   "إيه اللي بيخلي الهيمي أسيتال الحلقي يتكون بسهولة؟",
    "الهيدروكسيل والكربونيل في نفس الجزيء فبيتفاعلوا مع بعض."
   ],
   [
    "Which carbon is anomeric in glucose?",
-   "أنهي كربون هو الأنوميري في الجلوكوز؟",
    "C1, the one that came from the carbonyl carbon.",
+   "أنهي كربون هو الأنوميري في الجلوكوز؟",
    "الأول، اللي كان كربون الكربونيل."
   ],
   [
    "Why does sucrose not reduce Benedict's?",
-   "ليه السكروز مش بيختزل بنديكت؟",
    "Both anomeric carbons are used in the glycosidic bond, so no free ring can open.",
+   "ليه السكروز مش بيختزل بنديكت؟",
    "الكربونين الأنوميريين مستخدمين في الرابطة فمفيش حلقة حرة تفتح."
   ],
   [
    "Which sugars give the same osazone?",
-   "أنهي سكريات بتدي نفس الأوزازون؟",
    "Glucose, fructose and mannose, because their lower four carbons match.",
+   "أنهي سكريات بتدي نفس الأوزازون؟",
    "الجلوكوز والفركتوز والمانوز لأن الأربع كربونات السفلية متطابقة."
   ],
   [
    "What does alpha(1-4) tell you?",
-   "الرمز ألفا 1-4 بيقولك إيه؟",
    "The anomeric configuration and the two carbons joined by the bond.",
+   "الرمز ألفا 1-4 بيقولك إيه؟",
    "الشكل الأنوميري والكربونين المرتبطين بالرابطة."
   ]
  ],
@@ -17373,38 +17373,38 @@ const LESSONS = {
  "flash": [
   [
    "What is the formula of an alkane?",
-   "إيه صيغة الألكان؟",
    "CnH2n+2, and every extra carbon adds CH2.",
+   "إيه صيغة الألكان؟",
    "‎CnH2n+2 وكل كربون إضافي بيضيف CH2."
   ],
   [
    "How do you class a carbon?",
-   "إزاي تحدد نوع الكربون؟",
    "Count the carbons it touches: one is 1°, two 2°, three 3°.",
+   "إزاي تحدد نوع الكربون؟",
    "عد الكربونات اللي بيلمسها: واحد أولي، واتنين ثانوي، وتلاتة ثالثي."
   ],
   [
    "How is an alkyl group named?",
-   "إزاي تسمي مجموعة ألكيل؟",
    "Drop -ane and add -yl: ethane gives ethyl.",
+   "إزاي تسمي مجموعة ألكيل؟",
    "احذف ane وأضف yl: إيثان يعطي إيثيل."
   ],
   [
    "What decides the parent name?",
-   "إيه اللي بيحدد اسم الأصل؟",
    "The longest continuous carbon chain, even if it bends.",
+   "إيه اللي بيحدد اسم الأصل؟",
    "أطول سلسلة كربونية متصلة حتى لو انحنت."
   ],
   [
    "What does rule 7 add?",
-   "القاعدة 7 بتضيف إيه؟",
    "Two chains of equal length: take the one with more substituents.",
+   "القاعدة 7 بتضيف إيه؟",
    "سلسلتين متساويتين: خد الأكتر متفرعات."
   ],
   [
    "Which groups come from butane?",
-   "أنهي مجموعات من البيوتان؟",
    "Four butyls: butyl and sec-butyl from n-butane, isobutyl and tert-butyl from isobutane.",
+   "أنهي مجموعات من البيوتان؟",
    "أربع بيوتيل: البيوتيل والثانوي من العادي، والأيزو والثالثي من الأيزوبيوتان."
   ]
  ],
@@ -18090,38 +18090,38 @@ const LESSONS = {
  "flash": [
   [
    "What are the three locks of solubility?",
-   "إيه التلات أقفال في الذوبانية؟",
    "An amount of solute, in 100 g of solvent, at a given temperature.",
+   "إيه التلات أقفال في الذوبانية؟",
    "كمية مذاب، في 100 جرام مذيب، عند درجة حرارة معينة."
   ],
   [
    "Which unit never changes with heating?",
-   "أنهي وحدة مبتتغيرش بالحرارة؟",
    "Molality, because it is mass-based: moles per kilogram of solvent.",
+   "أنهي وحدة مبتتغيرش بالحرارة؟",
    "المولالية لأنها كتلية: مولات لكل كيلوجرام مذيب."
   ],
   [
    "What is the difference between M and m?",
-   "الفرق بين المولارية والمولالية؟",
    "M divides by liters of solution, m divides by kilograms of solvent.",
+   "الفرق بين المولارية والمولالية؟",
    "المولارية على لتر المحلول، والمولالية على كيلوجرام المذيب."
   ],
   [
    "How do you go from grams per liter to molarity?",
-   "إزاي تحول من جرام لكل لتر لمولارية؟",
    "Divide the mass concentration by the molar mass.",
+   "إزاي تحول من جرام لكل لتر لمولارية؟",
    "اقسم التركيز الكتلي على الكتلة المولية."
   ],
   [
    "What does dilution keep constant?",
-   "التخفيف بيحافظ على إيه؟",
    "The moles of solute, so C1 V1 = C2 V2.",
+   "التخفيف بيحافظ على إيه؟",
    "مولات المذاب، فـ C1V1 = C2V2."
   ],
   [
    "Why is normality reaction-dependent?",
-   "ليه النورمالية بتعتمد على التفاعل؟",
    "It counts equivalents: reactive H+, OH- or electrons per formula unit.",
+   "ليه النورمالية بتعتمد على التفاعل؟",
    "بتعد المكافئات: أيونات أو إلكترونات لكل وحدة صيغة."
   ]
  ],
@@ -18648,38 +18648,38 @@ const LESSONS = {
  "flash": [
   [
    "What does a violet ring in Molish mean?",
-   "الحلقة البنفسجية في موليش معناها إيه؟",
    "A carbohydrate; no ring is negative, so not a carbohydrate.",
+   "الحلقة البنفسجية في موليش معناها إيه؟",
    "كربوهيدرات، ومفيش حلقة يعني سالب مش كربوهيدرات."
   ],
   [
    "Blue or yellow with iodine?",
-   "أزرق ولا أصفر مع اليود؟",
    "Blue or violet is starch; yellow is mono or disaccharide.",
+   "أزرق ولا أصفر مع اليود؟",
    "أزرق أو بنفسجي نشا، وأصفر أحادي أو ثنائي."
   ],
   [
    "Which sugar never reduces?",
-   "أنهي سكر مش بيختزل أبدًا؟",
    "Sucrose, the only non-reducing sugar in the file.",
+   "أنهي سكر مش بيختزل أبدًا؟",
    "السكروز، الوحيد غير المختزل."
   ],
   [
    "How do you tell mono from di with Barfoed?",
-   "إزاي تفرق الأحادي من الثنائي ببارفويد؟",
    "Red precipitate within 2 to 5 minutes is mono; only after 5 minutes is di.",
+   "إزاي تفرق الأحادي من الثنائي ببارفويد؟",
    "راسب أحمر في 2 لـ5 دقايق أحادي، وبعد 5 ثنائي."
   ],
   [
    "Cherry-red or faint pink?",
-   "أحمر كرزي ولا وردي باهت؟",
    "Cherry-red is fructose, faint pink is glucose.",
+   "أحمر كرزي ولا وردي باهت؟",
    "الكرزي فركتوز والوردي الباهت جلوكوز."
   ],
   [
    "What are the three parts of the answer sheet?",
-   "إيه تلات أجزاء ورقة الإجابة؟",
    "Physical properties, the tests table, and the conclusion.",
+   "إيه تلات أجزاء ورقة الإجابة؟",
    "الخواص الفيزيائية، وجدول الاختبارات، والخلاصة."
   ]
  ],
@@ -19276,38 +19276,38 @@ const LESSONS = {
  "flash": [
   [
    "Which test proves a carboxylic acid?",
-   "أنهي اختبار يثبت الحمض الكربوكسيلي؟",
    "Sodium carbonate: effervescence is the entry stamp.",
+   "أنهي اختبار يثبت الحمض الكربوكسيلي؟",
    "كربونات الصوديوم: الفوران هو ختم الدخول."
   ],
   [
    "How do you separate formic from acetic?",
-   "إزاي تفرّق الفورميك من الأسيتيك؟",
    "Alkaline KMnO4: purple fades with brown precipitate is formic; purple persists is acetic.",
+   "إزاي تفرّق الفورميك من الأسيتيك؟",
    "برمنجنات قلوية: البنفسجي يبهت مع راسب بني فورميك، ويفضل أسيتيك."
   ],
   [
    "What confirms salicylic acid?",
-   "إيه اللي يأكد الساليسيليك؟",
    "Violet with FeCl3, then crimson-red with the formaldehyde test.",
+   "إيه اللي يأكد الساليسيليك؟",
    "بنفسجي بالحديديك ثم قرمزي بالفورمالدهيد."
   ],
   [
    "What does nitroprusside red mean?",
-   "الأحمر مع النيتروبروسيد معناه إيه؟",
    "Acetone; no red points to formaldehyde or an alcohol.",
+   "الأحمر مع النيتروبروسيد معناه إيه؟",
    "أسيتون، ومفيش أحمر يعني فورمالدهيد أو كحول."
   ],
   [
    "What separates methanol from ethanol?",
-   "إيه اللي يفرّق الميثانول من الإيثانول؟",
    "Iodoform: yellow turbidity is ethanol, none is methanol.",
+   "إيه اللي يفرّق الميثانول من الإيثانول؟",
    "الأيودوفورم: عكارة صفراء إيثانول، ومفيش عتامة ميثانول."
   ],
   [
    "What do white crystals on standing benzaldehyde mean?",
-   "البلورات البيضاء على البنزالدهيد معناها إيه؟",
    "Autoxidation to benzoic acid.",
+   "البلورات البيضاء على البنزالدهيد معناها إيه؟",
    "أوتوأكسدة لحمض البنزويك."
   ]
  ],
@@ -19816,38 +19816,38 @@ const LESSONS = {
  "flash": [
   [
    "What does analytical chemistry do?",
-   "الكيمياء التحليلية بتعمل إيه؟",
    "It identifies and determines the chemical composition of substances.",
+   "الكيمياء التحليلية بتعمل إيه؟",
    "بتعرّف وتحدد التركيب الكيميائي للمواد."
   ],
   [
    "Which analysis answers how much?",
-   "أنهي تحليل بيجاوب قد إيه؟",
    "Quantitative analysis.",
+   "أنهي تحليل بيجاوب قد إيه؟",
    "التحليل الكمي."
   ],
   [
    "What is molarity?",
-   "إيه هي المولارية؟",
    "Moles of solute per liter of solution, unit mol/L.",
+   "إيه هي المولارية؟",
    "مولات المذاب لكل لتر محلول، والوحدة مول لكل لتر."
   ],
   [
    "What is molality?",
-   "إيه هي المولالية؟",
    "Moles of solute per kilogram of solvent, unit mol/kg.",
+   "إيه هي المولالية؟",
    "مولات المذاب لكل كيلوجرام مذيب."
   ],
   [
    "How do you find moles from weight?",
-   "إزاي تجيب المولات من الوزن؟",
    "n = W ÷ MW.",
+   "إزاي تجيب المولات من الوزن؟",
    "المواد = الوزن ÷ الكتلة المولية."
   ],
   [
    "Which percentage uses grams for both sides?",
-   "أنهي نسبة مئوية بالجرام على الجانبين؟",
    "% w/w: grams of solute per 100 g of solution.",
+   "أنهي نسبة مئوية بالجرام على الجانبين؟",
    "وزن/وزن: جرام مذاب لكل 100 جرام محلول."
   ]
  ],
@@ -20462,38 +20462,38 @@ const LESSONS = {
  "flash": [
   [
    "What is normality?",
-   "إيه هي النورمالية؟",
    "Gram-equivalents of solute per litre of solution, unit N or eq/L.",
+   "إيه هي النورمالية؟",
    "المكافئات الجرامية للمذاب في لتر محلول."
   ],
   [
    "How do you get the equivalent weight?",
-   "إزاي تجيب الوزن المكافئ؟",
    "Molecular weight divided by the n-factor.",
+   "إزاي تجيب الوزن المكافئ؟",
    "الوزن الجزيئي على n-factor."
   ],
   [
    "What is the n-factor?",
-   "إيه هو الـ n-factor؟",
    "The replaceable H+ or OH-, or the electrons exchanged, per unit in a reaction.",
+   "إيه هو الـ n-factor؟",
    "أيونات الهيدروجين أو الهيدروكسيد القابلة للتبدل أو الإلكترونات في التفاعل."
   ],
   [
    "What does 1 PPM equal?",
-   "واحد PPM يساوي إيه؟",
    "1 mg/L.",
+   "واحد PPM يساوي إيه؟",
    "1 مللي جرام/لتر."
   ],
   [
    "How do you get PPM from molarity?",
-   "إزاي تجيب الـ PPM من المولارية؟",
    "PPM = M × molecular weight × 1000.",
+   "إزاي تجيب الـ PPM من المولارية؟",
    "المولارية × الوزن الجزيئي × 1000."
   ],
   [
    "How do you get strength from PPM?",
-   "إزاي تجيب القوة من الـ PPM؟",
    "Strength = PPM ÷ 1000, in g/L.",
+   "إزاي تجيب القوة من الـ PPM؟",
    "الـ PPM ÷ 1000، والوحدة جم/لتر."
   ]
  ],
@@ -22070,38 +22070,38 @@ const LESSONS = {
  "flash": [
   [
    "Which sugar is non-reducing?",
-   "أنهي سكر غير مختزل؟",
    "Sucrose.",
+   "أنهي سكر غير مختزل؟",
    "السكروز."
   ],
   [
    "What does a violet ring in Molish mean?",
-   "الحلقة البنفسجية في موليش معناها إيه؟",
    "A carbohydrate.",
+   "الحلقة البنفسجية في موليش معناها إيه؟",
    "كربوهيدرات."
   ],
   [
    "What separates fructose from glucose?",
-   "إيه اللي يفرّق الفركتوز من الجلوكوز؟",
    "Seliwanoff: cherry red is fructose, faint pink is glucose.",
+   "إيه اللي يفرّق الفركتوز من الجلوكوز؟",
    "سيليوانوف: أحمر كرزي فركتوز، ووردي باهت جلوكوز."
   ],
   [
    "Which unit uses the mass of solvent?",
-   "أنهي وحدة بتستخدم كتلة المذيب؟",
    "Molality, in mol/kg.",
+   "أنهي وحدة بتستخدم كتلة المذيب؟",
    "المولالية، بوحدة مول/كجم."
   ],
   [
    "How do you find the molarity of an HCl sample from a titration?",
-   "إزاي تجيب مولارية حمض من معايرة؟",
    "M1V1 = M2V2 with the NaOH concentration and volumes.",
+   "إزاي تجيب مولارية حمض من معايرة؟",
    "تركيز × حجم = تركيز × حجم."
   ],
   [
    "What does auto-oxidation identify?",
-   "الأوتوأكسدة بتعرّف إيه؟",
    "Benzaldehyde, which gives white crystals of benzoic acid in air.",
+   "الأوتوأكسدة بتعرّف إيه؟",
    "البنزالدهيد، اللي بيدي بلورات بيضاء من حمض البنزويك."
   ]
  ],
@@ -24603,38 +24603,38 @@ const LESSONS = {
  "flash": [
   [
    "What defines a solution?",
-   "إيه اللي يعرّف المحلول؟",
    "A homogeneous mixture of solute and solvent.",
+   "إيه اللي يعرّف المحلول؟",
    "خليط متجانس من مذاب ومذيب."
   ],
   [
    "What does a strong electrolyte do?",
-   "الإلكتروليت القوي بيعمل إيه؟",
    "It dissociates completely into ions.",
+   "الإلكتروليت القوي بيعمل إيه؟",
    "بيتفكك كليًا لأيونات."
   ],
   [
    "How does temperature affect gas solubility?",
-   "الحرارة بتأثر على ذوبانية الغاز إزاي؟",
    "Gas solubility falls as temperature rises.",
+   "الحرارة بتأثر على ذوبانية الغاز إزاي؟",
    "بتقل ذوبانية الغاز مع زيادة الحرارة."
   ],
   [
    "Which unit is temperature-independent?",
-   "أنهي وحدة مش بتتأثر بالحرارة؟",
    "Molality, because it uses the mass of solvent.",
+   "أنهي وحدة مش بتتأثر بالحرارة؟",
    "المولالية، لأنها بكتلة المذيب."
   ],
   [
    "What is the dilution law?",
-   "إيه قانون التخفيف؟",
    "C1V1 = C2V2.",
+   "إيه قانون التخفيف؟",
    "التركيز × الحجم ثابت."
   ],
   [
    "What is 1 ppb in dilute aqueous solution?",
-   "الـ1 ppb في محلول مخفف تساوي؟",
    "About 1 microgram per litre.",
+   "الـ1 ppb في محلول مخفف تساوي؟",
    "حوالي ١ ميكروجرام/لتر."
   ]
  ],
@@ -26682,10 +26682,10 @@ const LESSONS = {
    ""
   ],
   [
-   "<bdi dir=\"rtl\">اذكر الأدوات الميدانية الخمسة.</bdi>",
-   "<bdi dir=\"rtl\">العصف والمقابلات والاستبيانات والمراجعون النظراء ومعايير الهيئة.</bdi>",
    "",
-   ""
+   "<bdi dir=\"rtl\">اذكر الأدوات الميدانية الخمسة.</bdi>",
+   "",
+   "<bdi dir=\"rtl\">العصف والمقابلات والاستبيانات والمراجعون النظراء ومعايير الهيئة.</bdi>"
   ],
   [
    "<bdi dir=\"rtl\">مين بيعرض المسودة النهائية على المستفيدين؟</bdi>",
@@ -28378,8 +28378,8 @@ const LESSONS = {
   ],
   [
    "<bdi dir=\"rtl\">مؤشرات النجاح الحاسمة اختصارها إيه؟</bdi> <bdi dir=\"ltr\">(CSI)</bdi>",
-   "<bdi dir=\"rtl\">مؤشرات النجاح الحاسمة اختصارها إيه؟</bdi>",
    "",
+   "<bdi dir=\"rtl\">مؤشرات النجاح الحاسمة اختصارها إيه؟</bdi>",
    ""
   ],
   [
@@ -30932,38 +30932,38 @@ const LESSONS = {
  "flash": [
   [
    "What is IPC?",
-   "إيه هو منع العدوى ومكافحتها؟",
    "A systematic approach to prevent and reduce the transmission of infectious microorganisms.",
+   "إيه هو منع العدوى ومكافحتها؟",
    "نهج منظم لمنع وتقليل انتقال الميكروبات المعدية."
   ],
   [
    "What are the six links?",
-   "إيه الحلقات الستة؟",
    "Agent, reservoir, exit, transmission, entry, susceptible host.",
+   "إيه الحلقات الستة؟",
    "العامل، والمستودع، والخروج، والانتقال، والدخول، والعائل القابل."
   ],
   [
    "What are the basic IPC measures?",
-   "إيه الإجراءات الأساسية؟",
    "Hand hygiene, PPE, cleaning and sterilisation, safe sharps.",
+   "إيه الإجراءات الأساسية؟",
    "نظافة اليدين، والوقاية الشخصية، والتعقيم، والأدوات الحادة."
   ],
   [
    "What is a reservoir?",
-   "إيه هو المستودع؟",
    "Where the germ lives and multiplies: humans, animals, water, soil, food.",
+   "إيه هو المستودع؟",
    "مكان معيشة الجرثومة: إنسان وحيوان وماء وتربة وغذاء."
   ],
   [
    "Direct or indirect: droplets?",
-   "الرشاشات مباشر ولا غير مباشر؟",
    "Direct, over a short distance.",
+   "الرشاشات مباشر ولا غير مباشر؟",
    "مباشر، لمسافة قصيرة."
   ],
   [
    "What drives susceptibility?",
-   "إيه اللي بيحدد القابلية؟",
    "Age, immunity, chronic disease, nutrition and vaccination.",
+   "إيه اللي بيحدد القابلية؟",
    "العمر والمناعة والأمراض المزمنة والتغذية والتطعيم."
   ]
  ],
@@ -31376,38 +31376,38 @@ const LESSONS = {
  "flash": [
   [
    "To whom do standard precautions apply?",
-   "الاحتياطات القياسية بتتطبق على مين؟",
    "All patients, whether infection is known or not.",
+   "الاحتياطات القياسية بتتطبق على مين؟",
    "كل المرضى، سواء العدوى معروفة أو لا."
   ],
   [
    "When is alcohol rub preferred?",
-   "امتى المعقم الكحولي أفضل؟",
    "When the hands are not visibly dirty.",
+   "امتى المعقم الكحولي أفضل؟",
    "لما اليدين مش متسختين بشكل واضح."
   ],
   [
    "What are the four PPE principles?",
-   "إيه مبادئ الوقاية الأربعة؟",
    "Choose by risk, wear before exposure, avoid the outer surface, remove and clean hands.",
+   "إيه مبادئ الوقاية الأربعة؟",
    "اختر حسب الخطر، والبس قبل التعرض، وتجنب السطح الخارجي، واخلع ونظّف يديك."
   ],
   [
    "What does sterilisation kill?",
-   "التعقيم بيقتل إيه؟",
    "All microbial life, including bacterial spores.",
+   "التعقيم بيقتل إيه؟",
    "كل الحياة الميكروبية، حتى الجراثيم المتبوغة."
   ],
   [
    "Autoclave conditions?",
-   "شروط الأوتوكلاف؟",
    "121 °C for 15 minutes.",
+   "شروط الأوتوكلاف؟",
    "121 درجة لمدة 15 دقيقة."
   ],
   [
    "What is the blood rule?",
-   "إيه قاعدة الدم؟",
    "Treat it as potentially infectious and gear up first.",
+   "إيه قاعدة الدم؟",
    "اعتبره معدي محتمل وارتدِ معداتك الأول."
   ]
  ],
@@ -31743,38 +31743,38 @@ const LESSONS = {
  "flash": [
   [
    "When are transmission-based precautions used?",
-   "امتى تُستخدم احتياطات الانتقال؟",
    "For patients known or suspected to carry specific microorganisms, in addition to standard precautions.",
+   "امتى تُستخدم احتياطات الانتقال؟",
    "للمرضى المعروف أو المشتبه فيهم، بالإضافة للقياسات."
   ],
   [
    "What gear for contact?",
-   "إيه معدات التلامس؟",
    "Gown and gloves.",
+   "إيه معدات التلامس؟",
    "معطف وقفازات."
   ],
   [
    "What gear for droplet?",
-   "إيه معدات الرذاذ؟",
    "Surgical mask and eye protection.",
+   "إيه معدات الرذاذ؟",
    "كمامة جراحية وحماية عين."
   ],
   [
    "What gear for airborne?",
-   "إيه معدات الهواء؟",
    "A fit-tested N95 respirator.",
+   "إيه معدات الهواء؟",
    "كمامة N95 مختبرة المقاس."
   ],
   [
    "What is the droplet distance?",
-   "مسافة الرذاذ كام؟",
    "Six feet.",
+   "مسافة الرذاذ كام؟",
    "ستة أقدام."
   ],
   [
    "Which diseases are airborne?",
-   "أنهي أمراض هوائية؟",
    "Tuberculosis and measles.",
+   "أنهي أمراض هوائية؟",
    "الدرن والحصبة."
   ]
  ],
@@ -32128,38 +32128,38 @@ const LESSONS = {
  "flash": [
   [
    "What is an HAI?",
-   "إيه هي العدوى المكتسبة؟",
    "An infection acquired during or as a result of healthcare.",
+   "إيه هي العدوى المكتسبة؟",
    "عدوى بتُكتسب أثناء الرعاية أو بسببها."
   ],
   [
    "What are the four common HAIs?",
-   "إيه الأربعة الشائعة؟",
    "CAUTI, CLABSI, SSI and HAP.",
+   "إيه الأربعة الشائعة؟",
    "القسطرة والخط المركزي والجرح والالتهاب الرئوي."
   ],
   [
    "How is CAUTI prevented?",
-   "إزاي نمنع عدوى القسطرة؟",
    "Insert only when necessary, aseptic technique, closed drainage, bag below the bladder, remove early.",
+   "إزاي نمنع عدوى القسطرة؟",
    "للضرورة فقط، وتقنية معقمة، ونظام مغلق، وكيس تحت المثانة، وإزالة مبكرة."
   ],
   [
    "What are the central line sites?",
-   "إيه مواضع الخط المركزي؟",
    "Jugular, subclavian, PICC and femoral.",
+   "إيه مواضع الخط المركزي؟",
    "الوداجي وتحت الترقوة وPICC والفخذي."
   ],
   [
    "What is mandatory in CLABSI?",
-   "إيه الإلزامي في عدوى الخط المركزي؟",
    "Removing the catheter immediately.",
+   "إيه الإلزامي في عدوى الخط المركزي؟",
    "سحب القسطرة فوراً."
   ],
   [
    "When does HAP appear?",
-   "امتى بيظهر الالتهاب الرئوي المكتسب؟",
    "48 hours or more after admission.",
+   "امتى بيظهر الالتهاب الرئوي المكتسب؟",
    "بعد 48 ساعة أو أكتر من الدخول."
   ]
  ],
@@ -32687,38 +32687,38 @@ const LESSONS = {
  "flash": [
   [
    "What does lab biosafety protect?",
-   "السلامة الحيوية بتحمي إيه؟",
    "Workers, the environment and the community.",
+   "السلامة الحيوية بتحمي إيه؟",
    "العاملين والبيئة والمجتمع."
   ],
   [
    "What is a prion?",
-   "إيه هو البريون؟",
    "A misfolded protein with no DNA or RNA.",
+   "إيه هو البريون؟",
    "بروتين مطوي خطأ بلا DNA أو RNA."
   ],
   [
    "Name the four routes of exposure.",
-   "اذكر طرق التعرض الأربعة.",
    "Inhalation, digestion, skin contact, and needlestick or sharps.",
+   "اذكر طرق التعرض الأربعة.",
    "الاستنشاق والهضم وملامسة الجلد ووخز الإبر."
   ],
   [
    "What are the six entry points?",
-   "إيه نقاط الدخول الستة؟",
    "Respiratory, alimentary, genitourinary, broken skin, parenteral and conjunctiva.",
+   "إيه نقاط الدخول الستة؟",
    "التنفسي والهضمي والبولي التناسلي والجلد المجروح والحقني والملتحمة."
   ],
   [
    "How long should hand washing last?",
-   "غسل اليدين يستمر قد إيه؟",
    "As long as singing happy birthday twice.",
+   "غسل اليدين يستمر قد إيه؟",
    "بقدر غناء عيد الميلاد مرتين."
   ],
   [
    "What is pathological waste?",
-   "إيه النفايات الباثولوجية؟",
    "A human body part, tissue or organ removed during surgery.",
+   "إيه النفايات الباثولوجية؟",
    "جزء أو نسيج أو عضو بشري أُزيل في الجراحة."
   ]
  ],
@@ -33187,38 +33187,38 @@ const LESSONS = {
  "flash": [
   [
    "What is AMR?",
-   "إيه هي المقاومة؟",
    "Microorganisms develop the ability to resist the drugs designed to kill them.",
+   "إيه هي المقاومة؟",
    "الميكروبات بتكتسب قدرة على مقاومة الأدوية المصممة لقتلها."
   ],
   [
    "What is selective pressure?",
-   "إيه هو الضغط الانتقائي؟",
    "The antibiotic kills non-resistant cells, so the resistant ones survive and multiply.",
+   "إيه هو الضغط الانتقائي؟",
    "المضاد بيقتل غير المقاومة، فالمقاومة تنجو وتتكاثر."
   ],
   [
    "How does beta-lactam resistance work?",
-   "إزاي مقاومة البيتا لاكتام بتحصل؟",
    "The penicillin-binding protein is altered, so the beta-lactam cannot bind.",
+   "إزاي مقاومة البيتا لاكتام بتحصل؟",
    "بروتين الارتباط بالبنسلين بيتغير فميقدرش البيتا لاكتام يرتبط."
   ],
   [
    "How do beta-lactams kill bacteria?",
-   "البيتا لاكتام بتقتل البكتيريا إزاي؟",
    "By inhibiting cell wall formation.",
+   "البيتا لاكتام بتقتل البكتيريا إزاي؟",
    "بمنع تكوين الجدار الخلوي."
   ],
   [
    "What does the WHO advise?",
-   "منظمة الصحة بتنصح بإيه؟",
    "Do not take antibiotics when they are not needed, and finish the course.",
+   "منظمة الصحة بتنصح بإيه؟",
    "ماتاخدش مضادات بدون حاجة، وكمّل الكورس."
   ],
   [
    "What does infection control do for AMR?",
-   "مكافحة العدوى بتعمل إيه للمقاومة؟",
    "It stops the spread, cuts HAIs, and keeps antimicrobials effective.",
+   "مكافحة العدوى بتعمل إيه للمقاومة؟",
    "بتوقف الانتشار وتقلل العدوى وتحافظ على فعالية المضادات."
   ]
  ],
@@ -33642,38 +33642,38 @@ const LESSONS = {
  "flash": [
   [
    "What does occupational health protect?",
-   "الصحة المهنية بتحمي إيه؟",
    "Workers from work-related injuries, infections and health risks.",
+   "الصحة المهنية بتحمي إيه؟",
    "العاملين من الإصابات والعدوى والمخاطر المرتبطة بالعمل."
   ],
   [
    "Name the five hazard types.",
-   "اذكر أنواع المخاطر الخمسة.",
    "Biological, chemical, physical, ergonomic and psychosocial.",
+   "اذكر أنواع المخاطر الخمسة.",
    "حيوية وكيميائية وفيزيائية وبيئة عمل ونفسية اجتماعية."
   ],
   [
    "What is the tetanus rule after a wound?",
-   "إيه قاعدة التيتانوس بعد الجرح؟",
    "Clean minor wound ten years, dirty or major wound five years.",
+   "إيه قاعدة التيتانوس بعد الجرح؟",
    "الجرح النظيف الصغير عشر سنين، والملوث أو الكبير خمس سنين."
   ],
   [
    "How often is the flu vaccine given?",
-   "لقاح الإنفلونزا بيتعطى كل قد إيه؟",
    "Once every year, ideally before the season.",
+   "لقاح الإنفلونزا بيتعطى كل قد إيه؟",
    "مرة كل سنة، ويفضل قبل الموسم."
   ],
   [
    "Which hepatitis B vaccine is a nasal spray?",
-   "أي لقاح التهاب الكبد ب بخاخ أنفي؟",
    "The nasal mucosal vaccine.",
+   "أي لقاح التهاب الكبد ب بخاخ أنفي؟",
    "اللقاح الأنفي المخاطي."
   ],
   [
    "What is step one of a vaccination program?",
-   "إيه أول خطوة في برنامج التطعيم؟",
    "Assess occupational exposure risks.",
+   "إيه أول خطوة في برنامج التطعيم؟",
    "تقييم مخاطر التعرض المهنية."
   ]
  ],
@@ -34046,38 +34046,38 @@ const LESSONS = {
  "flash": [
   [
    "What are the three parts of the circulatory system?",
-   "إيه أجزاء الجهاز الدوري التلاتة؟",
    "The heart, blood and blood vessels.",
+   "إيه أجزاء الجهاز الدوري التلاتة؟",
    "القلب والدم والأوعية الدموية."
   ],
   [
    "Which vessel has the thickest wall?",
-   "أي وعاء له أتخن جدار؟",
    "The artery.",
+   "أي وعاء له أتخن جدار؟",
    "الشريان."
   ],
   [
    "Which vessel has the thinnest wall?",
-   "أي وعاء له أرق جدار؟",
    "The capillary.",
+   "أي وعاء له أرق جدار؟",
    "الشعيرة الدموية."
   ],
   [
    "What do veins have that arteries do not?",
-   "إيه اللي في الوريد ومش في الشريان؟",
    "Valves, and a larger lumen.",
+   "إيه اللي في الوريد ومش في الشريان؟",
    "صمامات وتجويف أوسع."
   ],
   [
    "What are the three classes of veins?",
-   "إيه تصنيفات الأوردة التلاتة؟",
    "Superficial, deep and perforating.",
+   "إيه تصنيفات الأوردة التلاتة؟",
    "سطحية وعميقة ومثقبة."
   ],
   [
    "Which vein is most used for venipuncture?",
-   "أي وريد أكتر استخداماً في سحب الدم؟",
    "The median cubital vein in the cubital fossa.",
+   "أي وريد أكتر استخداماً في سحب الدم؟",
    "الميديان كيوبيتال في الحفرة المرفقية."
   ]
  ],
@@ -34390,38 +34390,38 @@ const LESSONS = {
  "flash": [
   [
    "What is blood sampling called?",
-   "سحب الدم اسمه إيه؟",
    "Phlebotomy.",
+   "سحب الدم اسمه إيه؟",
    "فلبوتومي."
   ],
   [
    "Where is the cephalic vein?",
-   "فين السيفاليك؟",
    "Lateral, thumb side of the arm.",
+   "فين السيفاليك؟",
    "الناحية الوحشية ناحية الإبهام."
   ],
   [
    "Where is the basilic vein?",
-   "فين البازيليك؟",
    "Medial, little finger side of the arm.",
+   "فين البازيليك؟",
    "الناحية الإنسية ناحية الصباع الصغير."
   ],
   [
    "What needle angle is used?",
-   "زاوية الإبرة كام؟",
    "15 to 30 degrees from the skin.",
+   "زاوية الإبرة كام؟",
    "من 15 لـ30 درجة عن الجلد."
   ],
   [
    "What is the first step?",
-   "أول خطوة إيه؟",
    "Perform hand hygiene.",
+   "أول خطوة إيه؟",
    "نظافة الإيدين."
   ],
   [
    "How many tools does the lecture list?",
-   "الأدوات كام في المحاضرة؟",
    "Eight.",
+   "الأدوات كام في المحاضرة؟",
    "تمانية."
   ]
  ],
@@ -34770,38 +34770,38 @@ const LESSONS = {
  "flash": [
   [
    "What is histology?",
-   "إيه هي الهيستولوجيا؟",
    "The science of examination of normal tissue.",
+   "إيه هي الهيستولوجيا؟",
    "علم فحص الأنسجة الطبيعية."
   ],
   [
    "What is a microscope?",
-   "إيه هو الميكروسكوب؟",
    "An instrument that makes small objects visible by magnifying them.",
+   "إيه هو الميكروسكوب؟",
    "جهاز بيخلي الأجسام الصغيرة تتشاف بتكبيرها."
   ],
   [
    "Name the four part groups.",
-   "اذكر المجموعات الأربعة.",
    "Optical, illumination, mechanical, and other helpful parts.",
+   "اذكر المجموعات الأربعة.",
    "ضوئية وإضاءة وميكانيكية وأجزاء مساعدة."
   ],
   [
    "Name the optical parts.",
-   "اذكر الأجزاء الضوئية.",
    "Eyepiece, objective lenses, condenser lens, diaphragm (iris).",
+   "اذكر الأجزاء الضوئية.",
    "العينية والشيئية والمكثف والحاجز (القزحية)."
   ],
   [
    "What can the light source be?",
-   "مصدر الضوء ممكن يكون إيه؟",
    "A lamp or a mirror.",
+   "مصدر الضوء ممكن يكون إيه؟",
    "لامبة أو مراية."
   ],
   [
    "What is the diaphragm also called?",
-   "الحاجز اسمه كمان إيه؟",
    "The iris.",
+   "الحاجز اسمه كمان إيه؟",
    "القزحية."
   ]
  ],
@@ -35146,38 +35146,38 @@ const LESSONS = {
  "flash": [
   [
    "Largest artery of the body?",
-   "أكبر شريان في الجسم؟",
    "The aorta, arising from the left ventricle.",
+   "أكبر شريان في الجسم؟",
    "الأورطي، وبيطلع من البطين الأيسر."
   ],
   [
    "The four sections?",
-   "الأقسام الأربعة؟",
    "Ascending, arch, thoracic, abdominal.",
+   "الأقسام الأربعة؟",
    "الصاعد، القوس، الصدري، البطني."
   ],
   [
    "What does the ascending aorta give rise to?",
-   "الأورطي الصاعد بيطلع منه إيه؟",
    "The left and right coronary arteries.",
+   "الأورطي الصاعد بيطلع منه إيه؟",
    "التاجي الأيمن والأيسر."
   ],
   [
    "What does the coeliac artery supply?",
-   "السيلياك بيغذي إيه؟",
    "Liver, stomach, spleen, superior duodenum and superior pancreas.",
+   "السيلياك بيغذي إيه؟",
    "الكبد والمعدة والطحال والاثني عشر والبنكرياس العلويين."
   ],
   [
    "How many pairs of intercostal arteries?",
-   "كام زوج شرايين بين الضلوع؟",
    "Nine pairs.",
+   "كام زوج شرايين بين الضلوع؟",
    "تسعة أزواج."
   ],
   [
    "How does the abdominal aorta end?",
-   "الأورطي البطني بينتهي إزاي؟",
    "In the right and left common iliac arteries.",
+   "الأورطي البطني بينتهي إزاي؟",
    "بالحرقفيين المشتركين الأيمن والأيسر."
   ]
  ],
