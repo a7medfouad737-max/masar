@@ -300,8 +300,8 @@
         <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · دوس تقلب</span></div>
         <div class="cards reveal" id="cards">
           ${L.flash.map((c, i) => `<div class="card" data-i="${i}">
-            <div class="q">${c[0]}</div>
-            <div class="a">${c[1]}</div>
+            <div class="q">${c[0]}${c[2] ? `<i>${c[2]}</i>` : ''}</div>
+            <div class="a">${c[1]}${c[3] ? `<i>${c[3]}</i>` : ''}</div>
             <div class="hint">اضغط تشوف الإجابة</div>
           </div>`).join('')}
         </div>

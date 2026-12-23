@@ -1479,39 +1479,57 @@ const LESSONS = {
   "flash": [
    [
     "Kidney layers, outside in?",
-    "Capsule, cortex, medulla"
+    "Capsule, cortex, medulla",
+    "طبقات الكلية من بره لجوه؟",
+    "الكبسولة، القشرة، اللب"
    ],
    [
     "Where are the renal pyramids?",
-    "In the renal medulla, the inner layer"
+    "In the renal medulla, the inner layer",
+    "فين الأهرامات الكلوية؟",
+    "في اللب الكلوي، الطبقة الداخلية"
    ],
    [
     "Site of blood filtration?",
-    "The glomerulus, inside Bowman's capsule"
+    "The glomerulus, inside Bowman's capsule",
+    "فين بيترشّح الدم؟",
+    "في الجلوميرولس، جوه كبسولة بومان"
    ],
    [
     "Descending vs ascending limb?",
-    "Water leaves the descending limb; ions leave the ascending limb"
+    "Water leaves the descending limb; ions leave the ascending limb",
+    "الجزء الهابط والصاعد؟",
+    "الماء بيخرج من الهابط، والأيونات بتخرج من الصاعد"
    ],
    [
     "Nephron order?",
-    "Glomerulus, Bowman's, PCT, loop of Henle, DCT, collecting duct"
+    "Glomerulus, Bowman's, PCT, loop of Henle, DCT, collecting duct",
+    "ترتيب النيفرون؟",
+    "الجلوميرولس، كبسولة بومان، القريب، حلقة هنلي، البعيد، القناة الجامعة"
    ],
    [
     "ADH: source and action?",
-    "Made in the hypothalamus, released by the posterior pituitary; acts on collecting ducts to reabsorb water"
+    "Made in the hypothalamus, released by the posterior pituitary; acts on collecting ducts to reabsorb water",
+    "ADH: مصدره ووظيفته؟",
+    "بيتصنع في الهيبوثالامس، بيتفرز من النخامية الخلفية، وبيخلّي القنوات الجامعة ترجّع الماء"
    ],
    [
     "What does ACE do?",
-    "In the lung, it turns angiotensin I into angiotensin II"
+    "In the lung, it turns angiotensin I into angiotensin II",
+    "إنزيم ACE بيعمل إيه؟",
+    "في الرئة، بيحوّل أنجيوتنسين ١ لأنجيوتنسين ٢"
    ],
    [
     "What does erythropoietin do?",
-    "Stimulates red blood cell production in the bone marrow"
+    "Stimulates red blood cell production in the bone marrow",
+    "الإريثروبويتين بيعمل إيه؟",
+    "بيحفّز نخاع العظم ينتج كريات حمراء"
    ],
    [
     "Path of urine?",
-    "Pyramids, papillae, calyces, renal pelvis, ureter, bladder"
+    "Pyramids, papillae, calyces, renal pelvis, ureter, bladder",
+    "مسار البول؟",
+    "الأهرامات، الحلمات، الكأسات، الحوض، الحالب، المثانة"
    ]
   ],
   "quiz": [
