@@ -330,9 +330,21 @@
 
       const rows = fs.filter(f => f.part === active);
       if (mapMode) {
-        list.className = 'map';
-        list.innerHTML = fs.map((f, i) => `<a class="mtile${S.done[f.id] ? ' done' : ''}" style="--c:${s.color}" href="lesson.html?subject=${f.subject}&id=${f.id}">
-          <span class="mn">${ar(i + 1)}</span><span class="mt">${f.title}</span></a>`).join('');
+        list.className = 'mapwrap';
+        const doneN = fs.filter(f => S.done[f.id]).length;
+        const pct = fs.length ? Math.round(doneN / fs.length * 100) : 0;
+        const groups = parts.map(([k, label]) => ({ k, label, rows: fs.filter(f => f.part === k) })).filter(g => g.rows.length);
+        list.innerHTML = `<div class="maphead">
+            <div class="mh-t"><b>خريطة المادة</b><span>${ar(doneN)} من ${ar(fs.length)} خلصتها</span></div>
+            <div class="mh-bar"><i style="width:${pct}%;--c:${s.color}"></i></div>
+          </div>` + groups.map(g => `<div class="mgroup">
+            <div class="mgt"><span>${g.label}</span><i>${ar(g.rows.filter(f => S.done[f.id]).length)}/${ar(g.rows.length)}</i></div>
+            <div class="map">${g.rows.map(f => {
+              const st = S.done[f.id] ? 'done' : (S.opened[f.id] ? 'open' : '');
+              const lbl = st === 'done' ? '✓ خلصتها' : st === 'open' ? 'بدأتها' : 'لسه';
+              return `<a class="mtile${st ? ' ' + st : ''}" style="--c:${s.color}" href="lesson.html?subject=${f.subject}&id=${f.id}">
+                <span class="mn">${ar(fs.indexOf(f) + 1)}</span><span class="mt">${f.title}</span><span class="ms">${lbl}</span></a>`;
+            }).join('')}</div></div>`).join('');
         return;
       }
       list.className = '';
