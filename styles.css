@@ -442,9 +442,6 @@ body.leaving{opacity:0;transform:translateY(-6px);transition:opacity .17s ease,t
 .lv .tx .ar,.lv p.ar{font-size:13.5px;line-height:2;color:var(--ink-soft);margin:8px 0 0;max-width:60ch}
 .lv .fig img{width:100%;height:auto;display:block;border-radius:14px}
 .lv .fig{margin:0}
-.lv .fig.dark{background:#0F1522;border-color:#0F1522;padding:10px 10px 0}
-.lv .fig.dark img{border-radius:10px}
-.lv .fig.dark figcaption{margin:10px -10px 0;border-top:0;border-radius:0 0 15px 15px}
 .lv .defs{display:grid;gap:10px}
 .lv .def{
   background:linear-gradient(180deg,#FFFDF9,#FDFBF6);

@@ -500,7 +500,7 @@ const FILES = [
   "id": "physics-l1",
   "subject": "physics",
   "part": "lectures",
-  "title": "Lecture 1: Basic Physics",
+  "title": "Lecture 1: Physics and Measurement",
   "detail": "Measurement: units and unit systems, SI base units, prefixes, dimensional analysis, conversions and significant figures",
   "slides": 109,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys1-v2/2-L1_Physics_Ch1_Measurement_v2-6c5df8d8.pptx",
@@ -510,7 +510,7 @@ const FILES = [
   "id": "physics-l2-cf",
   "subject": "physics",
   "part": "lectures",
-  "title": "Lecture 2: Basic Physics",
+  "title": "Lecture 2: Thermodynamics",
   "detail": "Lecture I - THERMODYNAMICS: INTRODUCTION AND BASIC CONCEPTS",
   "slides": 108,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys2-cf-v3/3-L2_Physics_CaseFiles_v3-ffe8b499.pptx",
@@ -520,7 +520,7 @@ const FILES = [
   "id": "physics-l3",
   "subject": "physics",
   "part": "lectures",
-  "title": "Lecture 3: Basic Physics",
+  "title": "Lecture 3: Heat",
   "detail": "Heat",
   "slides": 93,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys3-v2/4-L3_Physics_HeatMuseum_v2-8f5b2524.pptx",
@@ -530,7 +530,7 @@ const FILES = [
   "id": "physics-l4",
   "subject": "physics",
   "part": "lectures",
-  "title": "Lecture 4: Basic Physics",
+  "title": "Lecture 4: Lenses and the Oscilloscope",
   "detail": "Lenses and the Oscilloscope",
   "slides": 73,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys4-prism-v2/3-L4_Physics_Prism_v2-89dba469.pptx",
@@ -540,7 +540,7 @@ const FILES = [
   "id": "physics-s1",
   "subject": "physics",
   "part": "section",
-  "title": "Section 1: Basic Physics",
+  "title": "Section 1: Specific Heat of Three Metals",
   "detail": "Experiment 1: Specific Heat of Three Metals",
   "slides": 87,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys-s1-foundry/2-S1_Physics_Foundry_v1-9db19bfa.pptx",
@@ -550,7 +550,7 @@ const FILES = [
   "id": "physics-s2",
   "subject": "physics",
   "part": "section",
-  "title": "Section 2: Basic Physics",
+  "title": "Section 2: Mechanical Equivalent of Heat",
   "detail": "Experiment 2: Mechanical Equivalent of Heat",
   "slides": 95,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-phys-s2-clocktower/1-S2_Physics_ClockTower_v1-0eb4b119.pptx",
@@ -748,7 +748,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "anatomy-l7-ribs.jpg", "dark": true,
+    "src": "anatomy-l7-ribs.jpg",
     "cap": "Ribs 1 to 7 reach the sternum; 8 to 12 do not.",
     "capAr": "الأضلاع من 1 لـ 7 بتوصل للقص، ومن 8 لـ 12 لأ."
    },
@@ -2492,7 +2492,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-dims.jpg", "dark": true,
+    "src": "phys-l1-dims.jpg",
     "cap": "Length, mass and time: every measurement is built from them.",
     "capAr": "الطول والكتلة والزمن: أي قياس مبني منهم."
    },
@@ -2544,7 +2544,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-ladder.jpg", "dark": true,
+    "src": "phys-l1-ladder.jpg",
     "cap": "One step up multiplies by ten; one step down divides by ten.",
     "capAr": "كل درجة فوق بتضرب في عشرة، وكل درجة تحت بتقسم على عشرة."
    },
@@ -2576,7 +2576,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-decode.jpg", "dark": true,
+    "src": "phys-l1-decode.jpg",
     "cap": "Area, volume, speed, acceleration and mass decoded into L, M and T.",
     "capAr": "المساحة والحجم والسرعة والعجلة والكتلة مفكوكين لـ L وM وT."
    },
@@ -2611,7 +2611,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-chain.jpg", "dark": true,
+    "src": "phys-l1-chain.jpg",
     "cap": "Every factor equals 1: metres cancel metres and seconds cancel seconds.",
     "capAr": "كل معامل بيساوي واحد: المتر بيلغي المتر والثانية بتلغي الثانية."
    },
@@ -2641,7 +2641,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-sigfigs.jpg", "dark": true,
+    "src": "phys-l1-sigfigs.jpg",
     "cap": "Leading zeros never count; trailing zeros after the decimal point do.",
     "capAr": "الأصفار اللي في الأول مبتتحسبش، واللي بعد العلامة العشرية بتتحسب."
    },
@@ -2809,7 +2809,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l2-engine.jpg", "dark": true,
+    "src": "phys-l2-engine.jpg",
     "cap": "A heat engine: the fire heats water, the steam pushes the piston, heat becomes work.",
     "capAr": "محرك حراري: النار بتسخّن المية، والبخار بيزق المكبس، والحرارة بقت شغل."
    },
@@ -2878,7 +2878,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l2-props.jpg", "dark": true,
+    "src": "phys-l2-props.jpg",
     "cap": "Intensive properties do not depend on mass; extensive ones do.",
     "capAr": "الخصائص المكثفة مش بتعتمد على الكتلة، والشاملة بتعتمد عليها."
    },
@@ -2897,7 +2897,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l2-density.jpg", "dark": true,
+    "src": "phys-l2-density.jpg",
     "cap": "More mass in the same box means a higher density.",
     "capAr": "كتلة أكبر في نفس الصندوق معناها كثافة أعلى."
    },
