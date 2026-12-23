@@ -12240,5 +12240,603 @@ const LESSONS = {
    "exAr": "العزم = 80.0 × 0.500 × sin 30 = +20.0 نيوتن·متر."
   }
  ]
+},
+"mechanics-l6": {
+ "titleAr": "الاحتكاك والاتزان",
+ "detail": "Stone Anchor: Mechanics Lecture 6 — contact forces, static friction and its limit, the direction of friction, an angled pull against a push, and weight on a ramp, with the formula sheet, flashcards and a six-question exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lecture 6 in six stations: contact forces, static friction and its limit, which way friction points, an angled pull against a push, weight on a ramp, then the exam room. One question runs through the whole lecture: is the friction the balance needs smaller than the friction the surface can give?",
+   "ar": "المحاضرة السادسة في ست محطات: قوى التلامس، والاحتكاك السكوني وحدوده، واتجاه الاحتكاك، والسحب المائل مقابل الدفع، والوزن على منحدر، وبعدها غرفة الامتحان. سؤال واحد بيعدي على المحاضرة كلها: الاحتكاك اللي الاتزان محتاجه أصغر من الاحتكاك اللي السطح يقدر يديه؟"
+  },
+  {
+   "t": "h",
+   "en": "The route: six stations",
+   "ar": "خريطة المحاضرة: ست محطات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Station 1 — contact forces",
+     "المحطة 1 — قوى التلامس"
+    ],
+    [
+     "Station 2 — static friction and its limit",
+     "المحطة 2 — الاحتكاك السكوني وحدوده"
+    ],
+    [
+     "Station 3 — which way does friction point",
+     "المحطة 3 — اتجاه الاحتكاك"
+    ],
+    [
+     "Station 4 — an angled pull against a push",
+     "المحطة 4 — السحب المائل مقابل الدفع"
+    ],
+    [
+     "Station 5 — weight on a ramp",
+     "المحطة 5 — الوزن على منحدر"
+    ],
+    [
+     "Station 6 — the exam room",
+     "المحطة 6 — غرفة الامتحان"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "The normal force is perpendicular to the surface, friction is parallel to it",
+     "★★★",
+     "العمودية على السطح والاحتكاك موازي له"
+    ],
+    [
+     "★★★",
+     "fs,max = μs R, and μs W only when N = W",
+     "★★★",
+     "الحد الأقصى = μs × R، وμs × الوزن لو العمودية = الوزن بس"
+    ],
+    [
+     "★★★",
+     "Actual friction is only what balance needs, never more than the limit",
+     "★★★",
+     "الاحتكاك الفعلي قد ما يحتاجه الاتزان بس، ومش أكتر من الحد"
+    ],
+    [
+     "★★★",
+     "Friction opposes the tendency to slip, not the bigger force",
+     "★★★",
+     "الاحتكاك يعاكس اتجاه الانزلاق، مش القوة الأكبر"
+    ],
+    [
+     "★★☆",
+     "On a ramp: W∥ = W sin θ, W⊥ = W cos θ, R = W cos θ",
+     "★★☆",
+     "على المنحدر: المركبة الموازية = W sin θ والعمودية = W cos θ"
+    ],
+    [
+     "★★☆",
+     "Compare the friction needed with the maximum available",
+     "★★☆",
+     "قارن الاحتكاك المطلوب بالحد الأقصى المتاح"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 1: contact forces",
+   "ar": "المحطة 1: قوى التلامس"
+  },
+  {
+   "t": "fig",
+   "src": "m6-normal.jpg",
+   "cap": "A 3.00 kg book at rest: W = 29.4 N down, N = 29.4 N up, and f = 0 N because nothing tries to slide it.",
+   "capAr": "كتاب 3.00 كجم ساكن: الوزن 29.4 نيوتن لتحت، والعمودية 29.4 نيوتن لفوق، والاحتكاك صفر لأن مفيش حاجة بتحاول تزحلقه."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Normal force  N",
+     "القوة العمودية",
+     "Acts perpendicular to the contact surface · a push from the surface, never a pull · N = W on a horizontal surface with no other vertical force, and N = W cos θ on a ramp",
+     "بتأثر عمودية على سطح التلامس · دفعة من السطح مش شد · تساوي الوزن على سطح أفقي بدون قوة رأسية تانية، وعلى المنحدر = W cos θ"
+    ],
+    [
+     "Friction  f",
+     "الاحتكاك",
+     "Acts parallel to the surface · opposes sliding or the tendency to slide · adjusts to what balance needs, up to a limit · zero is allowed",
+     "بيأثر موازي للسطح · يعاكس الانزلاق أو محاولته · بيتظبط على اللي الاتزان محتاجه لحد أقصى قيمة · والصفر مسموح"
+    ],
+    [
+     "Reaction  R",
+     "رد الفعل",
+     "The normal force at the surface on a ramp, perpendicular to the slope",
+     "القوة العمودية عند السطح على المنحدر، عمودية على الميل"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "W = m·g = 3.00 × 9.81 = 29.43 N downward",
+     "الوزن = 3.00 × 9.81 = 29.43 نيوتن لتحت"
+    ],
+    [
+     "ΣFy = 0 gives N − W = 0, so N = 29.4 N upward",
+     "مجموع القوى الرأسية = صفر، فالعمودية = 29.4 نيوتن لفوق"
+    ],
+    [
+     "No horizontal force tends to slide the book, so f = 0 N",
+     "مفيش قوة أفقية تحاول تزحلق الكتاب، فالاحتكاك = صفر"
+    ],
+    [
+     "A rough surface can give zero friction when none is needed",
+     "السطح الخشن بيدي احتكاك صفر لما مفيش حاجة ليه"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "μs W is the maximum available, not the value in use. The actual friction is only what the balance needs, the maximum applies at impending slip, and when the normal force is not the weight the limit is μs R.",
+   "ar": "μs × الوزن هو أقصى قيمة متاحة مش القيمة الشغالة. الاحتكاك الفعلي قد اللي الاتزان محتاجه، والحد الأقصى عند وشك الانزلاق، ولو العمودية مش الوزن فالحد = μs × R."
+  },
+  {
+   "t": "h",
+   "en": "Station 2: static friction and its limit",
+   "ar": "المحطة 2: الاحتكاك السكوني وحدوده"
+  },
+  {
+   "t": "fig",
+   "src": "m6-limit.jpg",
+   "cap": "A 20.0 kg box with μs = 0.350: the limit is 68.67 N, and the same box stays at rest under 20 N and under 40 N.",
+   "capAr": "صندوق 20.0 كجم ومعامل 0.350: الحد الأقصى 68.67 نيوتن، ونفس الصندوق يفضل ساكن تحت 20 و40 نيوتن."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Limiting friction  fs,max",
+     "الحد الأقصى للاحتكاك",
+     "fs,max = μs R · the largest friction the surface can supply · reached only at impending slip",
+     "أكبر احتكاك يقدر السطح يديه · بيوصل له عند وشك الانزلاق بس"
+    ],
+    [
+     "Range of static friction",
+     "مدى الاحتكاك السكوني",
+     "0 ≤ |fs| ≤ fs,max · the actual value sits anywhere in that range, set by the balance",
+     "القيمة الفعلية في أي مكان في المدى، والاتزان هو اللي بيحددها"
+    ],
+    [
+     "Impending slip",
+     "وشك الانزلاق",
+     "At rest but about to move: here P = fs = fs,max",
+     "ساكن لكن على وشك يتحرك: هنا الدفع = الاحتكاك = الحد الأقصى"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "W = 20.0 × 9.81 = 196.2 N",
+     "الوزن = 20.0 × 9.81 = 196.2 نيوتن"
+    ],
+    [
+     "fs,max = 0.350 × 196.2 = 68.67 N",
+     "الحد الأقصى = 0.350 × 196.2 = 68.67 نيوتن"
+    ],
+    [
+     "P = 20.0 N: friction returns 20.0 N, the box stays at rest",
+     "دفع 20.0 نيوتن: الاحتكاك يرد 20.0 نيوتن، والصندوق ساكن"
+    ],
+    [
+     "P = 40.0 N: friction rises to 40.0 N, still below 68.67 N",
+     "دفع 40.0 نيوتن: الاحتكاك يزيد لـ40.0 نيوتن، لسه أقل من 68.67"
+    ],
+    [
+     "P = 68.67 N: friction has reached its limit and the box is about to slip",
+     "دفع 68.67 نيوتن: الاحتكاك وصل الحد، والصندوق على وشك الانزلاق"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "One order of work answers any friction question: find the normal force, compute the maximum, compute the friction the balance needs, then compare the two. Smaller means rest, bigger means slip.",
+   "ar": "ترتيب واحد بيجاوب أي سؤال احتكاك: هات القوة العمودية، واحسب الحد الأقصى، واحسب الاحتكاك اللي الاتزان محتاجه، وقارن الاتنين. أصغر يعني ساكن، وأكبر يعني بينزلق."
+  },
+  {
+   "t": "h",
+   "en": "Station 3: which way does friction point",
+   "ar": "المحطة 3: اتجاه الاحتكاك"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "A 50.0 kg box is pushed 220 N to the left and 150 N to the right",
+     "صندوق 50.0 كجم مدفوع 220 نيوتن لليسار و150 نيوتن لليمين"
+    ],
+    [
+     "Without friction: 150 − 220 = −70 N, so the tendency is 70 N to the left",
+     "بدون احتكاك: 150 − 220 = −70 نيوتن، فالانزلاق المحتمل 70 نيوتن لليسار"
+    ],
+    [
+     "Balance: 150 + fs − 220 = 0, so fs = 70.0 N to the right",
+     "الاتزان: 150 + الاحتكاك − 220 = 0، فالاحتكاك = 70.0 نيوتن لليمين"
+    ],
+    [
+     "Limit: W = 490.5 N and fs,max = 0.200 × 490.5 = 98.1 N",
+     "الحد الأقصى = 0.200 × 490.5 = 98.1 نيوتن"
+    ],
+    [
+     "70.0 N < 98.1 N, so the box stays at rest with 70.0 N of friction",
+     "70.0 أقل من 98.1، فالصندوق يظل ساكنًا باحتكاك 70.0 نيوتن"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Friction opposes the tendency to slip, not the larger force: here the bigger push is 220 N to the left, yet friction points right because that is the way the box would move.",
+   "ar": "الاحتكاك يعاكس اتجاه الانزلاق مش القوة الأكبر: هنا أكبر دفعة 220 نيوتن لليسار، والاحتكاك لليمين لأن ده اتجاه حركة الصندوق المحتملة."
+  },
+  {
+   "t": "text",
+   "en": "Friction you rely on daily: walking, because the floor pushes you forward; a car brake, where static friction between tyre and road stops the car; and a box on a ramp that stays only while friction can match W sin θ.",
+   "ar": "احتكاك بتعتمد عليه كل يوم: المشي لأن الأرض بتدفعك لقدام، وفرامل العربية بالاحتكاك السكوني بين الكاوتش والطريق، والصندوق على المنحدر اللي بيفضل مكانه طول ما الاحتكاك يقدر يساوي المركبة الموازية للوزن."
+  },
+  {
+   "t": "h",
+   "en": "Station 4: an angled pull against a push",
+   "ar": "المحطة 4: السحب المائل مقابل الدفع"
+  },
+  {
+   "t": "fig",
+   "src": "m6-angled.jpg",
+   "cap": "Same box, same 30°: pulling up needs 73.6 N with R ≈ 159 N, pushing down needs 118 N with R ≈ 255 N.",
+   "capAr": "نفس الصندوق ونفس الزاوية: السحب لأعلى محتاج 73.6 نيوتن، والدفع لأسفل محتاج 118 نيوتن."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Resolve the angled force: P cos θ horizontal and P sin θ vertical",
+     "حلّل القوة المائلة: P cos θ أفقية و P sin θ رأسية"
+    ],
+    [
+     "Upward pull: R = 196.2 − P sin 30, so R falls and μs R falls with it",
+     "سحب لأعلى: العمودية = 196.2 − P sin 30، فتقل وأقصى احتكاك يقل معاها"
+    ],
+    [
+     "At the limit: P cos 30 = 0.400 R gives 1.066P = 78.48, so P ≈ 73.6 N and R ≈ 159 N",
+     "عند الحد: المعادلة بتدي P ≈ 73.6 نيوتن و R ≈ 159 نيوتن"
+    ],
+    [
+     "Downward push: R = 196.2 + P sin 30 gives 0.666P = 78.48, so P ≈ 118 N and R ≈ 255 N",
+     "دفع لأسفل: العمودية تزيد فالمعادلة بتدي P ≈ 118 نيوتن و R ≈ 255 نيوتن"
+    ],
+    [
+     "Pushing down costs about 60 percent more force",
+     "الدفع لأسفل بياخد قوة أكبر بحوالي 60 بالمائة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Do not add P sin θ to the weight and then use the weight as the normal force: the vertical equation gives R itself, and only that R goes into μs R.",
+   "ar": "ما تجمعش P sin θ على الوزن وتستخدم الوزن كعمودية: معادلة القوى الرأسية بتدي R نفسها، وهي بس اللي بتدخل في μs × R."
+  },
+  {
+   "t": "h",
+   "en": "Station 5: weight on a ramp",
+   "ar": "المحطة 5: الوزن على منحدر"
+  },
+  {
+   "t": "fig",
+   "src": "m6-ramp.jpg",
+   "cap": "10.0 kg on a 30° ramp: W = 98.1 N stays vertical, W∥ = 49.1 N down the slope, and R = 85.0 N.",
+   "capAr": "10.0 كجم على منحدر 30: الوزن 98.1 نيوتن يفضل رأسي، والمركبة الموازية 49.1 نيوتن لأسفل المنحدر، ورد الفعل 85.0 نيوتن."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "W = 10.0 × 9.81 = 98.1 N, still vertical even though the surface is tilted",
+     "الوزن = 98.1 نيوتن ويفضل رأسي رغم إن السطح مايل"
+    ],
+    [
+     "Along the slope: W∥ = W sin 30 = 98.1 × 0.500 = 49.05 N",
+     "موازي للمنحدر: 98.1 × 0.500 = 49.05 نيوتن"
+    ],
+    [
+     "Into the slope: W⊥ = W cos 30 = 98.1 × 0.866 = 84.96 N",
+     "عمودي على المنحدر: 98.1 × 0.866 = 84.96 نيوتن"
+    ],
+    [
+     "R = W cos θ ≈ 85.0 N, smaller than the weight, and no perpendicular acceleration",
+     "رد الفعل ≈ 85.0 نيوتن، أصغر من الوزن، ومفيش تسارع عمودي"
+    ],
+    [
+     "The components replace W, they are never extra forces",
+     "المركبتين بديلين للوزن، ومش قوى إضافية"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "A 15.0 kg box on a 20° ramp: W = 147.15 N and R = W cos 20 = 138.28 N",
+     "صندوق 15.0 كجم على منحدر 20: الوزن = 147.15 نيوتن ورد الفعل = 138.28 نيوتن"
+    ],
+    [
+     "Friction needed = W sin 20 = 50.33 N up the slope",
+     "الاحتكاك المطلوب = 50.33 نيوتن لأعلى المنحدر"
+    ],
+    [
+     "Friction available = 0.400 × 138.28 ≈ 55.31 N",
+     "الاحتكاك المتاح = 0.400 × 138.28 ≈ 55.31 نيوتن"
+    ],
+    [
+     "50.33 N < 55.31 N, so the box stays at rest with fs = 50.3 N, not 55.3 N",
+     "50.33 أقل من 55.31، فالصندوق ساكن باحتكاك 50.3 نيوتن مش 55.3"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "On a ramp the normal force is W cos θ and not W, so the limit is μs W cos θ. Using the weight gives 0.400 × 147.15 = 58.9 N and the wrong answer.",
+   "ar": "على المنحدر القوة العمودية = W cos θ مش الوزن، فالحد = μs × W cos θ. استخدام الوزن بيدي 58.9 نيوتن وإجابة غلط."
+  },
+  {
+   "t": "h",
+   "en": "Station 6: the exam room",
+   "ar": "المحطة 6: غرفة الامتحان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "N = W",
+     "العمودية = الوزن",
+     "A horizontal surface with no other vertical force",
+     "سطح أفقي بدون قوى رأسية تانية"
+    ],
+    [
+     "fs,max = μs R",
+     "الحد الأقصى = μs × R",
+     "The largest friction the surface can give",
+     "أكبر احتكاك يقدر السطح يديه"
+    ],
+    [
+     "0 ≤ |fs| ≤ fs,max",
+     "من صفر للحد الأقصى",
+     "The actual friction lies between the limits",
+     "الاحتكاك الفعلي بين الحدين"
+    ],
+    [
+     "ΣF = 0",
+     "مجموع القوى = صفر",
+     "Balance, not the limit, gives the actual friction",
+     "الاتزان هو اللي يحدد الاحتكاك الفعلي"
+    ],
+    [
+     "W∥ = W sin θ",
+     "المركبة الموازية = W sin θ",
+     "The weight component along a ramp",
+     "مركبة الوزن على المنحدر"
+    ],
+    [
+     "R = W cos θ",
+     "رد الفعل = W cos θ",
+     "The normal force on a ramp",
+     "القوة العمودية على المنحدر"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Using μs W as the actual friction",
+   "The limit is the maximum available: a 40.0 N push on a 68.67 N limit gives fs = 40.0 N, not 68.67 N.",
+   "الحد أقصى متاح: دفعة 40.0 نيوتن مع حد 68.67 بتدي احتكاك 40.0 مش 68.67."
+  ],
+  [
+   "Using the weight as the normal force on a ramp",
+   "R = W cos θ, so the friction limit is μs W cos θ and it is smaller than on flat ground.",
+   "رد الفعل = W cos θ، فالحد = μs × W cos θ وأصغر من الأرض المستوية."
+  ],
+  [
+   "Pointing friction at the bigger force",
+   "Friction opposes the tendency to slip: 220 N left against 150 N right gives friction to the right.",
+   "الاحتكاك يعاكس اتجاه الانزلاق: 220 لليسار مع 150 لليمين يعني احتكاك لليمين."
+  ],
+  [
+   "Forgetting that friction can be zero",
+   "A rough surface gives no friction when nothing tries to slide, as with a book at rest on a table.",
+   "السطح الخشن مابيديش احتكاك لما مفيش حاجة بتحاول تنزلق، زي كتاب ساكن على ترابيزة."
+  ],
+  [
+   "Mixing the weight and its components",
+   "Use W or its two components in the equations, never both at once.",
+   "استخدم الوزن أو مركبتيه في المعادلات، مش الاتنين مع بعض."
+  ],
+  [
+   "Assuming a downward push is easier",
+   "A push raises R, so it raises the limit: 118 N down against 73.6 N up for the same box and angle.",
+   "الدفع بيزيد العمودية فيرفع الحد: 118 نيوتن لأسفل مقابل 73.6 لأعلى لنفس الصندوق والزاوية."
+  ]
+ ],
+ "flash": [
+  [
+   "How are N and f directed?",
+   "إزاي يتوجهوا العمودية والاحتكاك؟",
+   "N perpendicular to the surface, a push only; f parallel to the surface, opposing sliding. On a horizontal surface with nothing else vertical, N = W.",
+   "العمودية عمودية على السطح ودفع بس، والاحتكاك موازي ومعاكس للانزلاق. أفقيًا العمودية = الوزن."
+  ],
+  [
+   "What is the friction limit?",
+   "إيه هو حد الاحتكاك؟",
+   "fs,max = μs R, and 0 ≤ |fs| ≤ fs,max: the actual value is whatever balance needs.",
+   "الحد الأقصى = μs × R، والقيمة الفعلية قد ما يحتاجه الاتزان."
+  ],
+  [
+   "How do you decide rest or slip?",
+   "إزاي تحدد ساكن ولا بينزلق؟",
+   "Find R, then μs R, then the friction balance needs: smaller means rest, bigger means slip.",
+   "هات العمودية، وبعدها الحد الأقصى، وبعدها الاحتكاك المطلوب: أصغر ساكن وأكبر بينزلق."
+  ],
+  [
+   "Which way does friction point?",
+   "في أي اتجاه بيأثر الاحتكاك؟",
+   "Opposite the tendency to slip, found by taking the net of the other forces without friction.",
+   "عكس اتجاه الانزلاق المحتمل، وبتعرفه من محصلة القوى التانية بدون احتكاك."
+  ],
+  [
+   "Pull up or push down?",
+   "سحب لأعلى ولا دفع لأسفل؟",
+   "A pull lowers R and the limit, so it needs less force: 73.6 N up against 118 N down.",
+   "السحب بيقلل العمودية والحد فيحتاج قوة أقل: 73.6 لأعلى مقابل 118 لأسفل."
+  ],
+  [
+   "What changes on a ramp?",
+   "إيه اللي بيتغير على المنحدر؟",
+   "W∥ = W sin θ down the slope, W⊥ = W cos θ into it, and R = W cos θ, smaller than the weight.",
+   "المركبة الموازية = W sin θ والعمودية = W cos θ، ورد الفعل أصغر من الوزن."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A 3.00 kg book rests on a table. The normal force on it is",
+   "qAr": "كتاب 3.00 كجم ساكن على ترابيزة. القوة العمودية عليه",
+   "opts": [
+    "289 N downward",
+    "zero",
+    "3.00 N upward",
+    "29.4 N upward"
+   ],
+   "optAr": [
+    "289 نيوتن لأسفل",
+    "صفر",
+    "3.00 نيوتن لأعلى",
+    "29.4 نيوتن لأعلى"
+   ],
+   "a": 3,
+   "ex": "N = W = 3.00 × 9.81 = 29.4 N upward.",
+   "exAr": "العمودية = الوزن = 29.4 نيوتن لأعلى."
+  },
+  {
+   "q": "A 20.0 kg box has μs = 0.350 on a horizontal floor. fs,max is",
+   "qAr": "صندوق 20.0 كجم ومعامل 0.350 على أرض أفقية. أقصى احتكاك سكوني",
+   "opts": [
+    "0.350 N",
+    "196.2 N",
+    "68.7 N",
+    "7.00 N"
+   ],
+   "optAr": [
+    "0.350 نيوتن",
+    "196.2 نيوتن",
+    "68.7 نيوتن",
+    "7.00 نيوتن"
+   ],
+   "a": 2,
+   "ex": "fs,max = 0.350 × 196.2 = 68.67 N.",
+   "exAr": "الحد الأقصى = 68.67 نيوتن."
+  },
+  {
+   "q": "The same box is pushed with P = 40.0 N. The actual friction is",
+   "qAr": "نفس الصندوق مدفوع بقوة 40.0 نيوتن. الاحتكاك الفعلي",
+   "opts": [
+    "zero",
+    "40.0 N",
+    "68.67 N",
+    "108.7 N"
+   ],
+   "optAr": [
+    "صفر",
+    "40.0 نيوتن",
+    "68.67 نيوتن",
+    "108.7 نيوتن"
+   ],
+   "a": 1,
+   "ex": "Balance needs 40.0 N, well below the 68.67 N limit.",
+   "exAr": "الاتزان محتاج 40.0 نيوتن، أقل بكتير من الحد."
+  },
+  {
+   "q": "A 50.0 kg box is pushed 220 N left and 150 N right. The friction is",
+   "qAr": "صندوق 50.0 كجم مدفوع 220 نيوتن يسارًا و150 نيوتن يمينًا. الاحتكاك",
+   "opts": [
+    "70.0 N to the right",
+    "20.0 N to the right",
+    "98.1 N to the right",
+    "70.0 N to the left"
+   ],
+   "optAr": [
+    "70.0 نيوتن لليمين",
+    "20.0 نيوتن لليمين",
+    "98.1 نيوتن لليمين",
+    "70.0 نيوتن لليسار"
+   ],
+   "a": 0,
+   "ex": "The box tends to slip left, so friction is 70.0 N right, below the 98.1 N limit.",
+   "exAr": "الانزلاق المحتمل لليسار فالاحتكاك 70.0 لليمين، أقل من 98.1."
+  },
+  {
+   "q": "A 10.0 kg box on a 30° ramp: the component of weight along the slope is",
+   "qAr": "صندوق 10.0 كجم على منحدر 30: مركبة الوزن الموازية للمنحدر",
+   "opts": [
+    "56.6 N",
+    "98.1 N",
+    "85.0 N",
+    "49.1 N"
+   ],
+   "optAr": [
+    "56.6 نيوتن",
+    "98.1 نيوتن",
+    "85.0 نيوتن",
+    "49.1 نيوتن"
+   ],
+   "a": 3,
+   "ex": "W∥ = 98.1 sin 30° = 49.05 N.",
+   "exAr": "المركبة الموازية = 98.1 × sin 30 = 49.05 نيوتن."
+  },
+  {
+   "q": "A 15.0 kg box on a 20° ramp has μs = 0.400. It",
+   "qAr": "صندوق 15.0 كجم على منحدر 20 ومعامل 0.400. فهو",
+   "opts": [
+    "moves up the ramp",
+    "slides down the ramp",
+    "stays at rest, fs = 50.3 N",
+    "stays at rest, fs = 55.3 N"
+   ],
+   "optAr": [
+    "بيتحرك لأعلى المنحدر",
+    "بينزلق لأسفل المنحدر",
+    "يفضل ساكن باحتكاك 50.3 نيوتن",
+    "يفضل ساكن باحتكاك 55.3 نيوتن"
+   ],
+   "a": 2,
+   "ex": "Needs 50.33 N and has 55.31 N available, so it stays at rest.",
+   "exAr": "محتاج 50.33 والمتاح 55.31، فالصندوق يظل ساكنًا."
+  }
+ ]
 }
 };
