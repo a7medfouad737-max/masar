@@ -1,0 +1,237 @@
+/* مسار · الاتجاه C — «ورق مقصوص»
+   طبقة تجميل فوق styles.css: ألوان المادة، حدود سميكة، ظلال مُزاحة، أيقونات، صور مصغرة. */
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap');
+
+:root{
+  --sand:#FFF6E9;
+  --paper:#FFFFFF;
+  --ink:#151515;
+  --ink-soft:#4A453F;
+  --line:#151515;
+  --edge:3px;
+  --pop:6px;
+  --r:20px;
+  --a-anatomy:#2D7DD2;
+  --a-chem:#2EA36B;
+  --a-physics:#7B5CE0;
+  --a-mechanics:#F2762E;
+  --a-quality:#C98A2B;
+  --a-rights:#B8483C;
+  --a-infection:#1F9E8F;
+}
+
+body{
+  background:
+    radial-gradient(circle at 10% 6%, rgba(255,209,102,.55), transparent 40%),
+    radial-gradient(circle at 92% 2%, rgba(46,196,182,.40), transparent 44%),
+    radial-gradient(circle at 50% 98%, rgba(255,143,163,.34), transparent 50%),
+    var(--sand);
+  color:var(--ink);
+  font-family:'Tajawal','Noto Sans Arabic',system-ui,sans-serif;
+}
+
+/* أشكال عائمة خفيفة في الخلفية */
+body::before,body::after{
+  content:"";position:fixed;z-index:-1;pointer-events:none;border-radius:50%;
+  border:3px solid rgba(21,21,21,.10);
+}
+body::before{width:220px;height:220px;top:12%;left:-70px;background:rgba(46,196,182,.10);animation:drift 26s ease-in-out infinite}
+body::after{width:150px;height:150px;bottom:14%;right:-50px;background:rgba(255,209,102,.22);animation:drift 34s ease-in-out infinite reverse}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(14px,-22px,0)}}
+@media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+
+/* نقشة خفيفة لكل مادة */
+body[data-subject="anatomy"]{background-image:radial-gradient(rgba(45,125,210,.12) 1.5px, transparent 1.6px);background-size:22px 22px;background-attachment:fixed}
+body[data-subject="chem"]{background-image:linear-gradient(rgba(46,163,107,.10) 1px, transparent 1px),linear-gradient(90deg, rgba(46,163,107,.10) 1px, transparent 1px);background-size:26px 26px;background-attachment:fixed}
+body[data-subject="physics"]{background-image:repeating-linear-gradient(115deg, rgba(123,92,224,.09) 0 2px, transparent 2px 14px);background-attachment:fixed}
+body[data-subject="mechanics"]{background-image:linear-gradient(rgba(242,118,46,.10) 1px, transparent 1px),linear-gradient(90deg, rgba(242,118,46,.10) 1px, transparent 1px);background-size:24px 24px;background-attachment:fixed}
+body[data-subject="infection"]{background-image:radial-gradient(rgba(31,158,143,.13) 1.5px, transparent 1.6px);background-size:20px 20px;background-attachment:fixed}
+body[data-subject="quality"],body[data-subject="rights"]{background-image:repeating-linear-gradient(45deg, rgba(201,138,43,.08) 0 8px, transparent 8px 20px);background-attachment:fixed}
+
+.wrap{max-width:720px;padding:0 18px 56px}
+
+/* شريط علوي */
+.top{padding:16px 0 6px}
+.brand .mark{
+  background:var(--a-mechanics);border:var(--edge) solid var(--line);border-radius:14px;
+  color:#fff;font-family:'Cairo',sans-serif;font-weight:900;font-size:20px;
+  box-shadow:4px 4px 0 var(--line);
+}
+.brand b{font-family:'Cairo',sans-serif;font-weight:900;font-size:26px}
+.brand span.sub{font-weight:700;color:var(--ink-soft)}
+.iconbtn{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:14px;
+  box-shadow:4px 4px 0 var(--line);color:var(--ink);
+}
+.iconbtn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}
+
+/* العناوين */
+h1,h2,h3,.section-head h2,.banner h1,.lhead h1{font-family:'Cairo',sans-serif;font-weight:900;letter-spacing:-.01em}
+.kicker{font-weight:800;color:var(--ink-soft)}
+
+/* البطاقة الكبيرة أعلى الرئيسية */
+.hero{
+  background:var(--paper);border:4px solid var(--line);border-radius:26px;
+  box-shadow:9px 9px 0 var(--line);padding:22px 20px;
+}
+.hero h1{font-size:32px;margin:8px 0 14px}
+.hero-row{gap:16px}
+.hero-facts div{font-weight:700}
+.hero-facts b{font-weight:900}
+
+/* إحصائيات */
+.stats{gap:12px}
+.stat{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:18px;
+  box-shadow:5px 5px 0 var(--line);padding:12px 14px;
+}
+.stat:nth-child(1){background:#FFF8D8}
+.stat:nth-child(2){background:#E8FBF8}
+.stat:nth-child(3){background:#FFE9EC}
+.stat:nth-child(4){background:#F2FFFD}
+.stat b{font-family:'Cairo',sans-serif;font-weight:900}
+
+/* فهرس المواد */
+.subj{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:18px;
+  box-shadow:6px 6px 0 var(--line);padding:12px 14px;
+  transition:transform .14s ease, box-shadow .14s ease;
+}
+.subj:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 var(--line)}
+.subj .swatch{
+  width:46px;height:46px;border-radius:14px;border:var(--edge) solid var(--line);
+  display:grid;place-items:center;flex:0 0 auto;
+}
+.subj .swatch .sg{font-size:22px;color:#fff;line-height:1}
+.subj .n{font-family:'Cairo',sans-serif;font-weight:800;font-size:17px}
+.subj .bar{height:10px;border:2px solid var(--line);border-radius:99px;background:#fff;overflow:hidden}
+.subj .go{font-weight:900;font-size:20px}
+
+/* بطاقة الدرس + الصورة المصغرة */
+.lec{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:20px;
+  box-shadow:6px 6px 0 var(--line);padding:12px;
+  display:flex;align-items:center;gap:12px;position:relative;
+  border-right-width:8px;border-right-color:var(--c, var(--line));
+  transition:transform .14s ease, box-shadow .14s ease;
+}
+.lec:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 var(--line)}
+.lec .idx{display:none}
+.lec .thumb{
+  width:84px;height:84px;flex:0 0 auto;border-radius:16px;border:var(--edge) solid var(--line);
+  background:
+    radial-gradient(circle at 30% 22%, rgba(255,255,255,.85), rgba(255,255,255,0) 62%),
+    var(--c, #eee);
+  position:relative;overflow:hidden;display:block;
+}
+.lec .thumb .tg{
+  position:absolute;top:4px;right:6px;font-size:26px;color:#fff;
+  text-shadow:0 2px 0 rgba(0,0,0,.18);line-height:1;
+}
+.lec .thumb .tn{
+  position:absolute;bottom:3px;left:7px;font-family:'Cairo',sans-serif;font-weight:900;
+  font-size:18px;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.18);line-height:1;
+}
+.lec .thumb .tl{
+  position:absolute;bottom:4px;right:6px;left:26px;font-size:8.5px;line-height:1.2;
+  color:rgba(255,255,255,.92);text-align:right;overflow:hidden;max-height:20px;
+}
+.lec .body .t{font-family:'Cairo',sans-serif;font-weight:800;font-size:15.5px;line-height:1.4}
+.lec .body .s{font-weight:700;color:var(--ink-soft);font-size:12px}
+.lec.done{background:#F3FFFB}
+.lec.done::after{
+  content:"خلصته";position:absolute;top:-11px;left:10px;
+  background:var(--a-infection);color:#fff;border:2.5px solid var(--line);border-radius:99px;
+  font-size:10.5px;font-weight:900;padding:1px 10px;transform:rotate(-6deg);
+}
+
+/* هيدر المادة */
+.banner{
+  background:var(--paper);border:4px solid var(--line);border-radius:26px;
+  box-shadow:9px 9px 0 var(--line);padding:20px;
+}
+.banner h1{font-size:30px}
+.banner .code{font-weight:900;color:var(--ink-soft);letter-spacing:.08em}
+.banner .counts span{
+  background:#FFF8D8;border:2px solid var(--line);border-radius:99px;
+  font-weight:800;font-size:12px;padding:2px 10px;
+}
+.ring{border:var(--edge) solid var(--line);box-shadow:5px 5px 0 var(--line);background:#fff}
+.ring::after{background:var(--sand)}
+
+/* التبويبات */
+.tabs{gap:8px}
+.tabs button{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:99px;
+  font-weight:900;padding:7px 16px;box-shadow:4px 4px 0 var(--line);color:var(--ink);
+}
+.tabs button.on{background:var(--a-mechanics);color:#fff}
+.tabs button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}
+
+/* هيدر الدرس */
+.lhead{background:var(--paper);border:4px solid var(--line);border-radius:24px;box-shadow:8px 8px 0 var(--line);padding:20px}
+.lhead h1{font-size:28px}
+.lhead .kicker{font-weight:900}
+.chip{background:#FFF8D8;border:2px solid var(--line);border-radius:99px;font-weight:800}
+.done-btn{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:99px;
+  font-weight:900;box-shadow:4px 4px 0 var(--line);padding:8px 18px;
+}
+.done-btn.on{background:var(--a-infection);color:#fff}
+
+/* بلوكات الدرس */
+.reading .lead,.reading .tx,.defs,.cmp,.dsteps,.warn,.fig,.qa,.stop-block{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:20px;
+  box-shadow:6px 6px 0 var(--line);padding:16px;
+}
+.reading .bh h3{font-family:'Cairo',sans-serif;font-weight:900}
+.reading .bh .bn{
+  background:var(--a-mechanics);color:#fff;border:2px solid var(--line);border-radius:10px;font-weight:900;
+}
+.defs .def{border-bottom:2px dashed #D9D2C6}
+.defs .def:last-child{border-bottom:0}
+.defs .dh b{font-weight:900}
+.cmp .cmp-h span{background:#FFF8D8;border:2px solid var(--line);border-radius:12px;font-weight:900}
+.cmp .cmp-r{border-bottom:2px dashed #D9D2C6}
+.dsteps .sn{
+  background:var(--a-infection);color:#fff;border:2px solid var(--line);border-radius:10px;font-weight:900;
+}
+.warn{background:#FFE9EC}
+.warn p.en b{font-weight:900}
+.fig img{border:var(--edge) solid var(--line);border-radius:14px}
+.qa .qah .qn{background:var(--a-anatomy);color:#fff;border:2px solid var(--line);border-radius:10px;font-weight:900}
+.qa .qo{border:2px solid var(--line);border-radius:14px;background:#fff}
+.qa .qo.ok{background:#E8FBF8}
+.qa .qtap{background:#FFF8D8;border:2px dashed var(--line);border-radius:12px;font-weight:800}
+
+/* فلاش كاردز */
+.cards .card{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:18px;
+  box-shadow:5px 5px 0 var(--line);
+}
+.cards .card .q{font-family:'Cairo',sans-serif;font-weight:800}
+
+/* أزرار */
+.btn{
+  background:var(--a-mechanics);border:var(--edge) solid var(--line);border-radius:99px;
+  color:#fff;font-weight:900;box-shadow:5px 5px 0 var(--line);padding:10px 22px;
+}
+.btn.ghost{background:var(--paper);color:var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--line)}
+
+/* كويز */
+.qcard{background:var(--paper);border:var(--edge) solid var(--line);border-radius:20px;box-shadow:6px 6px 0 var(--line)}
+.opt{background:#fff;border:2.5px solid var(--line);border-radius:14px;font-weight:700}
+.opt.correct{background:#E8FBF8}
+.opt.wrong{background:#FFE9EC}
+.scorecard{background:#FFF8D8;border:var(--edge) solid var(--line);border-radius:20px;box-shadow:6px 6px 0 var(--line)}
+
+/* بحث وfooter */
+.searchbox{background:var(--paper);border:var(--edge) solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line)}
+.foot{border-top:3px solid var(--line);margin-top:26px;padding-top:14px;font-weight:800;color:var(--ink-soft);text-align:center}
+.empty-state{background:var(--paper);border:2.5px dashed var(--line);border-radius:18px;padding:18px;font-weight:700}
+
+/* نصوص الدرس */
+.reading p.en{font-size:15.5px}
+.reading p.ar{font-size:14.5px;color:var(--ink-soft)}

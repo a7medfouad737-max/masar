@@ -1,0 +1,516 @@
+/* مسار — منطق الموقع */
+(function () {
+  const ar = n => String(n);
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+  const qs = k => new URLSearchParams(location.search).get(k);
+
+  /* ---------------- store ---------------- */
+  const KEY = 'masar.v1';
+  const today = () => new Date().toISOString().slice(0, 10);
+  function load() {
+    let s = {};
+    try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
+    s.done = s.done || {}; s.quiz = s.quiz || {}; s.cards = s.cards || {}; s.visits = s.visits || [];
+    if (!s.visits.includes(today())) { s.visits.push(today()); }
+    return s;
+  }
+  let S = load();
+  const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+
+  const subj = id => SUBJECTS.find(s => s.id === id) || SUBJECTS[0];
+  const filesOf = id => FILES.filter(f => f.subject === id);
+  const fileById = id => FILES.find(f => f.id === id);
+  const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+
+  function subjPct(id) {
+    const fs = filesOf(id);
+    return pct(fs.filter(f => S.done[f.id]).length, fs.length);
+  }
+  function termPct() { return pct(Object.keys(S.done).length, FILES.length); }
+  function quizAvg() {
+    const vals = Object.values(S.quiz).map(q => q.best || 0);
+    return vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : 0;
+  }
+  function dueCards() {
+    let total = 0, seen = 0;
+    Object.keys(LESSONS).forEach(id => {
+      const n = (LESSONS[id].flash || []).length;
+      total += n; seen += Object.keys(S.cards[id] || {}).length;
+    });
+    return Math.max(0, total - seen);
+  }
+  function streak() {
+    const days = S.visits.slice().sort();
+    let run = 0;
+    let d = new Date(today());
+    for (;;) {
+      const k = d.toISOString().slice(0, 10);
+      if (days.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break;
+    }
+    return run;
+  }
+
+  /* ---------------- shared bits ---------------- */
+  const ICON = {
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+    dl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4"/><path d="M5 19h14"/></svg>'
+  };
+
+  const GLYPH = { anatomy:'\u25CD', chem:'\u2697', physics:'\u2301', mechanics:'\u2699', quality:'\u25CE', rights:'\u00A7', infection:'\u2623', math:'\u2211' };
+  function firstTerm(id) {
+    const L = LESSONS[id];
+    if (!L) return '';
+    const d = (L.blocks || []).find(b => b.t === 'defs' && b.items && b.items.length);
+    if (d) {
+      const it = d.items[0];
+      const t = (it[0] || it[1] || '').replace(/<[^>]+>/g, '');
+      if (t) return t.slice(0, 26);
+    }
+    return '';
+  }
+  function thumbHTML(f, i) {
+    const s = subj(f.subject);
+    return `<span class="thumb" style="--c:${s.color}"><span class="tg">${GLYPH[s.id] || '\u25CF'}</span><span class="tn">${ar(i + 1)}</span><span class="tl">${firstTerm(f.id)}</span></span>`;
+  }
+
+  function ringHTML(value, size) {
+    const r = 34, c = 2 * Math.PI * r;
+    const off = c - (value / 100) * c;
+    return `<div class="ring" style="width:${size}px;height:${size}px">
+      <svg width="${size}" height="${size}" viewBox="0 0 84 84">
+        <circle cx="42" cy="42" r="${r}" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="7"/>
+        <circle cx="42" cy="42" r="${r}" fill="none" stroke="#EFB53A" stroke-width="7" stroke-linecap="round"
+          stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/>
+      </svg>
+      <div class="val">${ar(value)}%<small>الترم</small></div>
+    </div>`;
+  }
+
+  function footerHTML() {
+    return `<footer>
+      <div class="made">صنعه أحمد فؤاد</div>
+      <div class="en">Created By Ahmed Fouad</div>
+      <div class="links"><a href="about.html">عن الموقع</a><a href="index.html">الرئيسية</a></div>
+    </footer>`;
+  }
+
+  /* ---------------- home ---------------- */
+  function renderHome() {
+    const term = termPct();
+    const hero = $('#hero');
+    if (hero) {
+      hero.innerHTML = `<p class="kicker">أهلًا أحمد · ${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+        <h1>كمّل من حيث وقفت</h1>
+        <div class="hero-row">
+          ${ringHTML(term, 96)}
+          <div class="hero-facts">
+            <div><span class="dot"></span>خلصت <b><bdi dir="ltr">${ar(Object.keys(S.done).length)}</bdi></b> من <bdi dir="ltr">${ar(FILES.length)}</bdi> ملف</div>
+            <div><span class="dot"></span><b>${ar(SUBJECTS.length)}</b> مواد في الترم</div>
+            <div><span class="dot"></span>آخر مادة: <b>${lastSubjectName()}</b></div>
+          </div>
+        </div>`;
+    }
+
+    const st = $('#stats');
+    if (st) {
+      st.innerHTML = [
+        stat('نسبة الترم', ar(term) + '%', term, 'var(--terra)'),
+        stat('متوسط الكويزات', ar(quizAvg()) + '%', quizAvg(), 'var(--green)'),
+        stat('بطاقات مستحقة', ar(dueCards()), dueCards() ? 45 : 0, 'var(--mustard)'),
+        stat('سلسلة الأيام', ar(streak()) + '<small>يوم</small>', Math.min(100, streak() * 14), 'var(--ink)')
+      ].join('');
+    }
+
+    const tr = $('#stations');
+    if (tr) tr.innerHTML = stationsHTML();
+
+    const idx = $('#index');
+    if (idx) {
+      idx.innerHTML = SUBJECTS.map(s => {
+        const fs = filesOf(s.id), p = subjPct(s.id);
+        return `<a class="subj" href="subject.html?subject=${s.id}">
+          <span class="num">${s.num}</span>
+          <span class="swatch" style="background:${s.color}"><span class="sg">${GLYPH[s.id] || '\u25CF'}</span></span>
+          <span class="body">
+            <span class="n">${s.name}</span>
+            <span class="m"><span>${s.code}</span><span>${fs.length ? ar(fs.length) + ' ملف' : 'لسه فاضي'}</span>${fs.length ? `<span class="p">${ar(p)}%</span>` : ''}</span>
+            <span class="bar"><i style="width:${p}%;background:${s.color}"></i></span>
+          </span>
+          <span class="go">›</span>
+        </a>`;
+      }).join('');
+    }
+    wireSearch();
+  }
+
+  function stat(k, v, barPct, color) {
+    return `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div>
+      <div class="bar"><i style="width:${Math.max(3, Math.min(100, barPct))}%;background:${color}"></i></div></div>`;
+  }
+
+  function lastSubjectName() {
+    const doneIds = Object.keys(S.done);
+    if (!doneIds.length) return 'لسه بدأت';
+    const f = fileById(doneIds[doneIds.length - 1]);
+    return f ? subj(f.subject).name : 'لسه بدأت';
+  }
+
+  function stationsHTML() {
+    const pick = ['anatomy-l7', 'mechanics-l3', 'quality-l2', 'physics-l1'].map(fileById).filter(Boolean);
+    return pick.map((f, i) => {
+      const s = subj(f.subject), done = !!S.done[f.id];
+      const cls = done ? 'done' : (i === 0 ? 'now' : '');
+      return `<a class="station ${cls}" href="lesson.html?subject=${f.subject}&id=${f.id}">
+        <span class="node">${ar(i + 1)}</span>
+        <span class="txt">
+          <span class="t">${f.title}</span>
+          <span class="s">${s.name} · ${ar(f.slides)} سلايد</span>
+        </span>
+        ${done || i === 0 ? `<span class="tag">${done ? 'خلصتها' : 'دلوقتي'}</span>` : ''}
+      </a>`;
+    }).join('');
+  }
+
+  function wireSearch() {
+    const input = $('#q'), out = $('#results');
+    if (!input || !out) return;
+    const run = () => {
+      const v = input.value.trim().toLowerCase();
+      if (v.length < 2) { out.innerHTML = ''; return; }
+      const hits = FILES.filter(f =>
+        f.title.toLowerCase().includes(v) ||
+        subj(f.subject).name.toLowerCase().includes(v) ||
+        (f.detail || '').toLowerCase().includes(v)
+      ).slice(0, 6);
+      out.innerHTML = hits.length
+        ? hits.map(f => `<a href="lesson.html?subject=${f.subject}&id=${f.id}">
+            <span>${f.title}</span><span class="meta">${subj(f.subject).name}</span></a>`).join('')
+        : `<div class="empty">مفيش نتيجة بالاسم ده</div>`;
+    };
+    input.addEventListener('input', run);
+  }
+
+  /* ---------------- subject ---------------- */
+  function renderSubject() {
+    const s = subj(qs('subject') || 'mechanics');
+    const fs = filesOf(s.id);
+    document.title = s.name + ' · مسار';
+    document.body.dataset.subject = s.id;
+    const p = subjPct(s.id);
+    const parts = [
+      ['lectures', 'المحاضرات'], ['section', 'السكاشن'], ['questions', 'الأسئلة']
+    ].filter(([k]) => fs.some(f => f.part === k));
+
+    const head = $('#shead');
+    head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
+      <div class="banner">
+        <div style="flex:1">
+          <div class="code">${s.code} · ${s.num}</div>
+          <h1>${s.name}</h1>
+          <div class="counts">
+            <span>${ar(fs.filter(f => f.part === 'lectures').length)} محاضرة</span>
+            <span>${ar(fs.filter(f => f.part === 'section').length)} سكشن</span>
+            <span>${ar(fs.filter(f => f.part === 'questions').length)} ملف أسئلة</span>
+          </div>
+        </div>
+        ${ringHTML(p, 74)}
+      </div>`;
+
+    const tabs = $('#tabs');
+    const list = $('#list');
+    let active = parts.length ? parts[0][0] : 'lectures';
+
+    function paint() {
+      tabs.innerHTML = parts.map(([k, label]) =>
+        `<button class="${k === active ? 'on' : ''}" data-k="${k}">${label}</button>`).join('');
+      $$('#tabs button').forEach(b => b.onclick = () => { active = b.dataset.k; paint(); });
+
+      const rows = fs.filter(f => f.part === active);
+      list.innerHTML = rows.length ? rows.map((f, i) => `
+        <div class="lec ${S.done[f.id] ? 'done' : ''}" style="--c:${s.color}">
+          ${thumbHTML(f, i)}
+          <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
+            <span class="t">${f.title}</span>
+            <span class="s">${ar(f.slides)} سلايد${S.done[f.id] ? ' · خلصتها' : ''}</span>
+          </a>
+          <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
+        </div>`).join('')
+        : `<div class="empty-state">لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.</div>`;
+    }
+    paint();
+    $('#sfoot').innerHTML = footerHTML();
+  }
+
+
+  /* ---------------- designed lesson blocks (v2) ---------------- */
+  function renderBlocks(L) {
+    let n = 0;
+    return `<div class="reading lv">${L.blocks.map(b => {
+      if (b.t === 'lead') return `<div class="lead a1 reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
+      if (b.t === 'h') { n++; return `<div class="bh a${(n % 5) + 1} reveal"><span class="bn">${ar(n)}</span><h3><bdi dir="ltr">${b.en}</bdi><small><bdi dir="rtl">${b.ar || ''}</bdi></small></h3></div>`; }
+      if (b.t === 'fig') return `<figure class="fig reveal">
+        <img src="${b.src}" alt="${b.cap || ''}" ${b.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+        <figcaption><span class="cen"><bdi dir="ltr">${b.cap}</bdi></span><span class="car"><bdi dir="rtl">${b.capAr || ''}</bdi></span></figcaption>
+      </figure>`;
+      if (b.t === 'text') return `<div class="tx reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
+      if (b.t === 'defs') return `<div class="defs a2 reveal">${b.items.map(d => `<div class="def"><span class="dh"><b><bdi dir="ltr">${d[0]}</bdi></b>${d[1] ? `<i><bdi dir="rtl">${d[1]}</bdi></i>` : ''}</span>${d[2] ? `<span class="en"><bdi dir="ltr">${d[2]}</bdi></span>` : ''}${d[3] ? `<span class="ar"><bdi dir="rtl">${d[3]}</bdi></span>` : ''}</div>`).join('')}</div>`;
+      if (b.t === 'steps') { const sh = b.items.every(x => (x[0] || '').length <= 46 && (x[1] || '').length <= 46);
+        return `<ol class="dsteps${sh ? ' dsteps-short' : ''} a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`; }
+      if (b.t === 'qa') return `<div class="qa a3 reveal">
+        <div class="qah"><span class="qn">Q${b.n}</span><div><b><bdi dir="ltr">${b.q}</bdi></b>${b.qAr ? `<i><bdi dir="rtl">${b.qAr}</bdi></i>` : ''}</div></div>
+        ${b.given ? `<div class="qgv"><bdi dir="ltr">${b.given}</bdi></div>` : ''}
+        ${b.img ? `<figure class="qfig"><img src="${b.img}" alt="circuit for problem ${b.n}" loading="lazy" decoding="async"></figure>` : ''}
+        ${b.opts && b.opts.length ? `<div class="qol${b.opts.every(o => (o[1] || '').length <= 22) ? ' qol-short' : ''}">${b.opts.map(o => `<div class="qo${o[0] === b.a ? ' ok' : ''}"><span class="ol">${o[0]}</span><span class="ot"><b><bdi dir="ltr">${o[1]}</bdi></b><i><bdi dir="rtl">${o[2] || ''}</bdi></i></span></div>`).join('')}</div>` : ''}
+        <div class="qtap">اضغط لعرض الحل · tap to reveal the answer</div><div class="qrev">${b.steps && b.steps.length ? `<ol class="qst">${b.steps.map((st, k) => `<li><span class="sn">${ar(k + 1)}</span><div><b><bdi dir="ltr">${st[0]}</bdi></b><i><bdi dir="rtl">${st[1] || ''}</bdi></i></div></li>`).join('')}</ol>` : ''}
+        <div class="qan"><span class="tk">✓</span><div>${b.a ? `<span class="ansb">Answer ${b.a} · الإجابة ${b.a}</span>` : `<span class="ansb">Answer · الإجابة</span>`}${b.ansText ? `<p class="en"><bdi dir="ltr">${b.ansText}</bdi></p>` : ''}<p class="en"><bdi dir="ltr">${b.ex || ''}</bdi></p><p class="ar"><bdi dir="rtl">${b.exAr || ''}</bdi></p></div></div>
+      </div></div>`;
+      if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span><bdi dir="ltr">${b.head[0]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[0]}</bdi></i>` : ''}</span><span><bdi dir="ltr">${b.head[1]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[1]}</bdi></i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k"><bdi dir="ltr">${r[0]}</bdi>${r[2] ? `<i><bdi dir="rtl">${r[2]}</bdi></i>` : ''}</span><span class="v"><bdi dir="ltr">${r[1]}</bdi>${r[3] ? `<i><bdi dir="rtl">${r[3]}</bdi></i>` : ''}</span></div>`).join('')}</div>`;
+      return '';
+    }).join('')}</div>`;
+  }
+
+  /* ---------------- lesson ---------------- */
+  function renderLesson() {
+    const id = qs('id');
+    const f = fileById(id) || FILES[0];
+    const s = subj(f.subject);
+    const L = LESSONS[f.id];
+    document.title = f.title + ' · مسار';
+    document.body.dataset.subject = f.subject;
+
+    const siblings = filesOf(f.subject).filter(x => x.part === f.part);
+    const pos = siblings.findIndex(x => x.id === f.id);
+    const prev = siblings[pos - 1], next = siblings[pos + 1];
+
+    $('#lhead').innerHTML = `
+      <a class="back" href="subject.html?subject=${f.subject}">→ ${s.name}</a>
+      <div class="lhead">
+        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} <bdi dir="ltr">${ar(pos + 1)}/${ar(siblings.length)}</bdi></div>
+        <h1>${f.title}</h1>
+        <div class="meta">
+          <span class="chip">${s.name}</span>
+          <span class="chip">${ar(f.slides)} سلايد</span>
+          ${L ? `<span class="chip">${ar((L.quiz || []).length)} سؤال</span>` : ''}
+        </div>
+      </div>
+      <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
+        ${S.done[f.id] ? '✓ خلصت المحاضرة دي' : 'علّم إنك خلصت المحاضرة'}
+      </button>`;
+
+    const btn = $('#doneBtn');
+    btn.onclick = () => {
+      if (S.done[f.id]) delete S.done[f.id]; else S.done[f.id] = 1;
+      save(); renderLesson();
+    };
+
+    const body = $('#lbody');
+    if (L) {
+      body.innerHTML = `
+        ${L.blocks ? renderBlocks(L) : `<div class="reading">
+          ${L.stops.map((st, i) => `
+            <section class="stop-block">
+              <div class="stop-head reveal">
+                <span class="n">${ar(i + 1)}</span>
+                <h3>${st.h}<small>${st.hAr}</small></h3>
+              </div>
+              ${st.img ? `<figure class="fig reveal">
+                <img src="${st.img.src}" alt="${st.h}" ${i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+                <figcaption><span class="cen">${st.img.cap}</span><span class="car">${st.img.capAr}</span></figcaption>
+              </figure>` : ''}
+              <p class="en reveal">${st.en}</p>
+              <p class="ar reveal">${st.ar}</p>
+              ${st.steps ? `<ol class="steps reveal">${st.steps.map(([e, a]) => `<li><b>${e}</b><span>${a}</span></li>`).join('')}</ol>` : ''}
+              ${st.terms ? `<div class="terms reveal">${st.terms.map(t => `<span><b>${t[0]}</b> · ${t[1]}</span>`).join('')}</div>` : ''}
+            </section>`).join('')}
+        </div>`}
+
+        <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · اضغط على أي كارت تشوف إجابته</span></div>
+        <div class="cards reveal" id="cards">
+          ${L.flash.map((c, i) => `<div class="card a${(i % 5) + 1}" data-i="${i}">
+            <div class="q"><bdi dir="ltr">${c[0]}</bdi>${c[2] ? `<i><bdi dir="rtl">${c[2]}</bdi></i>` : ''}</div>
+            <div class="a"><bdi dir="ltr">${c[1]}</bdi>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>
+          </div>`).join('')}
+        </div>
+
+        <div class="section-head reveal"><h2>غلط شائع</h2></div>
+        <div class="reading mistakes reveal">
+          ${L.mistakes.map(m => `<div class="warn"><p class="en"><b><bdi dir="ltr">${m[0]}</bdi></b> — <bdi dir="ltr">${m[1]}</bdi></p>
+            <p class="ar"><bdi dir="rtl">${m[2]}</bdi></p></div>`).join('')}
+        </div>
+
+        <div class="section-head reveal"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
+        <a class="btn terra reveal" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الكويز</a>
+
+        <div class="section-head reveal"><h2>الملف الأصلي</h2></div>
+        <a class="lec reveal" href="${f.url}" target="_blank" rel="noopener">
+          <span class="idx">${ICON.dl}</span>
+          <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="go">↧</span>
+        </a>`;
+      $$('#cards .card').forEach(c => c.onclick = () => {
+        c.classList.toggle('flip');
+        const i = c.dataset.i;
+        S.cards[f.id] = S.cards[f.id] || {};
+        if (c.classList.contains('flip')) S.cards[f.id][i] = 1;
+        save();
+      });
+    } else {
+      body.innerHTML = `
+        <div class="reading">
+          <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
+          <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
+          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.</p>
+        </div>
+        <div class="section-head"><h2>الملف الأصلي</h2></div>
+        <a class="lec" href="${f.url}" target="_blank" rel="noopener">
+          <span class="idx">${ICON.dl}</span>
+          <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="go">↧</span>
+        </a>`;
+    }
+
+    const nav = $('#lnav');
+    nav.innerHTML = `${prev ? `<a class="btn ghost" href="lesson.html?subject=${f.subject}&id=${prev.id}">→ السابق</a>` : '<span></span>'}
+      ${next ? `<a class="btn" href="lesson.html?subject=${f.subject}&id=${next.id}">التالي ←</a>` : '<span></span>'}`;
+    $('#lfoot').innerHTML = footerHTML();
+  }
+
+  /* ---------------- quiz ---------------- */
+  function renderQuiz() {
+    const id = qs('id');
+    const f = fileById(id) || fileById('anatomy-l7');
+    const L = LESSONS[f.id];
+    const s = subj(f.subject);
+    document.title = 'كويز · ' + f.title;
+    $('#qhead').innerHTML = `<a class="back" href="lesson.html?subject=${f.subject}&id=${f.id}">→ ${f.title}</a>`;
+
+    const host = $('#qbody');
+    if (!L || !L.quiz) {
+      host.innerHTML = `<div class="empty-state">الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.</div>`;
+      $('#qfoot').innerHTML = footerHTML(); return;
+    }
+    const Q = L.quiz;
+    let i = 0, score = 0, answered = false;
+
+    function paint() {
+      if (i >= Q.length) return finish();
+      const q = Q[i];
+      host.innerHTML = `
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
+        <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
+        <div class="qcard">
+          <div class="qnum">${s.name}</div>
+          <h2><bdi dir="ltr">${q.q}</bdi></h2>
+          <p class="qar"><bdi dir="rtl">${q.qAr}</bdi></p>
+          <div id="opts">${q.opts.map((o, k) =>
+            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
+          <div id="fb"></div>
+          <div class="qfoot"><span>الإجابة بتتسجّل أول ما تختار</span><span id="nxt"></span></div>
+        </div>`;
+      answered = false;
+      $$('#opts .opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
+    }
+
+    function pick(k) {
+      if (answered) return;
+      answered = true;
+      const q = Q[i];
+      const ok = k === q.a;
+      if (ok) score++;
+      $$('#opts .opt').forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.a) b.classList.add('correct');
+        else if (idx === k) b.classList.add('wrong');
+      });
+      $('#fb').innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}">
+        <b>${ok ? 'إجابة صحيحة' : 'الإجابة الصح: ' + 'ABCD'[q.a]}</b>
+        <div class="exen"><bdi dir="ltr">${q.ex}</bdi></div><div class="ar"><bdi dir="rtl">${q.exAr}</bdi></div></div>`;
+      $('#nxt').innerHTML = `<button class="btn" id="nextBtn">${i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
+      $('#nextBtn').onclick = () => { i++; paint(); };
+    }
+
+    function finish() {
+      const p = Math.round(score / Q.length * 100);
+      const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
+      rec.best = Math.max(rec.best || 0, p); rec.last = p; rec.n = (rec.n || 0) + 1;
+      S.quiz[f.id] = rec; save();
+      host.innerHTML = `<div class="qcard scorecard">
+        <div class="big">${ar(score)} / ${ar(Q.length)}</div>
+        <div class="lbl">${p >= 80 ? 'ممتاز، المحاضرة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع المحاضرة وبعدها أعِد الكويز'}</div>
+        <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
+        <div class="lbl">أعلى نتيجة ليك: ${ar(rec.best)}%</div>
+        <div style="display:flex;gap:10px;margin-top:18px">
+          <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع المحاضرة</a>
+          <button class="btn" style="flex:1" id="again">أعِد الكويز</button>
+        </div>
+      </div>`;
+      $('#again').onclick = () => { i = 0; score = 0; paint(); };
+    }
+    paint();
+    $('#qfoot').innerHTML = footerHTML();
+  }
+
+  /* ---------------- motion ---------------- */
+  const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function wireReveal() {
+    const els = $$('.reveal');
+    if (reduceMotion() || !('IntersectionObserver' in window)) {
+      els.forEach(e => e.classList.add('in'));
+      return;
+    }
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+    els.forEach(e => io.observe(e));
+  }
+
+  function wirePageTransition() {
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href]');
+      if (!a) return;
+      const href = a.getAttribute('href');
+      if (!href || a.target === '_blank' || /^(https?:|mailto:|tel:|#)/.test(href)) return;
+      if (reduceMotion()) return;
+      e.preventDefault();
+      document.body.classList.add('leaving');
+      setTimeout(() => { location.href = href; }, 170);
+    });
+  }
+
+  function wireReadingProgress() {
+    const bar = document.createElement('div');
+    bar.className = 'rprog';
+    bar.innerHTML = '<i></i>';
+    document.body.appendChild(bar);
+    const fill = bar.firstChild;
+    const upd = () => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      fill.style.width = (max > 0 ? Math.min(100, h.scrollTop / max * 100) : 0) + '%';
+    };
+    window.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  }
+
+  /* ---------------- boot ---------------- */
+  const page = document.body.dataset.page;
+  if (page === 'home') renderHome();
+  if (page === 'subject') renderSubject();
+  if (page === 'lesson') renderLesson();
+  if (page === 'quiz') renderQuiz();
+  if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
+  wireReveal();
+  wirePageTransition();
+  if (page === 'lesson') wireReadingProgress();
+})();
+
+/* tap to reveal the answer inside a solved-question block */
+document.addEventListener('click', function (e) {
+  var q = e.target && e.target.closest ? e.target.closest('.qa') : null;
+  if (q && !q.classList.contains('revealed')) q.classList.add('revealed');
+});
