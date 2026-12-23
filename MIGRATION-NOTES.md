@@ -43,11 +43,20 @@
 ## اللي خلص
 
 - **Anatomy**: L1 (الجهاز البولي)، L2 (المعدة)، L3 (البنكرياس)، L4 (الكبد والأمعاء)، L5 (الجهاز الهيكلي — `anatomy-l7`)، L6 (الدماغ — `anatomy-l6`). كلهم بنظام البلوكات، بصور من ملفات المحاضرات، وعربي تحت كل سطر.
-- **Physics**: L1 (الفيزياء والقياس — `physics-l1`) خلصت واتنشرت.
+- **Physics**: L1 (Physics and Measurement — `physics-l1`) و L2 (Thermodynamics — `physics-l2-cf`) خلصوا واتنشروا.
+
+## قرارات الشكل النهائية (23 ديسمبر)
+
+1. **مفيش أي خلفية غامقة في الموقع.** قاعدة `.fig.dark` اتشالت من `styles.css`، ومخرّج `app.js` بقى `<figure class="fig reveal">` بدون كلاس `dark`، وكل علامات `"dark": true` اتشالت من `data.js`. ممنوع ترجّعها.
+2. **أي صورة خلفيتها غامقة تتحوّل لفاتحة.** الصور اللي اتحوّلت: `phys-l1-{dims,ladder,decode,chain,sigfigs}.jpg`، `phys-l2-{engine,props,density}.jpg`، `anatomy-l7-ribs.jpg`. طريقة التحوّل: البكسلات الرمادية الغامقة بتتعكس (أسود ← أبيض)، والبكسلات الملوّنة الغامقة جدًا بتتحوّل أبيض، والألوان الفاتحة بتتغمّق شوية عشان تقرا على أبيض. النسخ الأصلية محفوظة في `_orig/` محليًا (مش مرفوعة).
+3. **`phys-l1-mindmap.jpg` اترسمت من جديد** بألوان فاتحة بنفس المحتوى (كانت خلفيتها سودا بالكامل).
+4. **عنوان كل محاضرة بيوصف موضوعها**، ممنوع تكرار عنوان عام زي «Lecture N: Basic Physics».
+5. قبل أي نشر: شيل أي بلوك أو صورة خلفيتها غامقة، واتأكد إن `document.querySelectorAll('.fig.dark').length === 0`.
+6. **صفحة رفع GitHub:** الضغط على «Commit changes» بيفتحdialog وبعدها لازم تتأكد إن الكوميت اتم (شوف `commits/main.atom`). كمان كل `upload-file` محتاج `find` جديد لـ«Choose your files» قبلها، وإلا الملف بيتوه. بعد الرفع شيل الصفوف المكررة (Remove <name>) قبل الكوميت.
 
 ## اللي فاضل
 
-- **Physics**: `physics-l2-cf` (ديناميكا حرارية)، `physics-l3` (حرارة)، `physics-l4`، والأقسام `physics-s1`, `physics-s2`، والمراجعات `physics-q1..q3`.
+- **Physics**: `physics-l3` (Heat)، `physics-l4`، والأقسام `physics-s1`, `physics-s2`، والمراجعات `physics-q1..q3`.
 - **Mechanics**: `mechanics-l1..l7` + `mechanics-q1..q3`.
 - **Chemistry**: `chem-l1..l3` + `chem-s1..s4` + `chem-q1..q2`.
 - **Quality**: `quality-l1..l8`.
