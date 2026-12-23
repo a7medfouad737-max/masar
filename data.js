@@ -10846,5 +10846,798 @@ const LESSONS = {
    "exAr": "الجذر التربيعي لمجموع المربعين = 50.0 نيوتن."
   }
  ]
+},
+"mechanics-l4": {
+ "id": "mechanics-l4",
+ "title": "Forces and Equilibrium",
+ "titleAr": "القوى والاتزان",
+ "sub": "Dawn Lift · Mechanics 4",
+ "subAr": "إقلاع الفجر · ميكانيكا 4",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lecture 4 in six stations: equilibrium and motion, the five common forces, free-body diagrams, resultants along one line, perpendicular forces, and an angled pull against an opposing force. Every station carries its law, a solved example and the mistake that loses the mark, and the lecture closes with three practice problems and a ten-question exam.",
+   "ar": "المحاضرة الرابعة في ست محطات: الاتزان والحركة، والقوى الخمسة الشائعة، ومخطط الجسم الحر، والمحصلة على خط واحد، والقوى المتعامدة، وقوة مايلة ضد قوة معاكسة. كل محطة فيها القانون ومثال محلول والخطأ اللي بيضيع الدرجة، والمحاضرة بتقفل بتلات مسائل وامتحان عشرة أسئلة."
+  },
+  {
+   "t": "h",
+   "en": "The route: six stations",
+   "ar": "خريطة المحاضرة: ست محطات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Station 1 — equilibrium and motion",
+     "المحطة 1 — الاتزان والحركة"
+    ],
+    [
+     "Station 2 — the five common forces",
+     "المحطة 2 — القوى الخمسة الشائعة"
+    ],
+    [
+     "Station 3 — free-body diagrams",
+     "المحطة 3 — مخطط الجسم الحر"
+    ],
+    [
+     "Station 4 — resultants along one line",
+     "المحطة 4 — المحصلة على خط واحد"
+    ],
+    [
+     "Station 5 — perpendicular forces",
+     "المحطة 5 — القوى المتعامدة"
+    ],
+    [
+     "Station 6 — an angled pull against opposition",
+     "المحطة 6 — قوة مايلة ضد قوة معاكسة"
+    ],
+    [
+     "Practice problems, banks and the final exam",
+     "المسائل والبنوك والامتحان النهائي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "Zero acceleration: ΣFx = 0 and ΣFy = 0",
+     "★★★",
+     "العجلة صفر: مجموع القوى الأفقي والرأسي = صفر"
+    ],
+    [
+     "★★★",
+     "The five common forces and their directions",
+     "★★★",
+     "القوى الخمسة الشائعة واتجاه كل واحدة"
+    ],
+    [
+     "★★★",
+     "Free-body diagrams: one object, all its forces",
+     "★★★",
+     "مخطط الجسم الحر: جسم واحد وكل قواه"
+    ],
+    [
+     "★★★",
+     "Resultants along one line, with signs",
+     "★★★",
+     "المحصلة على خط واحد بالإشارات"
+    ],
+    [
+     "★★★",
+     "Perpendicular forces: R = √(Rx² + Ry²)",
+     "★★★",
+     "قوى متعامدة: المحصلة من فيثاغورس"
+    ],
+    [
+     "★★",
+     "An angled pull against an opposing force",
+     "★★",
+     "قوة مايلة ضد قوة معاكسة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 1: equilibrium and motion",
+   "ar": "المحطة 1: الاتزان والحركة"
+  },
+  {
+   "t": "fig",
+   "src": "m4-equilibrium.jpg",
+   "cap": "Equilibrium is about the acceleration, not about standing still: at rest, and at constant velocity, a = 0.",
+   "capAr": "الاتزان عن العجلة مش عن الوقوف: ساكن أو بسرعة ثابتة، في الحالتين العجلة = صفر."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Translational equilibrium",
+     "الاتزان الانتقالي",
+     "Zero acceleration: ΣFx = 0 and ΣFy = 0 on the object · it can be at rest, or moving at constant velocity",
+     "عجلة صفر: مجموع القوى الأفقية والرأسية = صفر · ممكن يكون ساكن أو ماشي بسرعة ثابتة"
+    ],
+    [
+     "Constant velocity",
+     "سرعة ثابتة",
+     "The speed stays the same and the direction stays the same too · changing either one means an acceleration",
+     "المقدار ثابت والاتجاه كمان ثابت · أي واحد فيهم يتغير يعني عجلة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "ΣFx = 0",
+     "مجموع القوى الأفقية = صفر"
+    ],
+    [
+     "ΣFy = 0",
+     "مجموع القوى الرأسية = صفر"
+    ],
+    [
+     "Two equations, so a problem can hide two unknowns",
+     "معادلتين، فالمسألة ممكن تخبّي مجهولين"
+    ],
+    [
+     "Both must hold at the same time — zero acceleration is the meaning of equilibrium",
+     "الاتنين لازم يتحققوا مع بعض — عجلة صفر هي معنى الاتزان"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Zero velocity is not equilibrium. At the top of a throw the ball stops for an instant, so its velocity is zero, but its acceleration is g downward: the forces do not balance and it is not in equilibrium.",
+   "ar": "سرعة صفر مش اتزان. في أعلى نقطة الكرة بتقف لحظة فسرعتها صفر، لكن عجلتها g لتحت: القوى مش متوازنة ومش في اتزان."
+  },
+  {
+   "t": "text",
+   "en": "Scope of this lecture: the object is treated as a particle, and all the forces act at one point (concurrent forces). Rotation is a later chapter.",
+   "ar": "نطاق المحاضرة: الجسم بيتعامل كنقطة، وكل القوى بتأثر في نقطة واحدة (قوى متلاقية). الدوران في فصل تالي."
+  },
+  {
+   "t": "h",
+   "en": "Station 2: the five common forces",
+   "ar": "المحطة 2: القوى الخمسة الشائعة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Weight  W",
+     "الوزن",
+     "The gravitational pull on the object · always vertically downward · W = m·g, with g = 9.81 N/kg",
+     "قوة جذب الأرض للجسم · دايمًا رأسيًا لتحت · الوزن = الكتلة × 9.81"
+    ],
+    [
+     "Normal contact  N",
+     "قوة التلامس العمودية",
+     "The surface pushes back on the object · perpendicular to the surface, pushing away · not always equal to the weight",
+     "السطح بيدفع الجسم · عمودية على السطح وبدفع بعيد · مش دايمًا بتساوي الوزن"
+    ],
+    [
+     "Tension  T",
+     "الشد",
+     "Along a taut rope, pulling away from the object",
+     "على طول حبل مشدود، وبتشد بعيد عن الجسم"
+    ],
+    [
+     "Applied force  P or F",
+     "قوة مؤثرة",
+     "A push or a pull in the stated direction",
+     "دفع أو شد في الاتجاه المذكور"
+    ],
+    [
+     "Friction  f",
+     "الاحتكاك",
+     "Along the surface, opposing the sliding or its tendency",
+     "على السطح، وبتقاوم الانزلاق أو محاولته"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Force",
+    "Symbol",
+    "Direction on the object"
+   ],
+   "headAr": [
+    "القوة",
+    "الرمز",
+    "الاتجاه على الجسم"
+   ],
+   "rows": [
+    [
+     "Weight",
+     "W",
+     "Vertically downward",
+     "الوزن",
+     "W",
+     "رأسيًا لتحت"
+    ],
+    [
+     "Normal contact",
+     "N",
+     "Perpendicular to the surface, away",
+     "التلامس العمودي",
+     "N",
+     "عمودية على السطح وبعيدة"
+    ],
+    [
+     "Tension",
+     "T",
+     "Along a taut rope, away",
+     "الشد",
+     "T",
+     "على طول الحبل وبعيدة"
+    ],
+    [
+     "Applied",
+     "P or F",
+     "In the stated direction",
+     "مؤثرة",
+     "P أو F",
+     "في الاتجاه المذكور"
+    ],
+    [
+     "Friction",
+     "f",
+     "Along the surface, opposing sliding",
+     "الاحتكاك",
+     "f",
+     "على السطح ومقاومة للانزلاق"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "A surface can only push and a flexible rope can only pull. If your diagram has a rope pushing, the diagram is wrong.",
+   "ar": "السطح بيدفع بس، والحبل المرن بيشد بس. لو الرسم فيه حبل بيدفع، يبقى الرسم غلط."
+  },
+  {
+   "t": "text",
+   "en": "Use one force unit throughout: 1 kN = 1000 N, so convert before you add anything.",
+   "ar": "استخدم وحدة قوة واحدة في المسألة: 1 كيلونيوتن = 1000 نيوتن، فحوّل قبل ما تجمع."
+  },
+  {
+   "t": "h",
+   "en": "Station 3: free-body diagrams",
+   "ar": "المحطة 3: مخطط الجسم الحر"
+  },
+  {
+   "t": "fig",
+   "src": "m4-fbd.jpg",
+   "cap": "A book on a table: one object, two forces on it, W downward and N upward, and N − W = 0 at rest.",
+   "capAr": "كتاب على طاولة: جسم واحد وقوتين عليه، الوزن لتحت والعمودي لفوق، والعمودي − الوزن = صفر لأنه ساكن."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Choose one object and forget everything else",
+     "اختار جسم واحد وسيب الباقي"
+    ],
+    [
+     "Draw the object alone, as a dot or a simple shape",
+     "ارسم الجسم لوحده، نقطة أو شكل بسيط"
+    ],
+    [
+     "Every force on this object, and nothing else",
+     "كل قوة على الجسم ده، ومفيش حاجة تانية"
+    ],
+    [
+     "Each arrow starts on the object and points the way the force acts",
+     "كل سهم يبدأ من الجسم ويشاور في اتجاه القوة"
+    ],
+    [
+     "Label each arrow W, N, T, f or F, with the value if you know it",
+     "اكتب على كل سهم W أو N أو T أو f أو F، بالقيمة لو معروفة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "A 2.00 kg book on a table: W = 2.00 × 9.81 = 19.62 N downward",
+     "كتاب 2.00 كجم على طاولة: الوزن = 19.62 نيوتن لتحت"
+    ],
+    [
+     "ΣFy = 0: N − W = 0, so N = 19.6 N upward",
+     "مجموع القوى الرأسية = صفر: العمودي − الوزن = 0، فالعمودي = 19.6 نيوتن لفوق"
+    ],
+    [
+     "A 3.00 kg bag hanging from one light rope: W = 29.43 N, so T = 29.4 N upward",
+     "شنطة 3.00 كجم معلقة من حبل خفيف: الوزن = 29.43 نيوتن، فالشد = 29.4 نيوتن لفوق"
+    ],
+    [
+     "Round the final answer to three significant figures",
+     "قرّب الإجابة النهائية لتلات أرقام معنوية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "W and N on the same book are not an action–reaction pair. Both act on the book, which is why they can balance. An action–reaction pair acts on two different objects.",
+   "ar": "الوزن والعمودي على نفس الكتاب مش زوج فعل ورد فعل. الاتنين على الكتاب وعشان كده ينفع يتوازنوا. زوج فعل ورد الفعل بيأثر على جسمين مختلفين."
+  },
+  {
+   "t": "h",
+   "en": "Station 4: resultants along one line",
+   "ar": "المحطة 4: المحصلة على خط واحد"
+  },
+  {
+   "t": "fig",
+   "src": "m4-resultant.jpg",
+   "cap": "One line, one positive direction: add with signs, and the equilibrant is equal and opposite to the resultant.",
+   "capAr": "خط واحد واتجاه موجب واحد: اجمع بالإشارات، والموازنة متساوية ومعاكسة للمحصلة."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Resultant  R",
+     "المحصلة",
+     "A single force with the same effect as all of them · found by adding with signs along the line",
+     "قوة واحدة بنفس تأثيرهم كلهم · بتتوجد بالجمع بالإشارات على الخط"
+    ],
+    [
+     "Equilibrant  E",
+     "الموازنة",
+     "The force that would balance the resultant · same size, opposite direction · R + E = 0",
+     "القوة اللي بتوازن المحصلة · نفس المقدار واتجاه معاكس · المحصلة + الموازنة = صفر"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Forces on a ring: 17.0 N right, 8.00 N right, 12.0 N left",
+     "قوى على حلقة: 17.0 يمين، و8.00 يمين، و12.0 يسار"
+    ],
+    [
+     "Choose right as positive",
+     "خد اليمين موجب"
+    ],
+    [
+     "Rx = +17.0 + 8.00 − 12.0 = +13.0 N",
+     "المحصلة الأفقية = +17.0 + 8.00 − 12.0 = +13.0 نيوتن"
+    ],
+    [
+     "Resultant 13.0 N right, and the equilibrant is 13.0 N left",
+     "المحصلة 13.0 نيوتن لليمين، والموازنة 13.0 نيوتن لليسار"
+    ],
+    [
+     "Check: 17.0 + 8.00 = 12.0 + 13.0 = 25.0 N — if the two sides disagree, the arithmetic is wrong",
+     "التشييك: 17.0 + 8.00 = 12.0 + 13.0 = 25.0 نيوتن — لو الطرفين مش متساويين فالحساب غلط"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two things break the sum: dropping the sign, because left is negative and not just smaller, and adding newtons to kilonewtons. Convert first, and never add forces that are not on the same line.",
+   "ar": "حاجتين بيكسروا الجمع: نسيان الإشارة، لأن اليسار سالب ومش أصغر بس، وجمع نيوتن مع كيلونيوتن. حوّل الأول، وما تجمعش قوى مش على نفس الخط."
+  },
+  {
+   "t": "h",
+   "en": "Station 5: perpendicular forces",
+   "ar": "المحطة 5: القوى المتعامدة"
+  },
+  {
+   "t": "fig",
+   "src": "m4-perpendicular.jpg",
+   "cap": "30.0 N east with 40.0 N north: a right triangle, R = 50.0 N at 53.1° north of east.",
+   "capAr": "30.0 نيوتن شرق مع 40.0 شمال: مثلث قايم، المحصلة 50.0 نيوتن بزاوية 53.1 شمال الشرق."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Rx = 30.0 N and Ry = 40.0 N",
+     "المركبة الأفقية 30.0 والرأسية 40.0"
+    ],
+    [
+     "R = √(30.0² + 40.0²) = √2500 = 50.0 N",
+     "المحصلة = الجذر التربيعي لمجموع المربعين = 50.0 نيوتن"
+    ],
+    [
+     "θ = tan⁻¹(40.0 / 30.0) = 53.1°, measured from the east axis towards north",
+     "الزاوية = 53.1 درجة، متقاسة من محور الشرق ناحية الشمال"
+    ],
+    [
+     "Direction: 50.0 N at 53.1° north of east",
+     "الاتجاه: 50.0 نيوتن بزاوية 53.1 شمال الشرق"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Perpendicular forces never simply add: 30.0 + 40.0 is not the answer, and an angle written alone, without its reference axis, loses the mark.",
+   "ar": "القوى المتعامدة ما بتتجمعش عادي: 30.0 + 40.0 مش الإجابة، والزاوية لوحدها من غير محور مرجعي بتضيع الدرجة."
+  },
+  {
+   "t": "h",
+   "en": "Station 6: an angled pull against opposition",
+   "ar": "المحطة 6: قوة مايلة ضد قوة معاكسة"
+  },
+  {
+   "t": "fig",
+   "src": "m4-angled.jpg",
+   "cap": "60.0 N at 30° above the right against 40.0 N to the left: split the angled force first, then add the x parts and keep y.",
+   "capAr": "60.0 نيوتن بزاوية 30 فوق اليمين ضد 40.0 لليسار: حلّل القوة المايلة الأول، وبعدين اجمع الأفقي وسيب الرأسي."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Split the angled force from the horizontal: Fx = F cos θ and Fy = F sin θ",
+     "حلّل القوة المايلة من الأفقي: الأفقية = F cos θ والرأسية = F sin θ"
+    ],
+    [
+     "Fx = 60.0 cos 30 = 51.96 N, Fy = 60.0 sin 30 = 30.0 N",
+     "الأفقية = 51.96 نيوتن، والرأسية = 30.0 نيوتن"
+    ],
+    [
+     "Add along x with signs: Rx = 51.96 − 40.0 = 11.96 N, and Ry = 30.0 N",
+     "اجمع على المحور الأفقي بالإشارات: 11.96 نيوتن، والرأسي 30.0 نيوتن"
+    ],
+    [
+     "R = √(11.96² + 30.0²) = 32.3 N at tan⁻¹(30.0 / 11.96) = 68.3° above the right",
+     "المحصلة = 32.3 نيوتن بزاوية 68.3 فوق اليمين"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "An angled force is not added as it stands. Take its components first, keep the sign of the opposing force, and never use sin for the horizontal part when the angle is measured from the horizontal.",
+   "ar": "القوة المايلة ما بتتجمعش زي ما هي. هات مركباتها الأول، وحافظ على إشارة القوة المعاكسة، وما تستخدمش الجيب للجزء الأفقي والزاوية متقاسة من الأفقي."
+  },
+  {
+   "t": "h",
+   "en": "Practice problems, solved",
+   "ar": "مسائل للتدريب محلولة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "1) A 0.750 kg book rests on a table. W = 0.750 × 9.81 = 7.36 N downward, and N = 7.36 N upward",
+     "١) كتاب 0.750 كجم ساكن على طاولة: الوزن = 7.36 نيوتن لتحت، والعمودي = 7.36 نيوتن لفوق"
+    ],
+    [
+     "2) 24.0 N east and 18.0 N north on a ring: R = √(24.0² + 18.0²) = 30.0 N at 36.9° north of east",
+     "٢) 24.0 شرق و18.0 شمال على حلقة: المحصلة = 30.0 نيوتن بزاوية 36.9 شمال الشرق"
+    ],
+    [
+     "3) A 150 N load hangs from two equal ropes at 35° above the horizontal: 2T sin 35° = 150, so each rope carries T = 131 N",
+     "٣) حمل 150 نيوتن معلق من حبلين متساويين بزاوية 35 فوق الأفقي: كل حبل بيشيل 131 نيوتن"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Definitions bank",
+   "ar": "بنك التعريفات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Concurrent forces",
+     "قوى متلاقية",
+     "Forces that all act at one point",
+     "قوى كلها بتأثر في نقطة واحدة"
+    ],
+    [
+     "Equilibrant",
+     "الموازنة",
+     "Equal and opposite to the resultant, so adding it gives equilibrium",
+     "متساوية ومعاكسة للمحصلة، فبإضافتها يحصل الاتزان"
+    ],
+    [
+     "Normal contact force",
+     "قوة التلامس العمودية",
+     "Perpendicular to the surface, pushing away",
+     "عمودية على السطح وبدفع بعيد"
+    ],
+    [
+     "Friction",
+     "الاحتكاك",
+     "Along the surface, opposing sliding or its tendency",
+     "على السطح، وبيقاوم الانزلاق أو محاولته"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Formulas bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "W = m·g, with g = 9.81 N/kg downward",
+     "الوزن = الكتلة × 9.81، ولتحت"
+    ],
+    [
+     "ΣFx = 0 and ΣFy = 0 — the equilibrium condition",
+     "شرط الاتزان في المحورين"
+    ],
+    [
+     "R = ΣF with signs — one line, one positive direction",
+     "المحصلة بالجمع بالإشارات على خط واحد"
+    ],
+    [
+     "E = −R — the equilibrant against the resultant",
+     "الموازنة معاكسة للمحصلة"
+    ],
+    [
+     "R = √(Rx² + Ry²) and θ = tan⁻¹(Ry / Rx) from +x",
+     "المقدار من المركبتين، والزاوية من المحور الموجب"
+    ],
+    [
+     "Fx = F cos θ and Fy = F sin θ, with θ from the horizontal",
+     "المركبات من الزاوية الأفقية"
+    ],
+    [
+     "1 kN = 1000 N",
+     "الكيلونيوتن = 1000 نيوتن"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Flashcards",
+   "ar": "بطاقات المراجعة"
+  }
+ ],
+ "flash": [
+  [
+   "What does equilibrium mean?",
+   "يعني إيه اتزان؟",
+   "Zero acceleration: ΣFx = 0 and ΣFy = 0. At rest, or at constant velocity.",
+   "عجلة صفر: مجموع القوى في المحورين = صفر. ساكن أو بسرعة ثابتة."
+  ],
+  [
+   "Name the five common forces",
+   "اذكر القوى الخمسة",
+   "Weight W down, normal N away from the surface, tension T along the rope away, applied P or F, friction f along the surface.",
+   "الوزن لتحت، والعمودي بعيد عن السطح، والشد على الحبل بعيد، والمؤثرة، والاحتكاك على السطح."
+  ],
+  [
+   "Why can W and N balance?",
+   "ليه الوزن والعمودي بيتوازنوا؟",
+   "Both act on the same object, and two forces on one object can balance. A pair acts on two objects.",
+   "الاتنين على نفس الجسم، وقوتين على جسم واحد ينفع يتوازنوا. الزوج بيأثر على جسمين."
+  ],
+  [
+   "How do you add forces on one line?",
+   "إزاي تجمع قوى على خط واحد؟",
+   "Pick a positive direction, add with signs: +17.0 + 8.00 − 12.0 = +13.0 N, and the equilibrant is −13.0 N.",
+   "اختار اتجاه موجب واجمع بالإشارات، والموازنة معاكسة."
+  ],
+  [
+   "How do you combine perpendicular forces?",
+   "إزاي تجمع قوى متعامدة؟",
+   "R = √(Rx² + Ry²), then θ = tan⁻¹(Ry/Rx) from +x: 30.0 and 40.0 give 50.0 N at 53.1° north of east.",
+   "بفيثاغورس للمقدار، والزاوية من المحور الموجب."
+  ],
+  [
+   "What do you do with an angled pull?",
+   "تعمل إيه مع قوة مايلة؟",
+   "Split it into F cos θ and F sin θ, add the x parts with signs, then recombine with Pythagoras.",
+   "حلّلها لمركبتين، واجمع الأفقي بالإشارات، وبعدين ارجع للمحصلة بفيثاغورس."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A lamp hangs at rest. It is in equilibrium because",
+   "qAr": "لمبة معلقة ساكنة. هي في اتزان لأن",
+   "opts": [
+    "its weight is zero",
+    "the rope is light",
+    "its acceleration is zero",
+    "no forces act on it"
+   ],
+   "optAr": [
+    "وزنها صفر",
+    "الحبل خفيف",
+    "عجلتها صفر",
+    "مفيش قوى بتأثر عليها"
+   ],
+   "a": 2,
+   "ex": "At rest with the forces balancing means a = 0.",
+   "exAr": "ساكنة والقوى متوازنة يعني العجلة صفر."
+  },
+  {
+   "q": "The force perpendicular to a surface, pushing the object away, is",
+   "qAr": "القوة العمودية على السطح اللي بتدفع الجسم بعيد هي",
+   "opts": [
+    "tension",
+    "friction",
+    "the normal contact force",
+    "weight"
+   ],
+   "optAr": [
+    "الشد",
+    "الاحتكاك",
+    "قوة التلامس العمودية",
+    "الوزن"
+   ],
+   "a": 2,
+   "ex": "That is the normal contact force N.",
+   "exAr": "دي قوة التلامس العمودية."
+  },
+  {
+   "q": "A flexible rope can",
+   "qAr": "الحبل المرن يقدر",
+   "opts": [
+    "neither",
+    "pull only",
+    "push only",
+    "push and pull"
+   ],
+   "optAr": [
+    "ولا حاجة",
+    "يشد بس",
+    "يدفع بس",
+    "يدفع ويشد"
+   ],
+   "a": 1,
+   "ex": "A rope pulls along its length and cannot push.",
+   "exAr": "الحبل بيشد على طوله وما يقدرش يدفع."
+  },
+  {
+   "q": "One kilonewton is",
+   "qAr": "الكيلونيوتن بيساوي",
+   "opts": [
+    "9.81 N",
+    "1000 N",
+    "0.001 N",
+    "100 N"
+   ],
+   "optAr": [
+    "9.81 نيوتن",
+    "1000 نيوتن",
+    "0.001 نيوتن",
+    "100 نيوتن"
+   ],
+   "a": 1,
+   "ex": "1 kN = 1000 N.",
+   "exAr": "الكيلونيوتن = 1000 نيوتن."
+  },
+  {
+   "q": "The weight of a 3.00 kg bag is",
+   "qAr": "وزن شنطة 3.00 كجم كام؟",
+   "opts": [
+    "29.4 N downward",
+    "0.31 N",
+    "9.81 N",
+    "3.00 N"
+   ],
+   "optAr": [
+    "29.4 نيوتن لتحت",
+    "0.31 نيوتن",
+    "9.81 نيوتن",
+    "3.00 نيوتن"
+   ],
+   "a": 0,
+   "ex": "W = 3.00 × 9.81 = 29.43, so 29.4 N downward.",
+   "exAr": "الوزن = 29.4 نيوتن لتحت."
+  },
+  {
+   "q": "A 2.00 kg book rests on a table. The normal force is",
+   "qAr": "كتاب 2.00 كجم ساكن على طاولة. قوة العمودي كام؟",
+   "opts": [
+    "9.81 N upward",
+    "19.6 N upward",
+    "2.00 N upward",
+    "19.6 N downward"
+   ],
+   "optAr": [
+    "9.81 نيوتن لفوق",
+    "19.6 نيوتن لفوق",
+    "2.00 نيوتن لفوق",
+    "19.6 نيوتن لتحت"
+   ],
+   "a": 1,
+   "ex": "N = W = 19.6 N, pushing away from the table.",
+   "exAr": "العمودي = الوزن = 19.6 نيوتن، وبيدفع بعيد عن الطاولة."
+  },
+  {
+   "q": "The weight and the normal force on the same book are",
+   "qAr": "الوزن وقوة العمودي على نفس الكتاب هما",
+   "opts": [
+    "always unequal",
+    "the same force twice",
+    "an action–reaction pair",
+    "two forces on the same object"
+   ],
+   "optAr": [
+    "مش متساويين دايمًا",
+    "نفس القوة مرتين",
+    "زوج فعل ورد فعل",
+    "قوتين على نفس الجسم"
+   ],
+   "a": 3,
+   "ex": "Both act on the book, which is why they can balance.",
+   "exAr": "الاتنين على الكتاب، وعشان كده ينفع يتوازنوا."
+  },
+  {
+   "q": "Forces 17.0 N right, 8.00 N right and 12.0 N left act on a ring. The resultant is",
+   "qAr": "17.0 يمين و8.00 يمين و12.0 يسار على حلقة. المحصلة كام؟",
+   "opts": [
+    "37.0 N right",
+    "zero",
+    "13.0 N right",
+    "13.0 N left"
+   ],
+   "optAr": [
+    "37.0 نيوتن لليمين",
+    "صفر",
+    "13.0 نيوتن لليمين",
+    "13.0 نيوتن لليسار"
+   ],
+   "a": 2,
+   "ex": "+17.0 + 8.00 − 12.0 = +13.0 N.",
+   "exAr": "المحصلة = +13.0 نيوتن لليمين."
+  },
+  {
+   "q": "Forces of 30.0 N east and 40.0 N north act on a ring. The resultant is",
+   "qAr": "30.0 شرق و40.0 شمال على حلقة. المحصلة كام؟",
+   "opts": [
+    "50.0 N at 36.9°",
+    "10.0 N",
+    "50.0 N at 53.1° north of east",
+    "70.0 N"
+   ],
+   "optAr": [
+    "50.0 نيوتن بزاوية 36.9",
+    "10.0 نيوتن",
+    "50.0 نيوتن بزاوية 53.1 شمال الشرق",
+    "70.0 نيوتن"
+   ],
+   "a": 2,
+   "ex": "√(30.0² + 40.0²) = 50.0 N at tan⁻¹(40.0/30.0) = 53.1° north of east.",
+   "exAr": "المحصلة 50.0 نيوتن بزاوية 53.1 شمال الشرق."
+  },
+  {
+   "q": "60.0 N at 30° above the right acts with 40.0 N left. The resultant is",
+   "qAr": "60.0 بزاوية 30 فوق اليمين مع 40.0 يسار. المحصلة كام؟",
+   "opts": [
+    "51.9 N at 30°",
+    "100 N",
+    "20.0 N",
+    "32.3 N at 68.3° above the right"
+   ],
+   "optAr": [
+    "51.9 نيوتن بزاوية 30",
+    "100 نيوتن",
+    "20.0 نيوتن",
+    "32.3 نيوتن بزاوية 68.3 فوق اليمين"
+   ],
+   "a": 3,
+   "ex": "Rx = 51.96 − 40.0 = 11.96 N and Ry = 30.0 N, so R = 32.3 N at 68.3°.",
+   "exAr": "الأفقي = 11.96 والرأسي = 30.0، فالمحصلة 32.3 نيوتن بزاوية 68.3."
+  }
+ ]
 }
 };
