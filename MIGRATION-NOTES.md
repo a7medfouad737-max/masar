@@ -204,3 +204,10 @@
 - Photos from the deck: `cs3-salt.jpg` (salt crystals, the solute), `cs3-lab.jpg` (six beakers, the volume in every formula).
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-s3&v=54
 - Remaining chemistry: s4, q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## chem-s4 — Analytical Chemistry, Concentration Quest (Section 2) — published, v=55
+- Build script `build_chems4.py`; 22 blocks: concentration and the six units, normality (definition, equivalent weight, n-factor, number of equivalents, 4-step route), three worked examples (H2SO4, 37 g Ca(OH)2 in 500 mL, 7.4 g Ca(OH)2 in 500 mL solved twice), PPM (definition, three laws, 1 PPM = 1 mg/L, three examples), strength (g/L, 20 g NaOH in 1 L, 500 PPM = 0.5 g/L), the PPM/strength ladder, and the formula bank; 6 mistakes, 6 flashcards, 6-question exam.
+- Photos from the deck: `cs4-b.jpg` (volumetric flask), `cs4-d.jpg` (NaOH pellets). The deck's other media are background art, not used.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-s4&v=55
+- Note for the parent: the deck itself flags example 1 (weight "49" with no unit, and a 1 L volume the problem never states); that is carried as a `warn` block in the lesson.
+- Remaining chemistry: q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
