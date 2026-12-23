@@ -268,7 +268,7 @@
                 <h3>${st.h}<small>${st.hAr}</small></h3>
               </div>
               ${st.img ? `<figure class="fig reveal">
-                <img src="${st.img.src}" alt="${st.h}" loading="lazy" decoding="async">
+                <img src="${st.img.src}" alt="${st.h}" ${i === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
                 <figcaption><span class="cen">${st.img.cap}</span><span class="car">${st.img.capAr}</span></figcaption>
               </figure>` : ''}
               <p class="en reveal">${st.en}</p>
