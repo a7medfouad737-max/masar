@@ -37519,5 +37519,4031 @@ const LESSONS = {
  "mistakes": [],
  "flash": [],
  "quiz": []
+},
+"anatomy-q2": {
+ "titleAr": "أناتومي — أسئلة الفاينال",
+ "detail": "Anatomy final revision: 138 solved questions across the digestive, urinary, pancreas and endocrine, nervous and skeletal systems, with the answer hidden until tapped",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Final revision: the whole anatomy bank in one pass, 138 questions over five systems. Digestive, urinary, pancreas and endocrine, nervous, then skeletal. Every card keeps its options and hides the answer until you tap it, so you can answer first and check after.",
+   "ar": "مراجعة الفاينال: بنك الأناتومي كله في مرة واحدة، 138 سؤال على خمس أجهزة. الهضمي، والبولي، والبنكرياس والغدد الصماء، والعصبي، وبعدها العظمي. كل كارت فيه اختياراته والإجابة مخفية لحد ما تضغط عليه، فجاوب الأول واتأكد بعدها."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What is inside",
+     "اللي جوه",
+     "79 multiple choice and 59 true or false, with 12 figures and 10 mock questions",
+     "79 اختيار من متعدد و59 صح وغلط، مع 12 شكل و10 أسئلة امتحان تجريبي"
+    ],
+    [
+     "How to use it",
+     "إزاي تستخدمه",
+     "Answer in your head, tap once, and the correct option turns gold with its reason",
+     "جاوب في دماغك، دوس مرة، والاختيار الصح بيبقى دهبي ومعاه السبب"
+    ],
+    [
+     "The order",
+     "الترتيب",
+     "Digestive 50, urinary 34, pancreas and endocrine 23, nervous 16, skeletal 15",
+     "الهضمي 50، والبولي 34، والبنكرياس والغدد 23، والعصبي 16، والعظمي 15"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The digestive system",
+   "ar": "الجهاز الهضمي"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "What is the shape and location of the stomach?",
+   "qAr": "إيه شكل المعدة ومكانها؟",
+   "opts": [
+    [
+     "A",
+     "C-shaped, in the right upper abdomen",
+     ""
+    ],
+    [
+     "B",
+     "J-shaped, in the upper left abdomen below the diaphragm",
+     ""
+    ],
+    [
+     "C",
+     "Bean-shaped, in the lumbar region",
+     ""
+    ],
+    [
+     "D",
+     "Elongated, behind the stomach",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "J-shaped, in the upper left abdomen below the diaphragm",
+   "ex": "J-shaped, in the upper left abdomen below the diaphragm",
+   "exAr": "على شكل حرف J، في أعلى يسار البطن تحت الحجاب الحاجز"
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "Which part of the stomach is the entry point for food from the esophagus?",
+   "qAr": "أي جزء من المعدة هو مدخل الطعام من المرئ؟",
+   "opts": [
+    [
+     "A",
+     "Fundus",
+     ""
+    ],
+    [
+     "B",
+     "Body",
+     ""
+    ],
+    [
+     "C",
+     "Cardia",
+     ""
+    ],
+    [
+     "D",
+     "Antrum",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Cardia",
+   "ex": "Cardia",
+   "exAr": "القلب (Cardia) — مدخل الطعام من المرئ"
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "What is the primary function of the fundus of the stomach?",
+   "qAr": "إيه الوظيفة الأساسية لقاع المعدة (fundus)؟",
+   "opts": [
+    [
+     "A",
+     "Secretes gastric juices",
+     ""
+    ],
+    [
+     "B",
+     "Stores undigested food and gases",
+     ""
+    ],
+    [
+     "C",
+     "Mixes food with digestive enzymes",
+     ""
+    ],
+    [
+     "D",
+     "Controls emptying into the small intestine",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Stores undigested food and gases",
+   "ex": "Stores undigested food and gases",
+   "exAr": "بيخزن الطعام غير المهضوم والغازات"
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "Which layer of the stomach wall is responsible for mixing food?",
+   "qAr": "أي طبقة في جدار المعدة مسؤولة عن خلط الطعام؟",
+   "opts": [
+    [
+     "A",
+     "Mucosa",
+     ""
+    ],
+    [
+     "B",
+     "Submucosa",
+     ""
+    ],
+    [
+     "C",
+     "Muscularis",
+     ""
+    ],
+    [
+     "D",
+     "Serosa",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Muscularis",
+   "ex": "Muscularis",
+   "exAr": "الطبقة العضلية (Muscularis)"
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "What do parietal cells in the stomach secrete?",
+   "qAr": "إيه اللي بتفرزه الخلايا الجدارية (parietal cells) في المعدة؟",
+   "opts": [
+    [
+     "A",
+     "Mucus",
+     ""
+    ],
+    [
+     "B",
+     "Pepsinogen",
+     ""
+    ],
+    [
+     "C",
+     "Hydrochloric acid (HCl) and intrinsic factor",
+     ""
+    ],
+    [
+     "D",
+     "Gastrin",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Hydrochloric acid (HCl) and intrinsic factor",
+   "ex": "Hydrochloric acid (HCl) and intrinsic factor",
+   "exAr": "حمض الهيدروكلوريك (HCl) والعامل الداخلي (intrinsic factor)"
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "Which enzyme is produced by chief cells and breaks down proteins?",
+   "qAr": "أي إنزيم تنتجه الخلايا الرئيسية (chief cells) ويكسر البروتينات؟",
+   "opts": [
+    [
+     "A",
+     "Lipase",
+     ""
+    ],
+    [
+     "B",
+     "Pepsin (from pepsinogen)",
+     ""
+    ],
+    [
+     "C",
+     "Amylase",
+     ""
+    ],
+    [
+     "D",
+     "Trypsin",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Pepsin (from pepsinogen)",
+   "ex": "Pepsin (from pepsinogen)",
+   "exAr": "الببسين (Pepsin) الناتج من الببسينوجين"
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "What hormone do G-cells secrete to stimulate acid production?",
+   "qAr": "أي هرمون تفرزه خلايا G لتحفيز إنتاج الحمض؟",
+   "opts": [
+    [
+     "A",
+     "Insulin",
+     ""
+    ],
+    [
+     "B",
+     "Gastrin",
+     ""
+    ],
+    [
+     "C",
+     "Glucagon",
+     ""
+    ],
+    [
+     "D",
+     "ADH",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Gastrin",
+   "ex": "Gastrin",
+   "exAr": "الجاسترين (Gastrin)"
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "Which of the following is NOT a key function of the stomach?",
+   "qAr": "أي مما يلي ليس من وظائف المعدة الأساسية؟",
+   "opts": [
+    [
+     "A",
+     "Storage of food",
+     ""
+    ],
+    [
+     "B",
+     "Mechanical digestion via muscle layers",
+     ""
+    ],
+    [
+     "C",
+     "Complete absorption of all nutrients",
+     ""
+    ],
+    [
+     "D",
+     "Protection against pathogens via mucus and acidity",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Complete absorption of all nutrients",
+   "ex": "Complete absorption of all nutrients",
+   "exAr": "الامتصاص الكامل لكل العناصر الغذائية — امتصاص المعدة محدود"
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "What is the role of intrinsic factor produced by parietal cells?",
+   "qAr": "إيه دور العامل الداخلي اللي بتفرزه الخلايا الجدارية؟",
+   "opts": [
+    [
+     "A",
+     "Activates pepsinogen",
+     ""
+    ],
+    [
+     "B",
+     "Essential for vitamin B12 absorption in the ileum",
+     ""
+    ],
+    [
+     "C",
+     "Breaks down fats",
+     ""
+    ],
+    [
+     "D",
+     "Regulates water balance",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Essential for vitamin B12 absorption in the ileum",
+   "ex": "Essential for vitamin B12 absorption in the ileum",
+   "exAr": "ضروري لامتصاص فيتامين B12 في اللفائفي (ileum)"
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "Where is the liver located?",
+   "qAr": "فين مكان الكبد؟",
+   "opts": [
+    [
+     "A",
+     "Upper left abdomen",
+     ""
+    ],
+    [
+     "B",
+     "Right upper abdomen, below the diaphragm",
+     ""
+    ],
+    [
+     "C",
+     "Lumbar region beside the spine",
+     ""
+    ],
+    [
+     "D",
+     "Behind the stomach extending to the spleen",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Right upper abdomen, below the diaphragm",
+   "ex": "Right upper abdomen, below the diaphragm",
+   "exAr": "أعلى يمين البطن تحت الحجاب الحاجز"
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "What is the approximate weight of the liver in adults?",
+   "qAr": "إيه الوزن التقريبي للكبد في البالغين؟",
+   "opts": [
+    [
+     "A",
+     "0.5 kg",
+     ""
+    ],
+    [
+     "B",
+     "1.5 kg",
+     ""
+    ],
+    [
+     "C",
+     "2.5 kg",
+     ""
+    ],
+    [
+     "D",
+     "3 kg",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "1.5 kg",
+   "ex": "1.5 kg",
+   "exAr": "حوالي 1.5 كجم"
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "Which is NOT a function of the liver?",
+   "qAr": "أي مما يلي ليس من وظائف الكبد؟",
+   "opts": [
+    [
+     "A",
+     "Metabolism of carbohydrates, fats, and proteins",
+     ""
+    ],
+    [
+     "B",
+     "Production of bile",
+     ""
+    ],
+    [
+     "C",
+     "Filtration of blood to remove waste",
+     ""
+    ],
+    [
+     "D",
+     "Synthesis of plasma proteins like albumin",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Filtration of blood to remove waste",
+   "ex": "Filtration of blood to remove waste",
+   "exAr": "ترشيح الدم لإزالة الفضلات — دي وظيفة الكلى"
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "What is the length of the small intestine in adults?",
+   "qAr": "إيه طول الأمعاء الدقيقة في البالغين؟",
+   "opts": [
+    [
+     "A",
+     "1.5 meters",
+     ""
+    ],
+    [
+     "B",
+     "3 meters",
+     ""
+    ],
+    [
+     "C",
+     "6-7 meters",
+     ""
+    ],
+    [
+     "D",
+     "10 meters",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "6-7 meters",
+   "ex": "6-7 meters",
+   "exAr": "من 6 إلى 7 متر"
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "Which part of the small intestine receives bile from the liver and is the main site for chemical digestion?",
+   "qAr": "أي جزء من الأمعاء الدقيقة بيستقبل العصارة الصفراوية ومنطقة الهضم الكيميائي الأساسية؟",
+   "opts": [
+    [
+     "A",
+     "Jejunum",
+     ""
+    ],
+    [
+     "B",
+     "Ileum",
+     ""
+    ],
+    [
+     "C",
+     "Duodenum",
+     ""
+    ],
+    [
+     "D",
+     "Cecum",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Duodenum",
+   "ex": "Duodenum",
+   "exAr": "الاثنا عشر (Duodenum)"
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "What structure in the small intestine increases surface area for nutrient absorption?",
+   "qAr": "إيه التركيب اللي بيزود مساحة سطح الأمعاء الدقيقة لامتصاص الغذاء؟",
+   "opts": [
+    [
+     "A",
+     "Villi and microvilli",
+     ""
+    ],
+    [
+     "B",
+     "Renal pyramids",
+     ""
+    ],
+    [
+     "C",
+     "Islets of Langerhans",
+     ""
+    ],
+    [
+     "D",
+     "Calyces",
+     ""
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Villi and microvilli",
+   "ex": "Villi and microvilli",
+   "exAr": "الخملات والخملات الدقيقة (villi and microvilli)"
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "Which part of the small intestine primarily absorbs vitamin B12?",
+   "qAr": "أي جزء من الأمعاء الدقيقة بيمتص فيتامين B12 أساسًا؟",
+   "opts": [
+    [
+     "A",
+     "Duodenum",
+     ""
+    ],
+    [
+     "B",
+     "Jejunum",
+     ""
+    ],
+    [
+     "C",
+     "Ileum",
+     ""
+    ],
+    [
+     "D",
+     "Ascending colon",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Ileum",
+   "ex": "Ileum",
+   "exAr": "اللفائفي (Ileum)"
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "What is the approximate length of the large intestine?",
+   "qAr": "إيه الطول التقريبي للأمعاء الغليظة؟",
+   "opts": [
+    [
+     "A",
+     "6-7 meters",
+     ""
+    ],
+    [
+     "B",
+     "1.5 meters",
+     ""
+    ],
+    [
+     "C",
+     "25 cm",
+     ""
+    ],
+    [
+     "D",
+     "2.5 meters",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "1.5 meters",
+   "ex": "1.5 meters",
+   "exAr": "حوالي 1.5 متر"
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "Which part of the large intestine stores feces before elimination?",
+   "qAr": "أي جزء من الأمعاء الغليظة بيخزن البراز قبل التخلص منه؟",
+   "opts": [
+    [
+     "A",
+     "Cecum",
+     ""
+    ],
+    [
+     "B",
+     "Ascending colon",
+     ""
+    ],
+    [
+     "C",
+     "Rectum",
+     ""
+    ],
+    [
+     "D",
+     "Sigmoid colon",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Rectum",
+   "ex": "Rectum",
+   "exAr": "المستقيم (Rectum)"
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "What is absent in the large intestine but present in the small intestine?",
+   "qAr": "إيه اللي موجود في الأمعاء الدقيقة ومش موجود في الغليظة؟",
+   "opts": [
+    [
+     "A",
+     "Villi",
+     ""
+    ],
+    [
+     "B",
+     "Smooth muscle",
+     ""
+    ],
+    [
+     "C",
+     "Blood vessels",
+     ""
+    ],
+    [
+     "D",
+     "Bacteria",
+     ""
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Villi",
+   "ex": "Villi",
+   "exAr": "الخملات (Villi)"
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "Which vitamin is produced by beneficial bacteria in the large intestine?",
+   "qAr": "أي فيتامين تنتجه البكتيريا النافعة في الأمعاء الغليظة؟",
+   "opts": [
+    [
+     "A",
+     "Vitamin B12",
+     ""
+    ],
+    [
+     "B",
+     "Vitamin C",
+     ""
+    ],
+    [
+     "C",
+     "Vitamin K",
+     ""
+    ],
+    [
+     "D",
+     "Vitamin D",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Vitamin K",
+   "ex": "Vitamin K",
+   "exAr": "فيتامين K"
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "What is the primary role of the submucosa in the stomach wall?",
+   "qAr": "إيه الدور الأساسي للطبقة تحت المخاطية (submucosa) في جدار المعدة؟",
+   "opts": [
+    [
+     "A",
+     "Secretes mucus and enzymes",
+     ""
+    ],
+    [
+     "B",
+     "Contains blood vessels and nerves",
+     ""
+    ],
+    [
+     "C",
+     "Mixes food mechanically",
+     ""
+    ],
+    [
+     "D",
+     "Provides outer protection",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Contains blood vessels and nerves",
+   "ex": "Contains blood vessels and nerves",
+   "exAr": "بتحتوي على الأوعية الدموية والأعصاب"
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "Which stomach function involves HCl denaturing proteins?",
+   "qAr": "أي وظيفة للمعدة بتعتمد على تفكيك حمض HCl للبروتينات؟",
+   "opts": [
+    [
+     "A",
+     "Storage",
+     ""
+    ],
+    [
+     "B",
+     "Mechanical digestion",
+     ""
+    ],
+    [
+     "C",
+     "Chemical digestion",
+     ""
+    ],
+    [
+     "D",
+     "Limited absorption",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Chemical digestion",
+   "ex": "Chemical digestion",
+   "exAr": "الهضم الكيميائي (Chemical digestion)"
+  },
+  {
+   "t": "qa",
+   "n": 23,
+   "q": "What protects the stomach lining from pathogens?",
+   "qAr": "إيه اللي بيحمي بطانة المعدة من الميكروبات؟",
+   "opts": [
+    [
+     "A",
+     "Pepsin",
+     ""
+    ],
+    [
+     "B",
+     "Intrinsic factor",
+     ""
+    ],
+    [
+     "C",
+     "Mucus and acidity",
+     ""
+    ],
+    [
+     "D",
+     "Gastrin",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Mucus and acidity",
+   "ex": "Mucus and acidity",
+   "exAr": "المخاط والحموضة"
+  },
+  {
+   "t": "qa",
+   "n": 24,
+   "q": "In the liver, what is produced to aid in fat digestion?",
+   "qAr": "إيه اللي بيفرزه الكبد للمساعدة في هضم الدهون؟",
+   "opts": [
+    [
+     "A",
+     "Insulin",
+     ""
+    ],
+    [
+     "B",
+     "Bile",
+     ""
+    ],
+    [
+     "C",
+     "Erythropoietin",
+     ""
+    ],
+    [
+     "D",
+     "Pepsinogen",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Bile",
+   "ex": "Bile",
+   "exAr": "العصارة الصفراوية (Bile)"
+  },
+  {
+   "t": "qa",
+   "n": 25,
+   "q": "Which liver function involves storing vitamins and minerals?",
+   "qAr": "أي وظيفة للكبد بتشمل تخزين الفيتامينات والمعادن؟",
+   "opts": [
+    [
+     "A",
+     "Metabolism",
+     ""
+    ],
+    [
+     "B",
+     "Detoxification",
+     ""
+    ],
+    [
+     "C",
+     "Storage",
+     ""
+    ],
+    [
+     "D",
+     "Protein synthesis",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Storage",
+   "ex": "Storage",
+   "exAr": "التخزين (Storage)"
+  },
+  {
+   "t": "qa",
+   "n": 26,
+   "q": "The jejunum of the small intestine is primarily responsible for:",
+   "qAr": "الصائم (jejunum) في الأمعاء الدقيقة مسؤول أساسًا عن إيه؟",
+   "opts": [
+    [
+     "A",
+     "Receiving bile and pancreatic juice",
+     ""
+    ],
+    [
+     "B",
+     "Absorbing vitamin B12",
+     ""
+    ],
+    [
+     "C",
+     "Nutrient absorption via many villi",
+     ""
+    ],
+    [
+     "D",
+     "Water reabsorption",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Nutrient absorption via many villi",
+   "ex": "Nutrient absorption via many villi",
+   "exAr": "امتصاص الغذاء عن طريق الخملات الكتيرة"
+  },
+  {
+   "t": "qa",
+   "n": 27,
+   "q": "What is the shape of the duodenum?",
+   "qAr": "إيه شكل الاثنا عشر (duodenum)؟",
+   "opts": [
+    [
+     "A",
+     "Straight",
+     ""
+    ],
+    [
+     "B",
+     "J-shaped",
+     ""
+    ],
+    [
+     "C",
+     "C-shaped",
+     ""
+    ],
+    [
+     "D",
+     "Bean-shaped",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "C-shaped",
+   "ex": "C-shaped",
+   "exAr": "على شكل حرف C"
+  },
+  {
+   "t": "qa",
+   "n": 28,
+   "q": "Which layer of the small intestine wall contains villi and microvilli?",
+   "qAr": "أي طبقة في جدار الأمعاء الدقيقة بتحتوي على الخملات والخملات الدقيقة؟",
+   "opts": [
+    [
+     "A",
+     "Submucosa",
+     ""
+    ],
+    [
+     "B",
+     "Mucosa",
+     ""
+    ],
+    [
+     "C",
+     "Muscular layer",
+     ""
+    ],
+    [
+     "D",
+     "Serosa",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Mucosa",
+   "ex": "Mucosa",
+   "exAr": "الطبقة المخاطية (Mucosa)"
+  },
+  {
+   "t": "qa",
+   "n": 29,
+   "q": "The sigmoid colon is part of which intestine?",
+   "qAr": "القولون السيني (sigmoid colon) جزء من أي أمعاء؟",
+   "opts": [
+    [
+     "A",
+     "Small intestine",
+     ""
+    ],
+    [
+     "B",
+     "Large intestine (colon)",
+     ""
+    ],
+    [
+     "C",
+     "Duodenum",
+     ""
+    ],
+    [
+     "D",
+     "Ileum",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Large intestine (colon)",
+   "ex": "Large intestine (colon)",
+   "exAr": "الأمعاء الغليظة (القولون)"
+  },
+  {
+   "t": "qa",
+   "n": 30,
+   "q": "What is a key difference between small and large intestines?",
+   "qAr": "إيه الفرق الأساسي بين الأمعاء الدقيقة والغليظة؟",
+   "opts": [
+    [
+     "A",
+     "Small has wider diameter",
+     ""
+    ],
+    [
+     "B",
+     "Large has villi present",
+     ""
+    ],
+    [
+     "C",
+     "Small is longer (6-7 m) than large (1.5 m)",
+     ""
+    ],
+    [
+     "D",
+     "Large absorbs nutrients primarily",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Small is longer (6-7 m) than large (1.5 m)",
+   "ex": "Small is longer (6-7 m) than large (1.5 m)",
+   "exAr": "الدقيقة أطول (6-7 م) من الغليظة (1.5 م)"
+  },
+  {
+   "t": "qa",
+   "n": 31,
+   "q": "The appendix is connected to which part of the large intestine?",
+   "qAr": "الزائدة الدودية متصلة بأي جزء من الأمعاء الغليظة؟",
+   "opts": [
+    [
+     "A",
+     "Rectum",
+     ""
+    ],
+    [
+     "B",
+     "Cecum",
+     ""
+    ],
+    [
+     "C",
+     "Sigmoid colon",
+     ""
+    ],
+    [
+     "D",
+     "Transverse colon",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Cecum",
+   "ex": "Cecum",
+   "exAr": "الأعور (Cecum)"
+  },
+  {
+   "t": "qa",
+   "n": 32,
+   "q": "The stomach connects the esophagus to the duodenum.",
+   "qAr": "المعدة بتوصل المرئ بالاثنا عشر.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 33,
+   "q": "The antrum of the stomach secretes gastric juices.",
+   "qAr": "غار المعدة (antrum) بيفرز العصارة المعدية.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 34,
+   "q": "Mucous cells in the stomach produce hydrochloric acid.",
+   "qAr": "الخلايا المخاطية في المعدة بتفرز حمض الهيدروكلوريك.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 35,
+   "q": "Pepsinogen is secreted by chief cells and converts to pepsin for protein digestion.",
+   "qAr": "الببسينوجين بتفرزه الخلايا الرئيسية ويتحول لببسين لهضم البروتين.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 36,
+   "q": "The stomach absorbs most nutrients like in the small intestine.",
+   "qAr": "المعدة بتمتص معظم العناصر الغذائية زي الأمعاء الدقيقة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 37,
+   "q": "The liver is the largest internal organ and weighs about 1.5 kg in adults.",
+   "qAr": "الكبد أكبر عضو داخلي ووزنه حوالي 1.5 كجم في البالغين.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 38,
+   "q": "The liver detoxifies drugs and toxins.",
+   "qAr": "الكبد بيخلص الجسم من الأدوية والسموم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 39,
+   "q": "The small intestine is shorter than the large intestine.",
+   "qAr": "الأمعاء الدقيقة أقصر من الغليظة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 40,
+   "q": "The duodenum is the longest part of the small intestine.",
+   "qAr": "الاثنا عشر أطول جزء في الأمعاء الدقيقة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 41,
+   "q": "Villi are present in the large intestine for absorption.",
+   "qAr": "الخملات موجودة في الأمعاء الغليظة للامتصاص.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 42,
+   "q": "The large intestine primarily digests nutrients.",
+   "qAr": "الأمعاء الغليظة هي المسؤولة أساسًا عن هضم الغذاء.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 43,
+   "q": "The serosa is the innermost layer of the stomach wall.",
+   "qAr": "السيروسا (serosa) هي الطبقة الداخلية في جدار المعدة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 44,
+   "q": "The liver synthesizes clotting factors as plasma proteins.",
+   "qAr": "الكبد بيصنع عوامل التجلط كبروتينات بلازمية.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 45,
+   "q": "The ileum is the first part of the small intestine.",
+   "qAr": "اللفائفي هو أول جزء في الأمعاء الدقيقة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 46,
+   "q": "Peristalsis in the small intestine is caused by the muscular layer.",
+   "qAr": "الحركة الدودية في الأمعاء الدقيقة سببها الطبقة العضلية.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 47,
+   "q": "The transverse colon is part of the small intestine.",
+   "qAr": "القولون المستعرض جزء من الأمعاء الدقيقة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 48,
+   "q": "Beneficial bacteria in the large intestine help produce vitamin K.",
+   "qAr": "البكتيريا النافعة في الأمعاء الغليظة بتساعد في إنتاج فيتامين K.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 49,
+   "q": "Intrinsic factor is necessary for iron absorption.",
+   "qAr": "العامل الداخلي ضروري لامتصاص الحديد.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 50,
+   "q": "The body of the stomach is responsible for storing gases.",
+   "qAr": "جسم المعدة هو المسؤول عن تخزين الغازات.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "h",
+   "en": "The urinary system",
+   "ar": "الجهاز البولي"
+  },
+  {
+   "t": "qa",
+   "n": 51,
+   "q": "What is the shape of the kidney?",
+   "qAr": "إيه شكل الكلية؟",
+   "opts": [
+    [
+     "A",
+     "J-shaped",
+     ""
+    ],
+    [
+     "B",
+     "Bean-shaped",
+     ""
+    ],
+    [
+     "C",
+     "C-shaped",
+     ""
+    ],
+    [
+     "D",
+     "Elongated",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Bean-shaped",
+   "ex": "Bean-shaped",
+   "exAr": "على شكل حبة الفاصولياء"
+  },
+  {
+   "t": "qa",
+   "n": 52,
+   "q": "Which part of the kidney contains renal pyramids?",
+   "qAr": "أي جزء من الكلية بيحتوي على الأهرامات الكلوية (renal pyramids)؟",
+   "opts": [
+    [
+     "A",
+     "Renal cortex",
+     ""
+    ],
+    [
+     "B",
+     "Renal medulla",
+     ""
+    ],
+    [
+     "C",
+     "Renal capsule",
+     ""
+    ],
+    [
+     "D",
+     "Ureter",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Renal medulla",
+   "ex": "Renal medulla",
+   "exAr": "اللب الكلوي (Renal medulla)"
+  },
+  {
+   "t": "qa",
+   "n": 53,
+   "q": "What is the functional unit of the kidney?",
+   "qAr": "إيه الوحدة الوظيفية للكلية؟",
+   "opts": [
+    [
+     "A",
+     "Nephron",
+     ""
+    ],
+    [
+     "B",
+     "Glomerulus",
+     ""
+    ],
+    [
+     "C",
+     "Bowman's capsule",
+     ""
+    ],
+    [
+     "D",
+     "Loop of Henle",
+     ""
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Nephron",
+   "ex": "Nephron",
+   "exAr": "النيفرون (Nephron)"
+  },
+  {
+   "t": "qa",
+   "n": 54,
+   "q": "Where does blood filtration occur in the nephron?",
+   "qAr": "فين بيحصل ترشيح الدم في النيفرون؟",
+   "opts": [
+    [
+     "A",
+     "Proximal convoluted tubule",
+     ""
+    ],
+    [
+     "B",
+     "Glomerulus",
+     ""
+    ],
+    [
+     "C",
+     "Collecting duct",
+     ""
+    ],
+    [
+     "D",
+     "Distal convoluted tubule",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Glomerulus",
+   "ex": "Glomerulus",
+   "exAr": "الكبيبة (Glomerulus)"
+  },
+  {
+   "t": "qa",
+   "n": 55,
+   "q": "What does the ascending limb of the Loop of Henle reabsorb?",
+   "qAr": "إيه اللي بيعيد امتصاصه الضلع الصاعد من عروة هينلي؟",
+   "opts": [
+    [
+     "A",
+     "Water",
+     ""
+    ],
+    [
+     "B",
+     "Ions (Na+, Cl-, K+)",
+     ""
+    ],
+    [
+     "C",
+     "Glucose",
+     ""
+    ],
+    [
+     "D",
+     "Proteins",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Ions (Na+, Cl-, K+)",
+   "ex": "Ions (Na+, Cl-, K+)",
+   "exAr": "الأيونات (صوديوم، كلوريد، بوتاسيوم)"
+  },
+  {
+   "t": "qa",
+   "n": 56,
+   "q": "Which hormone regulates water reabsorption in the collecting duct?",
+   "qAr": "أي هرمون بينظم إعادة امتصاص الماء في القناة الجامعة؟",
+   "opts": [
+    [
+     "A",
+     "Insulin",
+     ""
+    ],
+    [
+     "B",
+     "ADH",
+     ""
+    ],
+    [
+     "C",
+     "Gastrin",
+     ""
+    ],
+    [
+     "D",
+     "Aldosterone",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "ADH",
+   "ex": "ADH",
+   "exAr": "الهرمون المضاد للإدرار (ADH)"
+  },
+  {
+   "t": "qa",
+   "n": 57,
+   "q": "What is the first step in the RAAS system when blood pressure decreases?",
+   "qAr": "إيه أول خطوة في نظام RAAS لما ضغط الدم يقل؟",
+   "opts": [
+    [
+     "A",
+     "Liver releases angiotensinogen",
+     ""
+    ],
+    [
+     "B",
+     "Kidney releases renin",
+     ""
+    ],
+    [
+     "C",
+     "Lungs release ACE",
+     ""
+    ],
+    [
+     "D",
+     "Adrenal gland releases aldosterone",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Kidney releases renin",
+   "ex": "Kidney releases renin",
+   "exAr": "الكلى بتفرز الرينين (renin)"
+  },
+  {
+   "t": "qa",
+   "n": 58,
+   "q": "What do the kidneys primarily filter from the blood?",
+   "qAr": "إيه اللي بتفلتره الكلى من الدم أساسًا؟",
+   "opts": [
+    [
+     "A",
+     "Nutrients",
+     ""
+    ],
+    [
+     "B",
+     "Waste products",
+     ""
+    ],
+    [
+     "C",
+     "Bile",
+     ""
+    ],
+    [
+     "D",
+     "Gastric juices",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Waste products",
+   "ex": "Waste products",
+   "exAr": "الفضلات (Waste products)"
+  },
+  {
+   "t": "qa",
+   "n": 59,
+   "q": "The renal pelvis in the kidney is:",
+   "qAr": "حوض الكلية (renal pelvis) هو:",
+   "opts": [
+    [
+     "A",
+     "A funnel-shaped cavity that gathers urine",
+     ""
+    ],
+    [
+     "B",
+     "Outer protective covering",
+     ""
+    ],
+    [
+     "C",
+     "Network of capillaries",
+     ""
+    ],
+    [
+     "D",
+     "Inner layer with pyramids",
+     ""
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "A funnel-shaped cavity that gathers urine",
+   "ex": "A funnel-shaped cavity that gathers urine",
+   "exAr": "تجويف على شكل قمع بيجمع البول"
+  },
+  {
+   "t": "qa",
+   "n": 60,
+   "q": "In the nephron, what surrounds the glomerulus to collect filtrate?",
+   "qAr": "إيه اللي بيحيط بالكبيبة في النيفرون ويجمع الرشيح؟",
+   "opts": [
+    [
+     "A",
+     "Loop of Henle",
+     ""
+    ],
+    [
+     "B",
+     "Bowman's capsule",
+     ""
+    ],
+    [
+     "C",
+     "Distal convoluted tubule",
+     ""
+    ],
+    [
+     "D",
+     "Collecting duct",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Bowman's capsule",
+   "ex": "Bowman's capsule",
+   "exAr": "محفظة بومان (Bowman's capsule)"
+  },
+  {
+   "t": "qa",
+   "n": 61,
+   "q": "The descending limb of the Loop of Henle is permeable to:",
+   "qAr": "الضلع الهابط من عروة هينلي منفذ لـ:",
+   "opts": [
+    [
+     "A",
+     "Ions only",
+     ""
+    ],
+    [
+     "B",
+     "Water",
+     ""
+    ],
+    [
+     "C",
+     "Glucose",
+     ""
+    ],
+    [
+     "D",
+     "Proteins",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Water",
+   "ex": "Water",
+   "exAr": "الماء"
+  },
+  {
+   "t": "qa",
+   "n": 62,
+   "q": "What regulates salt and pH balance in the distal convoluted tubule?",
+   "qAr": "إيه اللي بينظم توازن الأملاح ودرجة الحموضة في النبيب الملتوي البعيد؟",
+   "opts": [
+    [
+     "A",
+     "ADH",
+     ""
+    ],
+    [
+     "B",
+     "Hormones like aldosterone",
+     ""
+    ],
+    [
+     "C",
+     "Insulin",
+     ""
+    ],
+    [
+     "D",
+     "Gastrin",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Hormones like aldosterone",
+   "ex": "Hormones like aldosterone",
+   "exAr": "هرمونات زي الألدوستيرون"
+  },
+  {
+   "t": "qa",
+   "n": 63,
+   "q": "ADH is produced by the hypothalamus and released by:",
+   "qAr": "ADH بيتصنع في تحت المهاد (hypothalamus) ويفرزه:",
+   "opts": [
+    [
+     "A",
+     "Anterior pituitary",
+     ""
+    ],
+    [
+     "B",
+     "Posterior pituitary",
+     ""
+    ],
+    [
+     "C",
+     "Adrenal gland",
+     ""
+    ],
+    [
+     "D",
+     "Pancreas",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Posterior pituitary",
+   "ex": "Posterior pituitary",
+   "exAr": "الفص الخلفي للغدة النخامية (posterior pituitary)"
+  },
+  {
+   "t": "qa",
+   "n": 64,
+   "q": "In the RAAS system, what does ACE convert?",
+   "qAr": "في نظام RAAS، إنزيم ACE بيحوّل إيه؟",
+   "opts": [
+    [
+     "A",
+     "Renin to angiotensinogen",
+     ""
+    ],
+    [
+     "B",
+     "Angiotensin I to angiotensin II",
+     ""
+    ],
+    [
+     "C",
+     "Aldosterone to renin",
+     ""
+    ],
+    [
+     "D",
+     "Angiotensin II to ADH",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Angiotensin I to angiotensin II",
+   "ex": "Angiotensin I to angiotensin II",
+   "exAr": "الأنجيوتنسين I إلى أنجيوتنسين II"
+  },
+  {
+   "t": "qa",
+   "n": 65,
+   "q": "Angiotensin II stimulates the release of which hormone from the adrenal gland?",
+   "qAr": "الأنجيوتنسين II بيحفز إفراز أي هرمون من الغدة الكظرية؟",
+   "opts": [
+    [
+     "A",
+     "Insulin",
+     ""
+    ],
+    [
+     "B",
+     "Glucagon",
+     ""
+    ],
+    [
+     "C",
+     "Aldosterone",
+     ""
+    ],
+    [
+     "D",
+     "Gastrin",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Aldosterone",
+   "ex": "Aldosterone",
+   "exAr": "الألدوستيرون (Aldosterone)"
+  },
+  {
+   "t": "qa",
+   "n": 66,
+   "q": "Erythropoietin from the kidneys stimulates production of:",
+   "qAr": "الإريثروبويتين اللي بتفرزه الكلى بيحفز إنتاج:",
+   "opts": [
+    [
+     "A",
+     "White blood cells",
+     ""
+    ],
+    [
+     "B",
+     "Red blood cells in bone marrow",
+     ""
+    ],
+    [
+     "C",
+     "Platelets",
+     ""
+    ],
+    [
+     "D",
+     "Hormones",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Red blood cells in bone marrow",
+   "ex": "Red blood cells in bone marrow",
+   "exAr": "كرات الدم الحمراء في نخاع العظم"
+  },
+  {
+   "t": "qa",
+   "n": 67,
+   "q": "The kidneys are located in the lumbar region on either side of the spine.",
+   "qAr": "الكلى موجودة في منطقة القطن (lumbar) على جانبي العمود الفقري.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 68,
+   "q": "The renal cortex contains renal pyramids.",
+   "qAr": "القشرة الكلوية بتحتوي على الأهرامات الكلوية.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 69,
+   "q": "The proximal convoluted tubule reabsorbs water, glucose, and electrolytes.",
+   "qAr": "النبيب الملتوي القريب بيعيد امتصاص الماء والجلوكوز والأملاح.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 70,
+   "q": "ADH increases urine volume by reducing water reabsorption.",
+   "qAr": "ADH بيزود كمية البول عن طريق تقليل إعادة امتصاص الماء.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 71,
+   "q": "Renin is released by the liver in response to low blood pressure.",
+   "qAr": "الرينين بتفرزه الكبد استجابة لانخفاض ضغط الدم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 72,
+   "q": "Angiotensin II causes vasodilation to decrease blood pressure.",
+   "qAr": "الأنجيوتنسين II بيسبب توسع الأوعية لخفض ضغط الدم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 73,
+   "q": "Calyces in the kidney collect urine from renal papillae.",
+   "qAr": "الكؤوس الكلوية (calyces) بتجمع البول من الحلمات الكلوية (renal papillae).",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 74,
+   "q": "The glomerulus is the site of urine production in the nephron.",
+   "qAr": "الكبيبة هي مكان إنتاج البول في النيفرون.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 75,
+   "q": "The proximal convoluted tubule reabsorbs amino acids.",
+   "qAr": "النبيب الملتوي القريب بيعيد امتصاص الأحماض الأمينية.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 76,
+   "q": "The ascending limb of the Loop of Henle is permeable to water.",
+   "qAr": "الضلع الصاعد من عروة هينلي منفذ للماء.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 77,
+   "q": "High blood osmolarity triggers ADH release to concentrate urine.",
+   "qAr": "زيادة تركيز الدم (osmolarity) بتحفز إفراز ADH لتركيز البول.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 78,
+   "q": "RAAS helps decrease blood pressure by retaining water.",
+   "qAr": "نظام RAAS بيساعد على خفض ضغط الدم عن طريق حجز الماء.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 79,
+   "q": "The kidneys regulate acid-base balance by excreting H+ ions.",
+   "qAr": "الكلى بتنظم توازن الحمض والقاعدة بإخراج أيونات الهيدروجين (H+).",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 80,
+   "q": "The ureters transport urine from the bladder to the kidneys.",
+   "qAr": "الحالبان بينقلان البول من المثانة إلى الكلى.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 81,
+   "q": "Renin is produced by the liver in the RAAS pathway.",
+   "qAr": "الرينين بتنتجه الكبد في مسار RAAS.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 82,
+   "q": "The collecting duct is impermeable to water without ADH.",
+   "qAr": "القناة الجامعة غير منفذة للماء في غياب ADH.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 83,
+   "q": "Aldosterone increases reabsorption of sodium and water in the kidney.",
+   "qAr": "الألدوستيرون بيزود إعادة امتصاص الصوديوم والماء في الكلية.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 84,
+   "q": "Aldosterone acts on the proximal convoluted tubule.",
+   "qAr": "الألدوستيرون بيأثر على النبيب الملتوي القريب.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "h",
+   "en": "The pancreas and endocrine glands",
+   "ar": "البنكرياس والغدد الصماء"
+  },
+  {
+   "t": "qa",
+   "n": 85,
+   "q": "Where is the pancreas located?",
+   "qAr": "فين مكان البنكرياس؟",
+   "opts": [
+    [
+     "A",
+     "Right upper abdomen",
+     ""
+    ],
+    [
+     "B",
+     "Behind the stomach, from duodenum to spleen",
+     ""
+    ],
+    [
+     "C",
+     "Lumbar region",
+     ""
+    ],
+    [
+     "D",
+     "Upper left abdomen",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Behind the stomach, from duodenum to spleen",
+   "ex": "Behind the stomach, from duodenum to spleen",
+   "exAr": "خلف المعدة، من الاثنا عشر إلى الطحال"
+  },
+  {
+   "t": "qa",
+   "n": 86,
+   "q": "Which part of the pancreas fits into the curve of the duodenum?",
+   "qAr": "أي جزء من البنكرياس بيدخل في انحناء الاثنا عشر؟",
+   "opts": [
+    [
+     "A",
+     "Body",
+     ""
+    ],
+    [
+     "B",
+     "Tail",
+     ""
+    ],
+    [
+     "C",
+     "Head",
+     ""
+    ],
+    [
+     "D",
+     "Neck",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Head",
+   "ex": "Head",
+   "exAr": "الرأس (Head)"
+  },
+  {
+   "t": "qa",
+   "n": 87,
+   "q": "What do beta (B) cells in the pancreas produce?",
+   "qAr": "إيه اللي بتنتجه خلايا بيتا في البنكرياس؟",
+   "opts": [
+    [
+     "A",
+     "Glucagon",
+     ""
+    ],
+    [
+     "B",
+     "Somatostatin",
+     ""
+    ],
+    [
+     "C",
+     "Insulin",
+     ""
+    ],
+    [
+     "D",
+     "Pancreatic polypeptide",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Insulin",
+   "ex": "Insulin",
+   "exAr": "الإنسولين (Insulin)"
+  },
+  {
+   "t": "qa",
+   "n": 88,
+   "q": "The pancreas extends horizontally from the:",
+   "qAr": "البنكرياس بيمتد أفقيًا من:",
+   "opts": [
+    [
+     "A",
+     "Duodenum to spleen",
+     ""
+    ],
+    [
+     "B",
+     "Liver to kidney",
+     ""
+    ],
+    [
+     "C",
+     "Stomach to large intestine",
+     ""
+    ],
+    [
+     "D",
+     "Esophagus to small intestine",
+     ""
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Duodenum to spleen",
+   "ex": "Duodenum to spleen",
+   "exAr": "من الاثنا عشر إلى الطحال"
+  },
+  {
+   "t": "qa",
+   "n": 89,
+   "q": "What is the main pancreatic duct's destination?",
+   "qAr": "القناة البنكرياسية الرئيسية بتصب فين؟",
+   "opts": [
+    [
+     "A",
+     "Spleen",
+     ""
+    ],
+    [
+     "B",
+     "Joins the common bile duct into the duodenum",
+     ""
+    ],
+    [
+     "C",
+     "Renal pelvis",
+     ""
+    ],
+    [
+     "D",
+     "Fundus of the stomach",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Joins the common bile duct into the duodenum",
+   "ex": "Joins the common bile duct into the duodenum",
+   "exAr": "بتتحد مع القناة الصفراوية المشتركة وتصب في الاثنا عشر"
+  },
+  {
+   "t": "qa",
+   "n": 90,
+   "q": "The exocrine part of the pancreas makes up approximately what percentage?",
+   "qAr": "الجزء الخارجي الإفراز (exocrine) بيمثل حوالي كام في المية من البنكرياس؟",
+   "opts": [
+    [
+     "A",
+     "2%",
+     ""
+    ],
+    [
+     "B",
+     "50%",
+     ""
+    ],
+    [
+     "C",
+     "98%",
+     ""
+    ],
+    [
+     "D",
+     "100%",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "98%",
+   "ex": "98%",
+   "exAr": "98%"
+  },
+  {
+   "t": "qa",
+   "n": 91,
+   "q": "Which cells in the Islets of Langerhans produce glucagon?",
+   "qAr": "أي خلايا في جزر لانجرهانز بتنتج الجلوكاجون؟",
+   "opts": [
+    [
+     "A",
+     "Beta (B) cells",
+     ""
+    ],
+    [
+     "B",
+     "Alpha (A) cells",
+     ""
+    ],
+    [
+     "C",
+     "Delta (D) cells",
+     ""
+    ],
+    [
+     "D",
+     "PP cells",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Alpha (A) cells",
+   "ex": "Alpha (A) cells",
+   "exAr": "خلايا ألفا"
+  },
+  {
+   "t": "qa",
+   "n": 92,
+   "q": "Somatostatin from delta cells inhibits secretion of:",
+   "qAr": "السوماتوستاتين من خلايا دلتا بيمنع إفراز:",
+   "opts": [
+    [
+     "A",
+     "Only insulin",
+     ""
+    ],
+    [
+     "B",
+     "Insulin and glucagon",
+     ""
+    ],
+    [
+     "C",
+     "Only glucagon",
+     ""
+    ],
+    [
+     "D",
+     "Bile",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Insulin and glucagon",
+   "ex": "Insulin and glucagon",
+   "exAr": "الإنسولين والجلوكاجون"
+  },
+  {
+   "t": "qa",
+   "n": 93,
+   "q": "Normal blood glucose range is:",
+   "qAr": "المعدل الطبيعي لسكر الدم هو:",
+   "opts": [
+    [
+     "A",
+     "50-80 mg/dL",
+     ""
+    ],
+    [
+     "B",
+     "70-110 mg/dL",
+     ""
+    ],
+    [
+     "C",
+     "120-150 mg/dL",
+     ""
+    ],
+    [
+     "D",
+     "200-250 mg/dL",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "70-110 mg/dL",
+   "ex": "70-110 mg/dL",
+   "exAr": "من 70 إلى 110 مجم/دل"
+  },
+  {
+   "t": "qa",
+   "n": 94,
+   "q": "Insulin's action in adipose tissue promotes:",
+   "qAr": "عمل الإنسولين في النسيج الدهني بيحفز:",
+   "opts": [
+    [
+     "A",
+     "Glycogenolysis",
+     ""
+    ],
+    [
+     "B",
+     "Lipogenesis (fat synthesis)",
+     ""
+    ],
+    [
+     "C",
+     "Gluconeogenesis",
+     ""
+    ],
+    [
+     "D",
+     "Water reabsorption",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Lipogenesis (fat synthesis)",
+   "ex": "Lipogenesis (fat synthesis)",
+   "exAr": "تكوين الدهون (Lipogenesis)"
+  },
+  {
+   "t": "qa",
+   "n": 95,
+   "q": "Glucagon stimulates which process in the liver during low blood glucose?",
+   "qAr": "الجلوكاجون بيحفز أي عملية في الكبد وقت انخفاض سكر الدم؟",
+   "opts": [
+    [
+     "A",
+     "Glycogenesis",
+     ""
+    ],
+    [
+     "B",
+     "Glycogenolysis",
+     ""
+    ],
+    [
+     "C",
+     "Lipogenesis",
+     ""
+    ],
+    [
+     "D",
+     "Protein synthesis",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Glycogenolysis",
+   "ex": "Glycogenolysis",
+   "exAr": "تحلل الجليكوجين (Glycogenolysis)"
+  },
+  {
+   "t": "qa",
+   "n": 96,
+   "q": "During fasting, which hormone increases to raise blood glucose?",
+   "qAr": "وقت الصيام، أي هرمون بيزيد لرفع سكر الدم؟",
+   "opts": [
+    [
+     "A",
+     "Insulin",
+     ""
+    ],
+    [
+     "B",
+     "ADH",
+     ""
+    ],
+    [
+     "C",
+     "Glucagon",
+     ""
+    ],
+    [
+     "D",
+     "Somatostatin",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Glucagon",
+   "ex": "Glucagon",
+   "exAr": "الجلوكاجون (Glucagon)"
+  },
+  {
+   "t": "qa",
+   "n": 97,
+   "q": "The pancreas has roles in both:",
+   "qAr": "البنكرياس له دور في جهازين:",
+   "opts": [
+    [
+     "A",
+     "Nervous and skeletal systems",
+     ""
+    ],
+    [
+     "B",
+     "Endocrine and digestive systems",
+     ""
+    ],
+    [
+     "C",
+     "Skeletal and muscular systems",
+     ""
+    ],
+    [
+     "D",
+     "Nervous and endocrine systems",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Endocrine and digestive systems",
+   "ex": "Endocrine and digestive systems",
+   "exAr": "الجهاز الصمّاوي والجهاز الهضمي"
+  },
+  {
+   "t": "qa",
+   "n": 98,
+   "q": "The pancreas is only part of the endocrine system.",
+   "qAr": "البنكرياس جزء من الجهاز الصمّاوي فقط.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 99,
+   "q": "Acinar cells in the pancreas produce digestive enzymes for the duodenum.",
+   "qAr": "الخلايا العنبية (acinar cells) في البنكرياس بتنتج إنزيمات هاضمة للاثنا عشر.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 100,
+   "q": "Glucagon lowers blood glucose levels.",
+   "qAr": "الجلوكاجون بيقلل مستوى سكر الدم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 101,
+   "q": "Insulin promotes glycogenesis in the liver and muscle.",
+   "qAr": "الإنسولين بيحفز تكوين الجليكوجين (glycogenesis) في الكبد والعضلات.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 102,
+   "q": "After a meal, insulin secretion increases while glucagon decreases.",
+   "qAr": "بعد الأكل، إفراز الإنسولين بيزيد والجلوكاجون بيقل.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 103,
+   "q": "The tail of the pancreas lies near the spleen.",
+   "qAr": "ذيل البنكرياس قريب من الطحال.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 104,
+   "q": "High blood glucose after eating stimulates glucagon release.",
+   "qAr": "ارتفاع سكر الدم بعد الأكل بيحفز إفراز الجلوكاجون.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 105,
+   "q": "Gluconeogenesis is the breakdown of glycogen to glucose.",
+   "qAr": "تكوين الجلوكوز الجديد (gluconeogenesis) هو تكسير الجليكوجين إلى جلوكوز.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 106,
+   "q": "The neck of the pancreas connects the head to the body.",
+   "qAr": "رقبة البنكرياس بتوصل الرأس بالجسم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 107,
+   "q": "Beta cells release insulin in response to low blood glucose.",
+   "qAr": "خلايا بيتا بتفرز الإنسولين استجابة لانخفاض سكر الدم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "h",
+   "en": "The nervous system",
+   "ar": "الجهاز العصبي"
+  },
+  {
+   "t": "qa",
+   "n": 108,
+   "q": "Which part of the brain is primarily responsible for balance and coordination of movements?",
+   "qAr": "أي جزء من المخ مسؤول أساسًا عن التوازن وتناسق الحركات؟",
+   "opts": [
+    [
+     "A",
+     "Cerebrum",
+     ""
+    ],
+    [
+     "B",
+     "Cerebellum",
+     ""
+    ],
+    [
+     "C",
+     "Brainstem",
+     ""
+    ],
+    [
+     "D",
+     "Frontal lobe",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Cerebellum",
+   "ex": "Cerebellum",
+   "exAr": "المخيخ (Cerebellum)"
+  },
+  {
+   "t": "qa",
+   "n": 109,
+   "q": "Which of the following cerebral lobes is the primary visual processing center?",
+   "qAr": "أي فص من فصوص المخ هو مركز معالجة الإبصار الأساسي؟",
+   "opts": [
+    [
+     "A",
+     "Frontal lobe",
+     ""
+    ],
+    [
+     "B",
+     "Parietal lobe",
+     ""
+    ],
+    [
+     "C",
+     "Occipital lobe",
+     ""
+    ],
+    [
+     "D",
+     "Temporal lobe",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Occipital lobe",
+   "ex": "Occipital lobe",
+   "exAr": "الفص القذالي (Occipital lobe)"
+  },
+  {
+   "t": "qa",
+   "n": 110,
+   "q": "Which part of the brainstem is located directly above the spinal cord and regulates autonomic functions like breathing and blood pressure?",
+   "qAr": "أي جزء من جذع المخ موجود فوق الحبل الشوكي مباشرة وبينظم وظائف لا إرادية زي التنفس وضغط الدم؟",
+   "opts": [
+    [
+     "A",
+     "Midbrain",
+     ""
+    ],
+    [
+     "B",
+     "Pons",
+     ""
+    ],
+    [
+     "C",
+     "Medulla oblongata",
+     ""
+    ],
+    [
+     "D",
+     "Cerebellum",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Medulla oblongata",
+   "ex": "Medulla oblongata",
+   "exAr": "النخاع المستطيل (Medulla oblongata)"
+  },
+  {
+   "t": "qa",
+   "n": 111,
+   "q": "Which structure connects the right and left cerebral hemispheres?",
+   "qAr": "إيه التركيب اللي بيوصل نصفي المخ الأيمن والأيسر؟",
+   "opts": [
+    [
+     "A",
+     "Thalamus",
+     ""
+    ],
+    [
+     "B",
+     "Hypothalamus",
+     ""
+    ],
+    [
+     "C",
+     "Corpus callosum",
+     ""
+    ],
+    [
+     "D",
+     "Brainstem",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Corpus callosum",
+   "ex": "Corpus callosum",
+   "exAr": "الجسم الثفني (Corpus callosum)"
+  },
+  {
+   "t": "qa",
+   "n": 112,
+   "q": "Which of the following is NOT a function of the cerebellum?",
+   "qAr": "أي مما يلي ليس من وظائف المخيخ؟",
+   "opts": [
+    [
+     "A",
+     "Coordinating fine movements",
+     ""
+    ],
+    [
+     "B",
+     "Maintaining balance",
+     ""
+    ],
+    [
+     "C",
+     "Processing emotions",
+     ""
+    ],
+    [
+     "D",
+     "Regulating posture",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Processing emotions",
+   "ex": "Processing emotions",
+   "exAr": "معالجة المشاعر"
+  },
+  {
+   "t": "qa",
+   "n": 113,
+   "q": "A patient has difficulty maintaining balance and coordinating movements. Which brain structure is most likely affected?",
+   "qAr": "مريض عنده صعوبة في حفظ التوازن وتناسق الحركات. أي تركيب في المخ هو الأكثر احتمالًا للتأثر؟",
+   "opts": [
+    [
+     "A",
+     "Frontal lobe",
+     ""
+    ],
+    [
+     "B",
+     "Cerebellum",
+     ""
+    ],
+    [
+     "C",
+     "Temporal lobe",
+     ""
+    ],
+    [
+     "D",
+     "Brainstem",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Cerebellum",
+   "ex": "Cerebellum",
+   "exAr": "المخيخ (Cerebellum)"
+  },
+  {
+   "t": "qa",
+   "n": 114,
+   "q": "Damage to the temporal lobe might cause problems with:",
+   "qAr": "تلف الفص الصدغي (temporal lobe) ممكن يسبب مشاكل في:",
+   "opts": [
+    [
+     "A",
+     "Decision making",
+     ""
+    ],
+    [
+     "B",
+     "Touch sensation",
+     ""
+    ],
+    [
+     "C",
+     "Understanding spoken language",
+     ""
+    ],
+    [
+     "D",
+     "Visual perception",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Understanding spoken language",
+   "ex": "Understanding spoken language",
+   "exAr": "فهم الكلام المسموع"
+  },
+  {
+   "t": "qa",
+   "n": 115,
+   "q": "The medulla oblongata is to breathing as the cerebellum is to:",
+   "qAr": "النخاع المستطيل بالنسبة للتنفس زي المخيخ بالنسبة لـ:",
+   "opts": [
+    [
+     "A",
+     "Thinking",
+     ""
+    ],
+    [
+     "B",
+     "Coordination",
+     ""
+    ],
+    [
+     "C",
+     "Seeing",
+     ""
+    ],
+    [
+     "D",
+     "Hormone production",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Coordination",
+   "ex": "Coordination",
+   "exAr": "التناسق الحركي (Coordination)"
+  },
+  {
+   "t": "qa",
+   "n": 116,
+   "q": "Which pair is correctly matched?",
+   "qAr": "أي زوج متطابق صح؟",
+   "opts": [
+    [
+     "A",
+     "Frontal lobe - Hearing",
+     ""
+    ],
+    [
+     "B",
+     "Parietal lobe - Touch sensation",
+     ""
+    ],
+    [
+     "C",
+     "Occipital lobe - Memory",
+     ""
+    ],
+    [
+     "D",
+     "Temporal lobe - Decision making",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Parietal lobe - Touch sensation",
+   "ex": "Parietal lobe - Touch sensation",
+   "exAr": "الفص الجداري — الإحساس باللمس"
+  },
+  {
+   "t": "qa",
+   "n": 117,
+   "q": "The cerebellum is responsible for vital involuntary functions like breathing and heart rate.",
+   "qAr": "المخيخ مسؤول عن الوظائف الحيوية اللاإرادية زي التنفس ونبض القلب.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 118,
+   "q": "The parietal lobe is located at the front of the brain and is responsible for planning and decision-making.",
+   "qAr": "الفص الجداري موجود في مقدمة المخ ومسؤول عن التخطيط واتخاذ القرار.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 119,
+   "q": "Cerebrospinal fluid (CSF) acts as a shock absorber and provides protection for the brain.",
+   "qAr": "السائل المخي الشوكي (CSF) بيعمل كوسادة ممتصة للصدمات وبيحمي المخ.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 120,
+   "q": "The midbrain is part of the brainstem and is involved in hearing, vision, and motor control.",
+   "qAr": "الدماغ المتوسط (midbrain) جزء من جذع المخ وله دور في السمع والإبصار والتحكم الحركي.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 121,
+   "q": "Wernicke's area, responsible for language comprehension, is located in the frontal lobe.",
+   "qAr": "منطقة فيرنيكه المسؤولة عن فهم اللغة موجودة في الفص الجبهي.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 122,
+   "q": "The cerebrum is larger than the cerebellum.",
+   "qAr": "المخ (cerebrum) أكبر من المخيخ.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 123,
+   "q": "The frontal lobe is primarily responsible for balance.",
+   "qAr": "الفص الجبهي مسؤول أساسًا عن التوازن.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "h",
+   "en": "The skeletal system",
+   "ar": "الجهاز العظمي"
+  },
+  {
+   "t": "qa",
+   "n": 124,
+   "q": "Which of the following bones is the longest and strongest in the human body?",
+   "qAr": "أي عظمة من التالي هي الأطول والأقوى في جسم الإنسان؟",
+   "opts": [
+    [
+     "A",
+     "Humerus",
+     ""
+    ],
+    [
+     "B",
+     "Femur",
+     ""
+    ],
+    [
+     "C",
+     "Tibia",
+     ""
+    ],
+    [
+     "D",
+     "Pelvic bone",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Femur",
+   "ex": "Femur",
+   "exAr": "عظمة الفخذ (Femur)"
+  },
+  {
+   "t": "qa",
+   "n": 125,
+   "q": "How many thoracic vertebrae are in an adult human vertebral column?",
+   "qAr": "كام فقرة صدرية في العمود الفقري للإنسان البالغ؟",
+   "opts": [
+    [
+     "A",
+     "5",
+     ""
+    ],
+    [
+     "B",
+     "7",
+     ""
+    ],
+    [
+     "C",
+     "12",
+     ""
+    ],
+    [
+     "D",
+     "5 (fused)",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "12",
+   "ex": "12",
+   "exAr": "12 فقرة"
+  },
+  {
+   "t": "qa",
+   "n": 126,
+   "q": "Which of the following ribs are classified as \"Floating Ribs\"?",
+   "qAr": "أي ضلوع بتتصنف كأضلاع سائبة (floating ribs)؟",
+   "opts": [
+    [
+     "A",
+     "Ribs 1 &amp; 2",
+     ""
+    ],
+    [
+     "B",
+     "Ribs 7 &amp; 8",
+     ""
+    ],
+    [
+     "C",
+     "Ribs 11 &amp; 12",
+     ""
+    ],
+    [
+     "D",
+     "Ribs 8-10",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Ribs 11 &amp; 12",
+   "ex": "Ribs 11 &amp; 12",
+   "exAr": "الضلعان 11 و12"
+  },
+  {
+   "t": "qa",
+   "n": 127,
+   "q": "Which part of the vertebral column consists of 5 fused vertebrae in adults?",
+   "qAr": "أي جزء من العمود الفقري بيتكون من 5 فقرات ملتحمة في البالغين؟",
+   "opts": [
+    [
+     "A",
+     "Cervical vertebrae",
+     ""
+    ],
+    [
+     "B",
+     "Lumbar vertebrae",
+     ""
+    ],
+    [
+     "C",
+     "Sacrum",
+     ""
+    ],
+    [
+     "D",
+     "Coccyx",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Sacrum",
+   "ex": "Sacrum",
+   "exAr": "العجز (Sacrum)"
+  },
+  {
+   "t": "qa",
+   "n": 128,
+   "q": "Which of the following bones is NOT part of the upper limb?",
+   "qAr": "أي عظمة من التالي ليست من الطرف العلوي؟",
+   "opts": [
+    [
+     "A",
+     "Radius",
+     ""
+    ],
+    [
+     "B",
+     "Ulna",
+     ""
+    ],
+    [
+     "C",
+     "Fibula",
+     ""
+    ],
+    [
+     "D",
+     "Carpals",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Fibula",
+   "ex": "Fibula",
+   "exAr": "الشظية (Fibula) — دي في الطرف السفلي"
+  },
+  {
+   "t": "qa",
+   "n": 129,
+   "q": "Which bone protects a major endocrine gland?",
+   "qAr": "أي عظمة بتحمي غدة صمّاوية مهمة؟",
+   "opts": [
+    [
+     "A",
+     "Femur",
+     ""
+    ],
+    [
+     "B",
+     "Scapula",
+     ""
+    ],
+    [
+     "C",
+     "Skull",
+     ""
+    ],
+    [
+     "D",
+     "Radius",
+     ""
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Skull",
+   "ex": "Skull",
+   "exAr": "الجمجمة (Skull)"
+  },
+  {
+   "t": "qa",
+   "n": 130,
+   "q": "The average adult vertebral column has how many movable vertebrae?",
+   "qAr": "العمود الفقري للبالغ فيه كام فقرة متحركة في المتوسط؟",
+   "opts": [
+    [
+     "A",
+     "33",
+     ""
+    ],
+    [
+     "B",
+     "24",
+     ""
+    ],
+    [
+     "C",
+     "26",
+     ""
+    ],
+    [
+     "D",
+     "32",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "24",
+   "ex": "24",
+   "exAr": "24 فقرة متحركة"
+  },
+  {
+   "t": "qa",
+   "n": 131,
+   "q": "How many bones are in the adult human body?",
+   "qAr": "كام عظمة في جسم الإنسان البالغ؟",
+   "opts": [
+    [
+     "A",
+     "206",
+     ""
+    ],
+    [
+     "B",
+     "196",
+     ""
+    ],
+    [
+     "C",
+     "216",
+     ""
+    ],
+    [
+     "D",
+     "226",
+     ""
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "206",
+   "ex": "206",
+   "exAr": "206 عظمة"
+  },
+  {
+   "t": "qa",
+   "n": 132,
+   "q": "True ribs attach directly to the sternum. How many pairs are true ribs?",
+   "qAr": "الأضلاع الحقيقية بتتصل بالقص مباشرة. كام زوج؟",
+   "opts": [
+    [
+     "A",
+     "5 pairs",
+     ""
+    ],
+    [
+     "B",
+     "7 pairs",
+     ""
+    ],
+    [
+     "C",
+     "10 pairs",
+     ""
+    ],
+    [
+     "D",
+     "12 pairs",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "7 pairs",
+   "ex": "7 pairs",
+   "exAr": "7 أزواج"
+  },
+  {
+   "t": "qa",
+   "n": 133,
+   "q": "Which structure serves as a protective case for both nervous and endocrine components?",
+   "qAr": "أي تركيب بيعمل كغلاف حامي للمكونات العصبية والصمّاوية مع بعض؟",
+   "opts": [
+    [
+     "A",
+     "Rib cage",
+     ""
+    ],
+    [
+     "B",
+     "Skull",
+     ""
+    ],
+    [
+     "C",
+     "Pelvis",
+     ""
+    ],
+    [
+     "D",
+     "Vertebral column",
+     ""
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Skull",
+   "ex": "Skull",
+   "exAr": "الجمجمة (Skull)"
+  },
+  {
+   "t": "qa",
+   "n": 134,
+   "q": "The clavicle connects the sternum to the scapula.",
+   "qAr": "الترقوة (clavicle) بتوصل القص بعظم الكتف (scapula).",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 135,
+   "q": "The adult vertebral column contains 33 separate vertebrae.",
+   "qAr": "العمود الفقري في البالغ فيه 33 فقرة منفصلة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  },
+  {
+   "t": "qa",
+   "n": 136,
+   "q": "The pelvic girdle is formed by three fused bones: the ilium, ischium, and pubis.",
+   "qAr": "الحزام الحوضي بيتكون من ثلاث عظام ملتحمة: الحرقفة والإسك والعانة.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 137,
+   "q": "Red blood cells are produced in bone marrow.",
+   "qAr": "كرات الدم الحمراء بتتكون في نخاع العظم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "TRUE",
+   "steps": [],
+   "ansText": "True",
+   "ex": "True",
+   "exAr": "صح"
+  },
+  {
+   "t": "qa",
+   "n": 138,
+   "q": "The patella is the smallest bone in the body.",
+   "qAr": "الرضفة (patella) هي أصغر عظمة في الجسم.",
+   "opts": [
+    [
+     "TRUE",
+     "True",
+     "صح"
+    ],
+    [
+     "FALSE",
+     "False",
+     "غلط"
+    ]
+   ],
+   "a": "FALSE",
+   "steps": [],
+   "ansText": "False",
+   "ex": "False",
+   "exAr": "غلط"
+  }
+ ],
+ "mistakes": [],
+ "flash": [],
+ "quiz": []
 }
 };
