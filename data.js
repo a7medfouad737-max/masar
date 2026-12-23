@@ -18799,5 +18799,633 @@ const LESSONS = {
    "exAr": "الكرزي فركتوز والوردي الباهت جلوكوز."
   }
  ]
+},
+"chem-s2": {
+ "titleAr": "التعرف على المركبات العضوية المجهولة — سكشن 2",
+ "detail": "General Chemistry Section 2: the identity gate — the physical exam, carboxylic acids, salts, aldehydes, ketones and alcohols, each gate with its test, its observation and its stamp",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The identity gate: every unknown walks through five gates and collects a stamp. Physical properties first, then the sodium carbonate test, the ammonium and oxalate tests, nitroprusside and iodoform, and each gate narrows the name until only one compound is left.",
+   "ar": "بوابة الهوية: كل مجهول بيعدي على خمس بوابات وياخد ختم. الخواص الفيزيائية الأول، وبعدها اختبار كربونات الصوديوم، واختبارات الأمونيوم والأوكسالات، والنيتروبروسيد والأيودوفورم، وكل بوابة بتضيّق الاسم لحد ما يفضل مركب واحد."
+  },
+  {
+   "t": "h",
+   "en": "How the gate works",
+   "ar": "البوابة بتشتغل إزاي"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Physical exam: state, colour, odour, solubility, litmus",
+     "الفحص الأولي: الحالة واللون والرائحة والذوبان وعباد الشمس"
+    ],
+    [
+     "The main test proves the group: carbonate, nitroprusside, iodoform",
+     "الاختبار الأساسي يثبت المجموعة: كربونات أو نيتروبروسيد أو أيودوفورم"
+    ],
+    [
+     "The sub-tests separate the members inside the group",
+     "الاختبارات الفرعية تفرّق بين أفراد نفس المجموعة"
+    ],
+    [
+     "The final route gives the compound's name",
+     "المسار النهائي يوصلك لاسم المركب"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Gate",
+    "Positive stamp"
+   ],
+   "headAr": [
+    "البوابة",
+    "الختم الموجب"
+   ],
+   "rows": [
+    [
+     "1 · Carboxylic acids",
+     "Effervescence with sodium carbonate",
+     "1 · أحماض كربوكسيلية",
+     "فوران مع كربونات الصوديوم"
+    ],
+    [
+     "2 · Salts",
+     "Ammonia with NaOH, or white ppt with CaCl2 in the cold",
+     "2 · أملاح",
+     "أمونيا مع الصوديوم، أو راسب أبيض بالكالسيوم على البارد"
+    ],
+    [
+     "3 · Aldehydes",
+     "Crimson-red with the formaldehyde test, or white crystals on standing",
+     "3 · ألدهيدات",
+     "قرمزي أحمر مع اختبار الفورمالدهيد، أو بلورات بيضاء بالتخزين"
+    ],
+    [
+     "4 · Ketones",
+     "Red with sodium nitroprusside and yellow iodoform",
+     "4 · كيتونات",
+     "أحمر مع النيتروبروسيد وأيودوفورم أصفر"
+    ],
+    [
+     "5 · Alcohols",
+     "Iodoform separates methanol from ethanol",
+     "5 · كحولات",
+     "الأيودوفورم بيفرّق الميثانول من الإيثانول"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 0: the physical exam",
+   "ar": "البوابة 0: الفحص الأولي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "State and shape",
+     "الحالة والشكل",
+     "Solid: powder, crystals or pieces · liquid: mobile, oily or viscous",
+     "صلب: بودرة أو بلورات أو قطع · سائل: خفيف أو زيتي أو لزج"
+    ],
+    [
+     "Colour",
+     "اللون",
+     "White, colourless or pale yellow · colour alone never identifies the compound",
+     "أبيض أو عديم اللون أو أصفر باهت · واللون لوحده مش بيعرّف المركب"
+    ],
+    [
+     "Odour",
+     "الرائحة",
+     "Odourless, vinegar, alcoholic or fruity",
+     "بلا رائحة أو خل أو كحولي أو فاكهي"
+    ],
+    [
+     "Solubility and miscibility",
+     "الذوبان والامتزاج",
+     "2 mL of liquid or 0.1 g of solid plus 2 mL water: clear solution, solid settles, or two phases",
+     "2 مل سائل أو 0.1 جرام صلب مع 2 مل ماء: محلول رائق أو صلب مش ذايب أو طبقتين"
+    ],
+    [
+     "Litmus",
+     "عباد الشمس",
+     "Acidic turns blue litmus red · alkaline turns red litmus blue · neutral changes nothing",
+     "الحمضي بيحوّل الأزرق أحمر · والقلوي بيحوّل الأحمر أزرق · والمتعادل مبيغيرش حاجة"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs2-litmus.jpg",
+   "cap": "Litmus paper read in both colours: red and blue strips show which way the sample moved.",
+   "capAr": "ورق عباد الشمس باللونين: الأحمر والأزرق بيوضحوا العينة مشت في أي اتجاه."
+  },
+  {
+   "t": "text",
+   "en": "Fill the unknown's data page before touching any reagent: state, colour, odour, solubility, litmus. These five lines decide which gate you walk to first.",
+   "ar": "املا صفحة بيانات المجهول قبل ما تلمس أي كاشف: الحالة واللون والرائحة والذوبان وعباد الشمس. الخمس سطور دول بيحددوا هتدخل أنهي بوابة الأول."
+  },
+  {
+   "t": "h",
+   "en": "Gate 1: carboxylic acids",
+   "ar": "البوابة 1: الأحماض الكربوكسيلية"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "1 mL of the unknown liquid, or the solid unknown",
+     "1 مل من السائل المجهول أو الصلب المجهول"
+    ],
+    [
+     "Add 2 mL of water",
+     "ضيف 2 مل ماء"
+    ],
+    [
+     "Add sodium carbonate gradually",
+     "ضيف كربونات الصوديوم بالتدريج"
+    ],
+    [
+     "Effervescence means a carboxylic acid; no effervescence means it is not",
+     "الفوران يعني حمض كربوكسيلي، ومفيش فوران يعني مش حمض"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Liquid acids",
+     "الأحماض السائلة",
+     "Formic HCOOH and acetic CH3COOH · both miscible with water · carbonate positive for both",
+     "فورميك وأسيتيك · الاتنين قابلين للامتزاج · والكربونات إيجابية للاتنين"
+    ],
+    [
+     "Solid acids",
+     "الأحماض الصلبة",
+     "Oxalic HOOC-COOH is soluble · salicylic is poorly soluble in cold water",
+     "أوكساليك بيذوب · وساليسيليك ذوبانه ضعيف على البارد"
+    ],
+    [
+     "Alkaline permanganate",
+     "البرمنجنات القلوية",
+     "1 mL unknown + 3 mL sodium carbonate, wait for the effervescence to finish, then 2 to 3 drops of KMnO4",
+     "1 مل مجهول + 3 مل كربونات، استنى الفوران يخلص، وبعدها 2 لـ3 نقط برمنجنات"
+    ],
+    [
+     "Calcium chloride",
+     "كلوريد الكالسيوم",
+     "A 3 mL solution plus CaCl2 in the cold: white precipitate means oxalic acid",
+     "3 مل محلول مع كلوريد كالسيوم على البارد: راسب أبيض يعني أوكساليك"
+    ],
+    [
+     "Ferric chloride",
+     "كلوريد الحديديك",
+     "A few drops give a violet colour with salicylic acid · colour only, no precipitate",
+     "شوية نقط بتدي لون بنفسجي مع الساليسيليك · لون بس بدون راسب"
+    ],
+    [
+     "Formaldehyde test",
+     "اختبار الفورمالدهيد",
+     "1 g salicylic acid + 1 mL formaldehyde reagent + 2 drops conc. H2SO4 on the wall: crimson-red confirms salicylic",
+     "1 جرام ساليسيليك + 1 مل فورمالدهيد + نقطتين حمض كبريتيك: القرمزي بيأكد الساليسيليك"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Result",
+    "Which acid"
+   ],
+   "headAr": [
+    "النتيجة",
+    "أنهي حمض"
+   ],
+   "rows": [
+    [
+     "KMnO4 purple fades with a brown precipitate",
+     "Formic acid",
+     "البنفسجي يبهت مع راسب بني",
+     "حمض الفورميك"
+    ],
+    [
+     "KMnO4 purple persists, no brown precipitate",
+     "Acetic acid",
+     "البنفسجي يفضل زي ما هو",
+     "حمض الأسيتيك"
+    ],
+    [
+     "CaCl2 white precipitate in the cold",
+     "Oxalic acid",
+     "راسب أبيض بالكالسيوم على البارد",
+     "أوكساليك"
+    ],
+    [
+     "FeCl3 violet, then crimson-red with formaldehyde",
+     "Salicylic acid",
+     "بنفسجي بالحديديك ثم قرمزي بالفورمالدهيد",
+     "ساليسيليك"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The violet with ferric chloride is the colour of the solution itself; it is not the permanganate violet that fades. Same colour, two different meanings.",
+   "ar": "البنفسجي مع كلوريد الحديديك هو لون المحلول نفسه، مش بنفسجي البرمنجنات اللي بيختفي. نفس اللون بمعنيين مختلفين."
+  },
+  {
+   "t": "h",
+   "en": "Gate 2: salts of the acids",
+   "ar": "البوابة 2: أملاح الأحماض"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The salt is a cation plus an anion, and each half has its own test",
+     "الملح كاتيون + أنيون، وكل نصف له اختباره"
+    ],
+    [
+     "Ammonium: warm with sodium hydroxide, and liberated ammonia is positive",
+     "الأمونيوم: سخّن مع هيدروكسيد صوديوم، والأمونيا المتصاعدة إيجابية"
+    ],
+    [
+     "Oxalate: calcium chloride in the cold gives a white precipitate",
+     "الأوكسالات: كلوريد الكالسيوم على البارد بيدي راسب أبيض"
+    ],
+    [
+     "Both positive means ammonium oxalate",
+     "الاتنين موجبين يعني أوكسالات أمونيوم"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Ammonium ion",
+     "أيون الأمونيوم",
+     "Warming with NaOH releases ammonia, which is the positive stamp",
+     "التسخين مع الصوديوم بيحرر أمونيا، وهي الختم الموجب"
+    ],
+    [
+     "Oxalate anion",
+     "أنيون الأوكسالات",
+     "CaCl2 in the cold gives a white precipitate",
+     "كلوريد الكالسيوم على البارد بيدي راسب أبيض"
+    ],
+    [
+     "Ammonium oxalate",
+     "أوكسالات أمونيوم",
+     "NH4+ plus C2O4 2-: both tests are positive, and that pair is the proof",
+     "كاتيون أمونيوم مع أنيون أوكسالات: الاختبارين موجبين والزوج ده هو الدليل"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 3: aldehydes",
+   "ar": "البوابة 3: الألدهيدات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Formaldehyde",
+     "فورمالدهيد",
+     "An aqueous liquid · sodium nitroprusside is negative · the formaldehyde test gives crimson-red, and that is its identifying test",
+     "سائل مائي · النيتروبروسيد سالب · واختبار الفورمالدهيد بيدي قرمزي أحمر وهو اختباره المميز"
+    ],
+    [
+     "Benzaldehyde",
+     "بنزالدهيد",
+     "An oily liquid in a separate phase · left in air it autoxidises to benzoic acid, white crystals",
+     "سائل زيتي في طور منفصل · لو سيبته في الهوا بيتأكسد لحمض البنزويك، بلورات بيضاء"
+    ],
+    [
+     "Autoxidation",
+     "الأوتوأكسدة",
+     "2 C6H5CHO + O2 gives 2 C6H5COOH · white crystals are the stamp",
+     "2 بنزالدهيد + أكسجين يعطي 2 حمض بنزويك · والبلورات البيضاء هي الختم"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs2-benzoic.jpg",
+   "cap": "White crystals of benzoic acid: what benzaldehyde leaves behind when it stands in air.",
+   "capAr": "بلورات بيضاء من حمض البنزويك: اللي البنزالدهيد بيسيبه لما يقف في الهوا."
+  },
+  {
+   "t": "h",
+   "en": "Gate 4: ketones",
+   "ar": "البوابة 4: الكيتونات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Acetone is the ketone in this file",
+     "الأسيتون هو الكيتون في الملف ده"
+    ],
+    [
+     "Sodium nitroprusside: 1 mL of the reagent, and a red colour is positive for acetone",
+     "نيتروبروسيد الصوديوم: 1 مل كاشف، واللون الأحمر موجب للأسيتون"
+    ],
+    [
+     "Iodoform: iodine reagent plus 10% NaOH dropwise, warm gently, yellow turbidity is positive",
+     "الأيودوفورم: كاشف يود مع هيدروكسيد 10% نقطة نقطة، سخّن برفق، والعكارة الصفراء موجبة"
+    ],
+    [
+     "A red nitroprusside and a yellow iodoform together confirm acetone",
+     "الأحمر مع النيتروبروسيد والأصفر مع الأيودوفورم مع بعض بيأكدوا الأسيتون"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 5: alcohols",
+   "ar": "البوابة 5: الكحولات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Carbonate is negative, so it is not an acid",
+     "الكربونات سالبة، يعني مش حمض"
+    ],
+    [
+     "Nitroprusside is negative, so it is not acetone",
+     "النيتروبروسيد سالب، يعني مش أسيتون"
+    ],
+    [
+     "The formaldehyde test is negative, so it is not formaldehyde",
+     "اختبار الفورمالدهيد سالب، يعني مش فورمالدهيد"
+    ],
+    [
+     "Iodoform decides: no turbidity is methanol, yellow turbidity is ethanol",
+     "الأيودوفورم بيحسم: مفيش عكارة ميثانول، وعكارة صفراء إيثانول"
+    ],
+    [
+     "Ethanol oxidises to ethanal first, and ethanal is what gives the iodoform",
+     "الإيثانول بيتأكسد لإيثانال الأول، والإيثانال هو اللي بيدي الأيودوفورم"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Test",
+    "Methanol / Ethanol"
+   ],
+   "headAr": [
+    "الاختبار",
+    "ميثانول / إيثانول"
+   ],
+   "rows": [
+    [
+     "Sodium carbonate",
+     "negative for both",
+     "كربونات الصوديوم",
+     "سالب للاتنين"
+    ],
+    [
+     "Sodium nitroprusside",
+     "negative for both",
+     "نيتروبروسيد",
+     "سالب للاتنين"
+    ],
+    [
+     "Formaldehyde test",
+     "negative for both",
+     "اختبار الفورمالدهيد",
+     "سالب للاتنين"
+    ],
+    [
+     "Iodoform",
+     "no turbidity for methanol, yellow turbidity for ethanol",
+     "الأيودوفورم",
+     "مفيش عكارة للميثانول، وعكارة صفراء للإيثانول"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The whole tree on one line",
+   "ar": "الشجرة كلها في سطر"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Effervescence with carbonate: carboxylic acid",
+     "فوران مع الكربونات: حمض كربوكسيلي"
+    ],
+    [
+     "Liquid acid: KMnO4 separates formic from acetic",
+     "حمض سائل: البرمنجنات بيفرّق الفورميك من الأسيتيك"
+    ],
+    [
+     "Solid acid: CaCl2 gives oxalic, FeCl3 and formaldehyde give salicylic",
+     "حمض صلب: الكالسيوم للأوكساليك، والحديديك والفورمالدهيد للساليسيليك"
+    ],
+    [
+     "No effervescence: salt, aldehyde, ketone or alcohol, and nitroprusside plus iodoform place it",
+     "مفيش فوران: ملح أو ألدهيد أو كيتون أو كحول، والنيتروبروسيد والأيودوفورم بيحددوا"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Skipping the physical exam",
+   "State, colour, odour, solubility and litmus narrow the unknown before any reagent is spent.",
+   "الحالة واللون والرائحة والذوبان وعباد الشمس بيضيّقوا الاحتمالات قبل صرف أي كاشف."
+  ],
+  [
+   "Reading the FeCl3 violet as permanganate",
+   "The violet here is the solution colour, not the permanganate violet that fades.",
+   "البنفسجي هنا لون المحلول مش بنفسجي البرمنجنات اللي بيختفي."
+  ],
+  [
+   "Adding permanganate before the carbonate",
+   "The carbonate neutralises the acid first, because permanganate needs an alkaline medium.",
+   "الكربونات بتخلص على الحمض الأول لأن البرمنجنات محتاجة وسط قلوي."
+  ],
+  [
+   "Calling benzaldehyde's white crystals a test result",
+   "They come from autoxidation to benzoic acid when it stands in air.",
+   "بنتيجة أوتوأكسدة لحمض البنزويك لما يقف في الهوا."
+  ],
+  [
+   "Skipping the ammonium test on a salt",
+   "The salt has two halves, so both the cation and the anion need their own stamp.",
+   "الملح نصفين، فالكاتيون والأنيون كل واحد محتاج ختمه."
+  ],
+  [
+   "Using iodoform before excluding acetone",
+   "Iodoform is positive for acetone too, so nitroprusside must come first.",
+   "الأيودوفورم موجب للأسيتون كمان، فالنيتروبروسيد لازم ييجي الأول."
+  ]
+ ],
+ "flash": [
+  [
+   "Which test proves a carboxylic acid?",
+   "أنهي اختبار يثبت الحمض الكربوكسيلي؟",
+   "Sodium carbonate: effervescence is the entry stamp.",
+   "كربونات الصوديوم: الفوران هو ختم الدخول."
+  ],
+  [
+   "How do you separate formic from acetic?",
+   "إزاي تفرّق الفورميك من الأسيتيك؟",
+   "Alkaline KMnO4: purple fades with brown precipitate is formic; purple persists is acetic.",
+   "برمنجنات قلوية: البنفسجي يبهت مع راسب بني فورميك، ويفضل أسيتيك."
+  ],
+  [
+   "What confirms salicylic acid?",
+   "إيه اللي يأكد الساليسيليك؟",
+   "Violet with FeCl3, then crimson-red with the formaldehyde test.",
+   "بنفسجي بالحديديك ثم قرمزي بالفورمالدهيد."
+  ],
+  [
+   "What does nitroprusside red mean?",
+   "الأحمر مع النيتروبروسيد معناه إيه؟",
+   "Acetone; no red points to formaldehyde or an alcohol.",
+   "أسيتون، ومفيش أحمر يعني فورمالدهيد أو كحول."
+  ],
+  [
+   "What separates methanol from ethanol?",
+   "إيه اللي يفرّق الميثانول من الإيثانول؟",
+   "Iodoform: yellow turbidity is ethanol, none is methanol.",
+   "الأيودوفورم: عكارة صفراء إيثانول، ومفيش عتامة ميثانول."
+  ],
+  [
+   "What do white crystals on standing benzaldehyde mean?",
+   "البلورات البيضاء على البنزالدهيد معناها إيه؟",
+   "Autoxidation to benzoic acid.",
+   "أوتوأكسدة لحمض البنزويك."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Effervescence with sodium carbonate means",
+   "qAr": "الفوران مع كربونات الصوديوم يعني",
+   "opts": [
+    "ketone",
+    "alcohol",
+    "carboxylic acid",
+    "aldehyde"
+   ],
+   "optAr": [
+    "كيتون",
+    "كحول",
+    "حمض كربوكسيلي",
+    "ألدهيد"
+   ],
+   "a": 2,
+   "ex": "Effervescence is the gate stamp for acids.",
+   "exAr": "الفوران هو ختم بوابة الأحماض."
+  },
+  {
+   "q": "Purple KMnO4 persists with no brown precipitate. The acid is",
+   "qAr": "البنفسجي بيفضل بدون راسب بني. الحمض",
+   "opts": [
+    "salicylic acid",
+    "formic acid",
+    "oxalic acid",
+    "acetic acid"
+   ],
+   "optAr": [
+    "ساليسيليك",
+    "فورميك",
+    "أوكساليك",
+    "أسيتيك"
+   ],
+   "a": 3,
+   "ex": "Formic acid fades the purple and gives a brown precipitate.",
+   "exAr": "الفورميك بيبهت البنفسجي وبيدي راسب بني."
+  },
+  {
+   "q": "White precipitate with CaCl2 in the cold means",
+   "qAr": "راسب أبيض بالكالسيوم على البارد يعني",
+   "opts": [
+    "acetic acid",
+    "salicylic acid",
+    "oxalic acid",
+    "benzoic acid"
+   ],
+   "optAr": [
+    "أسيتيك",
+    "ساليسيليك",
+    "أوكساليك",
+    "بنزويك"
+   ],
+   "a": 2,
+   "ex": "Oxalate gives the white precipitate in the cold.",
+   "exAr": "الأوكسالات بتدي الراسب الأبيض على البارد."
+  },
+  {
+   "q": "Red colour with sodium nitroprusside means",
+   "qAr": "اللون الأحمر مع النيتروبروسيد يعني",
+   "opts": [
+    "benzaldehyde",
+    "acetone",
+    "ethanol",
+    "formaldehyde"
+   ],
+   "optAr": [
+    "بنزالدهيد",
+    "أسيتون",
+    "إيثانول",
+    "فورمالدهيد"
+   ],
+   "a": 1,
+   "ex": "Red is the acetone stamp; formaldehyde and alcohols are negative.",
+   "exAr": "الأحمر ختم الأسيتون، والفورمالدهيد والكحولات سالبة."
+  },
+  {
+   "q": "Yellow turbidity in the iodoform test means",
+   "qAr": "العكارة الصفراء في الأيودوفورم تعني",
+   "opts": [
+    "formaldehyde",
+    "ethanol",
+    "methanol",
+    "acetone only"
+   ],
+   "optAr": [
+    "فورمالدهيد",
+    "إيثانول",
+    "ميثانول",
+    "أسيتون بس"
+   ],
+   "a": 1,
+   "ex": "Ethanol oxidises to ethanal and gives the yellow iodoform.",
+   "exAr": "الإيثانول بيتأكسد لإيثانال وبيدي الأيودوفورم الأصفر."
+  },
+  {
+   "q": "Benzaldehyde standing in air gives white crystals of",
+   "qAr": "البنزالدهيد في الهوا بيدي بلورات بيضاء من",
+   "opts": [
+    "ammonium oxalate",
+    "benzyl alcohol",
+    "oxalic acid",
+    "benzoic acid"
+   ],
+   "optAr": [
+    "أوكسالات أمونيوم",
+    "كحول بنزيلي",
+    "أوكساليك",
+    "حمض البنزويك"
+   ],
+   "a": 3,
+   "ex": "Autoxidation turns it into benzoic acid.",
+   "exAr": "الأوتوأكسدة بتحوله لحمض البنزويك."
+  }
+ ]
 }
 };
