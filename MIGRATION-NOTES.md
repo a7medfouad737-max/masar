@@ -308,3 +308,8 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l8&v=72
 - RIGHTS IS COMPLETE: l1, l2, l3, l4, l6, l7, l8 (7 of 7 in the library; there is no l5).
 - Remaining site work: infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
+
+## infection-l1 — Infection Control, Lecture 1 (Defend the Castle) — published, v=73
+- Build script `build_inf1.py`; 10 blocks: IPC and infection defined with the portals of entry and the ten-chapter course, the four aims of IPC measures, why it matters with the four basic measures, the six links of the chain one by one, direct against indirect transmission, the susceptible host and the malaria cycle; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l1&v=73
+- Remaining infection: l2, l3, l5, l6, l7, l8 (6). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
