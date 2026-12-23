@@ -19427,5 +19427,545 @@ const LESSONS = {
    "exAr": "الأوتوأكسدة بتحوله لحمض البنزويك."
   }
  ]
+},
+"chem-s3": {
+ "titleAr": "الكيمياء التحليلية — سكشن 1",
+ "detail": "Analytical Chemistry Section 1: what analytical chemistry is, qualitative against quantitative analysis, the solution with its solute and solvent, and concentration by molarity, molality and the percentage trio, each with a worked example",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Analytical chemistry at the Solution Café: what the branch does, the two kinds of analysis, the solution with its solute and solvent, then the three concentration units the section explains — molarity, molality and the percentage trio — each with its formula and a worked example.",
+   "ar": "الكيمياء التحليلية في مقهى المحاليل: الفرع بيعمل إيه، ونوعين التحليل، والمحلول بمذابه ومذيبه، وبعدها وحدات التركيز التلاتة اللي السكشن بيشرحها — المولارية والمولالية والتركيز المئوي — كل واحدة بقانونها ومثال محلول."
+  },
+  {
+   "t": "h",
+   "en": "What analytical chemistry is",
+   "ar": "يعني إيه كيمياء تحليلية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Analytical chemistry",
+     "الكيمياء التحليلية",
+     "The branch of chemistry concerned with identifying and determining the chemical composition of substances",
+     "فرع من الكيمياء بيهتم بتعرّف وتحديد التركيب الكيميائي للمواد"
+    ],
+    [
+     "Identification",
+     "التعرّف",
+     "Finding out what is present in the sample",
+     "معرفة إيه الموجود في العينة"
+    ],
+    [
+     "Determination",
+     "التحديد",
+     "Measuring how much, or the concentration, of a substance",
+     "قياس قد إيه، أو تركيز مادة معينة"
+    ],
+    [
+     "Qualitative analysis",
+     "التحليل النوعي",
+     "Identifies the substances present · the question is what is there? · e.g. detecting Cl- or identifying glucose",
+     "بيعرف المواد الموجودة · والسؤال إيه الموجود؟ · زي الكشف عن الكلوريد أو الجلوكوز"
+    ],
+    [
+     "Quantitative analysis",
+     "التحليل الكمي",
+     "Determines the amount or concentration of a substance · the question is how much?",
+     "بيحدد الكمية أو التركيز · والسؤال قد إيه؟"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Type",
+    "Its question"
+   ],
+   "headAr": [
+    "النوع",
+    "سؤاله"
+   ],
+   "rows": [
+    [
+     "Qualitative",
+     "What is present? Detection of Cl-, identification of glucose",
+     "النوعي",
+     "إيه الموجود؟ الكشف عن الكلوريد أو الجلوكوز"
+    ],
+    [
+     "Quantitative",
+     "How much is there? The concentration of a substance in a sample",
+     "الكمي",
+     "قد إيه؟ تركيز مادة في العينة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The solution, solute and solvent",
+   "ar": "المحلول والمذاب والمذيب"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Solution",
+     "المحلول",
+     "A homogeneous mixture of two or more substances, made of a solute and a solvent",
+     "خليط متجانس من مادتين أو أكتر، مكوّن من مذاب ومذيب"
+    ],
+    [
+     "Solute",
+     "المذاب",
+     "The substance that is dissolved in the solvent",
+     "المادة اللي بتدوب في المذيب"
+    ],
+    [
+     "Solvent",
+     "المذيب",
+     "The substance that dissolves the solute",
+     "المادة اللي بتذيّب المذاب"
+    ],
+    [
+     "Concentration",
+     "التركيز",
+     "The amount of solute dissolved in a specific amount of solution",
+     "كمية المذاب الدايبة في كمية معينة من المحلول"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs3-salt.jpg",
+   "cap": "Table salt crystals: the solute of the file's own examples.",
+   "capAr": "بلورات ملح الطعام: المذاب في أمثلة الملف نفسه."
+  },
+  {
+   "t": "text",
+   "en": "Five ways express concentration in the file: molarity, molality, percentage, ppm and normality. This section explains the first three and only names the last two.",
+   "ar": "الملف بيذكر خمس طرق للتعبير عن التركيز: المولارية والمولالية والنسبة المئوية والمليوني والنورمالية. السكشن بيشرح التلاتة الأولى وبيذكر الأخيرتين بالاسم بس."
+  },
+  {
+   "t": "h",
+   "en": "Molarity",
+   "ar": "المولارية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Molarity M",
+     "المولارية",
+     "The number of moles of solute in one liter of solution · unit mol/L",
+     "عدد مولات المذاب في لتر واحد من المحلول · والوحدة مول لكل لتر"
+    ],
+    [
+     "The symbols",
+     "الرموز",
+     "M is molarity, n is moles of solute, V is the volume of the SOLUTION in liters, and MW is the molar mass",
+     "M المولارية، وn المولات، وV حجم المحلول باللتر، وMW الكتلة المولية"
+    ],
+    [
+     "Moles from weight",
+     "المولات من الوزن",
+     "n = W ÷ MW, where W is grams of solute",
+     "المواد = الوزن بالجرام ÷ الكتلة المولية"
+    ],
+    [
+     "The combined formula",
+     "القانون المجمع",
+     "M = W ÷ (MW × V in liters)",
+     "المولارية = الوزن ÷ (الكتلة المولية × الحجم باللتر)"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Convert the volume: V in liters = mL ÷ 1000",
+     "حوّل الحجم: اللتر = الملليلتر ÷ 1000"
+    ],
+    [
+     "Find the moles: n = W ÷ MW",
+     "هات المولات: n = W ÷ MW"
+    ],
+    [
+     "Divide: M = n ÷ V in liters",
+     "اقسم: المولارية = n ÷ الحجم باللتر"
+    ],
+    [
+     "Write the unit with the answer: mol/L",
+     "اكتب الوحدة مع الإجابة: مول لكل لتر"
+    ],
+    [
+     "Example: 5.85 g NaCl in 500 mL with MW 58.5 gives 0.1 mol in 0.5 L = 0.2 M",
+     "مثال: 5.85 جرام ملح في 500 مل بكتلة مولية 58.5 تعطي 0.1 مول في 0.5 لتر = 0.2 مولار"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The volume is always the volume of the whole solution, in liters, not milliliters of water added.",
+   "ar": "الحجم دايمًا حجم المحلول كله باللتر، مش ملليلترات الماء المضافة."
+  },
+  {
+   "t": "h",
+   "en": "Molality",
+   "ar": "المولالية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Molality m",
+     "المولالية",
+     "The number of moles of solute in one kilogram of SOLVENT · unit mol/kg",
+     "عدد مولات المذاب في كيلوجرام واحد من المذيب · والوحدة مول لكل كيلوجرام"
+    ],
+    [
+     "The symbols",
+     "الرموز",
+     "m is molality, n is moles, s is the mass of solvent in kg, W the solute weight and MW its molar mass",
+     "m المولالية، وn المولات، وs كتلة المذيب بالكيلوجرام، وW وزن المذاب وMW كتلته المولية"
+    ],
+    [
+     "The combined formula",
+     "القانون المجمع",
+     "m = W ÷ (MW × s in kg)",
+     "المولالية = الوزن ÷ (الكتلة المولية × كتلة المذيب بالكيلوجرام)"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "18 g glucose with MW 180 gives 0.1 mol",
+     "18 جرام جلوكوز بكتلة مولية 180 تعطي 0.1 مول"
+    ],
+    [
+     "200 g of water is 200 ÷ 1000 = 0.2 kg of solvent",
+     "200 جرام ماء = 0.2 كيلوجرام مذيب"
+    ],
+    [
+     "m = 0.1 ÷ 0.2 = 0.5 mol/kg",
+     "المولالية = 0.1 ÷ 0.2 = 0.5 مول لكل كيلوجرام"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Molarity M",
+    "Molality m"
+   ],
+   "headAr": [
+    "المولارية",
+    "المولالية"
+   ],
+   "rows": [
+    [
+     "M = n ÷ V in liters",
+     "m = n ÷ s in kilograms",
+     "المولارية = n ÷ الحجم باللتر",
+     "المولالية = n ÷ كتلة المذيب بالكيلوجرام"
+    ],
+    [
+     "Divides by the volume of the whole solution",
+     "Divides by the mass of the solvent alone",
+     "القسمة على حجم المحلول كله",
+     "القسمة على كتلة المذيب لوحده"
+    ],
+    [
+     "Unit mol/L",
+     "Unit mol/kg",
+     "الوحدة مول لكل لتر",
+     "الوحدة مول لكل كيلوجرام"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Percentage concentration",
+   "ar": "التركيز المئوي"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Type",
+    "What makes 100"
+   ],
+   "headAr": [
+    "النوع",
+    "اللي بيساوي 100"
+   ],
+   "rows": [
+    [
+     "% w/v",
+     "Grams of solute per 100 mL of solution · 10 g NaCl in 100 mL gives 10%",
+     "وزن/حجم",
+     "جرام مذاب لكل 100 مل محلول · 10 جرام في 100 مل تعطي 10%"
+    ],
+    [
+     "% v/v",
+     "mL of solute per 100 mL of solution · 30 mL ethanol with 70 mL water gives 30%",
+     "حجم/حجم",
+     "مل مذاب لكل 100 مل محلول · 30 مل إيثانول مع 70 مل ماء تعطي 30%"
+    ],
+    [
+     "% w/w",
+     "Grams of solute per 100 g of solution · 5 g NaCl in 100 g gives 5%",
+     "وزن/وزن",
+     "جرام مذاب لكل 100 جرام محلول · 5 جرام في 100 جرام تعطي 5%"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs3-lab.jpg",
+   "cap": "Beakers of known volume: the volume in every formula is measured, not guessed.",
+   "capAr": "بيشرات بحجوم معروفة: الحجم في كل قانون بيتقاس مش بيتخمّن."
+  },
+  {
+   "t": "warn",
+   "en": "For % w/v the bottom is 100 mL of solution, not 100 mL of solvent; the solvent only fills the rest.",
+   "ar": "في وزن/حجم المقام 100 مل محلول مش 100 مل مذيب، والمذيب بيكمل الباقي بس."
+  },
+  {
+   "t": "h",
+   "en": "Formula bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Moles from weight",
+     "المولات من الوزن",
+     "n = W ÷ MW",
+     "المواد = الوزن ÷ الكتلة المولية"
+    ],
+    [
+     "Molarity",
+     "المولارية",
+     "M = n ÷ V in liters = W ÷ (MW × V)",
+     "المولارية = n ÷ الحجم باللتر"
+    ],
+    [
+     "Molality",
+     "المولالية",
+     "m = n ÷ s in kg = W ÷ (MW × s)",
+     "المولالية = n ÷ كتلة المذيب بالكيلوجرام"
+    ],
+    [
+     "% w/v",
+     "وزن/حجم",
+     "(grams of solute ÷ mL of solution) × 100",
+     "(جرام المذاب ÷ مل المحلول) × 100"
+    ],
+    [
+     "% v/v",
+     "حجم/حجم",
+     "(mL of solute ÷ mL of solution) × 100",
+     "(مل المذاب ÷ مل المحلول) × 100"
+    ],
+    [
+     "% w/w",
+     "وزن/وزن",
+     "(grams of solute ÷ grams of solution) × 100",
+     "(جرام المذاب ÷ جرام المحلول) × 100"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Mixing qualitative with quantitative",
+   "Qualitative asks what is present; quantitative asks how much.",
+   "النوعي بيسأل إيه الموجود، والكمي قد إيه."
+  ],
+  [
+   "Swapping solute and solvent",
+   "The solute is dissolved; the solvent does the dissolving.",
+   "المذاب بيدوب والمذيب بيذيّب."
+  ],
+  [
+   "Putting milliliters into the molarity formula",
+   "V must be in liters: divide mL by 1000 first.",
+   "الحجم لازم باللتر: اقسم الملليلتر على 1000 الأول."
+  ],
+  [
+   "Dividing molality by solution volume",
+   "Molality divides by the mass of solvent in kilograms.",
+   "المولالية بتقسم على كتلة المذيب بالكيلوجرام."
+  ],
+  [
+   "Using 100 mL of solvent for % w/v",
+   "The bottom is 100 mL of the whole solution.",
+   "المقام 100 مل من المحلول كله."
+  ],
+  [
+   "Forgetting the times 100",
+   "Every percentage multiplies the ratio by 100.",
+   "كل نسبة مئوية بتضرب النسبة في 100."
+  ]
+ ],
+ "flash": [
+  [
+   "What does analytical chemistry do?",
+   "الكيمياء التحليلية بتعمل إيه؟",
+   "It identifies and determines the chemical composition of substances.",
+   "بتعرّف وتحدد التركيب الكيميائي للمواد."
+  ],
+  [
+   "Which analysis answers how much?",
+   "أنهي تحليل بيجاوب قد إيه؟",
+   "Quantitative analysis.",
+   "التحليل الكمي."
+  ],
+  [
+   "What is molarity?",
+   "إيه هي المولارية؟",
+   "Moles of solute per liter of solution, unit mol/L.",
+   "مولات المذاب لكل لتر محلول، والوحدة مول لكل لتر."
+  ],
+  [
+   "What is molality?",
+   "إيه هي المولالية؟",
+   "Moles of solute per kilogram of solvent, unit mol/kg.",
+   "مولات المذاب لكل كيلوجرام مذيب."
+  ],
+  [
+   "How do you find moles from weight?",
+   "إزاي تجيب المولات من الوزن؟",
+   "n = W ÷ MW.",
+   "المواد = الوزن ÷ الكتلة المولية."
+  ],
+  [
+   "Which percentage uses grams for both sides?",
+   "أنهي نسبة مئوية بالجرام على الجانبين؟",
+   "% w/w: grams of solute per 100 g of solution.",
+   "وزن/وزن: جرام مذاب لكل 100 جرام محلول."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Identification of glucose in a sample is",
+   "qAr": "التعرف على الجلوكوز في عينة هو",
+   "opts": [
+    "molality",
+    "molarity",
+    "quantitative analysis",
+    "qualitative analysis"
+   ],
+   "optAr": [
+    "مولالية",
+    "مولارية",
+    "تحليل كمي",
+    "تحليل نوعي"
+   ],
+   "a": 3,
+   "ex": "It identifies what is present, which is qualitative.",
+   "exAr": "بيعرف إيه الموجود، وده نوعي."
+  },
+  {
+   "q": "Molarity is moles of solute per",
+   "qAr": "المولارية مولات المذاب لكل",
+   "opts": [
+    "liter of solution",
+    "100 g of solution",
+    "liter of solvent",
+    "kilogram of solvent"
+   ],
+   "optAr": [
+    "لتر محلول",
+    "100 جرام محلول",
+    "لتر مذيب",
+    "كيلوجرام مذيب"
+   ],
+   "a": 0,
+   "ex": "The denominator is the volume of the whole solution in liters.",
+   "exAr": "المقام حجم المحلول كله باللتر."
+  },
+  {
+   "q": "5.85 g NaCl (MW 58.5) in 500 mL of solution gives",
+   "qAr": "5.85 جرام ملح (58.5) في 500 مل محلول تعطي",
+   "opts": [
+    "2 M",
+    "0.1 M",
+    "0.2 M",
+    "0.02 M"
+   ],
+   "optAr": [
+    "2 مولار",
+    "0.1 مولار",
+    "0.2 مولار",
+    "0.02 مولار"
+   ],
+   "a": 2,
+   "ex": "0.1 mol in 0.5 L gives 0.2 M.",
+   "exAr": "0.1 مول في 0.5 لتر = 0.2 مولار."
+  },
+  {
+   "q": "18 g glucose (MW 180) in 200 g water gives molality",
+   "qAr": "18 جرام جلوكوز (180) في 200 جرام ماء تعطي مولالية",
+   "opts": [
+    "0.5 mol/kg",
+    "2 mol/kg",
+    "0.1 mol/kg",
+    "0.9 mol/kg"
+   ],
+   "optAr": [
+    "0.5 مول لكل كيلوجرام",
+    "2 مول لكل كيلوجرام",
+    "0.1 مول لكل كيلوجرام",
+    "0.9 مول لكل كيلوجرام"
+   ],
+   "a": 0,
+   "ex": "0.1 mol over 0.2 kg of solvent gives 0.5 mol/kg.",
+   "exAr": "0.1 مول على 0.2 كيلوجرام = 0.5."
+  },
+  {
+   "q": "10 g NaCl in 100 mL of solution is",
+   "qAr": "10 جرام ملح في 100 مل محلول تعني",
+   "opts": [
+    "10% w/w",
+    "10% v/v",
+    "1% w/v",
+    "10% w/v"
+   ],
+   "optAr": [
+    "10% وزن/وزن",
+    "10% حجم/حجم",
+    "1% وزن/حجم",
+    "10% وزن/حجم"
+   ],
+   "a": 3,
+   "ex": "Grams per 100 mL of solution is % w/v.",
+   "exAr": "جرام لكل 100 مل محلول هي وزن/حجم."
+  },
+  {
+   "q": "30 mL ethanol with 70 mL water gives",
+   "qAr": "30 مل إيثانول مع 70 مل ماء تعطي",
+   "opts": [
+    "70% v/v",
+    "30% v/v",
+    "3% v/v",
+    "30% w/v"
+   ],
+   "optAr": [
+    "70% حجم/حجم",
+    "30% حجم/حجم",
+    "3% حجم/حجم",
+    "30% وزن/حجم"
+   ],
+   "a": 1,
+   "ex": "Volume of solute over total volume times 100.",
+   "exAr": "حجم المذاب على الحجم الكلي في 100."
+  }
+ ]
 }
 };
