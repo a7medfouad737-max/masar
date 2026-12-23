@@ -226,3 +226,9 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-q2&v=57
 - CHEMISTRY IS COMPLETE: l1, l2, l3, s1, s2, s3, s4, q1, q2 (9 of 9).
 - Next subjects: quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l1 — Introduction to Quality, Lecture 1 (The Quality Studio) — published, v=58
+- Build script `build_qual1.py`; 20 blocks: the course card (title, 2 credit hours, East Port Said National University, 2025/2026), the general objectives, the four ILO categories, what quality means with the three habits (develop, simplify, protect), service quality and the two customer rules, the human element, the four pioneers, Crosby against Juran, Juran's trilogy, PDCA and PDSA, and why quality; 6 mistakes, 6 flashcards, 6-question exam.
+- The source deck is Arabic-only, so every line here carries an English line above its Arabic line, as the site requires.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l1&v=58
+- Remaining quality: l2..l8 (7). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
