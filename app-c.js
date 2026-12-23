@@ -110,7 +110,7 @@
       <nav class="dnav">
         <a class="ditem" href="index.html"><span class="di">⌂</span><span>الرئيسية</span></a>
         <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
-        <a class="ditem" href="index.html#review"><span class="di">↻</span><span>مراجعة سريعة</span></a>
+        <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
       </nav>
       <div class="dsep">المواد</div>
       <nav class="dnav">
