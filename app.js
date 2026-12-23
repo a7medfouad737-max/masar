@@ -88,7 +88,7 @@
         <div class="hero-row">
           ${ringHTML(term, 96)}
           <div class="hero-facts">
-            <div><span class="dot"></span>خلصت <b>${ar(Object.keys(S.done).length)}</b> من ${ar(FILES.length)} ملف</div>
+            <div><span class="dot"></span>خلصت <b><bdi dir="ltr">${ar(Object.keys(S.done).length)}</bdi></b> من <bdi dir="ltr">${ar(FILES.length)}</bdi> ملف</div>
             <div><span class="dot"></span><b>${ar(SUBJECTS.length)}</b> مواد في الترم</div>
             <div><span class="dot"></span>آخر مادة: <b>${lastSubjectName()}</b></div>
           </div>
@@ -239,7 +239,7 @@
     $('#lhead').innerHTML = `
       <a class="back" href="subject.html?subject=${f.subject}">→ ${s.name}</a>
       <div class="lhead">
-        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} ${ar(pos + 1)} من ${ar(siblings.length)}</div>
+        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} <bdi dir="ltr">${ar(pos + 1)}/${ar(siblings.length)}</bdi></div>
         <h1>${f.title}</h1>
         <div class="meta">
           <span class="chip">${s.name}</span>
@@ -351,7 +351,7 @@
       if (i >= Q.length) return finish();
       const q = Q[i];
       host.innerHTML = `
-        <div class="qtop"><span>سؤال ${ar(i + 1)} من ${ar(Q.length)}</span><span>النتيجة ${ar(score)}</span></div>
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
         <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
