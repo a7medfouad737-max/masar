@@ -99,24 +99,91 @@
     </footer>`;
   }
 
+
+  /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
+  function drawerHTML() {
+    const subs = SUBJECTS.filter(s => filesOf(s.id).length);
+    return `<div class="scrim" id="scrim"></div>
+    <aside class="drawer" id="drawer" aria-hidden="true">
+      <div class="dhead"><span class="dlogo">مسار</span><button class="dclose" id="dclose">✕</button></div>
+      <nav class="dnav">
+        <a class="ditem" href="index.html"><span class="di">⌂</span><span>الرئيسية</span></a>
+        <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
+        <a class="ditem" href="index.html#review"><span class="di">↻</span><span>مراجعة سريعة</span></a>
+      </nav>
+      <div class="dsep">المواد</div>
+      <nav class="dnav">
+        ${subs.map(s => `<a class="ditem" href="subject.html?subject=${s.id}">
+          <span class="di" style="background:${s.color}">${GLYPH[s.id] || '●'}</span>
+          <span>${s.name}</span>
+          <span class="dp">${ar(subjPct(s.id))}%</span></a>`).join('')}
+      </nav>
+      <div class="dfoot">صنعه أحمد فؤاد</div>
+    </aside>`;
+  }
+
+  function buildChrome() {
+    const host = document.createElement('div');
+    host.id = 'chrome';
+    host.innerHTML = `<header class="hdr">
+      <a class="hall" href="index.html">كل المواد</a>
+      <a class="hlogo" href="index.html">مسار</a>
+      <button class="burger" id="burger" aria-label="القائمة">☰</button>
+    </header>` + drawerHTML();
+    document.body.insertBefore(host, document.body.firstChild);
+
+    const drawer = $('#drawer'), scrim = $('#scrim');
+    const open = () => { document.body.classList.add('nav-open'); drawer.setAttribute('aria-hidden', 'false'); };
+    const close = () => { document.body.classList.remove('nav-open'); drawer.setAttribute('aria-hidden', 'true'); };
+    $('#burger').onclick = open;
+    $('#dclose').onclick = close;
+    scrim.onclick = close;
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  }
+
+  /* ---------------- الرئيسية (مرحلة ب٢) ---------------- */
+  function stripHTML() {
+    return SUBJECTS.filter(s => filesOf(s.id).length).map(s => {
+      const p = subjPct(s.id);
+      return `<a class="chip-sub" href="subject.html?subject=${s.id}" style="--c:${s.color}">
+        <span class="ci">${GLYPH[s.id] || '●'}</span>
+        <span class="cn">${s.name}</span>
+        <span class="cp">${ar(p)}%</span>
+      </a>`;
+    }).join('');
+  }
+
+  function latestHTML(n) {
+    const list = FILES.slice(0, n);
+    return list.map((f, i) => {
+      const s = subj(f.subject);
+      return `<a class="lec${S.done[f.id] ? ' done' : ''}" style="--c:${s.color}" href="lesson.html?subject=${f.subject}&id=${f.id}">
+        ${thumbHTML(f, i)}
+        <span class="body">
+          <span class="t">${f.title}</span>
+          <span class="s">${ar(f.slides)} سلايد · ${ar(((LESSONS[f.id] || {}).quiz || []).length)} سؤال</span>
+        </span>
+      </a>`;
+    }).join('');
+  }
+
   /* ---------------- home ---------------- */
   function renderHome() {
     const term = termPct();
     const hero = $('#hero');
     if (hero) {
-      hero.innerHTML = `<p class="kicker">أهلًا أحمد · ${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
-        <h1>تابع من حيث وقفت</h1>
-        <div class="hero-row">
-          ${ringHTML(term, 96)}
-          <div class="hero-facts">
-            <div><span class="dot"></span>خلصت <b><bdi dir="ltr">${ar(Object.keys(S.done).length)}</bdi></b> من <bdi dir="ltr">${ar(FILES.length)}</bdi> ملف</div>
-            <div><span class="dot"></span><b>${ar(SUBJECTS.length)}</b> مواد في الترم</div>
-            <div><span class="dot"></span>آخر مادة: <b>${lastSubjectName()}</b></div>
+      hero.innerHTML = `<div class="hero-card">
+        <div class="hc-top">
+          <div class="hc-hi">
+            <p class="kicker">أهلًا أحمد</p>
+            <div class="hc-date">${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</div>
           </div>
+          ${ringHTML(term, 84)}
         </div>
         <div class="tbar"><i style="width:${term}%"></i></div>
         <div class="tmeta">خلصت <b>${ar(Object.keys(S.done).length)}</b> من <b>${ar(FILES.length)}</b> ملف · ${ar(term)}%</div>
-        <a class="resume" href="${resumeHref()}">تابع من حيث وقفت ←</a>`;
+        <a class="resume" href="${resumeHref()}">تابع من حيث وقفت ←</a>
+      </div>`;
     }
 
     const st = $('#stats');
@@ -134,19 +201,18 @@
 
     const idx = $('#index');
     if (idx) {
-      idx.innerHTML = SUBJECTS.map(s => {
-        const fs = filesOf(s.id), p = subjPct(s.id);
-        return `<a class="subj" href="subject.html?subject=${s.id}">
-          <span class="num">${s.num}</span>
-          <span class="swatch" style="background:${s.color}"><span class="sg">${GLYPH[s.id] || '\u25CF'}</span></span>
-          <span class="body">
-            <span class="n">${s.name}</span>
-            <span class="m"><span>${s.code}</span><span>${fs.length ? ar(fs.length) + ' ملف' : 'لسه فاضي'}</span>${fs.length ? `<span class="p">${ar(p)}%</span>` : ''}</span>
-            <span class="bar"><i style="width:${p}%;background:${s.color}"></i></span>
-          </span>
-          <span class="go">›</span>
-        </a>`;
-      }).join('');
+      idx.className = 'strip';
+      idx.innerHTML = stripHTML();
+    }
+
+    const host = $('.wrap');
+    if (host && !document.getElementById('latest')) {
+      const sec = document.createElement('section');
+      sec.id = 'latest';
+      sec.innerHTML = `<div class="section-head v3"><h2>أحدث الدروس</h2><span>آخر ما نزل</span></div>
+        <div class="latest">${latestHTML(3)}</div>`;
+      const foot = host.querySelector('footer');
+      host.insertBefore(sec, foot || null);
     }
     wireSearch();
   }
@@ -549,6 +615,7 @@
 
   /* ---------------- boot ---------------- */
   const page = document.body.dataset.page;
+  buildChrome();
   if (page === 'home') renderHome();
   if (page === 'subject') renderSubject();
   if (page === 'lesson') renderLesson();
