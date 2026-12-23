@@ -363,3 +363,8 @@
 - Build script `build_anq1.py`, which parses the deck's text and emits one hidden-answer `qa` card per question; 59 blocks: the lead, a three-row guide (five stations, how to use it, the missing number 12), then five station headers with all 52 questions from Q1 to Q53, each keeping its options, its correct letter, the reason and the Arabic reason.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-q1&v=84
 - Remaining on the site: anatomy q2 (Final Revision) — 1 left. Everything else is published (61 of 62).
+
+## anatomy-q2 — Anatomy, Final Revision (138 solved questions) — published, v=85
+- Build script `build_anq2.py`, which parses the deck's text and emits one hidden-answer `qa` card per question; 145 blocks: the lead, a three-row guide (what is inside, how to use it, the per-system counts), then five system headers with all 138 questions — 79 multiple choice and 59 true or false — each keeping its options, its correct letter, the answer and the Arabic answer.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-q2&v=85
+- The library is complete: all 62 files are published on the site. Nothing left in the queue.
