@@ -9232,5 +9232,1619 @@ const LESSONS = {
    "exAr": "الوزن = الكتلة × عجلة الجذب."
   }
  ]
+},
+"mechanics-l2": {
+ "titleAr": "ميكانيكا 2 — القوى وتحليلها",
+ "detail": "Summit Line: Mechanics Lecture 2 — what a force is, the four forces, components, the free-body diagram, flat and 30° slope problems, with three solved practice problems and a ten-question exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lecture 2 in five stations: what a force is, the four common forces, splitting a tilted force into components, the free-body diagram, and the two worked problems — a box on a flat surface and a box on a 30° slope. Every station has its law, a solved example and the mistake that costs marks.",
+   "ar": "المحاضرة التانية في خمس محطات: إيه هي القوة، والقوى الأربعة الشائعة، وتحليل القوة المائلة لمركبتين، ومخطط الجسم الحر، والمسألتين المحلولتين — صندوق على سطح مستوي وصندوق على منحدر 30 درجة. كل محطة فيها القانون، ومثال محلول، والخطأ اللي بيضيع درجات."
+  },
+  {
+   "t": "h",
+   "en": "The route: five stations",
+   "ar": "خريطة المحاضرة: خمس محطات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Station 1 — what is a force",
+     "المحطة 1 — إيه هي القوة"
+    ],
+    [
+     "Station 2 — the four common forces",
+     "المحطة 2 — القوى الأربعة الشائعة"
+    ],
+    [
+     "Station 3 — resolving a force",
+     "المحطة 3 — تحليل القوة"
+    ],
+    [
+     "Station 4 — the free-body diagram",
+     "المحطة 4 — مخطط الجسم الحر"
+    ],
+    [
+     "Station 5 — the worked problems",
+     "المحطة 5 — المسائل المحلولة"
+    ],
+    [
+     "Banks and the final exam",
+     "البنوك والامتحان النهائي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "What a force is, and its unit",
+     "★★★",
+     "إيه هي القوة، ووحدتها"
+    ],
+    [
+     "★★★",
+     "Newton's second law, ΣF = m × a",
+     "★★★",
+     "قانون نيوتن التاني، القوة المحصلة = الكتلة × العجلة"
+    ],
+    [
+     "★★★",
+     "The four forces: W, N, f, T",
+     "★★★",
+     "القوى الأربعة: الوزن والعمودية والاحتكاك والشد"
+    ],
+    [
+     "★★★",
+     "Resolving a force into Fx and Fy",
+     "★★★",
+     "تحليل القوة لمركبتين"
+    ],
+    [
+     "★★",
+     "The free-body diagram steps",
+     "★★",
+     "خطوات مخطط الجسم الحر"
+    ],
+    [
+     "★★★",
+     "Flat surface and slope problems",
+     "★★★",
+     "مسائل السطح المستوي والمنحدر"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 1: what is a force",
+   "ar": "المحطة 1: إيه هي القوة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Force  F",
+     "القوة",
+     "A push or a pull that can change the motion or the shape of an object · a vector: magnitude and direction · unit: the newton (N)",
+     "دفع أو سحب بيقدر يغير حركة الجسم أو شكله · كمية متجهة: مقدار واتجاه · الوحدة: النيوتن (N)"
+    ],
+    [
+     "The net force  ΣF",
+     "القوة المحصلة",
+     "The sum of every force acting on the object, and the only thing that changes its motion",
+     "مجموع كل القوى المؤثرة على الجسم، وهي الحاجة الوحيدة اللي بتغير حركته"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Newton's second law: ΣF = m × a",
+     "قانون نيوتن التاني: القوة المحصلة = الكتلة × العجلة"
+    ],
+    [
+     "Add the forces first, then divide by the mass: a = ΣF ÷ m",
+     "اجمع القوى الأول، وبعدين اقسم على الكتلة: العجلة = المحصلة ÷ الكتلة"
+    ],
+    [
+     "ΣF in newtons, m in kilograms, a in m/s²",
+     "المحصلة بالنيوتن، والكتلة بالكيلوجرام، والعجلة بالمتر/ثانية تربيع"
+    ],
+    [
+     "Bigger net force means bigger acceleration for the same mass",
+     "قوة محصلة أكبر معناها عجلة أكبر لنفس الكتلة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Force is not mass. Mass is in kilograms and force is in newtons, so a 10 kg box is not a 10 N force, and writing kg where N belongs makes the whole answer wrong.",
+   "ar": "القوة مش الكتلة. الكتلة بالكيلوجرام والقوة بالنيوتن، فصندوق 10 كجم مش قوة 10 نيوتن، ولو كتبت كجم مكان نيوتن الإجابة كلها تبقى غلط."
+  },
+  {
+   "t": "h",
+   "en": "Station 2: the four common forces",
+   "ar": "المحطة 2: القوى الأربعة الشائعة"
+  },
+  {
+   "t": "fig",
+   "src": "m2-four-forces.jpg",
+   "cap": "One object, four arrows: the normal force up, the weight down, tension forward and friction backward.",
+   "capAr": "جسم واحد وأربع أسهم: العمودية لفوق، والوزن لتحت، والشد لقدام، والاحتكاك لورا."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Weight  W",
+     "الوزن",
+     "The pull of the Earth on the object, always downward · W = m·g with g ≈ 9.8 m/s²",
+     "شد الأرض للجسم، دايمًا لتحت · الوزن = الكتلة × g و g حوالي 9.8 متر/ثانية تربيع"
+    ],
+    [
+     "Normal force  N",
+     "القوة العمودية",
+     "The surface pushing back on the object, perpendicular to the surface · on a flat surface it balances the weight",
+     "السطح بيرد على الجسم بقوة عمودية عليه · وعلى سطح مستوي بتوازن الوزن"
+    ],
+    [
+     "Friction  f",
+     "الاحتكاك",
+     "Opposes the motion between two surfaces, acting along them against the motion",
+     "بيقاوم الحركة بين سطحين، وبيأثر على السطحين عكس الحركة"
+    ],
+    [
+     "Tension  T",
+     "الشد",
+     "A pull along a rope or a cable, towards the rope itself",
+     "سحب على طول حبل أو سلك، ناحية الحبل نفسه"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Force",
+    "Direction and law"
+   ],
+   "headAr": [
+    "القوة",
+    "الاتجاه والقانون"
+   ],
+   "rows": [
+    [
+     "Weight  W",
+     "downward · W = m·g",
+     "الوزن",
+     "لتحت · الوزن = الكتلة × g"
+    ],
+    [
+     "Normal  N",
+     "perpendicular to the surface · no formula of its own",
+     "العمودية",
+     "عمودية على السطح · من غير قانون خاص"
+    ],
+    [
+     "Friction  f",
+     "against the motion · between two surfaces",
+     "الاحتكاك",
+     "عكس الحركة · بين سطحين"
+    ],
+    [
+     "Tension  T",
+     "along the rope or cable · a pull",
+     "الشد",
+     "على طول الحبل أو السلك · سحب"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 3: resolving a force",
+   "ar": "المحطة 3: تحليل القوة لمركبتين"
+  },
+  {
+   "t": "fig",
+   "src": "m2-components.jpg",
+   "cap": "A 100 N force at 30° above the horizontal splits into 86.6 N across and 50 N up.",
+   "capAr": "قوة 100 نيوتن بزاوية 30 درجة فوق الأفقي بتتقسم لـ86.6 نيوتن أفقي و50 نيوتن رأسي."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Horizontal component  Fx",
+     "المركبة الأفقية",
+     "Fx = F cos θ, where θ is measured from the horizontal",
+     "المركبة الأفقية = القوة × جيب تمام الزاوية، والزاوية من الأفقي"
+    ],
+    [
+     "Vertical component  Fy",
+     "المركبة الرأسية",
+     "Fy = F sin θ, the part of the force along the vertical",
+     "المركبة الرأسية = القوة × جيب الزاوية، الجزء الرأسي من القوة"
+    ],
+    [
+     "The two together",
+     "المركبتين مع بعض",
+     "They do the same job as the one tilted force, at right angles to each other",
+     "بيعملوا نفس شغل القوة المائلة، ومتعامدتين على بعض"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Given F = 100 N at θ = 30° above the horizontal",
+     "المعطى: قوة 100 نيوتن بزاوية 30 درجة فوق الأفقي"
+    ],
+    [
+     "Fx = 100 × cos 30° = 100 × 0.866 = 86.6 N",
+     "المركبة الأفقية = 100 × 0.866 = 86.6 نيوتن"
+    ],
+    [
+     "Fy = 100 × sin 30° = 100 × 0.5 = 50 N",
+     "المركبة الرأسية = 100 × 0.5 = 50 نيوتن"
+    ],
+    [
+     "The two are at right angles and rebuild the same force",
+     "المركبتين متعامدتين وبيرجعوا نفس القوة الأصلية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Do not swap sin and cos. With the angle measured from the horizontal, the horizontal part takes cos and the vertical takes sin; swapping them gives 50 N instead of 86.6 N for the same force.",
+   "ar": "ماتبدلش الجيب بجيب التمام. الزاوية من الأفقي، فالأفقي بياخد جيب التمام والرأسي بياخد الجيب؛ والتبديل بيدي 50 بدل 86.6 لنفس القوة."
+  },
+  {
+   "t": "h",
+   "en": "Station 4: the free-body diagram",
+   "ar": "المحطة 4: مخطط الجسم الحر"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Draw the object as a simple box",
+     "ارسم الجسم على شكل مربع بسيط"
+    ],
+    [
+     "Draw every force acting on it as an arrow",
+     "ارسم كل قوة مؤثرة عليه على شكل سهم"
+    ],
+    [
+     "Choose the x and y axes, then resolve any tilted force",
+     "اختار محورين، وحلل أي قوة مائلة"
+    ],
+    [
+     "Apply ΣFx = m·ax and ΣFy = m·ay, one equation per axis",
+     "طبق معادلة كل محور على حدة"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "Draw all the forces first and calculate after. If you start calculating before the arrows are on the page, a force goes missing and the answer goes with it.",
+   "ar": "ارسم كل القوى الأول والحساب بعد كده. لو بدأت تحسب قبل ما الأسهم تترسم، قوة بتغيب والإجابة بتغيب معاها."
+  },
+  {
+   "t": "h",
+   "en": "Station 5: the two worked problems",
+   "ar": "المحطة 5: المسألتين المحلولتين"
+  },
+  {
+   "t": "fig",
+   "src": "m2-slope.jpg",
+   "cap": "On a 30° slope the weight splits into 49 N along the slope and 84.9 N into it, and the normal force equals the second part.",
+   "capAr": "على منحدر 30 درجة الوزن بيتقسم لـ49 نيوتن على المنحدر و84.9 نيوتن عمودي عليه، والعمودية بتساوي الجزء التاني."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Flat: m = 10 kg, push 30 N, friction 10 N",
+     "المستوي: الكتلة 10 كجم، دفع 30 نيوتن، احتكاك 10 نيوتن"
+    ],
+    [
+     "N = W = 10 × 9.8 = 98 N, and the vertical forces cancel",
+     "العمودية = الوزن = 98 نيوتن، والقوى الرأسية بيلغي بعضها"
+    ],
+    [
+     "ΣFx = 30 − 10 = 20 N, so a = 20 ÷ 10 = 2 m/s²",
+     "المحصلة الأفقية = 30 − 10 = 20 نيوتن، فالعجلة = 20 ÷ 10 = 2 متر/ثانية تربيع"
+    ],
+    [
+     "Slope: on a smooth 30° slope, W sin 30° = 98 × 0.5 = 49 N pulls it down",
+     "المنحدر: على منحدر أملس 30 درجة، مركبة الوزن على السطح = 98 × 0.5 = 49 نيوتن بتشده لتحت"
+    ],
+    [
+     "N = W cos 30° ≈ 84.9 N, and a = 49 ÷ 10 = 4.9 m/s²",
+     "العمودية = 84.9 نيوتن، والعجلة = 49 ÷ 10 = 4.9 متر/ثانية تربيع"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Aspect",
+    "Flat surface vs 30° slope"
+   ],
+   "headAr": [
+    "النقطة",
+    "السطح المستوي مقابل منحدر 30 درجة"
+   ],
+   "rows": [
+    [
+     "Normal force",
+     "flat: N = W = 98 N · slope: N = W cos θ = 84.9 N",
+     "القوة العمودية",
+     "مستوي: العمودية = الوزن = 98 · منحدر: العمودية = 84.9"
+    ],
+    [
+     "Force along the motion",
+     "flat: 30 − 10 = 20 N · slope: W sin θ = 49 N",
+     "القوة في اتجاه الحركة",
+     "مستوي: 20 نيوتن · منحدر: 49 نيوتن"
+    ],
+    [
+     "Acceleration",
+     "flat: 2 m/s² · slope: 4.9 m/s²",
+     "العجلة",
+     "مستوي: 2 · منحدر: 4.9"
+    ],
+    [
+     "What drives it",
+     "flat: the push minus the friction · slope: the weight part alone",
+     "اللي بيحركه",
+     "مستوي: الدفع ناقص الاحتكاك · منحدر: مركبة الوزن بس"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The practice problems, solved",
+   "ar": "مسائل التدريب محلولة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "m = 4 kg, push 20 N, friction 4 N: ΣF = 16 N, so a = 16 ÷ 4 = 4 m/s²",
+     "كتلة 4 كجم، دفع 20 نيوتن، احتكاك 4 نيوتن: المحصلة 16، فالعجلة = 4 متر/ثانية تربيع"
+    ],
+    [
+     "F = 80 N at 30°: Fx = 80 × 0.866 = 69.3 N, Fy = 80 × 0.5 = 40.0 N",
+     "قوة 80 نيوتن بزاوية 30: الأفقية 69.3 نيوتن، والرأسية 40.0 نيوتن"
+    ],
+    [
+     "m = 5 kg on a smooth 30° slope: W sin 30° = 49 N, so a = 49 ÷ 5 = 9.8 m/s²",
+     "كتلة 5 كجم على منحدر أملس 30: مركبة الوزن 49 نيوتن، فالعجلة = 49 ÷ 5 = 9.8 متر/ثانية تربيع"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Definitions bank",
+   "ar": "بنك التعريفات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Force",
+     "القوة",
+     "A push or a pull that can change the motion or the shape of an object",
+     "دفع أو سحب بيقدر يغير حركة الجسم أو شكله"
+    ],
+    [
+     "Weight",
+     "الوزن",
+     "The pull of the Earth on the object, always downward, W = m·g",
+     "شد الأرض للجسم، دايمًا لتحت، والوزن = الكتلة × g"
+    ],
+    [
+     "Normal force",
+     "القوة العمودية",
+     "The surface pushing back, perpendicular to the surface",
+     "رد السطح على الجسم، عمودي على السطح"
+    ],
+    [
+     "Friction",
+     "الاحتكاك",
+     "Opposes the motion between two surfaces",
+     "بيقاوم الحركة بين سطحين"
+    ],
+    [
+     "Tension",
+     "الشد",
+     "A pull along a rope or a cable",
+     "سحب على طول حبل أو سلك"
+    ],
+    [
+     "Component",
+     "المركبة",
+     "The part of a force along one axis, Fx or Fy",
+     "جزء القوة على أحد المحورين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Formulas bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Law",
+    "What it gives"
+   ],
+   "headAr": [
+    "القانون",
+    "بيدي إيه"
+   ],
+   "rows": [
+    [
+     "ΣF = m × a",
+     "the net force on the object",
+     "القوة المحصلة = الكتلة × العجلة",
+     "القوة المحصلة على الجسم"
+    ],
+    [
+     "W = m·g",
+     "the weight, with g ≈ 9.8 m/s²",
+     "الوزن = الكتلة × g",
+     "الوزن، و g حوالي 9.8"
+    ],
+    [
+     "Fx = F cos θ",
+     "the horizontal part",
+     "المركبة الأفقية",
+     "الجزء الأفقي"
+    ],
+    [
+     "Fy = F sin θ",
+     "the vertical part",
+     "المركبة الرأسية",
+     "الجزء الرأسي"
+    ],
+    [
+     "N = W = m·g",
+     "the normal force on a flat surface",
+     "على سطح مستوي",
+     "العمودية = الوزن"
+    ],
+    [
+     "N = W cos θ",
+     "the normal force on a slope",
+     "على منحدر",
+     "العمودية = مركبة الوزن العمودية"
+    ],
+    [
+     "W sin θ",
+     "the part of the weight along a slope",
+     "على المنحدر",
+     "مركبة الوزن على السطح"
+    ],
+    [
+     "ΣFx = m·ax , ΣFy = m·ay",
+     "one equation for each axis",
+     "معادلة لكل محور",
+     "معادلة لكل محور على حدة"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Writing a force in kilograms",
+   "Mass is in kilograms and force is in newtons; a 10 kg box is not a 10 N force.",
+   "الكتلة بالكيلوجرام والقوة بالنيوتن؛ صندوق 10 كجم مش قوة 10 نيوتن."
+  ],
+  [
+   "Swapping sin and cos",
+   "With the angle from the horizontal, Fx takes cos and Fy takes sin. Swapping them gives 50 N instead of 86.6 N.",
+   "الزاوية من الأفقي، فالأفقي بياخد جيب التمام والرأسي الجيب. التبديل بيدي 50 بدل 86.6."
+  ],
+  [
+   "Forgetting that N changes on a slope",
+   "On a slope N = W cos θ, not W. For 98 N at 30° that is 84.9 N.",
+   "على المنحدر العمودية = الوزن × جيب تمام الزاوية، مش الوزن. لـ98 نيوتن على 30 درجة تطلع 84.9."
+  ],
+  [
+   "Calculating before drawing the arrows",
+   "A free-body diagram comes first: box, every force, axes, then the law.",
+   "مخطط الجسم الحر الأول: مربع، وكل القوى، ومحاور، وبعدين القانون."
+  ],
+  [
+   "Cancelling the weight against nothing on a slope",
+   "W sin θ has nothing to cancel it on a smooth slope, which is exactly why the box slides.",
+   "مركبة الوزن على المنحدر مش معاها حاجة تلغيها على منحدر أملس، وده بالظبط سبب انزلاق الصندوق."
+  ]
+ ],
+ "flash": [
+  [
+   "What is Newton's second law?",
+   "إيه قانون نيوتن التاني؟",
+   "ΣF = m × a: the net force equals the mass times the acceleration, with ΣF in newtons.",
+   "القوة المحصلة = الكتلة × العجلة، والقوة بالنيوتن."
+  ],
+  [
+   "What is the weight of 10 kg?",
+   "وزن 10 كجم كام؟",
+   "W = m·g = 10 × 9.8 = 98 N, always downward.",
+   "الوزن = 10 × 9.8 = 98 نيوتن، ودايمًا لتحت."
+  ],
+  [
+   "Which force is perpendicular to the surface?",
+   "أنهي قوة عمودية على السطح؟",
+   "The normal force N, and on a flat surface it equals the weight.",
+   "القوة العمودية، وعلى سطح مستوي بتساوي الوزن."
+  ],
+  [
+   "How do you split a force?",
+   "إزاي تحلل قوة؟",
+   "Fx = F cos θ and Fy = F sin θ, with θ measured from the horizontal.",
+   "الأفقية = القوة × جيب تمام الزاوية، والرأسية بالجيب، والزاوية من الأفقي."
+  ],
+  [
+   "What are the four steps of a free-body diagram?",
+   "إيه خطوات مخطط الجسم الحر الأربعة؟",
+   "Box, an arrow for every force, axes and resolution, then the law on each axis.",
+   "مربع، وسهم لكل قوة، ومحاور وتحليل، وبعدين القانون على كل محور."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is the unit of force?",
+   "qAr": "وحدة قياس القوة إيه؟",
+   "opts": [
+    "kilogram",
+    "newton",
+    "meter",
+    "second"
+   ],
+   "optAr": [
+    "الكيلوجرام",
+    "النيوتن",
+    "المتر",
+    "الثانية"
+   ],
+   "a": 1,
+   "ex": "Force is measured in newtons.",
+   "exAr": "القوة بتتقاس بالنيوتن."
+  },
+  {
+   "q": "A force is a vector, so it has",
+   "qAr": "القوة متجهة، يعني لها",
+   "opts": [
+    "direction only",
+    "magnitude and direction",
+    "magnitude only",
+    "mass and weight"
+   ],
+   "optAr": [
+    "اتجاه بس",
+    "مقدار واتجاه",
+    "مقدار بس",
+    "كتلة ووزن"
+   ],
+   "a": 1,
+   "ex": "A vector carries both a magnitude and a direction.",
+   "exAr": "الكمية المتجهة ليها مقدار واتجاه."
+  },
+  {
+   "q": "Which force always points downward?",
+   "qAr": "أنهي قوة دايمًا لتحت؟",
+   "opts": [
+    "tension",
+    "normal force",
+    "weight",
+    "friction"
+   ],
+   "optAr": [
+    "الشد",
+    "القوة العمودية",
+    "الوزن",
+    "الاحتكاك"
+   ],
+   "a": 2,
+   "ex": "Weight is the pull of the Earth, so it always points down.",
+   "exAr": "الوزن شد الأرض، فدايمًا لتحت."
+  },
+  {
+   "q": "On a flat surface, the normal force equals",
+   "qAr": "على سطح مستوي، العمودية بتساوي",
+   "opts": [
+    "zero",
+    "the push",
+    "friction",
+    "the weight"
+   ],
+   "optAr": [
+    "صفر",
+    "الدفع",
+    "الاحتكاك",
+    "الوزن"
+   ],
+   "a": 3,
+   "ex": "On a flat surface N = W = m·g.",
+   "exAr": "على سطح مستوي العمودية = الوزن."
+  },
+  {
+   "q": "F = 100 N at 30 degrees. What is Fx?",
+   "qAr": "قوة 100 نيوتن بزاوية 30. المركبة الأفقية كام؟",
+   "opts": [
+    "86.6 N",
+    "30 N",
+    "50 N",
+    "100 N"
+   ],
+   "optAr": [
+    "86.6 نيوتن",
+    "30 نيوتن",
+    "50 نيوتن",
+    "100 نيوتن"
+   ],
+   "a": 0,
+   "ex": "Fx = 100 × cos 30 = 86.6 N.",
+   "exAr": "المركبة الأفقية = 100 × 0.866 = 86.6 نيوتن."
+  },
+  {
+   "q": "For the same force, what is Fy?",
+   "qAr": "لنفس القوة، المركبة الرأسية كام؟",
+   "opts": [
+    "86.6 N",
+    "50 N",
+    "zero",
+    "100 N"
+   ],
+   "optAr": [
+    "86.6 نيوتن",
+    "50 نيوتن",
+    "صفر",
+    "100 نيوتن"
+   ],
+   "a": 1,
+   "ex": "Fy = 100 × sin 30 = 50 N.",
+   "exAr": "المركبة الرأسية = 100 × 0.5 = 50 نيوتن."
+  },
+  {
+   "q": "What is the first step of a free-body diagram?",
+   "qAr": "أول خطوة في مخطط الجسم الحر إيه؟",
+   "opts": [
+    "calculate a",
+    "draw the object as a box",
+    "pick the answer",
+    "draw the net force"
+   ],
+   "optAr": [
+    "احسب العجلة",
+    "ارسم الجسم مربع",
+    "اختار الإجابة",
+    "ارسم القوة المحصلة"
+   ],
+   "a": 1,
+   "ex": "The object is drawn as a simple box before any force.",
+   "exAr": "بنرسم الجسم مربع بسيط قبل أي قوة."
+  },
+  {
+   "q": "10 kg box, push 30 N, friction 10 N. What is a?",
+   "qAr": "صندوق 10 كجم، دفع 30 واحتكاك 10. العجلة كام؟",
+   "opts": [
+    "2 m/s²",
+    "4 m/s²",
+    "20 m/s²",
+    "3 m/s²"
+   ],
+   "optAr": [
+    "2 م/ث²",
+    "4 م/ث²",
+    "20 م/ث²",
+    "3 م/ث²"
+   ],
+   "a": 0,
+   "ex": "Net force 20 N on 10 kg gives 2 m/s².",
+   "exAr": "المحصلة 20 نيوتن على 10 كجم تدي 2."
+  },
+  {
+   "q": "On a smooth 30 degree slope, what pulls the box down?",
+   "qAr": "على منحدر أملس 30، إيه اللي بيشده لتحت؟",
+   "opts": [
+    "N",
+    "W sin θ",
+    "friction",
+    "W cos θ"
+   ],
+   "optAr": [
+    "العمودية",
+    "مركبة الوزن على السطح",
+    "الاحتكاك",
+    "مركبة الوزن العمودية"
+   ],
+   "a": 1,
+   "ex": "The part of the weight along the slope, W sin θ.",
+   "exAr": "مركبة الوزن على المنحدر."
+  },
+  {
+   "q": "On that 30 degree slope, what is a?",
+   "qAr": "على نفس المنحدر، العجلة كام؟",
+   "opts": [
+    "9.8 m/s²",
+    "49 m/s²",
+    "2 m/s²",
+    "4.9 m/s²"
+   ],
+   "optAr": [
+    "9.8 م/ث²",
+    "49 م/ث²",
+    "2 م/ث²",
+    "4.9 م/ث²"
+   ],
+   "a": 3,
+   "ex": "49 N on 10 kg gives 4.9 m/s².",
+   "exAr": "49 نيوتن على 10 كجم تدي 4.9."
+  }
+ ]
+},
+"mechanics-l3": {
+ "titleAr": "ميكانيكا 3 — القياس والمتجهات",
+ "detail": "Dune Compass: Mechanics Lecture 3 — mechanics, units and conversions, mass and weight, scalars and vectors, and the components of a force, with three solved practice problems and a ten-question exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lecture 3 in five camps: what mechanics is, units and conversions, mass against weight, scalars against vectors, and the components of a force. Every camp carries its law, solved examples and the mistake that loses the mark, and the lecture closes with three practice problems and a ten-question exam.",
+   "ar": "المحاضرة التالتة في خمس مخيمات: إيه هي الميكانيكا، والوحدات والتحويل، والكتلة والوزن، والقياسي والمتجه، ومركبات القوة. كل مخيم فيه القانون، وأمثلة محلولة، والخطأ اللي بيضيع الدرجة، والمحاضرة بتقفل بتلات مسائل وامتحان عشرة أسئلة."
+  },
+  {
+   "t": "h",
+   "en": "The route: five camps",
+   "ar": "خريطة المحاضرة: خمس مخيمات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Camp 1 — what mechanics is",
+     "المخيم 1 — إيه هي الميكانيكا"
+    ],
+    [
+     "Camp 2 — units and conversions",
+     "المخيم 2 — الوحدات والتحويل"
+    ],
+    [
+     "Camp 3 — mass and weight",
+     "المخيم 3 — الكتلة والوزن"
+    ],
+    [
+     "Camp 4 — scalars and vectors",
+     "المخيم 4 — القياسي والمتجه"
+    ],
+    [
+     "Camp 5 — components of a force",
+     "المخيم 5 — مركبات القوة"
+    ],
+    [
+     "Banks and the final exam",
+     "البنوك والامتحان النهائي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "SI base units and derived units",
+     "★★★",
+     "الوحدات الأساسية والمشتقة"
+    ],
+    [
+     "★★★",
+     "Converting length, mass, speed and area",
+     "★★★",
+     "تحويل الطول والكتلة والسرعة والمساحة"
+    ],
+    [
+     "★★★",
+     "Mass and weight, W = m·g",
+     "★★★",
+     "الكتلة والوزن"
+    ],
+    [
+     "★★★",
+     "Scalars and vectors, distance and displacement",
+     "★★★",
+     "القياسي والمتجه، والمسافة والإزاحة"
+    ],
+    [
+     "★★★",
+     "Components, Fx and Fy",
+     "★★★",
+     "المركبات الأفقية والرأسية"
+    ],
+    [
+     "★★",
+     "Magnitude and direction back from the components",
+     "★★",
+     "المقدار والاتجاه من المركبتين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Camp 1: what mechanics is",
+   "ar": "المخيم 1: إيه هي الميكانيكا"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Mechanics",
+     "الميكانيكا",
+     "The study of motion and the effects of forces on objects",
+     "دراسة الحركة وتأثير القوى على الأجسام"
+    ],
+    [
+     "Statics",
+     "الاستاتيكا",
+     "Objects that stay in equilibrium, where the forces on them cancel out",
+     "أجسام بتفضل في اتزان، والقوى عليها بيلغي بعضها"
+    ],
+    [
+     "Dynamics",
+     "الديناميكا",
+     "Motion and the forces related to it, where the forces do not cancel",
+     "الحركة والقوى المرتبطة بيها، والقوى ما بتلاغيش"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "Every measurement is a value with a unit, like 2.50 m. A number without a unit is not a measurement, and one wrong unit makes the whole plan wrong.",
+   "ar": "كل قياس قيمة معاها وحدة، زي 2.50 متر. رقم من غير وحدة مش قياس، ووحدة واحدة غلط بتخلي الخطة كلها غلط."
+  },
+  {
+   "t": "h",
+   "en": "Camp 2: units and conversions",
+   "ar": "المخيم 2: الوحدات والتحويل"
+  },
+  {
+   "t": "fig",
+   "src": "m3-units.jpg",
+   "cap": "Three base units — metre, kilogram, second — build every derived unit: area, volume, speed, acceleration and the newton.",
+   "capAr": "تلات وحدات أساسية — المتر والكيلوجرام والثانية — بيبنوا كل الوحدات المشتقة: المساحة والحجم والسرعة والعجلة والنيوتن."
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Quantity",
+    "Unit and symbol"
+   ],
+   "headAr": [
+    "الكمية",
+    "الوحدة والرمز"
+   ],
+   "rows": [
+    [
+     "Length",
+     "metre · m (base)",
+     "الطول",
+     "المتر · m (أساسية)"
+    ],
+    [
+     "Mass",
+     "kilogram · kg (base)",
+     "الكتلة",
+     "الكيلوجرام · kg (أساسية)"
+    ],
+    [
+     "Time",
+     "second · s (base)",
+     "الزمن",
+     "الثانية · s (أساسية)"
+    ],
+    [
+     "Area and volume",
+     "m² and m³ (derived)",
+     "المساحة والحجم",
+     "م² و م³ (مشتقة)"
+    ],
+    [
+     "Speed and acceleration",
+     "m/s and m/s² (derived)",
+     "السرعة والعجلة",
+     "م/ث و م/ث² (مشتقة)"
+    ],
+    [
+     "Force",
+     "newton · N, and 1 N = 1 kg·m/s²",
+     "القوة",
+     "النيوتن · N، و1 نيوتن = 1 كجم·م/ث²"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "250 cm × (1 m / 100 cm) = 2.50 m",
+     "250 سم × (1 متر / 100 سم) = 2.50 متر"
+    ],
+    [
+     "1800 g × (1 kg / 1000 g) = 1.80 kg",
+     "1800 جرام × (1 كجم / 1000 جرام) = 1.80 كجم"
+    ],
+    [
+     "72.0 km/h ÷ 3.6 = 20.0 m/s",
+     "72.0 كم/ساعة ÷ 3.6 = 20.0 متر/ثانية"
+    ],
+    [
+     "A board 30.0 cm by 10.0 cm becomes 0.300 m by 0.100 m, so A = 0.0300 m²",
+     "لوح 30.0 سم × 10.0 سم بيبقى 0.300 متر × 0.100 متر، فالمساحة = 0.0300 متر مربع"
+    ],
+    [
+     "Multiply by a ratio equal to one, so the length itself never changes — only the number and the unit",
+     "بنضرب في نسبة بتساوي واحد، فالطول ما بيتغيرش، اللي بيتغير الرقم والوحدة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two conversions cost marks every year: cm² to m² divides by 10 000 and not by 100, because the factor is squared, and 72 km/h is 20 m/s by dividing by 3.6, never by multiplying.",
+   "ar": "تحويلين بيضيعوا درجات كل سنة: من سم مربع لمتر مربع بنقسم على 10 000 مش على 100، لأن المعامل مربع، و72 كم/ساعة = 20 متر/ثانية بالقسمة على 3.6، مش بالضرب."
+  },
+  {
+   "t": "h",
+   "en": "Camp 3: mass and weight",
+   "ar": "المخيم 3: الكتلة والوزن"
+  },
+  {
+   "t": "fig",
+   "src": "m3-mass-weight.jpg",
+   "cap": "The same bag: 3.20 kg of mass, and a weight of 31.4 N pointing straight down.",
+   "capAr": "نفس الشنطة: كتلتها 3.20 كجم، ووزنها 31.4 نيوتن رأسيًا لتحت."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Mass  m",
+     "الكتلة",
+     "The inertia of the object · a scalar: a value and a unit, no direction · measured in kilograms · never changes with place",
+     "قصور الجسم · كمية قياسية: قيمة ووحدة من غير اتجاه · بتتقاس بالكيلوجرام · ما بتتغيرش بالمكان"
+    ],
+    [
+     "Weight  W",
+     "الوزن",
+     "The gravitational force on the object · a vector: magnitude and direction, downward · measured in newtons",
+     "قوة جذب الأرض للجسم · كمية متجهة: مقدار واتجاه، لتحت · بيتقاس بالنيوتن"
+    ],
+    [
+     "W = m·g",
+     "الوزن = الكتلة × g",
+     "g = 9.81 N/kg near the Earth, and to go back divide the weight by g",
+     "g = 9.81 نيوتن/كجم قرب الأرض، وللعكس اقسم الوزن على g"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "m = 3.20 kg: W = 3.20 × 9.81 = 31.392, which rounds to 31.4 N downward",
+     "كتلة 3.20 كجم: الوزن = 3.20 × 9.81 = 31.392، وبنقرّبها لـ31.4 نيوتن لتحت"
+    ],
+    [
+     "W = 147 N: m = 147 ÷ 9.81 = 14.98, which rounds to 15.0 kg",
+     "وزن 147 نيوتن: الكتلة = 147 ÷ 9.81 = 14.98، وبنقرّبها لـ15.0 كجم"
+    ],
+    [
+     "Round the final answer to three significant figures, as the lecture does",
+     "قرّب الإجابة النهائية لتلات أرقام معنوية زي ما المحاضرة بتعمل"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Mass is not weight. Mass is in kilograms and weight is in newtons, so a 3.20 kg bag weighs 31.4 N and never 3.20 N, and a weight written in kilograms is a wrong answer.",
+   "ar": "الكتلة مش الوزن. الكتلة بالكيلوجرام والوزن بالنيوتن، فشنطة 3.20 كجم وزنها 31.4 نيوتن ومش 3.20، والوزن المكتوب بالكيلوجرام إجابة غلط."
+  },
+  {
+   "t": "h",
+   "en": "Camp 4: scalars and vectors",
+   "ar": "المخيم 4: القياسي والمتجه"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Scalar",
+     "كمية قياسية",
+     "A magnitude with no spatial direction: mass, time, distance, speed · it adds and subtracts like an ordinary number",
+     "مقدار من غير اتجاه: الكتلة والزمن والمسافة والسرعة · بتتجمع وتتطرح زي الأرقام العادية"
+    ],
+    [
+     "Vector",
+     "كمية متجهة",
+     "A magnitude with a direction: force, displacement, velocity, weight · the direction is part of the answer",
+     "مقدار مع اتجاه: القوة والإزاحة والسرعة المتجهة والوزن · والاتجاه جزء من الإجابة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Scalars",
+    "Vectors"
+   ],
+   "headAr": [
+    "كميات قياسية",
+    "كميات متجهة"
+   ],
+   "rows": [
+    [
+     "mass 2.00 kg",
+     "force 20.0 N to the right",
+     "الكتلة 2.00 كجم",
+     "قوة 20.0 نيوتن لليمين"
+    ],
+    [
+     "time 5.00 s",
+     "displacement 4.00 m east",
+     "الزمن 5.00 ثانية",
+     "إزاحة 4.00 متر شرقًا"
+    ],
+    [
+     "distance 12.0 m",
+     "velocity 3.00 m/s north",
+     "المسافة 12.0 متر",
+     "سرعة 3.00 متر/ثانية شمالًا"
+    ],
+    [
+     "speed 3.00 m/s",
+     "weight 19.6 N downward",
+     "السرعة 3.00 متر/ثانية",
+     "وزن 19.6 نيوتن لتحت"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Walk 30.0 m east, then 20.0 m west: distance = 30.0 + 20.0 = 50.0 m",
+     "امشي 30.0 متر شرق وبعدين 20.0 متر غرب: المسافة = 50.0 متر"
+    ],
+    [
+     "The same walk gives displacement = +30.0 − 20.0 = +10.0 m east",
+     "نفس المشية بتدي إزاحة = +30.0 − 20.0 = +10.0 متر شرقًا"
+    ],
+    [
+     "Walk 4.00 m east, then 3.00 m north: distance = 7.00 m, displacement = √(4² + 3²) = 5.00 m",
+     "امشي 4.00 متر شرق وبعدين 3.00 متر شمال: المسافة 7.00 متر، والإزاحة = 5.00 متر بفيثاغورس"
+    ],
+    [
+     "The two paths are perpendicular, which is why Pythagoras works here",
+     "المسارين متعامدين، وعشان كده فيثاغورس بينفع هنا"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Signs on the axes",
+     "الإشارات على المحاور",
+     "Take +x to the right and +y upward, so 40.0 N to the left gives Fx = −40.0 N and Fy = 0",
+     "خد +x يمين و +y لفوق، فقوة 40.0 نيوتن لليسار معناها المركبة الأفقية −40.0 والرأسية صفر"
+    ],
+    [
+     "The sign is the direction",
+     "الإشارة هي الاتجاه",
+     "A force to the left is not a smaller force, it is a force the other way, so never drop the sign",
+     "قوة لليسار مش قوة أصغر، دي قوة في الاتجاه التاني، فماتسيبهاش"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Camp 5: components of a force",
+   "ar": "المخيم 5: مركبات القوة"
+  },
+  {
+   "t": "fig",
+   "src": "m3-reference.jpg",
+   "cap": "The same 30° gives different components depending on the reference: 50 N at 30° from the horizontal splits as 43.3 and 25.0, while 80 N at 30° from the vertical splits as 40.0 and 69.3.",
+   "capAr": "نفس الـ30 درجة بتدي مركبات مختلفة حسب المرجع: 50 نيوتن بزاوية 30 من الأفقي بتتقسم 43.3 و25.0، و80 نيوتن بزاوية 30 من الرأسي بتتقسم 40.0 و69.3."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "From the horizontal",
+     "من الزاوية الأفقية",
+     "Fx = F cos θ and Fy = F sin θ, with θ measured from the positive x axis",
+     "المركبة الأفقية بالقانون مع جيب التمام، والرأسية بالجيب، والزاوية من المحور الأفقي الموجب"
+    ],
+    [
+     "From the vertical",
+     "من الزاوية الرأسية",
+     "The two swap: Fx = F sin α and Fy = F cos α",
+     "الاتنين بيتعكسوا: الأفقية بالجيب والرأسية بجيب التمام"
+    ],
+    [
+     "The triangle tools",
+     "أدوات المثلث",
+     "sin = opposite ÷ hypotenuse · cos = adjacent ÷ hypotenuse · tan = opposite ÷ adjacent",
+     "الجيب = المقابل ÷ الوتر · جيب التمام = المجاور ÷ الوتر · الظل = المقابل ÷ المجاور"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "50.0 N at 30° above +x: Fx = 43.3 N and Fy = +25.0 N, both positive",
+     "50.0 نيوتن بزاوية 30 فوق المحور الموجب: الأفقية 43.3 والرأسية +25.0، والاتنين موجبين"
+    ],
+    [
+     "80.0 N at 30° from +y: Fx = 80.0 sin 30° = 40.0 N and Fy = 80.0 cos 30° = 69.3 N",
+     "80.0 نيوتن بزاوية 30 من المحور الرأسي: الأفقية 40.0 والرأسية 69.3"
+    ],
+    [
+     "60.0 N at 150°: Fx = 60.0 cos 150° = −52.0 N and Fy = 60.0 sin 150° = +30.0 N",
+     "60.0 نيوتن بزاوية 150: الأفقية −52.0 والرأسية +30.0"
+    ],
+    [
+     "Back from the components: Fx = −30.0 and Fy = +40.0 give F = √(30² + 40²) = 50.0 N",
+     "والعكس: من المركبتين −30.0 و+40.0 المقدار = 50.0 نيوتن"
+    ],
+    [
+     "And the angle: α = tan⁻¹(40.0 ÷ 30.0) = 53.1° above −x, or 126.9° from +x",
+     "والزاوية = 53.1 درجة فوق المحور السالب، أو 126.9 درجة من الموجب"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two things cost marks here: a calculator left in radian mode gives a wrong angle every time, and using sin where cos belongs swaps the two components. Say which axis the angle is measured from before you calculate.",
+   "ar": "حاجتين بيضيعوا درجات هنا: الآلة على وضع الراديان بتدي زاوية غلط دايمًا، واستخدام الجيب مكان الجيب التمام بيقلب المركبتين. قول الزاوية متقاسة من أنهي محور قبل ما تحسب."
+  },
+  {
+   "t": "h",
+   "en": "The practice problems, solved",
+   "ar": "مسائل التدريب محلولة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "450 mm to metres: 450 ÷ 1000 = 0.450 m",
+     "450 مم لمتر: 450 ÷ 1000 = 0.450 متر"
+    ],
+    [
+     "A 4.50 kg bag: W = 4.50 × 9.81 = 44.1 N, vertically downward",
+     "شنطة 4.50 كجم: الوزن = 4.50 × 9.81 = 44.1 نيوتن، رأسيًا لتحت"
+    ],
+    [
+     "20.0 N at 60° below +x: Fx = 20.0 cos 60° = 10.0 N and Fy = −20.0 sin 60° = −17.3 N",
+     "20.0 نيوتن بزاوية 60 تحت الأفقي: الأفقية 10.0 والرأسية −17.3"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Definitions bank",
+   "ar": "بنك التعريفات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Mechanics",
+     "الميكانيكا",
+     "Studies motion and the effects of forces on objects",
+     "بتدرس الحركة وتأثير القوى على الأجسام"
+    ],
+    [
+     "Statics",
+     "الاستاتيكا",
+     "Objects in equilibrium",
+     "الأجسام في حالة اتزان"
+    ],
+    [
+     "Dynamics",
+     "الديناميكا",
+     "Motion and the forces related to it",
+     "الحركة والقوى المرتبطة بيها"
+    ],
+    [
+     "Base unit",
+     "الوحدة الأساسية",
+     "The metre, the kilogram and the second here",
+     "المتر والكيلوجرام والثانية"
+    ],
+    [
+     "Derived unit",
+     "الوحدة المشتقة",
+     "Built from the base units, like the newton",
+     "مبنية من الأساسية، زي النيوتن"
+    ],
+    [
+     "Mass",
+     "الكتلة",
+     "The inertia of the object, a scalar in kilograms",
+     "قصور الجسم، كمية قياسية بالكيلوجرام"
+    ],
+    [
+     "Weight",
+     "الوزن",
+     "The gravitational force, a vector in newtons",
+     "قوة الجذب، كمية متجهة بالنيوتن"
+    ],
+    [
+     "Scalar and vector",
+     "القياسي والمتجه",
+     "Magnitude only, or magnitude and direction",
+     "مقدار بس، أو مقدار واتجاه"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Formulas bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Law",
+    "What it gives"
+   ],
+   "headAr": [
+    "القانون",
+    "بيدي إيه"
+   ],
+   "rows": [
+    [
+     "1 N = 1 kg·m/s²",
+     "the newton in base units",
+     "النيوتن",
+     "النيوتن بالوحدات الأساسية"
+    ],
+    [
+     "length × (1 m / 100 cm)",
+     "centimetres to metres",
+     "الطول",
+     "من سم لمتر"
+    ],
+    [
+     "mass × (1 kg / 1000 g)",
+     "grams to kilograms",
+     "الكتلة",
+     "من جرام لكجم"
+    ],
+    [
+     "km/h ÷ 3.6",
+     "kilometres per hour to m/s",
+     "السرعة",
+     "من كم/ساعة لمتر/ثانية"
+    ],
+    [
+     "W = m·g",
+     "the weight, with g = 9.81 N/kg",
+     "الوزن",
+     "الوزن، و g = 9.81"
+    ],
+    [
+     "Fx = F cos θ , Fy = F sin θ",
+     "the components, θ from the horizontal",
+     "المركبات",
+     "المركبتين، والزاوية من الأفقي"
+    ],
+    [
+     "F = √(Fx² + Fy²)",
+     "the magnitude back from the components",
+     "المقدار",
+     "المقدار من المركبتين"
+    ],
+    [
+     "α = tan⁻¹(Fy / Fx)",
+     "the angle back from the components",
+     "الزاوية",
+     "الزاوية من المركبتين"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Answering a weight in kilograms",
+   "Weight is a force in newtons: 3.20 kg weighs 31.4 N, never 3.20 N.",
+   "الوزن قوة بالنيوتن: 3.20 كجم وزنها 31.4 نيوتن، مش 3.20."
+  ],
+  [
+   "Dividing cm² by 100 to reach m²",
+   "The factor is squared, so 1 m² = 10 000 cm² and you divide by 10 000.",
+   "المعامل مربع، فـ1 متر مربع = 10 000 سم مربع، وبنقسم على 10 000."
+  ],
+  [
+   "Multiplying by 60 to change km/h",
+   "km/h to m/s is one division by 3.6, because 1000 ÷ 3600 = 1 ÷ 3.6.",
+   "من كم/ساعة لمتر/ثانية قسمة واحدة على 3.6، لأن 1000 ÷ 3600 = 1 ÷ 3.6."
+  ],
+  [
+   "A calculator in radian mode",
+   "Every angle comes out wrong until the calculator is set to degrees.",
+   "كل زاوية بتطلع غلط لحد ما الآلة تتحول لوضع الدرجات."
+  ],
+  [
+   "Using sin where cos belongs",
+   "The reference angle decides: from the horizontal the x part takes cos, from the vertical it takes sin.",
+   "الزاوية المرجعية هي اللي بتحدد: من الأفقي الجزء الأفقي بياخد جيب التمام، ومن الرأسي بياخد الجيب."
+  ],
+  [
+   "Dropping the sign of a component",
+   "The sign is the direction, so a force to the left keeps Fx = −40.0 N.",
+   "الإشارة هي الاتجاه، فقوة لليسار تفضل −40.0 نيوتن."
+  ]
+ ],
+ "flash": [
+  [
+   "Statics or dynamics?",
+   "استاتيكا ولا ديناميكا؟",
+   "Statics is the object in equilibrium, dynamics is the object moving with the forces explaining it.",
+   "الاستاتيكا الجسم في اتزان، والديناميكا الجسم بيتحرك والقوى بتفسر الحركة."
+  ],
+  [
+   "How do you convert units?",
+   "إزاي تحول الوحدات؟",
+   "Multiply by a ratio that equals one: 250 cm = 2.50 m, 1800 g = 1.80 kg, km/h ÷ 3.6 = m/s.",
+   "اضرب في نسبة بتساوي واحد: 250 سم = 2.50 متر، و1800 جرام = 1.80 كجم، وكم/ساعة ÷ 3.6 = م/ث."
+  ],
+  [
+   "Mass or weight?",
+   "كتلة ولا وزن؟",
+   "Mass is the inertia, a scalar in kg. Weight is the gravitational force, a vector in N, W = m·g.",
+   "الكتلة قصور، قياسية بالكيلوجرام. والوزن قوة جذب، متجهة بالنيوتن، والوزن = الكتلة × g."
+  ],
+  [
+   "Scalar or vector?",
+   "قياسي ولا متجه؟",
+   "A scalar has magnitude only, a vector has magnitude and direction, and the direction is part of the answer.",
+   "القياسي مقدار بس، والمتجه مقدار واتجاه، والاتجاه جزء من الإجابة."
+  ],
+  [
+   "How do you split a force?",
+   "إزاي تحلل قوة؟",
+   "Fx = F cos θ and Fy = F sin θ from the horizontal; from the vertical the two swap.",
+   "الأفقية بالقانون مع جيب التمام والرأسية بالجيب، ومن الزاوية الرأسية بيتعكسوا."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Which of these is an SI base unit?",
+   "qAr": "أنهي واحدة من دول وحدة أساسية؟",
+   "opts": [
+    "metre",
+    "m/s",
+    "m²",
+    "newton"
+   ],
+   "optAr": [
+    "المتر",
+    "م/ث",
+    "م²",
+    "النيوتن"
+   ],
+   "a": 0,
+   "ex": "The metre is a base unit; the rest are derived.",
+   "exAr": "المتر وحدة أساسية والباقي مشتقة."
+  },
+  {
+   "q": "1 N is equal to",
+   "qAr": "النيوتن بيساوي",
+   "opts": [
+    "1 kg·m²",
+    "1 kg·m/s²",
+    "1 kg/m²",
+    "1 kg·m/s"
+   ],
+   "optAr": [
+    "1 كجم·م²",
+    "1 كجم·م/ث²",
+    "1 كجم/م²",
+    "1 كجم·م/ث"
+   ],
+   "a": 1,
+   "ex": "A newton is a kilogram times a metre per second squared.",
+   "exAr": "النيوتن = كجم × متر / ثانية تربيع."
+  },
+  {
+   "q": "250 cm in metres is",
+   "qAr": "250 سم تساوي كام متر؟",
+   "opts": [
+    "25.0 m",
+    "2.50 m",
+    "0.25 m",
+    "2500 m"
+   ],
+   "optAr": [
+    "25.0 متر",
+    "2.50 متر",
+    "0.25 متر",
+    "2500 متر"
+   ],
+   "a": 1,
+   "ex": "250 ÷ 100 = 2.50 m.",
+   "exAr": "250 ÷ 100 = 2.50 متر."
+  },
+  {
+   "q": "1800 g in kilograms is",
+   "qAr": "1800 جرام تساوي كام كجم؟",
+   "opts": [
+    "1.80 kg",
+    "0.18 kg",
+    "18.0 kg",
+    "180 kg"
+   ],
+   "optAr": [
+    "1.80 كجم",
+    "0.18 كجم",
+    "18.0 كجم",
+    "180 كجم"
+   ],
+   "a": 0,
+   "ex": "1800 ÷ 1000 = 1.80 kg.",
+   "exAr": "1800 ÷ 1000 = 1.80 كجم."
+  },
+  {
+   "q": "The weight of a 4.50 kg bag is",
+   "qAr": "وزن شنطة 4.50 كجم كام؟",
+   "opts": [
+    "44.1 N downward",
+    "4.50 N",
+    "0.46 N",
+    "9.81 N"
+   ],
+   "optAr": [
+    "44.1 نيوتن لتحت",
+    "4.50 نيوتن",
+    "0.46 نيوتن",
+    "9.81 نيوتن"
+   ],
+   "a": 0,
+   "ex": "W = 4.50 × 9.81 = 44.1 N, vertically downward.",
+   "exAr": "الوزن = 44.1 نيوتن، رأسيًا لتحت."
+  },
+  {
+   "q": "Which of these is a vector?",
+   "qAr": "أنهي واحدة من دول كمية متجهة؟",
+   "opts": [
+    "speed",
+    "time",
+    "displacement",
+    "mass"
+   ],
+   "optAr": [
+    "السرعة",
+    "الزمن",
+    "الإزاحة",
+    "الكتلة"
+   ],
+   "a": 2,
+   "ex": "Displacement has a direction; mass, time and speed do not.",
+   "exAr": "الإزاحة لها اتجاه، والكتلة والزمن والسرعة لأ."
+  },
+  {
+   "q": "Walk 30.0 m east, then 20.0 m west. The displacement is",
+   "qAr": "امشي 30.0 متر شرق ثم 20.0 متر غرب. الإزاحة كام؟",
+   "opts": [
+    "50.0 m east",
+    "−10.0 m east",
+    "10.0 m west",
+    "+10.0 m east"
+   ],
+   "optAr": [
+    "50.0 متر شرق",
+    "−10.0 متر شرق",
+    "10.0 متر غرب",
+    "+10.0 متر شرق"
+   ],
+   "a": 3,
+   "ex": "+30.0 − 20.0 = +10.0 m east.",
+   "exAr": "+30.0 − 20.0 = +10.0 متر شرقًا."
+  },
+  {
+   "q": "Walk 4.00 m east, then 3.00 m north. The displacement is",
+   "qAr": "امشي 4.00 متر شرق ثم 3.00 متر شمال. الإزاحة كام؟",
+   "opts": [
+    "12.0 m",
+    "5.00 m",
+    "1.00 m",
+    "7.00 m"
+   ],
+   "optAr": [
+    "12.0 متر",
+    "5.00 متر",
+    "1.00 متر",
+    "7.00 متر"
+   ],
+   "a": 1,
+   "ex": "√(4.00² + 3.00²) = 5.00 m.",
+   "exAr": "الجذر التربيعي لمجموع المربعين = 5.00 متر."
+  },
+  {
+   "q": "F = 20.0 N at 60° below +x. The vertical component is",
+   "qAr": "قوة 20.0 نيوتن بزاوية 60 تحت الأفقي. المركبة الرأسية كام؟",
+   "opts": [
+    "−17.3 N",
+    "+17.3 N",
+    "−10.0 N",
+    "+10.0 N"
+   ],
+   "optAr": [
+    "−17.3 نيوتن",
+    "+17.3 نيوتن",
+    "−10.0 نيوتن",
+    "+10.0 نيوتن"
+   ],
+   "a": 0,
+   "ex": "Fy = −20.0 sin 60° = −17.3 N, because the force points down.",
+   "exAr": "المركبة الرأسية = −17.3 نيوتن، لأن القوة لتحت."
+  },
+  {
+   "q": "Fx = −30.0 N and Fy = +40.0 N. The magnitude is",
+   "qAr": "المركبة الأفقية −30.0 والرأسية +40.0. المقدار كام؟",
+   "opts": [
+    "70.0 N",
+    "1200 N",
+    "10.0 N",
+    "50.0 N"
+   ],
+   "optAr": [
+    "70.0 نيوتن",
+    "1200 نيوتن",
+    "10.0 نيوتن",
+    "50.0 نيوتن"
+   ],
+   "a": 3,
+   "ex": "√(30.0² + 40.0²) = 50.0 N.",
+   "exAr": "الجذر التربيعي لمجموع المربعين = 50.0 نيوتن."
+  }
+ ]
 }
 };
