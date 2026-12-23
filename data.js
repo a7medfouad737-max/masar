@@ -5515,8 +5515,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "6.0 أوم",
-   "exAr": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
+   "ex": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
+   "exAr": "6.0 أوم",
    "given": "R1 = 12 Ω · R2 = 6 Ω · R5 = 10 Ω · R3 = 6 Ω · R4 = 3 Ω",
    "img": "q2c-p1.jpg",
    "steps": [
@@ -5563,8 +5563,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "مفتوح 13 | مقفول 11",
-   "exAr": "The switch only decides whether the lower branch conducts; everything else stays the same.",
+   "ex": "The switch only decides whether the lower branch conducts; everything else stays the same.",
+   "exAr": "مفتوح 13 | مقفول 11",
    "given": "R1 = 4 Ω · R2 = 6 Ω · R3 = 12 Ω · R4 = 3 Ω",
    "img": "q2c-p2.jpg",
    "steps": [
@@ -5611,8 +5611,8 @@ const LESSONS = {
     ]
    ],
    "a": "C",
-   "ex": "14.0 أوم",
-   "exAr": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
+   "ex": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
+   "exAr": "14.0 أوم",
    "given": "R_in = 2 Ω · R1 = 15 Ω · R2 = 10 Ω · R3 = 30 Ω · R_out = 7 Ω",
    "img": "q2c-p3.jpg",
    "steps": [
@@ -5659,8 +5659,8 @@ const LESSONS = {
     ]
    ],
    "a": "C",
-   "ex": "18.0 أوم",
-   "exAr": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
+   "ex": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
+   "exAr": "18.0 أوم",
    "given": "R1 = 8 Ω · R2 = 12 Ω · R5 = 4 Ω · R3 = 6 Ω · R4 = 6 Ω",
    "img": "q2c-p4.jpg",
    "steps": [
@@ -5707,8 +5707,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "12.0 أوم",
-   "exAr": "A zero-resistance path always wins: current takes the wire and the resistor beside it carries nothing.",
+   "ex": "A zero-resistance path always wins: current takes the wire and the resistor beside it carries nothing.",
+   "exAr": "12.0 أوم",
    "given": "R1 = 6 Ω · R2 = 12 Ω · R3 = 6 Ω · bypass wire R = 0",
    "img": "q2c-p5.jpg",
    "steps": [
@@ -5755,8 +5755,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "10.0 أوم",
-   "exAr": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
+   "ex": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
+   "exAr": "10.0 أوم",
    "given": "R1 = R2 = R3 = R4 = 10 Ω · R5 = 5 Ω",
    "img": "q2c-p6.jpg",
    "steps": [
@@ -5813,8 +5813,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "6.0 mH",
-   "exAr": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios.",
+   "ex": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios.",
+   "exAr": "الملفات بتتبع نفس قاعدة القنطرة بتاعة المقاومات: اختبار الاتزان بنفس النسب.",
    "given": "L1 = 12 mH · L2 = 6 mH · L5 = 10 mH · L3 = 6 mH · L4 = 3 mH",
    "img": "q2c-p7.jpg",
    "steps": [
@@ -5861,8 +5861,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "25.33 mH",
-   "exAr": "Equal inductors in parallel divide by their number, exactly like equal resistors.",
+   "ex": "Equal inductors in parallel divide by their number, exactly like equal resistors.",
+   "exAr": "الملفات المتساوية في التوازي بتتقسم على عددها، زي المقاومات المتساوية بالظبط.",
    "given": "L1 = L2 = L3 = 40 mH · L4 = 12 mH",
    "img": "q2c-p8.jpg",
    "steps": [
@@ -5909,8 +5909,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "20.0 mH",
-   "exAr": "Work backwards: subtract what you know in series, then solve the parallel formula for the unknown.",
+   "ex": "Work backwards: subtract what you know in series, then solve the parallel formula for the unknown.",
+   "exAr": "امشي بالعكس: اطرح المتوالي اللي انت عارفه، وبعدين حل معادلة التوازي للمجهول.",
    "given": "L1 = 10 mH · L2 = 30 mH · Leq = 22 mH",
    "img": "q2c-p9.jpg",
    "steps": [
@@ -5957,8 +5957,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "مفتوح 0.8 | مقفول 0.4",
-   "exAr": "Same switch logic as the resistor case: open kills the branch, closed makes it a parallel pair.",
+   "ex": "Same switch logic as the resistor case: open kills the branch, closed makes it a parallel pair.",
+   "exAr": "مفتوح 0.8 | مقفول 0.4",
    "given": "L1 = 0.1 H · L2 = 0.6 H · L3 = 0.3 H · L4 = 0.1 H",
    "img": "q2c-p10.jpg",
    "steps": [
@@ -6005,8 +6005,8 @@ const LESSONS = {
     ]
    ],
    "a": "C",
-   "ex": "39.29 mH",
-   "exAr": "Ladder first folds the shunts, then adds the rails. Do not add a rail before its shunt is folded.",
+   "ex": "Ladder first folds the shunts, then adds the rails. Do not add a rail before its shunt is folded.",
+   "exAr": "السلم بيطبق الفروع النازلة الأول وبعدين يجمع الخطوط. متجمعش خط قبل ما تحسب الفرع اللي تحته.",
    "given": "L1 = 15 mH · L2 = 20 mH · L5 = 10 mH · L3 = 30 mH · L4 = 20 mH",
    "img": "q2c-p11.jpg",
    "steps": [
@@ -6063,8 +6063,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "20.0 μF",
-   "exAr": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds.",
+   "ex": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds.",
+   "exAr": "المكثفات عكس المقاومات: التوالي حاصل الضرب على المجموع، والتوازي جمع على طول.",
    "given": "C1 = 60 μF · C2 = 30 μF · C3 = 20 μF · C4 = 40 μF",
    "img": "q2c-p12.jpg",
    "steps": [
@@ -6111,8 +6111,8 @@ const LESSONS = {
     ]
    ],
    "a": "C",
-   "ex": "8.0 μF",
-   "exAr": "The same balance ratios work for capacitors, so the bridge capacitor can be removed.",
+   "ex": "The same balance ratios work for capacitors, so the bridge capacitor can be removed.",
+   "exAr": "نفس نسب الاتزان بتنفع للمكثفات، فمكثف القنطرة بيتشال.",
    "given": "C1 = 8 μF · C2 = 16 μF · C5 = 10 μF · C3 = 4 μF · C4 = 8 μF",
    "img": "q2c-p13.jpg",
    "steps": [
@@ -6138,8 +6138,8 @@ const LESSONS = {
    "qAr": "بنك مكثفات فيه C1 على التوالي، وبعدها جزء متوازي فيه C2 ومكثف C3 بمفتاح، وبعدها C4 على التوالي. احسب Ceq والمفتاح مفتوح ومقفول.",
    "opts": [],
    "a": null,
-   "ex": "والمفتاح مفتوح: 4.00 ميكروفاراد",
-   "exAr": "K closed:  Ceq = 5.14 μF",
+   "ex": "K closed:  Ceq = 5.14 μF",
+   "exAr": "والمفتاح مفتوح: 4.00 ميكروفاراد",
    "given": "C1 = 24 μF · C2 = 12 μF · C3 = 24 μF · C4 = 8 μF",
    "img": "q2c-p14.jpg",
    "steps": [
@@ -6186,8 +6186,8 @@ const LESSONS = {
     ]
    ],
    "a": "B",
-   "ex": "2.44 μF",
-   "exAr": "Capacitor ladder: shunts add in series with each other, then sit parallel to the rail above them.",
+   "ex": "Capacitor ladder: shunts add in series with each other, then sit parallel to the rail above them.",
+   "exAr": "سلم المكثفات: الفروع النازلة بتتجمع توالي مع بعضها، وبعدين تبقى توازي مع الخط اللي فوقها.",
    "given": "C1 = 12 μF · C2 = 6 μF · C5 = 4 μF · C3 = 18 μF · C4 = 12 μF",
    "img": "q2c-p15.jpg",
    "steps": [
@@ -6288,8 +6288,8 @@ const LESSONS = {
     "12.0 أوم"
    ],
    "a": 1,
-   "ex": "6.0 أوم",
-   "exAr": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair."
+   "ex": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
+   "exAr": "6.0 أوم"
   },
   {
    "q": "The circuit has an ideal switch K in a parallel branch. Find Req between A and B when K is open and when K is closed.",
@@ -6307,8 +6307,8 @@ const LESSONS = {
     "مفتوح 12 | مقفول 9"
    ],
    "a": 1,
-   "ex": "مفتوح 13 | مقفول 11",
-   "exAr": "The switch only decides whether the lower branch conducts; everything else stays the same."
+   "ex": "The switch only decides whether the lower branch conducts; everything else stays the same.",
+   "exAr": "مفتوح 13 | مقفول 11"
   },
   {
    "q": "Three parallel branches sit between an input lead resistor and an output exit resistor. Find the total equivalent resistance between A and B.",
@@ -6326,8 +6326,8 @@ const LESSONS = {
     "12.0 أوم"
    ],
    "a": 2,
-   "ex": "14.0 أوم",
-   "exAr": "Parallel first, then add what is in series: the order keeps the arithmetic clean."
+   "ex": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
+   "exAr": "14.0 أوم"
   },
   {
    "q": "A two-stage ladder network has series top rails and parallel shunt cross-arms. Find the equivalent resistance Req between A and B.",
@@ -6345,8 +6345,8 @@ const LESSONS = {
     "15.0 أوم"
    ],
    "a": 0,
-   "ex": "18.0 أوم",
-   "exAr": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them."
+   "ex": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
+   "exAr": "18.0 أوم"
   },
   {
    "q": "A symmetric bridge has four identical 10 Ω outer resistors and a 5 Ω central bridge resistor. Find the equivalent resistance between A and B.",
@@ -6364,8 +6364,8 @@ const LESSONS = {
     "15.0 أوم"
    ],
    "a": 0,
-   "ex": "10.0 أوم",
-   "exAr": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge."
+   "ex": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
+   "exAr": "10.0 أوم"
   },
   {
    "q": "Five inductors of negligible resistance form a Wheatstone bridge between A and B. Find the total equivalent self-inductance Leq.",
@@ -6383,8 +6383,8 @@ const LESSONS = {
     "4.5 mH"
    ],
    "a": 1,
-   "ex": "6.0 mH",
-   "exAr": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios."
+   "ex": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios.",
+   "exAr": "الملفات بتتبع نفس قاعدة القنطرة بتاعة المقاومات: اختبار الاتزان بنفس النسب."
   },
   {
    "q": "Three identical induction coils are in parallel, and that group is in series with a fourth inductor. Find the total Leq.",
@@ -6402,8 +6402,8 @@ const LESSONS = {
     "52.0 mH"
    ],
    "a": 0,
-   "ex": "25.33 mH",
-   "exAr": "Equal inductors in parallel divide by their number, exactly like equal resistors."
+   "ex": "Equal inductors in parallel divide by their number, exactly like equal resistors.",
+   "exAr": "الملفات المتساوية في التوازي بتتقسم على عددها، زي المقاومات المتساوية بالظبط."
   },
   {
    "q": "Four capacitors are in a mixed series-parallel arrangement between A and B. Find the total equivalent capacitance Ceq.",
@@ -6421,8 +6421,8 @@ const LESSONS = {
     "15.0 μF"
    ],
    "a": 0,
-   "ex": "20.0 μF",
-   "exAr": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds."
+   "ex": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds.",
+   "exAr": "المكثفات عكس المقاومات: التوالي حاصل الضرب على المجموع، والتوازي جمع على طول."
   }
  ]
 }
