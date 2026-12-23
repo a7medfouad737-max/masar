@@ -297,7 +297,7 @@ html,body{overflow-x:hidden}
 .resume:active{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--line)}
 
 .lside{
-  position:fixed;top:16px;left:16px;width:190px;max-height:80vh;overflow:auto;
+  position:fixed;top:calc(var(--hdr) + 14px);left:16px;width:190px;max-height:calc(100vh - var(--hdr) - 96px);overflow:auto;
   background:var(--paper);border:3px solid var(--line);border-radius:18px;
   box-shadow:6px 6px 0 var(--line);padding:10px;z-index:40;
 }
