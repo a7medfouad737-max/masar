@@ -28,6 +28,10 @@
     return pct(fs.filter(f => S.done[f.id]).length, fs.length);
   }
   function termPct() { return pct(Object.keys(S.done).length, FILES.length); }
+  function quizCount() { return Object.keys(S.quiz || {}).length; }
+  function cardTotal() {
+    let t = 0; Object.keys(LESSONS).forEach(id => { t += (LESSONS[id].flash || []).length; }); return t;
+  }
   function quizAvg() {
     const vals = Object.values(S.quiz).map(q => q.best || 0);
     return vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : 0;
@@ -101,7 +105,7 @@
     const hero = $('#hero');
     if (hero) {
       hero.innerHTML = `<p class="kicker">أهلًا أحمد · ${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
-        <h1>كمّل من حيث وقفت</h1>
+        <h1>تابع من حيث وقفت</h1>
         <div class="hero-row">
           ${ringHTML(term, 96)}
           <div class="hero-facts">
@@ -116,8 +120,8 @@
     if (st) {
       st.innerHTML = [
         stat('نسبة الترم', ar(term) + '%', term, 'var(--terra)'),
-        stat('متوسط الكويزات', ar(quizAvg()) + '%', quizAvg(), 'var(--green)'),
-        stat('بطاقات مستحقة', ar(dueCards()), dueCards() ? 45 : 0, 'var(--mustard)'),
+        stat('متوسط الكويزات', quizCount() ? ar(quizAvg()) + '%' : '—', quizCount() ? quizAvg() : 0, 'var(--green)'),
+        stat('بطاقات للمراجعة', cardTotal() ? ar(dueCards()) : '—', cardTotal() ? Math.round(dueCards() / cardTotal() * 100) : 0, 'var(--mustard)'),
         stat('سلسلة الأيام', ar(streak()) + '<small>يوم</small>', Math.min(100, streak() * 14), 'var(--ink)')
       ].join('');
     }
@@ -206,7 +210,7 @@
     head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
       <div class="banner">
         <div style="flex:1">
-          <div class="code">${s.code} · ${s.num}</div>
+          <div class="code">${s.code}</div>
           <h1>${s.name}</h1>
           <div class="counts">
             <span>${ar(fs.filter(f => f.part === 'lectures').length)} محاضرة</span>
