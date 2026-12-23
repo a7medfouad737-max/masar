@@ -515,3 +515,9 @@ body.leaving{opacity:0;transform:translateY(-6px);transition:opacity .17s ease,t
 .lv .qst li>div{flex:1 1 auto;min-width:0}
 .lv .qst b{display:block;width:100%;font-size:13px;line-height:1.6;color:var(--ink);font-weight:600}
 .lv .qst i{display:block;width:100%;font-style:normal;font-size:12px;line-height:1.8;color:var(--ink-soft);margin-top:2px}
+
+/* english paragraphs inside qa blocks: keep the base direction LTR so trailing punctuation stays put */
+.lv .qan p.en,.lv .qst b,.lv .qo .ot b,.lv .qah b{direction:ltr;unicode-bidi:isolate;text-align:right}
+.lv .qol.qol-short{grid-template-columns:1fr 1fr}
+.lv .qol.qol-short .qo{padding:8px 11px}
+@media(max-width:560px){.lv .qol.qol-short{grid-template-columns:1fr}}

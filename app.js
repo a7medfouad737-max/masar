@@ -243,7 +243,7 @@
         <div class="qah"><span class="qn">Q${b.n}</span><div><b><bdi dir="ltr">${b.q}</bdi></b>${b.qAr ? `<i><bdi dir="rtl">${b.qAr}</bdi></i>` : ''}</div></div>
         ${b.given ? `<div class="qgv"><bdi dir="ltr">${b.given}</bdi></div>` : ''}
         ${b.img ? `<figure class="qfig"><img src="${b.img}" alt="circuit for problem ${b.n}" loading="lazy" decoding="async"></figure>` : ''}
-        ${b.opts && b.opts.length ? `<div class="qol">${b.opts.map(o => `<div class="qo${o[0] === b.a ? ' ok' : ''}"><span class="ol">${o[0]}</span><span class="ot"><b><bdi dir="ltr">${o[1]}</bdi></b><i><bdi dir="rtl">${o[2] || ''}</bdi></i></span></div>`).join('')}</div>` : ''}
+        ${b.opts && b.opts.length ? `<div class="qol${b.opts.every(o => (o[1] || '').length <= 22) ? ' qol-short' : ''}">${b.opts.map(o => `<div class="qo${o[0] === b.a ? ' ok' : ''}"><span class="ol">${o[0]}</span><span class="ot"><b><bdi dir="ltr">${o[1]}</bdi></b><i><bdi dir="rtl">${o[2] || ''}</bdi></i></span></div>`).join('')}</div>` : ''}
         ${b.steps && b.steps.length ? `<ol class="qst">${b.steps.map((st, k) => `<li><span class="sn">${ar(k + 1)}</span><div><b><bdi dir="ltr">${st[0]}</bdi></b><i><bdi dir="rtl">${st[1] || ''}</bdi></i></div></li>`).join('')}</ol>` : ''}
         <div class="qan"><span class="tk">✓</span><div>${b.a ? `<span class="ansb">Answer ${b.a} · الإجابة ${b.a}</span>` : `<span class="ansb">Answer · الإجابة</span>`}${b.ansText ? `<p class="en"><bdi dir="ltr">${b.ansText}</bdi></p>` : ''}<p class="en"><bdi dir="ltr">${b.ex || ''}</bdi></p><p class="ar"><bdi dir="rtl">${b.exAr || ''}</bdi></p></div></div>
       </div>`;
