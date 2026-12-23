@@ -275,3 +275,10 @@ html,body{overflow-x:hidden}
 .ring .val{font-family:'Cairo',sans-serif;font-weight:900;color:var(--ink);font-size:17px}
 .ring .val small{color:var(--ink-soft);font-weight:700}
 .hero-row .ring{width:92px;height:92px}
+
+/* تصحيح ألوان العناوين داخل البطاقات الكبيرة */
+.banner h1,.lhead h1,.banner .code,.lhead .kicker{color:var(--ink)}
+.banner .counts span{color:var(--ink);background:#FFF8D8}
+.lhead .chip{color:var(--ink)}
+.lec .body .s{display:inline-block;margin-inline-start:6px}
+.lec .body .t{display:inline}
