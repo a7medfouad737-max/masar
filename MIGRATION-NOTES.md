@@ -140,3 +140,10 @@
 - Note: lesson figures use `loading="lazy"`, so a broken-image check in the browser reports the below-the-fold figure until the page is scrolled.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-l7&v=45
 - Remaining: mechanics q1..q3 (question sheets, answers hidden until tap); chem l1..l3 + s1..s4 + q1..q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8.
+
+## mechanics-q1 — Forces and Equilibrium practice (Polar Rig) — published, v=46
+- Build script `build_mechq1.py`; 18 `qa` blocks (answers hidden until tap), one diagram per question taken straight from the deck: `mq1-01.png` … `mq1-18.png` (1000x800, mapped from the pptx media in slide order).
+- Three stages as in the deck: Stage 1 Q1–Q5, Stage 2 Q6–Q13, Stage 3 Q14–Q18, plus a formula bank (2-column `cmp`), 6 flashcards, 6 mistakes and a 5-question exam.
+- Source: `/downloads/masar-src/mechq1/q1.txt` (per-slide text, English and Arabic paired). Deck media map: slides 4–8 → image5/7/9/11/13, 10–17 → image15–22, 19–23 → image24–28.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-q1&v=46
+- Remaining: mechanics q2, q3; chem l1..l3 + s1..s4 + q1..q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
