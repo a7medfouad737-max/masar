@@ -5518,7 +5518,7 @@ const LESSONS = {
    "ex": "6.0 أوم",
    "exAr": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
    "given": "R1 = 12 Ω · R2 = 6 Ω · R5 = 10 Ω · R3 = 6 Ω · R4 = 3 Ω",
-   "img": "q2-p1.jpg",
+   "img": "q2c-p1.jpg",
    "steps": [
     [
      "Balance test: R1 / R3 = 12 / 6 = 2 and R2 / R4 = 6 / 3 = 2.",
@@ -5566,7 +5566,7 @@ const LESSONS = {
    "ex": "مفتوح 13 | مقفول 11",
    "exAr": "The switch only decides whether the lower branch conducts; everything else stays the same.",
    "given": "R1 = 4 Ω · R2 = 6 Ω · R3 = 12 Ω · R4 = 3 Ω",
-   "img": "q2-p2.jpg",
+   "img": "q2c-p2.jpg",
    "steps": [
     [
      "K open: the 12 Ω branch is dead, so 4 + 6 + 3 = 13 Ω.",
@@ -5614,7 +5614,7 @@ const LESSONS = {
    "ex": "14.0 أوم",
    "exAr": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
    "given": "R_in = 2 Ω · R1 = 15 Ω · R2 = 10 Ω · R3 = 30 Ω · R_out = 7 Ω",
-   "img": "q2-p3.jpg",
+   "img": "q2c-p3.jpg",
    "steps": [
     [
      "The three branches: 1/15 + 1/10 + 1/30 = 6/30, so 5 Ω.",
@@ -5662,7 +5662,7 @@ const LESSONS = {
    "ex": "18.0 أوم",
    "exAr": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
    "given": "R1 = 8 Ω · R2 = 12 Ω · R5 = 4 Ω · R3 = 6 Ω · R4 = 6 Ω",
-   "img": "q2-p4.jpg",
+   "img": "q2c-p4.jpg",
    "steps": [
     [
      "The two shunts hang on one bottom rail: R3 + R4 = 6 + 6 = 12 Ω.",
@@ -5710,7 +5710,7 @@ const LESSONS = {
    "ex": "12.0 أوم",
    "exAr": "A zero-resistance path always wins: current takes the wire and the resistor beside it carries nothing.",
    "given": "R1 = 6 Ω · R2 = 12 Ω · R3 = 6 Ω · bypass wire R = 0",
-   "img": "q2-p5.jpg",
+   "img": "q2c-p5.jpg",
    "steps": [
     [
      "An ideal wire has zero resistance, so it carries all the current.",
@@ -5758,7 +5758,7 @@ const LESSONS = {
    "ex": "10.0 أوم",
    "exAr": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
    "given": "R1 = R2 = R3 = R4 = 10 Ω · R5 = 5 Ω",
-   "img": "q2-p6.jpg",
+   "img": "q2c-p6.jpg",
    "steps": [
     [
      "Symmetry: 10 / 10 = 10 / 10, so the bridge is balanced.",
@@ -5816,7 +5816,7 @@ const LESSONS = {
    "ex": "6.0 mH",
    "exAr": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios.",
    "given": "L1 = 12 mH · L2 = 6 mH · L5 = 10 mH · L3 = 6 mH · L4 = 3 mH",
-   "img": "q2-p7.jpg",
+   "img": "q2c-p7.jpg",
    "steps": [
     [
      "Balance test: L1 / L3 = 12 / 6 = 2 and L2 / L4 = 6 / 3 = 2.",
@@ -5864,7 +5864,7 @@ const LESSONS = {
    "ex": "25.33 mH",
    "exAr": "Equal inductors in parallel divide by their number, exactly like equal resistors.",
    "given": "L1 = L2 = L3 = 40 mH · L4 = 12 mH",
-   "img": "q2-p8.jpg",
+   "img": "q2c-p8.jpg",
    "steps": [
     [
      "Three equal coils in parallel: 40 / 3 = 13.33 mH.",
@@ -5912,7 +5912,7 @@ const LESSONS = {
    "ex": "20.0 mH",
    "exAr": "Work backwards: subtract what you know in series, then solve the parallel formula for the unknown.",
    "given": "L1 = 10 mH · L2 = 30 mH · Leq = 22 mH",
-   "img": "q2-p9.jpg",
+   "img": "q2c-p9.jpg",
    "steps": [
     [
      "The parallel part must give 22 − 10 = 12 mH.",
@@ -5960,7 +5960,7 @@ const LESSONS = {
    "ex": "مفتوح 0.8 | مقفول 0.4",
    "exAr": "Same switch logic as the resistor case: open kills the branch, closed makes it a parallel pair.",
    "given": "L1 = 0.1 H · L2 = 0.6 H · L3 = 0.3 H · L4 = 0.1 H",
-   "img": "q2-p10.jpg",
+   "img": "q2c-p10.jpg",
    "steps": [
     [
      "K open: L3 is out, so 0.1 + 0.6 + 0.1 = 0.8 H.",
@@ -6008,7 +6008,7 @@ const LESSONS = {
    "ex": "39.29 mH",
    "exAr": "Ladder first folds the shunts, then adds the rails. Do not add a rail before its shunt is folded.",
    "given": "L1 = 15 mH · L2 = 20 mH · L5 = 10 mH · L3 = 30 mH · L4 = 20 mH",
-   "img": "q2-p11.jpg",
+   "img": "q2c-p11.jpg",
    "steps": [
     [
      "The two cross coils share the bottom rail: 30 + 20 = 50 mH.",
@@ -6066,7 +6066,7 @@ const LESSONS = {
    "ex": "20.0 μF",
    "exAr": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds.",
    "given": "C1 = 60 μF · C2 = 30 μF · C3 = 20 μF · C4 = 40 μF",
-   "img": "q2-p12.jpg",
+   "img": "q2c-p12.jpg",
    "steps": [
     [
      "C1 and C2 in series: 60 × 30 / 90 = 20 μF.",
@@ -6114,7 +6114,7 @@ const LESSONS = {
    "ex": "8.0 μF",
    "exAr": "The same balance ratios work for capacitors, so the bridge capacitor can be removed.",
    "given": "C1 = 8 μF · C2 = 16 μF · C5 = 10 μF · C3 = 4 μF · C4 = 8 μF",
-   "img": "q2-p13.jpg",
+   "img": "q2c-p13.jpg",
    "steps": [
     [
      "Balance test: C1 / C3 = 8 / 4 = 2 and C2 / C4 = 16 / 8 = 2.",
@@ -6141,7 +6141,7 @@ const LESSONS = {
    "ex": "والمفتاح مفتوح: 4.00 ميكروفاراد",
    "exAr": "K closed:  Ceq = 5.14 μF",
    "given": "C1 = 24 μF · C2 = 12 μF · C3 = 24 μF · C4 = 8 μF",
-   "img": "q2-p14.jpg",
+   "img": "q2c-p14.jpg",
    "steps": [
     [
      "K open: only C2 = 12 μF sits in the middle, so 1/24 + 1/12 + 1/8 = 6/24.",
@@ -6189,7 +6189,7 @@ const LESSONS = {
    "ex": "2.44 μF",
    "exAr": "Capacitor ladder: shunts add in series with each other, then sit parallel to the rail above them.",
    "given": "C1 = 12 μF · C2 = 6 μF · C5 = 4 μF · C3 = 18 μF · C4 = 12 μF",
-   "img": "q2-p15.jpg",
+   "img": "q2c-p15.jpg",
    "steps": [
     [
      "The two shunts in series: 18 × 12 / 30 = 7.2 μF.",
