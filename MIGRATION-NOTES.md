@@ -323,3 +323,8 @@
 - Build script `build_inf3.py`; 8 blocks: transmission-based precautions as extra measures, contact precautions with gown and gloves and scabies, droplet precautions with the surgical mask, the six-foot distance and the patient's own mask, airborne precautions with the fit-tested N95, the closed door, tuberculosis and measles, plus a comparison table and the gear staircase; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l3&v=75
 - Remaining infection: l5, l6, l7, l8 (4). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
+
+## infection-l5 — Infection Control, Lecture 5 (Summit Climb: HAIs) — published, v=76
+- Build script `build_inf5.py`; 13 blocks: the HAI definition and the four common types, then one section per peak — CAUTI with symptoms and the five prevention points, CLABSI with the four insertion sites, local and systemic symptoms, evaluation and the mandatory removal, the three layers of SSI with organ/space examples, HAP and VAP with prevention — plus a device-related against procedure-related table and a warning on inserting only when needed; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l5&v=76
+- Remaining infection: l6, l7, l8 (3). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
