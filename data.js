@@ -11656,5 +11656,589 @@ const LESSONS = {
    "exAr": "الأفقي = 11.96 والرأسي = 30.0، فالمحصلة 32.3 نيوتن بزاوية 68.3."
   }
  ]
+},
+"mechanics-l5": {
+ "titleAr": "العزم والاتزان الدوراني",
+ "detail": "Bell Tower: Mechanics Lecture 5 — what a moment is, the perpendicular distance, the force behind a moment, the couple, and the pivot and the lever, with the formula sheet, flashcards and a six-question exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lecture 5 in six stations: what a moment is, the perpendicular distance, the force behind a moment, the couple, and the pivot and the lever, then the exam room. One formula, M = F d⊥, carries the whole lecture, and every station shows where the mark is lost before the six exam questions close it.",
+   "ar": "المحاضرة الخامسة في ست محطات: إيه هو العزم، والمسافة العمودية، والقوة من العزم، والزوجان، والارتكاز والعتلة، وبعدها غرفة الامتحان. قانون واحد، العزم = القوة × المسافة العمودية، شايل المحاضرة كلها، وكل محطة بتوضح فين بتضيع الدرجة قبل ما الست أسئلة يقفلوا المحاضرة."
+  },
+  {
+   "t": "h",
+   "en": "The route: six stations",
+   "ar": "خريطة المحاضرة: ست محطات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Station 1 — what a moment is",
+     "المحطة 1 — ما هو العزم"
+    ],
+    [
+     "Station 2 — the perpendicular distance",
+     "المحطة 2 — المسافة العمودية"
+    ],
+    [
+     "Station 3 — force from a moment",
+     "المحطة 3 — القوة من العزم"
+    ],
+    [
+     "Station 4 — the couple",
+     "المحطة 4 — الزوجان"
+    ],
+    [
+     "Station 5 — the pivot and the lever",
+     "المحطة 5 — الارتكاز والعتلة"
+    ],
+    [
+     "Station 6 — the exam room",
+     "المحطة 6 — غرفة الامتحان"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "M = F d⊥, with d⊥ perpendicular to the line of action",
+     "★★★",
+     "العزم = القوة × المسافة العمودية على خط العمل"
+    ],
+    [
+     "★★★",
+     "Counterclockwise is positive, clockwise is negative",
+     "★★★",
+     "عكس عقارب الساعة موجب، ومعها سالب"
+    ],
+    [
+     "★★☆",
+     "An angled force: d⊥ = r sin θ or F⊥ = F sin θ",
+     "★★☆",
+     "القوة المائلة: r sin θ أو F sin θ"
+    ],
+    [
+     "★★☆",
+     "A couple: C = F d with a zero resultant force",
+     "★★☆",
+     "الزوجان: عزم = قوة × مسافة ومحصلة صفر"
+    ],
+    [
+     "★★★",
+     "At equilibrium take moments about the pivot: ΣM = 0",
+     "★★★",
+     "في الاتزان خد العزوم حول الارتكاز"
+    ],
+    [
+     "★☆☆",
+     "ΣF = 0 alone is not equilibrium — the couple must vanish too",
+     "★☆☆",
+     "المحصلة صفر لوحدها مش اتزان، لازم العزم كمان يكون صفر"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 1: what a moment is",
+   "ar": "المحطة 1: ما هو العزم"
+  },
+  {
+   "t": "fig",
+   "src": "m5-moment.jpg",
+   "cap": "A 30.0 N force perpendicular to a 0.500 m handle: M = +(30.0)(0.500) = +15.0 N·m, counterclockwise.",
+   "capAr": "قوة 30.0 نيوتن عمودية على ذراع 0.500 متر: العزم = +15.0 نيوتن·متر عكس عقارب الساعة."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Moment  M",
+     "العزم",
+     "M = F × d⊥: the force times the perpendicular distance · the unit is the newton metre, N·m · it is a moment, not work, so never write J",
+     "العزم = القوة × المسافة العمودية · الوحدة نيوتن·متر · عزم مش شغل، فمينفعش نكتب جول"
+    ],
+    [
+     "Perpendicular distance  d⊥",
+     "المسافة العمودية",
+     "From the pivot O to the line of action, not along the handle · it is the shortest distance, so it never exceeds r",
+     "من نقطة الارتكاز O لخط عمل القوة، مش على طول الذراع · أقصر مسافة، فمش بتزيد عن r"
+    ],
+    [
+     "Sign convention",
+     "اتفاقية الإشارة",
+     "Counterclockwise is positive and clockwise is negative · the sign comes from the sense of turning, not from the arrow",
+     "عكس عقارب الساعة موجب ومعها سالب · الإشارة من اتجاه الدوران مش من شكل السهم"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "F = 30.0 N upward, acting 0.500 m right of O",
+     "قوة 30.0 نيوتن لفوق على 0.500 متر يمين O"
+    ],
+    [
+     "The force is perpendicular to the handle, so d⊥ is the full 0.500 m",
+     "القوة عمودية على الذراع، فالمسافة العمودية = 0.500 متر كاملة"
+    ],
+    [
+     "It turns the handle counterclockwise, so the moment is positive",
+     "بتلف الذراع عكس عقارب الساعة، فالعزم موجب"
+    ],
+    [
+     "MO = +(30.0)(0.500) = +15.0 N·m",
+     "العزم = +15.0 نيوتن·متر"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Quantity",
+    "Unit and conversion"
+   ],
+   "headAr": [
+    "الكمية",
+    "الوحدة والتحويل"
+   ],
+   "rows": [
+    [
+     "Distance  d",
+     "metre · 200 mm = 0.200 m, 35.0 cm = 0.350 m",
+     "المسافة  d",
+     "متر · 200 مم = 0.200 متر، و35.0 سم = 0.350 متر"
+    ],
+    [
+     "Force  F",
+     "newton · 1.20 kN = 1200 N",
+     "القوة  F",
+     "نيوتن · 1.20 ك.نيوتن = 1200 نيوتن"
+    ],
+    [
+     "Moment  M",
+     "newton metre · moment = force × arm",
+     "العزم  M",
+     "نيوتن·متر · العزم = قوة × ذراع"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Using the slant distance instead of d⊥ is the mistake that costs the mark: only the perpendicular distance produces the moment, and the sign comes from the sense of turning.",
+   "ar": "استخدام المسافة المائلة بدل العمودية هو الخطأ اللي بيضيع الدرجة: المسافة العمودية بس هي اللي بتعمل العزم، والإشارة من اتجاه الدوران."
+  },
+  {
+   "t": "h",
+   "en": "Station 2: the perpendicular distance",
+   "ar": "المحطة 2: المسافة العمودية"
+  },
+  {
+   "t": "fig",
+   "src": "m5-angled.jpg",
+   "cap": "80.0 N at 30° to a 0.500 m handle: d⊥ = 0.500 sin 30 = 0.250 m, so M = +(80.0)(0.250) = +20.0 N·m.",
+   "capAr": "قوة 80.0 نيوتن بزاوية 30 على ذراع 0.500 متر: المسافة العمودية = 0.250 متر، فالعزم = +20.0 نيوتن·متر."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Drop a perpendicular from O onto the line of action: d⊥ = r sin 30° = (0.500)(0.500) = 0.250 m",
+     "نزّل عمودي من O على خط عمل القوة: المسافة العمودية = 0.250 متر"
+    ],
+    [
+     "Or take the perpendicular component F⊥ = 80.0 sin 30° = 40.0 N",
+     "أو خد المركبة العمودية = 40.0 نيوتن"
+    ],
+    [
+     "M = (80.0)(0.250) = +20.0 N·m either way",
+     "العزم = +20.0 نيوتن·متر في الحالتين"
+    ],
+    [
+     "The other component passes through O, so it makes no moment at all",
+     "المركبة التانية بتعدي من O فمبتعملش عزم"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Use one route only: d⊥ = r sin θ and F⊥ = F sin θ give the same moment, and using both at once doubles the answer.",
+   "ar": "استخدم طريق واحد بس: r sin θ و F sin θ بيدوا نفس العزم، واستخدام الاتنين مع بعض بيضاعف الإجابة."
+  },
+  {
+   "t": "h",
+   "en": "Station 3: force from a moment",
+   "ar": "المحطة 3: القوة من العزم"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Rearrange the law: F = M ÷ d⊥",
+     "أعد ترتيب القانون: القوة = العزم ÷ المسافة العمودية"
+    ],
+    [
+     "Convert every length to metres first: 200 mm = 0.200 m, 35.0 cm = 0.350 m",
+     "حوّل كل الأطوال للمتر الأول: 200 مم = 0.200 متر، و35.0 سم = 0.350 متر"
+    ],
+    [
+     "Write the moment with its sign, then divide",
+     "اكتب العزم بإشارته وبعدها اقسم"
+    ],
+    [
+     "+24.0 ÷ 0.400 = 60.0 N upward at the right end, and the sign matches the counterclockwise turn",
+     "24.0 ÷ 0.400 = 60.0 نيوتن لفوق عند الطرف اليمين، والإشارة مطابقة للدوران عكس عقارب الساعة"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "A downward force on the right of a wrench turns it clockwise, so a 75.0 N force on a 200 mm arm gives MO = −(75.0)(0.200) = −15.0 N·m, that is 15.0 N·m clockwise.",
+   "ar": "قوة لتحت على يمين المفتاح بتلفه مع عقارب الساعة، فقوة 75.0 نيوتن على ذراع 200 مم بتدي عزم = −15.0 نيوتن·متر، أي 15.0 مع عقارب الساعة."
+  },
+  {
+   "t": "warn",
+   "en": "A bigger arm needs a smaller force for the same moment, so dividing by the arm is never multiplying by it, and a distance left in millimetres turns 15.0 into 15 000.",
+   "ar": "الذراع الأكبر بيحتاج قوة أصغر لنفس العزم، فالقسمة على الذراع مش ضرب، والمسافة لو فضلت بالمليمتر بتحول 15.0 لـ15 000."
+  },
+  {
+   "t": "h",
+   "en": "Station 4: the couple",
+   "ar": "المحطة 4: الزوجان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Couple  C",
+     "الزوجان",
+     "Two forces equal in size, opposite in direction, on parallel lines a distance d apart · C = F × d, and its moment is the same about every point",
+     "قوتين متساويتين ومتعاكستين على خطين متوازيين بينهم مسافة d · العزم = القوة × المسافة، وهو واحد حول أي نقطة"
+    ],
+    [
+     "Rotational equilibrium",
+     "الاتزان الدوراني",
+     "ΣM about O = 0 as well as ΣF = 0 · a zero resultant alone is necessary, not sufficient",
+     "مجموع العزوم = صفر بالإضافة للمحصلة = صفر · المحصلة الصفر شرط لازم ومش كافي"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Two 20.0 N forces, equal and opposite, 0.500 m apart",
+     "قوتين 20.0 نيوتن متساويتين ومتعاكستين والمسافة بينهم 0.500 متر"
+    ],
+    [
+     "ΣFy = +20.0 − 20.0 = 0 N, so the resultant is zero",
+     "مجموع القوى الرأسية = صفر، فالمحصلة صفر"
+    ],
+    [
+     "C = −(20.0)(0.500) = −10.0 N·m, that is 10.0 N·m clockwise",
+     "عزم الزوجين = −10.0 نيوتن·متر، أي 10.0 مع عقارب الساعة"
+    ],
+    [
+     "ΣF = 0 but ΣM ≠ 0, so the body spins in place and is not in equilibrium",
+     "المحصلة صفر لكن العزوم مش صفر، فالجسم بيلف في مكانه ومش في اتزان"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "Couples you already use: a steering wheel with two hands, a screwdriver turned by the wrist, and a tap handle where a small force on a small distance still turns it.",
+   "ar": "أزواج بتستخدمها كل يوم: طارة العربية بإيدين، والمفك اللي بيلفه رسغك، وحنفية المية اللي قوة صغيرة على مسافة صغيرة بتلفها."
+  },
+  {
+   "t": "h",
+   "en": "Station 5: the pivot and the lever",
+   "ar": "المحطة 5: الارتكاز والعتلة"
+  },
+  {
+   "t": "fig",
+   "src": "m5-lever.jpg",
+   "cap": "Moments about the pivot: 0.900 E = 120 × 0.300 = 36.0, so E = 40.0 N, and then ΣFy gives R = 160 N.",
+   "capAr": "العزوم حول الارتكاز: 0.900 × E = 36.0، فالمجهود = 40.0 نيوتن، وبعدها مجموع القوى بيدي رد الفعل = 160 نيوتن."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Pick the pivot: the reaction R acts at O, so its moment arm is zero and it drops out",
+     "اختار نقطة الارتكاز: رد الفعل R بيأثر عند O فذراعه صفر وبيختفي"
+    ],
+    [
+     "ΣMO = +(0.900)E − (120)(0.300) = 0",
+     "مجموع العزوم حول O = 0.900 × E − 120 × 0.300 = 0"
+    ],
+    [
+     "0.900E = 36.0, so E = 40.0 N",
+     "0.900 × E = 36.0، إذن المجهود = 40.0 نيوتن"
+    ],
+    [
+     "Then ΣFy = 0 gives R − 120 − 40.0 = 0, so R = 160 N upward",
+     "وبعدها مجموع القوى يعطي رد الفعل = 160 نيوتن لفوق"
+    ],
+    [
+     "Moment equation first, force equation second",
+     "معادلة العزم الأول، وبعدها معادلة القوى"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Four rules carry every problem: choose the point that removes the unknown reaction, hold one sign convention, list perpendicular arms and not slant lengths, and convert mm and kN before multiplying.",
+   "ar": "أربع قواعد بتحل كل مسألة: اختار النقطة اللي بتشيل المجهول، وامشي على اتفاقية إشارة واحدة، واكتب المسافات العمودية مش المائلة، وحوّل المليمتر والكيلونيوتن قبل الضرب."
+  },
+  {
+   "t": "h",
+   "en": "Station 6: the exam room",
+   "ar": "المحطة 6: غرفة الامتحان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "M = F d⊥",
+     "العزم = القوة × المسافة العمودية",
+     "The moment of a perpendicular force",
+     "عزم قوة عمودية"
+    ],
+    [
+     "M = F r sin θ",
+     "العزم = القوة × الذراع × sin θ",
+     "The moment of an angled force",
+     "عزم قوة مائلة"
+    ],
+    [
+     "F = M ÷ d⊥",
+     "القوة = العزم ÷ المسافة",
+     "The force needed for a stated moment",
+     "القوة اللازمة لعزم معين"
+    ],
+    [
+     "C = F d",
+     "عزم الزوجين = القوة × المسافة",
+     "The moment of a couple",
+     "عزم الزوجين"
+    ],
+    [
+     "ΣM about O = 0",
+     "مجموع العزوم = صفر",
+     "Rotational equilibrium",
+     "اتزان العزوم"
+    ],
+    [
+     "ΣF = 0 and ΣM = 0",
+     "المحصلة = صفر والعزوم = صفر",
+     "Full static equilibrium",
+     "الاتزان الكامل"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Using the slant length instead of d⊥",
+   "Only the perpendicular distance makes a moment: 0.500 m at 30° gives d⊥ = 0.250 m, not 0.500 m.",
+   "المسافة العمودية بس هي اللي بتعمل عزم: 0.500 متر بزاوية 30 بتدي 0.250 متر، مش 0.500."
+  ],
+  [
+   "Using r sin θ and F sin θ together",
+   "They are two views of one product, so using both doubles the answer.",
+   "الاتنين وجهين لنفس الضرب، واستخدامهم مع بعض بيضاعف الإجابة."
+  ],
+  [
+   "Leaving the distance in millimetres",
+   "Convert first: 200 mm = 0.200 m, otherwise a −15.0 N·m moment becomes 15 000.",
+   "حوّل الأول: 200 مم = 0.200 متر، وإلا العزم يبقى 15 000 بدل 15.0."
+  ],
+  [
+   "Writing the unit as J",
+   "A moment is in N·m and is not work, so joule is wrong even though the dimensions match.",
+   "العزم بالنيوتن·متر ومش شغل، فالجول غلط حتى لو الأبعاد متطابقة."
+  ],
+  [
+   "Taking the sign from the arrow",
+   "The sign comes from the sense of turning: counterclockwise is positive, clockwise negative.",
+   "الإشارة من اتجاه الدوران: عكس عقارب الساعة موجب ومعها سالب."
+  ],
+  [
+   "Treating ΣF = 0 as equilibrium",
+   "A couple has a zero resultant and still turns the body, so ΣM = 0 is needed as well.",
+   "الزوجان محصلتهم صفر وبرضه بيلفوا الجسم، فلازم العزوم كمان تكون صفر."
+  ]
+ ],
+ "flash": [
+  [
+   "What is a moment?",
+   "إيه هو العزم؟",
+   "M = F d⊥, the force times the perpendicular distance, in N·m and never J. Counterclockwise is positive.",
+   "العزم = القوة × المسافة العمودية، بالنيوتن·متر ومش جول. عكس عقارب الساعة موجب."
+  ],
+  [
+   "What is d⊥?",
+   "إيه هي المسافة العمودية؟",
+   "The shortest distance from the pivot O to the line of action, so it never exceeds r.",
+   "أقصر مسافة من الارتكاز O لخط عمل القوة، فمش بتزيد عن r."
+  ],
+  [
+   "How do you handle an angled force?",
+   "إزاي تتعامل مع قوة مائلة؟",
+   "Use d⊥ = r sin θ or F⊥ = F sin θ, one route only: 80.0 N at 30° on 0.500 m gives +20.0 N·m.",
+   "استخدم r sin θ أو F sin θ، طريق واحد بس: القوة المائلة على 0.500 متر بتدي +20.0 نيوتن·متر."
+  ],
+  [
+   "How do you find the force from a moment?",
+   "إزاي تجيب القوة من العزم؟",
+   "F = M ÷ d⊥, after converting mm and cm to metres: 24.0 ÷ 0.400 = 60.0 N.",
+   "القوة = العزم ÷ المسافة، بعد تحويل المليمتر والسم للمتر."
+  ],
+  [
+   "What is a couple?",
+   "إيه هو الزوجان؟",
+   "Two equal, opposite, parallel forces a distance d apart: C = F d, the same about every point, with a zero resultant.",
+   "قوتين متساويتين ومتعاكستين ومتوازيتين بينهم مسافة d: العزم = القوة × المسافة، ومحصلة صفر."
+  ],
+  [
+   "How do you solve a lever?",
+   "إزاي تحل العتلة؟",
+   "Take moments about the pivot so the reaction drops out, solve for the effort, then use ΣFy = 0 for the reaction.",
+   "خد العزوم حول الارتكاز عشان رد الفعل يختفي، وهات المجهود، وبعدها مجموع القوى لرد الفعل."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A 30.0 N upward force acts 0.500 m right of O. Its moment about O is",
+   "qAr": "قوة 30.0 نيوتن لفوق على 0.500 متر يمين O. عزمها حول O",
+   "opts": [
+    "+15.0 N·m counterclockwise",
+    "+60.0 N·m",
+    "zero",
+    "−15.0 N·m clockwise"
+   ],
+   "optAr": [
+    "+15.0 نيوتن·متر عكس عقارب الساعة",
+    "+60.0 نيوتن·متر",
+    "صفر",
+    "−15.0 نيوتن·متر مع عقارب الساعة"
+   ],
+   "a": 0,
+   "ex": "MO = +(30.0)(0.500) = +15.0 N·m.",
+   "exAr": "العزم = +15.0 نيوتن·متر عكس عقارب الساعة."
+  },
+  {
+   "q": "A 75.0 N perpendicular force acts on a 200 mm wrench. The moment is",
+   "qAr": "قوة عمودية 75.0 نيوتن على مفتاح 200 مم. العزم",
+   "opts": [
+    "−15.0 N·m",
+    "−37.5 N·m",
+    "+15.0 N·m",
+    "−0.375 N·m"
+   ],
+   "optAr": [
+    "−15.0 نيوتن·متر",
+    "−37.5 نيوتن·متر",
+    "+15.0 نيوتن·متر",
+    "−0.375 نيوتن·متر"
+   ],
+   "a": 0,
+   "ex": "d⊥ = 0.200 m, so MO = −(75.0)(0.200) = −15.0 N·m.",
+   "exAr": "المسافة = 0.200 متر، فالعزم = −15.0 نيوتن·متر."
+  },
+  {
+   "q": "What perpendicular force at 0.400 m gives +24.0 N·m?",
+   "qAr": "إيه القوة العمودية على 0.400 متر اللي بتدي +24.0 نيوتن·متر؟",
+   "opts": [
+    "9.60 N",
+    "60.0 N",
+    "0.0167 N",
+    "24.4 N"
+   ],
+   "optAr": [
+    "9.60 نيوتن",
+    "60.0 نيوتن",
+    "0.0167 نيوتن",
+    "24.4 نيوتن"
+   ],
+   "a": 1,
+   "ex": "F = 24.0 ÷ 0.400 = 60.0 N.",
+   "exAr": "القوة = 24.0 ÷ 0.400 = 60.0 نيوتن."
+  },
+  {
+   "q": "Two 20.0 N forces, opposite and 0.500 m apart, give",
+   "qAr": "قوتين 20.0 نيوتن متعاكستين والمسافة بينهم 0.500 متر بتدوا",
+   "opts": [
+    "resultant 0 N, couple 20.0 N·m",
+    "resultant 0 N, couple 0",
+    "resultant 40 N, couple 10.0 N·m",
+    "resultant 0 N, couple 10.0 N·m"
+   ],
+   "optAr": [
+    "محصلة صفر وعزم 20.0 نيوتن·متر",
+    "محصلة صفر وعزم صفر",
+    "محصلة 40 نيوتن وعزم 10.0 نيوتن·متر",
+    "محصلة صفر وعزم زوجين 10.0 نيوتن·متر"
+   ],
+   "a": 3,
+   "ex": "ΣF = 0 and C = (20.0)(0.500) = 10.0 N·m.",
+   "exAr": "المحصلة صفر وعزم الزوجين = 10.0 نيوتن·متر."
+  },
+  {
+   "q": "A 120 N load sits 0.300 m right of the pivot. The effort 0.900 m left of it is",
+   "qAr": "حمل 120 نيوتن على 0.300 متر يمين الارتكاز. المجهود على 0.900 متر شماله",
+   "opts": [
+    "160 N",
+    "360 N",
+    "13.3 N",
+    "40.0 N"
+   ],
+   "optAr": [
+    "160 نيوتن",
+    "360 نيوتن",
+    "13.3 نيوتن",
+    "40.0 نيوتن"
+   ],
+   "a": 3,
+   "ex": "0.900E = 36.0, so E = 40.0 N.",
+   "exAr": "0.900 × E = 36.0، فالمجهود = 40.0 نيوتن."
+  },
+  {
+   "q": "An 80.0 N force at 30° to a 0.500 m handle gives a moment of",
+   "qAr": "قوة 80.0 نيوتن بزاوية 30 على ذراع 0.500 متر بتدي عزم",
+   "opts": [
+    "+40.0 N·m",
+    "+34.6 N·m",
+    "+20.0 N·m",
+    "+10.0 N·m"
+   ],
+   "optAr": [
+    "+40.0 نيوتن·متر",
+    "+34.6 نيوتن·متر",
+    "+20.0 نيوتن·متر",
+    "+10.0 نيوتن·متر"
+   ],
+   "a": 2,
+   "ex": "M = (80.0)(0.500) sin 30° = +20.0 N·m.",
+   "exAr": "العزم = 80.0 × 0.500 × sin 30 = +20.0 نيوتن·متر."
+  }
+ ]
 }
 };
