@@ -12838,5 +12838,565 @@ const LESSONS = {
    "exAr": "محتاج 50.33 والمتاح 55.31، فالصندوق يظل ساكنًا."
   }
  ]
+},
+"mechanics-l7": {
+ "titleAr": "الحركة الدائرية والقوة الجاذبة المركزية",
+ "detail": "Whirl Mill: Mechanics Lecture 7 — the circle, period and frequency, the speed along the path, the turning velocity, and the inward force with the interaction that provides it, with the formula sheet, flashcards and a five-question exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lecture 7 in six stations: the circle, period and frequency, the speed along the path, the velocity that keeps turning, the inward force and the interaction that really provides it, then the exam room. One order of work runs through it all: convert rpm to hertz, then use v = 2πrf and a = 4π²rf².",
+   "ar": "المحاضرة السابعة في ست محطات: الدايرة، والدورة والتردد، وسرعة المسار، والسرعة المتجهة اللي بتلف، والقوة للداخل والتفاعل الحقيقي اللي بيديها، وبعدها غرفة الامتحان. ترتيب واحد بيعدي على المحاضرة كلها: حوّل لفة كل دقيقة لهرتز، وبعدها استخدم السرعة والتسارع."
+  },
+  {
+   "t": "h",
+   "en": "The route: six stations",
+   "ar": "خريطة المحاضرة: ست محطات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Station 1 — the circle",
+     "المحطة 1 — الدايرة"
+    ],
+    [
+     "Station 2 — period and frequency",
+     "المحطة 2 — الدورة والتردد"
+    ],
+    [
+     "Station 3 — speed on the path",
+     "المحطة 3 — سرعة المسار"
+    ],
+    [
+     "Station 4 — turning velocity",
+     "المحطة 4 — السرعة المتجهة"
+    ],
+    [
+     "Station 5 — the inward force",
+     "المحطة 5 — القوة للداخل"
+    ],
+    [
+     "Station 6 — the exam room",
+     "المحطة 6 — غرفة الامتحان"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "Convert rpm to hertz with f = rpm ÷ 60 before any other step",
+     "★★★",
+     "حوّل لفة كل دقيقة لهرتز بالقسمة على 60 قبل أي خطوة"
+    ],
+    [
+     "★★★",
+     "v = 2πrf and a = 4π²rf² are the two most used formulas",
+     "★★★",
+     "السرعة والتسارع هما القانونين الأكتر استخدامًا"
+    ],
+    [
+     "★★★",
+     "The centripetal force is the inward resultant, never an extra arrow",
+     "★★★",
+     "القوة الجاذبة المركزية هي المحصلة للداخل ومش سهم إضافي"
+    ],
+    [
+     "★★★",
+     "Name the real interaction that provides the inward force",
+     "★★★",
+     "سمّي التفاعل الحقيقي اللي بيدي القوة للداخل"
+    ],
+    [
+     "★★☆",
+     "At a fixed radius a ∝ v²: double the speed and a becomes four times",
+     "★★☆",
+     "عند نصف قطر ثابت التسارع ∝ مربع السرعة: ضعف السرعة يعطي أربع أضعاف"
+    ],
+    [
+     "★★☆",
+     "A calculation never sets a safe speed; the manual does",
+     "★★☆",
+     "الحساب مش بيحدد سرعة آمنة، الكتالوج هو اللي بيحدد"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 1: the circle",
+   "ar": "المحطة 1: الدايرة"
+  },
+  {
+   "t": "fig",
+   "src": "m7-circle.jpg",
+   "cap": "Seen from above, the sample keeps a fixed radius: the velocity is tangent and the acceleration points at the axis.",
+   "capAr": "من فوق، العينة على نصف قطر ثابت: السرعة مماسية والتسارع نحو المحور."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Axis",
+     "المحور",
+     "The line the object turns about · from above it is a point at the centre · every distance is measured from it",
+     "الخط اللي الجسم بيلف حوله · من فوق بيبقى نقطة في المركز · كل مسافة بتتقاس منه"
+    ],
+    [
+     "Radius  r",
+     "نصف القطر",
+     "The distance from the axis to the object on its circular path · not to the edge of the rotor",
+     "المسافة من المحور للجسم على مساره الدائري · مش لحرف الروتور"
+    ],
+    [
+     "One revolution",
+     "اللفة الكاملة",
+     "One complete trip around the circle · the distance is 2πr and the time is the period T",
+     "لفة كاملة حول الدايرة · المسافة 2πr والزمن هو الدورة T"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "Rotation is everywhere in a lab: a centrifuge separates blood or cells, a fan moves air, a peristaltic pump squeezes the tube with rollers on a circle, and a mixer stirs with a spinning blade. Each blade point travels its own circle.",
+   "ar": "الدوران موجود في كل معمل: جهاز الطرد المركزي بيفصل الدم أو الخلايا، والمروحة بتحرك الهوا، ومضخة بيرستالتيك بتضغط الأنبوب ببكرات على دايرة، والخلاط بيلف ريشة. كل نقطة على الريشة بتمشي دايرة خاصة بيها."
+  },
+  {
+   "t": "warn",
+   "en": "Not every back-and-forth motion is circular: a piston only oscillates, so check the path really is a circle before you substitute anything.",
+   "ar": "مش كل حركة رايحة جاية دائرية: المكبس بيتذبذب بس، فتأكد إن المسار دايرة فعلًا قبل ما تعوّض."
+  },
+  {
+   "t": "h",
+   "en": "Station 2: period and frequency",
+   "ar": "المحطة 2: الدورة والتردد"
+  },
+  {
+   "t": "fig",
+   "src": "m7-rpm.jpg",
+   "cap": "1,200 rpm is 20 Hz, and the period is 1 ÷ 20 = 0.050 s, which is 50 ms.",
+   "capAr": "1200 لفة كل دقيقة يعني 20 هرتز، والدورة = 0.050 ثانية يعني 50 مللي ثانية."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Period  T",
+     "الدورة",
+     "The time of one complete revolution, in seconds · T = 1 ÷ f · a bigger T means slower rotation",
+     "زمن اللفة الكاملة بالثواني · الدورة = 1 ÷ التردد · دورة أكبر يعني دوران أبطأ"
+    ],
+    [
+     "Frequency  f",
+     "التردد",
+     "The number of revolutions each second, in hertz · f = 1 ÷ T · a bigger f means faster rotation",
+     "عدد اللفات كل ثانية بالهرتز · التردد = 1 ÷ الدورة · تردد أكبر يعني دوران أسرع"
+    ],
+    [
+     "Hertz",
+     "الهرتز",
+     "1 Hz is one revolution each second · it is a rate per second and never written as rpm",
+     "هرتز يعني لفة كل ثانية · معدل لكل ثانية ومش بيتكتب لفة كل دقيقة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Given 1,200 revolutions per minute",
+     "المعطى 1200 لفة كل دقيقة"
+    ],
+    [
+     "f = 1,200 ÷ 60 = 20 revolutions each second = 20 Hz",
+     "التردد = 1200 ÷ 60 = 20 لفة كل ثانية = 20 هرتز"
+    ],
+    [
+     "T = 1 ÷ 20 = 0.050 s = 50 ms",
+     "الدورة = 1 ÷ 20 = 0.050 ثانية = 50 مللي ثانية"
+    ],
+    [
+     "Divide by 60 first, because every later formula needs hertz",
+     "اقسم على 60 الأول، لأن كل القوانين بعد كده محتاجة هرتز"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Hertz is never written as rpm: 1,200 rpm is 20 Hz and not 1,200 Hz, and T and f are inverses, so doubling f halves T.",
+   "ar": "الهرتز مش بيتكتب لفة كل دقيقة: 1200 لفة كل دقيقة يعني 20 هرتز مش 1200، والدورة والتردد معكوسين، فمضاعفة التردد تنصّف الدورة."
+  },
+  {
+   "t": "h",
+   "en": "Station 3: speed on the path",
+   "ar": "المحطة 3: سرعة المسار"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "One trip around the circle is the circumference C = 2πr",
+     "اللفة الواحدة حول الدايرة هي المحيط = 2πr"
+    ],
+    [
+     "Distance ÷ time gives v = C ÷ T = 2πrf",
+     "المسافة ÷ الزمن تعطي السرعة = 2π × نصف القطر × التردد"
+    ],
+    [
+     "r = 0.10 m and f = 8.0 Hz: v = 2 × π × 0.10 × 8.0 = 5.0265 m/s",
+     "نصف القطر 0.10 متر والتردد 8.0 هرتز: السرعة = 5.0265 متر لكل ثانية"
+    ],
+    [
+     "v ≈ 5.0 m/s along the tangent, and a bigger r means a longer path each turn",
+     "السرعة ≈ 5.0 متر لكل ثانية على المماس، ونصف قطر أكبر يعني مسار أطول كل لفة"
+    ],
+    [
+     "Keep the digits until the last line, then round",
+     "سيب الأرقام لحد السطر الأخير وبعدها قرّب"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The speed along the path is not the rotation rate: 5.0 m/s says nothing about how many turns happen each second, and using the diameter instead of r doubles every answer.",
+   "ar": "السرعة على المسار مش معدل الدوران: 5.0 متر لكل ثانية مش بتقول كام لفة كل ثانية، واستخدام القطر بدل نصف القطر بيضاعف كل إجابة."
+  },
+  {
+   "t": "h",
+   "en": "Station 4: turning velocity",
+   "ar": "المحطة 4: السرعة المتجهة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Speed is a scalar: a size only, and here it stays constant",
+     "المقدار كمية قياسية: حجم بس وهنا بيفضل ثابت"
+    ],
+    [
+     "Velocity is a vector: a size and a direction, tangent to the circle at every instant",
+     "السرعة المتجهة متجهة: حجم واتجاه، ومماسية للدايرة في كل لحظة"
+    ],
+    [
+     "The tangent turns, so the velocity changes, and any change of velocity is an acceleration",
+     "المماس بيلف فالسرعة بتتغير، وأي تغير في السرعة المتجهة تسارع"
+    ],
+    [
+     "The acceleration is perpendicular to the velocity, at 90°, and points at the axis",
+     "التسارع عمودي على السرعة بزاوية 90 وبيشاور على المحور"
+    ],
+    [
+     "It changes the direction only, so the object stays on the circle instead of flying off",
+     "بيغير الاتجاه بس، فالجسم يفضل على الدايرة ومش يطير"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Centripetal acceleration",
+     "التسارع الجاذب نحو المركز",
+     "a = v² ÷ r = 4π²rf², in m/s², always toward the axis · perpendicular to the velocity",
+     "التسارع = مربع السرعة ÷ نصف القطر = 4π² × نصف القطر × مربع التردد، واتجاهه نحو المحور دايمًا"
+    ],
+    [
+     "Passenger feeling pushed outward",
+     "إحساس الراكب بالدفع للخارج",
+     "Inertia: the body tries to keep going straight · the door and seat push it inward, and it resists that push · no outward force acts on it",
+     "قصور ذاتي: الجسم بيحاول يكمل مستقيم · الباب والكرسي بيدفعوه للداخل وهو بيقاوم · مفيش قوة للخارج بتأثر عليه"
+    ]
+   ]
+  },
+  {
+   "t": "text",
+   "en": "A 0.12 m radius at 10 Hz gives a = 4π² × 0.12 × 100 = 473.7 m/s² inward, almost 50 times g. Square the frequency, not the radius.",
+   "ar": "نصف قطر 0.12 متر بتردد 10 هرتز بيدي تسارع = 473.7 متر لكل ثانية تربيع للداخل، حوالي 50 ضعف g. ربّع التردد مش نصف القطر."
+  },
+  {
+   "t": "h",
+   "en": "Station 5: the inward force",
+   "ar": "المحطة 5: القوة للداخل"
+  },
+  {
+   "t": "fig",
+   "src": "m7-square.jpg",
+   "cap": "At a fixed radius a ∝ v²: 2v gives 4a, 3v gives 9a and 4v gives 16a.",
+   "capAr": "عند نصف قطر ثابت التسارع ∝ مربع السرعة: ضعف السرعة يعطي 4 أضعاف، وتلاتة 9، وأربعة 16."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Centripetal force  Fc",
+     "القوة الجاذبة المركزية",
+     "Fc = m a = m v² ÷ r = 4π²mrf², in newtons, toward the axis · it is the net inward force and not a new kind of force",
+     "القوة = الكتلة × التسارع، بالنيوتن، واتجاهها نحو المحور · دي المحصلة نحو الداخل ومش نوع جديد من القوى"
+    ],
+    [
+     "The real interaction",
+     "التفاعل الحقيقي",
+     "The tube holder wall pushes the sample inward (contact) · a whirling string pulls it inward (tension) · the road pushes the tyres inward (static friction)",
+     "جدار حامل الأنبوب بيدفع العينة للداخل (تلامس) · الخيط بيشدها (شد) · الطريق بيدفع الكاوتش (احتكاك سكوني)"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Draw the real forces first, then find the inward resultant",
+     "ارسم القوى الحقيقية الأول وبعدها أوجد المحصلة للداخل"
+    ],
+    [
+     "m = 0.020 kg, v = 5.0 m/s, r = 0.10 m",
+     "الكتلة 0.020 كجم والسرعة 5.0 متر لكل ثانية ونصف القطر 0.10 متر"
+    ],
+    [
+     "Fc = (0.020 × 25) ÷ 0.10 = 5.0 N inward, from the tube holder contact force",
+     "القوة = (0.020 × 25) ÷ 0.10 = 5.0 نيوتن للداخل من قوة تلامس حامل الأنبوب"
+    ],
+    [
+     "1,800 rpm gives f = 30 Hz, v = 18.85 m/s, a = 3.55×10³ m/s² and Fc = 88.8 N inward",
+     "1800 لفة كل دقيقة تعطي تردد 30 هرتز وسرعة 18.85 متر لكل ثانية وتسارع 3.55×10³ وقوة 88.8 نيوتن للداخل"
+    ],
+    [
+     "Square the speed first: 5.0² = 25",
+     "ربّع السرعة الأول: 5.0 تربيع = 25"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Never draw Fc as a separate arrow beside the real forces: adding it there counts the same force twice. And a classroom calculation is never a safe operating speed; the manufacturer manual and the lab procedure set that.",
+   "ar": "مترسمش القوة الجاذبة المركزية سهم إضافي جنب القوى الحقيقية: إضافتها بتحسب نفس القوة مرتين. وحساب الفصل مش توصية بسرعة تشغيل آمنة؛ الكتالوج وإجراءات المعمل هما اللي بيحددوا."
+  },
+  {
+   "t": "text",
+   "en": "Rotor balancing is not cosmetic: a 25 g imbalance at 30 revolutions every second gives about 89 N unopposed, 30 times a second, and that vibration ends in bearing failure and shattered tubes.",
+   "ar": "موازنة الروتور مش شكل: اختلال 25 جرام عند 30 لفة كل ثانية بيدي حوالي 89 نيوتن بدون مقاوم، 30 مرة كل ثانية، والاهتزاز ده بينتهي بتلف المحامل وتكسير الأنابيب."
+  },
+  {
+   "t": "h",
+   "en": "Station 6: the exam room",
+   "ar": "المحطة 6: غرفة الامتحان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "f = 1 ÷ T and T = 1 ÷ f",
+     "التردد = 1 ÷ الدورة والعكس",
+     "The two are inverses, in hertz and seconds",
+     "الاتنين معكوسين، بالهرتز والثواني"
+    ],
+    [
+     "f = rpm ÷ 60",
+     "التردد = لفة كل دقيقة ÷ 60",
+     "Convert revolutions per minute first",
+     "حوّل لفة كل دقيقة الأول"
+    ],
+    [
+     "v = 2πrf",
+     "السرعة = 2π × نصف القطر × التردد",
+     "Path speed, with C = 2πr for one trip",
+     "سرعة المسار، والمحيط = 2πr للفة واحدة"
+    ],
+    [
+     "a = v² ÷ r = 4π²rf²",
+     "التسارع = مربع السرعة ÷ نصف القطر",
+     "The inward acceleration in m/s²",
+     "التسارع للداخل بالمتر لكل ثانية تربيع"
+    ],
+    [
+     "F = m a = m v² ÷ r",
+     "القوة = الكتلة × التسارع",
+     "The inward resultant force in newtons",
+     "القوة المحصلة للداخل بالنيوتن"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Using the diameter as the radius",
+   "r is measured from the axis to the object, so r = d ÷ 2 and every answer doubles otherwise.",
+   "نصف القطر من المحور للجسم، فـ r = d ÷ 2، وإلا كل إجابة تتضاعف."
+  ],
+  [
+   "Forgetting rpm ÷ 60",
+   "1,200 rpm is 20 Hz: every formula after the conversion needs hertz.",
+   "1200 لفة كل دقيقة يعني 20 هرتز، وكل قانون بعد التحويل محتاج هرتز."
+  ],
+  [
+   "Drawing v along the radius",
+   "The velocity is tangent: it touches the circle at one point only, and the acceleration is the one pointing inward.",
+   "السرعة مماسية: بتلمس الدايرة في نقطة واحدة، والتسارع هو اللي للداخل."
+  ],
+  [
+   "Adding Fc to the force diagram",
+   "Fc is the inward resultant of the real forces, so drawing it beside them counts the same force twice.",
+   "القوة الجاذبة المركزية هي المحصلة، ورسمها جنب القوى الحقيقية بيحسبها مرتين."
+  ],
+  [
+   "Not squaring v or f",
+   "a ∝ v² and a ∝ f²: doubling either gives four times the acceleration.",
+   "التسارع ∝ مربع السرعة ومربع التردد: مضاعفة أي منهم بتدي أربع أضعاف."
+  ],
+  [
+   "Treating a calculation as a safe speed",
+   "Only the manufacturer manual and the lab procedure set the limits for a rotor and its tubes.",
+   "الكتالوج وإجراءات المعمل بس هما اللي بيحددوا الحدود للروتور وأنابيبه."
+  ]
+ ],
+ "flash": [
+  [
+   "What are r, T and one revolution?",
+   "إيه هي r و T واللفة الكاملة؟",
+   "r runs from the axis to the object, T is the time of one revolution, and one revolution is 2πr of path.",
+   "نصف القطر من المحور للجسم، والدورة زمن اللفة، واللفة 2πr من المسار."
+  ],
+  [
+   "How do you change rpm to hertz?",
+   "إزاي تحول لفة كل دقيقة لهرتز؟",
+   "f = rpm ÷ 60: 1,200 rpm is 20 Hz, and then T = 1 ÷ f = 0.050 s.",
+   "التردد = لفة كل دقيقة ÷ 60: 1200 تعني 20 هرتز، والدورة 0.050 ثانية."
+  ],
+  [
+   "What is the path speed?",
+   "إيه هي سرعة المسار؟",
+   "v = 2πrf, tangent to the circle: 0.10 m at 8.0 Hz gives about 5.0 m/s.",
+   "السرعة = 2π × نصف القطر × التردد، ومماسية: 0.10 متر بتردد 8 هرتز بتدي حوالي 5.0 متر لكل ثانية."
+  ],
+  [
+   "Why is there an acceleration at constant speed?",
+   "ليه فيه تسارع والمقدار ثابت؟",
+   "The velocity direction keeps turning, and any change of velocity is an acceleration: a = v² ÷ r, at 90° to v.",
+   "اتجاه السرعة بيلف باستمرار، وأي تغير تسارع: التسارع = مربع السرعة ÷ نصف القطر، وعمودي على السرعة."
+  ],
+  [
+   "What is the centripetal force?",
+   "إيه هي القوة الجاذبة المركزية؟",
+   "The inward resultant, Fc = m v² ÷ r, never an extra arrow: name the contact, tension or friction that provides it.",
+   "المحصلة للداخل، ومش سهم إضافي: سمّي التلامس أو الشد أو الاحتكاك اللي بيديها."
+  ],
+  [
+   "What sets a safe rotor speed?",
+   "إيه اللي بيحدد سرعة الروتور الآمنة؟",
+   "The manufacturer manual and the lab procedure, never a classroom calculation.",
+   "الكتالوج وإجراءات المعمل، مش حساب في الفصل."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A rotor turns at 1,200 rpm. Its period is",
+   "qAr": "روتور بيلف بـ1200 لفة كل دقيقة. الدورة كام؟",
+   "opts": [
+    "0.0050 s",
+    "20 s",
+    "0.83 s",
+    "0.050 s"
+   ],
+   "optAr": [
+    "0.0050 ثانية",
+    "20 ثانية",
+    "0.83 ثانية",
+    "0.050 ثانية"
+   ],
+   "a": 3,
+   "ex": "f = 20 Hz and T = 1 ÷ 20 = 0.050 s.",
+   "exAr": "التردد 20 هرتز والدورة = 0.050 ثانية."
+  },
+  {
+   "q": "A sample at r = 0.12 m turns at f = 10 Hz. The inward acceleration is about",
+   "qAr": "عينة على نصف قطر 0.12 متر بتردد 10 هرتز. التسارع للداخل تقريبًا",
+   "opts": [
+    "47 m/s²",
+    "4.7×10² m/s²",
+    "4.7×10³ m/s²",
+    "12 m/s²"
+   ],
+   "optAr": [
+    "47 متر لكل ثانية تربيع",
+    "4.7×10² متر لكل ثانية تربيع",
+    "4.7×10³ متر لكل ثانية تربيع",
+    "12 متر لكل ثانية تربيع"
+   ],
+   "a": 1,
+   "ex": "4π² × 0.12 × 100 = 473.7 ≈ 4.7×10² m/s².",
+   "exAr": "4π² × 0.12 × 100 = 473.7 يعني 4.7×10²."
+  },
+  {
+   "q": "m = 0.020 kg, v = 5.0 m/s, r = 0.10 m. The inward force is",
+   "qAr": "الكتلة 0.020 كجم والسرعة 5.0 متر لكل ثانية ونصف القطر 0.10 متر. القوة للداخل",
+   "opts": [
+    "1.0 N",
+    "0.50 N",
+    "5.0 N",
+    "50 N"
+   ],
+   "optAr": [
+    "1.0 نيوتن",
+    "0.50 نيوتن",
+    "5.0 نيوتن",
+    "50 نيوتن"
+   ],
+   "a": 2,
+   "ex": "Fc = (0.020 × 25) ÷ 0.10 = 5.0 N inward.",
+   "exAr": "القوة = 5.0 نيوتن للداخل."
+  },
+  {
+   "q": "The rotor speed is doubled at a fixed radius. The inward acceleration becomes",
+   "qAr": "سرعة الروتور اتضاعفت عند نفس نصف القطر. التسارع للداخل يبقى",
+   "opts": [
+    "twice as large",
+    "half as large",
+    "four times larger",
+    "unchanged"
+   ],
+   "optAr": [
+    "ضعف",
+    "النص",
+    "أربع أضعاف",
+    "زي ما هو"
+   ],
+   "a": 2,
+   "ex": "a ∝ v², and 2² = 4.",
+   "exAr": "التسارع ∝ مربع السرعة، ومربع 2 = 4."
+  },
+  {
+   "q": "m = 0.025 kg at r = 0.10 m and 1,800 rpm. The inward force is",
+   "qAr": "الكتلة 0.025 كجم على نصف قطر 0.10 متر و1800 لفة كل دقيقة. القوة للداخل",
+   "opts": [
+    "59.2 N",
+    "88.8 N",
+    "8.88 N",
+    "2.96 N"
+   ],
+   "optAr": [
+    "59.2 نيوتن",
+    "88.8 نيوتن",
+    "8.88 نيوتن",
+    "2.96 نيوتن"
+   ],
+   "a": 1,
+   "ex": "f = 30 Hz, a = 3.55×10³ m/s², so Fc = 0.025 × a = 88.8 N inward.",
+   "exAr": "التردد 30 هرتز والتسارع 3.55×10³ فالقوة 88.8 نيوتن للداخل."
+  }
+ ]
 }
 };
