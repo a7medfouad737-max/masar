@@ -57,7 +57,7 @@ function subjectsHTML() {
 if (page === 'home') {
   app.innerHTML = `<div class="wrap">${heroHTML()}${subjectsHTML()}
     <h2 class="sh">أحدث الدروس</h2>
-    <div class="grid">${FILES.slice(-9).reverse().map(cardHTML).join('')}</div>
+    <div class="grid">${[...FILES.slice(0,5), ...FILES.slice(-4)].reverse().map(cardHTML).join('')}</div>
     <footer class="foot">صنعه أحمد فؤاد · Created By Ahmed Fouad</footer></div>`;
 }
 
