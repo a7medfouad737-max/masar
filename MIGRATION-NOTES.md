@@ -374,3 +374,53 @@
 - Verified visually on the live site: quality subject page shows ١ to ٨, rights shows ١ to ٨, and the quality-l6 lesson header reads «المحاضرة ٦ — الجودة» with «محاضرة ٦/٨».
 - Live: https://a7medfouad737-max.github.io/masar/subject.html?subject=quality&v=86
 - The library is complete at 62 of 62 published.
+
+## Design previews — three directions — published (preview pages only, v=87 site untouched)
+- Generator `gen_previews.py` writes 15 files: `preview-{a,b,c}.css`, `preview-{a,b,c}.js`, and `preview-{a,b,c}-{home,subject,lesson}.html`. They read the real `data.js`, so the cards carry the real 62 files, and they never touch index.html, subject.html or lesson.html.
+- A «صحيفة الصباح»: paper background, serif, hairlines, oxblood accent, stamped «خلصته».
+- B «نيون ليلي»: near-black grid, neon green and blue, mono labels, glowing progress.
+- C «ورق مقصوص»: sand background, thick black borders, offset shadows, sticker badges, segmented progress ring.
+- Every direction has a thumbnail tile per card, a «خلصته» mark, a per-subject progress bar, and a lesson view with lead, definition blocks and a quiz pill.
+- Live: https://a7medfouad737-max.github.io/masar/preview-a-home.html · preview-b-home.html · preview-c-home.html
+- The preview pages keep a demo "done" set in localStorage (`masar.preview.done`) so the badges and progress are visible; it does not touch the real site's progress key.
+- Still open: the other 14 Arabic-first files (quality l2–l8, rights l1–l4, l6–l8) after quality-l1, which shipped at v=87.
+
+## Direction C on the real site — phase A (skin) — staged, not flipped
+- New files: `styles-c.css` (override layer over styles.css), `app-c.js` (copy of app.js plus per-subject glyphs and card thumbnails), and three test pages `preview-c-real-{index,subject,lesson}.html` that load the real markup, data.js and app-c.js with the new skin.
+- Phase A covers items 1-8 of the 30: per-subject colour identity, per-subject background pattern, per-subject icon, card tinted by its subject, thick black borders and offset shadows everywhere, slow floating background shapes, a lesson-derived thumbnail on every card (subject glyph, lesson number, first term), and Cairo for headings with Tajawal for body.
+- The live pages are untouched: index.html / subject.html / lesson.html still load styles.css + app.js. Flipping means pointing them at styles-c.css and app-c.js.
+- Test pages: https://a7medfouad737-max.github.io/masar/preview-c-real-index.html · preview-c-real-subject.html?subject=anatomy · preview-c-real-lesson.html?id=anatomy-l2
+- Decision recorded for item 27: no fake exam countdown; use "آخر درس فتحته" with a resume button unless real exam dates are supplied.
+- Next: phase B (items 9-18), then C (19-27), then D (28-30), then the flip.
+
+## Direction C — phase B (organisation) — staged on the parallel pages
+- Items 9-18 done in `app-c.js` + `styles-c.css`: total progress bar in the hero, per-subject bar in the home index, tabs (already there, restyled), «خلصته» mark, a real resume button driven by `S.last` (written whenever a lesson opens), instant search, a fixed Arabic lesson side-index built from the block headings, prev/next, a «خريطة» toggle that turns the subject list into numbered tiles, and slide plus question counters on every card.
+- Also fixed from the parent's review: «تابع من حيث وقفت», «يتحدّث تلقائيًا», honest stats (quiz average shows «—» with no data, cards renamed «بطاقات للمراجعة»), and the stray subject index number removed from the subject banner.
+- Live test pages unchanged in name: preview-c-real-index.html / -subject.html / -lesson.html
+- Next: phase C (items 19-27), phase D (28-30), then the flip to the real pages.
+
+## المرحلة (ج) — المذاكرة (بنود ١٩–٢٧)
+- ١٩ كويز سريع في آخر الدرس (`quickQuizHTML` + `wireQuickQuiz` في app-c.js): ٣ أسئلة من كويز الدرس، نتيجة فورية، أعلى نتيجة في `S.quiz[id].quick`.
+- ٢٠ شارات (`badgeDefs`/`badgesHTML`): مادة كاملة، ١٠ دروس، ١٠٠٪ كويز. صف في الرئيسية + زرار 🏅 في الشريط العائم.
+- ٢١ وقفة ٣٠ ثانية (`wirePause`): أوفرلاي فيه ٣ فلاش كاردز وعدّاد ٣٠ ثانية.
+- ٢٢ الفلاش كاردز التفاعلية موجودة، التقدّم في `S.cards`.
+- ٢٣ مؤقت ٢٥/٥ (`buildDock` + `timerTick`): بيتحفظ في `S.timer` ويكمّل بعد إغلاق الصفحة.
+- ٢٤ زرار «مش فاهم» تحت كل بلوك (`lessonExtras`)، بيتحفظ في `S.unsure`.
+- ٢٥ صفحة مراجعة سريعة: `quickreview.html` + `renderReview()`.
+- ٢٦ الإحصائيات: `.xstats` — دروس خلصتها + كويزات حليتها.
+- ٢٧ بدل عدّاد الامتحان: سطر «آخر درس فتحته» في كارت الترحيب (`homeExtras`).
+
+## المرحلة (د) — اللمسات (بنود ٢٨–٣٠)
+- ٢٨ حركة اللمس: `:active` على الكروت/الإحصائيات/الأوبشنز.
+- ٢٩ تكبير/تصغير خط الدرس: شريط `.ltools` (A− / A+) بيزوّم `.wrap`، محفوظ في `S.fs`.
+- ٣٠ زر مشاركة رابط الدرس: Web Share API وإلا نسخ للكليبورد.
+
+## إصلاحات ب٢
+- شريط المواد بقى جريد ٤+٣ جوه حدود المحتوى (مفيش سكرول).
+- زرار التلت شرايط يمين والدرج من اليمين؛ «كل المواد» شمال.
+- كارت الدرس: مسافة ١٨px بين الصورة والنص، والميتا سطر تحت العنوان.
+- الهيدر/الدرج/الشريط العائم اتنقلوا لـ`document.documentElement` عشان `animation` على `body` بيكسر `position:fixed`.
+
+## فاضل
+- المرحلة (ج) و(د) لسه على صفحات المعاينة `preview-c-real-*` + `quickreview.html`. القلب على الصفحات الحقيقية لسه.
+- ١٤ صفحة عربي-أول (quality l2–l8, rights l1–l4, l6–l8) مؤجلة بقرار من الأب.

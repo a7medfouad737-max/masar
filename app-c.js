@@ -12,7 +12,7 @@
     let s = {};
     try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
     s.done = s.done || {}; s.quiz = s.quiz || {}; s.cards = s.cards || {}; s.visits = s.visits || [];
-    s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null;
+    s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null; s.fs = s.fs || 1;
     if (!s.visits.includes(today())) { s.visits.push(today()); }
     return s;
   }
@@ -761,6 +761,7 @@
         if (!e.target.closest('#badgePanel') && !e.target.closest('#badgeBtn')) { b.remove(); document.removeEventListener('click', off); }
       }), 0);
     };
+    updateDock();
     timerTick(); setInterval(timerTick, 1000);
     document.getElementById('tpStart').onclick = () => {
       if (S.timer && S.timer.run) { S.timer.run = false; } else {
@@ -841,6 +842,32 @@
       el.appendChild(wrap);
     });
     wireUnsure(body);
+
+    // شريط أدوات الدرس: حجم الخط + مشاركة (٢٩ و٣٠)
+    if (!document.getElementById('ltools')) {
+      const bar = document.createElement('div');
+      bar.id = 'ltools'; bar.className = 'ltools';
+      bar.innerHTML = `<span class="lt-l">حجم الخط</span>
+        <button class="lt-b" data-d="-1">A−</button>
+        <button class="lt-b" data-d="1">A+</button>
+        <button class="lt-b share" id="shareBtn">🔗 مشاركة الدرس</button>`;
+      const head = $('#lhead');
+      if (head) head.insertAdjacentElement('afterend', bar);
+      const applyFs = () => { document.querySelector('.wrap').style.zoom = S.fs; };
+      applyFs();
+      bar.querySelectorAll('.lt-b[data-d]').forEach(b => b.onclick = () => {
+        S.fs = Math.min(1.3, Math.max(0.85, Math.round((S.fs + 0.05 * (+b.dataset.d)) * 100) / 100));
+        save(); applyFs();
+      });
+      const sb = document.getElementById('shareBtn');
+      sb.onclick = async () => {
+        const url = location.href.split('&v=')[0];
+        const data = { title: f.title + ' · مسار', text: f.title, url };
+        if (navigator.share) { try { await navigator.share(data); return; } catch (e) {} }
+        try { await navigator.clipboard.writeText(url); sb.textContent = '✓ اتنسخ الرابط'; setTimeout(() => sb.textContent = '🔗 مشاركة الدرس', 1600); }
+        catch (e) { window.prompt('انسخ الرابط:', url); }
+      };
+    }
 
     // كويز سريع + وقفة ٣٠ ثانية
     const qk = quickQuizHTML(f, L);
