@@ -2476,5 +2476,303 @@ const LESSONS = {
     "exAr": "الجسر اسمه على وظيفته: بيربط أجزاء الدماغ وبيساعد في النوم والتنفس."
    }
   ]
+ },
+"physics-l1": {
+  "titleAr": "الفيزياء والقياس: الوحدات والأبعاد",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "Physics measures the world. Every measurement is built from three quantities (length, mass, time), written with the right unit, checked by its dimensions, converted with factors equal to 1, and reported with only the digits that are honest.",
+    "ar": "الفيزياء بتقيس العالم. وأي قياس مبني من تلات كميات: الطول والكتلة والزمن، مكتوب بالوحدة الصح، ومتراجع بأبعاده، ومتحوّل بمعاملات قيمتها واحد، ومكتوب بأمانة أرقامه بس."
+   },
+   {
+    "t": "h",
+    "en": "Three fundamental dimensions",
+    "ar": "الأبعاد الأساسية التلاتة"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l1-dims.jpg",
+    "cap": "Length, mass and time: every measurement is built from them.",
+    "capAr": "الطول والكتلة والزمن: أي قياس مبني منهم."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Length", "الطول", "The distance between two points in space. Dimension L, SI unit metre (m).", "المسافة بين نقطتين في الفراغ. رمز بُعده L، ووحدته في النظام الدولي المتر."],
+     ["Mass", "الكتلة", "How much matter a body carries. Dimension M, SI unit kilogram (kg).", "قد إيه المادة اللي في الجسم. رمز بُعدها M، ووحدتها الكيلوجرام."],
+     ["Time", "الزمن", "The fourth dimension of every measurement. Dimension T, SI unit second (s).", "رمز بُعده T، ووحدته الثانية."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Systems of units",
+    "ar": "أنظمة الوحدات"
+   },
+   {
+    "t": "cmp",
+    "head": ["SI and MKS", "British Engineering and CGS"],
+    "headAr": ["النظام الدولي", "البريطاني و CGS"],
+    "rows": [
+     ["Metre, kilogram, second", "Foot, pound, second", "الطول والكتلة", "قدم ورطل وثانية."],
+     ["Science worldwide and engineering", "Engineering in the US", "الاستخدام", "هندسة في أمريكا."],
+     ["Centimetre, gram, second in CGS", "Used in laboratory work", "CGS", "بيستخدم في المعامل."],
+     ["Same three quantities everywhere", "Only the unit names change", "المشترك", "نفس التلات كميات، بس أسماء الوحدات بتختلف."]
+    ]
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Metre (m)", "المتر", "Length. Fixed today by the speed of light.", "الطول، ومتثبت دلوقتي بسرعة الضوء."],
+     ["Kilogram (kg)", "الكيلوجرام", "Mass. Was a platinum-iridium cylinder kept as the world reference.", "الكتلة، وكان أسطوانة بلاتين-إيريديوم مرجع للعالم."],
+     ["Second (s)", "الثانية", "Time. Kept today by atomic clocks counting atomic vibrations.", "الزمن، ومحفوظة دلوقتي بساعات ذرية بتعدّ اهتزازات الذرة."],
+     ["Ampere (A)", "الأمبير", "Electric current.", "شدة التيار الكهربي."],
+     ["Kelvin (K)", "الكلفن", "Temperature.", "درجة الحرارة."],
+     ["Mole (mol)", "المول", "Amount of substance.", "كمية المادة."],
+     ["Candela (cd)", "الكانديلا", "Luminous intensity.", "شدة الإضاءة."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "These are the seven SI base units. This chapter works with the first three: metre, kilogram and second.",
+    "ar": "دي الوحدات الأساسية السبعة في النظام الدولي. والفصل ده بيشتغل بأول تلاتة: المتر والكيلوجرام والثانية."
+   },
+   {
+    "t": "h",
+    "en": "Powers of ten and prefixes",
+    "ar": "القوى العشرية والبادئات"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l1-ladder.jpg",
+    "cap": "One step up multiplies by ten; one step down divides by ten.",
+    "capAr": "كل درجة فوق بتضرب في عشرة، وكل درجة تحت بتقسم على عشرة."
+   },
+   {
+    "t": "text",
+    "en": "A prefix is a short name for a power of ten: instead of 0.001 m we write 1 mm. Values in nature run from a proton near 10 to the minus 15 metres to a galaxy near 10 to the 21 metres.",
+    "ar": "البادئة اسم مختصر لقوة عشرية: بدل ما نكتب 0.001 متر بنكتب 1 ملليمتر. والقيم في الطبيعة بتمتد من البروتون حوالي 10 أس سالب 15 متر لحد المجرة حوالي 10 أس 21 متر."
+   },
+   {
+    "t": "cmp",
+    "head": ["Growing bigger", "Getting smaller"],
+    "headAr": ["بتكبر", "بتصغر"],
+    "rows": [
+     ["kilo (k) = 10³", "milli (m) = 10⁻³", "كيلو", "مللي."],
+     ["mega (M) = 10⁶", "micro (µ) = 10⁻⁶", "ميجا", "ميكرو."],
+     ["giga (G) = 10⁹", "nano (n) = 10⁻⁹", "جيجا", "نانو."],
+     ["tera (T) = 10¹²", "pico (p) = 10⁻¹²", "تيرا", "بيكو."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "The same steps in opposite directions: 3, 6, 9 above and 3, 6, 9 below. The full table runs from yotta (10 to the 24) down to yocto (10 to the minus 24).",
+    "ar": "نفس الخطوات في اتجاهين متعاكسين: 3 و6 و9 فوق، و3 و6 و9 تحت. والجدول الكامل من يوتا (10 أس 24) لحد يوكتو (10 أس سالب 24)."
+   },
+   {
+    "t": "h",
+    "en": "Dimensional analysis",
+    "ar": "التحليل البعدي"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l1-decode.jpg",
+    "cap": "Area, volume, speed, acceleration and mass decoded into L, M and T.",
+    "capAr": "المساحة والحجم والسرعة والعجلة والكتلة مفكوكين لـ L وM وT."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Area", "المساحة", "L², measured in m².", "L تربيع، وبتتقاس بالمتر تربيع."],
+     ["Volume", "الحجم", "L³, measured in m³.", "L تكعيب، وبيتقاس بالمتر تكعيب."],
+     ["Speed", "السرعة", "L/T, measured in m/s.", "طول على زمن، وبتتقاس بالمتر لكل ثانية."],
+     ["Acceleration", "العجلة", "L/T², measured in m/s².", "طول على زمن تربيع، وبتتقاس بالمتر لكل ثانية تربيع."]
+    ]
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Write the equation: x = ½ a t²", "اكتب المعادلة: الإزاحة = نصف العجلة في الزمن تربيع"],
+     ["Left side: [x] = L", "الطرف الشمال: الإزاحة أبعادها طول"],
+     ["Right side: ½ is a number, [a] = L/T² and [t²] = T²", "الطرف اليمين: النص رقم، والعجلة طول على زمن تربيع، والزمن تربيع تربيع"],
+     ["The T² cancels, so the right side is L too", "الزمن تربيع بيتلغي، فالطرف اليمين طول برضه"],
+     ["Both sides are L: the equation can be correct", "الطرفين طول: المعادلة ممكن تكون صح"]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "If the dimensions match, the equation can be correct. If they do not match, it is wrong for sure. One check, no numbers needed.",
+    "ar": "لو الأبعاد متطابقة، المعادلة ممكن تكون صح. ولو مش متطابقة، فهي غلط أكيد. مراجعة واحدة من غير أرقام."
+   },
+   {
+    "t": "h",
+    "en": "Unit conversion",
+    "ar": "تحويل الوحدات"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l1-chain.jpg",
+    "cap": "Every factor equals 1: metres cancel metres and seconds cancel seconds.",
+    "capAr": "كل معامل بيساوي واحد: المتر بيلغي المتر والثانية بتلغي الثانية."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["1 in.", "البوصة", "2.54 cm, exactly. The only exact length factor.", "2.54 سنتيمتر بالظبط، وهي التحويلة المضبوطة الوحيدة."],
+     ["1 ft", "القدم", "0.3048 m, or 30.48 cm.", "0.3048 متر، أو 30.48 سنتيمتر."],
+     ["1 m", "المتر", "39.37 in., or 3.281 ft.", "39.37 بوصة، أو 3.281 قدم."],
+     ["1 mi", "الميل", "1609 m, or 1.609 km.", "1609 متر، أو 1.609 كيلومتر."]
+    ]
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["A car travels at 38.0 m/s; the limit is 75.0 mi/h. Is it speeding?", "عربية ماشية 38 متر لكل ثانية، والحد الأقصى 75 ميل لكل ساعة. هل هي مسرعة؟"],
+     ["Step 1: convert metres to miles: 38.0 m/s is about 0.0236 mi/s", "الخطوة 1: حوّل من متر لميل: 38 متر لكل ثانية تساوي حوالي 0.0236 ميل لكل ثانية"],
+     ["Step 2: convert seconds to hours: multiply by 3600", "الخطوة 2: حوّل من ثانية لساعة: اضرب في 3600"],
+     ["The result is about 85.0 mi/h", "النتيجة حوالي 85 ميل لكل ساعة"],
+     ["85.0 is more than 75.0: yes, the driver is exceeding the limit", "85 أكبر من 75: أيوه السائق عدّى الحد"]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Significant figures",
+    "ar": "الأرقام المعنوية"
+   },
+   {
+    "t": "fig",
+    "src": "phys-l1-sigfigs.jpg",
+    "cap": "Leading zeros never count; trailing zeros after the decimal point do.",
+    "capAr": "الأصفار اللي في الأول مبتتحسبش، واللي بعد العلامة العشرية بتتحسب."
+   },
+   {
+    "t": "text",
+    "en": "A measurement is only as honest as its digits: 2.54 cm is not 2.5400 cm. Some zeros only park the decimal point and count for nothing, and a conversion marked exactly never limits your digits.",
+    "ar": "القياس بأمانة أرقامه: 2.54 سنتيمتر مش زي 2.5400. وفي أصفار بتحجز مكان العلامة العشرية بس ومالهاش قيمة، والتحويلة المكتوب عليها «بالظبط» مش بتحدد أرقامك."
+   },
+   {
+    "t": "h",
+    "en": "The whole chapter in four lines",
+    "ar": "الفصل كله في أربع سطور"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Every measurement decodes into L, M and T, measured in SI by metre, kilogram and second.", "أي قياس بيتفك للطول والكتلة والزمن، وبيتقاس بالمتر والكيلوجرام والثانية."],
+     ["Prefixes name the powers of ten: kilo 10³ up to giga, milli 10⁻³ down to nano.", "البادئات بتسمي القوى العشرية: كيلو 10³ لحد جيجا، ومللي 10⁻³ لحد نانو."],
+     ["Dimensional analysis checks equations: same dimensions on both sides or the equation is wrong.", "التحليل البعدي بيراجع المعادلات: نفس الأبعاد في الطرفين وإلا تبقى غلط."],
+     ["Conversion factors are fractions equal to 1; significant figures are the digits that carry the measurement.", "معاملات التحويل كسور قيمتها واحد، والأرقام المعنوية هي الخانات اللي بتحمل القياس."]
+    ]
+   }
+  ],
+  "mistakes": [
+   ["m is not M", "m is the metre and also the milli prefix; M is the mega prefix and the dimension of mass. Read the context.", "حرف m هو المتر وكمان بادئة المللي، وM هي بادئة الميجا ورمز بُعد الكتلة. اقرأ السياق."],
+   ["Symbol slips in the file", "The file writes the kilogram as (k) and the centimetre as (c) in the systems slide; the correct symbols are kg and cm.", "الملف كاتب رمز الكيلوجرام k والسنتيمتر c في سلايد الأنظمة، والصح kg و cm."],
+   ["Matching dimensions is not a proof", "Matching dimensions mean the equation can be correct, not that it is correct.", "تطابق الأبعاد معناه إن المعادلة ممكن تكون صح، مش إنها صح أكيد."],
+   ["Only the inch is exact", "1 in. = 2.54 cm exactly; the other length factors are rounded.", "البوصة بس هي المضبوطة (2.54 سم)، وباقي معاملات الطول تقريبية."]
+  ],
+  "flash": [
+   ["The three fundamental dimensions?", "Length L, mass M, time T", "الأبعاد الأساسية التلاتة؟", "الطول L والكتلة M والزمن T"],
+   ["SI unit of mass?", "The kilogram (kg)", "وحدة الكتلة في النظام الدولي؟", "الكيلوجرام"],
+   ["CGS is used for?", "Laboratory work", "نظام CGS بيستخدم في؟", "شغل المعامل"],
+   ["What does nano mean?", "10⁻⁹", "بادئة نانو معناها؟", "10 أس سالب 9"],
+   ["What does kilo mean?", "10³, a thousand", "بادئة كيلو معناها؟", "10 أس 3، ألف"],
+   ["Dimensions of speed?", "L/T", "أبعاد السرعة؟", "طول على زمن"],
+   ["Dimensions of acceleration?", "L/T²", "أبعاد العجلة؟", "طول على زمن تربيع"],
+   ["1 in. in centimetres?", "2.54 cm exactly", "البوصة بكام سنتيمتر؟", "2.54 سم بالظبط"],
+   ["1 mi in metres?", "1609 m", "الميل بكام متر؟", "1609 متر"]
+  ],
+  "quiz": [
+   {
+    "q": "The SI unit of mass is the:",
+    "qAr": "وحدة الكتلة في النظام الدولي هي:",
+    "opts": ["gram", "pound", "kilogram", "newton"],
+    "optAr": ["الجرام", "الرطل", "الكيلوجرام", "النيوتن"],
+    "a": 2,
+    "ex": "The kilogram is the SI base unit of mass.",
+    "exAr": "الكيلوجرام هو الوحدة الأساسية للكتلة في النظام الدولي."
+   },
+   {
+    "q": "The fundamental dimensions are:",
+    "qAr": "الأبعاد الأساسية هي:",
+    "opts": ["L, M, T", "L, V, T", "M, N, T", "A, M, T"],
+    "optAr": ["طول وكتلة وزمن", "طول وحجم وزمن", "كتلة وعدد وزمن", "مساحة وكتلة وزمن"],
+    "a": 0,
+    "ex": "Length, mass and time are the three fundamental dimensions.",
+    "exAr": "الطول والكتلة والزمن هما الأبعاد الأساسية التلاتة."
+   },
+   {
+    "q": "The dimensions of speed are:",
+    "qAr": "أبعاد السرعة هي:",
+    "opts": ["L", "L/T", "L/T²", "T/L"],
+    "optAr": ["طول", "طول على زمن", "طول على زمن تربيع", "زمن على طول"],
+    "a": 1,
+    "ex": "Speed is a length over a time.",
+    "exAr": "السرعة طول على زمن."
+   },
+   {
+    "q": "The dimensions of acceleration are:",
+    "qAr": "أبعاد العجلة هي:",
+    "opts": ["L/T", "L/T²", "L²/T", "M/T²"],
+    "optAr": ["طول على زمن", "طول على زمن تربيع", "طول تربيع على زمن", "كتلة على زمن تربيع"],
+    "a": 1,
+    "ex": "Acceleration is a length over a time squared.",
+    "exAr": "العجلة طول على زمن تربيع."
+   },
+   {
+    "q": "Checking x = ½at² dimensionally gives:",
+    "qAr": "مراجعة معادلة الإزاحة بعديا بتدي:",
+    "opts": ["L on both sides", "a mismatch", "no conclusion", "M on both sides"],
+    "optAr": ["طول في الطرفين", "عدم تطابق", "لا استنتاج", "كتلة في الطرفين"],
+    "a": 0,
+    "ex": "Both sides come out as L, so the equation can be correct.",
+    "exAr": "الطرفين طلعوا طول، فالمعادلة ممكن تكون صح."
+   },
+   {
+    "q": "1 in. equals:",
+    "qAr": "البوصة تساوي:",
+    "opts": ["2.54 cm", "25.4 cm", "0.254 cm", "30.48 cm"],
+    "optAr": ["2.54 سنتيمتر", "25.4 سنتيمتر", "0.254 سنتيمتر", "30.48 سنتيمتر"],
+    "a": 0,
+    "ex": "The inch is exactly 2.54 cm.",
+    "exAr": "البوصة بالظبط 2.54 سنتيمتر."
+   },
+   {
+    "q": "1 mi equals:",
+    "qAr": "الميل يساوي:",
+    "opts": ["1000 m", "1609 m", "5280 m", "3.281 m"],
+    "optAr": ["1000 متر", "1609 متر", "5280 متر", "3.281 متر"],
+    "a": 1,
+    "ex": "One mile is 1609 m, or 1.609 km.",
+    "exAr": "الميل 1609 متر، أو 1.609 كيلومتر."
+   },
+   {
+    "q": "The CGS unit of length is the:",
+    "qAr": "وحدة الطول في نظام CGS هي:",
+    "opts": ["metre", "foot", "centimetre", "kilometre"],
+    "optAr": ["المتر", "القدم", "السنتيمتر", "الكيلومتر"],
+    "a": 2,
+    "ex": "CGS stands for centimetre, gram, second.",
+    "exAr": "CGS يعني سنتيمتر وجرام وثانية."
+   },
+   {
+    "q": "38.0 m/s is about:",
+    "qAr": "السرعة 38 متر لكل ثانية تساوي تقريبا:",
+    "opts": ["75 mi/h", "85 mi/h", "95 mi/h", "38 mi/h"],
+    "optAr": ["75 ميل لكل ساعة", "85 ميل لكل ساعة", "95 ميل لكل ساعة", "38 ميل لكل ساعة"],
+    "a": 1,
+    "ex": "Example 1.2 gives about 85 mi/h, so the driver is speeding.",
+    "exAr": "المثال 1.2 بيطلع حوالي 85 ميل لكل ساعة، يعني السائق مسرع."
+   },
+   {
+    "q": "The prefix kilo means:",
+    "qAr": "بادئة كيلو معناها:",
+    "opts": ["x10⁻³", "x10³", "x10⁶", "x10⁻⁶"],
+    "optAr": ["جزء من ألف", "ألف", "مليون", "جزء من مليون"],
+    "a": 1,
+    "ex": "Kilo means a thousand, 10³.",
+    "exAr": "كيلو معناها ألف، 10 أس 3."
+   }
+  ]
  }
 };
