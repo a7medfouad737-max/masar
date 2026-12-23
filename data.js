@@ -35375,5 +35375,381 @@ const LESSONS = {
    "exAr": "التشخيص هو الاستخدام الإكلينيكي."
   }
  ]
+},
+"anatomy-s4": {
+ "titleAr": "أناتومي — سكشن 4",
+ "detail": "Anatomy Section 4: the aorta as the largest artery arising from the left ventricle, its four sections in order with what each supplies and gives rise to, the arch branches, the thoracic branches, the abdominal branches and the common iliac ending, with the memory tricks",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The aorta: the largest artery of the body, arising from the left ventricle and feeding every part of it. Its four sections in order, what each one supplies and what each one gives rise to, the arch branches, the thoracic branches with their nine pairs, the abdominal branches and the iliac ending, plus the tricks that hold the list together.",
+   "ar": "الأورطي: أكبر شريان في الجسم، بيطلع من البطين الأيسر وبيغذي كل حتة فيه. أقسامه الأربعة بالترتيب، وكل قسم بيغذي إيه وبيطلع منه إيه، وفروع القوس، وفروع الصدري بتسعتها أزواج، وفروع البطني ونهايته بالحرقفيين، وحيل الحفظ اللي بتلم القايمة."
+  },
+  {
+   "t": "h",
+   "en": "The heart and where the aorta starts",
+   "ar": "القلب والأورطي بيبدأ منين"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The heart's chambers",
+     "حجرات القلب",
+     "Four chambers: two atria as the upper chambers and two ventricles as the lower chambers",
+     "أربع حجرات: أذينان كحجرات علوية وبطينان كحجرات سفلية"
+    ],
+    [
+     "The aorta",
+     "الأورطي",
+     "The largest artery of the body, arising from the left ventricle",
+     "أكبر شريان في الجسم، وبيطلع من البطين الأيسر"
+    ],
+    [
+     "What it does",
+     "بيعمل إيه",
+     "It distributes oxygenated blood to all parts of the body",
+     "بيوزّع الدم المحمّل بالأكسجين على كل أجزاء الجسم"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The four sections",
+   "ar": "الأقسام الأربعة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. Ascending aorta",
+     "1. الأورطي الصاعد",
+     "Supplies the heart, and gives rise to the left and right coronary arteries that supply the myocardium",
+     "بيغذي القلب، وبيطلع منه الشريان التاجي الأيمن والأيسر اللي بيغذوا عضلة القلب"
+    ],
+    [
+     "2. Aortic arch",
+     "2. قوس الأورطي",
+     "Supplies the head, neck and arms, and gives rise to the brachiocephalic trunk that splits into the right common carotid and the right subclavian",
+     "بيغذي الراس والرقبة والدراعين، وبيطلع منه الجذع العضدي الرأسي اللي بيتقسم لسباتي مشترك أيمن وتحت الترقوة الأيمن"
+    ],
+    [
+     "3. Thoracic aorta",
+     "3. الأورطي الصدري",
+     "Supplies the chest, and gives rise to the intercostal and subcostal, bronchial, oesophageal and pericardial arteries",
+     "بيغذي الصدر، وبيطلع منه شرايين بين الضلوع وتحت الضلوع، والقصبية، والمريئية، والتامورية"
+    ],
+    [
+     "4. Abdominal aorta",
+     "4. الأورطي البطني",
+     "Supplies the abdomen, gives rise to the coeliac, SMA, renal and IMA, and ends in the two common iliac arteries",
+     "بيغذي البطن، وبيطلع منه السيلياك وSMA والكلوية وIMA، وبينتهي بالحرقفيين المشتركين"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Section",
+    "Supplies and branches"
+   ],
+   "headAr": [
+    "القسم",
+    "بيغذي وبيطلع منه"
+   ],
+   "rows": [
+    [
+     "1 Ascending aorta",
+     "The heart, through the left and right coronary arteries",
+     "1 الأورطي الصاعد",
+     "القلب، عن طريق التاجي الأيمن والأيسر"
+    ],
+    [
+     "2 Aortic arch",
+     "Head, neck and arms, through the brachiocephalic trunk",
+     "2 قوس الأورطي",
+     "الراس والرقبة والدراعين، عن طريق الجذع العضدي الرأسي"
+    ],
+    [
+     "3 Thoracic aorta",
+     "The chest, through intercostal, bronchial, oesophageal and pericardial",
+     "3 الأورطي الصدري",
+     "الصدر، عن طريق بين الضلوع والقصبية والمريئية والتامورية"
+    ],
+    [
+     "4 Abdominal aorta",
+     "The abdomen, then the two common iliac arteries",
+     "4 الأورطي البطني",
+     "البطن، وبعدها الحرقفيان المشتركان"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The arch in detail",
+     "القوس بالتفصيل",
+     "The brachiocephalic trunk splits into the right common carotid, which supplies the right side of the head and neck, and the right subclavian, which supplies the right upper limb",
+     "الجذع العضدي الرأسي بيتقسم لسباتي مشترك أيمن بيغذي الجانب الأيمن من الراس والرقبة، وتحت الترقوة الأيمن بيغذي الطرف العلوي الأيمن"
+    ],
+    [
+     "The thoracic branches",
+     "فروع الصدري",
+     "Nine pairs of intercostal arteries supply the intercostal spaces, and the bronchial arteries supply bronchial and peribronchial tissue",
+     "تسعة أزواج من الشرايين بين الضلوع بتغذي المسافات بين الضلوع، والشرايين القصبية بتغذي النسيج القصبي وحوله"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Coeliac artery",
+     "الشريان السيلياك",
+     "Also called the celiac trunk; it supplies the liver, stomach, spleen, the superior duodenum and the superior pancreas",
+     "واسمه الجذع البطني؛ بيغذي الكبد والمعدة والطحال والاثني عشر العلوي والبنكرياس العلوي"
+    ],
+    [
+     "SMA",
+     "الشريان المساريقي العلوي",
+     "The superior mesenteric artery supplies the duodenum, the jejuno-ileum and the ascending colon",
+     "بيغذي الاثني عشر والصائم واللفائفي والقولون الصاعد"
+    ],
+    [
+     "Renal arteries",
+     "الشرايين الكلوية",
+     "They supply the kidneys",
+     "بتغذي الكليتين"
+    ],
+    [
+     "IMA",
+     "الشريان المساريقي السفلي",
+     "The inferior mesenteric artery supplies the large intestine",
+     "بيغذي الأمعاء الغليظة"
+    ],
+    [
+     "The ending",
+     "النهاية",
+     "The abdominal aorta ends in the right and left common iliac arteries, which supply the pelvis and the lower limbs",
+     "الأورطي البطني بينتهي بالحرقفيين المشتركين الأيمن والأيسر، واللي بيغذوا الحوض والطرفين السفليين"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The order",
+     "الترتيب",
+     "Ascending, arch, thoracic, abdominal: up, around, down through the chest, and it ends in the abdomen",
+     "الصاعد، فالقوس، فالصدري، فالبطني: بيطلع، ويلف، وينزل في الصدر، ويخلص في البطن"
+    ],
+    [
+     "Thoracic branches",
+     "فروع الصدري",
+     "I B O P: intercostal, bronchial, oesophageal, pericardial",
+     "بين الضلوع، قصبية، مريئية، تامورية"
+    ],
+    [
+     "Abdominal branches",
+     "فروع البطني",
+     "C S R I: coeliac, SMA, renal, IMA, and then the two common iliacs",
+     "سيلياك، SMA، كلوية، IMA، وبعدهم الحرقفيان المشتركان"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The ascending aorta is a section of the aorta; the coronary arteries are its branches. And the coronary aorta is not a section at all.",
+   "ar": "الأورطي الصاعد قسم من الأورطي، والتاجيان فروعه. أما الأورطي التاجي فمش قسم أصلاً."
+  }
+ ],
+ "mistakes": [
+  [
+   "Calling the coronary arteries a section",
+   "They are branches of the ascending aorta.",
+   "هما فروع للأورطي الصاعد."
+  ],
+  [
+   "Mixing up the brachiocephalic trunk's split",
+   "Right common carotid plus right subclavian.",
+   "سباتي مشترك أيمن + تحت الترقوة الأيمن."
+  ],
+  [
+   "Giving the coeliac artery the whole gut",
+   "Liver, stomach, spleen, superior duodenum and superior pancreas.",
+   "الكبد والمعدة والطحال والاثني عشر والبنكرياس العلويين."
+  ],
+  [
+   "Swapping SMA and IMA",
+   "SMA for duodenum, jejuno-ileum and ascending colon; IMA for the large intestine.",
+   "SMA للاثني عشر والصائم واللفائفي والقولون الصاعد، وIMA للأمعاء الغليظة."
+  ],
+  [
+   "Ending the aorta at the abdominal part",
+   "It ends in the two common iliac arteries.",
+   "بينتهي بالحرقفيين المشتركين."
+  ],
+  [
+   "Saying the aorta arises from the right ventricle",
+   "It arises from the left ventricle.",
+   "بيطلع من البطين الأيسر."
+  ]
+ ],
+ "flash": [
+  [
+   "Largest artery of the body?",
+   "أكبر شريان في الجسم؟",
+   "The aorta, arising from the left ventricle.",
+   "الأورطي، وبيطلع من البطين الأيسر."
+  ],
+  [
+   "The four sections?",
+   "الأقسام الأربعة؟",
+   "Ascending, arch, thoracic, abdominal.",
+   "الصاعد، القوس، الصدري، البطني."
+  ],
+  [
+   "What does the ascending aorta give rise to?",
+   "الأورطي الصاعد بيطلع منه إيه؟",
+   "The left and right coronary arteries.",
+   "التاجي الأيمن والأيسر."
+  ],
+  [
+   "What does the coeliac artery supply?",
+   "السيلياك بيغذي إيه؟",
+   "Liver, stomach, spleen, superior duodenum and superior pancreas.",
+   "الكبد والمعدة والطحال والاثني عشر والبنكرياس العلويين."
+  ],
+  [
+   "How many pairs of intercostal arteries?",
+   "كام زوج شرايين بين الضلوع؟",
+   "Nine pairs.",
+   "تسعة أزواج."
+  ],
+  [
+   "How does the abdominal aorta end?",
+   "الأورطي البطني بينتهي إزاي؟",
+   "In the right and left common iliac arteries.",
+   "بالحرقفيين المشتركين الأيمن والأيسر."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The aorta arises from the",
+   "qAr": "الأورطي بيطلع من",
+   "opts": [
+    "left ventricle",
+    "right ventricle",
+    "left atrium",
+    "right atrium"
+   ],
+   "optAr": [
+    "البطين الأيسر",
+    "البطين الأيمن",
+    "الأذين الأيسر",
+    "الأذين الأيمن"
+   ],
+   "a": 0,
+   "ex": "The pumping chamber.",
+   "exAr": "حجرة الضخ."
+  },
+  {
+   "q": "How many sections does the aorta have?",
+   "qAr": "الأورطي فيه كام قسم؟",
+   "opts": [
+    "five",
+    "four",
+    "three",
+    "two"
+   ],
+   "optAr": [
+    "خمسة",
+    "أربعة",
+    "تلاتة",
+    "اتنين"
+   ],
+   "a": 1,
+   "ex": "Ascending, arch, thoracic, abdominal.",
+   "exAr": "صاعد وقوس وصدري وبطني."
+  },
+  {
+   "q": "The ascending aorta gives rise to",
+   "qAr": "الأورطي الصاعد بيطلع منه",
+   "opts": [
+    "the iliac arteries",
+    "the coronary arteries",
+    "the bronchial arteries",
+    "the renal arteries"
+   ],
+   "optAr": [
+    "الشرايين الحرقفية",
+    "الشرايين التاجية",
+    "الشرايين القصبية",
+    "الشرايين الكلوية"
+   ],
+   "a": 1,
+   "ex": "They feed the myocardium.",
+   "exAr": "بيغذوا عضلة القلب."
+  },
+  {
+   "q": "Which section supplies head, neck and arms?",
+   "qAr": "أي قسم بيغذي الراس والرقبة والدراعين؟",
+   "opts": [
+    "the aortic arch",
+    "the abdominal aorta",
+    "the ascending aorta",
+    "the thoracic aorta"
+   ],
+   "optAr": [
+    "قوس الأورطي",
+    "الأورطي البطني",
+    "الأورطي الصاعد",
+    "الأورطي الصدري"
+   ],
+   "a": 0,
+   "ex": "The arch turns toward the head.",
+   "exAr": "القوس بيلف ناحية الراس."
+  },
+  {
+   "q": "The IMA supplies the",
+   "qAr": "الـIMA بيغذي",
+   "opts": [
+    "duodenum",
+    "kidneys",
+    "large intestine",
+    "oesophagus"
+   ],
+   "optAr": [
+    "الاثني عشر",
+    "الكليتين",
+    "الأمعاء الغليظة",
+    "المريء"
+   ],
+   "a": 2,
+   "ex": "The lower mesenteric.",
+   "exAr": "المساريقي السفلي."
+  },
+  {
+   "q": "The terminal branches of the abdominal aorta are",
+   "qAr": "الفروع النهائية للأورطي البطني",
+   "opts": [
+    "the two renal arteries",
+    "the two common iliac arteries",
+    "the two coronary arteries",
+    "the two subclavian arteries"
+   ],
+   "optAr": [
+    "الشريانان الكلويان",
+    "الحرقفيان المشتركان",
+    "الشريانان التاجيان",
+    "الشريانان تحت الترقوة"
+   ],
+   "a": 1,
+   "ex": "They feed pelvis and legs.",
+   "exAr": "بيغذوا الحوض والرجلين."
+  }
+ ]
 }
 };
