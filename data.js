@@ -748,7 +748,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "anatomy-l7-ribs.jpg",
+    "src": "anatomy-l7-ribs.jpg", "dark": true,
     "cap": "Ribs 1 to 7 reach the sternum; 8 to 12 do not.",
     "capAr": "الأضلاع من 1 لـ 7 بتوصل للقص، ومن 8 لـ 12 لأ."
    },
@@ -2492,7 +2492,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-dims.jpg",
+    "src": "phys-l1-dims.jpg", "dark": true,
     "cap": "Length, mass and time: every measurement is built from them.",
     "capAr": "الطول والكتلة والزمن: أي قياس مبني منهم."
    },
@@ -2544,7 +2544,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-ladder.jpg",
+    "src": "phys-l1-ladder.jpg", "dark": true,
     "cap": "One step up multiplies by ten; one step down divides by ten.",
     "capAr": "كل درجة فوق بتضرب في عشرة، وكل درجة تحت بتقسم على عشرة."
    },
@@ -2576,7 +2576,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-decode.jpg",
+    "src": "phys-l1-decode.jpg", "dark": true,
     "cap": "Area, volume, speed, acceleration and mass decoded into L, M and T.",
     "capAr": "المساحة والحجم والسرعة والعجلة والكتلة مفكوكين لـ L وM وT."
    },
@@ -2611,7 +2611,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-chain.jpg",
+    "src": "phys-l1-chain.jpg", "dark": true,
     "cap": "Every factor equals 1: metres cancel metres and seconds cancel seconds.",
     "capAr": "كل معامل بيساوي واحد: المتر بيلغي المتر والثانية بتلغي الثانية."
    },
@@ -2641,7 +2641,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "phys-l1-sigfigs.jpg",
+    "src": "phys-l1-sigfigs.jpg", "dark": true,
     "cap": "Leading zeros never count; trailing zeros after the decimal point do.",
     "capAr": "الأصفار اللي في الأول مبتتحسبش، واللي بعد العلامة العشرية بتتحسب."
    },

@@ -231,7 +231,7 @@
     return `<div class="reading lv">${L.blocks.map(b => {
       if (b.t === 'lead') return `<div class="lead a1 reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
       if (b.t === 'h') { n++; return `<div class="bh a${(n % 5) + 1} reveal"><span class="bn">${ar(n)}</span><h3>${b.en}<small>${b.ar || ''}</small></h3></div>`; }
-      if (b.t === 'fig') return `<figure class="fig reveal">
+      if (b.t === 'fig') return `<figure class="fig reveal${b.dark ? ' dark' : ''}">
         <img src="${b.src}" alt="${b.cap || ''}" ${b.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
         <figcaption><span class="cen">${b.cap}</span><span class="car">${b.capAr || ''}</span></figcaption>
       </figure>`;
