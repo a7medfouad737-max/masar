@@ -224,6 +224,25 @@
     $('#sfoot').innerHTML = footerHTML();
   }
 
+
+  /* ---------------- designed lesson blocks (v2) ---------------- */
+  function renderBlocks(L) {
+    let n = 0;
+    return `<div class="reading lv">${L.blocks.map(b => {
+      if (b.t === 'lead') return `<div class="lead reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
+      if (b.t === 'h') { n++; return `<div class="bh reveal"><span class="bn">${ar(n)}</span><h3>${b.en}<small>${b.ar || ''}</small></h3></div>`; }
+      if (b.t === 'fig') return `<figure class="fig reveal">
+        <img src="${b.src}" alt="${b.cap || ''}" ${b.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
+        <figcaption><span class="cen">${b.cap}</span><span class="car">${b.capAr || ''}</span></figcaption>
+      </figure>`;
+      if (b.t === 'text') return `<div class="tx reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
+      if (b.t === 'defs') return `<div class="defs reveal">${b.items.map(d => `<div class="def"><b>${d[0]}</b><i>${d[1]}</i>${d[2] ? `<span>${d[2]}</span>` : ''}</div>`).join('')}</div>`;
+      if (b.t === 'steps') return `<ol class="dsteps reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b>${s[0]}</b>${s[1] ? `<i>${s[1]}</i>` : ''}</div></li>`).join('')}</ol>`;
+      if (b.t === 'cmp') return `<div class="cmp reveal"><div class="cmp-h"><span>${b.head[0]}</span><span>${b.head[1]}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k">${r[0]}${r[2] ? `<i>${r[2]}</i>` : ''}</span><span class="v">${r[1]}</span></div>`).join('')}</div>`;
+      return '';
+    }).join('')}</div>`;
+  }
+
   /* ---------------- lesson ---------------- */
   function renderLesson() {
     const id = qs('id');
@@ -260,7 +279,7 @@
     const body = $('#lbody');
     if (L) {
       body.innerHTML = `
-        <div class="reading">
+        ${L.blocks ? renderBlocks(L) : `<div class="reading">
           ${L.stops.map((st, i) => `
             <section class="stop-block">
               <div class="stop-head reveal">
@@ -276,7 +295,7 @@
               ${st.steps ? `<ol class="steps reveal">${st.steps.map(([e, a]) => `<li><b>${e}</b><span>${a}</span></li>`).join('')}</ol>` : ''}
               ${st.terms ? `<div class="terms reveal">${st.terms.map(t => `<span><b>${t[0]}</b> · ${t[1]}</span>`).join('')}</div>` : ''}
             </section>`).join('')}
-        </div>
+        </div>`}
 
         <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · دوس تقلب</span></div>
         <div class="cards reveal" id="cards">
@@ -289,7 +308,7 @@
 
         <div class="section-head reveal"><h2>غلط شائع</h2></div>
         <div class="reading mistakes reveal">
-          ${L.mistakes.map(m => `<div class="mistake"><p class="en"><b>${m[0]}</b> — ${m[1]}</p>
+          ${L.mistakes.map(m => `<div class="warn"><p class="en"><b>${m[0]}</b> — ${m[1]}</p>
             <p class="ar">${m[2]}</p></div>`).join('')}
         </div>
 
