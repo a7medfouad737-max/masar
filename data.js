@@ -25314,5 +25314,545 @@ const LESSONS = {
    "exAr": "ساعتان نظري وبدون عملي."
   }
  ]
+},
+"quality-l2": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 2",
+ "detail": "Introduction to Quality, Lecture 2, the Pioneers Museum: why quality assurance appeared, the price myth, Shewhart and Deming with PDCA, Feigenbaum, Juran's trilogy and seven steps, Crosby's zero defects, and Ishikawa's fishbone",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Pioneers Museum: seven halls, one board per idea. Why quality assurance appeared, the myth that price means quality, then Shewhart and Deming, Feigenbaum, Juran, Crosby and Ishikawa, with the PDCA wheel and the fishbone that came out of it.",
+   "ar": "متحف رواد الجودة: سبع قاعات، لوحة لكل فكرة. ليه ظهر ضمان الجودة، وأسطورة السعر والجودة، وبعدها شوهارت وديمنج، وفيجنبوم، وجوران، وكروسبي، وإيشيكاوا، ومعاهم عجلة PDCA وهيكل السمكة."
+  },
+  {
+   "t": "h",
+   "en": "Hall 1: why quality assurance appeared",
+   "ar": "القاعة 1: ليه ظهر ضمان الجودة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Quality assurance",
+     "ضمان الجودة",
+     "Organised procedures in management and evaluation that guarantee reaching a certain level of quality, or raising it, and increase the stakeholders' confidence in the system and its outcomes",
+     "إجراءات منظمة في الإدارة والتقييم تضمن الوصول لمستوى معين من الجودة أو الارتقاء به، وتزيد ثقة المعنيين في النظام ومخرجاته"
+    ],
+    [
+     "The procedural definition",
+     "التعريف الإجرائي",
+     "All the activities needed to guarantee commitment to standards and procedures, so the outcomes meet them",
+     "كل الأنشطة اللازمة لضمان الالتزام بالمعايير والإجراءات حتى تحققها المخرجات"
+    ],
+    [
+     "The other name",
+     "الاسم التاني",
+     "Institutional effectiveness, the term many American universities prefer",
+     "الفاعلية المؤسسية، المصطلح اللي تفضله جامعات أمريكية كتير"
+    ],
+    [
+     "Why it appeared",
+     "ليه ظهر",
+     "International competition, changing market needs, growing student numbers, and shrinking funding",
+     "المنافسة الدولية، واحتياجات السوق المتغيرة، وتضخم أعداد الطلبة، وتراجع التمويل"
+    ],
+    [
+     "What it does",
+     "بيعمل إيه",
+     "Raises professional practice, gets the most out of resources, and produces high-quality outcomes",
+     "بيرتقي بالممارسات المهنية، وبيستفيد بأقصى قدر من الموارد، وبيطلع مخرجات عالية الجودة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Hall 2: the price myth",
+   "ar": "القاعة 2: أسطورة السعر"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The belief",
+     "الاعتقاد الشائع",
+     "An expensive product must be a high-quality product",
+     "السلعة الغالية يبقى جودتها عالية"
+    ],
+    [
+     "The truth",
+     "الحقيقة",
+     "A high price is not evidence of quality: quality is one thing and price is another",
+     "ارتفاع السعر مش دليل على الجودة، فالجودة شيء والسعر شيء تاني"
+    ],
+    [
+     "What competition does",
+     "المنافسة بتعمل إيه",
+     "The consumer chooses with awareness, companies compete, and quality rises while prices fall",
+     "المستهلك بيختار بوعي، والشركات بتتنافس، فالجودة ترتفع والأسعار تنخفض"
+    ],
+    [
+     "The hall's slogan",
+     "شعار القاعة",
+     "High quality, low price",
+     "جودة عالية بأسعار منخفضة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Hall 3: Shewhart and Deming",
+   "ar": "القاعة 3: شوهارت وديمنج"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Plan: prepare the changes and the data, define the customer and their needs, set clear objectives",
+     "خطط: جهّز التغييرات والبيانات، وحدد الزبائن واحتياجاتهم، وضع أهدافاً محددة"
+    ],
+    [
+     "Do: the team sets a schedule, estimates the resources and trains the people for the move",
+     "نفذ: الفريق يعدّ جدولاً زمنياً، ويقدّر الموارد، ويدرّب العاملين"
+    ],
+    [
+     "Check: collect the data after applying the solutions and compare the old state with the new",
+     "افحص: اجمع البيانات بعد الحلول وقارن القديم بالجديد"
+    ],
+    [
+     "Act: adopt the improvements as the future standard and apply them to other processes",
+     "اتخذ إجراءً: اعتمد التحسينات كمعيار للمستقبل وطبقها على عمليات تانية"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Deming on quality",
+     "ديمنج عن الجودة",
+     "Achieving high quality while meeting the consumer's desires; another wording: meeting the customer's requirements as they wish, 1986",
+     "الحصول على جودة عالية مع تحقيق رغبات المستهلك؛ وبتعريف تاني: تحقيق متطلبات العميل لما يرغب ويريد، 1986"
+    ],
+    [
+     "Deming's three points",
+     "نقاط ديمنج",
+     "Quality is defined within the customer's requirements · it has several dimensions, so one property cannot define it · the degree of quality is not the same in every case",
+     "الجودة تُعرّف في حدود متطلبات الزبون · ولها أبعاد كتير فخاصية واحدة مش كفاية · ودرجتها مش متساوية في كل الأحوال"
+    ],
+    [
+     "Deming's cycle",
+     "دورة ديمنج",
+     "Design the product, make it, check it, sell it, then a field study of the market feeds the plan for the next cycle",
+     "تصميم المنتج، وتصنيه، وفحصه، وبيعه، وبعدها دراسة ميدانية للسوق تغذي تخطيط الدورة الجديدة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Hall 4: Feigenbaum",
+   "ar": "القاعة 4: فيجنبوم"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Who decides",
+     "مين صاحب القرار",
+     "The real decision maker is the consumer, not the factory manager",
+     "صاحب القرار الحقيقي هو المستهلك، مش مدير المصنع"
+    ],
+    [
+     "His definition",
+     "تعريفه",
+     "Quality is defining the consumer's needs and requirements as they want them, not as management decides",
+     "الجودة هي تحديد احتياجات ومتطلبات المستهلك لما يريد، مش ما تحدده الإدارة"
+    ],
+    [
+     "His warning",
+     "تحذيره",
+     "Consumer needs change over time, so quality engineers must keep their plans in step with those changes",
+     "احتياجات المستهلك بتتغير، فلازم مهندسي الجودة يواكبوا التغيرات دي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Hall 5: Juran",
+   "ar": "القاعة 5: جوران"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Juran on quality",
+     "جوران عن الجودة",
+     "Quality covers every aspect of the product that meets the consumer's needs, and it is the absence of defect: fitness for use",
+     "الجودة تشمل كل مظاهر المنتج اللي تحقق احتياجات المستهلك، وهي غياب الخلل: الملاءمة في الاستخدام"
+    ],
+    [
+     "The customer",
+     "الزبون",
+     "Anything or anyone affected by the product's procedures: goods, services or software",
+     "أي شيء أو شخص يتأثر بإجراءات المنتج: بضائع أو خدمات أو برامج"
+    ],
+    [
+     "The customer's two requirements",
+     "متطلبا الزبون",
+     "The appearance of the product, and freedom from defects",
+     "مظهر المنتج، وخلوّه من العيوب"
+    ],
+    [
+     "The famous quote",
+     "المقولة الشهيرة",
+     "Quality does not happen by chance; it must be planned",
+     "الجودة لا تحدث بالصدفة، بل يجب أن تكون مخططاً لها"
+    ],
+    [
+     "The message",
+     "الرسالة",
+     "Quality is top management's responsibility, improvement never ends, improvement aims at lower cost, and projects come one after another",
+     "الجودة مسؤولية الإدارة العليا، والتحسين هدف مستمر، ويستهدف تخفيض التكلفة، والمشروعات خطوة بعد خطوة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Create awareness of the need to improve, and give people the chance",
+     "اخلق الوعي بالحاجة للتحسين وأتح الفرصة للعاملين"
+    ],
+    [
+     "Set the objectives of the improvement process",
+     "ضع أهدافاً لعملية التحسين"
+    ],
+    [
+     "Design the organisation that reaches those objectives",
+     "صمم التنظيم المناسب للوصول للأهداف"
+    ],
+    [
+     "Develop the training capacity",
+     "طوّر إمكانات التدريب"
+    ],
+    [
+     "Carry out problem-solving projects inside the organisation",
+     "أنجز مشاريع حل المشاكل داخل المنظمة"
+    ],
+    [
+     "Record progress reports and document what was achieved",
+     "سجل تقارير التقدم ووثق ما تحقق"
+    ],
+    [
+     "Honour and encourage the distinguished",
+     "كرّم المتميزين وشجّعهم"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Hall 6: Crosby",
+   "ar": "القاعة 6: كروسبي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Crosby on quality",
+     "كروسبي عن الجودة",
+     "Conformance to requirements, 1979, with a target of zero defects",
+     "التطابق مع الاحتياجات أو المواصفات، 1979، وهدفها صفر عيوب"
+    ],
+    [
+     "His call",
+     "دعوته",
+     "He was the first to call for making it without defects, and urged institutions to keep fighting for zero errors",
+     "أول من نادى بفكرة صناعة بلا عيوب، وحثّ المؤسسات على الكفاح المستمر لصفر أخطاء"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Crosby",
+    "Juran"
+   ],
+   "headAr": [
+    "كروسبي",
+    "جوران"
+   ],
+   "rows": [
+    [
+     "Conformance to requirements",
+     "Fitness for use",
+     "التطابق مع الاحتياجات أو المواصفات",
+     "الملاءمة في الاستخدام"
+    ],
+    [
+     "Zero defects is the goal",
+     "The customer's view is the measure",
+     "صفر عيوب هو الهدف",
+     "نظرة المستفيد هي المقياس"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Hall 7: Ishikawa",
+   "ar": "القاعة 7: إيشيكاوا"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Ishikawa",
+     "إيشيكاوا",
+     "A Japanese professor known in North America for the cause-and-effect map, also called the fishbone diagram, used to analyse industrial processes",
+     "أستاذ جامعي ياباني معروف بخريطة السبب والنتيجة، وتسمى هيكل السمكة، وتُستخدم في تحليل العملية الصناعية"
+    ],
+    [
+     "His contributions",
+     "إسهاماته",
+     "Continuous quality improvement across the whole institution (CQI), and the seven tools that help workers improve the process",
+     "التحسين المستمر للجودة في كل المؤسسة، والأدوات السبعة اللي بتساعد العاملين على تحسين العملية"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Write the main problem in the head of the fish",
+     "سجّل المشكلة الرئيسية في رأس السمكة"
+    ],
+    [
+     "Write the main causes on the slanted bones",
+     "سجّل الأسباب الرئيسية على العظام المائلة"
+    ],
+    [
+     "Write the secondary causes on the branching horizontal bones",
+     "سجّل الأسباب الثانوية على العظام الأفقية المتفرعة"
+    ],
+    [
+     "Collect evidence and data to support the sub-causes",
+     "اجمع الأدلة والبيانات لتدعيم الأسباب الفرعية"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The fishbone's six causes",
+     "أسباب هيكل السمكة",
+     "Workers, materials, machines and equipment, environment, methods and procedures, information",
+     "العمال، المواد، الماكينات والمعدات، البيئة، الطرق والإجراءات، المعلومات"
+    ],
+    [
+     "The wall of definitions",
+     "جدار التعريفات",
+     "Feigenbaum 1956 total customer satisfaction · Crosby 1979 conformance to requirements · Juran 1989 fitness for use as the beneficiary sees it · Deming 1986 meeting the customer's requirements",
+     "فيجنبوم 1956 الرضا التام · كروسبي 1979 المطابقة · جوران 1989 دقة الاستخدام · ديمنج 1986 تحقيق المتطلبات"
+    ],
+    [
+     "The everyday view",
+     "النظرة اليومية",
+     "Many people take quality to mean good grade or original material, the how against the how many",
+     "كتير بيفهموا الجودة على أنها النوعية الجيدة أو الخامة الأصلية، أي الكيف مقابل الكم"
+    ],
+    [
+     "Total quality",
+     "الجودة الشاملة",
+     "A management style that guarantees value for the internal and external customer through continuous improvement of the processes, from the first time and every time",
+     "أسلوب إداري يضمن تقديم قيمة للعميل الداخلي والخارجي بتحسين وتطوير مستمرين للعمليات من أول مرة وفي كل مرة"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Assuming a high price means high quality",
+   "Price is not evidence of quality; competition brings quality up and prices down.",
+   "السعر مش دليل جودة، والمنافسة بترفع الجودة وتنزل السعر."
+  ],
+  [
+   "Letting management decide what quality is",
+   "Feigenbaum and Deming: the consumer's requirements decide.",
+   "فيجنبوم وديمنج: متطلبات المستهلك هي اللي تحدد."
+  ],
+  [
+   "Mixing Juran's trilogy with PDCA",
+   "The trilogy is planning, control and improvement, not plan-do-check.",
+   "الثلاثية تخطيط وضبط وتحسين، مش خطط نفذ افحص."
+  ],
+  [
+   "Saying Crosby wanted fewer errors",
+   "His target is zero defects.",
+   "هدفه صفر أخطاء."
+  ],
+  [
+   "Mixing Juran with Crosby",
+   "Juran is fitness for use; Crosby is conformance to requirements.",
+   "جوران ملاءمة الاستخدام، وكروسبي المطابقة مع المواصفات."
+  ],
+  [
+   "Reading the fishbone as a timeline",
+   "It is a cause-and-effect map: problem in the head, causes on the bones.",
+   "خريطة سبب ونتيجة: المشكلة في الرأس والأسباب على العظام."
+  ]
+ ],
+ "flash": [
+  [
+   "What is quality assurance?",
+   "إيه هو ضمان الجودة؟",
+   "Organised procedures that guarantee reaching a level of quality or raising it.",
+   "إجراءات منظمة تضمن الوصول لمستوى جودة أو الارتقاء به."
+  ],
+  [
+   "Is a high price proof of quality?",
+   "السعر العالي دليل جودة؟",
+   "No: quality and price are two different things.",
+   "لا، الجودة والسعر حاجتين مختلفتين."
+  ],
+  [
+   "What are the PDCA stages?",
+   "مراحل PDCA إيه؟",
+   "Plan, Do, Check, Act.",
+   "خطط، نفذ، افحص، اتخذ إجراءً."
+  ],
+  [
+   "What is Juran's trilogy?",
+   "إيه ثلاثية جوران؟",
+   "Quality planning, quality control, quality improvement.",
+   "تخطيط الجودة، وضبط الجودة، وتحسين الجودة."
+  ],
+  [
+   "How does Crosby define quality?",
+   "كروسبي بيعرّف الجودة إزاي؟",
+   "Conformance to requirements, with zero defects.",
+   "التطابق مع الاحتياجات أو المواصفات، بصفر عيوب."
+  ],
+  [
+   "What did Ishikawa invent?",
+   "إيشيكاوا ابتكر إيه؟",
+   "The cause-and-effect map, the fishbone diagram.",
+   "خريطة السبب والنتيجة، هيكل السمكة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Quality does not happen by chance is the quote of",
+   "qAr": "الجودة لا تحدث بالصدفة مقولة",
+   "opts": [
+    "Feigenbaum",
+    "Crosby",
+    "Ishikawa",
+    "Juran"
+   ],
+   "optAr": [
+    "فيجنبوم",
+    "كروسبي",
+    "إيشيكاوا",
+    "جوران"
+   ],
+   "a": 3,
+   "ex": "That is Juran's famous line.",
+   "exAr": "دي مقولة جوران الشهيرة."
+  },
+  {
+   "q": "Who created the fishbone diagram?",
+   "qAr": "مين ابتكر هيكل السمكة؟",
+   "opts": [
+    "Juran",
+    "Ishikawa",
+    "Shewhart",
+    "Deming"
+   ],
+   "optAr": [
+    "جوران",
+    "إيشيكاوا",
+    "شوهارت",
+    "ديمنج"
+   ],
+   "a": 1,
+   "ex": "Ishikawa's cause-and-effect map.",
+   "exAr": "خريطة السبب والنتيجة لإيشيكاوا."
+  },
+  {
+   "q": "Which is not part of Juran's trilogy?",
+   "qAr": "أنهي واحد مش من ثلاثية جوران؟",
+   "opts": [
+    "quality improvement",
+    "quality pricing",
+    "quality control",
+    "quality planning"
+   ],
+   "optAr": [
+    "تحسين الجودة",
+    "تسعير الجودة",
+    "ضبط الجودة",
+    "تخطيط الجودة"
+   ],
+   "a": 1,
+   "ex": "The trilogy is planning, control and improvement.",
+   "exAr": "الثلاثية تخطيط وضبط وتحسين."
+  },
+  {
+   "q": "The quality-and-price slogan is",
+   "qAr": "شعار الجودة والسعر هو",
+   "opts": [
+    "low quality at low prices",
+    "a high price proves quality",
+    "one price for all qualities",
+    "high quality at low prices"
+   ],
+   "optAr": [
+    "جودة منخفضة بسعر منخفض",
+    "السعر العالي دليل الجودة",
+    "سعر واحد لكل الجودات",
+    "جودة عالية بأسعار منخفضة"
+   ],
+   "a": 3,
+   "ex": "That is what the consumer looks for and the companies race towards.",
+   "exAr": "ده اللي المستهلك بيدور عليه والشركات بتتسابق عليه."
+  },
+  {
+   "q": "Crosby defined quality as",
+   "qAr": "كروسبي عرّف الجودة بأنها",
+   "opts": [
+    "conformance to requirements",
+    "total customer satisfaction",
+    "fitness for use",
+    "luxury grade"
+   ],
+   "optAr": [
+    "التطابق مع الاحتياجات أو المواصفات",
+    "الرضا التام للعميل",
+    "ملاءمة الاستعمال",
+    "النوعية الفاخرة"
+   ],
+   "a": 0,
+   "ex": "Conformance to requirements, with zero defects.",
+   "exAr": "التطابق مع المواصفات، بصفر عيوب."
+  },
+  {
+   "q": "According to Deming, the degree of quality depends on",
+   "qAr": "عند ديمنج، درجة الجودة بتتحدد حسب",
+   "opts": [
+    "the factory manager's decision",
+    "the consumer's requirements",
+    "the product's price",
+    "the production volume"
+   ],
+   "optAr": [
+    "قرار مدير المصنع",
+    "متطلبات المستهلك",
+    "سعر المنتج",
+    "حجم الإنتاج"
+   ],
+   "a": 1,
+   "ex": "That is why it is not the same in every case.",
+   "exAr": "وعشان كده مش متساوية في كل الأحوال."
+  }
+ ]
 }
 };
