@@ -15459,5 +15459,909 @@ const LESSONS = {
    "exAr": "المطلوب 33.2 والحد 21.3 فبينزلق."
   }
  ]
+},
+"mechanics-q3": {
+ "titleAr": "أطلس الدوّار — 22 سؤال محلول",
+ "detail": "Rotor Atlas: 22 worked questions on circular motion and rotor mechanics in four sections, plus the law summary and a symbol table",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Rotor Atlas: twenty-two worked questions on circular motion and rotor mechanics, in four sections. Each question shows its figure and givens first, and the method with the answer stays hidden until you tap the card. The law summary and the symbol table sit at the end.",
+   "ar": "أطلس الدوّار: 22 سؤال محلول في الحركة الدائرية وميكانيكا الدوّار، على أربع أقسام. كل سؤال بيعرض رسمه ومعطياته الأول، والحل والإجابة مخفيين لحد ما تضغط على الكارت. وملخص القوانين وجدول الرموز في الآخر."
+  },
+  {
+   "t": "h",
+   "en": "How to use the bank",
+   "ar": "إزاي تستخدم بنك الأسئلة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Read the question, the figure and the givens first",
+     "اقرأ السؤال والرسمة والمعطيات الأول"
+    ],
+    [
+     "Tap once for the worked steps, one line each",
+     "اضغط مرة تشوف خطوات الحل سطر سطر"
+    ],
+    [
+     "Check the answer band under the steps",
+     "راجع الإجابة تحت الخطوات"
+    ],
+    [
+     "Convert rpm to hertz before anything else",
+     "حوّل لفة كل دقيقة لهرتز قبل أي حاجة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The four sections",
+   "ar": "الأقسام الأربعة"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Section",
+    "What it tests"
+   ],
+   "headAr": [
+    "القسم",
+    "بيختبر إيه"
+   ],
+   "rows": [
+    [
+     "Geometry & kinematics — Q1 to Q4",
+     "Naming the parts, the directions at the rim, and period against frequency",
+     "الهندسة والحركة — س1 لس4",
+     "تسمية الأجزاء، والاتجاهات عند الحافة، والزمن الدوري مقابل التردد"
+    ],
+    [
+     "Timing & speed — Q5 to Q11",
+     "rpm to hertz, the path speed, the acceleration and the inward force",
+     "الزمن والسرعة — س5 لس11",
+     "التحويل لهرتز، وسرعة المسار، والعجلة، والقوة الداخلية"
+    ],
+    [
+     "Centripetal force — Q12 to Q14",
+     "Acceleration from speed, a centrifuge case, and a mixer setting",
+     "القوة الجاذبة للمركز — س12 لس14",
+     "العجلة من السرعة، وحالة جهاز الطرد، وضبط الخلاط"
+    ],
+    [
+     "Proportional reasoning — Q15 to Q22",
+     "What doubles, what quarters, and which arrow is the resultant",
+     "التناسب والاستنتاج — س15 لس22",
+     "إيه بيتضاعف وإيه بينزل للربع، وأنهي سهم هو المحصلة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Section 1 · Geometry and kinematics",
+   "ar": "القسم 1 · الهندسة والحركة"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "Name each marked feature A, B, C and D of the rotor.",
+   "qAr": "سمّي كل جزء معلّم A و B و C و D في الدوّار.",
+   "given": "Word bank: diameter · axis of rotation · radius · circular path",
+   "img": "q3-geometry.jpg",
+   "steps": [
+    [
+     "A crosses the centre from rim to rim: diameter",
+     "A بيعدّي من المركز من طرف لطرف: القطر"
+    ],
+    [
+     "B runs from the centre to the rim: radius",
+     "B من المركز للطرف: نصف القطر"
+    ],
+    [
+     "C is the line the centre turns about: axis",
+     "C هو الخط اللي المركز بيلف حوله: المحور"
+    ],
+    [
+     "D is the rim the sample follows: circular path",
+     "D هي الحافة اللي العينة بتمشي عليها: المسار الدائري"
+    ]
+   ],
+   "ansText": "A: diameter · B: radius · C: axis of rotation · D: circular path",
+   "ex": "The diameter passes through the centre, the radius stops at it, and the axis is the point everything turns about.",
+   "exAr": "القطر بيعدّي من المركز، ونصف القطر بيقف عنده، والمحور هو النقطة اللي كل حاجة بتلف حولها."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "The point moves counterclockwise. Name arrows A and B and the point C.",
+   "qAr": "النقطة بتتحرك عكس عقارب الساعة. سمّي السهمين A و B والنقطة C.",
+   "given": "Word bank: instantaneous velocity · centripetal acceleration · rotation axis",
+   "img": "q3-arrows.jpg",
+   "steps": [
+    [
+     "A lies along the tangent: velocity",
+     "A مماس للحافة: السرعة اللحظية"
+    ],
+    [
+     "B points at the centre: centripetal acceleration",
+     "B ناحية المركز: عجلة الجذب المركزي"
+    ],
+    [
+     "C is the point it turns about: rotation axis",
+     "C هي نقطة الدوران: المحور"
+    ]
+   ],
+   "ansText": "A: instantaneous velocity · B: centripetal acceleration · C: rotation axis",
+   "ex": "The velocity is always tangent, and the acceleration is always perpendicular to it, pointing inward.",
+   "exAr": "السرعة دايمًا مماسية، والتسارع عمودي عليها وناحية الداخل."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Match each letter to a term, then write the equation that links the two straight lengths.",
+   "qAr": "وصّل كل حرف بمصطلحه، وبعدها اكتب المعادلة اللي تربط الطولين المستقيمين.",
+   "given": "Word bank: radius · diameter · circumference",
+   "img": "q3-measure.jpg",
+   "steps": [
+    [
+     "A passes through the centre: diameter",
+     "A بيعدّي من المركز: القطر"
+    ],
+    [
+     "B runs from the centre to the rim: radius",
+     "B من المركز للطرف: نصف القطر"
+    ],
+    [
+     "C is the whole rim: circumference",
+     "C هي الحافة كلها: المحيط"
+    ],
+    [
+     "Two radii make one diameter: D = 2r",
+     "نصف قطر + نصف قطر = قطر: D = 2r"
+    ]
+   ],
+   "ansText": "A: diameter · B: radius · C: circumference · D = 2r",
+   "ex": "One turn of the sample covers the whole rim, so the path length is C = 2 pi r.",
+   "exAr": "اللفة الواحدة بتغطي الحافة كلها، فطول المسار = 2 ط r."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "Label A and B, and give the SI unit of each quantity.",
+   "qAr": "سمّي A و B، واكتب وحدة القياس الدولية لكل كمية.",
+   "given": "A: time for one turn · B: turns in one second",
+   "img": "q3-timing.jpg",
+   "steps": [
+    [
+     "A is the time of one turn: period, in seconds",
+     "A زمن اللفة: الزمن الدوري، بالثانية"
+    ],
+    [
+     "B counts the turns each second: frequency, in hertz",
+     "B بيعد اللفات في الثانية: التردد، بالهرتز"
+    ]
+   ],
+   "ansText": "A: period (s) · B: frequency (Hz)",
+   "ex": "Period and frequency are inverses, so a longer turn means a lower frequency.",
+   "exAr": "الزمن الدوري والتردد معكوسين، فلفة أطول معناها تردد أقل."
+  },
+  {
+   "t": "h",
+   "en": "Section 2 · Timing and speed",
+   "ar": "القسم 2 · الزمن والسرعة"
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "Find the frequency in hertz and the time for one complete revolution.",
+   "qAr": "احسب التردد بالهرتز والزمن اللازم للفة كاملة.",
+   "given": "1,200 rpm",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "f = 1,200 ÷ 60 = 20 Hz",
+     "التردد = 1200 ÷ 60 = 20 هرتز"
+    ],
+    [
+     "T = 1 ÷ 20 = 0.050 s",
+     "الزمن الدوري = 1 ÷ 20 = 0.050 ثانية"
+    ]
+   ],
+   "ansText": "f = 20 Hz · T = 0.050 s",
+   "ex": "Divide by 60 first: every later formula needs hertz, not revolutions per minute.",
+   "exAr": "اقسم على 60 الأول: كل القوانين بعد كده محتاجة هرتز مش لفة كل دقيقة."
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "Calculate the linear speed of the marked sample along its path.",
+   "qAr": "احسب السرعة الخطية للعينة المعلّمة على مسارها.",
+   "given": "r = 0.10 m · f = 8.0 Hz",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "v = 2 pi r f = 2 pi (0.10)(8.0)",
+     "السرعة = 2 ط × 0.10 × 8.0"
+    ],
+    [
+     "One circumference is covered every turn",
+     "محيط واحد بيتغطى في كل لفة"
+    ],
+    [
+     "v = 5.03 m/s",
+     "السرعة = 5.03 متر لكل ثانية"
+    ]
+   ],
+   "ansText": "v = 5.03 m/s",
+   "ex": "The speed along the path is a distance divided by time: 2 pi r each turn.",
+   "exAr": "سرعة المسار مسافة على زمن: 2 ط r في كل لفة."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "Find the size of the centripetal acceleration and its direction.",
+   "qAr": "احسب مقدار عجلة الجذب المركزي واتجاهها.",
+   "given": "r = 0.12 m · f = 10 Hz",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "a = 4 pi squared r f squared = 4 pi squared (0.12)(100)",
+     "العجلة = 4 ط تربيع × 0.12 × 100"
+    ],
+    [
+     "a = 474 m/s²",
+     "العجلة = 474 متر لكل ثانية تربيع"
+    ],
+    [
+     "The arrow points inward, toward the axis",
+     "السهم ناحية الداخل ناحية المحور"
+    ]
+   ],
+   "ansText": "a = 474 m/s², directed inward toward the axis",
+   "ex": "The frequency is squared in this formula, so doubling it multiplies the acceleration by four.",
+   "exAr": "التردد مربع في القانون، فمضاعفته بتضرب العجلة في أربعة."
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "Calculate the inward resultant force on the sample and mark its direction.",
+   "qAr": "احسب القوة المحصلة الداخلية على العينة وحدّد اتجاهها.",
+   "given": "m = 0.020 kg · v = 5.0 m/s · r = 0.10 m",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "F = m v squared ÷ r = 0.020(25) ÷ 0.10",
+     "القوة = 0.020 × 25 ÷ 0.10"
+    ],
+    [
+     "F = 5.0 N",
+     "القوة = 5.0 نيوتن"
+    ],
+    [
+     "Direction: inward, toward the axis",
+     "الاتجاه: ناحية الداخل ناحية المحور"
+    ]
+   ],
+   "ansText": "F = 5.0 N, inward toward the axis",
+   "ex": "The speed is squared before multiplying by the mass.",
+   "exAr": "السرعة بتتربع قبل ما تتضرب في الكتلة."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "Work out the frequency, path speed, acceleration and inward force.",
+   "qAr": "احسب التردد وسرعة المسار والعجلة والقوة الداخلية.",
+   "given": "m = 0.025 kg · r = 0.10 m · 1,800 rpm",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "f = 1,800 ÷ 60 = 30 Hz",
+     "التردد = 30 هرتز"
+    ],
+    [
+     "v = 2 pi r f = 18.85 m/s",
+     "السرعة = 18.85 متر لكل ثانية"
+    ],
+    [
+     "a = 4 pi squared r f squared = 3,553 m/s²",
+     "العجلة = 3,553 متر لكل ثانية تربيع"
+    ],
+    [
+     "F = m a = 88.8 N",
+     "القوة = 88.8 نيوتن"
+    ]
+   ],
+   "ansText": "f = 30 Hz · v = 18.85 m/s · a = 3,553 m/s² · F = 88.8 N",
+   "ex": "One chain of four steps, each feeding the next; round only at the end.",
+   "exAr": "سلسلة من أربع خطوات كل واحدة بتغذي اللي بعدها، وقرّب في الآخر بس."
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "Find the number of revolutions each second and the period in milliseconds.",
+   "qAr": "احسب عدد اللفات في الثانية والزمن الدوري بالمللي ثانية.",
+   "given": "900 rpm",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "f = 900 ÷ 60 = 15 Hz",
+     "التردد = 15 هرتز"
+    ],
+    [
+     "T = 1 ÷ 15 s = 0.0667 s",
+     "الزمن الدوري = 0.0667 ثانية"
+    ],
+    [
+     "T = 66.7 ms",
+     "الزمن الدوري = 66.7 مللي ثانية"
+    ]
+   ],
+   "ansText": "f = 15 Hz · T = 66.7 ms",
+   "ex": "One second is 1,000 ms, so a period in seconds is multiplied by 1,000.",
+   "exAr": "الثانية = 1000 مللي ثانية، فالزمن بالثواني بيتضرب في 1000."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "Find the distance covered in one turn, then use it to get the speed.",
+   "qAr": "احسب المسافة المقطوعة في لفة واحدة، وبعدها استخدمها لحساب السرعة.",
+   "given": "r = 0.080 m · f = 25 Hz",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "C = 2 pi r = 2 pi (0.080) = 0.503 m",
+     "المحيط = 0.503 متر"
+    ],
+    [
+     "v = C f = 0.503 × 25 = 12.6 m/s",
+     "السرعة = 0.503 × 25 = 12.6 متر لكل ثانية"
+    ]
+   ],
+   "ansText": "C = 0.503 m · v = 12.6 m/s",
+   "ex": "Distance per turn times turns per second gives the speed, the same as v = 2 pi r f.",
+   "exAr": "المسافة في اللفة × عدد اللفات في الثانية = السرعة، ونفس نتيجة القانون."
+  },
+  {
+   "t": "h",
+   "en": "Section 3 · Centripetal force",
+   "ar": "القسم 3 · القوة الجاذبة للمركز"
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "Calculate the centripetal acceleration and draw its vector at the marked position.",
+   "qAr": "احسب عجلة الجذب المركزي وارسم متجهها عند الموضع المعلّم.",
+   "given": "v = 6.0 m/s · r = 0.30 m",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "a = v squared ÷ r = 36 ÷ 0.30",
+     "العجلة = 36 ÷ 0.30"
+    ],
+    [
+     "a = 120 m/s²",
+     "العجلة = 120 متر لكل ثانية تربيع"
+    ],
+    [
+     "Direction: inward, toward the centre",
+     "الاتجاه: ناحية الداخل ناحية المركز"
+    ]
+   ],
+   "ansText": "a = 120 m/s², inward toward the centre",
+   "ex": "When the speed is given, no frequency is needed: use v squared over r directly.",
+   "exAr": "لو السرعة معطاة مفيش داعي للتردد: استخدم مربع السرعة على نصف القطر على طول."
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "Find the frequency, path speed, acceleration and inward force. Name the interaction that turns the tube and one limit from the manual.",
+   "qAr": "احسب التردد وسرعة المسار والعجلة والقوة. سمّي التفاعل اللي بيلف الأنبوبة وحد واحد من الدليل.",
+   "given": "m = 0.020 kg · r = 0.12 m · 1,500 rpm",
+   "img": "q3-rotor.jpg",
+   "steps": [
+    [
+     "f = 1,500 ÷ 60 = 25 Hz and v = 2 pi r f = 18.85 m/s",
+     "التردد = 25 هرتز والسرعة = 18.85"
+    ],
+    [
+     "a = 4 pi squared r f squared = 2,961 m/s²",
+     "العجلة = 2,961"
+    ],
+    [
+     "F = m a = 59.2 N",
+     "القوة = 59.2 نيوتن"
+    ],
+    [
+     "The holder's contact force turns the tube; the manual caps the rpm",
+     "قوة التلامس من الحامل بيلف الأنبوبة، والدليل بيحدد أقصى لفات"
+    ]
+   ],
+   "ansText": "f = 25 Hz · v = 18.85 m/s · a = 2,961 m/s² · F = 59.2 N · contact force from the holder, and the manual caps the rpm",
+   "ex": "The centripetal force is always provided by a real interaction, and a calculation never sets a safe speed.",
+   "exAr": "القوة الجاذبة دايمًا بيديها تفاعل حقيقي، والحساب مش بيحدد سرعة آمنة."
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "With the radius fixed, does the inward acceleration rise or fall? Give the ratio of B to A.",
+   "qAr": "بنصف قطر ثابت، العجلة بتزيد ولا بتقل؟ واكتب النسبة بين B و A.",
+   "given": "A: 10 Hz · B: 15 Hz",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "a goes with f squared, so the ratio is the square of the frequency ratio",
+     "العجلة بتتناسب مع مربع التردد، فالنسبة هي مربع نسبة الترددين"
+    ],
+    [
+     "ratio = (15 ÷ 10) squared = 2.25",
+     "النسبة = (15 ÷ 10) تربيع = 2.25"
+    ]
+   ],
+   "ansText": "aB ÷ aA = 2.25, so the acceleration rises by 125%",
+   "ex": "A ratio of 2.25 means the value grew by 1.25, which is 125%.",
+   "exAr": "نسبة 2.25 معناها إن القيمة زادت 1.25 يعني 125%."
+  },
+  {
+   "t": "h",
+   "en": "Section 4 · Proportional reasoning",
+   "ar": "القسم 4 · التناسب والاستنتاج"
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "Mass and radius fixed: find the change in acceleration and in force as a ratio of B to A.",
+   "qAr": "الكتلة ونصف القطر ثابتين: احسب التغير في العجلة والقوة كنسبة B لـ A.",
+   "given": "A: v · B: 2v",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "a goes with v squared, so doubling v gives four times",
+     "العجلة بتتناسب مع مربع السرعة، فمضاعفة السرعة بتدي 4"
+    ],
+    [
+     "F = m a, so the force takes the same ratio",
+     "القوة = الكتلة × العجلة، فبتاخد نفس النسبة"
+    ]
+   ],
+   "ansText": "Both ratios are 4",
+   "ex": "Square the factor on the speed before applying it to the acceleration or the force.",
+   "exAr": "ربّع معامل السرعة قبل ما تطبقه على العجلة أو القوة."
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "Both panels have the same linear speed. How does the inward acceleration change, and why?",
+   "qAr": "اللوحتين بنفس السرعة الخطية. العجلة بتتغير إزاي، وليه؟",
+   "given": "A: r · B: 2r",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "a = v squared ÷ r at a fixed v",
+     "العجلة = مربع السرعة ÷ نصف القطر عند سرعة ثابتة"
+    ],
+    [
+     "Doubling r halves the acceleration",
+     "مضاعفة نصف القطر بتنصّف العجلة"
+    ]
+   ],
+   "ansText": "aB ÷ aA = 1/2: the acceleration halves when the radius doubles",
+   "ex": "The radius sits under the line, so a bigger radius means a gentler turn.",
+   "exAr": "نصف القطر في المقام، فنصف قطر أكبر يعني لفة أهدى."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "Both panels turn at the same frequency. Compare the path speed and the inward acceleration.",
+   "qAr": "اللوحتين بيدوروا بنفس التردد. قارن سرعة المسار والعجلة.",
+   "given": "A: r · B: 2r",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "v = 2 pi r f and a = 4 pi squared r f squared",
+     "السرعة والعجلة قوانينهم فيها نصف القطر"
+    ],
+    [
+     "Both go with r, so both double",
+     "الاتنين بيتناسبوا مع نصف القطر، فالاتنين بيتضاعفوا"
+    ]
+   ],
+   "ansText": "vB ÷ vA = 2 and aB ÷ aA = 2",
+   "ex": "At a fixed frequency the radius is the only thing changing, and both formulas carry it once.",
+   "exAr": "عند تردد ثابت نصف القطر هو المتغير الوحيد، والقانونين فيهم نصف القطر مرة واحدة."
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "Radius and frequency fixed. What happens to path speed, acceleration and the required force?",
+   "qAr": "نصف القطر والتردد ثابتين. بيحصل إيه في سرعة المسار والعجلة والقوة؟",
+   "given": "A: m · B: 2m",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "v and a depend on r and f only",
+     "السرعة والعجلة بيعتمدوا على نصف القطر والتردد بس"
+    ],
+    [
+     "F = m a, so the force doubles",
+     "القوة = الكتلة × العجلة، فبتتضاعف"
+    ]
+   ],
+   "ansText": "Speed and acceleration stay the same; the inward force doubles",
+   "ex": "Mass never changes the kinematics; it only changes the force needed.",
+   "exAr": "الكتلة مبتغيرش الحركة، بتغير القوة المطلوبة بس."
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "At the same radius one turn now takes twice as long. How do frequency, speed and acceleration change?",
+   "qAr": "بنفس نصف القطر اللفة بقت بتاخد ضعف الزمن. التردد والسرعة والعجلة بيتغيروا إزاي؟",
+   "given": "A: T · B: 2T",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "f = 1 ÷ T, so the frequency halves",
+     "التردد = 1 ÷ الزمن، فبيقل للنص"
+    ],
+    [
+     "Speed halves with it",
+     "السرعة بتقل للنص معاها"
+    ],
+    [
+     "Acceleration goes with f squared, so it falls to a quarter",
+     "العجلة بتتناسب مع مربع التردد، فبتنزل للربع"
+    ]
+   ],
+   "ansText": "Frequency and speed each halve; the acceleration falls to one quarter",
+   "ex": "Doubling the period halves f, and the square of one half is one quarter.",
+   "exAr": "مضاعفة الزمن بتنصّف التردد، ومربع النص = الربع."
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "Radius and mass fixed: find the ratio of the inward forces.",
+   "qAr": "نصف القطر والكتلة ثابتين: احسب نسبة القوتين الداخليتين.",
+   "given": "A: v · B: 3v",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "F = m v squared ÷ r",
+     "القوة = الكتلة × مربع السرعة ÷ نصف القطر"
+    ],
+    [
+     "v triples, so F goes up nine times",
+     "السرعة بتتلات، فالقوة بتزيد تسع مرات"
+    ]
+   ],
+   "ansText": "FB ÷ FA = 9",
+   "ex": "The force follows the square of the speed, so three times the speed is nine times the force.",
+   "exAr": "القوة بتتبع مربع السرعة، فتلات أضعاف السرعة = تسع أضعاف القوة."
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "At a fixed radius, how do the period and the inward acceleration change? Give the ratio of B to A for each.",
+   "qAr": "بنصف قطر ثابت، الزمن الدوري والعجلة بيتغيروا إزاي؟ واكتب النسبة لكل واحدة.",
+   "given": "A: 1,800 rpm · B: 900 rpm",
+   "img": "q3-scaling.jpg",
+   "steps": [
+    [
+     "Half the speed means half the frequency",
+     "نص السرعة يعني نص التردد"
+    ],
+    [
+     "Half the frequency doubles the period and quarters the acceleration",
+     "نص التردد بيضاعف الزمن ويربّع العجلة للربع"
+    ]
+   ],
+   "ansText": "The period doubles; the acceleration falls to one quarter",
+   "ex": "Halving rpm halves f, so T doubles and a drops by two squared.",
+   "exAr": "نص اللفات بينصّف التردد، فالزمن بيتضاعف والعجلة بتنزل بمربع 2."
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "At the marked position a tube moves counterclockwise. Which arrow is the inward resultant, and why is a second inward arrow wrong?",
+   "qAr": "عند الموضع المعلّم الأنبوبة بتتحرك عكس عقارب الساعة. أنهي سهم هو المحصلة الداخلية، وليه سهم تاني للداخل غلط؟",
+   "given": "Counterclockwise motion · arrows A, B and the point C",
+   "img": "q3-arrows.jpg",
+   "steps": [
+    [
+     "Only B points from the sample toward the axis",
+     "بس B اللي جاي من العينة ناحية المحور"
+    ],
+    [
+     "The contact force is already the resultant",
+     "قوة التلامس لوحدها هي المحصلة"
+    ],
+    [
+     "A second inward arrow counts the same force twice",
+     "سهم تاني للداخل بيحسب نفس القوة مرتين"
+    ]
+   ],
+   "ansText": "B points inward; a second inward arrow double counts the same force",
+   "ex": "Name the interaction that supplies the inward force instead of drawing a new arrow.",
+   "exAr": "سمّي التفاعل اللي بيدي القوة للداخل بدل ما ترسم سهم جديد."
+  },
+  {
+   "t": "h",
+   "en": "Reference: the law summary",
+   "ar": "المرجع: ملخص القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Formula",
+    "What it gives"
+   ],
+   "headAr": [
+    "القانون",
+    "بيدي إيه"
+   ],
+   "rows": [
+    [
+     "f = rpm ÷ 60",
+     "Frequency in hertz from revolutions per minute",
+     "التردد من لفة كل دقيقة",
+     "التردد بالهرتز"
+    ],
+    [
+     "T = 1 ÷ f",
+     "The time of one full turn",
+     "الزمن الدوري",
+     "زمن اللفة الكاملة"
+    ],
+    [
+     "C = 2 pi r",
+     "The rim distance covered in one turn",
+     "مسافة الحافة",
+     "المسافة في لفة واحدة"
+    ],
+    [
+     "v = 2 pi r f",
+     "The speed along the rim",
+     "سرعة المسار",
+     "السرعة على الحافة"
+    ],
+    [
+     "a = v squared ÷ r = 4 pi squared r f squared",
+     "The centripetal acceleration",
+     "العجلة المركزية",
+     "التسارع ناحية المركز"
+    ],
+    [
+     "F = m v squared ÷ r = m a",
+     "The inward resultant force",
+     "القوة الداخلية",
+     "المحصلة ناحية المركز"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "f",
+     "التردد",
+     "Frequency in hertz · turns each second",
+     "التردد بالهرتز · لفات في الثانية"
+    ],
+    [
+     "T",
+     "الزمن الدوري",
+     "One full turn in seconds",
+     "لفة كاملة بالثواني"
+    ],
+    [
+     "rpm",
+     "لفة كل دقيقة",
+     "Turns every minute, the rotor's own display unit",
+     "عدد اللفات في الدقيقة، وحدة شاشة الدوّار"
+    ],
+    [
+     "r",
+     "نصف القطر",
+     "Radius of the path in metres, measured from the axis",
+     "نصف قطر المسار بالمتر من المحور"
+    ],
+    [
+     "v",
+     "السرعة",
+     "Speed along the rim in m/s",
+     "السرعة على الحافة بالمتر لكل ثانية"
+    ],
+    [
+     "a",
+     "العجلة المركزية",
+     "Centripetal acceleration in m/s²",
+     "العجلة ناحية المركز بالمتر لكل ثانية تربيع"
+    ],
+    [
+     "F",
+     "القوة الداخلية",
+     "Inward resultant force in newtons",
+     "المحصلة ناحية المركز بالنيوتن"
+    ],
+    [
+     "m",
+     "الكتلة",
+     "Mass in kilograms",
+     "الكتلة بالكيلوجرام"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two traps repeat in this bank: using rpm inside a formula instead of hertz, and drawing the inward force as an extra arrow beside the contact force.",
+   "ar": "فخين بيتكرروا في البنك: استخدام لفة كل دقيقة جوه القانون بدل الهرتز، ورسم القوة للداخل كسهم إضافي جنب قوة التلامس."
+  }
+ ],
+ "mistakes": [
+  [
+   "Putting rpm straight into a formula",
+   "Convert first: f = rpm ÷ 60, then everything else uses hertz.",
+   "حوّل الأول: التردد = اللفات ÷ 60، وبعدها كل حاجة بالهرتز."
+  ],
+  [
+   "Using the diameter as the radius",
+   "r runs from the axis to the sample, so r = D ÷ 2.",
+   "نصف القطر من المحور للعينة، فـ r = D ÷ 2."
+  ],
+  [
+   "Forgetting to square v or f",
+   "a goes with v squared and with f squared; doubling either gives four times.",
+   "العجلة بتتناسب مع مربع السرعة ومربع التردد، فالمضاعفة بتدي 4."
+  ],
+  [
+   "Drawing a second inward arrow",
+   "The contact force already is the resultant; a second arrow counts it twice.",
+   "قوة التلامس هي المحصلة، والسهم التاني بيحسبها مرتين."
+  ],
+  [
+   "Mixing up which ratio halves",
+   "At fixed v, doubling r halves a; at fixed f, doubling r doubles both v and a.",
+   "عند سرعة ثابتة مضاعفة نصف القطر بتنصّف العجلة، وعند تردد ثابت بتضاعف الاتنين."
+  ],
+  [
+   "Treating a calculation as a safe speed",
+   "The manual caps the rpm; a worked answer never does.",
+   "الدليل بيحدد أقصى لفات، والحل مش بيحدد سرعة آمنة."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the first step in any rotor question?",
+   "إيه أول خطوة في أي سؤال دوّار؟",
+   "Convert rpm to hertz with f = rpm ÷ 60.",
+   "حوّل اللفات لهرتز بـ f = rpm ÷ 60."
+  ],
+  [
+   "Which way does the velocity point?",
+   "السرعة بتشاور على فين؟",
+   "Tangent to the circle, at 90° to the radius.",
+   "مماسية للدايرة وبزاوية 90 على نصف القطر."
+  ],
+  [
+   "Which way does the acceleration point?",
+   "العجلة بتشاور على فين؟",
+   "Inward, toward the axis, and it only changes the direction.",
+   "ناحية الداخل ناحية المحور، وبتغير الاتجاه بس."
+  ],
+  [
+   "What doubles when v doubles?",
+   "إيه اللي بيتضاعف لما السرعة تتضاعف؟",
+   "The acceleration and the force become four times larger.",
+   "العجلة والقوة بيبقوا أربع أضعاف."
+  ],
+  [
+   "What happens when the radius doubles at fixed f?",
+   "بيحصل إيه لو نصف القطر اتضاعف عند تردد ثابت؟",
+   "Both v and a double, because each carries r once.",
+   "السرعة والعجلة الاتنين بيتضاعفوا، لأن كل قانون فيهم فيه نصف القطر مرة."
+  ],
+  [
+   "What happens when the period doubles?",
+   "بيحصل إيه لو الزمن الدوري اتضاعف؟",
+   "f halves, v halves, and a falls to a quarter.",
+   "التردد والسرعة بيقلوا للنص، والعجلة للربع."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A rotor turns at 900 rpm. The period is",
+   "qAr": "دوّار بيلف 900 لفة كل دقيقة. الزمن الدوري",
+   "opts": [
+    "66.7 ms",
+    "0.90 s",
+    "15 s",
+    "9.0 ms"
+   ],
+   "optAr": [
+    "66.7 مللي ثانية",
+    "0.90 ثانية",
+    "15 ثانية",
+    "9.0 مللي ثانية"
+   ],
+   "a": 0,
+   "ex": "f = 15 Hz, so T = 1/15 = 0.0667 s = 66.7 ms.",
+   "exAr": "التردد 15 هرتز فالزمن 66.7 مللي ثانية."
+  },
+  {
+   "q": "r = 0.080 m and f = 25 Hz. The path speed is",
+   "qAr": "نصف القطر 0.080 والتردد 25 هرتز. سرعة المسار",
+   "opts": [
+    "2.0 m/s",
+    "25.1 m/s",
+    "12.6 m/s",
+    "0.50 m/s"
+   ],
+   "optAr": [
+    "2.0 متر لكل ثانية",
+    "25.1 متر لكل ثانية",
+    "12.6 متر لكل ثانية",
+    "0.50 متر لكل ثانية"
+   ],
+   "a": 2,
+   "ex": "v = 2 pi (0.080)(25) = 12.6 m/s.",
+   "exAr": "السرعة = 2 ط × 0.080 × 25 = 12.6."
+  },
+  {
+   "q": "At a fixed radius the frequency doubles. The acceleration becomes",
+   "qAr": "عند نصف قطر ثابت التردد اتضاعف. العجلة تبقى",
+   "opts": [
+    "half as large",
+    "unchanged",
+    "twice as large",
+    "four times larger"
+   ],
+   "optAr": [
+    "النص",
+    "زي ما هو",
+    "ضعف",
+    "أربع أضعاف"
+   ],
+   "a": 3,
+   "ex": "a goes with f squared, and 2 squared is 4.",
+   "exAr": "العجلة بتتناسب مع مربع التردد، ومربع 2 = 4."
+  },
+  {
+   "q": "v = 6.0 m/s on a 0.30 m radius. The centripetal acceleration is",
+   "qAr": "السرعة 6.0 على نصف قطر 0.30. العجلة المركزية",
+   "opts": [
+    "20 m/s²",
+    "120 m/s²",
+    "1.8 m/s²",
+    "12 m/s²"
+   ],
+   "optAr": [
+    "20 متر لكل ثانية تربيع",
+    "120 متر لكل ثانية تربيع",
+    "1.8 متر لكل ثانية تربيع",
+    "12 متر لكل ثانية تربيع"
+   ],
+   "a": 1,
+   "ex": "a = 36 ÷ 0.30 = 120 m/s².",
+   "exAr": "العجلة = 36 ÷ 0.30 = 120."
+  },
+  {
+   "q": "At fixed r and f the sample mass doubles. The inward force",
+   "qAr": "عند ثبات نصف القطر والتردد الكتلة اتضاعفت. القوة الداخلية",
+   "opts": [
+    "doubles",
+    "stays the same",
+    "falls to a quarter",
+    "becomes four times larger"
+   ],
+   "optAr": [
+    "بتتضاعف",
+    "زي ما هي",
+    "بتنزل للربع",
+    "بتبقى أربع أضعاف"
+   ],
+   "a": 0,
+   "ex": "v and a are unchanged and F = m a, so F doubles.",
+   "exAr": "السرعة والعجلة زي ما هما و F = ma فالقوة بتتضاعف."
+  }
+ ]
 }
 };
