@@ -703,7 +703,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l7-skeleton.jpg",
+    "src": "anatomy-l7-skeleton.jpg",
     "cap": "Anterior (front) and posterior (back) views of the skeleton.",
     "capAr": "الهيكل من الأمام ومن ورا."
    },
@@ -748,7 +748,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l7-ribs.jpg",
+    "src": "anatomy-l7-ribs.jpg",
     "cap": "Ribs 1 to 7 reach the sternum; 8 to 12 do not.",
     "capAr": "الأضلاع من 1 لـ 7 بتوصل للقص، ومن 8 لـ 12 لأ."
    },
@@ -767,7 +767,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l7-spine.jpg",
+    "src": "anatomy-l7-spine.jpg",
     "cap": "Cervical, thoracic, lumbar, sacrum and coccyx.",
     "capAr": "عنقية، صدرية، قطنية، العجز، والعصعص."
    },
@@ -798,7 +798,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l7-pelvis.jpg",
+    "src": "anatomy-l7-pelvis.jpg",
     "cap": "Ilium, ischium and pubis, fused into one hip bone.",
     "capAr": "الحرقفي والإسكي والعانة، مندمجين في عظمة ورك واحدة."
    },
@@ -1824,7 +1824,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l3-anatomy.jpg",
+    "src": "anatomy-l3-anatomy.jpg",
     "cap": "The pancreas lies behind the stomach, between the duodenum and the spleen.",
     "capAr": "البنكرياس ورا المعدة، بين الاثنا عشر والطحال."
    },
@@ -1840,7 +1840,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l3-parts.jpg",
+    "src": "anatomy-l3-parts.jpg",
     "cap": "Head, neck, body and tail.",
     "capAr": "الرأس والعنق والجسم والذيل."
    },
@@ -1860,7 +1860,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l3-ducts.jpg",
+    "src": "anatomy-l3-ducts.jpg",
     "cap": "The main pancreatic duct joins the common bile duct at the duodenum.",
     "capAr": "القناة البنكرياسية الرئيسية بتتحد مع القناة الصفراوية المشتركة عند الاثنا عشر."
    },
@@ -1892,7 +1892,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l3-enzymes.jpg",
+    "src": "anatomy-l3-enzymes.jpg",
     "cap": "Six enzymes, each with its own target.",
     "capAr": "ست إنزيمات، كل واحد ليه هدفه."
    },
@@ -1914,7 +1914,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l3-histology.jpg",
+    "src": "anatomy-l3-histology.jpg",
     "cap": "Islets of Langerhans inside the pancreatic tissue.",
     "capAr": "جزر لانجرهانس جوه نسيج البنكرياس."
    },
@@ -1964,7 +1964,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l3-feedback.jpg",
+    "src": "anatomy-l3-feedback.jpg",
     "cap": "The feedback loop that keeps blood glucose near 90 mg/dL.",
     "capAr": "دورة التغذية الراجعة اللي بتحافظ على سكر الدم حوالي 90."
    },
@@ -2076,7 +2076,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l4-liver.jpg",
+    "src": "anatomy-l4-liver.jpg",
     "cap": "The liver, gallbladder, ducts, pancreas and stomach.",
     "capAr": "الكبد والمرارة والقنوات والبنكرياس والمعدة."
    },
@@ -2123,7 +2123,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l4-small-parts.jpg",
+    "src": "anatomy-l4-small-parts.jpg",
     "cap": "Duodenum, jejunum and ileum.",
     "capAr": "الاثنا عشر، الصائم، واللفائفي."
    },
@@ -2166,7 +2166,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l4-colon.jpg",
+    "src": "anatomy-l4-colon.jpg",
     "cap": "Cecum, ascending, transverse, descending and sigmoid colon, then the rectum.",
     "capAr": "الأعور، ثم القولون الصاعد والمستعرض والهابط والسيني، ثم المستقيم."
    },
@@ -2301,7 +2301,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l6-parts.jpg",
+    "src": "anatomy-l6-parts.jpg",
     "cap": "The cerebrum, the cerebellum and the brainstem.",
     "capAr": "المخ والمخيخ وجذع الدماغ."
    },
@@ -2332,7 +2332,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l6-lobes.jpg",
+    "src": "anatomy-l6-lobes.jpg",
     "cap": "Frontal, parietal, occipital and temporal lobes.",
     "capAr": "الفص الجبهي والجداري والقذالي والصدغي."
    },
@@ -2359,7 +2359,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l6-brainstem.jpg",
+    "src": "anatomy-l6-brainstem.jpg",
     "cap": "Midbrain, pons and medulla oblongata.",
     "capAr": "الدماغ الأوسط والجسر والنخاع المستطيل."
    },
