@@ -713,7 +713,7 @@
       ov.innerHTML = `<div class="pause-card">
         <div class="pause-t">وقفة ٣٠ ثانية · <b id="psec">30</b> ث</div>
         <div class="pause-list">${items.map(c => `<div class="pause-i"><b><bdi dir="ltr">${c[0]}</bdi></b><span><bdi dir="ltr">${c[1]}</bdi></span>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>`).join('')}</div>
-        <button class="btn" id="pclose" style="width:100%">رجعت أركز</button>
+        <button class="btn" id="pclose" style="width:100%">رجعت أذاكر</button>
       </div>`;
       document.documentElement.appendChild(ov);
       let t = 30;
@@ -737,9 +737,9 @@
     d.id = 'dock';
     d.className = 'dock';
     d.innerHTML = `
-      <button class="dock-b" id="timerBtn" title="مؤقت مذاكرة ٢٥/٥"><span>⏱</span><i id="timerTxt" dir="ltr">25:00</i></button>
-      <a class="dock-b" href="quickreview.html" title="مراجعة سريعة"><span>👎</span><i id="unsureCount">0</i></a>
-      <button class="dock-b" id="badgeBtn" title="شارات"><span>🏅</span></button>`;
+      <button class="dock-b" id="timerBtn" title="مؤقت مذاكرة ٢٥/٥"><span>⏱</span><i id="timerTxt" dir="ltr">25:00</i><b class="dl">مؤقت</b></button>
+      <a class="dock-b" href="quickreview.html" title="مراجعة سريعة"><span>👎</span><i id="unsureCount">0</i><b class="dl">مش فاهم</b></a>
+      <button class="dock-b" id="badgeBtn" title="شارات"><span>🏅</span><i></i><b class="dl">شارات</b></button>`;
     document.documentElement.appendChild(d);
     const panel = document.createElement('div');
     panel.className = 'timer-panel';

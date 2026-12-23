@@ -466,3 +466,6 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
   border-radius:11px;box-shadow:3px 3px 0 var(--line);padding:4px 11px;color:var(--ink)}
 .lt-b:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--line)}
 .lt-b.share{margin-inline-start:auto;background:#FFF8D8}
+.dock-b{flex-direction:column;gap:1px;width:66px;padding:6px 4px}
+.dock-b .dl{font-size:9px;font-weight:900;color:var(--ink-soft);line-height:1}
+.dock-b i:empty{display:none}
