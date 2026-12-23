@@ -292,3 +292,8 @@
 - Build script `build_rights4.py`; 12 blocks: life and human dignity with dignity behind bars, liberty and security with the three detainee guarantees, expression with its limits, assembly and belief, justice and equality with the presumption of innocence and the fair trial elements, and the economic and social rights with the connected-rights map; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l4&v=69
 - Remaining rights: l6, l7, l8 (3). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
+
+## rights-l6 — Human Rights, Lecture 6 (The Protection Board Game) — published, v=70
+- Build script `build_rights6.py`; 12 blocks: the Human Rights Council with 47 states, the UPR covering all 193 members every four and a half years, the High Commissioner's office as executive arm with a council-against-office table, the treaty bodies and their four steps, the special rapporteurs with thematic and country mandates, individual complaints and exhausting local remedies, fact-finding and the International Criminal Court; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l6&v=70
+- Remaining rights: l7, l8 (2). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
