@@ -19967,5 +19967,651 @@ const LESSONS = {
    "exAr": "حجم المذاب على الحجم الكلي في 100."
   }
  ]
+},
+"chem-s4": {
+ "titleAr": "الكيمياء التحليلية — سكشن 2: رحلة التركيز",
+ "detail": "Analytical Chemistry Section 2, Concentration Quest: normality with equivalent weight and n-factor, worked examples, PPM with its three laws, strength in g/L and the conversions between PPM and strength",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Concentration Quest: the three units the file explains in detail — normality with its equivalent weight and n-factor, PPM with its three laws, and strength in grams per litre — each with its formula, its worked examples and the ladder that converts between them.",
+   "ar": "رحلة التركيز: التلات وحدات اللي الملف بيشرحها بالتفصيل — النورمالية بوزنها المكافئ و n-factor، والـ PPM بقوانينه التلاتة، والقوة بالجرام لكل لتر — كل واحدة بقانونها وأمثلتها المحلولة والسلّم اللي بيحوّل بينهم."
+  },
+  {
+   "t": "h",
+   "en": "What concentration means",
+   "ar": "يعني إيه تركيز"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Concentration",
+     "التركيز",
+     "The amount of solute dissolved in a specific amount of solution",
+     "كمية المذاب المذابة في كمية محددة من المحلول"
+    ],
+    [
+     "Solute and solution",
+     "المذاب والمحلول",
+     "The solute is what is dissolved · the solution is what it is dissolved in · solute on top, solution below, in every law today",
+     "المذاب هو اللي بيتدوّب · والمحلول هو اللي بيتدوّب فيه · المذاب فوق والمحلول تحت في كل قانون النهارده"
+    ],
+    [
+     "Six ways to say it",
+     "ست طرق للتعبير",
+     "Molarity M · molality · percentage · normality N · PPM · strength g/L",
+     "المولارية · المولالية · النسبة المئوية · النورمالية · جزء في المليون · القوة"
+    ],
+    [
+     "What the file explains in detail",
+     "اللي الملف بيشرحه بالتفصيل",
+     "Normality, PPM and strength · molarity appears inside the examples · molality and percentage are only named",
+     "النورمالية والـ PPM والقوة · والمولارية بتيجي جوه الأمثلة · والمولالية والنسبة المئوية بالاسم بس"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs4-b.jpg",
+   "cap": "A volumetric flask: the volume of the solution is measured to the mark, so concentration compares the solute to a known amount.",
+   "capAr": "دورق حجمي: حجم المحلول بيتقاس عند العلامة، فالتركيز بيقارن المذاب بكمية معروفة."
+  },
+  {
+   "t": "h",
+   "en": "Normality",
+   "ar": "النورمالية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Normality N",
+     "النورمالية",
+     "The number of gram-equivalents of solute in one litre of solution · unit N or eq/L",
+     "عدد المكافئات الجرامية من المذاب في لتر واحد من المحلول · والوحدة N أو مكافئ/لتر"
+    ],
+    [
+     "Equivalent weight",
+     "الوزن المكافئ",
+     "The mass of a substance that combines with, or reacts with, a fixed amount of another substance · unit g/eq",
+     "كتلة المادة اللي بتتحد أو بتتفاعل مع كمية ثابتة من مادة تانية · والوحدة جم/مكافئ"
+    ],
+    [
+     "n-factor",
+     "معامل التكافؤ",
+     "The number of replaceable H+ or OH- ions, or electrons exchanged, per molecule or formula unit in a specific reaction",
+     "عدد أيونات الهيدروجين أو الهيدروكسيد القابلة للتبدل، أو الإلكترونات المتبادلة، لكل جزيء في تفاعل معين"
+    ],
+    [
+     "Number of equivalents",
+     "عدد المكافئات",
+     "The weight of the solute divided by its equivalent weight · a pure number, no unit",
+     "وزن المذاب مقسوم على وزنه المكافئ · رقم بس من غير وحدة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Equivalent weight = molecular weight ÷ n-factor",
+     "الوزن المكافئ = الوزن الجزيئي ÷ n-factor"
+    ],
+    [
+     "Number of equivalents = weight ÷ equivalent weight",
+     "عدد المكافئات = الوزن ÷ الوزن المكافئ"
+    ],
+    [
+     "Convert the volume to litres: mL ÷ 1000",
+     "حوّل الحجم للتر: الملليلتر ÷ 1000"
+    ],
+    [
+     "Normality = equivalents ÷ volume in litres",
+     "النورمالية = المكافئات ÷ الحجم باللتر"
+    ],
+    [
+     "Shortcut: N = M × n-factor, when the molarity is given",
+     "الطريق السريع: النورمالية = المولارية × n-factor لو المولارية معطاة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The n-factor depends on the reaction, so normality is reaction-dependent: the same substance can have a different n-factor, and a different N, in another reaction.",
+   "ar": "الـ n-factor بيتحدد حسب التفاعل، فالنورمالية بتعتمد على التفاعل: نفس المادة ممكن يبقى ليها n-factor مختلف، ونورمالية مختلفة، في تفاعل تاني."
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Equivalent weight",
+    "Number of equivalents"
+   ],
+   "headAr": [
+    "الوزن المكافئ",
+    "عدد المكافئات"
+   ],
+   "rows": [
+    [
+     "Mass per one equivalent, in g/eq",
+     "How many equivalents there are, a pure number",
+     "كتلة المكافئ الواحد بالجرام لكل مكافئ",
+     "عدد المكافئات، رقم بس من غير وحدة"
+    ],
+    [
+     "Eq.Wt = molecular weight ÷ n-factor",
+     "Equivalents = weight ÷ Eq.Wt",
+     "الوزن المكافئ = الوزن الجزيئي ÷ n-factor",
+     "المكافئات = الوزن ÷ الوزن المكافئ"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Worked examples",
+   "ar": "الأمثلة المحلولة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Example 1 · H2SO4 with H = 1, S = 32, O = 16: molecular weight = 32 + 2 + 64 = 98 g/mol",
+     "مثال 1 · حمض الكبريتيك بـ H = 1 وS = 32 وO = 16: الوزن الجزيئي = 98 جم/مول"
+    ],
+    [
+     "n-factor of H2SO4 = 2, because it gives two H+",
+     "n-factor = 2 لأنه بيدّي أيونين هيدروجين"
+    ],
+    [
+     "Eq.Wt = 98 ÷ 2 = 49 g/eq",
+     "الوزن المكافئ = 98 ÷ 2 = 49 جم/مكافئ"
+    ],
+    [
+     "Equivalents = 49 ÷ 49 = 1 equivalent",
+     "عدد المكافئات = 49 ÷ 49 = 1"
+    ],
+    [
+     "N = 1 ÷ 1 L = 1 N · the file used a volume of 1 L",
+     "النورمالية = 1 ÷ 1 لتر = 1 N · والملف استخدم حجم 1 لتر"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Example 2 · 37 g of Ca(OH)2 in 500 mL, molecular weight 74, n-factor 2",
+     "مثال 2 · 37 جم هيدروكسيد كالسيوم في 500 مل، الوزن الجزيئي 74 و n-factor 2"
+    ],
+    [
+     "Eq.Wt = 74 ÷ 2 = 37 g/eq",
+     "الوزن المكافئ = 74 ÷ 2 = 37 جم/مكافئ"
+    ],
+    [
+     "Equivalents = 37 ÷ 37 = 1",
+     "عدد المكافئات = 37 ÷ 37 = 1"
+    ],
+    [
+     "Volume = 500 ÷ 1000 = 0.5 L",
+     "الحجم = 500 ÷ 1000 = 0.5 لتر"
+    ],
+    [
+     "N = 1 ÷ 0.5 = 2 N",
+     "النورمالية = 1 ÷ 0.5 = 2 N"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Question · 7.4 g of Ca(OH)2 made up to 500 mL, molecular weight 74, n-factor 2: find M then N",
+     "سؤال · 7.4 جم في 500 مل، الوزن الجزيئي 74 و n-factor 2: احسب المولارية ثم النورمالية"
+    ],
+    [
+     "Moles = 7.4 ÷ 74 = 0.1 mol",
+     "عدد المولات = 7.4 ÷ 74 = 0.1 مول"
+    ],
+    [
+     "M = 0.1 ÷ 0.5 L = 0.2 mol/L",
+     "المولارية = 0.1 ÷ 0.5 = 0.2 مول/لتر"
+    ],
+    [
+     "N = M × n-factor = 0.2 × 2 = 0.4 N",
+     "النورمالية = 0.2 × 2 = 0.4 N"
+    ],
+    [
+     "Second route: Eq.Wt = 37, equivalents = 7.4 ÷ 37 = 0.2, N = 0.2 ÷ 0.5 = 0.4 N, the same answer",
+     "الطريق التاني: الوزن المكافئ 37، والمكافئات 0.2، والنورمالية 0.4، نفس الإجابة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two gaps in the file worth asking the instructor about: example 1 gives the weight 49 with no unit, and its third step uses a volume of 1 L that the problem never states.",
+   "ar": "نقطتين في الملف تستاهلوا سؤال المدرّس: مثال 1 بيقول الوزن 49 من غير وحدة، وخطوته التالتة بتستخدم حجم 1 لتر والمسألة مش ذكراه."
+  },
+  {
+   "t": "h",
+   "en": "PPM",
+   "ar": "جزء في المليون"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "PPM",
+     "جزء في المليون",
+     "Very small concentrations: the number of parts of solute in one million parts of solution",
+     "تراكيز صغيرة جداً: عدد أجزاء المذاب في كل مليون جزء من المحلول"
+    ],
+    [
+     "The law with masses",
+     "القانون بالكتلتين",
+     "PPM = (mass of solute ÷ mass of solution) × 10^6 · both masses in the same unit",
+     "جزء في المليون = (كتلة المذاب ÷ كتلة المحلول) × مليون · والكتلتين بنفس الوحدة"
+    ],
+    [
+     "The note to remember",
+     "الملحوظة اللي تتحفظ",
+     "1 PPM = 1 mg/L, so a PPM value also reads as milligrams of solute per litre",
+     "1 PPM = 1 مللي جرام/لتر، فقيمة الـ PPM تتقرا كمان مللي جرام مذاب في اللتر"
+    ],
+    [
+     "From molarity",
+     "من المولارية",
+     "PPM = M × molecular weight × 1000",
+     "جزء في المليون = المولارية × الوزن الجزيئي × 1000"
+    ],
+    [
+     "From normality",
+     "من النورمالية",
+     "PPM = N × equivalent weight × 1000",
+     "جزء في المليون = النورمالية × الوزن المكافئ × 1000"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "If the question gives",
+    "Use"
+   ],
+   "headAr": [
+    "لو المسألة ادّتك",
+    "استخدم"
+   ],
+   "rows": [
+    [
+     "Mass of solute and mass of solution",
+     "PPM = (solute ÷ solution) × 10^6",
+     "كتلة المذاب وكتلة المحلول",
+     "اقسم الكتلتين واضرب في مليون"
+    ],
+    [
+     "Molarity and molecular weight",
+     "PPM = M × molecular weight × 1000",
+     "المولارية والوزن الجزيئي",
+     "اضرب في الوزن الجزيئي ثم في ألف"
+    ],
+    [
+     "Normality and equivalent weight",
+     "PPM = N × equivalent weight × 1000",
+     "النورمالية والوزن المكافئ",
+     "اضرب في الوزن المكافئ ثم في ألف"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Example 1 · 2 mg of salt in 1 kg of solution: 1 kg = 10^6 mg",
+     "مثال 1 · 2 مللي جرام ملح في 1 كيلوجرام محلول: الكيلو = مليون مللي جرام"
+    ],
+    [
+     "PPM = (2 ÷ 10^6) × 10^6 = 2 PPM",
+     "جزء في المليون = (2 ÷ مليون) × مليون = 2"
+    ],
+    [
+     "Example 2 · NaOH with M = 0.01 and molecular weight 40: PPM = 0.01 × 40 × 1000 = 400 PPM",
+     "مثال 2 · هيدروكسيد صوديوم مولاريته 0.01 ووزنه الجزيئي 40: الناتج 400"
+    ],
+    [
+     "Example 3 · H2SO4 with N = 0.5 and Eq.Wt 49: PPM = 0.5 × 49 × 1000 = 24500 PPM",
+     "مثال 3 · حمض كبريتيك نورماليته 0.5 ووزنه المكافئ 49: الناتج 24500"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs4-d.jpg",
+   "cap": "Sodium hydroxide pellets: the solute of the PPM and strength examples.",
+   "capAr": "حبيبات هيدروكسيد الصوديوم: المذاب في أمثلة الـ PPM والقوة."
+  },
+  {
+   "t": "h",
+   "en": "Strength",
+   "ar": "القوة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Strength",
+     "القوة",
+     "The mass of solute in grams present in one litre of solution · unit g/L",
+     "كتلة المذاب بالجرام الموجودة في لتر واحد من المحلول · والوحدة جم/لتر"
+    ],
+    [
+     "The law",
+     "القانون",
+     "Strength = mass in grams ÷ volume in litres",
+     "القوة = الكتلة بالجرام ÷ الحجم باللتر"
+    ],
+    [
+     "Strength from PPM",
+     "القوة من الـ PPM",
+     "Divide the PPM by 1000",
+     "اقسم الـ PPM على 1000"
+    ],
+    [
+     "PPM from strength",
+     "الـ PPM من القوة",
+     "Multiply the strength by 1000",
+     "اضرب القوة في 1000"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Example · 20 g of NaOH made up to a final volume of 1 L",
+     "مثال · 20 جم هيدروكسيد صوديوم اتكمّلوا لحجم نهائي 1 لتر"
+    ],
+    [
+     "Strength = 20 ÷ 1 = 20 g/L",
+     "القوة = 20 ÷ 1 = 20 جم/لتر"
+    ],
+    [
+     "Example · a solution of 500 PPM: strength = 500 ÷ 1000 = 0.5 g/L",
+     "مثال · محلول 500 جزء في المليون: القوة = 500 ÷ 1000 = 0.5 جم/لتر"
+    ],
+    [
+     "The other way: strength 2 g/L gives PPM = 2 × 1000 = 2000 PPM",
+     "والعكس: قوة 2 جم/لتر تعطي 2000 جزء في المليون"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "PPM",
+    "Strength"
+   ],
+   "headAr": [
+    "جزء في المليون",
+    "القوة"
+   ],
+   "rows": [
+    [
+     "Milligrams of solute per litre",
+     "Grams of solute per litre",
+     "مللي جرام مذاب في اللتر",
+     "جرام مذاب في اللتر"
+    ],
+    [
+     "To strength: divide by 1000",
+     "To PPM: multiply by 1000",
+     "للقوة: اقسم على ألف",
+     "للـ PPM: اضرب في ألف"
+    ],
+    [
+     "The larger number of the two",
+     "The smaller number of the two",
+     "الرقم الأكبر من الاتنين",
+     "الرقم الأصغر من الاتنين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Formula bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Equivalent weight",
+     "الوزن المكافئ",
+     "Eq.Wt = molecular weight ÷ n-factor",
+     "الوزن الجزيئي ÷ n-factor"
+    ],
+    [
+     "Number of equivalents",
+     "عدد المكافئات",
+     "weight ÷ Eq.Wt",
+     "الوزن ÷ الوزن المكافئ"
+    ],
+    [
+     "Normality",
+     "النورمالية",
+     "N = equivalents ÷ volume in litres",
+     "المكافئات ÷ الحجم باللتر"
+    ],
+    [
+     "Normality from molarity",
+     "النورمالية من المولارية",
+     "N = M × n-factor",
+     "المولارية × n-factor"
+    ],
+    [
+     "PPM",
+     "جزء في المليون",
+     "(mass of solute ÷ mass of solution) × 10^6 · or M × molecular weight × 1000 · or N × Eq.Wt × 1000",
+     "الكتلتين × مليون · أو المولارية × الوزن الجزيئي × 1000 · أو النورمالية × الوزن المكافئ × 1000"
+    ],
+    [
+     "Strength",
+     "القوة",
+     "mass in grams ÷ volume in litres · g/L · strength = PPM ÷ 1000",
+     "الكتلة ÷ الحجم · والقوة = الـ PPM ÷ 1000"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Most mistakes come from the units: mg/L and g/L differ by 1000, and g/eq is a mass while the number of equivalents is a plain number.",
+   "ar": "أغلب الغلط بييجي من الوحدات: المللي جرام لكل لتر والجرام لكل لتر بيفرقوا ألف، والوزن المكافئ كتلة بينما عدد المكافئات رقم عادي."
+  }
+ ],
+ "mistakes": [
+  [
+   "Putting milliliters into the normality law",
+   "The volume must be in litres: divide mL by 1000 first.",
+   "الحجم لازم باللتر: اقسم الملليلتر على 1000 الأول."
+  ],
+  [
+   "Taking n-factor as a constant",
+   "It depends on the reaction, so the same substance can give another N.",
+   "بيتحدد حسب التفاعل، فنفس المادة ممكن تدّي نورمالية تانية."
+  ],
+  [
+   "Swapping Eq.Wt with the number of equivalents",
+   "Eq.Wt is a mass in g/eq; the equivalents are a count.",
+   "الوزن المكافئ كتلة، والمكافئات عدد."
+  ],
+  [
+   "Mixing mg/L with g/L",
+   "Strength in g/L is the PPM divided by 1000.",
+   "القوة بالجرام لكل لتر هي الـ PPM على ألف."
+  ],
+  [
+   "Multiplying by 1000 in the wrong direction",
+   "PPM to strength divides; strength to PPM multiplies.",
+   "من الـ PPM للقوة نقسم، ومن القوة للـ PPM نضرب."
+  ],
+  [
+   "Using the mass law with two different units",
+   "Both masses must be in the same unit before dividing.",
+   "الكتلتين لازم بنفس الوحدة قبل القسمة."
+  ]
+ ],
+ "flash": [
+  [
+   "What is normality?",
+   "إيه هي النورمالية؟",
+   "Gram-equivalents of solute per litre of solution, unit N or eq/L.",
+   "المكافئات الجرامية للمذاب في لتر محلول."
+  ],
+  [
+   "How do you get the equivalent weight?",
+   "إزاي تجيب الوزن المكافئ؟",
+   "Molecular weight divided by the n-factor.",
+   "الوزن الجزيئي على n-factor."
+  ],
+  [
+   "What is the n-factor?",
+   "إيه هو الـ n-factor؟",
+   "The replaceable H+ or OH-, or the electrons exchanged, per unit in a reaction.",
+   "أيونات الهيدروجين أو الهيدروكسيد القابلة للتبدل أو الإلكترونات في التفاعل."
+  ],
+  [
+   "What does 1 PPM equal?",
+   "واحد PPM يساوي إيه؟",
+   "1 mg/L.",
+   "1 مللي جرام/لتر."
+  ],
+  [
+   "How do you get PPM from molarity?",
+   "إزاي تجيب الـ PPM من المولارية؟",
+   "PPM = M × molecular weight × 1000.",
+   "المولارية × الوزن الجزيئي × 1000."
+  ],
+  [
+   "How do you get strength from PPM?",
+   "إزاي تجيب القوة من الـ PPM؟",
+   "Strength = PPM ÷ 1000, in g/L.",
+   "الـ PPM ÷ 1000، والوحدة جم/لتر."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Normality counts, per litre of solution",
+   "qAr": "النورمالية بتعدّ، في لتر المحلول",
+   "opts": [
+    "gram-equivalents",
+    "moles",
+    "millilitres",
+    "grams"
+   ],
+   "optAr": [
+    "مكافئات جرامية",
+    "مولات",
+    "ملليلترات",
+    "جرامات"
+   ],
+   "a": 0,
+   "ex": "The definition counts gram-equivalents.",
+   "exAr": "التعريف بيعد المكافئات الجرامية."
+  },
+  {
+   "q": "Eq.Wt of Ca(OH)2 with molecular weight 74 and n-factor 2 is",
+   "qAr": "الوزن المكافئ لهيدروكسيد الكالسيوم بوزن جزيئي 74 و n-factor 2",
+   "opts": [
+    "37 g/eq",
+    "74 g/eq",
+    "18.5 g/eq",
+    "148 g/eq"
+   ],
+   "optAr": [
+    "37 جم/مكافئ",
+    "74 جم/مكافئ",
+    "18.5 جم/مكافئ",
+    "148 جم/مكافئ"
+   ],
+   "a": 0,
+   "ex": "74 divided by 2 gives 37.",
+   "exAr": "74 على 2 يساوي 37."
+  },
+  {
+   "q": "A solution with M = 0.2 and n-factor 2 has normality",
+   "qAr": "محلول مولاريته 0.2 و n-factor 2 نورماليته",
+   "opts": [
+    "0.4 N",
+    "2 N",
+    "0.1 N",
+    "4 N"
+   ],
+   "optAr": [
+    "0.4 N",
+    "2 N",
+    "0.1 N",
+    "4 N"
+   ],
+   "a": 0,
+   "ex": "N = M × n-factor = 0.4 N.",
+   "exAr": "النورمالية = 0.2 × 2 = 0.4."
+  },
+  {
+   "q": "1 PPM equals",
+   "qAr": "واحد جزء في المليون يساوي",
+   "opts": [
+    "1 mol/L",
+    "1 N",
+    "1 g/L",
+    "1 mg/L"
+   ],
+   "optAr": [
+    "1 مول/لتر",
+    "1 N",
+    "1 جم/لتر",
+    "1 مللي جرام/لتر"
+   ],
+   "a": 3,
+   "ex": "1 PPM = 1 mg/L, which is the same as 0.001 g/L.",
+   "exAr": "واحد PPM = واحد مللي جرام لكل لتر."
+  },
+  {
+   "q": "NaOH with M = 0.01 and molecular weight 40 gives PPM",
+   "qAr": "هيدروكسيد صوديوم مولاريته 0.01 ووزنه الجزيئي 40 يعطي",
+   "opts": [
+    "4000 PPM",
+    "4 PPM",
+    "40 PPM",
+    "400 PPM"
+   ],
+   "optAr": [
+    "4000",
+    "4",
+    "40",
+    "400"
+   ],
+   "a": 3,
+   "ex": "0.01 × 40 × 1000 = 400 PPM.",
+   "exAr": "0.01 × 40 × 1000 = 400."
+  },
+  {
+   "q": "A solution of 500 PPM has strength",
+   "qAr": "محلول 500 جزء في المليون قوته",
+   "opts": [
+    "500 g/L",
+    "50 g/L",
+    "5 g/L",
+    "0.5 g/L"
+   ],
+   "optAr": [
+    "500 جم/لتر",
+    "50 جم/لتر",
+    "5 جم/لتر",
+    "0.5 جم/لتر"
+   ],
+   "a": 3,
+   "ex": "Strength = PPM ÷ 1000 = 0.5 g/L.",
+   "exAr": "القوة = 500 ÷ 1000 = 0.5."
+  }
+ ]
 }
 };
