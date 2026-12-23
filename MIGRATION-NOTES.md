@@ -342,4 +342,9 @@
 ## infection-l8 — Infection Control, Lecture 8 (Immunity Fest: Occupational Health and Vaccination) — published, v=79
 - Build script `build_inf8.py`; 15 blocks: occupational health defined with its objectives, a safety-against-health table, the five hazard types one by one, why vaccinate with the five goals and the before-and-after case numbers, the seven vaccination program steps and the recommended vaccine list, the three hepatitis B vaccine types with COVID-19 side effects, tetanus with its risk factors, care and the clean-ten dirty-five rule for the immunized and every-wound rule for the unvaccinated, influenza with who, when and why, and hepatitis A with typhoid plus the eight prevention ways and the two immune paths; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l8&v=79
-- Infection Control is now complete (l1, l2, l3, l5, l6, l7, l8). Remaining on the site: anatomy q1, q2 + s1..s4 (6); physics s1, s2 (2). Mechanics, chemistry, quality and rights are done.
+- Infection Control is now complete (l1, l2, l3, l5, l6, l7, l8). Audit of the library against the live site (v=79): 56 of 62 published. Remaining on the site: anatomy s1, s2, s3, s4, q1, q2 (6) — their cards open but the lesson body is empty. Physics s1 and s2 are published and render. Mechanics, chemistry, quality, rights and infection are done.
+
+## anatomy-s1 — Anatomy, Section 1 (Circulatory System & Role of Blood Vessels) — published, v=80
+- Build script `build_ans1.py`; 12 blocks: the circulatory system's three parts and what blood vessels do with the artery-to-vein tree, the structure and function of the artery, capillary and vein with an artery-against-vein table and the route, the classification of veins, the superficial arm veins (cephalic, basilic, median cubital) and the deep ones (radial, ulnar, brachial in pairs), plus the mnemonics; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=anatomy-s1&v=80
+- Remaining on the site: anatomy s2, s3, s4, q1, q2 (5). Everything else is published (57 of 62).
