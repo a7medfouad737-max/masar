@@ -34995,5 +34995,385 @@ const LESSONS = {
    "exAr": "التخلص بيقفل الخطوات العشرة."
   }
  ]
+},
+"anatomy-s3": {
+ "titleAr": "أناتومي — سكشن 3",
+ "detail": "Anatomy Section 3: histology as the science of examination of normal tissue, the microscope and what it magnifies, its four uses, and the parts of the light microscope in four groups with the optical and mechanical parts separated",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Histology and the light microscope: what histology actually examines, what a microscope does and what we study with it, the four reasons we use one, and the whole instrument split into its four groups of parts with the optical and mechanical sides kept apart.",
+   "ar": "الهيستولوجيا والميكروسكوب الضوئي: الهيستولوجيا بتفحص إيه بالظبط، والميكروسكوب بيعمل إيه وبندرس بيه إيه، والأربع أسباب اللي بنستخدمه عشانها، والجهاز كله مقسم لأربع مجموعات أجزاء مع فصل الضوئية عن الميكانيكية."
+  },
+  {
+   "t": "h",
+   "en": "What histology is",
+   "ar": "الهيستولوجيا يعني إيه"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Histology",
+     "الهيستولوجيا",
+     "The science of examination of normal tissue",
+     "علم فحص الأنسجة الطبيعية"
+    ],
+    [
+     "The word that matters",
+     "الكلمة المهمة",
+     "Normal: the definition is about normal tissue, not abnormal or diseased tissue",
+     "طبيعية: التعريف عن الأنسجة الطبيعية مش المريضة أو غير الطبيعية"
+    ],
+    [
+     "What it looks at",
+     "بتفحص إيه",
+     "Tissue, seen up close on the histology slide",
+     "الأنسجة، عن قرب على سلايد الهيستولوجيا"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What a microscope is",
+   "ar": "الميكروسكوب يعني إيه"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The definition",
+     "التعريف",
+     "An instrument that makes small objects visible by magnifying them",
+     "جهاز بيخلي الأجسام الصغيرة تتشاف عن طريق إنه يكبّرها"
+    ],
+    [
+     "What we study with it",
+     "بندرس بيه إيه",
+     "Cells, tissues and microorganisms",
+     "الخلايا والأنسجة والكائنات الدقيقة"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. Biology and histology",
+     "1. الأحياء والهيستولوجيا",
+     "Observing cells, tissues and microorganisms",
+     "ملاحظة الخلايا والأنسجة والكائنات الدقيقة"
+    ],
+    [
+     "2. Medical laboratory",
+     "2. معمل التحاليل الطبية",
+     "Identifying bacteria, parasites and blood cells",
+     "تحديد البكتيريا والطفيليات وخلايا الدم"
+    ],
+    [
+     "3. Education",
+     "3. التعليم",
+     "Teaching students about cell structure and microscopic organisms",
+     "تعليم الطلبة تركيب الخلية والكائنات الميكروسكوبية"
+    ],
+    [
+     "4. Clinical diagnosis",
+     "4. التشخيص الإكلينيكي",
+     "Detecting abnormalities in blood smears, urine sediments and tissue samples",
+     "كشف الاختلالات في مسحات الدم ورواسب البول وعينات الأنسجة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The parts of the light microscope",
+   "ar": "أجزاء الميكروسكوب الضوئي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Group 1: optical",
+     "المجموعة 1: ضوئية",
+     "For viewing: the eyepiece or ocular lens, the objective lenses, the condenser lens and the diaphragm, also called the iris",
+     "للرؤية: العدسة العينية، والعدسات الشيئية، وعدسة المكثف، والحاجز المعروف بالقزحية"
+    ],
+    [
+     "Group 2: illumination",
+     "المجموعة 2: الإضاءة",
+     "For light: the light source, which the lecture says can be a lamp or a mirror",
+     "للضوء: مصدر الضوء، والمحاضرة قالت إنه ممكن يكون لامبة أو مراية"
+    ],
+    [
+     "Group 3: mechanical",
+     "المجموعة 3: ميكانيكية",
+     "For support and movement: the stage, the stage clips or holder, the coarse adjustment knob, the fine adjustment knob, the arm and the base",
+     "للتثبيت والحركة: المسرح، ومشابك المسرح، ومقبض الضبط الخشن، ومقبض الضبط الدقيق، والذراع، والقاعدة"
+    ],
+    [
+     "Group 4: other helpful parts",
+     "المجموعة 4: أجزاء مساعدة",
+     "The revolving nosepiece that carries the lenses, and the head, the body of the microscope",
+     "القطعة الدوارة حاملة العدسات، والرأس وهو جسم الميكروسكوب"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Optical, for viewing",
+    "Mechanical, for support"
+   ],
+   "headAr": [
+    "ضوئية، للرؤية",
+    "ميكانيكية، للتثبيت"
+   ],
+   "rows": [
+    [
+     "Eyepiece (ocular lens)",
+     "Stage and stage clips",
+     "العدسة العينية",
+     "المسرح ومشابكه"
+    ],
+    [
+     "Objective lenses",
+     "Coarse and fine adjustment knobs",
+     "العدسات الشيئية",
+     "مقبض الضبط الخشن والدقيق"
+    ],
+    [
+     "Condenser lens",
+     "Arm",
+     "عدسة المكثف",
+     "الذراع"
+    ],
+    [
+     "Diaphragm (iris)",
+     "Base",
+     "الحاجز (القزحية)",
+     "القاعدة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "In the lecture diagram the condenser sits under the stage and the objectives sit above it. The diaphragm is optical, not mechanical, even though it controls light.",
+   "ar": "في رسمة المحاضرة المكثف تحت المسرح والعدسات الشيئية فوقه. والحاجز ضوئي مش ميكانيكي، رغم إنه بيتحكم في الضوء."
+  },
+  {
+   "t": "h",
+   "en": "Memory tricks",
+   "ar": "حيل الحفظ"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The four groups in order",
+     "المجموعات الأربعة بالترتيب",
+     "See, light, movement, extra: optical for viewing, illumination for light, mechanical for movement, and the other helpful parts",
+     "شوف - نور - حركة - زيادة: ضوئية للرؤية، وإضاءة للضوء، وميكانيكية للحركة، وأجزاء مساعدة"
+    ],
+    [
+     "Eyepiece = ocular",
+     "العينية = ocular",
+     "The eyepiece is your eye, so it is also called the ocular lens",
+     "العينية هي عينك، وعشان كده اسمها كمان العدسة العينية"
+    ],
+    [
+     "Iris = diaphragm",
+     "القزحية = الحاجز",
+     "Two names for the same part",
+     "اسمين لنفس الجزء"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Dropping the word normal",
+   "Histology is the examination of normal tissue.",
+   "الهيستولوجيا فحص الأنسجة الطبيعية."
+  ],
+  [
+   "Calling the diaphragm mechanical",
+   "It is an optical part, also called the iris.",
+   "جزء ضوئي، واسمه كمان القزحية."
+  ],
+  [
+   "Putting the condenser above the stage",
+   "In the diagram it sits under the stage, with the objectives above.",
+   "في الرسمة تحت المسرح والعدسات الشيئية فوقه."
+  ],
+  [
+   "Filing the nosepiece as mechanical",
+   "It is one of the other helpful parts.",
+   "من الأجزاء المساعدة."
+  ],
+  [
+   "Saying a microscope stains the sample",
+   "It makes small objects visible by magnifying them.",
+   "بيكبّر الأجسام الصغيرة فنشوفها."
+  ],
+  [
+   "Treating the light source as fixed",
+   "The lecture says a lamp or a mirror.",
+   "المحاضرة قالت لامبة أو مراية."
+  ]
+ ],
+ "flash": [
+  [
+   "What is histology?",
+   "إيه هي الهيستولوجيا؟",
+   "The science of examination of normal tissue.",
+   "علم فحص الأنسجة الطبيعية."
+  ],
+  [
+   "What is a microscope?",
+   "إيه هو الميكروسكوب؟",
+   "An instrument that makes small objects visible by magnifying them.",
+   "جهاز بيخلي الأجسام الصغيرة تتشاف بتكبيرها."
+  ],
+  [
+   "Name the four part groups.",
+   "اذكر المجموعات الأربعة.",
+   "Optical, illumination, mechanical, and other helpful parts.",
+   "ضوئية وإضاءة وميكانيكية وأجزاء مساعدة."
+  ],
+  [
+   "Name the optical parts.",
+   "اذكر الأجزاء الضوئية.",
+   "Eyepiece, objective lenses, condenser lens, diaphragm (iris).",
+   "العينية والشيئية والمكثف والحاجز (القزحية)."
+  ],
+  [
+   "What can the light source be?",
+   "مصدر الضوء ممكن يكون إيه؟",
+   "A lamp or a mirror.",
+   "لامبة أو مراية."
+  ],
+  [
+   "What is the diaphragm also called?",
+   "الحاجز اسمه كمان إيه؟",
+   "The iris.",
+   "القزحية."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Histology examines",
+   "qAr": "الهيستولوجيا بتفحص",
+   "opts": [
+    "abnormal tissue only",
+    "blood only",
+    "normal tissue",
+    "medicines"
+   ],
+   "optAr": [
+    "أنسجة غير طبيعية فقط",
+    "الدم فقط",
+    "أنسجة طبيعية",
+    "الأدوية"
+   ],
+   "a": 2,
+   "ex": "Normal is the key word.",
+   "exAr": "طبيعية هي الكلمة المفتاحية."
+  },
+  {
+   "q": "A microscope makes small objects visible by",
+   "qAr": "الميكروسكوب بيخلي الأجسام الصغيرة تتشاف بـ",
+   "opts": [
+    "heating them",
+    "staining them",
+    "freezing them",
+    "magnifying them"
+   ],
+   "optAr": [
+    "تسخينها",
+    "صبغها",
+    "تجميدها",
+    "تكبيرها"
+   ],
+   "a": 3,
+   "ex": "Magnification, nothing else.",
+   "exAr": "تكبير وبس."
+  },
+  {
+   "q": "Which is an optical part?",
+   "qAr": "أي مما يلي جزء ضوئي؟",
+   "opts": [
+    "the base",
+    "the condenser lens",
+    "the stage",
+    "the arm"
+   ],
+   "optAr": [
+    "القاعدة",
+    "عدسة المكثف",
+    "المسرح",
+    "الذراع"
+   ],
+   "a": 1,
+   "ex": "Optical is for viewing.",
+   "exAr": "الضوئية للرؤية."
+  },
+  {
+   "q": "The diaphragm is also called the",
+   "qAr": "الحاجز اسمه كمان",
+   "opts": [
+    "iris",
+    "nosepiece",
+    "ocular",
+    "holder"
+   ],
+   "optAr": [
+    "القزحية",
+    "القطعة الدوارة",
+    "العينية",
+    "الحامل"
+   ],
+   "a": 0,
+   "ex": "Two names, one part.",
+   "exAr": "اسمين لجزء واحد."
+  },
+  {
+   "q": "Which group is for support and movement?",
+   "qAr": "أي مجموعة للتثبيت والحركة؟",
+   "opts": [
+    "other helpful",
+    "illumination",
+    "optical",
+    "mechanical"
+   ],
+   "optAr": [
+    "المساعدة",
+    "الإضاءة",
+    "الضوئية",
+    "الميكانيكية"
+   ],
+   "a": 3,
+   "ex": "Stage, knobs, arm, base.",
+   "exAr": "المسرح والمقابض والذراع والقاعدة."
+  },
+  {
+   "q": "Detecting abnormalities in blood smears and urine sediments is",
+   "qAr": "كشف الاختلالات في مسحات الدم ورواسب البول هو",
+   "opts": [
+    "biology and histology",
+    "clinical diagnosis",
+    "education",
+    "medical laboratory"
+   ],
+   "optAr": [
+    "الأحياء والهيستولوجيا",
+    "التشخيص الإكلينيكي",
+    "التعليم",
+    "معمل التحاليل"
+   ],
+   "a": 1,
+   "ex": "Diagnosis is the clinical use.",
+   "exAr": "التشخيص هو الاستخدام الإكلينيكي."
+  }
+ ]
 }
 };
