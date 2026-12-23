@@ -126,9 +126,9 @@
     const host = document.createElement('div');
     host.id = 'chrome';
     host.innerHTML = `<header class="hdr">
-      <a class="hall" href="index.html">كل المواد</a>
-      <a class="hlogo" href="index.html">مسار</a>
       <button class="burger" id="burger" aria-label="القائمة">☰</button>
+      <a class="hlogo" href="index.html">مسار</a>
+      <a class="hall" href="index.html">كل المواد</a>
     </header>` + drawerHTML();
     document.body.insertBefore(host, document.body.firstChild);
 

@@ -381,3 +381,12 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
 .latest{display:flex;flex-direction:column;gap:12px}
 .top{display:none}
 #strip{margin:14px 0 4px}
+
+/* ---- تصحيحات ب٢: شريط المواد جريد + الهيدر + كارت الدرس ---- */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;overflow:visible;padding:0;margin:14px 0 4px}
+.chip-sub{width:auto;flex:none}
+@media(max-width:640px){.strip{grid-template-columns:repeat(2,1fr)}}
+.lec{gap:18px;padding:14px}
+.lec .body{display:flex;flex-direction:column;gap:7px;min-width:0}
+.lec .body .t{display:block}
+.lec .body .s{display:block;margin:0;font-size:12.5px}
