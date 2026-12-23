@@ -33792,5 +33792,460 @@ const LESSONS = {
    "exAr": "بتبقى مستودع."
   }
  ]
+},
+"infection-l8": {
+ "titleAr": "مكافحة العدوى — المحاضرة 8",
+ "detail": "Infection Control, Lecture 8, immunity fest: occupational health and its objectives, safety against health, the five hazard types, why vaccinate with the program steps and the case numbers, hepatitis B vaccine types and COVID-19 side effects, tetanus with the clean-ten dirty-five rule, influenza, and hepatitis A with typhoid",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Immunity Fest: occupational health and vaccination for healthcare workers. What occupational health protects, how safety differs from health, the five hazard types, why vaccinate and the vaccination program steps, hepatitis B and COVID-19, tetanus with its clean-ten dirty-five rule, influenza, and hepatitis A with typhoid.",
+   "ar": "مهرجان المناعة: الصحة المهنية والتطعيم للعاملين الصحيين. الصحة المهنية بتحمي إيه، والفرق بين السلامة والصحة، وأنواع المخاطر الخمسة، وليه نطعّم وخطوات برنامج التطعيم، والتهاب الكبد ب وكوفيد، والتيتانوس بقاعدة النظيف عشرة والملوث خمسة، والإنفلونزا، والتهاب الكبد أ والتيفويد."
+  },
+  {
+   "t": "h",
+   "en": "Stage 1: occupational health and its hazards",
+   "ar": "المسرح 1: الصحة المهنية ومخاطرها"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Occupational health",
+     "الصحة المهنية",
+     "Protecting healthcare workers from work-related injuries, infections and health risks",
+     "حماية العاملين الصحيين من الإصابات والعدوى والمخاطر الصحية المرتبطة بالعمل"
+    ],
+    [
+     "The main objectives",
+     "الأهداف الرئيسية",
+     "Prevent occupational diseases and work-related injuries, identify and control workplace hazards, and ensure safe working conditions",
+     "منع الأمراض المهنية والإصابات المرتبطة بالعمل، وتحديد مخاطر مكان العمل والسيطرة عليها، وضمان ظروف عمل آمنة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Occupational safety",
+    "Occupational health"
+   ],
+   "headAr": [
+    "السلامة المهنية",
+    "الصحة المهنية"
+   ],
+   "rows": [
+    [
+     "Prevents accidents and injuries",
+     "Protects from diseases and hazards",
+     "تمنع الحوادث والإصابات",
+     "تحمي من الأمراض والمخاطر"
+    ],
+    [
+     "PPE, guards, safe procedures",
+     "Vaccination, screening, health surveillance",
+     "معدات الوقاية والحواجز والإجراءات الآمنة",
+     "التطعيم والفحص والمراقبة الصحية"
+    ],
+    [
+     "Protects you today",
+     "Protects your future",
+     "تحميك اليوم",
+     "تحمي مستقبلك"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. Biological",
+     "1. حيوية",
+     "Bloodborne pathogens such as HIV, hepatitis B and C; airborne and droplet infections such as TB and influenza; needlestick and sharps injuries",
+     "مسببات أمراض الدم زي HIV والتهاب الكبد ب وسي؛ والعدوى الهوائية والرذاذية زي السل والإنفلونزا؛ وإصابات الإبر والأدوات الحادة"
+    ],
+    [
+     "2. Chemical",
+     "2. كيميائية",
+     "Disinfectants and cleaning agents, antineoplastic drugs, anaesthetic gases, latex allergens",
+     "المطهرات ومواد التنظيف، وأدوية الأورام، وغازات التخدير، ومسببات حساسية اللاتكس"
+    ],
+    [
+     "3. Physical",
+     "3. فيزيائية",
+     "Radiation from imaging equipment, noise from alarms, temperature extremes, slips, trips and falls, poor lighting, confined spaces",
+     "الإشعاع من أجهزة التصوير، وضجيج الأجهزة والإنذارات، والحرارة الشديدة، والانزلاق والتعثر والسقوط، وضعف الإضاءة، والأماكن الضيقة"
+    ],
+    [
+     "4. Ergonomic",
+     "4. بيئة العمل والحركة",
+     "Patient handling, repositioning and transfers, repetitive tasks, and musculoskeletal injuries of the back, neck and shoulders",
+     "التعامل مع المرضى وتغيير أوضاعهم ونقلهم، والمهام المتكررة، وإصابات العضلات والعظام في الظهر والرقبة والكتفين"
+    ],
+    [
+     "5. Psychosocial",
+     "5. نفسية اجتماعية",
+     "Workplace violence from patients and visitors, bullying and harassment, moral distress, burnout and vicarious trauma",
+     "العنف في العمل من المرضى والزوار، والتنمر والمضايقة، والضيق الأخلاقي، والاحتراق الوظيفي، والصدمة بالنيابة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stage 2: why vaccinate",
+   "ar": "المسرح 2: ليه نطعّم"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The goals",
+     "الأهداف",
+     "Prevent occupationally acquired infections, reduce disease transmission among workers, protect susceptible workers and the public, reduce absence and healthcare costs, and improve workplace safety",
+     "منع العدوى المكتسبة من العمل، وتقليل انتقال المرض بين العاملين، وحماية العاملين المعرضين والجمهور، وتقليل الغياب والتكاليف، وتحسين سلامة مكان العمل"
+    ],
+    [
+     "The proof",
+     "الدليل",
+     "Polio fell from 234,240 cases to 0, measles from 1,004,272 to 20,241, and in the U.S. diphtheria, measles, mumps and polio dropped more than 99 percent",
+     "شلل الأطفال نزل من 234,240 حالة لصفر، والحصبة من 1,004,272 لـ20,241، وفي أمريكا الدفتيريا والحصبة والنكاف وشلل الأطفال انخفضوا أكتر من 99 بالمئة"
+    ],
+    [
+     "The program, steps 1 to 4",
+     "البرنامج، من 1 لـ4",
+     "Assess occupational exposure risks, review workers' vaccination history, identify the required vaccines, and give them on the recommended schedule",
+     "تقييم مخاطر التعرض المهنية، ومراجعة سجل تطعيم العاملين، وتحديد اللقاحات المطلوبة، وإعطاؤها وفق الجدول الموصى به"
+    ],
+    [
+     "The program, steps 5 to 7",
+     "البرنامج، من 5 لـ7",
+     "Keep vaccination records, monitor adverse reactions, and give follow-up doses and boosters when needed",
+     "توثيق السجلات، ومراقبة الآثار الجانبية، وإعطاء جرعات المتابعة والمنشطة عند الحاجة"
+    ],
+    [
+     "Recommended vaccines",
+     "اللقاحات الموصى بها",
+     "Hepatitis B for blood and body fluid exposure, tetanus for wounds and soil, influenza for healthcare workers, COVID-19 by national recommendations, plus hepatitis A and typhoid for some workers",
+     "التهاب الكبد ب للتعرض للدم وسوائل الجسم، والتيتانوس للجروح والتربة، والإنفلونزا للعاملين الصحيين، وكوفيد حسب التوصيات الوطنية، وأيضا التهاب الكبد أ والتيفويد لبعض العاملين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stage 3: hepatitis B and COVID-19",
+   "ar": "المسرح 3: التهاب الكبد ب وكوفيد"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Injectable hepatitis B vaccine",
+     "لقاح التهاب الكبد ب بالحقن",
+     "Intramuscular or subcutaneous injection with no delivery carrier, needing trained personnel; the aluminium hydroxide adjuvant may cause swelling or an abscess, and it gives a systemic response",
+     "حقن في العضل أو تحت الجلد بدون ناقل ويحتاج كوادر مدربة؛ ومساعد هيدروكسيد الألومنيوم قد يسبب تورماً أو خراجاً، وبيعطي استجابة جهازية"
+    ],
+    [
+     "Nasal mucosal vaccine",
+     "اللقاح الأنفي المخاطي",
+     "Given as a nasal spray, so it needs no needle and is easier to give",
+     "بيتعطى كبخاخ أنفي، فمش محتاج إبرة وأسهل في الإعطاء"
+    ],
+    [
+     "Intestinal mucosal vaccine",
+     "اللقاح المعوي المخاطي",
+     "Targets the mucosa of the gut",
+     "بيستهدف الغشاء المخاطي للأمعاء"
+    ],
+    [
+     "COVID-19 side effects",
+     "أعراض كوفيد الجانبية",
+     "Pain where you got the injection, fatigue, headache, muscle aches and fever",
+     "ألم مكان الحقن، وتعب، وصداع، وألم عضلي، وحمى"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stage 4: tetanus",
+   "ar": "المسرح 4: التيتانوس"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it is",
+     "إيه هو",
+     "A serious bacterial infection caused by Clostridium tetani, whose toxin affects the nervous system and causes painful muscle stiffness and spasms",
+     "عدوى بكتيرية خطيرة تسببها كلوستريديوم تيتاني، وسمها بيأثر على الجهاز العصبي ويسبب تيبساً وتشنجات مؤلمة"
+    ],
+    [
+     "Risk factors",
+     "عوامل الخطر",
+     "Not fully vaccinated, older age, a contaminated wound, poor hygiene, a weak immune system",
+     "عدم اكتمال التطعيم، وكبر السن، وجرح ملوث، وسوء النظافة، وضعف المناعة"
+    ],
+    [
+     "When to seek care",
+     "امتى تطلب رعاية",
+     "A wound with no up-to-date vaccine, or jaw stiffness and muscle spasms",
+     "جرح بدون تطعيم محدث، أو تيبس في الفك وتشنجات عضلية"
+    ],
+    [
+     "Clean ten, dirty five",
+     "النظيف عشرة والملوث خمسة",
+     "Fully immunized with a clean minor wound: no vaccine if the last dose was within 10 years. A dirty or major tetanus-prone wound: no vaccine if the last dose was within 5 years",
+     "محصن بالكامل وجرح نظيف صغير: لا لقاح لو آخر جرعة خلال 10 سنين. جرح ملوث أو كبير: لا لقاح لو آخر جرعة خلال 5 سنين"
+    ],
+    [
+     "Not immunized or unknown",
+     "غير محصن أو غير معروف",
+     "Under three doses or unknown status: the vaccine is needed for all wounds, clean or dirty",
+     "أقل من تلات جرعات أو الحالة غير معروفة: اللقاح مطلوب لكل الجروح نظيفة أو ملوثة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The ten-and-five rule only applies to someone already fully immunized. With fewer than three doses, every wound needs the vaccine.",
+   "ar": "قاعدة العشرة والخمسة بتنطبق بس على المحصن بالكامل. لو الجرعات أقل من تلاتة، كل جرح محتاج اللقاح."
+  },
+  {
+   "t": "h",
+   "en": "Stage 5: influenza, hepatitis A and typhoid",
+   "ar": "المسرح 5: الإنفلونزا والتهاب الكبد أ والتيفويد"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Who gets the flu vaccine",
+     "مين ياخد لقاح الإنفلونزا",
+     "Everyone aged 6 months and above, older adults 65 and over, pregnant women, people with chronic diseases, healthcare workers and caregivers, children and the immunocompromised",
+     "كل من عمره 6 شهور فأكثر، وكبار السن 65 وأكثر، والحوامل، وأصحاب الأمراض المزمنة، والعاملون الصحيون ومقدمو الرعاية، والأطفال وضعاف المناعة"
+    ],
+    [
+     "When and why",
+     "امتى وليه",
+     "Once every year, ideally before the season, with about two weeks for protection to build; it lowers the chance of influenza and severe disease and reduces spread in families",
+     "مرة كل سنة، ويفضل قبل الموسم، والحماية بتتكون في نحو أسبوعين؛ بيقلل فرصة الإصابة والمرض الشديد والانتشار في العائلات"
+    ],
+    [
+     "A flu shot fact",
+     "حقيقة عن لقاح الإنفلونزا",
+     "It cannot cause influenza, but mild fever or soreness can happen",
+     "مش بيسبب الإنفلونزا، لكن ممكن تحصل حمى خفيفة أو ألم"
+    ],
+    [
+     "Hepatitis A and typhoid",
+     "التهاب الكبد أ والتيفويد",
+     "Hepatitis A for workers exposed to contaminated food or sewage, and typhoid for workers with specific occupational or environmental exposure",
+     "التهاب الكبد أ للعاملين المعرضين لطعام ملوث أو مياه صرف، والتيفويد لمن عنده تعرض مهني أو بيئي معين"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Eight ways to prevent hepatitis A",
+     "تمان طرق للوقاية من التهاب الكبد أ",
+     "Vaccine, washing fruits and vegetables, cooked food, care with prescription drugs, clean dishes, short nails, hand washing, and clean drinking water",
+     "اللقاح، وغسل الفواكه والخضروات، والطعام المطبوخ، والانتباه للأدوية الموصوفة، وأطباق نظيفة، وقص الأظافر، وغسل اليدين، وماء شرب نظيف"
+    ],
+    [
+     "Two immune paths after typhoid vaccine",
+     "مساران مناعيان بعد لقاح التيفويد",
+     "Adaptive immune cells proliferate and give specific memory, while innate immune cells trained by epigenetic changes give non-specific memory that defends against many pathogens",
+     "خلايا المناعة التكيفية بتتكاثر وبتدي ذاكرة نوعية، وخلايا المناعة الفطرية المدربة بتغيرات فوق جينية بتدي ذاكرة غير نوعية بتدافع ضد مسببات كتير"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Treating safety and health as the same",
+   "Safety prevents accidents, health protects from diseases.",
+   "السلامة تمنع الحوادث والصحة تحمي من الأمراض."
+  ],
+  [
+   "Giving every wound a tetanus shot",
+   "A fully immunized person with a clean minor wound needs none within 10 years.",
+   "المحصن بالكامل بجرح نظيف صغير مش محتاج لقاح خلال 10 سنين."
+  ],
+  [
+   "Applying clean-ten dirty-five to the unvaccinated",
+   "Under three doses, every wound needs the vaccine.",
+   "أقل من تلات جرعات: كل جرح محتاج اللقاح."
+  ],
+  [
+   "Filing bullying under chemical hazards",
+   "Violence, bullying and burnout are psychosocial.",
+   "العنف والتنمر والاحتراق نفسية اجتماعية."
+  ],
+  [
+   "Taking the flu vaccine once in a lifetime",
+   "It is yearly, before the season.",
+   "سنوياً وقبل الموسم."
+  ],
+  [
+   "Believing the flu shot causes influenza",
+   "It cannot; mild fever or soreness can happen.",
+   "مش بيسببها، لكن ممكن حمى خفيفة أو ألم."
+  ]
+ ],
+ "flash": [
+  [
+   "What does occupational health protect?",
+   "الصحة المهنية بتحمي إيه؟",
+   "Workers from work-related injuries, infections and health risks.",
+   "العاملين من الإصابات والعدوى والمخاطر المرتبطة بالعمل."
+  ],
+  [
+   "Name the five hazard types.",
+   "اذكر أنواع المخاطر الخمسة.",
+   "Biological, chemical, physical, ergonomic and psychosocial.",
+   "حيوية وكيميائية وفيزيائية وبيئة عمل ونفسية اجتماعية."
+  ],
+  [
+   "What is the tetanus rule after a wound?",
+   "إيه قاعدة التيتانوس بعد الجرح؟",
+   "Clean minor wound ten years, dirty or major wound five years.",
+   "الجرح النظيف الصغير عشر سنين، والملوث أو الكبير خمس سنين."
+  ],
+  [
+   "How often is the flu vaccine given?",
+   "لقاح الإنفلونزا بيتعطى كل قد إيه؟",
+   "Once every year, ideally before the season.",
+   "مرة كل سنة، ويفضل قبل الموسم."
+  ],
+  [
+   "Which hepatitis B vaccine is a nasal spray?",
+   "أي لقاح التهاب الكبد ب بخاخ أنفي؟",
+   "The nasal mucosal vaccine.",
+   "اللقاح الأنفي المخاطي."
+  ],
+  [
+   "What is step one of a vaccination program?",
+   "إيه أول خطوة في برنامج التطعيم؟",
+   "Assess occupational exposure risks.",
+   "تقييم مخاطر التعرض المهنية."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Occupational health focuses on",
+   "qAr": "الصحة المهنية بتركز على",
+   "opts": [
+    "selling medicines",
+    "protecting workers from injuries, infections and health risks",
+    "visitor comfort",
+    "hospital profits"
+   ],
+   "optAr": [
+    "بيع الأدوية",
+    "حماية العاملين من الإصابات والعدوى والمخاطر",
+    "راحة الزوار",
+    "أرباح المستشفى"
+   ],
+   "a": 1,
+   "ex": "The worker comes first.",
+   "exAr": "العامل أولاً."
+  },
+  {
+   "q": "Which is a biological hazard?",
+   "qAr": "أي مما يلي خطر حيوي؟",
+   "opts": [
+    "bullying",
+    "repetitive tasks",
+    "bloodborne pathogens",
+    "noise from alarms"
+   ],
+   "optAr": [
+    "التنمر",
+    "المهام المتكررة",
+    "مسببات أمراض الدم",
+    "ضجيج الإنذارات"
+   ],
+   "a": 2,
+   "ex": "HIV and hepatitis are the examples.",
+   "exAr": "HIV والتهاب الكبد أمثلة."
+  },
+  {
+   "q": "Burnout and bullying are",
+   "qAr": "الاحتراق والتنمر من المخاطر",
+   "opts": [
+    "psychosocial hazards",
+    "ergonomic hazards",
+    "chemical hazards",
+    "physical hazards"
+   ],
+   "optAr": [
+    "النفسية الاجتماعية",
+    "بيئة العمل",
+    "الكيميائية",
+    "الفيزيائية"
+   ],
+   "a": 0,
+   "ex": "Mind and people, not machines.",
+   "exAr": "النفس والناس مش الأجهزة."
+  },
+  {
+   "q": "Fully immunized, clean minor wound: no vaccine within",
+   "qAr": "محصن بالكامل وجرح نظيف صغير: لا لقاح خلال",
+   "opts": [
+    "10 years",
+    "20 years",
+    "1 year",
+    "5 years"
+   ],
+   "optAr": [
+    "10 سنين",
+    "20 سنة",
+    "سنة",
+    "5 سنين"
+   ],
+   "a": 0,
+   "ex": "Clean ten.",
+   "exAr": "النظيف عشرة."
+  },
+  {
+   "q": "Fully immunized, dirty or major wound: no vaccine within",
+   "qAr": "محصن بالكامل وجرح ملوث أو كبير: لا لقاح خلال",
+   "opts": [
+    "5 years",
+    "20 years",
+    "1 year",
+    "10 years"
+   ],
+   "optAr": [
+    "5 سنين",
+    "20 سنة",
+    "سنة",
+    "10 سنين"
+   ],
+   "a": 0,
+   "ex": "Dirty five.",
+   "exAr": "الملوث خمسة."
+  },
+  {
+   "q": "The influenza vaccine is taken",
+   "qAr": "لقاح الإنفلونزا بيتعطى",
+   "opts": [
+    "only after infection",
+    "once in a lifetime",
+    "once every year",
+    "every 5 years"
+   ],
+   "optAr": [
+    "بعد العدوى فقط",
+    "مرة في العمر",
+    "مرة كل سنة",
+    "كل 5 سنين"
+   ],
+   "a": 2,
+   "ex": "Yearly, before the season.",
+   "exAr": "سنوياً قبل الموسم."
+  }
+ ]
 }
 };
