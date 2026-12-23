@@ -999,8 +999,8 @@ const LESSONS = {
    {
     "h": "The excretory system",
     "hAr": "الجهاز الإخراجي",
-    "en": "The urinary system is the body's filter. The kidneys filter the blood and remove waste, and the ureter carries the urine from each kidney down to the bladder. On the diagram, find the renal artery, the renal vein, the kidney, the ureter, the bladder and the urethra: blood comes in through the artery, is cleaned in the kidney, and leaves through the vein.",
-    "ar": "الجهاز البولي هو فلتر الجسم. الكلى بترشّح الدم وتخلّصه من الفضلات، والحالب بينقل البول من الكلية للمثانة. في الرسم دوّر على الشريان الكلوي والوريد الكلوي والكلية والحالب والمثانة ومجرى البول: الدم بيدخل من الشريان، بيتنضّف جوه الكلية، وبيخرج من الوريد.",
+    "en": "The urinary system is the body's filter. The kidneys filter the blood and remove waste, and the ureter carries the urine from each kidney down to the bladder. Blood arrives through the renal artery, is filtered in the kidney, and leaves through the renal vein.",
+    "ar": "الجهاز البولي هو فلتر الجسم. الكلى بترشّح الدم وتخلّصه من الفضلات، والحالب بينقل البول من الكلية للمثانة. الدم بيوصل من الشريان الكلوي، بيتنضّف جوه الكلية، وبيخرج من الوريد الكلوي.",
     "img": {
      "src": "img/anatomy-l1-excretory.jpg",
      "cap": "The excretory system: kidneys, ureters, bladder, urethra.",
@@ -1081,8 +1081,8 @@ const LESSONS = {
    {
     "h": "The nephron",
     "hAr": "النيفرون",
-    "en": "The nephron begins with the glomerulus, a network of capillaries inside Bowman's capsule where the blood is filtered. Then come the proximal convoluted tubule (PCT), the loop of Henle, the distal convoluted tubule (DCT) and the collecting duct. On the diagram, find the afferent and efferent arterioles, the PCT, the loop of Henle, the DCT and the collecting tubule.",
-    "ar": "النيفرون بيبدأ بالجلوميرولس، شبكة شعيرات دموية جوه كبسولة بومان وبيترشّح فيها الدم. وبعده الأنبوب الملتف القريب (PCT)، وحلقة هنلي، والأنبوب الملتف البعيد (DCT)، والقناة الجامعة. في الرسم دوّر على الشريان الوارد والصادر، والـ PCT، وحلقة هنلي، والـ DCT، والأنبوب الجامع.",
+    "en": "The nephron begins with the glomerulus, a network of capillaries inside Bowman's capsule where the blood is filtered. Then come the proximal convoluted tubule (PCT), the loop of Henle, the distal convoluted tubule (DCT) and the collecting duct.",
+    "ar": "النيفرون بيبدأ بالجلوميرولس، شبكة شعيرات دموية جوه كبسولة بومان وبيترشّح فيها الدم. وبعده الأنبوب الملتف القريب (PCT)، وحلقة هنلي، والأنبوب الملتف البعيد (DCT)، والقناة الجامعة.",
     "img": {
      "src": "img/anatomy-l1-nephron.jpg",
      "cap": "The nephron with its blood supply, labelled.",
@@ -1314,8 +1314,8 @@ const LESSONS = {
    {
     "h": "Location and structure",
     "hAr": "الموقع والتركيب",
-    "en": "The stomach is a J-shaped muscular organ in the upper left abdomen, below the diaphragm. It connects the esophagus to the small intestine (the duodenum). On the diagram, find the esophagus, stomach, liver, pancreas and small intestine.",
-    "ar": "المعدة عضو عضلي على شكل حرف J، في الجزء العلوي الأيسر من البطن تحت الحجاب الحاجز. بتربط المريء بالأمعاء الدقيقة (الاثنا عشر). في الرسم دوّر على المريء والمعدة والكبد والبنكرياس والأمعاء الدقيقة.",
+    "en": "The stomach is a J-shaped muscular organ in the upper left abdomen, below the diaphragm. It connects the esophagus to the small intestine (the duodenum).",
+    "ar": "المعدة عضو عضلي على شكل حرف J، في الجزء العلوي الأيسر من البطن تحت الحجاب الحاجز. بتربط المريء بالأمعاء الدقيقة (الاثنا عشر).",
     "img": {
      "src": "img/anatomy-l2-tract.jpg",
      "cap": "The gastrointestinal tract: stomach between esophagus and duodenum.",
