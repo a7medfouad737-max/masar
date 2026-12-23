@@ -262,15 +262,24 @@
       body.innerHTML = `
         <div class="reading">
           ${L.stops.map((st, i) => `
-            <div class="stop"><span class="n">${ar(i + 1)}</span><h3>${st.h}<small>${st.hAr}</small></h3></div>
-            <p class="en">${st.en}</p>
-            <p class="ar">${st.ar}</p>
-            <div class="terms">${(st.terms || []).map(t => `<span><b>${t[0]}</b> · ${t[1]}</span>`).join('')}</div>
-            ${i < L.stops.length - 1 ? '<hr>' : ''}`).join('')}
+            <section class="stop-block">
+              <div class="stop-head reveal">
+                <span class="n">${ar(i + 1)}</span>
+                <h3>${st.h}<small>${st.hAr}</small></h3>
+              </div>
+              ${st.img ? `<figure class="fig reveal">
+                <img src="${st.img.src}" alt="${st.h}" loading="lazy" decoding="async">
+                <figcaption><span class="cen">${st.img.cap}</span><span class="car">${st.img.capAr}</span></figcaption>
+              </figure>` : ''}
+              <p class="en reveal">${st.en}</p>
+              <p class="ar reveal">${st.ar}</p>
+              ${st.steps ? `<ol class="steps reveal">${st.steps.map(([e, a]) => `<li><b>${e}</b><span>${a}</span></li>`).join('')}</ol>` : ''}
+              ${st.terms ? `<div class="terms reveal">${st.terms.map(t => `<span><b>${t[0]}</b> · ${t[1]}</span>`).join('')}</div>` : ''}
+            </section>`).join('')}
         </div>
 
-        <div class="section-head"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · دوس تقلب</span></div>
-        <div class="cards" id="cards">
+        <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · دوس تقلب</span></div>
+        <div class="cards reveal" id="cards">
           ${L.flash.map((c, i) => `<div class="card" data-i="${i}">
             <div class="q">${c[0]}</div>
             <div class="a">${c[1]}</div>
@@ -278,17 +287,17 @@
           </div>`).join('')}
         </div>
 
-        <div class="section-head"><h2>غلط شائع</h2></div>
-        <div class="reading" style="margin-top:0">
-          ${L.mistakes.map(m => `<p class="en" style="margin:0 0 4px"><b>${m[0]}</b> — ${m[1]}</p>
-            <p class="ar" style="margin-bottom:14px">${m[2]}</p>`).join('')}
+        <div class="section-head reveal"><h2>غلط شائع</h2></div>
+        <div class="reading mistakes reveal">
+          ${L.mistakes.map(m => `<div class="mistake"><p class="en"><b>${m[0]}</b> — ${m[1]}</p>
+            <p class="ar">${m[2]}</p></div>`).join('')}
         </div>
 
-        <div class="section-head"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
-        <a class="btn terra" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الكويز</a>
+        <div class="section-head reveal"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
+        <a class="btn terra reveal" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الكويز</a>
 
-        <div class="section-head"><h2>الملف الأصلي</h2></div>
-        <a class="lec" href="${f.url}" target="_blank" rel="noopener">
+        <div class="section-head reveal"><h2>الملف الأصلي</h2></div>
+        <a class="lec reveal" href="${f.url}" target="_blank" rel="noopener">
           <span class="idx">${ICON.dl}</span>
           <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
@@ -305,7 +314,7 @@
         <div class="reading">
           <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
           <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
-          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرة الجهاز الهيكلي.</p>
+          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.</p>
         </div>
         <div class="section-head"><h2>الملف الأصلي</h2></div>
         <a class="lec" href="${f.url}" target="_blank" rel="noopener">
@@ -396,6 +405,52 @@
     $('#qfoot').innerHTML = footerHTML();
   }
 
+  /* ---------------- motion ---------------- */
+  const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function wireReveal() {
+    const els = $$('.reveal');
+    if (reduceMotion() || !('IntersectionObserver' in window)) {
+      els.forEach(e => e.classList.add('in'));
+      return;
+    }
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+    els.forEach(e => io.observe(e));
+  }
+
+  function wirePageTransition() {
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href]');
+      if (!a) return;
+      const href = a.getAttribute('href');
+      if (!href || a.target === '_blank' || /^(https?:|mailto:|tel:|#)/.test(href)) return;
+      if (reduceMotion()) return;
+      e.preventDefault();
+      document.body.classList.add('leaving');
+      setTimeout(() => { location.href = href; }, 170);
+    });
+  }
+
+  function wireReadingProgress() {
+    const bar = document.createElement('div');
+    bar.className = 'rprog';
+    bar.innerHTML = '<i></i>';
+    document.body.appendChild(bar);
+    const fill = bar.firstChild;
+    const upd = () => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      fill.style.width = (max > 0 ? Math.min(100, h.scrollTop / max * 100) : 0) + '%';
+    };
+    window.addEventListener('scroll', upd, { passive: true });
+    window.addEventListener('resize', upd);
+    upd();
+  }
+
   /* ---------------- boot ---------------- */
   const page = document.body.dataset.page;
   if (page === 'home') renderHome();
@@ -403,4 +458,7 @@
   if (page === 'lesson') renderLesson();
   if (page === 'quiz') renderQuiz();
   if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
+  wireReveal();
+  wirePageTransition();
+  if (page === 'lesson') wireReadingProgress();
 })();

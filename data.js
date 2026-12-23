@@ -992,5 +992,606 @@ const LESSONS = {
     "الرسغ Carpals، الكاحل Tarsals، الراحة Metacarpals، منتصف القدم Metatarsals."
    ]
   ]
+ },
+ "anatomy-l1": {
+  "titleAr": "الجهاز البولي: الكلى والنيفرون",
+  "stops": [
+   {
+    "h": "The excretory system",
+    "hAr": "الجهاز الإخراجي",
+    "en": "The urinary system is the body's filter. The kidneys filter the blood and remove waste, and the ureter carries the urine from each kidney down to the bladder. On the diagram, find the renal artery, the renal vein, the kidney, the ureter, the bladder and the urethra: blood comes in through the artery, is cleaned in the kidney, and leaves through the vein.",
+    "ar": "الجهاز البولي هو فلتر الجسم. الكلى بترشّح الدم وتخلّصه من الفضلات، والحالب بينقل البول من الكلية للمثانة. في الرسم دوّر على الشريان الكلوي والوريد الكلوي والكلية والحالب والمثانة ومجرى البول: الدم بيدخل من الشريان، بيتنضّف جوه الكلية، وبيخرج من الوريد.",
+    "img": {
+     "src": "img/anatomy-l1-excretory.jpg",
+     "cap": "The excretory system: kidneys, ureters, bladder, urethra.",
+     "capAr": "الجهاز الإخراجي: الكلى والحالبين والمثانة ومجرى البول."
+    }
+   },
+   {
+    "h": "The kidney",
+    "hAr": "الكلية",
+    "en": "The kidney is a bean-shaped organ. There are two, one on each side of the spine, in the lumbar region (the lower back). Its functional unit is the nephron: the glomerulus plus the renal tubules.",
+    "ar": "الكلية عضو على شكل حبّة الفاصوليا. فيه كليتين، واحدة على كل جنب من العمود الفقري، في المنطقة القطنية (أسفل الضهر). ووحدتها الوظيفية هي النيفرون: الجلوميرولس + الأنابيب الكلوية."
+   },
+   {
+    "h": "Kidney anatomy: outside and inside",
+    "hAr": "تشريح الكلية: من برّه لجوّه",
+    "en": "From the outside in: the renal capsule is a thin protective covering, the renal cortex is the outer layer and is rich in blood vessels, and the renal medulla is the inner layer that holds the renal pyramids. The pyramids end in renal papillae that drain urine into the minor and major calyces, which empty into the funnel-shaped renal pelvis and then into the ureter.",
+    "ar": "من برّه لجوّه: الكبسولة الكلوية غطاء رفيع بيحمي الكلية، والقشرة الكلوية هي الطبقة الخارجية وفيها أوعية دموية كتير، واللب الكلوي هو الطبقة الداخلية اللي فيها الأهرامات الكلوية. الأهرامات بتنتهي بحلمات كلوية بتصرّف البول في الكأسات الصغيرة والكبيرة، والكأسات بتفرّغ في حوض الكلية على شكل قمع، وبعده الحالب.",
+    "img": {
+     "src": "img/anatomy-l1-kidney.jpg",
+     "cap": "Kidney anatomy: capsule, cortex, medulla, pyramids, calyces, pelvis.",
+     "capAr": "تشريح الكلية: الكبسولة، القشرة، اللب، الأهرامات، الكأسات وحوض الكلية."
+    },
+    "terms": [
+     [
+      "Renal capsule",
+      "الكبسولة"
+     ],
+     [
+      "Renal cortex",
+      "القشرة"
+     ],
+     [
+      "Renal medulla",
+      "اللب"
+     ],
+     [
+      "Renal pyramids",
+      "الأهرامات"
+     ],
+     [
+      "Renal pelvis",
+      "حوض الكلية"
+     ]
+    ]
+   },
+   {
+    "h": "The path of urine",
+    "hAr": "طريق البول خطوة بخطوة",
+    "en": "Follow the arrows: every step hands the urine to the next one, from inside the kidney out to the bladder.",
+    "ar": "اتبع الأسهم: كل خطوة بتسلّم البول للخطوة اللي بعدها، من جوه الكلية لحد المثانة.",
+    "steps": [
+     [
+      "Renal pyramids",
+      "الأهرامات الكلوية"
+     ],
+     [
+      "Renal papillae",
+      "الحلمات الكلوية"
+     ],
+     [
+      "Minor & major calyces",
+      "الكأسات الصغيرة والكبيرة"
+     ],
+     [
+      "Renal pelvis",
+      "حوض الكلية"
+     ],
+     [
+      "Ureter",
+      "الحالب"
+     ],
+     [
+      "Bladder",
+      "المثانة"
+     ]
+    ]
+   },
+   {
+    "h": "The nephron",
+    "hAr": "النيفرون",
+    "en": "The nephron begins with the glomerulus, a network of capillaries inside Bowman's capsule where the blood is filtered. Then come the proximal convoluted tubule (PCT), the loop of Henle, the distal convoluted tubule (DCT) and the collecting duct. On the diagram, find the afferent and efferent arterioles, the PCT, the loop of Henle, the DCT and the collecting tubule.",
+    "ar": "النيفرون بيبدأ بالجلوميرولس، شبكة شعيرات دموية جوه كبسولة بومان وبيترشّح فيها الدم. وبعده الأنبوب الملتف القريب (PCT)، وحلقة هنلي، والأنبوب الملتف البعيد (DCT)، والقناة الجامعة. في الرسم دوّر على الشريان الوارد والصادر، والـ PCT، وحلقة هنلي، والـ DCT، والأنبوب الجامع.",
+    "img": {
+     "src": "img/anatomy-l1-nephron.jpg",
+     "cap": "The nephron with its blood supply, labelled.",
+     "capAr": "النيفرون بالاوعية الدموية المغذية، بالمسميات."
+    }
+   },
+   {
+    "h": "What each part does",
+    "hAr": "كل جزء بيعمل إيه",
+    "en": "Filtration happens in the glomerulus and Bowman's capsule collects the filtrate. The PCT reabsorbs water, glucose, amino acids and electrolytes. The descending limb of the loop of Henle is permeable to water and reabsorbs it; the ascending limb is impermeable to water and reabsorbs ions (Na+, Cl-, K+). The DCT balances salts and pH under hormones such as aldosterone, and the collecting duct is the last site of water reabsorption, controlled by ADH.",
+    "ar": "الترشيح بيحصل في الجلوميرولس، وكبسولة بومان بتجمع الراشح. الـ PCT بيعيد امتصاص الماء والجلوكوز والأحماض الأمينية والأملاح. الجزء النازل من حلقة هنلي بيسمح بمرور الماء وبيعيد امتصاصه، والجزء الصاعد لا يسمح بمرور الماء وبيعيد امتصاص الأيونات (صوديوم وكلوريد وبوتاسيوم). الـ DCT بيوازن الأملاح والـ pH تحت تأثير هرمونات زي الألدوستيرون، والقناة الجامعة هي آخر مكان لامتصاص الماء وبيتحكم فيه ADH.",
+    "steps": [
+     [
+      "Glomerulus",
+      "ترشيح الدم"
+     ],
+     [
+      "Bowman's capsule",
+      "يجمع الراشح"
+     ],
+     [
+      "PCT",
+      "ماء وجلوكوز وأحماض أمينية وأملاح"
+     ],
+     [
+      "Descending limb",
+      "يعيد امتصاص الماء"
+     ],
+     [
+      "Ascending limb",
+      "يعيد امتصاص الأيونات"
+     ],
+     [
+      "DCT",
+      "توازن الأملاح والـ pH"
+     ],
+     [
+      "Collecting duct",
+      "آخر امتصاص للماء"
+     ]
+    ]
+   },
+   {
+    "h": "Histology under the microscope",
+    "hAr": "الأنسجة تحت الميكروسكوب",
+    "en": "In the renal cortex you can see the renal corpuscles (the glomerulus inside Bowman's capsule) together with the proximal and distal convoluted tubules. The PCT is simple cuboidal with microvilli, and the DCT is simple cuboidal.",
+    "ar": "في القشرة الكلوية بتظهر الكريّات الكلوية (الجلوميرولس جوه كبسولة بومان) مع الأنابيب الملتفة القريبة والبعيدة. الـ PCT مكعبي بسيط وله زغيبات دقيقة (microvilli)، والـ DCT مكعبي بسيط.",
+    "img": {
+     "src": "img/anatomy-l1-histology.jpg",
+     "cap": "Renal cortex: renal corpuscle, PCT and DCT.",
+     "capAr": "قشرة الكلية: الكرية الكلوية والأنابيب الملتفة القريبة والبعيدة."
+    }
+   },
+   {
+    "h": "What the kidney does",
+    "hAr": "وظائف الكلية",
+    "en": "The kidney filters blood and removes waste, keeps the fluid, electrolyte and acid-base balance, regulates blood pressure, produces hormones (erythropoietin and renin) and activates vitamin D for bone health. Erythropoietin stimulates the production of red blood cells in the bone marrow.",
+    "ar": "الكلية بترشّح الدم وبتتخلص من الفضلات، وبتحافظ على توازن السوائل والأملاح والحمض والقاعدة، وبتنظّم ضغط الدم، وبتنتج هرمونات (إريثروبويتين ورينين)، وبتنشّط فيتامين D لصحة العظام. الإريثروبويتين بينشّط إنتاج كرات الدم الحمراء في نخاع العظم."
+   },
+   {
+    "h": "ADH: water balance",
+    "hAr": "هرمون ADH: توازن الماء",
+    "en": "ADH regulates water balance in the body. It is produced by the hypothalamus and stored and released by the posterior pituitary gland. It is triggered by high blood osmolarity (dehydration), low blood volume or low blood pressure. It acts on the collecting ducts: more water is reabsorbed back into the blood, urine volume falls and the urine becomes more concentrated, which keeps the blood pressure up.",
+    "ar": "ADH بينظّم توازن الماء في الجسم. بيتصنّع في الهيبوثالاموس، وبيتخزّن ويتفرز من الغدة النخامية الخلفية. بيتحفّز لما الأسمولاريتي تعلى (جفاف)، أو حجم الدم يقل، أو الضغط يقل. بيشتغل على القنوات الجامعة: ماء أكتر يرجع للدم، كمية البول تقل، والبول يبقى أكثر تركيزًا، وده بيحافظ على الضغط."
+   },
+   {
+    "h": "RAAS: the pressure system",
+    "hAr": "نظام RAAS: نظام الضغط",
+    "en": "RAAS is the renin–angiotensin–aldosterone system, and the organs in the picture are the kidney, liver, lung and adrenal gland. When the pressure or the blood flow to the kidney drops, the kidney releases renin. The liver makes angiotensinogen, renin turns it into angiotensin I, and ACE from the lung turns angiotensin I into angiotensin II. Angiotensin II constricts the vessels and raises the pressure, and the adrenal gland releases aldosterone so the kidney reabsorbs more Na+ and water, which raises blood volume.",
+    "ar": "RAAS اختصار Renin–Angiotensin–Aldosterone System، والأعضاء اللي في الصورة هي الكلية والكبد والرئة والغدة الكظرية. لما الضغط أو تدفق الدم للكلية يقل، الكلية بتفرز رينين. الكبد بينتج أنجيوتنسينوجين، والرينين بيحوّله لأنجيوتنسين 1، وإنزيم ACE من الرئة بيحوّله لأنجيوتنسين 2. أنجيوتنسين 2 بيقبض الأوعية ويرفع الضغط، والغدة الكظرية بتفرز ألدوستيرون فالكلية بترجّع صوديوم وماء أكتر، وحجم الدم يزيد.",
+    "img": {
+     "src": "img/anatomy-l1-raas.jpg",
+     "cap": "RAAS: kidney, liver, lung and adrenal gland.",
+     "capAr": "نظام RAAS: الكلية والكبد والرئة والغدة الكظرية."
+    },
+    "steps": [
+     [
+      "Kidney releases renin",
+      "الكلية تفرز رينين"
+     ],
+     [
+      "Liver makes angiotensinogen",
+      "الكبد ينتج أنجيوتنسينوجين"
+     ],
+     [
+      "Renin: angiotensinogen to angiotensin I",
+      "الرينين يحوّله لأنجيوتنسين 1"
+     ],
+     [
+      "Lung ACE: angiotensin I to angiotensin II",
+      "إنزيم ACE يحوّله لأنجيوتنسين 2"
+     ],
+     [
+      "Angiotensin II: vasoconstriction, pressure up",
+      "انقباض الأوعية والضغط يرتفع"
+     ],
+     [
+      "Adrenal gland releases aldosterone",
+      "الغدة الكظرية تفرز ألدوستيرون"
+     ],
+     [
+      "Kidney: more Na+ and water kept",
+      "الكلية ترجّع صوديوم وماء أكتر"
+     ]
+    ]
+   }
+  ],
+  "flash": [
+   [
+    "Kidney layers, outside in?",
+    "Capsule, cortex, medulla"
+   ],
+   [
+    "Where are the renal pyramids?",
+    "In the renal medulla, the inner layer"
+   ],
+   [
+    "Site of blood filtration?",
+    "The glomerulus, inside Bowman's capsule"
+   ],
+   [
+    "Descending vs ascending limb?",
+    "Water leaves the descending limb; ions leave the ascending limb"
+   ],
+   [
+    "Nephron order?",
+    "Glomerulus, Bowman's, PCT, loop of Henle, DCT, collecting duct"
+   ],
+   [
+    "ADH: source and action?",
+    "Made in the hypothalamus, released by the posterior pituitary; acts on collecting ducts to reabsorb water"
+   ],
+   [
+    "What does ACE do?",
+    "In the lung, it turns angiotensin I into angiotensin II"
+   ],
+   [
+    "What does erythropoietin do?",
+    "Stimulates red blood cell production in the bone marrow"
+   ],
+   [
+    "Path of urine?",
+    "Pyramids, papillae, calyces, renal pelvis, ureter, bladder"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Which kidney layer contains the renal pyramids?",
+    "qAr": "أي طبقة في الكلية فيها الأهرامات الكلوية؟",
+    "opts": [
+     "Renal cortex",
+     "Renal medulla",
+     "Renal capsule",
+     "Renal pelvis"
+    ],
+    "a": 1,
+    "ex": "The pyramids sit in the inner layer, the renal medulla.",
+    "exAr": "الأهرامات في الطبقة الداخلية، اللب الكلوي."
+   },
+   {
+    "q": "Where does blood filtration take place?",
+    "qAr": "فين بيحصل ترشيح الدم؟",
+    "opts": [
+     "Glomerulus",
+     "PCT",
+     "DCT",
+     "Collecting duct"
+    ],
+    "a": 0,
+    "ex": "The glomerulus is the capillary network where blood is filtered.",
+    "exAr": "الجلوميرولس هو شبكة الشعيرات اللي بيترشّح فيها الدم."
+   },
+   {
+    "q": "Which part of the loop of Henle is impermeable to water?",
+    "qAr": "أي جزء من حلقة هنلي لا يسمح بمرور الماء؟",
+    "opts": [
+     "Descending limb",
+     "Collecting duct",
+     "Ascending limb",
+     "Bowman's capsule"
+    ],
+    "a": 2,
+    "ex": "The ascending limb is impermeable to water and reabsorbs ions.",
+    "exAr": "الجزء الصاعد لا يسمح بمرور الماء وبيعيد امتصاص الأيونات."
+   },
+   {
+    "q": "Which hormone is released by the posterior pituitary and acts on the collecting ducts?",
+    "qAr": "أي هرمون بتفرزه الغدة النخامية الخلفية وبيشتغل على القنوات الجامعة؟",
+    "opts": [
+     "Renin",
+     "Aldosterone",
+     "Erythropoietin",
+     "ADH"
+    ],
+    "a": 3,
+    "ex": "ADH is stored and released by the posterior pituitary and increases water reabsorption.",
+    "exAr": "ADH بيتخزّن ويتفرز من النخامية الخلفية وبيزوّد رجوع الماء."
+   },
+   {
+    "q": "ACE (from the lungs) converts:",
+    "qAr": "إنزيم ACE (من الرئة) بيحوّل:",
+    "opts": [
+     "Angiotensinogen into angiotensin I",
+     "Angiotensin I into angiotensin II",
+     "Angiotensin II into aldosterone",
+     "Renin into angiotensinogen"
+    ],
+    "a": 1,
+    "ex": "ACE converts angiotensin I into angiotensin II.",
+    "exAr": "ACE بيحوّل أنجيوتنسين 1 لأنجيوتنسين 2."
+   }
+  ],
+  "mistakes": [
+   [
+    "Water and ions leave in different limbs",
+    "Water leaves in the descending limb; ions (Na+, Cl-, K+) leave in the ascending limb.",
+    "الماء بيطلع من الجزء النازل، والأيونات بتطلع من الجزء الصاعد."
+   ],
+   [
+    "Filtration vs reabsorption",
+    "Only the glomerulus filters; the tubules reabsorb and secrete.",
+    "الترشيح في الجلوميرولس بس، والأنابيب بتعيد الامتصاص وبتفرز."
+   ]
+  ]
+ },
+ "anatomy-l2": {
+  "titleAr": "المعدة: التركيب والجدار والخلايا",
+  "stops": [
+   {
+    "h": "Location and structure",
+    "hAr": "الموقع والتركيب",
+    "en": "The stomach is a J-shaped muscular organ in the upper left abdomen, below the diaphragm. It connects the esophagus to the small intestine (the duodenum). On the diagram, find the esophagus, stomach, liver, pancreas and small intestine.",
+    "ar": "المعدة عضو عضلي على شكل حرف J، في الجزء العلوي الأيسر من البطن تحت الحجاب الحاجز. بتربط المريء بالأمعاء الدقيقة (الاثنا عشر). في الرسم دوّر على المريء والمعدة والكبد والبنكرياس والأمعاء الدقيقة.",
+    "img": {
+     "src": "img/anatomy-l2-tract.jpg",
+     "cap": "The gastrointestinal tract: stomach between esophagus and duodenum.",
+     "capAr": "القناة الهضمية: المعدة بين المريء والاثنا عشر."
+    }
+   },
+   {
+    "h": "Parts of the stomach",
+    "hAr": "أجزاء المعدة",
+    "en": "The stomach has five parts: cardia, fundus, body, antrum and pylorus. The esophagus enters at the cardia, and the pylorus leads into the duodenum. The fundus is the upper rounded part that stores undigested food and gases, the body is the main central region that secretes gastric juices, and the antrum mixes food with the digestive enzymes.",
+    "ar": "المعدة ليها خمس أجزاء: الفؤاد والقاع والجسم والأنتروم والبواب. المريء بيدخل عند الفؤاد، والبواب بيوصّل للاثنا عشر. القاع هو الجزء العلوي المستدير وبيخزّن الطعام غير المهضوم والغازات، والجسم هو الجزء الأوسط الرئيسي وبيفرز العصارات المعدية، والأنتروم بيخلط الطعام بالإنزيمات الهضمية.",
+    "img": {
+     "src": "img/anatomy-l2-parts.jpg",
+     "cap": "Parts of the stomach: cardia, fundus, body, antrum, pylorus.",
+     "capAr": "أجزاء المعدة: الفؤاد، القاع، الجسم، الأنتروم، البواب."
+    },
+    "terms": [
+     [
+      "Cardia",
+      "الفؤاد"
+     ],
+     [
+      "Fundus",
+      "القاع"
+     ],
+     [
+      "Body",
+      "الجسم"
+     ],
+     [
+      "Antrum",
+      "الأنتروم"
+     ],
+     [
+      "Pylorus",
+      "البواب"
+     ]
+    ]
+   },
+   {
+    "h": "The path of food",
+    "hAr": "طريق الطعام خطوة بخطوة",
+    "en": "Food enters from the esophagus and leaves to the duodenum. Each part does one job on the way.",
+    "ar": "الطعام بيدخل من المريء وبيخرج للاثنا عشر، وكل جزء بيعمل شغلة في الطريق.",
+    "steps": [
+     [
+      "Esophagus",
+      "المريء"
+     ],
+     [
+      "Cardia",
+      "الفؤاد: المدخل"
+     ],
+     [
+      "Fundus",
+      "القاع: تخزين"
+     ],
+     [
+      "Body",
+      "الجسم: عصارات معدية"
+     ],
+     [
+      "Antrum",
+      "الأنتروم: خلط"
+     ],
+     [
+      "Pylorus, then duodenum",
+      "البواب ثم الاثنا عشر"
+     ]
+    ]
+   },
+   {
+    "h": "The wall of the stomach",
+    "hAr": "جدار المعدة",
+    "en": "The wall has four layers: mucosa, submucosa, muscularis and serosa. The mucosa secretes mucus, acid and enzymes; the submucosa carries blood vessels and nerves; the muscularis mixes the food; and the serosa is the outer protective covering.",
+    "ar": "الجدار فيه أربع طبقات: المخاطية وتحت المخاطية والعضلية والمصلية. المخاطية بتفرز المخاط والحمض والإنزيمات، وتحت المخاطية فيها الأوعية الدموية والأعصاب، والعضلية مسؤولة عن خلط الطعام، والمصلية هي الغطاء الخارجي الواقي.",
+    "img": {
+     "src": "img/anatomy-l2-histology.jpg",
+     "cap": "A section of the stomach wall with its layers labelled.",
+     "capAr": "قطاع في جدار المعدة بطبقاته المكتوبة."
+    },
+    "terms": [
+     [
+      "Mucosa",
+      "المخاطية"
+     ],
+     [
+      "Submucosa",
+      "تحت المخاطية"
+     ],
+     [
+      "Muscularis",
+      "العضلية"
+     ],
+     [
+      "Serosa",
+      "المصلية"
+     ]
+    ]
+   },
+   {
+    "h": "Gastric glands and their cells",
+    "hAr": "الغدد المعدية وخلاياها",
+    "en": "Surface mucous cells and mucous neck cells make mucus. Along the gland sit the parietal cell (HCl and intrinsic factor) and the chief cell (pepsinogen and gastric lipase), and at the base the G-cell secretes gastrin. Intrinsic factor from the parietal cells is essential for absorbing vitamin B12 in the ileum.",
+    "ar": "الخلايا المخاطية السطحية وخلايا عنق الغدة بتنتج المخاط. وعلى طول الغدة فيه الخلية الجدارية (HCl والعامل الداخلي) والخلية الرئيسية (بيبسينوجين وليباز المعدة)، وفي القاع خلية G اللي بتفرز الجاسترين. العامل الداخلي من الخلايا الجدارية ضروري لامتصاص فيتامين B12 في اللفائفي.",
+    "img": {
+     "src": "img/anatomy-l2-glands.jpg",
+     "cap": "Gastric glands: mucous, parietal, chief and G-cells.",
+     "capAr": "الغدد المعدية: المخاطية والجدارية والرئيسية وخلايا G."
+    },
+    "terms": [
+     [
+      "Parietal cell",
+      "HCl + intrinsic factor"
+     ],
+     [
+      "Chief cell",
+      "Pepsinogen + lipase"
+     ],
+     [
+      "G-cell",
+      "Gastrin"
+     ]
+    ]
+   },
+   {
+    "h": "What the stomach does",
+    "hAr": "وظائف المعدة",
+    "en": "The stomach stores large meals so they can be digested slowly, mixes food mechanically with its three muscle layers, and digests chemically: HCl denatures proteins and activates pepsinogen into pepsin, and pepsin breaks the proteins into smaller peptides. It absorbs only a little water, ions and some drugs such as aspirin, and its mucus and acidity protect against ingested pathogens.",
+    "ar": "المعدة بتخزّن الوجبات الكبيرة علشان تتهضم ببطء، وبتخلط الطعام ميكانيكيًا بطبقاتها العضلية الثلاث، وبتهضم كيميائيًا: الحمض بيفكّك البروتينات وينشّط البيبسينوجين لبيبسين، والبيبسين بيكسّر البروتينات لببتيدات أصغر. بتمتص كمية بسيطة من الماء والأيونات وبعض الأدوية زي الأسبرين، والمخاط والحمض بيحموها من الكائنات الممرضة."
+   },
+   {
+    "h": "Chemical digestion of proteins",
+    "hAr": "الهضم الكيميائي للبروتينات",
+    "en": "Two cells work together: the chief cell releases the inactive pepsinogen and the parietal cell releases HCl, which activates it.",
+    "ar": "خليتين بيشتغلوا مع بعض: الخلية الرئيسية بتفرز البيبسينوجين غير النشط، والخلية الجدارية بتفرز الحمض اللي بينشّطه.",
+    "steps": [
+     [
+      "Chief cells secrete pepsinogen",
+      "الخلايا الرئيسية تفرز بيبسينوجين"
+     ],
+     [
+      "Parietal cells secrete HCl",
+      "الخلايا الجدارية تفرز الحمض"
+     ],
+     [
+      "HCl activates pepsinogen into pepsin",
+      "الحمض ينشّط البيبسينوجين لبيبسين"
+     ],
+     [
+      "HCl denatures proteins",
+      "الحمض يفكّك البروتينات"
+     ],
+     [
+      "Pepsin breaks proteins into peptides",
+      "البيبسين يكسّر البروتينات لببتيدات"
+     ]
+    ]
+   }
+  ],
+  "flash": [
+   [
+    "Parts of the stomach, in order?",
+    "Cardia, fundus, body, antrum, pylorus — C F B A P"
+   ],
+   [
+    "Wall layers, inside out?",
+    "Mucosa, submucosa, muscularis, serosa — M S M S"
+   ],
+   [
+    "Parietal cells secrete?",
+    "HCl and intrinsic factor"
+   ],
+   [
+    "Chief cells secrete?",
+    "Pepsinogen and gastric lipase"
+   ],
+   [
+    "G-cells secrete?",
+    "Gastrin, which stimulates acid production"
+   ],
+   [
+    "Intrinsic factor is needed for?",
+    "Vitamin B12 absorption in the ileum"
+   ],
+   [
+    "What turns pepsinogen into pepsin?",
+    "HCl from the parietal cells"
+   ],
+   [
+    "What does the pylorus control?",
+    "Emptying of food into the duodenum"
+   ],
+   [
+    "Fundus vs body?",
+    "Fundus stores food and gases; body secretes gastric juices"
+   ]
+  ],
+  "quiz": [
+   {
+    "q": "Which part controls the emptying of food into the small intestine?",
+    "qAr": "أي جزء بيتحكم في مرور الطعام للأمعاء الدقيقة؟",
+    "opts": [
+     "Cardia",
+     "Fundus",
+     "Pylorus",
+     "Body"
+    ],
+    "a": 2,
+    "ex": "The pylorus controls emptying through the pyloric sphincter.",
+    "exAr": "البواب بيتحكم في التفريغ من خلال العضلة العاصرة البوابية."
+   },
+   {
+    "q": "Which cells secrete HCl and intrinsic factor?",
+    "qAr": "أي خلايا بتفرز الحمض والعامل الداخلي؟",
+    "opts": [
+     "Parietal cells",
+     "Chief cells",
+     "Mucous cells",
+     "G-cells"
+    ],
+    "a": 0,
+    "ex": "Parietal cells secrete hydrochloric acid and intrinsic factor.",
+    "exAr": "الخلايا الجدارية بتفرز حمض الهيدروكلوريك والعامل الداخلي."
+   },
+   {
+    "q": "Which cells secrete the hormone gastrin?",
+    "qAr": "أي خلايا بتفرز هرمون الجاسترين؟",
+    "opts": [
+     "Mucous cells",
+     "Parietal cells",
+     "Chief cells",
+     "G-cells"
+    ],
+    "a": 3,
+    "ex": "G-cells secrete gastrin, which stimulates acid production.",
+    "exAr": "خلايا G بتفرز الجاسترين اللي بيحفّز إنتاج الحمض."
+   },
+   {
+    "q": "Intrinsic factor is essential for the absorption of which vitamin?",
+    "qAr": "العامل الداخلي ضروري لامتصاص أي فيتامين؟",
+    "opts": [
+     "Vitamin D",
+     "Vitamin B12",
+     "Vitamin K",
+     "Vitamin A"
+    ],
+    "a": 1,
+    "ex": "Intrinsic factor is needed to absorb vitamin B12 in the ileum.",
+    "exAr": "العامل الداخلي ضروري لامتصاص فيتامين B12 في اللفائفي."
+   },
+   {
+    "q": "Pepsinogen is converted into:",
+    "qAr": "البيبسينوجين بيتحول إلى:",
+    "opts": [
+     "Gastrin",
+     "Pepsin",
+     "Mucus",
+     "HCl"
+    ],
+    "a": 1,
+    "ex": "HCl activates pepsinogen into pepsin.",
+    "exAr": "الحمض بينشّط البيبسينوجين لبيبسين."
+   }
+  ],
+  "mistakes": [
+   [
+    "Chief cells do not secrete pepsin",
+    "They secrete pepsinogen, which is inactive; HCl activates it into pepsin.",
+    "الخلايا الرئيسية بتفرز بيبسينوجين غير نشط، والحمض هو اللي بينشّطه لبيبسين."
+   ],
+   [
+    "Parietal vs chief",
+    "Parietal = acid + intrinsic factor. Chief = pepsinogen + gastric lipase.",
+    "الجدارية = حمض وعامل داخلي. الرئيسية = بيبسينوجين وليباز."
+   ]
+  ]
  }
 };
