@@ -30153,5 +30153,360 @@ const LESSONS = {
    "exAr": "مش مطلقة لكن محمية داخل الحدود."
   }
  ]
+},
+"rights-l6": {
+ "titleAr": "حقوق الإنسان — المحاضرة 6",
+ "detail": "Human Rights, Lecture 6, the Protection Board Game: the Human Rights Council and the universal periodic review, the High Commissioner's office, the treaty bodies and their four steps, the special rapporteurs and individual complaints, and fact-finding with international justice",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Protection Board Game: five stops, one mechanism each. The Human Rights Council with 47 states and its universal periodic review, the High Commissioner's office as the executive arm, the treaty bodies and their four steps, the special rapporteurs and individual complaints, and fact-finding missions ending in international justice.",
+   "ar": "لعبة لوحة الحماية: خمس محطات، آلية في كل واحدة. مجلس حقوق الإنسان بـ47 دولة والاستعراض الدوري الشامل، والمفوضية السامية كذراع تنفيذي، وهيئات المعاهدات بخطواتها الأربع، والمقررون الخواص والشكاوى الفردية، ولجان التقصي اللي بتوصل للقضاء الدولي."
+  },
+  {
+   "t": "h",
+   "en": "Stop 1: the Council and the review",
+   "ar": "المحطة 1: المجلس والاستعراض"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Human Rights Council",
+     "مجلس حقوق الإنسان",
+     "An intergovernmental body inside the UN system, made of 47 states elected by the General Assembly",
+     "هيئة حكومية دولية داخل منظومة الأمم المتحدة، من 47 دولة تنتخبها الجمعية العامة"
+    ],
+    [
+     "Universal periodic review",
+     "الاستعراض الدوري الشامل",
+     "The mechanism by which the Council reviews the human rights record of UN member states: all 193 members, once every four and a half years",
+     "الآلية اللي بيراجع بها المجلس سجل حقوق الإنسان للدول الأعضاء: كل الـ193 دولة، مرة كل أربع سنين ونص"
+    ],
+    [
+     "What it is not",
+     "إيه اللي مش هو",
+     "The Council is not the High Commissioner's office: it discusses and reviews, while the office works on the ground",
+     "المجلس مش المفوضية: المجلس بيناقش ويراجع، والمفوضية بتشتغل على الأرض"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 2: the High Commissioner",
+   "ar": "المحطة 2: المفوضية السامية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "OHCHR",
+     "المفوضية السامية لحقوق الإنسان",
+     "The UN's executive arm for human rights: technical support to states, monitoring violations in the field, and publishing reports",
+     "الذراع التنفيذي للأمم المتحدة في حقوق الإنسان: دعم فني للدول، ورصد الانتهاكات ميدانياً، ونشر التقارير"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "The Council",
+    "The High Commissioner"
+   ],
+   "headAr": [
+    "المجلس",
+    "المفوضية"
+   ],
+   "rows": [
+    [
+     "Discusses issues and runs the periodic review",
+     "Gives technical support and monitors violations",
+     "بيناقش القضايا وبيجري الاستعراض الدوري",
+     "بتقدم الدعم الفني وترصد الانتهاكات"
+    ],
+    [
+     "47 states elected by the General Assembly",
+     "The UN's executive arm",
+     "47 دولة تنتخبها الجمعية العامة",
+     "الذراع التنفيذي للأمم المتحدة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 3: the treaty bodies",
+   "ar": "المحطة 3: هيئات المعاهدات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Treaty bodies",
+     "هيئات المعاهدات",
+     "Committees of independent experts that monitor a treaty once a state ratifies it",
+     "لجان خبراء مستقلين بتراقب الاتفاقية أول ما دولة تصدّق عليها"
+    ],
+    [
+     "The four steps",
+     "الخطوات الأربع",
+     "Ratification, then the state's report, then the committee's assessment, then the concluding observations with strengths, weaknesses and reform",
+     "التصديق، ثم تقرير الدولة، ثم تقييم اللجنة، ثم الملاحظات الختامية بالقوة والضعف والإصلاح"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 4: rapporteurs and complaints",
+   "ar": "المحطة 4: المقررون والشكاوى"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Special rapporteurs",
+     "المقررون الخواص",
+     "Independent experts working in a voluntary capacity, appointed by the Human Rights Council to examine specific issues",
+     "خبراء مستقلون بيشتغلوا بصفة طوعية، بيعيّنهم مجلس حقوق الإنسان لبحث قضايا معينة"
+    ],
+    [
+     "Thematic mandate",
+     "ولاية موضوعية",
+     "Focused on one issue or right, such as the right to education or the fight against torture",
+     "بتركز على قضية أو حق محدد، زي الحق في التعليم أو مناهضة التعذيب"
+    ],
+    [
+     "Country mandate",
+     "ولاية قطرية",
+     "Follows the human rights situation in a particular state going through a sharp crisis",
+     "بتتابع حالة حقوق الإنسان في دولة معينة بتعاني من أزمة حادة"
+    ],
+    [
+     "Individual complaints",
+     "الشكاوى الفردية",
+     "Some treaties let an individual complain directly to the competent committee, after exhausting the national remedies first",
+     "بعض المعاهدات بتسمح للفرد بشكوى مباشرة للجنة المختصة، بعد استنفاد سبل التقاضي الوطنية الأول"
+    ],
+    [
+     "Exhausting local remedies",
+     "استنفاد سبل التقاضي",
+     "Start with the national path, then, if no fairness is found locally, the international mechanism under the treaty's conditions",
+     "ابدأ بالمسار الوطني، ولو مفيش إنصاف محلياً تروح للآلية الدولية بشروط المعاهدة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 5: fact-finding and justice",
+   "ar": "المحطة 5: التقصي والقضاء"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Fact-finding",
+     "لجان التقصي",
+     "Used in conflicts or grave violations: the Council may send missions to collect evidence and document what happened",
+     "بتُستخدم في النزاعات أو الانتهاكات الجسيمة: المجلس ممكن يبعت بعثات تجمع الأدلة وتوثق"
+    ],
+    [
+     "International justice",
+     "القضاء الدولي",
+     "In extreme cases the International Criminal Court may intervene and try the individuals responsible, for example for war crimes and crimes against humanity",
+     "في الحالات القصوى المحكمة الجنائية الدولية ممكن تتدخل وتحاكم الأفراد المسؤولين، زي جرائم الحرب والجرائم ضد الإنسانية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Keep the numbers apart: the Council has 47 states, the United Nations has 193 members, and the review covers all 193 every four and a half years.",
+   "ar": "افصل الأرقام: المجلس 47 دولة، والأمم المتحدة 193 عضو، والاستعراض بيغطي الـ193 كلهم كل أربع سنين ونص."
+  }
+ ],
+ "mistakes": [
+  [
+   "Treating the Council as the High Commissioner's office",
+   "The Council discusses and reviews; the office is the executive arm.",
+   "المجلس بيناقش ويراجع، والمفوضية الذراع التنفيذي."
+  ],
+  [
+   "Saying the Council has 193 states",
+   "It has 47, while the UN has 193 members.",
+   "المجلس 47، والأمم المتحدة 193."
+  ],
+  [
+   "Giving individual complaints no condition",
+   "National remedies must be exhausted first.",
+   "لازم استنفاد سبل التقاضي الوطنية الأول."
+  ],
+  [
+   "Mixing thematic with country mandates",
+   "Thematic is an issue, country is a state in crisis.",
+   "الموضوعية قضية، والقطرية دولة في أزمة."
+  ],
+  [
+   "Skipping the concluding observations",
+   "They carry the strengths, weaknesses and reform recommendations.",
+   "فيها القوة والضعف وتوصيات الإصلاح."
+  ],
+  [
+   "Sending every case to the criminal court",
+   "It is for extreme cases such as war crimes and crimes against humanity.",
+   "بتتدخل في الحالات القصوى زي جرائم الحرب."
+  ]
+ ],
+ "flash": [
+  [
+   "How many states are in the Council?",
+   "كام دولة في المجلس؟",
+   "47, elected by the General Assembly.",
+   "47، تنتخبهم الجمعية العامة."
+  ],
+  [
+   "What is the UPR?",
+   "إيه هو الاستعراض الدوري الشامل؟",
+   "The review of every UN member's human rights record, all 193, every four and a half years.",
+   "مراجعة سجل كل الدول الأعضاء الـ193 كل أربع سنين ونص."
+  ],
+  [
+   "What is the High Commissioner's role?",
+   "دور المفوضية إيه؟",
+   "Technical support, field monitoring, and reports.",
+   "دعم فني ورصد ميداني وتقارير."
+  ],
+  [
+   "What are the four treaty-body steps?",
+   "إيه خطوات هيئات المعاهدات الأربع؟",
+   "Ratify, report, assess, observe.",
+   "صدّق، قدّم تقرير، قيّم، لاحظ."
+  ],
+  [
+   "What must precede an individual complaint?",
+   "إيه اللي لازم يسبق الشكوى الفردية؟",
+   "Exhausting national remedies.",
+   "استنفاد سبل التقاضي الوطنية."
+  ],
+  [
+   "What are the two mandate types?",
+   "إيه نوعا الولايات؟",
+   "Thematic for an issue, country for a state.",
+   "موضوعية لقضية، وقطرية لدولة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The Human Rights Council is made of",
+   "qAr": "مجلس حقوق الإنسان بيتكوّن من",
+   "opts": [
+    "47 states",
+    "53 states",
+    "193 states",
+    "30 states"
+   ],
+   "optAr": [
+    "47 دولة",
+    "53 دولة",
+    "193 دولة",
+    "30 دولة"
+   ],
+   "a": 0,
+   "ex": "47, elected by the General Assembly.",
+   "exAr": "47، تنتخبهم الجمعية العامة."
+  },
+  {
+   "q": "The UPR abbreviation stands for",
+   "qAr": "اختصار UPR معناه",
+   "opts": [
+    "UN protection report",
+    "universal periodic review",
+    "universal protection regime",
+    "united periodic review"
+   ],
+   "optAr": [
+    "تقرير حماية الأمم",
+    "الاستعراض الدوري الشامل",
+    "نظام حماية شامل",
+    "استعراض دوري موحد"
+   ],
+   "a": 1,
+   "ex": "The Council's review tool.",
+   "exAr": "أداة المراجعة بتاعة المجلس."
+  },
+  {
+   "q": "UN member states number",
+   "qAr": "عدد الدول الأعضاء في الأمم المتحدة",
+   "opts": [
+    "30",
+    "47",
+    "193",
+    "100"
+   ],
+   "optAr": [
+    "30",
+    "47",
+    "193",
+    "100"
+   ],
+   "a": 2,
+   "ex": "The review covers all of them.",
+   "exAr": "الاستعراض بيغطيهم كلهم."
+  },
+  {
+   "q": "The executive arm of the UN for human rights is",
+   "qAr": "الذراع التنفيذي للأمم المتحدة في حقوق الإنسان هو",
+   "opts": [
+    "the General Assembly",
+    "the Security Council",
+    "the High Commissioner's office",
+    "the treaty bodies"
+   ],
+   "optAr": [
+    "الجمعية العامة",
+    "مجلس الأمن",
+    "المفوضية السامية",
+    "هيئات المعاهدات"
+   ],
+   "a": 2,
+   "ex": "It works on the ground and publishes reports.",
+   "exAr": "بتشتغل على الأرض وبتنشر تقارير."
+  },
+  {
+   "q": "A mandate focused on the right to education is",
+   "qAr": "ولاية تركز على الحق في التعليم هي",
+   "opts": [
+    "country",
+    "electoral",
+    "thematic",
+    "financial"
+   ],
+   "optAr": [
+    "قطرية",
+    "انتخابية",
+    "موضوعية",
+    "مالية"
+   ],
+   "a": 2,
+   "ex": "Thematic mandates take an issue or a right.",
+   "exAr": "الموضوعية بتاخد قضية أو حق."
+  },
+  {
+   "q": "Before an individual complaint, the person must",
+   "qAr": "قبل الشكوى الفردية لازم الشخص",
+   "opts": [
+    "exhaust national remedies",
+    "obtain a government approval",
+    "pay a fee",
+    "avoid any court"
+   ],
+   "optAr": [
+    "يستنفد سبل التقاضي الوطنية",
+    "يحصل على موافقة حكومية",
+    "يدفع رسماً",
+    "يتجنب أي محكمة"
+   ],
+   "a": 0,
+   "ex": "Local first, then international.",
+   "exAr": "المحلي الأول وبعده الدولي."
+  }
+ ]
 }
 };
