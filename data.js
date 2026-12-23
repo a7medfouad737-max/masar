@@ -8297,5 +8297,940 @@ const LESSONS = {
    "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف معاه."
   }
  ]
+},
+"mechanics-l1": {
+ "titleAr": "ميكانيكا 1 — من المسافة على المدرج لقانون نيوتن التاني",
+ "detail": "Runway 01: Mechanics Lecture 1 — distance and displacement, speed and velocity, acceleration, force, units and conversion, with four solved problems and a ten-question exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Mechanics 1 in five gates: distance and displacement, speed and velocity, acceleration, force, then units and conversion. Every gate has its law, a solved example and the mistake the exam waits for, and the lecture ends with four solved problems and a ten-question exam.",
+   "ar": "ميكانيكا 1 في خمس بوابات: المسافة والإزاحة، السرعة والسرعة المتجهة، العجلة، القوة، وبعدين الوحدات والتحويل. كل بوابة فيها القانون، ومثال محلول، والخطأ اللي الامتحان بيستناه، والمحاضرة بتخلص بأربع مسائل محلولة وامتحان عشرة أسئلة."
+  },
+  {
+   "t": "h",
+   "en": "The route: five gates",
+   "ar": "خريطة المحاضرة: خمس بوابات"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Gate 1 — distance and displacement",
+     "البوابة 1 — المسافة والإزاحة"
+    ],
+    [
+     "Gate 2 — speed and velocity",
+     "البوابة 2 — السرعة والسرعة المتجهة"
+    ],
+    [
+     "Gate 3 — acceleration",
+     "البوابة 3 — العجلة"
+    ],
+    [
+     "Gate 4 — force and Newton's second law",
+     "البوابة 4 — القوة وقانون نيوتن التاني"
+    ],
+    [
+     "Gate 5 — units and conversion",
+     "البوابة 5 — الوحدات والتحويل"
+    ],
+    [
+     "Four problems, then the final exam",
+     "أربع مسائل، وبعدين الامتحان النهائي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What the exam asks first",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Weight",
+    "The point it tests"
+   ],
+   "headAr": [
+    "الوزن",
+    "النقطة اللي بيختبرها"
+   ],
+   "rows": [
+    [
+     "★★★",
+     "Distance vs displacement: which is the scalar and which is the vector",
+     "★★★",
+     "المسافة والإزاحة: مين القياسية ومين المتجهة"
+    ],
+    [
+     "★★★",
+     "Speed and velocity: both divide by time, only one needs a direction",
+     "★★★",
+     "السرعة والسرعة المتجهة: الاتنين قسمة على الزمن، وواحد بس محتاج اتجاه"
+    ],
+    [
+     "★★★",
+     "Acceleration: the change in velocity over time",
+     "★★★",
+     "العجلة: التغير في السرعة على الزمن"
+    ],
+    [
+     "★★",
+     "Force: Newton's second law, F = m a",
+     "★★",
+     "القوة: قانون نيوتن التاني، القوة = الكتلة × العجلة"
+    ],
+    [
+     "★★",
+     "Units, and the newton written in base units",
+     "★★",
+     "الوحدات، والنيوتن مكتوب في الوحدات الأساسية"
+    ],
+    [
+     "★★★",
+     "km/h to m/s: divide by 3.6",
+     "★★★",
+     "من كم/ساعة لمتر/ثانية: نقسم على 3.6"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 1: distance and displacement",
+   "ar": "البوابة 1: المسافة والإزاحة"
+  },
+  {
+   "t": "fig",
+   "src": "m1-path.jpg",
+   "cap": "The dashed path is the distance; the straight arrow from start to end is the displacement.",
+   "capAr": "المسار المتقطّع هو المسافة، والسهم المستقيم من البداية للنهاية هو الإزاحة."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Distance  d",
+     "المسافة",
+     "Total path length travelled · scalar: magnitude only, no direction · SI unit: the meter (m)",
+     "طول المسار الكامل اللي الجسم مشياه · كمية قياسية: مقدار بس من غير اتجاه · وحدة القياس: المتر (m)"
+    ],
+    [
+     "Displacement  s",
+     "الإزاحة",
+     "Shortest straight line from the start to the end point · vector: magnitude and direction · SI unit: the meter (m)",
+     "أقصر مسافة على خط مستقيم من البداية للنهاية · كمية متجهة: مقدار واتجاه · وحدة القياس: المتر (m)"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Aspect",
+    "Distance vs displacement"
+   ],
+   "headAr": [
+    "النقطة",
+    "المسافة مقابل الإزاحة"
+   ],
+   "rows": [
+    [
+     "Quantity",
+     "distance = scalar · displacement = vector",
+     "الكمية",
+     "المسافة قياسية · الإزاحة متجهة"
+    ],
+    [
+     "Depends on",
+     "distance = the path taken · displacement = start and end only",
+     "بتعتمد على",
+     "المسافة = المسار اللي مشيته · الإزاحة = البداية والنهاية بس"
+    ],
+    [
+     "Can it be zero?",
+     "distance = only if there is no motion · displacement = yes, when start = end",
+     "تساوي صفر؟",
+     "المسافة = لو مفيش حركة · الإزاحة = أيوه، لو رجعت لنفس النقطة"
+    ],
+    [
+     "Does it add up?",
+     "distance always adds · displacement does not, direction matters",
+     "بتتجمع؟",
+     "المسافة بتتجمع على طول · الإزاحة لأ، الاتجاه بيفرق"
+    ],
+    [
+     "Unit",
+     "both in the meter (m)",
+     "الوحدة",
+     "الاتنين بالمتر (m)"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Given: walk 3 m forward, then 3 m back",
+     "المعطى: مشي 3 متر للأمام، وبعدين 3 متر للخلف"
+    ],
+    [
+     "Distance adds the whole path: 3 + 3 = 6 m",
+     "المسافة بتجمع المسار كله: 3 + 3 = 6 متر"
+    ],
+    [
+     "Displacement is start to end: 3 − 3 = 0 m",
+     "الإزاحة من البداية للنهاية: 3 − 3 = صفر"
+    ],
+    [
+     "Same start and end point, so the displacement is zero",
+     "نفس نقطة البداية والنهاية، فالإزاحة صفر"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Displacement can never be bigger than distance. The straight line between two points is only shorter than the path, or equal to it, so a full round trip gives distance above zero and displacement of zero.",
+   "ar": "الإزاحة مش ممكن تكون أكبر من المسافة. الخط المستقيم بين نقطتين إما أقصر من المسار أو يساويه، فلو رجعت لنفس النقطة المسافة أكبر من صفر والإزاحة صفر."
+  },
+  {
+   "t": "h",
+   "en": "Gate 2: speed and velocity",
+   "ar": "البوابة 2: السرعة والسرعة المتجهة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Speed  v",
+     "السرعة",
+     "How fast something moves, with no direction · scalar · unit: meter per second (m/s)",
+     "بتقيس إزاي الحاجة بتتحرك بسرعة، من غير اتجاه · قياسية · الوحدة: متر/ثانية (m/s)"
+    ],
+    [
+     "Velocity  v",
+     "السرعة المتجهة",
+     "How fast and in which direction · vector · unit: meter per second (m/s)",
+     "إزاي بسرعة وفي أنهي اتجاه · متجهة · الوحدة: متر/ثانية (m/s)"
+    ],
+    [
+     "Speed = distance ÷ time",
+     "السرعة = المسافة ÷ الزمن",
+     "The numerator is the whole path",
+     "البسط هو المسار كله"
+    ],
+    [
+     "Velocity = displacement ÷ time",
+     "السرعة المتجهة = الإزاحة ÷ الزمن",
+     "The numerator is the straight line, so the direction comes with it",
+     "البسط هو الخط المستقيم، فالاتجاه بييجي معاه"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Aspect",
+    "Speed vs velocity"
+   ],
+   "headAr": [
+    "النقطة",
+    "السرعة مقابل السرعة المتجهة"
+   ],
+   "rows": [
+    [
+     "Quantity",
+     "speed = scalar · velocity = vector",
+     "الكمية",
+     "السرعة قياسية · السرعة المتجهة متجهة"
+    ],
+    [
+     "Built from",
+     "speed uses distance · velocity uses displacement",
+     "مبنية على",
+     "السرعة بتستخدم المسافة · المتجهة بتستخدم الإزاحة"
+    ],
+    [
+     "Direction?",
+     "speed = no · velocity = yes, always",
+     "اتجاه؟",
+     "السرعة لأ · المتجهة أيوه، دايمًا"
+    ],
+    [
+     "Unit",
+     "both in m/s",
+     "الوحدة",
+     "الاتنين بمتر/ثانية"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Given: a car travels 150 m in 10 s",
+     "المعطى: عربية قطعت 150 متر في 10 ثواني"
+    ],
+    [
+     "Law: speed = distance ÷ time",
+     "القانون: السرعة = المسافة ÷ الزمن"
+    ],
+    [
+     "Substitute: 150 m ÷ 10 s = 15 m/s",
+     "التعويض: 150 متر ÷ 10 ثانية = 15 متر/ثانية"
+    ],
+    [
+     "Distance in meters and time in seconds, so the answer lands in m/s",
+     "المسافة بالمتر والزمن بالثواني، فالناتج بالمتر على الثانية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "15 m/s is a speed. 15 m/s east is a velocity. Write the direction or you lose the mark, because the two quantities share the same unit and differ only in that arrow.",
+   "ar": "15 م/ث دي سرعة، و15 م/ث شرق دي سرعة متجهة. اكتب الاتجاه أو تخسر الدرجة، لأن الكميتين ليهم نفس الوحدة والفرق بينهم هو السهم ده."
+  },
+  {
+   "t": "h",
+   "en": "Gate 3: acceleration",
+   "ar": "البوابة 3: العجلة"
+  },
+  {
+   "t": "fig",
+   "src": "m1-runway.jpg",
+   "cap": "On the takeoff roll the velocity goes from 0 to 20 m/s, so the plane has an acceleration.",
+   "capAr": "في مشوار الإقلاع السرعة بتزيد من صفر لـ20 متر/ثانية، فالمدرج فيه عجلة."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Acceleration  a",
+     "العجلة",
+     "The rate of change of velocity with time · vector · unit: m/s²",
+     "معدل تغير السرعة بالنسبة للزمن · متجهة · الوحدة: متر/ثانية تربيع"
+    ],
+    [
+     "a = (v − u) ÷ t",
+     "العجلة = (v − u) ÷ t",
+     "Subtract first, then divide by the time",
+     "نطرح الأول، وبعدين نقسم على الزمن"
+    ],
+    [
+     "The symbols",
+     "الرموز",
+     "u = initial velocity · v = final velocity · t = time · a = acceleration",
+     "u = السرعة الابتدائية · v = السرعة النهائية · t = الزمن · a = العجلة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "A car starts from rest and reaches 20 m/s in 5 s: a = (20 − 0) ÷ 5 = 4 m/s²",
+     "عربية تبدأ من السكون وتوصل 20 متر/ثانية في 5 ثواني: العجلة = (20 − 0) ÷ 5 = 4 متر/ثانية تربيع"
+    ],
+    [
+     "A runner speeds up from 2 m/s to 10 m/s in 4 s: a = (10 − 2) ÷ 4 = 2 m/s²",
+     "لاعب جري زوّد سرعته من 2 لـ10 متر/ثانية في 4 ثواني: العجلة = (10 − 2) ÷ 4 = 2 متر/ثانية تربيع"
+    ],
+    [
+     "\"From rest\" means u = 0, so the first substitution starts from zero",
+     "\"من السكون\" معناها إن السرعة الابتدائية = صفر، فالتعويض الأول بيبدأ من صفر"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "The sign of a",
+    "What it means"
+   ],
+   "headAr": [
+    "إشارة العجلة",
+    "معناها إيه"
+   ],
+   "rows": [
+    [
+     "a > 0",
+     "speeding up: the velocity grows",
+     "a أكبر من صفر",
+     "بيتسرع: السرعة بتزيد"
+    ],
+    [
+     "a < 0",
+     "slowing down, that is deceleration",
+     "a أصغر من صفر",
+     "بيبطأ، وده اسمه تباطؤ"
+    ],
+    [
+     "The sign",
+     "it says faster or slower, not big or small",
+     "الإشارة",
+     "بتقول أسرع ولا أبطأ، مش كبير ولا صغير"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Always write v − u, final minus initial. The other order flips the sign of your answer, so a car that speeds up looks like it is braking.",
+   "ar": "اكتب دايمًا v − u، النهاية ناقص البداية. الترتيب التاني بيقلب إشارة الناتج، فالعربية اللي بتتسرع تبان كأنها بتفرمل."
+  },
+  {
+   "t": "h",
+   "en": "Gate 4: force and Newton's second law",
+   "ar": "البوابة 4: القوة وقانون نيوتن التاني"
+  },
+  {
+   "t": "fig",
+   "src": "m1-forces.jpg",
+   "cap": "Four forces act on the plane: normal force up, weight down, applied force forward, friction backward.",
+   "capAr": "أربع قوى بتأثر على الطيارة: قوة السطح لفوق، والوزن لتحت، والقوة المؤثرة لقدام، والاحتكاك لورا."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Force  F",
+     "القوة",
+     "A push or pull that can change an object's state of motion · vector · unit: the newton (N)",
+     "دفع أو سحب يقدر يغير حالة حركة الجسم · متجهة · الوحدة: النيوتن (N)"
+    ],
+    [
+     "F = m a",
+     "القوة = الكتلة × العجلة",
+     "F in newtons, m in kilograms, a in m/s²",
+     "القوة بالنيوتن، والكتلة بالكيلوجرام، والعجلة بالمتر/ثانية تربيع"
+    ],
+    [
+     "1 N = 1 kg·m/s²",
+     "1 نيوتن = 1 كجم·م/ث²",
+     "The newton is a derived unit, built from mass, length and time",
+     "النيوتن وحدة مشتقة، مبنية من الكتلة والطول والزمن"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Type of force",
+    "What it is"
+   ],
+   "headAr": [
+    "نوع القوة",
+    "هي إيه"
+   ],
+   "rows": [
+    [
+     "Weight  W = m g",
+     "the pull of gravity on the mass",
+     "الوزن",
+     "قوة الجذب لتحت"
+    ],
+    [
+     "Friction",
+     "opposes motion",
+     "الاحتكاك",
+     "بتقاوم الحركة"
+    ],
+    [
+     "Applied force",
+     "a push or a pull",
+     "القوة المؤثرة",
+     "دفع أو سحب"
+    ],
+    [
+     "Normal force",
+     "the support from a surface",
+     "قوة السطح",
+     "دعم السطح للجسم"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Do not add forces as bare numbers. Each force has a direction, opposite arrows work against each other, so draw the arrow first and then add.",
+   "ar": "متجمعش القوى كأرقام مجردة. كل قوة ليها اتجاه، والسهمين المتعاكسين بيشتغلوا ضد بعض، فارسم السهم الأول وبعدين اجمع."
+  },
+  {
+   "t": "h",
+   "en": "Gate 5: units and conversion",
+   "ar": "البوابة 5: الوحدات والتحويل"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Quantity",
+    "Unit and symbol"
+   ],
+   "headAr": [
+    "الكمية",
+    "الوحدة والرمز"
+   ],
+   "rows": [
+    [
+     "Length / distance",
+     "meter · m",
+     "الطول / المسافة",
+     "المتر · m"
+    ],
+    [
+     "Mass",
+     "kilogram · kg",
+     "الكتلة",
+     "الكيلوجرام · kg"
+    ],
+    [
+     "Time",
+     "second · s",
+     "الزمن",
+     "الثانية · s"
+    ],
+    [
+     "Speed / velocity",
+     "meter per second · m/s",
+     "السرعة / السرعة المتجهة",
+     "متر/ثانية · m/s"
+    ],
+    [
+     "Acceleration",
+     "meter per second squared · m/s²",
+     "العجلة",
+     "متر/ثانية تربيع · m/s²"
+    ],
+    [
+     "Force",
+     "newton · N",
+     "القوة",
+     "النيوتن · N"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Base units",
+     "الوحدات الأساسية",
+     "Length (m), mass (kg) and time (s): the three everything else is built from",
+     "الطول (m) والكتلة (kg) والزمن (s): التلاتة اللي كل حاجة تانية مبنية عليهم"
+    ],
+    [
+     "Derived units",
+     "الوحدات المشتقة",
+     "m/s, m/s² and the newton are built from the base three",
+     "م/ث و م/ث² والنيوتن كلهم مبنيين من التلاتة الأساسيين"
+    ],
+    [
+     "Conversion factors",
+     "معاملات التحويل",
+     "1 km = 1000 m · 1 m = 100 cm · 1 hour = 3600 s · 1 kg = 1000 g",
+     "1 كم = 1000 متر · 1 متر = 100 سم · 1 ساعة = 3600 ثانية · 1 كجم = 1000 جم"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "km/h to m/s: multiply by 1000 and divide by 3600",
+     "من كم/ساعة لمتر/ثانية: نضرب في 1000 ونقسم على 3600"
+    ],
+    [
+     "That is the same as dividing by 3.6, so the trick is one division",
+     "وده نفسه القسمة على 3.6، فالحيلة قسمة واحدة"
+    ],
+    [
+     "72 km/h ÷ 3.6 = 20 m/s, which is the lecture's own example",
+     "72 ÷ 3.6 = 20 متر/ثانية، وده مثال المحاضرة نفسه"
+    ],
+    [
+     "Cancel the units like fractions: km goes with km and h with h, and m/s is what stays",
+     "اختصر الوحدات زي الكسور: الكيلومتر يروح مع الكيلومتر والساعة مع الساعة، واللي يفضل هو م/ث"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Write the unit next to every number. If the unit left at the end is m/s, the answer is right, and if it is anything else the arithmetic is wrong even when the number looks reasonable.",
+   "ar": "اكتب الوحدة جنب كل رقم. لو الوحدة اللي فاضلة في الآخر م/ث يبقى الإجابة صح، ولو أي حاجة تانية يبقى الحساب غلط حتى لو الرقم شكله معقول."
+  },
+  {
+   "t": "h",
+   "en": "The four practice problems, solved",
+   "ar": "المسائل الأربعة محلولة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Walk 8 m east, then 3 m west: distance = 8 + 3 = 11 m, displacement = 8 − 3 = 5 m east",
+     "مشي 8 متر شرق وبعدين 3 متر غرب: المسافة = 8 + 3 = 11 متر، والإزاحة = 8 − 3 = 5 متر شرق"
+    ],
+    [
+     "150 m in 10 s: speed = 150 ÷ 10 = 15 m/s",
+     "150 متر في 10 ثواني: السرعة = 150 ÷ 10 = 15 متر/ثانية"
+    ],
+    [
+     "From 2 m/s to 10 m/s in 4 s: a = (10 − 2) ÷ 4 = 2 m/s², positive so the runner was speeding up",
+     "من 2 لـ10 متر/ثانية في 4 ثواني: العجلة = (10 − 2) ÷ 4 = 2 متر/ثانية تربيع، موجبة يعني اللاعب كان بيتسرع"
+    ],
+    [
+     "90 km/h to m/s: 90 ÷ 3.6 = 25 m/s",
+     "90 كم/ساعة لمتر/ثانية: 90 ÷ 3.6 = 25 متر/ثانية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Definitions bank",
+   "ar": "بنك التعريفات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Distance",
+     "المسافة",
+     "Total path length travelled — scalar, in meters",
+     "طول المسار الكامل — قياسية، بالمتر"
+    ],
+    [
+     "Displacement",
+     "الإزاحة",
+     "Shortest straight line from start to end — vector, in meters",
+     "أقصر خط مستقيم من البداية للنهاية — متجهة، بالمتر"
+    ],
+    [
+     "Speed",
+     "السرعة",
+     "How fast, with no direction — scalar, in m/s",
+     "إزاي بسرعة، من غير اتجاه — قياسية، بمتر/ثانية"
+    ],
+    [
+     "Velocity",
+     "السرعة المتجهة",
+     "How fast and in which direction — vector, in m/s",
+     "إزاي بسرعة وفي أنهي اتجاه — متجهة، بمتر/ثانية"
+    ],
+    [
+     "Acceleration",
+     "العجلة",
+     "Rate of change of velocity with time — vector, in m/s²",
+     "معدل تغير السرعة بالنسبة للزمن — متجهة، بمتر/ثانية تربيع"
+    ],
+    [
+     "Force",
+     "القوة",
+     "A push or pull that changes motion — vector, in newtons",
+     "دفع أو سحب بيغير الحركة — متجهة، بالنيوتن"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Formulas bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Quantity",
+    "Law"
+   ],
+   "headAr": [
+    "الكمية",
+    "القانون"
+   ],
+   "rows": [
+    [
+     "Speed",
+     "v = distance ÷ time · m/s",
+     "السرعة",
+     "المسافة ÷ الزمن · م/ث"
+    ],
+    [
+     "Velocity",
+     "v = displacement ÷ time · m/s",
+     "السرعة المتجهة",
+     "الإزاحة ÷ الزمن · م/ث"
+    ],
+    [
+     "Acceleration",
+     "a = (v − u) ÷ t · m/s²",
+     "العجلة",
+     "(v − u) ÷ t · م/ث²"
+    ],
+    [
+     "Force",
+     "F = m a · newton",
+     "القوة",
+     "القوة = الكتلة × العجلة · نيوتن"
+    ],
+    [
+     "Weight",
+     "W = m g · newton",
+     "الوزن",
+     "الوزن = الكتلة × عجلة الجذب · نيوتن"
+    ],
+    [
+     "km/h to m/s",
+     "divide by 3.6",
+     "من كم/ساعة لمتر/ثانية",
+     "نقسم على 3.6"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Saying displacement can be bigger than distance",
+   "The straight line between two points is at most as long as the path, so displacement is always smaller than or equal to distance.",
+   "الخط المستقيم بين نقطتين أطول ما يكون بيساوي المسار، فالإزاحة دايمًا أصغر من المسافة أو تساويها."
+  ],
+  [
+   "Giving a velocity with no direction",
+   "Speed is a number only; velocity needs the direction too, and that arrow is the whole difference.",
+   "السرعة عدد بس، والسرعة المتجهة محتاجة الاتجاه كمان، والسهم ده هو الفرق كله."
+  ],
+  [
+   "Writing u − v instead of v − u",
+   "Final minus initial, always in that order, or the sign of the acceleration flips.",
+   "النهاية ناقص البداية، بالترتيب ده دايمًا، وإلا إشارة العجلة بتتقلب."
+  ],
+  [
+   "Adding forces as bare numbers",
+   "Each force has a direction, and opposite arrows work against each other, so draw them first.",
+   "كل قوة ليها اتجاه، والسهمين المتعاكسين بيشتغلوا ضد بعض، فارسمهم الأول."
+  ],
+  [
+   "Forgetting to divide by 3.6",
+   "km/h becomes m/s by dividing by 3.6, which is the same as multiplying by 1000 and dividing by 3600.",
+   "من كم/ساعة لمتر/ثانية بنقسم على 3.6، وده نفسه الضرب في 1000 والقسمة على 3600."
+  ],
+  [
+   "Reading a negative acceleration as a small one",
+   "The sign is not a size: positive means speeding up and negative means slowing down.",
+   "الإشارة مش حجم: موجبة يعني بيتسرع، وسالبة يعني بيبطأ."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the difference between distance and displacement?",
+   "إيه الفرق بين المسافة والإزاحة؟",
+   "Distance is the total path length, a scalar in meters. Displacement is the shortest straight line from start to end, a vector in meters.",
+   "المسافة طول المسار كله، قياسية بالمتر. والإزاحة أقصر خط مستقيم من البداية للنهاية، متجهة بالمتر."
+  ],
+  [
+   "Which quantity needs a direction, speed or velocity?",
+   "مين اللي محتاج اتجاه: السرعة ولا السرعة المتجهة؟",
+   "Velocity. Speed is distance over time, velocity is displacement over time, and both are in m/s.",
+   "السرعة المتجهة. السرعة مسافة على زمن، والسرعة المتجهة إزاحة على زمن، والاتنين بمتر/ثانية."
+  ],
+  [
+   "What does a negative acceleration mean?",
+   "العجلة السالبة معناها إيه؟",
+   "The body is slowing down. Acceleration is the rate of change of velocity, in m/s².",
+   "الجسم بيبطأ. والعجلة هي معدل تغير السرعة، ووحدتها متر/ثانية تربيع."
+  ],
+  [
+   "What is the unit of force, and what is it made of?",
+   "وحدة القوة إيه، ومبنية من إيه؟",
+   "The newton, and 1 N = 1 kg·m/s²: a derived unit built from mass, length and time.",
+   "النيوتن، و 1 نيوتن = 1 كجم·م/ث²: وحدة مشتقة مبنية من الكتلة والطول والزمن."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Distance is a…",
+   "qAr": "المسافة هي…",
+   "opts": [
+    "scalar quantity",
+    "unit of time",
+    "force",
+    "vector quantity"
+   ],
+   "optAr": [
+    "كمية قياسية",
+    "وحدة زمن",
+    "قوة",
+    "كمية متجهة"
+   ],
+   "a": 0,
+   "ex": "Distance has magnitude only, so it is a scalar.",
+   "exAr": "المسافة ليها مقدار بس، فهي كمية قياسية."
+  },
+  {
+   "q": "The SI unit of displacement is…",
+   "qAr": "وحدة الإزاحة في النظام الدولي هي…",
+   "opts": [
+    "m/s",
+    "newton (N)",
+    "meter (m)",
+    "second (s)"
+   ],
+   "optAr": [
+    "م/ث",
+    "النيوتن (N)",
+    "المتر (m)",
+    "الثانية (s)"
+   ],
+   "a": 2,
+   "ex": "Displacement and distance are both measured in meters.",
+   "exAr": "الإزاحة والمسافة الاتنين بالمتر."
+  },
+  {
+   "q": "Speed equals…",
+   "qAr": "السرعة تساوي…",
+   "opts": [
+    "distance divided by time",
+    "time divided by distance",
+    "force times time",
+    "displacement divided by time"
+   ],
+   "optAr": [
+    "المسافة ÷ الزمن",
+    "الزمن ÷ المسافة",
+    "القوة × الزمن",
+    "الإزاحة ÷ الزمن"
+   ],
+   "a": 0,
+   "ex": "Speed uses distance; velocity is the one that uses displacement.",
+   "exAr": "السرعة بتستخدم المسافة، والسرعة المتجهة هي اللي بتستخدم الإزاحة."
+  },
+  {
+   "q": "Which one needs a direction?",
+   "qAr": "مين اللي محتاج اتجاه؟",
+   "opts": [
+    "speed",
+    "velocity",
+    "mass",
+    "distance"
+   ],
+   "optAr": [
+    "السرعة",
+    "السرعة المتجهة",
+    "الكتلة",
+    "المسافة"
+   ],
+   "a": 1,
+   "ex": "Velocity is a vector, so it needs a direction.",
+   "exAr": "السرعة المتجهة كمية متجهة، فمحتاجة اتجاه."
+  },
+  {
+   "q": "A car goes from 0 to 20 m/s in 5 s. Its acceleration is…",
+   "qAr": "عربية من صفر لـ20 م/ث في 5 ثواني. العجلة كام؟",
+   "opts": [
+    "100 m/s²",
+    "0.25 m/s²",
+    "5 m/s²",
+    "4 m/s²"
+   ],
+   "optAr": [
+    "100 م/ث²",
+    "0.25 م/ث²",
+    "5 م/ث²",
+    "4 م/ث²"
+   ],
+   "a": 3,
+   "ex": "(20 − 0) ÷ 5 = 4 m/s².",
+   "exAr": "(20 − 0) ÷ 5 = 4 متر/ثانية تربيع."
+  },
+  {
+   "q": "Negative acceleration means the body is…",
+   "qAr": "العجلة السالبة معناها إن الجسم…",
+   "opts": [
+    "not moving",
+    "weightless",
+    "speeding up",
+    "slowing down"
+   ],
+   "optAr": [
+    "مش بيتحرك",
+    "من غير وزن",
+    "بيتسرع",
+    "بيبطأ"
+   ],
+   "a": 3,
+   "ex": "A negative sign means deceleration: the body is slowing down.",
+   "exAr": "الإشارة السالبة معناها تباطؤ: الجسم بيبطأ."
+  },
+  {
+   "q": "The SI unit of force is the…",
+   "qAr": "وحدة القوة في النظام الدولي هي…",
+   "opts": [
+    "watt (W)",
+    "joule (J)",
+    "newton (N)",
+    "kilogram (kg)"
+   ],
+   "optAr": [
+    "الوات (W)",
+    "الجول (J)",
+    "النيوتن (N)",
+    "الكيلوجرام (kg)"
+   ],
+   "a": 2,
+   "ex": "Force is measured in newtons, and the newton is a derived unit.",
+   "exAr": "القوة بتتقاس بالنيوتن، والنيوتن وحدة مشتقة."
+  },
+  {
+   "q": "1 newton equals…",
+   "qAr": "النيوتن الواحد يساوي…",
+   "opts": [
+    "1 m/s²",
+    "1 kg·m/s",
+    "1 kg·m/s²",
+    "1 kg/m"
+   ],
+   "optAr": [
+    "1 م/ث²",
+    "1 كجم·م/ث",
+    "1 كجم·م/ث²",
+    "1 كجم/م"
+   ],
+   "a": 2,
+   "ex": "A newton is a kilogram times a meter per second squared.",
+   "exAr": "النيوتن = كيلوجرام × متر على الثانية تربيع."
+  },
+  {
+   "q": "72 km/h in m/s is…",
+   "qAr": "72 كم/ساعة تساوي كام متر/ثانية؟",
+   "opts": [
+    "72 m/s",
+    "7.2 m/s",
+    "20 m/s",
+    "200 m/s"
+   ],
+   "optAr": [
+    "72 م/ث",
+    "7.2 م/ث",
+    "20 م/ث",
+    "200 م/ث"
+   ],
+   "a": 2,
+   "ex": "72 ÷ 3.6 = 20 m/s.",
+   "exAr": "72 ÷ 3.6 = 20 متر/ثانية."
+  },
+  {
+   "q": "Weight is given by…",
+   "qAr": "الوزن بيتحسب بـ…",
+   "opts": [
+    "W = m g",
+    "W = F t",
+    "W = m a",
+    "W = m ÷ g"
+   ],
+   "optAr": [
+    "W = m g",
+    "W = F t",
+    "W = m a",
+    "W = m ÷ g"
+   ],
+   "a": 0,
+   "ex": "Weight is the mass times the acceleration of gravity.",
+   "exAr": "الوزن = الكتلة × عجلة الجذب."
+  }
+ ]
 }
 };
