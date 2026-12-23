@@ -30508,5 +30508,331 @@ const LESSONS = {
    "exAr": "المحلي الأول وبعده الدولي."
   }
  ]
+},
+"rights-l7": {
+ "titleAr": "حقوق الإنسان — المحاضرة 7",
+ "detail": "Human Rights, Lecture 7, the Rescue Lighthouse: the violation as an act or an omission, the four types (physical safety, public freedoms, economic and social, collective), the reasons behind violations, and the three levels of response",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Rescue Lighthouse: four ports in a storm. What a violation is — an act or an omission by the state or its bodies — then its four types, why it happens, and the three levels of rescue: national, international, and the individual's own legal awareness.",
+   "ar": "منارة الإنقاذ: أربعة موانئ في عاصفة. يعني إيه انتهاك — فعل أو امتناع عن فعل من الدولة أو جهاتها — وبعدها أنواعه الأربعة، وليه بيحصل، ومستويات الإنقاذ التلاتة: الوطني والدولي والوعي القانوني للفرد."
+  },
+  {
+   "t": "h",
+   "en": "Port 1: what a violation is",
+   "ar": "الميناء 1: يعني إيه انتهاك"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "A violation",
+     "الانتهاك",
+     "Any act or omission by the state or the bodies affiliated to it that touches the rights and freedoms the law protects",
+     "أي فعل أو امتناع عن فعل من الدولة أو الجهات التابعة لها، ويمس الحقوق والحريات اللي بيحميها القانون"
+    ],
+    [
+     "An act",
+     "الفعل",
+     "The state does something that touches the right",
+     "الدولة بتعمل حاجة بتمس الحق"
+    ],
+    [
+     "An omission",
+     "الامتناع",
+     "The state does not take a required measure, for example not acting to protect a person",
+     "الدولة مش بتتخذ إجراءً مطلوب، زي إنها متحميش شخص"
+    ],
+    [
+     "The result",
+     "النتيجة",
+     "A violation in both cases",
+     "انتهاك في الحالتين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Port 2: the four types",
+   "ar": "الميناء 2: الأنواع الأربعة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Physical safety",
+     "السلامة الجسدية",
+     "Extrajudicial killing, torture, arbitrary detention, and enforced disappearance",
+     "القتل خارج القضاء، والتعذيب، والاحتجاز التعسفي، والاختفاء القسري"
+    ],
+    [
+     "Public freedoms",
+     "الحريات العامة",
+     "Suppressing peaceful demonstrations, censoring or restricting the press, closing civil-society institutions, and restricting religious practice",
+     "قمع المظاهرات السلمية، والرقابة على الصحافة، وإغلاق مؤسسات المجتمع المدني، وتقييد ممارسة الشعائر"
+    ],
+    [
+     "Economic and social",
+     "الاقتصادية والاجتماعية",
+     "Discrimination in job opportunities, denial of basic health care, forced eviction without compensation, and not providing compulsory education",
+     "التمييز في فرص العمل، والحرمان من الرعاية الصحية الأساسية، والإخلاء القسري بدون تعويض، وعدم توفير التعليم الإلزامي"
+    ],
+    [
+     "Collective",
+     "الجماعية",
+     "Ethnic cleansing, genocide, and systematic discrimination against minorities: they target groups and communities, not one individual",
+     "التطهير العرقي، والإبادة الجماعية، والتمييز المنهجي ضد الأقليات: بتستهدف جماعات ومجتمعات مش فرد واحد"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Port 3: why violations happen",
+   "ar": "الميناء 3: ليه بتحصل"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "No rule of law",
+     "غياب سيادة القانون",
+     "The authorities act as if above the law, with no independent judicial oversight",
+     "السلطات بتتصرف كأنها فوق القانون، مع غياب رقابة قضائية مستقلة"
+    ],
+    [
+     "Impunity",
+     "الإفلات من العقاب",
+     "No accountability for those responsible, so the practice repeats",
+     "مفيش محاسبة للمسؤولين، فالممارسة بتتكرر"
+    ],
+    [
+     "Crisis",
+     "الأزمة",
+     "Conflict and emergency conditions that push the state past the limits",
+     "النزاعات والظروف الاستثنائية اللي بتدفع الدولة لتجاوز الحدود"
+    ],
+    [
+     "Poverty",
+     "الفقر",
+     "Scarcity that leaves the economic and social rights unmet",
+     "الشح اللي بيسيب الحقوق الاقتصادية والاجتماعية من غير تلبية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Port 4: how to respond",
+   "ar": "الميناء 4: كيف نواجه"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "National level: an independent judiciary that gives victims justice and remedies, and national institutions such as the national council for human rights",
+     "المستوى الوطني: قضاء مستقل بيوصل الضحايا للعدالة وسبل الانتصاف، ومؤسسات وطنية زي المجلس القومي لحقوق الإنسان"
+    ],
+    [
+     "International level: documenting violations and reporting to international organisations, and using the complaint mechanisms of the treaty bodies",
+     "المستوى الدولي: توثيق الانتهاكات والتقرير للمنظمات الدولية، واستخدام آليات الشكاوى في هيئات المعاهدات"
+    ],
+    [
+     "Individual level: legal awareness and knowing the available remedies and the bodies to turn to",
+     "المستوى الفردي: الوعي القانوني ومعرفة سبل الانتصاف المتاحة والجهات اللي نلجأ لها"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "No single boat is enough: the national, the international and the individual level work together, and awareness is the first weapon.",
+   "ar": "مفيش قارب واحد بيكفي: الوطني والدولي والفردي بيشتغلوا مع بعض، والوعي هو السلاح الأول."
+  }
+ ],
+ "mistakes": [
+  [
+   "Saying a violation is only an act",
+   "An omission counts too.",
+   "الامتناع كمان انتهاك."
+  ],
+  [
+   "Filing torture under public freedoms",
+   "Torture is a violation of physical safety.",
+   "التعذيب من انتهاكات السلامة الجسدية."
+  ],
+  [
+   "Treating forced eviction as collective",
+   "It sits with the economic and social violations.",
+   "الإخلاء القسري من الاقتصادية والاجتماعية."
+  ],
+  [
+   "Expecting one level to fix it alone",
+   "National, international and individual levels work together.",
+   "التلات مستويات بيشتغلوا مع بعض."
+  ],
+  [
+   "Limiting violations to individuals",
+   "Collective violations target groups and communities.",
+   "الجماعية بتستهدف جماعات ومجتمعات."
+  ],
+  [
+   "Assuming the law alone prevents violations",
+   "Impunity and the absence of independent oversight let them repeat.",
+   "الإفلات من العقاب وغياب الرقابة بيخلواها تتكرر."
+  ]
+ ],
+ "flash": [
+  [
+   "What is a human rights violation?",
+   "إيه هو انتهاك حقوق الإنسان؟",
+   "An act or an omission by the state or its bodies that touches protected rights.",
+   "فعل أو امتناع من الدولة أو جهاتها بيمس الحقوق المحمية."
+  ],
+  [
+   "What are the four types?",
+   "إيه الأنواع الأربعة؟",
+   "Physical safety, public freedoms, economic and social, collective.",
+   "السلامة الجسدية، والحريات العامة، والاقتصادية والاجتماعية، والجماعية."
+  ],
+  [
+   "What is extrajudicial killing?",
+   "إيه القتل خارج القضاء؟",
+   "Taking a life outside the legal judicial procedures.",
+   "إزهاق روح خارج الإجراءات القضائية القانونية."
+  ],
+  [
+   "What are the reasons behind violations?",
+   "إيه أسباب الانتهاكات؟",
+   "No rule of law, impunity, crisis, and poverty.",
+   "غياب سيادة القانون، والإفلات من العقاب، والأزمة، والفقر."
+  ],
+  [
+   "What are the three levels of response?",
+   "إيه مستويات المواجهة التلاتة؟",
+   "National, international, individual.",
+   "وطني، ودولي، وفردي."
+  ],
+  [
+   "What is the individual's first weapon?",
+   "إيه سلاح الفرد الأول؟",
+   "Legal awareness.",
+   "الوعي القانوني."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A violation can be",
+   "qAr": "الانتهاك ممكن يكون",
+   "opts": [
+    "an omission only",
+    "an act or an omission",
+    "an act only",
+    "a personal opinion"
+   ],
+   "optAr": [
+    "امتناع فقط",
+    "فعل أو امتناع",
+    "فعل فقط",
+    "رأي شخصي"
+   ],
+   "a": 1,
+   "ex": "Both count as violations.",
+   "exAr": "الاتنين انتهاك."
+  },
+  {
+   "q": "Torture is a violation of",
+   "qAr": "التعذيب انتهاك لـ",
+   "opts": [
+    "economic rights",
+    "physical safety",
+    "collective rights",
+    "public freedoms"
+   ],
+   "optAr": [
+    "الحقوق الاقتصادية",
+    "السلامة الجسدية",
+    "الحقوق الجماعية",
+    "الحريات العامة"
+   ],
+   "a": 1,
+   "ex": "It attacks the body and the person.",
+   "exAr": "بيمس الجسد والشخص."
+  },
+  {
+   "q": "Enforced disappearance relates to",
+   "qAr": "الاختفاء القسري مرتبط بـ",
+   "opts": [
+    "hiding the fate or place of a detained person",
+    "forced eviction",
+    "compulsory education",
+    "press freedom"
+   ],
+   "optAr": [
+    "إخفاء مصير أو مكان محتجز",
+    "الإخلاء التعسفي",
+    "التعليم الإلزامي",
+    "حرية الصحافة"
+   ],
+   "a": 0,
+   "ex": "It is a physical safety violation.",
+   "exAr": "من انتهاكات السلامة الجسدية."
+  },
+  {
+   "q": "Censoring the press is a violation of",
+   "qAr": "الرقابة على الصحافة انتهاك لـ",
+   "opts": [
+    "economic rights",
+    "physical safety",
+    "public freedoms",
+    "collective rights"
+   ],
+   "optAr": [
+    "الحقوق الاقتصادية",
+    "السلامة الجسدية",
+    "الحريات العامة",
+    "الحقوق الجماعية"
+   ],
+   "a": 2,
+   "ex": "Expression belongs to public freedoms.",
+   "exAr": "التعبير من الحريات العامة."
+  },
+  {
+   "q": "Genocide is a",
+   "qAr": "الإبادة الجماعية",
+   "opts": [
+    "collective violation",
+    "economic violation",
+    "physical safety violation only",
+    "public freedom"
+   ],
+   "optAr": [
+    "انتهاك جماعي",
+    "انتهاك اقتصادي",
+    "انتهاك للسلامة الجسدية فقط",
+    "حرية عامة"
+   ],
+   "a": 0,
+   "ex": "It targets groups and communities.",
+   "exAr": "بتستهدف جماعات ومجتمعات."
+  },
+  {
+   "q": "Which is a national-level response?",
+   "qAr": "أنهي واحد مواجهة على المستوى الوطني؟",
+   "opts": [
+    "an independent judiciary and national institutions",
+    "reporting to treaty bodies",
+    "legal awareness only",
+    "the International Criminal Court"
+   ],
+   "optAr": [
+    "قضاء مستقل ومؤسسات وطنية",
+    "التقرير لهيئات المعاهدات",
+    "الوعي القانوني فقط",
+    "المحكمة الجنائية الدولية"
+   ],
+   "a": 0,
+   "ex": "Courts and national councils first.",
+   "exAr": "المحاكم والمجالس الوطنية الأول."
+  }
+ ]
 }
 };
