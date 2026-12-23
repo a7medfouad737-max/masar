@@ -35751,5 +35751,1773 @@ const LESSONS = {
    "exAr": "بيغذوا الحوض والرجلين."
   }
  ]
+},
+"anatomy-q1": {
+ "titleAr": "أناتومي — أسئلة العملي",
+ "detail": "Anatomy practical revision: 52 solved questions in five stations, blood vessels, veins of the arm, histology and the microscope, the aorta in depth, and venipuncture, with the answer hidden until tapped",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Practical revision: every question of the anatomy practical sheet solved, 52 in order across five stations. Each card keeps its options and hides the answer until you tap it, so you can try first and compare after.",
+   "ar": "مراجعة العملي: كل أسئلة شيت العملي محلولة، ٥٢ سؤال بالترتيب على خمس محطات. كل كارت فيه اختياراته والإجابة مخفية لحد ما تضغط عليه، فجرّب الأول وقارن بعدها."
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The five stations",
+     "المحطات الخمسة",
+     "Blood vessels, veins of the arm, histology and the microscope, the aorta in depth, then venipuncture",
+     "الأوعية الدموية، وأوردة الذراع، والأنسجة والميكروسكوب، والأورطي بالتفصيل، وبعدها سحب الدم"
+    ],
+    [
+     "How to use it",
+     "إزاي تستخدمه",
+     "Read the question and pick an answer before tapping, then open the card and read the reason",
+     "اقرأ السؤال واختار إجابة قبل ما تضغط، وبعدها افتح الكارت واقرأ السبب"
+    ],
+    [
+     "Note on numbering",
+     "ملاحظة على الترقيم",
+     "Number 12 is missing from the sheet, so the count stops at 52 questions",
+     "رقم 12 ناقص في الملف، فالعدد الكلي 52 سؤال"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Station 1 · blood vessels",
+   "ar": "المحطة 1 · الأوعية الدموية"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "Which blood vessels carry blood away from the heart?",
+   "qAr": "أنهي أوعية بتنقل الدم بعيدًا عن القلب؟",
+   "opts": [
+    [
+     "A",
+     "Veins",
+     "أوردة"
+    ],
+    [
+     "B",
+     "Arteries",
+     "شرايين"
+    ],
+    [
+     "C",
+     "Capillaries",
+     "شعيرات دموية"
+    ],
+    [
+     "D",
+     "Venules",
+     "أوردة صغيرة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Arteries",
+   "ex": "Arteries carry blood away from the heart to the whole body.",
+   "exAr": "الشرايين (Arteries) بتنقل الدم من القلب للجسم كله."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "Which vessels have the thinnest wall?",
+   "qAr": "أنهي وعاء جداره أرق؟",
+   "opts": [
+    [
+     "A",
+     "Arteries",
+     "شرايين"
+    ],
+    [
+     "B",
+     "Veins",
+     "أوردة"
+    ],
+    [
+     "C",
+     "Capillaries",
+     "شعيرات دموية"
+    ],
+    [
+     "D",
+     "Arterioles",
+     "شرايين صغيرة"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Capillaries",
+   "ex": "The capillary wall is a single endothelial layer, so exchange happens easily.",
+   "exAr": "جدار الشعيرة طبقة واحدة (endothelium) عشان التبادل يحصل بسهولة."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Capillaries function mainly in:",
+   "qAr": "وظيفة الشعيرات الأساسية:",
+   "opts": [
+    [
+     "A",
+     "Pumping blood",
+     "ضخ الدم"
+    ],
+    [
+     "B",
+     "Carrying blood back to the heart",
+     "إرجاع الدم للقلب"
+    ],
+    [
+     "C",
+     "Carrying blood away from the heart",
+     "نقل الدم بعيد عن القلب"
+    ],
+    [
+     "D",
+     "Exchange of gases and nutrients",
+     "تبادل الغازات والمواد الغذائية"
+    ]
+   ],
+   "a": "D",
+   "steps": [],
+   "ansText": "Exchange of gases and nutrients",
+   "ex": "Capillaries are the thinnest vessel, so gases and nutrients are exchanged between blood and tissue there.",
+   "exAr": "الشعيرات أرق وعاء، فبين الدم والأنسجة بيحصل فيها تبادل الغازات والمواد الغذائية."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "The aorta arises from which heart chamber?",
+   "qAr": "الأورطي (Aorta) بيطلع من أنهي حجرة في القلب؟",
+   "opts": [
+    [
+     "A",
+     "Right atrium",
+     "الأذين الأيمن"
+    ],
+    [
+     "B",
+     "Right ventricle",
+     "البطين الأيمن"
+    ],
+    [
+     "C",
+     "Left atrium",
+     "الأذين الأيسر"
+    ],
+    [
+     "D",
+     "Left ventricle",
+     "البطين الأيسر"
+    ]
+   ],
+   "a": "D",
+   "steps": [],
+   "ansText": "Left ventricle",
+   "ex": "The aorta takes oxygenated blood from the left ventricle.",
+   "exAr": "الأورطي بياخد الدم المؤكسج من البطين الأيسر (Left ventricle)."
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "The largest artery in the human body is:",
+   "qAr": "أكبر شريان في جسم الإنسان:",
+   "opts": [
+    [
+     "A",
+     "Pulmonary artery",
+     "الشريان الرئوي"
+    ],
+    [
+     "B",
+     "Aorta",
+     "الأورطي"
+    ],
+    [
+     "C",
+     "Subclavian artery",
+     "الشريان تحت الترقوة"
+    ],
+    [
+     "D",
+     "Carotid artery",
+     "الشريان السباتي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Aorta",
+   "ex": "The aorta is the largest artery in the body.",
+   "exAr": "الأورطي (Aorta) هو أكبر شريان في الجسم."
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "The blood in the aorta is:",
+   "qAr": "الدم اللي جوه الأورطي:",
+   "opts": [
+    [
+     "A",
+     "Deoxygenated",
+     "غير مؤكسج"
+    ],
+    [
+     "B",
+     "Mixed",
+     "مختلط"
+    ],
+    [
+     "C",
+     "Oxygenated",
+     "مؤكسج"
+    ],
+    [
+     "D",
+     "Has no oxygen",
+     "مفيهوش أكسجين"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Oxygenated",
+   "ex": "The aorta carries oxygenated blood that comes from the lungs through the left ventricle.",
+   "exAr": "الأورطي شايل دم مؤكسج جاي من الرئتين عن طريق البطين الأيسر."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "The aortic arch supplies blood to:",
+   "qAr": "قوس الأورطي بيغذّي:",
+   "opts": [
+    [
+     "A",
+     "Abdomen",
+     "البطن"
+    ],
+    [
+     "B",
+     "Head, neck &amp; upper limbs",
+     "الرأس والرقبة والأطراف العلوية"
+    ],
+    [
+     "C",
+     "Kidneys",
+     "الكلى"
+    ],
+    [
+     "D",
+     "Heart",
+     "القلب"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Head, neck &amp; upper limbs",
+   "ex": "The arch gives branches to the head, neck and arms: brachiocephalic, common carotid and subclavian.",
+   "exAr": "قوس الأورطي بيدّي فروع للرأس والرقبة والذراعين (brachiocephalic و common carotid و subclavian)."
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "Which vessel is less muscular and more stretchy?",
+   "qAr": "أنهي وعاء أقل عضلية وأكثر مطاطية؟",
+   "opts": [
+    [
+     "A",
+     "Vein",
+     "الوريد"
+    ],
+    [
+     "B",
+     "Artery",
+     "الشريان"
+    ],
+    [
+     "C",
+     "Capillary",
+     "الشعيرة"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Vein",
+   "ex": "Veins have less muscle and more elastic tissue, which lets them hold the blood returning to the heart.",
+   "exAr": "الأوردة جدارها أقل عضلية وأكثر مطاطية، وده بيسمح لها تستوعب الدم الراجع للقلب."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "The thoracic aorta supplies:",
+   "qAr": "الأورطي الصدري بيغذّي:",
+   "opts": [
+    [
+     "A",
+     "Arms",
+     "الذراعين"
+    ],
+    [
+     "B",
+     "Chest structures",
+     "تراكيب الصدر"
+    ],
+    [
+     "C",
+     "Abdomen",
+     "البطن"
+    ],
+    [
+     "D",
+     "Brain",
+     "المخ"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Chest structures",
+   "ex": "The thoracic aorta supplies the structures of the chest.",
+   "exAr": "الأورطي الصدري (thoracic aorta) بيمدّ تراكيب الصدر."
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "Which artery supplies the myocardium?",
+   "qAr": "أنهي شريان بيغذّي عضلة القلب (myocardium)؟",
+   "opts": [
+    [
+     "A",
+     "Carotid artery",
+     "الشريان السباتي"
+    ],
+    [
+     "B",
+     "Coronary arteries",
+     "الشرايين التاجية"
+    ],
+    [
+     "C",
+     "Renal artery",
+     "الشريان الكلوي"
+    ],
+    [
+     "D",
+     "Subclavian artery",
+     "الشريان تحت الترقوة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Coronary arteries",
+   "ex": "The coronary arteries are the vessels that feed the myocardium.",
+   "exAr": "الشرايين التاجية (coronary arteries) هي اللي بتغذّي myocardium."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "Veins carry blood generally:",
+   "qAr": "الأوردة بصفة عامة بتنقل الدم:",
+   "opts": [
+    [
+     "A",
+     "Away from the heart",
+     "بعيد عن القلب"
+    ],
+    [
+     "B",
+     "Towards the heart",
+     "ناحية القلب"
+    ],
+    [
+     "C",
+     "Within the lungs",
+     "جوه الرئتين"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Towards the heart",
+   "ex": "Veins carry blood back toward the heart, and arteries carry it away.",
+   "exAr": "الأوردة بترجّع الدم ناحية القلب، والشرايين هي اللي بتاخده بعيد."
+  },
+  {
+   "t": "h",
+   "en": "Station 2 · veins of the arm",
+   "ar": "المحطة 2 · أوردة الذراع"
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "The superficial veins are located:",
+   "qAr": "الأوردة السطحية موجودة:",
+   "opts": [
+    [
+     "A",
+     "Deep inside muscles",
+     "جوه العضلات"
+    ],
+    [
+     "B",
+     "Close to arteries",
+     "جنب الشرايين"
+    ],
+    [
+     "C",
+     "Closer to the skin surface",
+     "قريبة من سطح الجلد"
+    ],
+    [
+     "D",
+     "Only in the lower limb",
+     "في الطرف السفلي بس"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Closer to the skin surface",
+   "ex": "The name says it: superficial means close to the skin surface.",
+   "exAr": "الاسم نفسه بيقول: superficial يعني قريبة من سطح الجلد."
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "Deep veins are characterized by:",
+   "qAr": "الأوردة العميقة صفتها إنها:",
+   "opts": [
+    [
+     "A",
+     "Running alone",
+     "ماشية لوحدها"
+    ],
+    [
+     "B",
+     "Being superficial",
+     "سطحية"
+    ],
+    [
+     "C",
+     "Accompanying arteries",
+     "ماشية مع الشرايين"
+    ],
+    [
+     "D",
+     "Not having valves",
+     "مفيهاش صمامات"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Accompanying arteries",
+   "ex": "Deep veins run with the arteries (accompanying arteries).",
+   "exAr": "الأوردة العميقة بتمشي مع الشرايين (accompanying arteries)."
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "Perforating veins connect:",
+   "qAr": "الأوردة الثاقبة (perforating veins) بتربط:",
+   "opts": [
+    [
+     "A",
+     "Arteries to veins",
+     "شرايين بأوردة"
+    ],
+    [
+     "B",
+     "Veins to capillaries",
+     "أوردة بشعيرات"
+    ],
+    [
+     "C",
+     "Superficial veins with deep veins",
+     "أوردة سطحية بأوردة عميقة"
+    ],
+    [
+     "D",
+     "Two superficial veins",
+     "وريدين سطحيين"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Superficial veins with deep veins",
+   "ex": "A perforating vein passes through the fascia and connects the superficial system with the deep one.",
+   "exAr": "الوريد الثاقب بيعدّي في اللفافة (fascia) ويربط السطحي بالعميق."
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "The vein on the lateral (thumb) side of the arm is:",
+   "qAr": "الوريد اللي على الناحية الوحشية (ناحية الإبهام) في الذراع:",
+   "opts": [
+    [
+     "A",
+     "Basilic vein",
+     "الوريد البازيلي"
+    ],
+    [
+     "B",
+     "Cephalic vein",
+     "الوريد الرأسي (cephalic)"
+    ],
+    [
+     "C",
+     "Median cubital vein",
+     "الوريد المتوسط المرفقي"
+    ],
+    [
+     "D",
+     "Radial vein",
+     "الوريد الكعبري"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Cephalic vein",
+   "ex": "Cephalic is on the lateral side, the thumb side.",
+   "exAr": "Cephalic على الناحية الوحشية lateral = ناحية الإبهام."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "The basilic vein is located on the:",
+   "qAr": "الوريد البازيلي موجود في:",
+   "opts": [
+    [
+     "A",
+     "Thumb side of the arm",
+     "ناحية الإبهام"
+    ],
+    [
+     "B",
+     "Posterior arm",
+     "خلف الذراع"
+    ],
+    [
+     "C",
+     "Medial (little finger) side of the arm",
+     "الناحية الإنسية (ناحية الخنصر)"
+    ],
+    [
+     "D",
+     "Back of the elbow",
+     "ظهر الكوع"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Medial (little finger) side of the arm",
+   "ex": "Basilic is on the medial side, the little-finger side.",
+   "exAr": "Basilic على الناحية الإنسية medial، أي ناحية الخنصر."
+  },
+  {
+   "t": "h",
+   "en": "Station 3 · histology and the microscope",
+   "ar": "المحطة 3 · الأنسجة والميكروسكوب"
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "Histology is mainly concerned with the examination of:",
+   "qAr": "علم الأنسجة (Histology) بيهتم أساسًا بفحص:",
+   "opts": [
+    [
+     "A",
+     "Organs only",
+     "الأعضاء بس"
+    ],
+    [
+     "B",
+     "Normal tissues",
+     "الأنسجة الطبيعية"
+    ],
+    [
+     "C",
+     "Bones only",
+     "العظام بس"
+    ],
+    [
+     "D",
+     "Body movements",
+     "حركة الجسم"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Normal tissues",
+   "ex": "Histology is the study of tissues and relies on the microscope to examine normal tissue.",
+   "exAr": "Histology = علم الأنسجة، وبيعتمد على الميكروسكوب في فحص الأنسجة الطبيعية."
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "Which of the following best describes a microscope?",
+   "qAr": "أنهي وصف يناسب الميكروسكوب؟",
+   "opts": [
+    [
+     "A",
+     "An instrument used to measure body temperature",
+     "جهاز لقياس درجة حرارة الجسم"
+    ],
+    [
+     "B",
+     "An instrument used to make small objects visible by magnification",
+     "جهاز بيكبّر الأجسام الصغيرة فتبان"
+    ],
+    [
+     "C",
+     "An instrument used to examine blood pressure",
+     "جهاز لفحص ضغط الدم"
+    ],
+    [
+     "D",
+     "An instrument used to measure tissue weight",
+     "جهاز لوزن الأنسجة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "An instrument used to make small objects visible by magnification",
+   "ex": "A microscope magnifies small objects so they can be seen and examined.",
+   "exAr": "الميكروسكوب بيكبّر الأجسام الصغيرة (magnification) عشان تبان وتتفحص."
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "A medical laboratory technician wants to identify bacteria in a sample. Which instrument is most suitable?",
+   "qAr": "فني معمل عايز يتعرّف على البكتيريا في عيّنة. أنهي جهاز أنسب؟",
+   "opts": [
+    [
+     "A",
+     "Thermometer",
+     "ترمومتر"
+    ],
+    [
+     "B",
+     "Microscope",
+     "ميكروسكوب"
+    ],
+    [
+     "C",
+     "Stethoscope",
+     "سماعة طبية"
+    ],
+    [
+     "D",
+     "Centrifuge",
+     "جهاز طرد مركزي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Microscope",
+   "ex": "Bacteria are far too small, so they need microscope magnification to be seen.",
+   "exAr": "البكتيريا صغيرة جدًا، فمحتاجة تكبير الميكروسكوب عشان تتشاف."
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "Which of the following is NOT mentioned as a use of microscopy?",
+   "qAr": "أنهي واحد مش من استخدامات الميكروسكوب؟",
+   "opts": [
+    [
+     "A",
+     "Observing cells and tissues",
+     "فحص الخلايا والأنسجة"
+    ],
+    [
+     "B",
+     "Identifying parasites",
+     "التعرّف على الطفيليات"
+    ],
+    [
+     "C",
+     "Measuring blood pressure",
+     "قياس ضغط الدم"
+    ],
+    [
+     "D",
+     "Detecting abnormalities in tissue samples",
+     "كشف الشذوذ في العينات"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Measuring blood pressure",
+   "ex": "Blood pressure is measured with a pressure cuff, not a microscope. The question says NOT, so we look for the wrong use.",
+   "exAr": "ضغط الدم بيتقاس بجهاز ضغط، مش بالميكروسكوب. والسؤال NOT يعني بندوّر على الغلط."
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "Which group contains only optical parts of a light microscope?",
+   "qAr": "أنهي مجموعة كلها أجزاء بصرية (optical) في الميكروسكوب الضوئي؟",
+   "opts": [
+    [
+     "A",
+     "Eyepiece, objective lenses, condenser, diaphragm",
+     "العينية والعدسات الشيئية والمكثّف والحجاب"
+    ],
+    [
+     "B",
+     "Stage, arm, base, head",
+     "المسرح والذراع والقاعدة والرأس"
+    ],
+    [
+     "C",
+     "Lamp, base, stage, clips",
+     "المصباح والقاعدة والمسرح والمشابك"
+    ],
+    [
+     "D",
+     "Fine adjustment, coarse adjustment, arm, base",
+     "الضبط الدقيق والضبط الخشن والذراع والقاعدة"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Eyepiece, objective lenses, condenser, diaphragm",
+   "ex": "The optical parts magnify and control the light: eyepiece, objectives, condenser and diaphragm.",
+   "exAr": "القطع البصرية هي اللي بتكبّر وتظبط الضوء: eyepiece + objectives + condenser + diaphragm."
+  },
+  {
+   "t": "qa",
+   "n": 23,
+   "q": "The eyepiece is also known as the:",
+   "qAr": "العينية (eyepiece) اسمها كمان:",
+   "opts": [
+    [
+     "A",
+     "Condenser lens",
+     "عدسة المكثّف"
+    ],
+    [
+     "B",
+     "Ocular lens",
+     "العدسة العينية (ocular)"
+    ],
+    [
+     "C",
+     "Objective lens",
+     "العدسة الشيئية"
+    ],
+    [
+     "D",
+     "Iris",
+     "القزحية"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Ocular lens",
+   "ex": "The eyepiece is the ocular lens; it magnifies the image coming up from the objective.",
+   "exAr": "Eyepiece = ocular lens، وهي اللي بتكبّر الصورة اللي جاية من objective."
+  },
+  {
+   "t": "qa",
+   "n": 24,
+   "q": "Which microscope part is associated with controlling light?",
+   "qAr": "أنهي جزء في الميكروسكوب بيتحكم في الضوء؟",
+   "opts": [
+    [
+     "A",
+     "Stage clips",
+     "مشابك المسرح"
+    ],
+    [
+     "B",
+     "Diaphragm",
+     "الحجاب (diaphragm)"
+    ],
+    [
+     "C",
+     "Arm",
+     "الذراع"
+    ],
+    [
+     "D",
+     "Base",
+     "القاعدة"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Diaphragm",
+   "ex": "The diaphragm is an adjustable opening that controls how much light enters.",
+   "exAr": "الـ diaphragm فتحة متغيّرة بتظبط كمية الضوء الداخلة."
+  },
+  {
+   "t": "qa",
+   "n": 25,
+   "q": "Which of the following belongs to the illumination system?",
+   "qAr": "أنهي واحد من نظام الإضاءة (illumination)؟",
+   "opts": [
+    [
+     "A",
+     "Objective lens",
+     "العدسة الشيئية"
+    ],
+    [
+     "B",
+     "Condenser lens",
+     "عدسة المكثّف"
+    ],
+    [
+     "C",
+     "Light source",
+     "مصدر الضوء"
+    ],
+    [
+     "D",
+     "Eyepiece",
+     "العينية"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Light source",
+   "ex": "The illumination system starts with the light source. The file itself lists the condenser with the optical parts in Q22, so the answer here is the light source.",
+   "exAr": "نظام الإضاءة أساسه مصدر الضوء (light source). والملف نفسه بيحط الـ condenser مع القطع البصرية في سؤال ٢٢، فالإجابة هنا مصدر الضوء."
+  },
+  {
+   "t": "qa",
+   "n": 26,
+   "q": "Which part supports the slide during microscopic examination?",
+   "qAr": "أنهي جزء بيحمل السلايد وقت الفحص؟",
+   "opts": [
+    [
+     "A",
+     "Stage",
+     "المسرح (stage)"
+    ],
+    [
+     "B",
+     "Head",
+     "الرأس"
+    ],
+    [
+     "C",
+     "Arm",
+     "الذراع"
+    ],
+    [
+     "D",
+     "Revolving nosepiece",
+     "الحامل الدوّار"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Stage",
+   "ex": "The stage is the flat surface the slide sits on.",
+   "exAr": "الـ stage هو السطح اللي السلايد بيتحط عليه."
+  },
+  {
+   "t": "qa",
+   "n": 27,
+   "q": "Which pair is responsible for adjustment during focusing?",
+   "qAr": "أنهي زوج مسؤول عن الضبط وقت التركيز (focusing)؟",
+   "opts": [
+    [
+     "A",
+     "Arm and base",
+     "الذراع والقاعدة"
+    ],
+    [
+     "B",
+     "Coarse and fine adjustment knobs",
+     "بكّات الضبط الخشن والدقيق"
+    ],
+    [
+     "C",
+     "Eyepiece and condenser",
+     "العينية والمكثّف"
+    ],
+    [
+     "D",
+     "Stage and stage clips",
+     "المسرح والمشابك"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Coarse and fine adjustment knobs",
+   "ex": "The coarse adjustment makes the big moves, and the fine adjustment sharpens the image.",
+   "exAr": "الـ coarse adjustment للحركة الكبيرة، والـ fine adjustment للضبط الدقيق للصورة."
+  },
+  {
+   "t": "qa",
+   "n": 28,
+   "q": "Which of the following is classified as a mechanical part?",
+   "qAr": "أنهي واحد بيتصنّف جزء ميكانيكي؟",
+   "opts": [
+    [
+     "A",
+     "Diaphragm",
+     "الحجاب"
+    ],
+    [
+     "B",
+     "Objective lens",
+     "العدسة الشيئية"
+    ],
+    [
+     "C",
+     "Stage clips",
+     "مشابك المسرح"
+    ],
+    [
+     "D",
+     "Eyepiece",
+     "العينية"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Stage clips",
+   "ex": "Stage clips are a mechanical part: they hold the slide.",
+   "exAr": "Stage clips من الأجزاء الميكانيكية (بتثبّت السلايد)."
+  },
+  {
+   "t": "qa",
+   "n": 29,
+   "q": "Which part is used to change the objective lens?",
+   "qAr": "أنهي جزء بيستخدم لتغيير العدسة الشيئية؟",
+   "opts": [
+    [
+     "A",
+     "Head",
+     "الرأس"
+    ],
+    [
+     "B",
+     "Revolving nosepiece",
+     "الحامل الدوّار"
+    ],
+    [
+     "C",
+     "Stage",
+     "المسرح"
+    ],
+    [
+     "D",
+     "Arm",
+     "الذراع"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Revolving nosepiece",
+   "ex": "The revolving nosepiece turns the objectives so you can select another one.",
+   "exAr": "الـ revolving nosepiece بيلف بالعدسات عشان تختار objective تانية."
+  },
+  {
+   "t": "qa",
+   "n": 30,
+   "q": "Which of the following pairs is incorrectly matched?",
+   "qAr": "أنهي زوج متطابق غلط؟",
+   "opts": [
+    [
+     "A",
+     "Light source – Illumination",
+     "مصدر الضوء – إضاءة"
+    ],
+    [
+     "B",
+     "Eyepiece – Optical",
+     "العينية – بصري"
+    ],
+    [
+     "C",
+     "Base – Mechanical",
+     "القاعدة – ميكانيكي"
+    ],
+    [
+     "D",
+     "Stage clips – Optical",
+     "مشابك المسرح – بصري"
+    ]
+   ],
+   "a": "D",
+   "steps": [],
+   "ansText": "Stage clips – Optical",
+   "ex": "Stage clips are mechanical (they hold the slide), not optical. That is the odd pair.",
+   "exAr": "Stage clips ميكانيكية (بتثبّت السلايد)، مش بصرية. ده الزوج الغلط."
+  },
+  {
+   "t": "qa",
+   "n": 31,
+   "q": "Microscopy can help detect abnormalities in which clinical samples?",
+   "qAr": "الميكروسكوب بيساعد نكشف الشذوذ في أنهي عينات إكلينيكية؟",
+   "opts": [
+    [
+     "A",
+     "Blood smears and urine sediments",
+     "مسحات الدم ورواسب البول"
+    ],
+    [
+     "B",
+     "Heart rate only",
+     "معدل ضربات القلب بس"
+    ],
+    [
+     "C",
+     "Blood pressure only",
+     "ضغط الدم بس"
+    ],
+    [
+     "D",
+     "Body temperature",
+     "درجة حرارة الجسم"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Blood smears and urine sediments",
+   "ex": "Blood smears and urine sediments are samples examined under the microscope.",
+   "exAr": "مسحات الدم (blood smears) ورواسب البول (urine sediments) عينات بتتفحص بالميكروسكوب."
+  },
+  {
+   "t": "qa",
+   "n": 32,
+   "q": "Which statement about microscope components is CORRECT?",
+   "qAr": "أنهي جملة عن أجزاء الميكروسكوب صحيحة؟",
+   "opts": [
+    [
+     "A",
+     "The base is an optical part.",
+     "القاعدة جزء بصري."
+    ],
+    [
+     "B",
+     "The condenser is a mechanical part.",
+     "المكثّف جزء ميكانيكي."
+    ],
+    [
+     "C",
+     "The arm is a mechanical part.",
+     "الذراع جزء ميكانيكي."
+    ],
+    [
+     "D",
+     "The eyepiece is a mechanical part.",
+     "العينية جزء ميكانيكي."
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "The arm is a mechanical part.",
+   "ex": "The arm is one of the mechanical parts that support and control the microscope.",
+   "exAr": "الذراع (arm) من الأجزاء الميكانيكية اللي بتحمل وتتحكم في الميكروسكوب."
+  },
+  {
+   "t": "h",
+   "en": "Station 4 · the aorta in depth",
+   "ar": "المحطة 4 · الأورطي بالتفصيل"
+  },
+  {
+   "t": "qa",
+   "n": 33,
+   "q": "The aorta is considered the largest artery in the body. It arises from the:",
+   "qAr": "الأورطي أكبر شريان في الجسم، وبيطلع من:",
+   "opts": [
+    [
+     "A",
+     "Right atrium",
+     "الأذين الأيمن"
+    ],
+    [
+     "B",
+     "Right ventricle",
+     "البطين الأيمن"
+    ],
+    [
+     "C",
+     "Left atrium",
+     "الأذين الأيسر"
+    ],
+    [
+     "D",
+     "Left ventricle",
+     "البطين الأيسر"
+    ]
+   ],
+   "a": "D",
+   "steps": [],
+   "ansText": "Left ventricle",
+   "ex": "The aorta leaves the left ventricle.",
+   "exAr": "الأورطي بيطلع من البطين الأيسر (left ventricle)."
+  },
+  {
+   "t": "qa",
+   "n": 34,
+   "q": "What is the main function of the aorta?",
+   "qAr": "الوظيفة الأساسية للأورطي؟",
+   "opts": [
+    [
+     "A",
+     "Distributes deoxygenated blood to the lungs",
+     "توزيع دم غير مؤكسج على الرئتين"
+    ],
+    [
+     "B",
+     "Distributes oxygenated blood to all parts of the body",
+     "توزيع دم مؤكسج على الجسم كله"
+    ],
+    [
+     "C",
+     "Receives blood from the vena cava",
+     "استقبال الدم من الوريد الأجوف"
+    ],
+    [
+     "D",
+     "Supplies blood only to the heart",
+     "تغذية القلب بس"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Distributes oxygenated blood to all parts of the body",
+   "ex": "The aorta distributes oxygenated blood to the whole body.",
+   "exAr": "الأورطي بيوزّع الدم المؤكسج على الجسم كله."
+  },
+  {
+   "t": "qa",
+   "n": 35,
+   "q": "Which sequence represents the four sections of the aorta correctly?",
+   "qAr": "أنهي ترتيب صحيح لأقسام الأورطي الأربعة؟",
+   "opts": [
+    [
+     "A",
+     "Aortic arch → Ascending → Abdominal → Thoracic",
+     "القوس ثم الصاعد ثم البطني ثم الصدري"
+    ],
+    [
+     "B",
+     "Ascending → Aortic arch → Thoracic → Abdominal",
+     "الصاعد ثم القوس ثم الصدري ثم البطني"
+    ],
+    [
+     "C",
+     "Thoracic → Ascending → Aortic arch → Abdominal",
+     "الصدري ثم الصاعد ثم القوس ثم البطني"
+    ],
+    [
+     "D",
+     "Ascending → Thoracic → Abdominal → Aortic arch",
+     "الصاعد ثم الصدري ثم البطني ثم القوس"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Ascending → Aortic arch → Thoracic → Abdominal",
+   "ex": "In order from the heart downward: ascending, aortic arch, thoracic, abdominal.",
+   "exAr": "الترتيب من القلب للأسفل: ascending ← aortic arch ← thoracic ← abdominal."
+  },
+  {
+   "t": "qa",
+   "n": 36,
+   "q": "Which part of the aorta supplies blood to the heart?",
+   "qAr": "أنهي جزء من الأورطي بيغذّي القلب؟",
+   "opts": [
+    [
+     "A",
+     "Abdominal aorta",
+     "الأورطي البطني"
+    ],
+    [
+     "B",
+     "Thoracic aorta",
+     "الأورطي الصدري"
+    ],
+    [
+     "C",
+     "Ascending aorta",
+     "الأورطي الصاعد"
+    ],
+    [
+     "D",
+     "Aortic arch",
+     "قوس الأورطي"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Ascending aorta",
+   "ex": "The ascending aorta gives off the coronary arteries to the heart.",
+   "exAr": "الأورطي الصاعد هو اللي بيطلّع coronary arteries للقلب."
+  },
+  {
+   "t": "qa",
+   "n": 37,
+   "q": "Which section of the aorta supplies blood to the head, neck, and arms?",
+   "qAr": "أنهي جزء من الأورطي بيغذّي الرأس والرقبة والذراعين؟",
+   "opts": [
+    [
+     "A",
+     "Ascending aorta",
+     "الأورطي الصاعد"
+    ],
+    [
+     "B",
+     "Aortic arch",
+     "قوس الأورطي"
+    ],
+    [
+     "C",
+     "Thoracic aorta",
+     "الأورطي الصدري"
+    ],
+    [
+     "D",
+     "Abdominal aorta",
+     "الأورطي البطني"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Aortic arch",
+   "ex": "The arch gives the brachiocephalic, common carotid and subclavian arteries.",
+   "exAr": "قوس الأورطي بيدّي brachiocephalic و common carotid و subclavian."
+  },
+  {
+   "t": "qa",
+   "n": 38,
+   "q": "The ascending aorta gives rise to which arteries?",
+   "qAr": "الأورطي الصاعد بيطلّع أنهي شرايين؟",
+   "opts": [
+    [
+     "A",
+     "Right and left common carotid arteries",
+     "الشريانين السباتيين الأيمن والأيسر"
+    ],
+    [
+     "B",
+     "Right and left subclavian arteries",
+     "الشريانين تحت الترقوة"
+    ],
+    [
+     "C",
+     "Right and left coronary arteries",
+     "الشرايين التاجية اليمين والشمال"
+    ],
+    [
+     "D",
+     "Pulmonary arteries",
+     "الشرايين الرئوية"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Right and left coronary arteries",
+   "ex": "The ascending aorta gives off the coronary arteries that feed the myocardium.",
+   "exAr": "الأورطي الصاعد بيطلّع coronary arteries اللي بتغذّي myocardium."
+  },
+  {
+   "t": "qa",
+   "n": 39,
+   "q": "The coronary arteries supply blood to the:",
+   "qAr": "الشرايين التاجية بتغذّي:",
+   "opts": [
+    [
+     "A",
+     "Myocardium",
+     "عضلة القلب"
+    ],
+    [
+     "B",
+     "Brain",
+     "المخ"
+    ],
+    [
+     "C",
+     "Lungs",
+     "الرئتين"
+    ],
+    [
+     "D",
+     "Abdominal organs",
+     "أعضاء البطن"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Myocardium",
+   "ex": "The coronary arteries supply the heart muscle (myocardium).",
+   "exAr": "الشرايين التاجية بتغذّي عضلة القلب (myocardium)."
+  },
+  {
+   "t": "qa",
+   "n": 40,
+   "q": "Which artery arises from the aortic arch and divides into the right common carotid and right subclavian arteries?",
+   "qAr": "أنهي شريان بيطلع من قوس الأورطي وينقسم للسباتي الأيمن وتحت الترقوة اليمين؟",
+   "opts": [
+    [
+     "A",
+     "Left coronary artery",
+     "الشريان التاجي الأيسر"
+    ],
+    [
+     "B",
+     "Brachiocephalic trunk",
+     "الجذع العضدي الرأسي"
+    ],
+    [
+     "C",
+     "Abdominal aorta",
+     "الأورطي البطني"
+    ],
+    [
+     "D",
+     "Thoracic aorta",
+     "الأورطي الصدري"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Brachiocephalic trunk",
+   "ex": "The brachiocephalic trunk leaves the arch and divides into the right common carotid and right subclavian.",
+   "exAr": "الـ brachiocephalic trunk بيطلع من القوس وينقسم لـ right common carotid و right subclavian."
+  },
+  {
+   "t": "qa",
+   "n": 41,
+   "q": "Which branch supplies the right side of the head and neck?",
+   "qAr": "أنهي فرع بيغذّي الناحية اليمين من الرأس والرقبة؟",
+   "opts": [
+    [
+     "A",
+     "Right subclavian artery",
+     "تحت الترقوة اليمين"
+    ],
+    [
+     "B",
+     "Left common carotid artery",
+     "السباتي الأيسر"
+    ],
+    [
+     "C",
+     "Right common carotid artery",
+     "السباتي الأيمن"
+    ],
+    [
+     "D",
+     "Left coronary artery",
+     "التاجي الأيسر"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Right common carotid artery",
+   "ex": "The right common carotid goes to the right side of the head and neck.",
+   "exAr": "السباتي الأيمن (right common carotid) بيروح للرأس والرقبة على اليمين."
+  },
+  {
+   "t": "qa",
+   "n": 42,
+   "q": "Which artery supplies the right upper limb?",
+   "qAr": "أنهي شريان بيغذّي الطرف العلوي اليمين؟",
+   "opts": [
+    [
+     "A",
+     "Right common carotid artery",
+     "السباتي الأيمن"
+    ],
+    [
+     "B",
+     "Brachiocephalic trunk → Right subclavian artery",
+     "الجذع العضدي الرأسي ثم تحت الترقوة اليمين"
+    ],
+    [
+     "C",
+     "Left coronary artery",
+     "التاجي الأيسر"
+    ],
+    [
+     "D",
+     "Thoracic aorta",
+     "الأورطي الصدري"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Brachiocephalic trunk → Right subclavian artery",
+   "ex": "The brachiocephalic gives the right subclavian, and the subclavian is what goes to the right upper limb.",
+   "exAr": "الـ brachiocephalic بيدّي right subclavian، والـ subclavian هو اللي بيروح للطرف العلوي اليمين."
+  },
+  {
+   "t": "qa",
+   "n": 43,
+   "q": "Which of the following correctly matches the aortic section with its supplied region?",
+   "qAr": "أنهي تطابق صح بين جزء الأورطي والمنطقة اللي بيغذّيها؟",
+   "opts": [
+    [
+     "A",
+     "Thoracic aorta – Abdomen",
+     "الصدري – البطن"
+    ],
+    [
+     "B",
+     "Abdominal aorta – Chest",
+     "البطني – الصدر"
+    ],
+    [
+     "C",
+     "Aortic arch – Head, neck and arms",
+     "القوس – الرأس والرقبة والذراعين"
+    ],
+    [
+     "D",
+     "Ascending aorta – Lower limbs",
+     "الصاعد – الطرف السفلي"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Aortic arch – Head, neck and arms",
+   "ex": "The aortic arch does supply the head, neck and arms.",
+   "exAr": "قوس الأورطي فعلاً بيغذّي الرأس والرقبة والذراعين."
+  },
+  {
+   "t": "qa",
+   "n": 44,
+   "q": "A problem affects the blood supply to the myocardium. Which section of the aorta is most directly associated with the coronary arteries?",
+   "qAr": "مشكلة أثرت على تدفق الدم لعضلة القلب. أنهي جزء من الأورطي ليه علاقة مباشرة بالشرايين التاجية؟",
+   "opts": [
+    [
+     "A",
+     "Ascending aorta",
+     "الأورطي الصاعد"
+    ],
+    [
+     "B",
+     "Aortic arch",
+     "قوس الأورطي"
+    ],
+    [
+     "C",
+     "Thoracic aorta",
+     "الأورطي الصدري"
+    ],
+    [
+     "D",
+     "Abdominal aorta",
+     "الأورطي البطني"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Ascending aorta",
+   "ex": "The coronary arteries arise from the ascending aorta, so a problem there affects the heart muscle.",
+   "exAr": "coronary arteries بتطلع من الأورطي الصاعد، فأي مشكلة هناك بتمس عضلة القلب."
+  },
+  {
+   "t": "qa",
+   "n": 45,
+   "q": "Which statement about the brachiocephalic trunk is CORRECT?",
+   "qAr": "أنهي جملة عن الجذع العضدي الرأسي صحيحة؟",
+   "opts": [
+    [
+     "A",
+     "It arises from the ascending aorta.",
+     "بيطلع من الأورطي الصاعد."
+    ],
+    [
+     "B",
+     "It divides into the right common carotid and right subclavian arteries.",
+     "بينقسم للسباتي الأيمن وتحت الترقوة اليمين."
+    ],
+    [
+     "C",
+     "It supplies the myocardium directly.",
+     "بيغذّي عضلة القلب مباشرة."
+    ],
+    [
+     "D",
+     "It is a branch of the abdominal aorta.",
+     "فرع من الأورطي البطني."
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "It divides into the right common carotid and right subclavian arteries.",
+   "ex": "The brachiocephalic trunk divides into the right common carotid and right subclavian.",
+   "exAr": "الـ brachiocephalic trunk بينقسم لـ right common carotid و right subclavian."
+  },
+  {
+   "t": "qa",
+   "n": 46,
+   "q": "Which of the following represents the correct relationship?",
+   "qAr": "أنهي واحد بيمثّل العلاقة الصحيحة؟",
+   "opts": [
+    [
+     "A",
+     "Left ventricle → Aorta → Body",
+     "البطين الأيسر ← الأورطي ← الجسم"
+    ],
+    [
+     "B",
+     "Right ventricle → Aorta → Body",
+     "البطين الأيمن ← الأورطي ← الجسم"
+    ],
+    [
+     "C",
+     "Left atrium → Aorta → Lungs",
+     "الأذين الأيسر ← الأورطي ← الرئتين"
+    ],
+    [
+     "D",
+     "Right atrium → Aorta → Body",
+     "الأذين الأيمن ← الأورطي ← الجسم"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "Left ventricle → Aorta → Body",
+   "ex": "Oxygenated blood travels from the left ventricle into the aorta and then the body.",
+   "exAr": "الدم المؤكسج بيمشي من البطين الأيسر للأورطي للجسم."
+  },
+  {
+   "t": "qa",
+   "n": 47,
+   "q": "Which statement about the aorta is CORRECT?",
+   "qAr": "أنهي جملة عن الأورطي صحيحة؟",
+   "opts": [
+    [
+     "A",
+     "The aorta arises from the right ventricle and has three sections.",
+     "بيطلع من البطين الأيمن وليه ٣ أقسام."
+    ],
+    [
+     "B",
+     "The ascending aorta gives rise to coronary arteries supplying the myocardium.",
+     "الأورطي الصاعد بيطلّع الشرايين التاجية اللي بتغذّي عضلة القلب."
+    ],
+    [
+     "C",
+     "The abdominal aorta supplies the head and neck.",
+     "الأورطي البطني بيغذّي الرأس والرقبة."
+    ],
+    [
+     "D",
+     "The thoracic aorta gives rise to the brachiocephalic trunk.",
+     "الأورطي الصدري بيطلّع الجذع العضدي الرأسي."
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "The ascending aorta gives rise to coronary arteries supplying the myocardium.",
+   "ex": "The ascending aorta gives off the coronary arteries to the heart muscle, which is the correct statement.",
+   "exAr": "الصاعد بيطلّع coronary arteries لعضلة القلب، وده الكلام الصح."
+  },
+  {
+   "t": "h",
+   "en": "Station 5 · venipuncture",
+   "ar": "المحطة 5 · سحب الدم"
+  },
+  {
+   "t": "qa",
+   "n": 48,
+   "q": "The most commonly used vein for venipuncture is:",
+   "qAr": "أكثر وريد بيستخدم في سحب الدم:",
+   "opts": [
+    [
+     "A",
+     "Cephalic vein",
+     "الوريد الرأسي"
+    ],
+    [
+     "B",
+     "Basilic vein",
+     "الوريد البازيلي"
+    ],
+    [
+     "C",
+     "Median cubital vein",
+     "الوريد المتوسط المرفقي"
+    ],
+    [
+     "D",
+     "Ulnar vein",
+     "الوريد الزندي"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Median cubital vein",
+   "ex": "The median cubital vein is the most common and the easiest to use.",
+   "exAr": "الـ median cubital vein هو الأشهر والأسهل في السحب."
+  },
+  {
+   "t": "qa",
+   "n": 49,
+   "q": "The median cubital vein is preferred because it is:",
+   "qAr": "الوريد المتوسط المرفقي مفضّل لأنه:",
+   "opts": [
+    [
+     "A",
+     "Small and mobile",
+     "صغير ومتحرك"
+    ],
+    [
+     "B",
+     "Near major nerves",
+     "قريب من أعصاب كبيرة"
+    ],
+    [
+     "C",
+     "Large, stable, and away from major nerves and arteries",
+     "كبير وثابت وبعيد عن الأعصاب والشرايين الكبيرة"
+    ],
+    [
+     "D",
+     "Deep and hard to access",
+     "عميق وصعب الوصول له"
+    ]
+   ],
+   "a": "C",
+   "steps": [],
+   "ansText": "Large, stable, and away from major nerves and arteries",
+   "ex": "It is large, fixed and away from nerves and big arteries, so the draw is easier and safer.",
+   "exAr": "كبير وثابت وبعيد عن الأعصاب والشرايين الكبيرة، فالسحب أسهل وأأمن."
+  },
+  {
+   "t": "qa",
+   "n": 50,
+   "q": "Deep veins of the arm include the:",
+   "qAr": "الأوردة العميقة في الذراع تشمل:",
+   "opts": [
+    [
+     "A",
+     "Cephalic and basilic veins",
+     "الرأسي والبازيلي"
+    ],
+    [
+     "B",
+     "Radial and ulnar veins",
+     "الكعبري والزندي"
+    ],
+    [
+     "C",
+     "Median cubital only",
+     "المتوسط المرفقي بس"
+    ],
+    [
+     "D",
+     "Great saphenous vein",
+     "الوريد الصافن الكبير"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Radial and ulnar veins",
+   "ex": "The radial and ulnar veins are deep veins of the forearm.",
+   "exAr": "الـ radial و ulnar أوردة عميقة في الذراع."
+  },
+  {
+   "t": "qa",
+   "n": 51,
+   "q": "The most common site for routine venipuncture is the:",
+   "qAr": "أشهر مكان لسحب الدم الروتيني:",
+   "opts": [
+    [
+     "A",
+     "Dorsal hand veins",
+     "أوردة ظهر اليد"
+    ],
+    [
+     "B",
+     "Median cubital vein",
+     "الوريد المتوسط المرفقي"
+    ],
+    [
+     "C",
+     "Cephalic vein",
+     "الوريد الرأسي"
+    ],
+    [
+     "D",
+     "Basilic vein",
+     "الوريد البازيلي"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "Median cubital vein",
+   "ex": "The usual site is the median cubital vein at the elbow.",
+   "exAr": "المكان المعتاد هو median cubital vein في الكوع."
+  },
+  {
+   "t": "qa",
+   "n": 52,
+   "q": "The needle should be inserted at an angle of approximately:",
+   "qAr": "الإبرة بتدخل بزاوية حوالي:",
+   "opts": [
+    [
+     "A",
+     "15–30 degrees",
+     "١٥–٣٠ درجة"
+    ],
+    [
+     "B",
+     "45–60 degrees",
+     "٤٥–٦٠ درجة"
+    ],
+    [
+     "C",
+     "80 degrees",
+     "٨٠ درجة"
+    ],
+    [
+     "D",
+     "5 degrees",
+     "٥ درجات"
+    ]
+   ],
+   "a": "A",
+   "steps": [],
+   "ansText": "15–30 degrees",
+   "ex": "The usual angle is 15 to 30 degrees, along the line of the vein.",
+   "exAr": "الزاوية المعتادة 15–30 درجة مع مسار الوريد."
+  },
+  {
+   "t": "qa",
+   "n": 53,
+   "q": "The preferred antiseptic for routine venipuncture is:",
+   "qAr": "المطهّر المفضّل لسحب الدم الروتيني:",
+   "opts": [
+    [
+     "A",
+     "Water",
+     "ماء"
+    ],
+    [
+     "B",
+     "70% alcohol",
+     "كحول ٧٠٪"
+    ],
+    [
+     "C",
+     "Soap only",
+     "صابون بس"
+    ],
+    [
+     "D",
+     "Iodine alone",
+     "يود بس"
+    ]
+   ],
+   "a": "B",
+   "steps": [],
+   "ansText": "70% alcohol",
+   "ex": "70% alcohol is the standard skin antiseptic before a draw.",
+   "exAr": "الكحول 70% هو المطهّر المعتاد لسطح الجلد قبل السحب."
+  }
+ ],
+ "mistakes": [],
+ "flash": [],
+ "quiz": []
 }
 };
