@@ -232,3 +232,15 @@
 - The source deck is Arabic-only, so every line here carries an English line above its Arabic line, as the site requires.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l1&v=58
 - Remaining quality: l2..l8 (7). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l2 — Introduction to Quality, Lecture 2 (The Pioneers Museum) — published, v=59
+- Build script `build_qual2.py`; 23 blocks: the seven halls — why quality assurance appeared (both definitions, institutional effectiveness, the reasons), the price myth and the competition slogan, Shewhart's PDCA in detail with Deming's three points and his endless cycle, Feigenbaum on the consumer as decision maker, Juran with his definition, trilogy, quote and seven steps, Crosby against Juran, and Ishikawa with the fishbone's four drawing steps and six causes, plus the wall of definitions; 6 mistakes, 6 flashcards, 6-question exam.
+- Arabic source deck, so every line carries English above Arabic.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l2&v=59
+- Remaining quality: l3..l8 (6). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l3 — Introduction to Quality, Lecture 3 (Mission Planet Quality) — published, v=60
+- Build script `build_qual3.py`; 24 blocks: the meaning of quality with the four pioneer definitions and the combined one, the seven dimensions of PRDSAFQ one by one, conformance to standards and TQM, the six principles, the quality policy, the full glossary (QMS, QC/QI/QP, QA, accreditation and its two types, mission, vision, NARS and ARS, site visit, ILOs, course file, attributes, process capability, plan and strategy, assessment and evaluation, stakeholders, benchmarking), the ambition ladder, the accreditation journey and assessment against evaluation; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l3&v=60
+- Deploy note: a commit can land while an earlier HTML upload silently drops from the list. After every commit, curl each page for its `data.js?v=` value; if it is still the old number, re-upload that page.
+- Remaining quality: l4..l8 (5). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
