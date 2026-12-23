@@ -313,3 +313,13 @@
 - Build script `build_inf1.py`; 10 blocks: IPC and infection defined with the portals of entry and the ten-chapter course, the four aims of IPC measures, why it matters with the four basic measures, the six links of the chain one by one, direct against indirect transmission, the susceptible host and the malaria cycle; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l1&v=73
 - Remaining infection: l2, l3, l5, l6, l7, l8 (6). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
+
+## infection-l2 — Infection Control, Lecture 2 (Deep Dive: Standard Precautions) — published, v=74
+- Build script `build_inf2.py`; 13 blocks: standard precautions for all patients with the four pillars, hand hygiene and its four moments with the two methods, PPE types and the full kit with its four principles, respiratory hygiene and the safe-injection do and do-not lists, the cleaning to sterilisation ladder with the autoclave and dry-heat chart, and blood, body fluids and waste; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l2&v=74
+- Remaining infection: l3, l5, l6, l7, l8 (5). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
+
+## infection-l3 — Infection Control, Lecture 3 (Isolation Airport) — published, v=75
+- Build script `build_inf3.py`; 8 blocks: transmission-based precautions as extra measures, contact precautions with gown and gloves and scabies, droplet precautions with the surgical mask, the six-foot distance and the patient's own mask, airborne precautions with the fit-tested N95, the closed door, tuberculosis and measles, plus a comparison table and the gear staircase; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l3&v=75
+- Remaining infection: l5, l6, l7, l8 (4). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
