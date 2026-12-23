@@ -235,3 +235,35 @@ h1,h2,h3,.section-head h2,.banner h1,.lhead h1{font-family:'Cairo',sans-serif;fo
 /* نصوص الدرس */
 .reading p.en{font-size:15.5px}
 .reading p.ar{font-size:14.5px;color:var(--ink-soft)}
+
+/* ---- تصحيحات الطبقة: ألوان الهيرو، العرض، ومنع التمرير الأفقي ---- */
+html,body{overflow-x:hidden}
+.wrap{max-width:560px}
+
+.hero{
+  background:var(--paper);
+  color:var(--ink);
+  border:4px solid var(--line);
+  box-shadow:9px 9px 0 var(--line);
+}
+.hero:after{display:none}
+.hero .kicker{color:var(--ink-soft)}
+.hero h1{color:var(--ink);font-size:30px}
+.hero-facts div{color:var(--ink)}
+.hero-row{align-items:center}
+.hero-row .ring{width:88px;height:88px;flex:0 0 auto}
+.hero-row .ring span{color:var(--ink);font-weight:900}
+
+.track{
+  background:var(--paper);border:var(--edge) solid var(--line);border-radius:20px;
+  box-shadow:6px 6px 0 var(--line);padding:10px 14px 14px;
+}
+.station + .station{border-top:2px dashed #D9D2C6}
+.station .node{border:2px solid var(--line);font-weight:900}
+.station.now .node{background:var(--a-mechanics);border-color:var(--line);color:#fff;box-shadow:0 0 0 4px #FFE0CC}
+.station.done .node{background:var(--a-infection);border-color:var(--line);color:#fff}
+.station .tag{background:#FFF8D8;border:2px solid var(--line);color:var(--ink);font-weight:900}
+.station.done .tag{background:#E8FBF8;color:var(--ink)}
+
+.section-head h2{font-family:'Cairo',sans-serif;font-weight:900;font-size:20px}
+.section-head span{font-weight:700;color:var(--ink-soft)}
