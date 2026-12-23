@@ -265,3 +265,9 @@
 - Build script `build_qual7.py`; 16 blocks: the describe-measure-manage-improve chain, ideas against innovation and change as a necessity, what a plan is with planning as a system (seven inputs, nine processes, four outputs), the "nobody plans to fail" warning, the definition and the five questions, why we plan with the internal and external variables and institutional innovation, then strategic planning against operational planning with the levels and the gap; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l7&v=64
 - Remaining quality: l8 (1). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l8 — Introduction to Quality, Lecture 8 (The Case File) — published, v=65
+- Build script `build_qual8.py`; 16 blocks: planning levels and the ten-step strategic cycle, the business model with the CSI chain and the four scorecard sides, the four SWOT boxes with the governing question of each, the eight internal environment elements one by one, PEST and the specific forces, then the plan-building steps, the plan's elements, the gap analysis and the two axes; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l8&v=65
+- QUALITY IS COMPLETE: l1..l8 (8 of 8).
+- Remaining site work: rights l1..l4, l6..l8 (7); infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry and quality are done.
