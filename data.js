@@ -28725,5 +28725,385 @@ const LESSONS = {
    "exAr": "الوضع المستهدف هو الوجهة."
   }
  ]
+},
+"rights-l1": {
+ "titleAr": "حقوق الإنسان — المحاضرة 1",
+ "detail": "Human Rights, Lecture 1, the Dignity Passport: the concept of human rights and its three words, the four characteristics, the timeline from the Cyrus cylinder to the United Nations, and the two generations of rights",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Dignity Passport: four stops, one stamp each. What human rights are and the three words that carry the concept, the four characteristics, the long road from Cyrus to the United Nations, and the two generations of rights with what each asks of the state.",
+   "ar": "جواز سفر الكرامة: أربع محطات وختم في كل واحدة. يعني إيه حقوق إنسان والكلمات التلاتة اللي بتحمل المفهوم، والخصائص الأربع، والطريق الطويل من قورش لحد الأمم المتحدة، والجيلين بطلبات كل جيل من الدولة."
+  },
+  {
+   "t": "h",
+   "en": "Stop 1: the concept",
+   "ar": "المحطة 1: المفهوم"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Human rights",
+     "حقوق الإنسان",
+     "The basic standards without which people cannot live in dignity, as human beings",
+     "المعايير الأساسية اللي من غيرها مفيش حياة بكرامة للإنسان كإنسان"
+    ],
+    [
+     "Inherent, not granted",
+     "أصيلة مش هبة",
+     "They are inherent in the person, not grants or gifts from the state or anyone else",
+     "أصيلة في الإنسان، ومش منحاً أو هبات من الدولة أو أي جهة"
+    ],
+    [
+     "Universal scope",
+     "شاملة للجميع",
+     "Not tied to nationality, residence, sex, origin, colour, religion or language",
+     "مش مرتبطة بالجنسية أو الإقامة أو الجنس أو الأصل أو اللون أو الدين أو اللغة"
+    ],
+    [
+     "Protecting dignity",
+     "حماية الكرامة",
+     "Legal guarantees protect individuals and groups from violations of basic freedoms and human dignity",
+     "ضمانات قانونية بتحمي الأفراد والجماعات من انتهاك الحريات الأساسية والكرامة الإنسانية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "If a right were a gift, it could be taken back. Human rights are not: they are yours from the start.",
+   "ar": "لو الحق هدية ممكن تتسحب. حقوق الإنسان لأ، هي حقك من أصله."
+  },
+  {
+   "t": "h",
+   "en": "Stop 2: the four characteristics",
+   "ar": "المحطة 2: الخصائص الأربع"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Universality",
+     "العالمية",
+     "Human rights belong to every person, everywhere",
+     "حقوق الإنسان لكل إنسان، في كل مكان"
+    ],
+    [
+     "Inalienability",
+     "عدم القابلية للتصرف",
+     "They cannot be taken away and cannot be given up",
+     "لا يجوز سلبها ولا يجوز التخلي عنها"
+    ],
+    [
+     "Interdependence and indivisibility",
+     "الترابط وعدم التجزئة",
+     "The rights are connected, and each affects the others",
+     "الحقوق مترابطة، وبيأثر بعضها في بعض"
+    ],
+    [
+     "Equality and non-discrimination",
+     "المساواة وعدم التمييز",
+     "Everyone is equal in dignity and in rights",
+     "الجميع متساوون في الكرامة والحقوق"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 3: how the idea grew",
+   "ar": "المحطة 3: النشأة والتطور"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "539 BC: the Cyrus cylinder",
+     "539 ق.م: أسطوانة قورش"
+    ],
+    [
+     "1215: Magna Carta",
+     "1215: ماجنا كارتا"
+    ],
+    [
+     "The 17th and 18th centuries: the Enlightenment",
+     "القرنان 17 و18: عصر التنوير"
+    ],
+    [
+     "1776: American independence",
+     "1776: الاستقلال الأمريكي"
+    ],
+    [
+     "1789: the declaration of human rights",
+     "1789: إعلان حقوق الإنسان"
+    ],
+    [
+     "1945 to 1948: the United Nations and the universal declaration",
+     "1945 لـ1948: الأمم المتحدة والإعلان العالمي"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The long road",
+     "الطريق الطويل",
+     "The idea is not new: principles of justice and rights ran through many ancient civilisations, then after the Second World War came a comprehensive international recognition of rights",
+     "الفكرة مش وليدة النهارده: مبادئ العدالة والحقوق عدّت على حضارات كتير، وبعد الحرب العالمية التانية جه اعتراف دولي شامل بالحقوق"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 4: the two generations",
+   "ar": "المحطة 4: الجيلان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "First generation",
+     "الجيل الأول",
+     "Civil and political rights: the aim is protecting the individual from arbitrariness, and the state's duty is mostly to refrain from interference",
+     "حقوق مدنية وسياسية: الهدف حماية الفرد من التعسف، والتزام الدولة غالباً الامتناع عن التدخل"
+    ],
+    [
+     "First generation examples",
+     "أمثلة الجيل الأول",
+     "Life and safety, fair trial, expression, assembly, election and candidacy",
+     "الحياة والأمان، والمحاكمة العادلة، والتعبير، والتجمع، والانتخاب والترشح"
+    ],
+    [
+     "Second generation",
+     "الجيل الثاني",
+     "Economic, social and cultural rights: the aim is dignity, welfare and social justice, and the state's duty is positive intervention with policies and resources",
+     "حقوق اقتصادية واجتماعية وثقافية: الهدف الكرامة والرفاه والعدالة الاجتماعية، والتزام الدولة تدخل إيجابي بسياسات وموارد"
+    ],
+    [
+     "Second generation examples",
+     "أمثلة الجيل الثاني",
+     "Adequate housing, health, education, fair work, and cultural participation",
+     "السكن الملائم، والصحة، والتعليم، والعمل العادل، والمشاركة الثقافية"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "First generation",
+    "Second generation"
+   ],
+   "headAr": [
+    "الجيل الأول",
+    "الجيل الثاني"
+   ],
+   "rows": [
+    [
+     "Civil and political",
+     "Economic, social and cultural",
+     "مدنية وسياسية",
+     "اقتصادية واجتماعية وثقافية"
+    ],
+    [
+     "Protecting the individual from arbitrariness",
+     "Dignity, welfare and social justice",
+     "حماية الفرد من التعسف",
+     "الكرامة والرفاه والعدالة الاجتماعية"
+    ],
+    [
+     "The state refrains from interference",
+     "The state intervenes with policies and resources",
+     "الدولة تمتنع عن التدخل",
+     "الدولة تتدخل بسياسات وموارد"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Saying rights are gifts from the state",
+   "They are inherent in the person.",
+   "أصيلة في الإنسان."
+  ],
+  [
+   "Tying rights to nationality or religion",
+   "They are universal, for everyone.",
+   "شاملة للجميع."
+  ],
+  [
+   "Thinking a right can be waived",
+   "They cannot be taken away or given up.",
+   "لا تُسلب ولا يُتخلى عنها."
+  ],
+  [
+   "Treating the rights as separate",
+   "They are interdependent, and each affects the others.",
+   "مترابطة وبيأثر بعضها في بعض."
+  ],
+  [
+   "Expecting the state to abstain in the second generation",
+   "The second generation needs positive intervention and resources.",
+   "الجيل الثاني محتاج تدخل إيجابي وموارد."
+  ],
+  [
+   "Putting 1776 before the Enlightenment",
+   "Cyrus, then Magna Carta, then the Enlightenment, then 1776, then 1789.",
+   "قورش ثم ماجنا ثم تنوير ثم 1776 ثم 1789."
+  ]
+ ],
+ "flash": [
+  [
+   "What are human rights?",
+   "إيه هي حقوق الإنسان؟",
+   "The basic standards without which people cannot live in dignity.",
+   "المعايير الأساسية اللي من غيرها مفيش حياة بكرامة."
+  ],
+  [
+   "What are the four characteristics?",
+   "إيه الخصائص الأربع؟",
+   "Universality, inalienability, interdependence, equality and non-discrimination.",
+   "العالمية وعدم التصرف والترابط والمساواة."
+  ],
+  [
+   "When was the Cyrus cylinder?",
+   "أسطوانة قورش من سنة؟",
+   "539 BC.",
+   "539 ق.م."
+  ],
+  [
+   "What happened in 1789?",
+   "إيه اللي حصل في 1789؟",
+   "The declaration of human rights.",
+   "إعلان حقوق الإنسان."
+  ],
+  [
+   "What is the first generation?",
+   "إيه الجيل الأول؟",
+   "Civil and political rights, with the state refraining from interference.",
+   "حقوق مدنية وسياسية، والدولة تمتنع عن التدخل."
+  ],
+  [
+   "What is the second generation?",
+   "إيه الجيل الثاني؟",
+   "Economic, social and cultural rights, needing positive intervention.",
+   "حقوق اقتصادية واجتماعية وثقافية، ومحتاجة تدخل إيجابي."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Human rights are inherent, which means they are",
+   "qAr": "حقوق الإنسان أصيلة، يعني هي",
+   "opts": [
+    "for citizens only",
+    "not grants or gifts",
+    "tied to nationality",
+    "a gift from the state"
+   ],
+   "optAr": [
+    "للمواطنين فقط",
+    "مش منح أو هبات",
+    "مرتبطة بالجنسية",
+    "هبة من الدولة"
+   ],
+   "a": 1,
+   "ex": "Inherent means they are yours from the start.",
+   "exAr": "أصيلة يعني حقك من أصله."
+  },
+  {
+   "q": "Which characteristic means for every person everywhere?",
+   "qAr": "أنهي خاصية تعني لكل إنسان في كل مكان؟",
+   "opts": [
+    "equality",
+    "inalienability",
+    "universality",
+    "interdependence"
+   ],
+   "optAr": [
+    "المساواة",
+    "عدم التصرف",
+    "العالمية",
+    "الترابط"
+   ],
+   "a": 2,
+   "ex": "Universality is the scope.",
+   "exAr": "العالمية هي النطاق."
+  },
+  {
+   "q": "Inalienable means",
+   "qAr": "غير قابلة للتصرف يعني",
+   "opts": [
+    "it cannot be taken away or given up",
+    "the state can change it",
+    "it can be sold",
+    "it belongs to one group"
+   ],
+   "optAr": [
+    "لا يجوز سلبها أو التخلي عنها",
+    "الدولة تغيّرها",
+    "يجوز بيعها",
+    "تخص فئة معينة"
+   ],
+   "a": 0,
+   "ex": "Neither taken nor waived.",
+   "exAr": "لا تُسلب ولا يُتخلى عنها."
+  },
+  {
+   "q": "The Cyrus cylinder dates to",
+   "qAr": "أسطوانة قورش ترجع لسنة",
+   "opts": [
+    "1215",
+    "1945",
+    "1776",
+    "539 BC"
+   ],
+   "optAr": [
+    "1215",
+    "1945",
+    "1776",
+    "539 ق.م"
+   ],
+   "a": 3,
+   "ex": "The oldest stop on the timeline.",
+   "exAr": "أقدم محطة في الخط الزمني."
+  },
+  {
+   "q": "Which came in 1789?",
+   "qAr": "إيه اللي جه في 1789؟",
+   "opts": [
+    "Magna Carta",
+    "American independence",
+    "the declaration of human rights",
+    "the Enlightenment"
+   ],
+   "optAr": [
+    "ماجنا كارتا",
+    "الاستقلال الأمريكي",
+    "إعلان حقوق الإنسان",
+    "عصر التنوير"
+   ],
+   "a": 2,
+   "ex": "France, 1789.",
+   "exAr": "فرنسا 1789."
+  },
+  {
+   "q": "Education is an example of",
+   "qAr": "التعليم مثال على",
+   "opts": [
+    "first generation rights",
+    "a state gift",
+    "a waived right",
+    "second generation rights"
+   ],
+   "optAr": [
+    "الجيل الأول",
+    "هبة من الدولة",
+    "حق متنازل عنه",
+    "الجيل الثاني"
+   ],
+   "a": 3,
+   "ex": "Economic, social and cultural rights.",
+   "exAr": "حقوق اقتصادية واجتماعية وثقافية."
+  }
+ ]
 }
 };
