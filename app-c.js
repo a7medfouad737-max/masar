@@ -413,7 +413,9 @@
     side.id = 'lside';
     side.className = 'lside';
     side.innerHTML = '<div class="lh">فهرس الدرس</div>' + heads.map((h, i) => {
-      const label = (h.textContent || '').trim().slice(0, 40);
+      const en = h.querySelector('bdi[dir="ltr"]');
+      const arEl = h.querySelector('small bdi');
+      const label = ((arEl && arEl.textContent) || (en && en.textContent) || '').trim().slice(0, 34);
       return `<a href="#s${i}" data-i="${i}">${label}</a>`;
     }).join('');
     document.body.appendChild(side);
