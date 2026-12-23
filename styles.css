@@ -420,6 +420,7 @@ body.leaving{opacity:0;transform:translateY(-6px);transition:opacity .17s ease,t
 .a5{--acc:#8A5A9E;--acc-soft:#F2EAF6;--acc-line:rgba(138,90,158,.26)}
 .lv{max-width:640px;margin:0 auto;padding:0 2px}
 .lv > * + *{margin-top:26px}
+.lv .bh + *{margin-top:8px}
 .lv .lead{
   background:linear-gradient(180deg,#FFFDF8,var(--acc-soft,#FBF6EC));
   border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;
