@@ -1,0 +1,406 @@
+/* مسار — منطق الموقع */
+(function () {
+  const ar = n => String(n);
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+  const qs = k => new URLSearchParams(location.search).get(k);
+
+  /* ---------------- store ---------------- */
+  const KEY = 'masar.v1';
+  const today = () => new Date().toISOString().slice(0, 10);
+  function load() {
+    let s = {};
+    try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
+    s.done = s.done || {}; s.quiz = s.quiz || {}; s.cards = s.cards || {}; s.visits = s.visits || [];
+    if (!s.visits.includes(today())) { s.visits.push(today()); }
+    return s;
+  }
+  let S = load();
+  const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+
+  const subj = id => SUBJECTS.find(s => s.id === id) || SUBJECTS[0];
+  const filesOf = id => FILES.filter(f => f.subject === id);
+  const fileById = id => FILES.find(f => f.id === id);
+  const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
+
+  function subjPct(id) {
+    const fs = filesOf(id);
+    return pct(fs.filter(f => S.done[f.id]).length, fs.length);
+  }
+  function termPct() { return pct(Object.keys(S.done).length, FILES.length); }
+  function quizAvg() {
+    const vals = Object.values(S.quiz).map(q => q.best || 0);
+    return vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : 0;
+  }
+  function dueCards() {
+    let total = 0, seen = 0;
+    Object.keys(LESSONS).forEach(id => {
+      const n = (LESSONS[id].flash || []).length;
+      total += n; seen += Object.keys(S.cards[id] || {}).length;
+    });
+    return Math.max(0, total - seen);
+  }
+  function streak() {
+    const days = S.visits.slice().sort();
+    let run = 0;
+    let d = new Date(today());
+    for (;;) {
+      const k = d.toISOString().slice(0, 10);
+      if (days.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break;
+    }
+    return run;
+  }
+
+  /* ---------------- shared bits ---------------- */
+  const ICON = {
+    search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+    dl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v11m0 0 4-4m-4 4-4-4"/><path d="M5 19h14"/></svg>'
+  };
+
+  function ringHTML(value, size) {
+    const r = 34, c = 2 * Math.PI * r;
+    const off = c - (value / 100) * c;
+    return `<div class="ring" style="width:${size}px;height:${size}px">
+      <svg width="${size}" height="${size}" viewBox="0 0 84 84">
+        <circle cx="42" cy="42" r="${r}" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="7"/>
+        <circle cx="42" cy="42" r="${r}" fill="none" stroke="#EFB53A" stroke-width="7" stroke-linecap="round"
+          stroke-dasharray="${c.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/>
+      </svg>
+      <div class="val">${ar(value)}٪<small>الترم</small></div>
+    </div>`;
+  }
+
+  function footerHTML() {
+    return `<footer>
+      <div class="made">صنعه أحمد فؤاد</div>
+      <div class="en">Created By Ahmed Fouad</div>
+      <div class="links"><a href="about.html">عن الموقع</a><a href="index.html">الرئيسية</a></div>
+    </footer>`;
+  }
+
+  /* ---------------- home ---------------- */
+  function renderHome() {
+    const term = termPct();
+    const hero = $('#hero');
+    if (hero) {
+      hero.innerHTML = `<p class="kicker">أهلًا أحمد · ${new Date().toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+        <h1>كمّل من حيث وقفت</h1>
+        <div class="hero-row">
+          ${ringHTML(term, 96)}
+          <div class="hero-facts">
+            <div><span class="dot"></span>خلصت <b>${ar(Object.keys(S.done).length)}</b> من ${ar(FILES.length)} ملف</div>
+            <div><span class="dot"></span><b>${ar(SUBJECTS.length)}</b> مواد في الترم</div>
+            <div><span class="dot"></span>آخر مادة: <b>${lastSubjectName()}</b></div>
+          </div>
+        </div>`;
+    }
+
+    const st = $('#stats');
+    if (st) {
+      st.innerHTML = [
+        stat('نسبة الترم', ar(term) + '٪', term, 'var(--terra)'),
+        stat('متوسط الكويزات', ar(quizAvg()) + '٪', quizAvg(), 'var(--green)'),
+        stat('بطاقات مستحقة', ar(dueCards()), dueCards() ? 45 : 0, 'var(--mustard)'),
+        stat('سلسلة الأيام', ar(streak()) + '<small>يوم</small>', Math.min(100, streak() * 14), 'var(--ink)')
+      ].join('');
+    }
+
+    const tr = $('#stations');
+    if (tr) tr.innerHTML = stationsHTML();
+
+    const idx = $('#index');
+    if (idx) {
+      idx.innerHTML = SUBJECTS.map(s => {
+        const fs = filesOf(s.id), p = subjPct(s.id);
+        return `<a class="subj" href="subject.html?subject=${s.id}">
+          <span class="num">${s.num}</span>
+          <span class="swatch" style="background:${s.color}"></span>
+          <span class="body">
+            <span class="n">${s.name}</span>
+            <span class="m"><span>${s.code}</span><span>${fs.length ? ar(fs.length) + ' ملف' : 'لسه فاضي'}</span>${fs.length ? `<span class="p">${ar(p)}٪</span>` : ''}</span>
+            <span class="bar"><i style="width:${p}%;background:${s.color}"></i></span>
+          </span>
+          <span class="go">›</span>
+        </a>`;
+      }).join('');
+    }
+    wireSearch();
+  }
+
+  function stat(k, v, barPct, color) {
+    return `<div class="stat"><div class="k">${k}</div><div class="v">${v}</div>
+      <div class="bar"><i style="width:${Math.max(3, Math.min(100, barPct))}%;background:${color}"></i></div></div>`;
+  }
+
+  function lastSubjectName() {
+    const doneIds = Object.keys(S.done);
+    if (!doneIds.length) return 'لسه بدأت';
+    const f = fileById(doneIds[doneIds.length - 1]);
+    return f ? subj(f.subject).name : 'لسه بدأت';
+  }
+
+  function stationsHTML() {
+    const pick = ['anatomy-l7', 'mechanics-l3', 'quality-l2', 'physics-l1'].map(fileById).filter(Boolean);
+    return pick.map((f, i) => {
+      const s = subj(f.subject), done = !!S.done[f.id];
+      const cls = done ? 'done' : (i === 0 ? 'now' : '');
+      return `<a class="station ${cls}" href="lesson.html?subject=${f.subject}&id=${f.id}">
+        <span class="node">${ar(i + 1)}</span>
+        <span class="txt">
+          <span class="t">${f.title}</span>
+          <span class="s">${s.name} · ${ar(f.slides)} سلايد</span>
+        </span>
+        ${done || i === 0 ? `<span class="tag">${done ? 'خلصتها' : 'دلوقتي'}</span>` : ''}
+      </a>`;
+    }).join('');
+  }
+
+  function wireSearch() {
+    const input = $('#q'), out = $('#results');
+    if (!input || !out) return;
+    const run = () => {
+      const v = input.value.trim().toLowerCase();
+      if (v.length < 2) { out.innerHTML = ''; return; }
+      const hits = FILES.filter(f =>
+        f.title.toLowerCase().includes(v) ||
+        subj(f.subject).name.toLowerCase().includes(v) ||
+        (f.detail || '').toLowerCase().includes(v)
+      ).slice(0, 6);
+      out.innerHTML = hits.length
+        ? hits.map(f => `<a href="lesson.html?subject=${f.subject}&id=${f.id}">
+            <span>${f.title}</span><span class="meta">${subj(f.subject).name}</span></a>`).join('')
+        : `<div class="empty">مفيش نتيجة بالاسم ده</div>`;
+    };
+    input.addEventListener('input', run);
+  }
+
+  /* ---------------- subject ---------------- */
+  function renderSubject() {
+    const s = subj(qs('subject') || 'mechanics');
+    const fs = filesOf(s.id);
+    document.title = s.name + ' · مسار';
+    const p = subjPct(s.id);
+    const parts = [
+      ['lectures', 'المحاضرات'], ['section', 'السكاشن'], ['questions', 'الأسئلة']
+    ].filter(([k]) => fs.some(f => f.part === k));
+
+    const head = $('#shead');
+    head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
+      <div class="banner">
+        <div style="flex:1">
+          <div class="code">${s.code} · ${s.num}</div>
+          <h1>${s.name}</h1>
+          <div class="counts">
+            <span>${ar(fs.filter(f => f.part === 'lectures').length)} محاضرة</span>
+            <span>${ar(fs.filter(f => f.part === 'section').length)} سكشن</span>
+            <span>${ar(fs.filter(f => f.part === 'questions').length)} ملف أسئلة</span>
+          </div>
+        </div>
+        ${ringHTML(p, 74)}
+      </div>`;
+
+    const tabs = $('#tabs');
+    const list = $('#list');
+    let active = parts.length ? parts[0][0] : 'lectures';
+
+    function paint() {
+      tabs.innerHTML = parts.map(([k, label]) =>
+        `<button class="${k === active ? 'on' : ''}" data-k="${k}">${label}</button>`).join('');
+      $$('#tabs button').forEach(b => b.onclick = () => { active = b.dataset.k; paint(); });
+
+      const rows = fs.filter(f => f.part === active);
+      list.innerHTML = rows.length ? rows.map((f, i) => `
+        <div class="lec ${S.done[f.id] ? 'done' : ''}">
+          <span class="idx">${ar(i + 1)}</span>
+          <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
+            <span class="t">${f.title}</span>
+            <span class="s">${ar(f.slides)} سلايد${S.done[f.id] ? ' · خلصتها' : ''}</span>
+          </a>
+          <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
+        </div>`).join('')
+        : `<div class="empty-state">لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.</div>`;
+    }
+    paint();
+    $('#sfoot').innerHTML = footerHTML();
+  }
+
+  /* ---------------- lesson ---------------- */
+  function renderLesson() {
+    const id = qs('id');
+    const f = fileById(id) || FILES[0];
+    const s = subj(f.subject);
+    const L = LESSONS[f.id];
+    document.title = f.title + ' · مسار';
+
+    const siblings = filesOf(f.subject).filter(x => x.part === f.part);
+    const pos = siblings.findIndex(x => x.id === f.id);
+    const prev = siblings[pos - 1], next = siblings[pos + 1];
+
+    $('#lhead').innerHTML = `
+      <a class="back" href="subject.html?subject=${f.subject}">→ ${s.name}</a>
+      <div class="lhead">
+        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} ${ar(pos + 1)} من ${ar(siblings.length)}</div>
+        <h1>${f.title}</h1>
+        <div class="meta">
+          <span class="chip">${s.name}</span>
+          <span class="chip">${ar(f.slides)} سلايد</span>
+          ${L ? `<span class="chip">${ar((L.quiz || []).length)} سؤال</span>` : ''}
+        </div>
+      </div>
+      <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
+        ${S.done[f.id] ? '✓ خلصت المحاضرة دي' : 'علّم إنك خلصت المحاضرة'}
+      </button>`;
+
+    const btn = $('#doneBtn');
+    btn.onclick = () => {
+      if (S.done[f.id]) delete S.done[f.id]; else S.done[f.id] = 1;
+      save(); renderLesson();
+    };
+
+    const body = $('#lbody');
+    if (L) {
+      body.innerHTML = `
+        <div class="reading">
+          ${L.stops.map((st, i) => `
+            <div class="stop"><span class="n">${ar(i + 1)}</span><h3>${st.h}<small>${st.hAr}</small></h3></div>
+            <p class="en">${st.en}</p>
+            <p class="ar">${st.ar}</p>
+            <div class="terms">${(st.terms || []).map(t => `<span><b>${t[0]}</b> · ${t[1]}</span>`).join('')}</div>
+            ${i < L.stops.length - 1 ? '<hr>' : ''}`).join('')}
+        </div>
+
+        <div class="section-head"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · دوس تقلب</span></div>
+        <div class="cards" id="cards">
+          ${L.flash.map((c, i) => `<div class="card" data-i="${i}">
+            <div class="q">${c[0]}</div>
+            <div class="a">${c[1]}</div>
+            <div class="hint">اضغط تشوف الإجابة</div>
+          </div>`).join('')}
+        </div>
+
+        <div class="section-head"><h2>غلط شائع</h2></div>
+        <div class="reading" style="margin-top:0">
+          ${L.mistakes.map(m => `<p class="en" style="margin:0 0 4px"><b>${m[0]}</b> — ${m[1]}</p>
+            <p class="ar" style="margin-bottom:14px">${m[2]}</p>`).join('')}
+        </div>
+
+        <div class="section-head"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
+        <a class="btn terra" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الكويز</a>
+
+        <div class="section-head"><h2>الملف الأصلي</h2></div>
+        <a class="lec" href="${f.url}" target="_blank" rel="noopener">
+          <span class="idx">${ICON.dl}</span>
+          <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="go">↧</span>
+        </a>`;
+      $$('#cards .card').forEach(c => c.onclick = () => {
+        c.classList.toggle('flip');
+        const i = c.dataset.i;
+        S.cards[f.id] = S.cards[f.id] || {};
+        if (c.classList.contains('flip')) S.cards[f.id][i] = 1;
+        save();
+      });
+    } else {
+      body.innerHTML = `
+        <div class="reading">
+          <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
+          <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
+          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرة الجهاز الهيكلي.</p>
+        </div>
+        <div class="section-head"><h2>الملف الأصلي</h2></div>
+        <a class="lec" href="${f.url}" target="_blank" rel="noopener">
+          <span class="idx">${ICON.dl}</span>
+          <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="go">↧</span>
+        </a>`;
+    }
+
+    const nav = $('#lnav');
+    nav.innerHTML = `${prev ? `<a class="btn ghost" href="lesson.html?subject=${f.subject}&id=${prev.id}">→ السابق</a>` : '<span></span>'}
+      ${next ? `<a class="btn" href="lesson.html?subject=${f.subject}&id=${next.id}">التالي ←</a>` : '<span></span>'}`;
+    $('#lfoot').innerHTML = footerHTML();
+  }
+
+  /* ---------------- quiz ---------------- */
+  function renderQuiz() {
+    const id = qs('id');
+    const f = fileById(id) || fileById('anatomy-l7');
+    const L = LESSONS[f.id];
+    const s = subj(f.subject);
+    document.title = 'كويز · ' + f.title;
+    $('#qhead').innerHTML = `<a class="back" href="lesson.html?subject=${f.subject}&id=${f.id}">→ ${f.title}</a>`;
+
+    const host = $('#qbody');
+    if (!L || !L.quiz) {
+      host.innerHTML = `<div class="empty-state">الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.</div>`;
+      $('#qfoot').innerHTML = footerHTML(); return;
+    }
+    const Q = L.quiz;
+    let i = 0, score = 0, answered = false;
+
+    function paint() {
+      if (i >= Q.length) return finish();
+      const q = Q[i];
+      host.innerHTML = `
+        <div class="qtop"><span>سؤال ${ar(i + 1)} من ${ar(Q.length)}</span><span>النتيجة ${ar(score)}</span></div>
+        <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
+        <div class="qcard">
+          <div class="qnum">${s.name}</div>
+          <h2>${q.q}</h2>
+          <p class="qar">${q.qAr}</p>
+          <div id="opts">${q.opts.map((o, k) =>
+            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span>${o}</span></button>`).join('')}</div>
+          <div id="fb"></div>
+          <div class="qfoot"><span>الإجابة بتتسجّل أول ما تختار</span><span id="nxt"></span></div>
+        </div>`;
+      answered = false;
+      $$('#opts .opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
+    }
+
+    function pick(k) {
+      if (answered) return;
+      answered = true;
+      const q = Q[i];
+      const ok = k === q.a;
+      if (ok) score++;
+      $$('#opts .opt').forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === q.a) b.classList.add('correct');
+        else if (idx === k) b.classList.add('wrong');
+      });
+      $('#fb').innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}">
+        <b>${ok ? 'إجابة صحيحة' : 'الإجابة الصح: ' + 'ABCD'[q.a]}</b>
+        <div class="exen">${q.ex}</div><div class="ar">${q.exAr}</div></div>`;
+      $('#nxt').innerHTML = `<button class="btn" id="nextBtn">${i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
+      $('#nextBtn').onclick = () => { i++; paint(); };
+    }
+
+    function finish() {
+      const p = Math.round(score / Q.length * 100);
+      const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
+      rec.best = Math.max(rec.best || 0, p); rec.last = p; rec.n = (rec.n || 0) + 1;
+      S.quiz[f.id] = rec; save();
+      host.innerHTML = `<div class="qcard scorecard">
+        <div class="big">${ar(score)} / ${ar(Q.length)}</div>
+        <div class="lbl">${p >= 80 ? 'ممتاز، المحاضرة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع المحاضرة وبعدها أعِد الكويز'}</div>
+        <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
+        <div class="lbl">أعلى نتيجة ليك: ${ar(rec.best)}٪</div>
+        <div style="display:flex;gap:10px;margin-top:18px">
+          <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع المحاضرة</a>
+          <button class="btn" style="flex:1" id="again">أعِد الكويز</button>
+        </div>
+      </div>`;
+      $('#again').onclick = () => { i = 0; score = 0; paint(); };
+    }
+    paint();
+    $('#qfoot').innerHTML = footerHTML();
+  }
+
+  /* ---------------- boot ---------------- */
+  const page = document.body.dataset.page;
+  if (page === 'home') renderHome();
+  if (page === 'subject') renderSubject();
+  if (page === 'lesson') renderLesson();
+  if (page === 'quiz') renderQuiz();
+  if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
+})();
