@@ -32348,5 +32348,390 @@ const LESSONS = {
    "exAr": "كمامة المريض بتقلل المصدر."
   }
  ]
+},
+"infection-l5": {
+ "titleAr": "مكافحة العدوى — المحاضرة 5",
+ "detail": "Infection Control, Lecture 5, the summit climb: healthcare-associated infections defined, CAUTI with symptoms and prevention, CLABSI with its four sites, evaluation and mandatory removal, the three layers of surgical site infection, and hospital-acquired pneumonia with VAP",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Summit climb: four peaks of healthcare-associated infections. What an HAI is, then CAUTI with its symptoms and prevention, CLABSI with its four insertion sites, evaluation and the rule that the line comes out, the three layers of surgical site infection, and hospital-acquired pneumonia with its ventilator subtype.",
+   "ar": "صعود القمة: أربع قمم للعدوى المكتسبة من الرعاية الصحية. يعني إيه HAI، وبعدها عدوى القسطرة البولية بأعراضها ووقايتها، وعدوى الخط المركزي بمواضعه الأربعة وتقييمها وقاعدة سحب الخط، وطبقات عدوى الجرح الجراحي التلاتة، والالتهاب الرئوي المكتسب بنوعه المرتبط بالتنفس الصناعي."
+  },
+  {
+   "t": "h",
+   "en": "Base camp: what an HAI is",
+   "ar": "المعسكر: يعني إيه عدوى مكتسبة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "HAI",
+     "العدوى المكتسبة من الرعاية الصحية",
+     "An infection that patients acquire during or as a result of healthcare",
+     "عدوى بيكتسبها المرضى أثناء الرعاية الصحية أو نتيجة لها"
+    ],
+    [
+     "The four common ones",
+     "الأربعة الشائعة",
+     "CAUTI, CLABSI, SSI and HAP",
+     "عدوى القسطرة البولية، والخط المركزي، والجرح الجراحي، والالتهاب الرئوي"
+    ],
+    [
+     "The others on the chart",
+     "الباقي على الجدول",
+     "Ventilator-associated pneumonia and C. difficile",
+     "الالتهاب الرئوي المرتبط بالتنفس الصناعي، والمطثية العسيرة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Peak 1: CAUTI",
+   "ar": "القمة 1: عدوى القسطرة البولية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it is",
+     "إيه هي",
+     "A urinary tract infection in a patient who has, or recently had, an indwelling urinary catheter",
+     "عدوى في المسالك البولية لمريض عنده قسطرة بولية دائمة أو كان عنده حديثاً"
+    ],
+    [
+     "Symptoms",
+     "الأعراض",
+     "Fever or chills · lower abdominal, pelvic or flank pain · cloudy, foul-smelling or bloody urine",
+     "حمى أو قشعريرة · ألم أسفل البطن أو الحوض أو الخاصرة · بول عكر أو كريه الرائحة أو دموي"
+    ],
+    [
+     "Prevention",
+     "الوقاية",
+     "Insert only when necessary · aseptic technique · closed drainage · bag below the bladder · remove early",
+     "لا تدخلها إلا للضرورة · تقنية معقمة · نظام تصريف مغلق · الكيس تحت المثانة · إزالة مبكرة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Peak 2: CLABSI",
+   "ar": "القمة 2: عدوى الخط المركزي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What it is",
+     "إيه هي",
+     "A serious bloodstream infection that occurs when microorganisms enter through a central line",
+     "عدوى خطيرة في مجرى الدم بتحصل لما الميكروبات تدخل من الخط المركزي"
+    ],
+    [
+     "The four sites",
+     "المواضع الأربعة",
+     "Internal jugular in the neck · subclavian · PICC from the arm for weeks or months · femoral",
+     "الوداجي الداخلي في الرقبة · تحت الترقوة · PICC من الذراع لأسابيع أو شهور · الفخذي"
+    ],
+    [
+     "Symptoms",
+     "الأعراض",
+     "Local: redness, swelling and warmth, pain, drainage · systemic: fever and chills, low blood pressure",
+     "موضعية: احمرار وتورم ودفء وألم وإفرازات · عامة: حمى وقشعريرة وانخفاض ضغط"
+    ],
+    [
+     "Evaluation",
+     "التقييم",
+     "Examine the insertion site for local signs, and take blood cultures from the catheter and from a peripheral vein",
+     "فحص موضع الإدخال للعلامات الموضعية، ومزارع دم من القسطرة ومن وريد طرفي"
+    ],
+    [
+     "Treatment",
+     "العلاج",
+     "Antibiotics or antifungals, and removing the catheter immediately, which is mandatory",
+     "مضادات حيوية أو مضادات فطرية، وسحب القسطرة فوراً، وده إلزامي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Peak 3: surgical site infection",
+   "ar": "القمة 3: عدوى الجرح الجراحي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Superficial incisional",
+     "سطحية في الجرح",
+     "Only the skin and subcutaneous tissue of the incision: local redness, warmth, pain or drainage",
+     "الجلد والنسيج تحت الجلد في موضع الشق فقط: احمرار ودفء وألم أو إفرازات"
+    ],
+    [
+     "Deep incisional",
+     "عميقة في الجرح",
+     "Beneath the incision in the deep soft tissues such as the fascia and muscle layers",
+     "تحت الشق في الأنسجة الرخوة العميقة زي اللفافة وطبقات العضل"
+    ],
+    [
+     "Organ or space",
+     "العضو أو التجويف",
+     "Any part other than the incision, opened or manipulated during the operation: peritonitis after colon surgery, or septic arthritis",
+     "أي جزء غير الشق، اتفتح أو اتلامس في العملية: التهاب الصفاق بعد جراحة القولون، أو التهاب المفصل الإنتاني"
+    ],
+    [
+     "Prevention",
+     "الوقاية",
+     "Hand hygiene before surgery, aseptic surgical technique, and cleaning and disinfecting the surgical site",
+     "نظافة اليدين قبل الجراحة، وتقنية جراحية معقمة، وتنظيف وتطهير موضع الجراحة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Peak 4: hospital-acquired pneumonia",
+   "ar": "القمة 4: الالتهاب الرئوي المكتسب"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "HAP",
+     "الالتهاب الرئوي المكتسب",
+     "A lung infection that develops 48 hours or more after admission to hospital",
+     "عدوى رئوية بتظهر بعد 48 ساعة أو أكتر من الدخول للمستشفى"
+    ],
+    [
+     "VAP",
+     "المرتبط بالتنفس الصناعي",
+     "A very common subtype that occurs in patients on mechanical ventilation",
+     "نوع فرعي شائع جداً بيحصل في المرضى على التنفس الصناعي"
+    ],
+    [
+     "Prevention",
+     "الوقاية",
+     "Hand hygiene before and after patient contact, and appropriate PPE",
+     "نظافة اليدين قبل وبعد ملامسة المريض، ومعدات الوقاية المناسبة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Device-related",
+    "Procedure-related"
+   ],
+   "headAr": [
+    "مرتبطة بجهاز",
+    "مرتبطة بإجراء"
+   ],
+   "rows": [
+    [
+     "CAUTI: catheter closed, bag below the bladder, remove early",
+     "SSI: aseptic technique, site cleaned and disinfected",
+     "القسطرة: نظام مغلق وكيس تحت المثانة وإزالة مبكرة",
+     "الجرح: تقنية معقمة وتطهير الموضع"
+    ],
+    [
+     "CLABSI: remove the line immediately",
+     "HAP and VAP: hand hygiene and appropriate PPE",
+     "الخط المركزي: سحب الخط فوراً",
+     "الرئة: نظافة اليدين ومعدات الوقاية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Two habits carry most of the prevention: insert a device only when it is necessary, and take it out as early as possible.",
+   "ar": "عاداتين بيحملوا معظم الوقاية: متدخلش جهاز غير لما يبقى ضروري، واشيله في أقرب وقت."
+  }
+ ],
+ "mistakes": [
+  [
+   "Keeping a urinary catheter just in case",
+   "Insert only when necessary and remove early.",
+   "لا تدخلها إلا للضرورة وأزلها مبكراً."
+  ],
+  [
+   "Leaving the drainage bag above the bladder",
+   "The bag stays below the bladder with closed drainage.",
+   "الكيس تحت المثانة بنظام مغلق."
+  ],
+  [
+   "Keeping an infected central line",
+   "Removal is mandatory in CLABSI.",
+   "السحب إلزامي في عدوى الخط المركزي."
+  ],
+  [
+   "Calling every SSI superficial",
+   "There are three layers: superficial, deep, and organ or space.",
+   "تلات طبقات: سطحية وعميقة وعضو أو تجويف."
+  ],
+  [
+   "Diagnosing HAP on day one",
+   "It develops 48 hours or more after admission.",
+   "بتظهر بعد 48 ساعة أو أكتر من الدخول."
+  ],
+  [
+   "Treating VAP as a separate disease",
+   "It is a common subtype of HAP in ventilated patients.",
+   "نوع فرعي من الالتهاب المكتسب في المرضى على التنفس الصناعي."
+  ]
+ ],
+ "flash": [
+  [
+   "What is an HAI?",
+   "إيه هي العدوى المكتسبة؟",
+   "An infection acquired during or as a result of healthcare.",
+   "عدوى بتُكتسب أثناء الرعاية أو بسببها."
+  ],
+  [
+   "What are the four common HAIs?",
+   "إيه الأربعة الشائعة؟",
+   "CAUTI, CLABSI, SSI and HAP.",
+   "القسطرة والخط المركزي والجرح والالتهاب الرئوي."
+  ],
+  [
+   "How is CAUTI prevented?",
+   "إزاي نمنع عدوى القسطرة؟",
+   "Insert only when necessary, aseptic technique, closed drainage, bag below the bladder, remove early.",
+   "للضرورة فقط، وتقنية معقمة، ونظام مغلق، وكيس تحت المثانة، وإزالة مبكرة."
+  ],
+  [
+   "What are the central line sites?",
+   "إيه مواضع الخط المركزي؟",
+   "Jugular, subclavian, PICC and femoral.",
+   "الوداجي وتحت الترقوة وPICC والفخذي."
+  ],
+  [
+   "What is mandatory in CLABSI?",
+   "إيه الإلزامي في عدوى الخط المركزي؟",
+   "Removing the catheter immediately.",
+   "سحب القسطرة فوراً."
+  ],
+  [
+   "When does HAP appear?",
+   "امتى بيظهر الالتهاب الرئوي المكتسب؟",
+   "48 hours or more after admission.",
+   "بعد 48 ساعة أو أكتر من الدخول."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "HAIs are infections acquired",
+   "qAr": "العدوى المكتسبة بتُكتسب",
+   "opts": [
+    "during or as a result of healthcare",
+    "at home only",
+    "before admission",
+    "after discharge only"
+   ],
+   "optAr": [
+    "أثناء الرعاية أو بسببها",
+    "في البيت فقط",
+    "قبل الدخول",
+    "بعد الخروج فقط"
+   ],
+   "a": 0,
+   "ex": "Care is the source.",
+   "exAr": "الرعاية هي المصدر."
+  },
+  {
+   "q": "CAUTI relates to",
+   "qAr": "عدوى القسطرة البولية مرتبطة بـ",
+   "opts": [
+    "a surgical incision",
+    "a central line",
+    "a ventilator",
+    "a urinary catheter"
+   ],
+   "optAr": [
+    "شق جراحي",
+    "خط مركزي",
+    "تنفس صناعي",
+    "قسطرة بولية"
+   ],
+   "a": 3,
+   "ex": "The catheter is the device.",
+   "exAr": "القسطرة هي الجهاز."
+  },
+  {
+   "q": "In CLABSI, the catheter",
+   "qAr": "في عدوى الخط المركزي، القسطرة",
+   "opts": [
+    "is kept for a week",
+    "is flushed only",
+    "must be removed immediately",
+    "is replaced monthly"
+   ],
+   "optAr": [
+    "تتساب أسبوع",
+    "تتشطف بس",
+    "لازم تتسحب فوراً",
+    "تتغير شهرياً"
+   ],
+   "a": 2,
+   "ex": "Removal is mandatory.",
+   "exAr": "السحب إلزامي."
+  },
+  {
+   "q": "Deep incisional SSI involves",
+   "qAr": "العدوى العميقة في الجرح بتشمل",
+   "opts": [
+    "the body cavity",
+    "the skin only",
+    "the bloodstream",
+    "the fascia and muscle layers"
+   ],
+   "optAr": [
+    "تجويف الجسم",
+    "الجلد فقط",
+    "مجرى الدم",
+    "اللفافة وطبقات العضل"
+   ],
+   "a": 3,
+   "ex": "Beneath the incision in deep soft tissue.",
+   "exAr": "تحت الشق في الأنسجة الرخوة العميقة."
+  },
+  {
+   "q": "HAP develops after admission by",
+   "qAr": "الالتهاب الرئوي المكتسب بيظهر بعد الدخول بـ",
+   "opts": [
+    "one week exactly",
+    "one hour",
+    "a month",
+    "48 hours or more"
+   ],
+   "optAr": [
+    "أسبوع بالظبط",
+    "ساعة",
+    "شهر",
+    "48 ساعة أو أكتر"
+   ],
+   "a": 3,
+   "ex": "48 hours is the cut-off.",
+   "exAr": "48 ساعة هي الحد."
+  },
+  {
+   "q": "VAP occurs in patients",
+   "qAr": "المرتبط بالتنفس الصناعي بيحصل في المرضى",
+   "opts": [
+    "with a central line",
+    "with a urinary catheter",
+    "after surgery",
+    "on mechanical ventilation"
+   ],
+   "optAr": [
+    "بخط مركزي",
+    "بقسطرة بولية",
+    "بعد الجراحة",
+    "على التنفس الصناعي"
+   ],
+   "a": 3,
+   "ex": "Ventilation is the device.",
+   "exAr": "التنفس الصناعي هو الجهاز."
+  }
+ ]
 }
 };
