@@ -31177,5 +31177,365 @@ const LESSONS = {
    "exAr": "المجتمع المدني بيراقب، والدولة بتنفذ."
   }
  ]
+},
+"infection-l1": {
+ "titleAr": "مكافحة العدوى — المحاضرة 1",
+ "detail": "Infection Control, Lecture 1, Defend the Castle: IPC and infection defined, the aims and why it matters, the basic measures, the six links of the chain of infection with direct and indirect transmission, the susceptible host and the malaria cycle",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Defend the Castle: six gates stand between the germ and the host, and locking one gate stops the attack. What infection prevention and control is, what an infection is, why IPC matters, the basic measures, then the six links of the chain of infection and the malaria cycle that runs through them.",
+   "ar": "دافع عن القلعة: ست بوابات بين الجرثومة والعائل، وقفل بوابة واحدة بيوقف الهجوم. يعني إيه منع العدوى ومكافحتها، وإيه هي العدوى، وليه IPC مهم، والإجراءات الأساسية، وبعدها حلقات سلسلة العدوى الستة ودورة الملاريا اللي بتعدي عليها."
+  },
+  {
+   "t": "h",
+   "en": "Gate 1: the basics",
+   "ar": "البوابة 1: الأساسيات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "IPC",
+     "منع العدوى ومكافحتها",
+     "The systematic approach used to prevent and reduce the transmission of infectious microorganisms",
+     "النهج المنظم لمنع وتقليل انتقال الميكروبات المعدية"
+    ],
+    [
+     "Infection",
+     "العدوى",
+     "A microorganism enters the body, multiplies, and may cause disease",
+     "ميكروب بيدخل الجسم ويتكاثر وقد يسبب مرضاً"
+    ],
+    [
+     "Where it enters",
+     "منافذ الدخول",
+     "The nose, the mouth, the eye, the skin, the blood and the genital tract",
+     "الأنف والفم والعين والجلد والدم والجهاز التناسلي"
+    ],
+    [
+     "The course",
+     "المقرر",
+     "Ten chapters: this introduction and the chain, standard precautions, transmission-based precautions, preventing hospital-acquired infections, and the rest",
+     "عشرة فصول: المقدمة والسلسلة، والاحتياطات القياسية، واحتياطات الانتقال، ومنع عدوى المستشفيات، والباقي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What IPC measures aim to do",
+   "ar": "إجراءات منع العدوى بتعمل إيه"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Prevent infections before they occur",
+     "منع العدوى قبل حدوثها"
+    ],
+    [
+     "Break the chain of infection",
+     "كسر سلسلة العدوى"
+    ],
+    [
+     "Reduce the spread of infectious diseases",
+     "تقليل انتشار الأمراض المعدية"
+    ],
+    [
+     "Protect healthcare and laboratory personnel",
+     "حماية العاملين بالرعاية والمختبرات"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Why it matters",
+     "ليه مهم",
+     "It reduces morbidity and mortality, prevents outbreaks, lowers healthcare costs, and protects staff",
+     "بيقلل المرض والوفيات، وبيمنع الفاشيات، وبيقلل التكاليف، وبيحمي العاملين"
+    ],
+    [
+     "The basic measures",
+     "الإجراءات الأساسية",
+     "Hand hygiene · personal protective equipment · cleaning, disinfection and sterilisation · safe handling of sharps",
+     "نظافة اليدين · معدات الوقاية الشخصية · التنظيف والتطهير والتعقيم · التعامل الآمن مع الأدوات الحادة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Gate 2: the six links",
+   "ar": "البوابة 2: الحلقات الستة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Infectious agent: the microorganism that causes the infection, such as bacteria, viruses, fungi or parasites",
+     "العامل المعدي: الميكروب المسبب، زي البكتيريا والفيروسات والفطريات والطفيليات"
+    ],
+    [
+     "Reservoir: where the germ normally lives and multiplies, such as humans, animals, water, soil, food, plants and surfaces",
+     "المستودع: مكان معيشة الجرثومة وتكاثرها، زي الإنسان والحيوان والماء والتربة والغذاء والنبات والأسطح"
+    ],
+    [
+     "Portal of exit: how it leaves the reservoir, such as respiratory secretions, blood, saliva, urine and skin",
+     "منفذ الخروج: خروجها من المستودع، زي إفرازات الجهاز التنفسي والدم واللعاب والبول والجلد"
+    ],
+    [
+     "Mode of transmission: how it moves from the source to another person, directly or indirectly",
+     "طريقة الانتقال: من المصدر لشخص تاني، مباشرة أو غير مباشرة"
+    ],
+    [
+     "Portal of entry: how it enters a new host, such as the respiratory tract, mouth, nose, eyes, broken skin and the genitourinary tract",
+     "منفذ الدخول: دخولها لعائل جديد، زي الجهاز التنفسي والفم والأنف والعين والجلد المتشقق والجهاز البولي التناسلي"
+    ],
+    [
+     "Susceptible host: the person at risk of infection",
+     "العائل القابل للعدوى: الشخص المعرض للإصابة"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Transmission, direct and indirect",
+   "ar": "الانتقال المباشر وغير المباشر"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Direct",
+    "Indirect"
+   ],
+   "headAr": [
+    "مباشر",
+    "غير مباشر"
+   ],
+   "rows": [
+    [
+     "Skin contact, kissing, sexual intercourse",
+     "Airborne, vehicle-borne and vector-borne",
+     "ملامسة الجلد والتقبيل والجماع",
+     "محمول بالهواء أو بوسيط أو بناقل"
+    ],
+    [
+     "Droplets over a short distance from talking, coughing or sneezing: influenza, pneumonia",
+     "Through contaminated objects, water, food or insects",
+     "رشاشات لمسافة قصيرة من الكلام أو الكحة أو العطس: الإنفلونزا والالتهاب الرئوي",
+     "عن طريق أشياء ملوثة أو ماء أو غذاء أو حشرات"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Who is susceptible",
+     "مين القابل للعدوى",
+     "Susceptibility is affected by age, immunity, underlying conditions, nutrition and vaccination status",
+     "القابلية بتتأثر بالعمر والمناعة والأمراض المزمنة والتغذية وحالة التطعيم"
+    ],
+    [
+     "The malaria cycle",
+     "دورة الملاريا",
+     "An infected mosquito bites, an infected person, infected liver cells, infected red blood cells, then a second mosquito takes it on",
+     "بعوضة مصابة تلسع، وشخص مصاب، وخلايا كبد مصابة، وخلايا دم حمراء مصابة، ثم بعوضة تانية تاخدها"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "You do not need to break every link: one locked gate is enough to stop the chain, and that is why hand hygiene alone prevents so much.",
+   "ar": "مش محتاج تكسر كل حلقة: بوابة واحدة مقفولة كفاية لإيقاف السلسلة، وعشان كده نظافة اليدين لوحدها بتمنع كتير."
+  }
+ ],
+ "mistakes": [
+  [
+   "Mixing the reservoir with the host",
+   "The reservoir is where the germ lives; the host is who it infects.",
+   "المستودع مكان معيشة الجرثومة، والعائل هو اللي بتصيبه."
+  ],
+  [
+   "Calling droplets airborne",
+   "Droplets travel a short distance; airborne is indirect.",
+   "الرشاشات لمسافة قصيرة، والمحمول بالهواء غير مباشر."
+  ],
+  [
+   "Forgetting the portal of exit",
+   "The chain has six links, and exit is the third.",
+   "السلسلة ست حلقات، والخروج التالتة."
+  ],
+  [
+   "Thinking every link must be broken",
+   "One broken link stops the chain.",
+   "حلقة واحدة مكسورة بتوقف السلسلة."
+  ],
+  [
+   "Treating infection as exposure only",
+   "Infection needs entry, multiplication, and may cause disease.",
+   "العدوى دخول وتكاثر وقد تسبب مرضاً."
+  ],
+  [
+   "Assuming everyone is equally susceptible",
+   "Age, immunity, chronic disease, nutrition and vaccination change it.",
+   "العمر والمناعة والأمراض والتغذية والتطعيم بتغيّرها."
+  ]
+ ],
+ "flash": [
+  [
+   "What is IPC?",
+   "إيه هو منع العدوى ومكافحتها؟",
+   "A systematic approach to prevent and reduce the transmission of infectious microorganisms.",
+   "نهج منظم لمنع وتقليل انتقال الميكروبات المعدية."
+  ],
+  [
+   "What are the six links?",
+   "إيه الحلقات الستة؟",
+   "Agent, reservoir, exit, transmission, entry, susceptible host.",
+   "العامل، والمستودع، والخروج، والانتقال، والدخول، والعائل القابل."
+  ],
+  [
+   "What are the basic IPC measures?",
+   "إيه الإجراءات الأساسية؟",
+   "Hand hygiene, PPE, cleaning and sterilisation, safe sharps.",
+   "نظافة اليدين، والوقاية الشخصية، والتعقيم، والأدوات الحادة."
+  ],
+  [
+   "What is a reservoir?",
+   "إيه هو المستودع؟",
+   "Where the germ lives and multiplies: humans, animals, water, soil, food.",
+   "مكان معيشة الجرثومة: إنسان وحيوان وماء وتربة وغذاء."
+  ],
+  [
+   "Direct or indirect: droplets?",
+   "الرشاشات مباشر ولا غير مباشر؟",
+   "Direct, over a short distance.",
+   "مباشر، لمسافة قصيرة."
+  ],
+  [
+   "What drives susceptibility?",
+   "إيه اللي بيحدد القابلية؟",
+   "Age, immunity, chronic disease, nutrition and vaccination.",
+   "العمر والمناعة والأمراض المزمنة والتغذية والتطعيم."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The chain of infection has",
+   "qAr": "سلسلة العدوى فيها",
+   "opts": [
+    "five links",
+    "eight links",
+    "six links",
+    "four links"
+   ],
+   "optAr": [
+    "خمس حلقات",
+    "تمان حلقات",
+    "ست حلقات",
+    "أربع حلقات"
+   ],
+   "a": 2,
+   "ex": "Agent, reservoir, exit, transmission, entry, host.",
+   "exAr": "العامل والمستودع والخروج والانتقال والدخول والعائل."
+  },
+  {
+   "q": "Where the germ lives and multiplies is the",
+   "qAr": "مكان معيشة الجرثومة وتكاثرها هو",
+   "opts": [
+    "susceptible host",
+    "mode of transmission",
+    "portal of entry",
+    "reservoir"
+   ],
+   "optAr": [
+    "العائل القابل",
+    "طريقة الانتقال",
+    "منفذ الدخول",
+    "المستودع"
+   ],
+   "a": 3,
+   "ex": "The second link.",
+   "exAr": "الحلقة التانية."
+  },
+  {
+   "q": "Droplets from a cough travel",
+   "qAr": "الرشاشات من الكحة بتنتقل",
+   "opts": [
+    "through the air indirectly",
+    "by insects",
+    "by food",
+    "a short distance, directly"
+   ],
+   "optAr": [
+    "بالهواء غير مباشرة",
+    "بالحشرات",
+    "بالغذاء",
+    "مسافة قصيرة، مباشرة"
+   ],
+   "a": 3,
+   "ex": "Droplet spread is a direct mode.",
+   "exAr": "الرشاشات طريقة مباشرة."
+  },
+  {
+   "q": "Which is a basic IPC measure?",
+   "qAr": "أنهي واحد إجراء أساسي؟",
+   "opts": [
+    "hand hygiene",
+    "surgery",
+    "prescribing antibiotics",
+    "radiography"
+   ],
+   "optAr": [
+    "نظافة اليدين",
+    "الجراحة",
+    "وصف المضادات",
+    "الأشعة"
+   ],
+   "a": 0,
+   "ex": "Hands are the first defence.",
+   "exAr": "اليدين أول دفاع."
+  },
+  {
+   "q": "IPC reduces",
+   "qAr": "منع العدوى بيقلل",
+   "opts": [
+    "staff numbers",
+    "morbidity, mortality, outbreaks and costs",
+    "laboratory tests only",
+    "hospital beds"
+   ],
+   "optAr": [
+    "عدد العاملين",
+    "المرض والوفيات والفاشيات والتكاليف",
+    "تحاليل المختبر فقط",
+    "الأسرّة"
+   ],
+   "a": 1,
+   "ex": "Illness, death, outbreaks and cost.",
+   "exAr": "المرض والوفاة والفاشيات والتكلفة."
+  },
+  {
+   "q": "Susceptibility is affected by",
+   "qAr": "القابلية للعدوى بتتأثر بـ",
+   "opts": [
+    "the hospital name",
+    "the colour of the room",
+    "the day of the week",
+    "age, immunity, chronic disease, nutrition and vaccination"
+   ],
+   "optAr": [
+    "اسم المستشفى",
+    "لون الغرفة",
+    "يوم الأسبوع",
+    "العمر والمناعة والأمراض المزمنة والتغذية والتطعيم"
+   ],
+   "a": 3,
+   "ex": "Those five factors decide the host.",
+   "exAr": "الخمس عوامل بيحددوا العائل."
+  }
+ ]
 }
 };
