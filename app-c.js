@@ -13,6 +13,7 @@
     try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
     s.done = s.done || {}; s.quiz = s.quiz || {}; s.cards = s.cards || {}; s.visits = s.visits || [];
     s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null; s.fs = s.fs || 1;
+    s.rev = s.rev || {}; s.mist = s.mist || {}; s.got = s.got || {}; s.opened = s.opened || {};
     if (!s.visits.includes(today())) { s.visits.push(today()); }
     return s;
   }
@@ -110,6 +111,8 @@
       <nav class="dnav">
         <a class="ditem" href="index.html"><span class="di">⌂</span><span>الرئيسية</span></a>
         <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
+        <a class="ditem" href="review.html"><span class="di">⏱</span><span>مراجعة النهاردة</span></a>
+        <a class="ditem" href="mistakes.html"><span class="di">✗</span><span>دفتر الأخطاء</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
       </nav>
       <div class="dsep">المواد</div>
@@ -196,6 +199,9 @@
         stat('سلسلة الأيام', ar(streak()) + '<small>يوم</small>', Math.min(100, streak() * 14), 'var(--ink)')
       ].join('');
     }
+
+    const dueHost = document.getElementById('duecard');
+    if (dueHost) dueHost.innerHTML = dueCardHTML();
 
     const tr = $('#stations');
     if (tr) tr.innerHTML = stationsHTML();
@@ -305,6 +311,8 @@
 
     const tabs = $('#tabs');
     const list = $('#list');
+    const pbHost = document.getElementById('pboard');
+    if (pbHost) pbHost.innerHTML = progressBoard(fs);
     let active = parts.length ? parts[0][0] : 'lectures';
     let mapMode = false;
 
@@ -375,7 +383,7 @@
     const s = subj(f.subject);
     const L = LESSONS[f.id];
     document.title = f.title + ' · مسار';
-    S.last = f.id; save();
+    S.last = f.id; touchLesson(f.id); save();
     document.body.dataset.subject = f.subject;
 
     const siblings = filesOf(f.subject).filter(x => x.part === f.part);
@@ -541,6 +549,14 @@
       const q = Q[i];
       const ok = k === q.a;
       if (ok) score++;
+      const mk = f.id + '#' + i;
+      if (!ok) {
+        S.mist[mk] = { k: mk, id: f.id, qi: i, ts: Date.now(),
+          q: q.qAr || q.q,
+          chose: (q.optAr && q.optAr[k]) || q.opts[k],
+          correct: (q.optAr && q.optAr[q.a]) || q.opts[q.a] };
+      } else if (S.mist[mk]) { delete S.mist[mk]; }
+      save();
       $$('#opts .opt').forEach((b, idx) => {
         b.disabled = true;
         if (idx === q.a) b.classList.add('correct');
@@ -838,10 +854,11 @@
       const key = f.id + '#' + i;
       const wrap = document.createElement('div');
       wrap.className = 'ubar';
-      wrap.innerHTML = unsureBtn(key, label);
+      wrap.innerHTML = `<button class="gbtn${S.got[key] ? ' on' : ''}" data-key="${key}">${S.got[key] ? '✓ فهمتها' : 'فهمت'}</button>` + unsureBtn(key, label);
       el.appendChild(wrap);
     });
     wireUnsure(body);
+    wireGot(body);
 
     // شريط أدوات الدرس: حجم الخط + مشاركة (٢٩ و٣٠)
     if (!document.getElementById('ltools')) {
@@ -919,6 +936,177 @@
     }
   }
 
+
+  /* ================= المرحلة ١: التكرار المتباعد · دفتر الأخطاء · لوحة التقدم ================= */
+  const STAGES = [1, 3, 7, 30];
+  const DAY = 864e5;
+
+  function revDue(id) {
+    const r = S.rev[id];
+    if (!r) return null;
+    const st = r.stage || 0;
+    if (st >= STAGES.length) return null;
+    return (r.last || r.first) + STAGES[st] * DAY;
+  }
+  function dueLessons() {
+    const now = Date.now();
+    return FILES.filter(f => { const d = revDue(f.id); return d && d <= now; })
+      .map(f => ({ f, due: revDue(f.id) }))
+      .sort((a, b) => a.due - b.due);
+  }
+  function gotCount(id) {
+    const n = Object.keys(S.got).filter(k => k.indexOf(id + '#') === 0).length;
+    const L = LESSONS[id];
+    const total = L && L.blocks ? L.blocks.length : 0;
+    return { n, total };
+  }
+  function mistOf(id) { return Object.values(S.mist).filter(m => m.id === id); }
+  function cardsDone(id) {
+    const L = LESSONS[id];
+    const total = L ? (L.flash || []).length : 0;
+    return { n: Object.keys(S.cards[id] || {}).length, total };
+  }
+  function agoText(ts) {
+    if (!ts) return '—';
+    const d = Math.floor((Date.now() - ts) / DAY);
+    if (d <= 0) return 'النهاردة';
+    if (d === 1) return 'إمبارح';
+    return 'من ' + ar(d) + ' أيام';
+  }
+  function dueText(ts) {
+    const d = Math.ceil((ts - Date.now()) / DAY);
+    if (d <= 0) return 'مستحق دلوقتي';
+    return 'بعد ' + ar(d) + ' يوم';
+  }
+
+  /* تسجيل فتح الدرس + تقدّم المراجعة */
+  function touchLesson(id) {
+    const now = Date.now();
+    S.opened[id] = now;
+    const r = S.rev[id];
+    if (!r) S.rev[id] = { first: now, last: now, stage: 0 };
+    else {
+      const d = revDue(id);
+      if (d && d <= now) {
+        r.stage = Math.min(STAGES.length, (r.stage || 0) + 1);
+        r.last = now;
+      }
+    }
+    save();
+  }
+
+  function dueCardHTML() {
+    const due = dueLessons();
+    const opened = Object.keys(S.rev).length;
+    if (!opened) {
+      return `<a class="due-card empty" href="review.html"><span class="dc-k">مراجعة النهاردة</span><b>—</b><span class="dc-s">افتح أول درس وهتبدأ مواعيد المراجعة</span></a>`;
+    }
+    if (!due.length) {
+      return `<a class="due-card" href="review.html"><span class="dc-k">مراجعة النهاردة</span><b>0</b><span class="dc-s">مفيش حاجة مستحقة — تمام</span></a>`;
+    }
+    return `<a class="due-card hot" href="review.html"><span class="dc-k">مراجعة النهاردة</span><b>${ar(due.length)}</b><span class="dc-s">درس مستحق للمراجعة</span></a>`;
+  }
+
+  function renderReviewPage() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    document.title = 'مراجعة النهاردة · مسار';
+    const due = dueLessons();
+    const all = Object.keys(S.rev).length;
+    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">تكرار متباعد</div><h1>مراجعة النهاردة</h1>
+      <div class="meta"><span class="chip">${ar(due.length)} مستحق</span><span class="chip">${ar(all)} درس بدأته</span></div></div>`;
+    if (!body) return;
+    if (!all) {
+      body.innerHTML = `<div class="empty-state">لسه مفتحتش أي درس. أول ما تفتح درس، هيتحسب له موعد مراجعة بعد يوم، وبعدها ٣ أيام، وبعدها أسبوع، وبعدها شهر.</div>`;
+    } else if (!due.length) {
+      body.innerHTML = `<div class="empty-state">مفيش دروس مستحقة النهاردة. مواعيد المراجعة بتظهر لوحدها لما يحين وقتها.</div>`;
+    } else {
+      body.innerHTML = due.map(({ f, due: d }) => {
+        const s = subj(f.subject);
+        const st = (S.rev[f.id].stage || 0);
+        return `<div class="rev-row">
+          <div class="rr-main">
+            <a class="rr-t" href="lesson.html?subject=${f.subject}&id=${f.id}">${f.title}</a>
+            <div class="rr-m"><span class="chip">${s.name}</span><span>${dueText(d)}</span><span>مرحلة ${ar(st + 1)} من ${ar(STAGES.length)}</span></div>
+          </div>
+          <button class="btn ghost rr-b" data-id="${f.id}">راجعتها ✓</button>
+        </div>`;
+      }).join('');
+      body.querySelectorAll('.rr-b').forEach(b => b.onclick = () => {
+        const r = S.rev[b.dataset.id] || { first: Date.now(), stage: 0 };
+        r.stage = Math.min(STAGES.length, (r.stage || 0) + 1);
+        r.last = Date.now();
+        S.rev[b.dataset.id] = r; save(); renderReviewPage();
+      });
+    }
+    if (foot) foot.innerHTML = footerHTML();
+  }
+
+  function renderMistakesPage() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    document.title = 'دفتر الأخطاء · مسار';
+    const list = Object.values(S.mist).sort((a, b) => b.ts - a.ts);
+    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">دفتر الأخطاء</div><h1>الأسئلة اللي غلطت فيها</h1>
+      <div class="meta"><span class="chip">${ar(list.length)} سؤال</span></div></div>`;
+    if (!body) return;
+    if (!list.length) {
+      body.innerHTML = `<div class="empty-state">لسه مغلطتش في أي سؤال. أي غلط في أي كويز هيتجمع هنا لوحده عشان تراجعه قبل الامتحان.</div>`;
+    } else {
+      body.innerHTML = list.map(m => {
+        const f = fileById(m.id);
+        const s = f ? subj(f.subject) : null;
+        return `<div class="mst">
+          <div class="mst-q">${m.q || ''}</div>
+          <div class="mst-a"><span class="bad">اخترت: ${m.chose || '—'}</span><span class="good">الصح: ${m.correct || '—'}</span></div>
+          <div class="mst-f"><a href="lesson.html?subject=${f ? f.subject : ''}&id=${m.id}">${f ? f.title : m.id}</a>
+            ${s ? `<span class="chip">${s.name}</span>` : ''}
+            <button class="mst-x" data-k="${m.k}">شيله بعد ما فهمته</button></div>
+        </div>`;
+      }).join('');
+      body.querySelectorAll('.mst-x').forEach(b => b.onclick = () => { delete S.mist[b.dataset.k]; save(); renderMistakesPage(); });
+    }
+    if (foot) foot.innerHTML = footerHTML();
+  }
+
+  /* لوحة تقدم المادة */
+  function progressBoard(fs) {
+    const rows = fs.map(f => {
+      const g = gotCount(f.id), c = cardsDone(f.id), m = mistOf(f.id).length;
+      const pct = g.total ? Math.round(g.n / g.total * 100) : 0;
+      return `<div class="pb-row">
+        <a class="pb-t" href="lesson.html?subject=${f.subject}&id=${f.id}">${f.title}</a>
+        <div class="pb-cells">
+          <span class="pb-c"><b>${g.n ? ar(pct) + '%' : '—'}</b><i>فهمت</i></span>
+          <span class="pb-c"><b>${c.n ? ar(c.n) + '/' + ar(c.total) : '—'}</b><i>بطاقات</i></span>
+          <span class="pb-c"><b>${m ? ar(m) : '—'}</b><i>أخطاء</i></span>
+          <span class="pb-c"><b>${S.opened[f.id] ? agoText(S.opened[f.id]) : '—'}</b><i>آخر فتح</i></span>
+        </div>
+        <div class="pb-bar"><i style="width:${pct}%"></i></div>
+      </div>`;
+    }).join('');
+    const totGot = fs.reduce((a, f) => a + gotCount(f.id).n, 0);
+    const totBlocks = fs.reduce((a, f) => a + gotCount(f.id).total, 0);
+    const totMist = fs.reduce((a, f) => a + mistOf(f.id).length, 0);
+    const openedN = fs.filter(f => S.opened[f.id]).length;
+    return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} ملف</span></div>
+      <div class="pb-total">
+        <div><b>${totBlocks ? ar(Math.round(totGot / totBlocks * 100)) + '%' : '—'}</b><span>بلوكات فهمتها</span></div>
+        <div><b>${ar(openedN)}/${ar(fs.length)}</b><span>ملفات فتحتها</span></div>
+        <div><b>${totMist ? ar(totMist) : '—'}</b><span>أخطاء في الدفتر</span></div>
+      </div>
+      <div class="pb">${rows}</div>`;
+  }
+
+  function wireGot(host, id) {
+    host.querySelectorAll('.gbtn').forEach(b => b.onclick = ev => {
+      ev.stopPropagation();
+      const k = b.dataset.key;
+      if (S.got[k]) delete S.got[k]; else S.got[k] = 1;
+      save();
+      b.classList.toggle('on');
+      b.textContent = b.classList.contains('on') ? '✓ فهمتها' : 'فهمت';
+    });
+  }
+
   /* ---------------- boot ---------------- */
   const page = document.body.dataset.page;
   buildChrome();
@@ -928,6 +1116,8 @@
   if (page === 'lesson') { renderLesson(); const _f = fileById(qs('id')); if (_f && LESSONS[_f.id]) lessonExtras(_f, LESSONS[_f.id]); }
   if (page === 'quiz') renderQuiz();
   if (page === 'review') renderReview();
+  if (page === 'due') renderReviewPage();
+  if (page === 'mist') renderMistakesPage();
   if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
   wireReveal();
   wirePageTransition();

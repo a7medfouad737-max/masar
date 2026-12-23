@@ -488,3 +488,45 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
   .ltools{gap:6px}
   .lt-b{font-size:12px;padding:4px 9px}
 }
+
+/* ================= المرحلة ١: تكرار متباعد · دفتر أخطاء · لوحة تقدم ================= */
+.due-card{display:flex;align-items:center;gap:10px;margin:12px 0 0;background:var(--paper);border:3px solid var(--line);
+  border-radius:18px;box-shadow:5px 5px 0 var(--line);padding:12px 14px}
+.due-card .dc-k{font-family:'Cairo',sans-serif;font-weight:900;font-size:14px}
+.due-card b{font-family:'Cairo',sans-serif;font-size:24px;margin-inline-start:auto}
+.due-card .dc-s{font-size:11.5px;font-weight:800;color:var(--ink-soft)}
+.due-card.hot{background:#FFF3D6}
+.due-card.empty b{color:var(--ink-soft)}
+.rev-row{display:flex;align-items:center;gap:10px;background:var(--paper);border:3px solid var(--line);
+  border-radius:16px;box-shadow:4px 4px 0 var(--line);padding:11px 13px;margin-bottom:10px}
+.rr-main{flex:1;min-width:0}
+.rr-t{font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;display:block}
+.rr-m{display:flex;flex-wrap:wrap;gap:7px;margin-top:5px;font-size:11px;font-weight:800;color:var(--ink-soft)}
+.rr-b{font-size:11.5px;padding:6px 12px;flex:0 0 auto}
+.mst{background:var(--paper);border:3px solid var(--line);border-radius:16px;box-shadow:4px 4px 0 var(--line);padding:12px;margin-bottom:10px}
+.mst-q{font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;line-height:1.5}
+.mst-a{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.mst-a span{font-size:11.5px;font-weight:800;padding:4px 9px;border-radius:9px;border:2px solid var(--line)}
+.mst-a .bad{background:#FFE0DA}
+.mst-a .good{background:#DFF6EE}
+.mst-f{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px;font-weight:800}
+.mst-f a{color:var(--ink);text-decoration:underline}
+.mst-x{margin-inline-start:auto;font-size:11px;font-weight:900;background:#fff;border:2px solid var(--line);border-radius:9px;padding:4px 9px}
+.pb-total{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.pb-total div{background:#FFF8D8;border:3px solid var(--line);border-radius:14px;box-shadow:4px 4px 0 var(--line);padding:9px 10px;text-align:center}
+.pb-total b{display:block;font-family:'Cairo',sans-serif;font-size:19px}
+.pb-total span{font-size:10.5px;font-weight:800;color:var(--ink-soft)}
+.pb{display:flex;flex-direction:column;gap:9px}
+.pb-row{background:var(--paper);border:2.5px solid var(--line);border-radius:14px;padding:9px 11px}
+.pb-t{font-weight:800;font-size:12.5px;display:block;color:var(--ink)}
+.pb-cells{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:7px}
+.pb-c{text-align:center}
+.pb-c b{display:block;font-family:'Cairo',sans-serif;font-size:13px}
+.pb-c i{font-style:normal;font-size:9.5px;font-weight:800;color:var(--ink-soft)}
+.pb-bar{height:8px;border:2px solid var(--line);border-radius:99px;background:#fff;overflow:hidden;margin-top:8px}
+.pb-bar i{display:block;height:100%;background:var(--a-infection)}
+.ubar{display:flex;gap:6px;flex-wrap:wrap}
+.gbtn{font-family:'Cairo',sans-serif;font-weight:800;font-size:11.5px;padding:4px 10px;border-radius:99px;
+  border:2px dashed #C9C1B2;background:#fff;color:var(--ink-soft)}
+.gbtn.on{border-style:solid;border-color:var(--line);background:#DFF6EE;color:var(--ink)}
+@media(max-width:640px){.pb-cells{grid-template-columns:repeat(2,1fr)}.pb-total{grid-template-columns:1fr}}
