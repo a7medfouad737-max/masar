@@ -249,3 +249,8 @@
 - Build script `build_qual4.py`; 18 blocks: self-evaluation and the self-study with the care pathway, the five goals, the two-part authority model, SWOT (inside against outside, plus the gap), documentary against field data with the five field tools, and the six-step methodology ending in review and audit; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l4&v=61
 - Remaining quality: l5..l8 (4). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l5 — Introduction to Quality, Lecture 5 (The Self-Study Construction Site) — published, v=62
+- Build script `build_qual5.py`; 20 blocks: the definition and self-evaluation, the general purpose and the four-step path, the five goals, the two sections and the study team, SWOT with the gap and its three levels of benefit, documentary against field data with the five field tools spelled out, and the ten accreditation standards (six institutional capacity, four educational effectiveness) with a warning block on the split; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l5&v=62
+- Remaining quality: l6..l8 (3). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
