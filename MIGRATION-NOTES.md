@@ -56,7 +56,7 @@
 
 ## اللي فاضل
 
-- **Physics**: الأقسام `physics-s2`، والمراجعات `physics-q1..q3`.
+- **Physics**: المراجعات `physics-q2` و`physics-q3` (اتعمل `physics-q1`).
 - **Mechanics**: `mechanics-l1..l7` + `mechanics-q1..q3`.
 - **Chemistry**: `chem-l1..l3` + `chem-s1..s4` + `chem-q1..q2`.
 - **Quality**: `quality-l1..l8`.
@@ -75,6 +75,7 @@
 | `physics-l4` | 36 | 7 مرسومة (`l4-*.jpg`) | 11 | 8 | منشورة |
 | `physics-s1` | 28 | 3 صور من الـpptx (`s1-*.jpg`) | 11 | 8 | منشورة |
 | `physics-s2` | 26 | رسمتين مرسومتين (`s2-apparatus.jpg`, `s2-energy.jpg`) | 11 | 8 | منشورة |
+| `physics-q1` | 25 سؤال محلول + بنوك | مفيش صور (بلوك `qa`) | 5 | 10 | منشورة |
 
 ### `physics-l4` (العدسات والأوسيلوسكوب) — تفاصيل
 
@@ -84,6 +85,7 @@
 - `draw_l4c.py`: إعادة رسم تلات رسومات الأشعة بمقاس 1000×760 (4:3) عشان تبان واضحة على الموبايل — ممنوع ترجّع المقاس العريض 1200×320.
 - `build_s1.py`: محاضرة `physics-s1`، وصورها `s1-calorimeter.jpg` و`s1-burner.jpg` و`s1-cylinder.jpg` مستخرجة من الـpptx نفسه (خلفياتها بيضا).
 - `build_s2.py` + `draw_s2.py`: محاضرة `physics-s2`. كل صور الـpptx كانت خلفيات ساعة/تروس غامقة فاترفضت، والرسمتين اتعملوا بـPillow: `s2-apparatus.jpg` (1000×720) و`s2-energy.jpg` (1000×560).
+- `build_q1.py`: محاضرة `physics-q1`. بيسحب الأسئلة من `/tmp/q1.json` (اللي بيتولّد من تفريغ الـpptx) وبيبني بلوكات `qa`. نوع البلوك الجديد `qa` في `app.js` + ستايله في `styles.css`: رقم السؤال، السؤال بالإنجليزي والعربي، الاختيار الصح بإطار أخضر، وسبب الحل باللغتين. الامتحان السريع اتحوّل لكويز تفاعلي مع خلط الاختيارات.
 - تحذير: `replace_lesson` بيكتب على `data.js` بنفسه — ممنوع `python build_x.py > data.js`، لأن ده بيمسح الملف. لو حصل، اسحب النسخة المنشورة: `curl -o data_live.js https://raw.githubusercontent.com/a7medfouad737-max/masar/main/data.js` وابنِ فوقها.
 - `lib_lessons.py` اتظبط: بقى بيتقبل فاصلة زايدة في آخر آخر محاضرة في `data.js` وقت الإضافة.
 
