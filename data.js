@@ -1064,22 +1064,26 @@ const LESSONS = {
         [
           "Renal capsule",
           "الكبسولة",
-          "A thin protective cover."
+          "A thin protective cover.",
+          "غطاء رقيق بيحمي الكلية من بره."
         ],
         [
           "Renal cortex",
           "القشرة",
-          "Outer layer, rich in blood vessels."
+          "Outer layer, rich in blood vessels.",
+          "الطبقة الخارجية، فيها أوعية دموية كتير."
         ],
         [
           "Renal medulla",
           "اللب",
-          "Inner layer, holds the renal pyramids."
+          "Inner layer, holds the renal pyramids.",
+          "الطبقة الداخلية، فيها الأهرامات الكلوية."
         ],
         [
           "Renal pelvis",
           "حوض الكلية",
-          "Funnel that pours urine into the ureter."
+          "Funnel that pours urine into the ureter.",
+          "قمع بيلم البول ويصبه في الحالب."
         ]
       ]
     },
@@ -1110,32 +1114,38 @@ const LESSONS = {
         [
           "Glomerulus",
           "الجلوميرولس",
-          "Capillary tuft where the blood is filtered."
+          "Capillary tuft where the blood is filtered.",
+          "شعيرات دقيقة بيتفلتر منها الدم."
         ],
         [
           "Bowman's capsule",
           "كبسولة بومان",
-          "Cup around the glomerulus that collects the filtrate."
+          "Cup around the glomerulus that collects the filtrate.",
+          "كوب حوالين الجلوميرولس بيلم الرشاحة."
         ],
         [
           "PCT",
           "الأنبوب الملتف القريب",
-          "Reabsorbs water, glucose, amino acids and salts."
+          "Reabsorbs water, glucose, amino acids and salts.",
+          "بيرجّع الماء والجلوكوز والأملاح للدم."
         ],
         [
           "Loop of Henle",
           "حلقة هنلي",
-          "Builds the salt gradient of the medulla."
+          "Builds the salt gradient of the medulla.",
+          "بتبني تدرج الملح اللي في اللب."
         ],
         [
           "DCT",
           "الأنبوب الملتف البعيد",
-          "Fine-tunes salts and pH."
+          "Fine-tunes salts and pH.",
+          "بيظبط الأملاح وحموضة الدم."
         ],
         [
           "Collecting duct",
           "القناة الجامعة",
-          "Last stop for water, under ADH."
+          "Last stop for water, under ADH.",
+          "آخر محطة للماء، تحت تحكم ADH."
         ]
       ]
     },
@@ -1150,36 +1160,46 @@ const LESSONS = {
         "Segment",
         "What it does"
       ],
+      "headAr": [
+        "الجزء",
+        "وظيفته"
+      ],
       "rows": [
         [
           "Glomerulus + Bowman's capsule",
           "Filters the blood and collects the filtrate",
-          "الترشيح"
+          "الترشيح",
+          "بيفلتر الدم ويلم الرشاحة في الكبسولة."
         ],
         [
           "PCT",
           "Takes back water, glucose, amino acids and electrolytes",
-          "إعادة امتصاص"
+          "إعادة امتصاص",
+          "بيرجّع معظم الماء والجلوكوز والأملاح."
         ],
         [
           "Descending limb",
           "Permeable to water: water leaves",
-          "ماء"
+          "ماء",
+          "الماء بيخرج منه للنسيج حواليه."
         ],
         [
           "Ascending limb",
           "Impermeable to water: ions leave (Na+, Cl-, K+)",
-          "أيونات"
+          "أيونات",
+          "مش بينفّذ ماء، لكن الأيونات بتخرج منه."
         ],
         [
           "DCT",
           "Balances salts and pH under aldosterone",
-          "توازن"
+          "توازن",
+          "بيوازن الأملاح والحموضة تحت الألدوستيرون."
         ],
         [
           "Collecting duct",
           "Final water reabsorption, controlled by ADH",
-          "الماء الأخير"
+          "الماء الأخير",
+          "آخر شفط للماء، وبيتحكم فيه ADH."
         ]
       ]
     },
@@ -1200,14 +1220,22 @@ const LESSONS = {
         "PCT",
         "DCT"
       ],
+      "headAr": [
+        "الأنبوب القريب",
+        "الأنبوب البعيد"
+      ],
       "rows": [
         [
           "Simple cuboidal with a brush border of microvilli",
-          "Simple cuboidal, no brush border"
+          "Simple cuboidal, no brush border",
+          "خلايا مكعبة + فرشاة",
+          "خلايا مكعبة بدون فرشاة"
         ],
         [
           "Denser, pinker cytoplasm",
-          "Clearer nuclei, paler cytoplasm"
+          "Clearer nuclei, paler cytoplasm",
+          "سيتوبلازم غامق ووردي",
+          "سيتوبلازم فاتح ونواة واضحة"
         ]
       ]
     },
