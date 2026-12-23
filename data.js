@@ -689,308 +689,254 @@ const FILES = [
 ];
 const LESSONS = {
  "anatomy-l7": {
-  "titleAr": "الجهاز الهيكلي",
-  "stops": [
+  "titleAr": "الجهاز الهيكلي: رحلة في العظام",
+  "blocks": [
    {
-    "h": "Three groups of bones",
-    "hAr": "٣ مجموعات من العظام",
-    "en": "The skeleton is read in three groups: the skull-to-scapula group (skull, vertebral column, sternum, ribs, clavicle, scapula), the upper limb (humerus, radius and ulna, carpals, metacarpals, phalanges), and the pelvis with the lower limb (pelvic girdle, femur, patella, tibia and fibula, tarsals, metatarsals, phalanges).",
-    "ar": "الهيكل بيتقري في ٣ مجموعات: من الجمجمة للكتف (الجمجمة، العمود الفقري، القص، الأضلاع، الترقوة، لوح الكتف)، والطرف العلوي (العضد، الكعبرة والزند، الرسغ، مشط اليد، السلاميات)، والحوض مع الطرف السفلي (الحزام الحوضي، الفخذ، الرضفة، الظنبوب والشظية، الرصغ، مشط القدم، سلاميات القدم).",
-    "terms": [
-     [
-      "Skull",
-      "الجمجمة"
-     ],
-     [
-      "Sternum",
-      "القص"
-     ],
-     [
-      "Clavicle",
-      "الترقوة"
-     ],
-     [
-      "Scapula",
-      "لوح الكتف"
-     ]
+    "t": "lead",
+    "en": "206 bones, three groups, one frame. Learn it as a route: skull to scapula, the ribs, the vertebral column, then the limbs.",
+    "ar": "206 عظمة، ثلاث مجموعات، وهيكل واحد. احفظها كخط سير: من الجمجمة للكتف، ثم الأضلاع، ثم العمود الفقري، ثم الأطراف."
+   },
+   {
+    "t": "h",
+    "en": "The whole picture",
+    "ar": "الصورة الكاملة"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l7-skeleton.jpg",
+    "cap": "Anterior (front) and posterior (back) views of the skeleton.",
+    "capAr": "الهيكل من الأمام ومن ورا."
+   },
+   {
+    "t": "text",
+    "en": "Every bone in this lecture is labelled on that picture. Skull on top, femur the longest bone, patella at the knee, tarsals, metatarsals and phalanges at the foot.",
+    "ar": "كل عظمة في المحاضرة مكتوب اسمها على الصورة: الجمجمة فوق، والفخذ أطول عظمة، والرضفة عند الركبة، والرصغ والمشط والسلاميات في القدم."
+   },
+   {
+    "t": "h",
+    "en": "Three groups of bones",
+    "ar": "ثلاث مجموعات من العظام"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Skull to scapula", "من الجمجمة للكتف", "Skull, vertebral column, sternum, ribs, clavicle, scapula.", "الجمجمة، العمود الفقري، القص، الأضلاع، الترقوة، لوح الكتف."],
+     ["Upper limb", "الطرف العلوي", "Humerus, radius and ulna, carpals, metacarpals, phalanges.", "العضد، الكعبرة والزند، الرسغ، المشط، السلاميات."],
+     ["Pelvis and lower limb", "الحوض والطرف السفلي", "Pelvic girdle, femur, patella, tibia and fibula, tarsals, metatarsals, phalanges.", "الحزام الحوضي، الفخذ، الرضفة، الظنبوب والشظية، الرصغ، المشط، السلاميات."]
     ]
    },
    {
-    "h": "Skull to scapula",
-    "hAr": "من الجمجمة للكتف",
-    "en": "The skull is the bone structure of the head. The vertebral column is the central column of bones running down the back. The sternum is the long, flat bone in the centre of the chest. The ribs are the curved bones forming the ribcage, the clavicle connects the sternum to the shoulder, and the scapula is the flat, triangular bone on the upper back.",
-    "ar": "الجمجمة هي الهيكل العظمي للرأس. العمود الفقري هو العمود المركزي من العظام اللي بيمتد على طول الضهر. القص عظم طويل مسطح في مركز الصدر. الأضلاع عظام منحنية بتكوّن القفص الصدري، والترقوة بتوصل القص بالكتف، ولوح الكتف عظم مسطح مثلثي في أعلى الضهر.",
-    "terms": [
-     [
-      "Vertebral column",
-      "العمود الفقري"
-     ],
-     [
-      "Ribs",
-      "الأضلاع"
-     ]
+    "t": "h",
+    "en": "Skull to scapula",
+    "ar": "من الجمجمة للكتف"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Skull", "الجمجمة", "The bone structure of the head.", "الهيكل العظمي للرأس."],
+     ["Vertebral column", "العمود الفقري", "The central column of bones down the back.", "العمود المركزي من العظام اللي بيمتد على طول الضهر."],
+     ["Sternum", "عظم القص", "The long, flat bone in the centre of the chest.", "العظم الطويل المسطح في مركز الصدر."],
+     ["Ribs", "الأضلاع", "The curved bones forming the ribcage.", "العظام المنحنية اللي بتكوّن القفص الصدري."],
+     ["Clavicle", "الترقوة", "Connects the sternum to the shoulder.", "بتوصل عظم القص بالكتف."],
+     ["Scapula", "لوح الكتف", "The flat, triangular bone on the upper back.", "العظم المسطح المثلثي في أعلى الضهر."]
     ]
    },
    {
-    "h": "The ribs",
-    "hAr": "الأضلاع",
-    "en": "Seven true ribs are attached to the sternum by cartilages. Five false ribs are not attached to the sternum. The last two, No. 11 and 12, are the floating ribs: they are not attached anteriorly.",
-    "ar": "٧ أضلاع حقيقية متصلة بالقص بغضاريف. ٥ أضلاع كاذبة مش متصلة بالقص. آخر ضلعين (١١ و١٢) هما الأضلاع العايمة: مش متصلين من قدام.",
-    "terms": [
-     [
-      "True ribs",
-      "أضلاع حقيقية"
-     ],
-     [
-      "False ribs",
-      "أضلاع كاذبة"
-     ],
-     [
-      "Floating ribs",
-      "أضلاع عايمة"
-     ]
+    "t": "h",
+    "en": "The ribs",
+    "ar": "الأضلاع"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l7-ribs.jpg",
+    "cap": "Ribs 1 to 7 reach the sternum; 8 to 12 do not.",
+    "capAr": "الأضلاع من 1 لـ 7 بتوصل للقص، ومن 8 لـ 12 لأ."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["True ribs", "الأضلاع الحقيقية", "The upper 7: attached to the sternum by cartilages.", "الـ 7 العلوية: متصلة بالقص بغضاريف."],
+     ["False ribs", "الأضلاع الكاذبة", "The lower 5: not attached to the sternum.", "الـ 5 السفلية: مش متصلة بالقص."],
+     ["Floating ribs", "الأضلاع العايمة", "The last 2, No. 11 and 12: not attached anteriorly.", "آخر ضلعين، 11 و12: مش متصلين من قدام."]
     ]
    },
    {
-    "h": "The vertebral column",
-    "hAr": "العمود الفقري",
-    "en": "Average adult length is about 70 cm in the male and about 65 cm in the female. Separate vertebrae: 7 cervical, 12 thoracic and 5 lumbar. Fused vertebrae: 5 (sacrum) and 4 (coccyx).",
-    "ar": "متوسط الطول في البالغ حوالي ٧٠ سم للذكر و٦٥ سم للأنثى. الفقرات المنفصلة: ٧ عنقية و١٢ صدرية و٥ قطنية. المندمجة: ٥ (العجز) و٤ (العصعص).",
-    "terms": [
-     [
-      "Cervical",
-      "عنقية"
-     ],
-     [
-      "Thoracic",
-      "صدرية"
-     ],
-     [
-      "Lumbar",
-      "قطنية"
-     ],
-     [
-      "Sacrum",
-      "العجز"
-     ],
-     [
-      "Coccyx",
-      "العصعص"
-     ]
+    "t": "h",
+    "en": "The vertebral column",
+    "ar": "العمود الفقري"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l7-spine.jpg",
+    "cap": "Cervical, thoracic, lumbar, sacrum and coccyx.",
+    "capAr": "عنقية، صدرية، قطنية، العجز، والعصعص."
+   },
+   {
+    "t": "text",
+    "en": "Average adult length: about 70 cm in the male, about 65 cm in the female. Seven cervical, twelve thoracic and five lumbar vertebrae are separate; the sacrum (5) and coccyx (4) are fused.",
+    "ar": "متوسط الطول عند البالغ: حوالي 70 سم للذكر و65 سم للأنثى. الفقرات المنفصلة: 7 عنقية و12 صدرية و5 قطنية، والمندمجة: العجز (5) والعصعص (4)."
+   },
+   {
+    "t": "h",
+    "en": "Upper limb",
+    "ar": "الطرف العلوي"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Humerus", "عظم العضد", "The single bone of the upper arm.", "العظم الوحيد في أعلى الذراع."],
+     ["Radius and ulna", "الكعبرة والزند", "The two bones of the forearm.", "عظما الساعد."],
+     ["Carpals", "عظام الرسغ", "The small bones of the wrist.", "العظام الصغيرة في المعصم."],
+     ["Metacarpals", "عظام المشط", "The bones of the palm.", "عظام راحة اليد."],
+     ["Phalanges", "السلاميات", "The bones of the fingers.", "عظام الأصابع."]
     ]
    },
    {
-    "h": "Upper limb",
-    "hAr": "الطرف العلوي",
-    "en": "The humerus is the single bone of the upper arm; the radius and ulna are the two bones of the forearm. Carpals are the small bones of the wrist, metacarpals the bones of the palm, and phalanges the bones of the fingers. Hand order: carpals, then metacarpals, then phalanges.",
-    "ar": "العضد هو العظم الوحيد في أعلى الذراع، والكعبرة والزند عظما الساعد. عظام الرسغ هي عظام المعصم الصغيرة، ومشط اليد عظام الراحة، والسلاميات عظام الأصابع. ترتيب اليد: الرسغ ثم الراحة ثم الأصابع.",
-    "terms": [
-     [
-      "Humerus",
-      "العضد"
-     ],
-     [
-      "Radius & Ulna",
-      "الكعبرة والزند"
-     ],
-     [
-      "Carpals",
-      "الرسغ"
-     ],
-     [
-      "Metacarpals",
-      "مشط اليد"
-     ],
-     [
-      "Phalanges",
-      "السلاميات"
-     ]
+    "t": "h",
+    "en": "The pelvic girdle",
+    "ar": "الحزام الحوضي"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l7-pelvis.jpg",
+    "cap": "Ilium, ischium and pubis, fused into one hip bone.",
+    "capAr": "الحرقفي والإسكي والعانة، مندمجين في عظمة ورك واحدة."
+   },
+   {
+    "t": "text",
+    "en": "The pelvic girdle is three fused bones: ilium, ischium and pubis.",
+    "ar": "الحزام الحوضي ثلاثة عظام مندمجة: الحرقفي (Ilium) والإسكي (Ischium) والعانة (Pubis)."
+   },
+   {
+    "t": "h",
+    "en": "Lower limb",
+    "ar": "الطرف السفلي"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Femur", "عظم الفخذ", "The longest and strongest bone in the body.", "أطول وأقوى عظم في الجسم."],
+     ["Patella", "الرضفة", "The small bone protecting the knee joint.", "العظمة الصغيرة اللي بتحمي مفصل الركبة."],
+     ["Tibia and fibula", "الظنبوب والشظية", "The two bones of the lower leg.", "عظما أسفل الساق."],
+     ["Tarsals", "عظام الرصغ", "The bones of the ankle.", "عظام الكاحل."],
+     ["Metatarsals", "عظام المشط", "The bones of the mid-foot.", "عظام منتصف القدم."],
+     ["Phalanges", "السلاميات", "The bones of the toes.", "عظام أصابع القدم."]
     ]
    },
    {
-    "h": "Pelvis and lower limb",
-    "hAr": "الحوض والطرف السفلي",
-    "en": "The pelvic girdle is formed by three fused bones: ilium, ischium and pubis. The femur is the longest and strongest bone in the body, the patella protects the knee joint, and the tibia and fibula are the two bones of the lower leg. Tarsals are the bones of the ankle, metatarsals of the mid-foot, phalanges of the toes.",
-    "ar": "الحزام الحوضي مكوّن من ٣ عظام مندمجة: الحرقفي والإسكي والعانة. الفخذ أطول وأقوى عظم في الجسم، والرضفة بتحمي مفصل الركبة، والظنبوب والشظية عظما أسفل الساق. الرصغ عظام الكاحل، ومشط القدم منتصف القدم، والسلاميات أصابع القدم.",
-    "terms": [
-     [
-      "Pelvic girdle",
-      "الحزام الحوضي"
-     ],
-     [
-      "Ilium",
-      "الحرقفي"
-     ],
-     [
-      "Ischium",
-      "الإسكي"
-     ],
-     [
-      "Pubis",
-      "العانة"
-     ],
-     [
-      "Femur",
-      "الفخذ"
-     ],
-     [
-      "Patella",
-      "الرضفة"
-     ]
+    "t": "h",
+    "en": "Upper limb vs lower limb",
+    "ar": "الطرف العلوي مقابل السفلي"
+   },
+   {
+    "t": "cmp",
+    "head": ["Upper limb", "Lower limb"],
+    "headAr": ["الطرف العلوي", "الطرف السفلي"],
+    "rows": [
+     ["Humerus, one bone", "Femur, longest and strongest", "أعلى الطرف", "الفخذ، أطول وأقوى عظمة."],
+     ["Radius and ulna", "Tibia and fibula", "عظمتان", "الظنبوب والشظية."],
+     ["Carpals (wrist)", "Tarsals (ankle)", "العظام الصغيرة", "الرصغ، الكاحل."],
+     ["Metacarpals (palm)", "Metatarsals (mid-foot)", "الوسط", "المشط، منتصف القدم."],
+     ["Phalanges (fingers)", "Phalanges (toes)", "الأطراف", "سلاميات الأصابع، سلاميات القدم."],
+     ["No patella", "Patella at the knee", "الركبة", "الرضفة عند الركبة."]
     ]
+   },
+   {
+    "t": "text",
+    "en": "One point the lecture notes leave open: whether ribs 11 and 12 are counted inside the lower five. Ask your doctor.",
+    "ar": "نقطة سايبها الملف مفتوحة: هل الضلعين 11 و12 محسوبين جوه الـ 5 السفلية؟ اسأل الدكتور."
    }
   ],
+  "mistakes": [
+   ["One bone vs two", "The humerus is a single bone; the radius and ulna are two.", "العضد عظمة واحدة، والكعبرة والزند عظمتين."],
+   ["Carpals vs tarsals", "Carpals = wrist, tarsals = ankle. Metacarpals = palm, metatarsals = mid-foot.", "Carpals الرسغ، Tarsals الكاحل، Metacarpals الراحة، Metatarsals منتصف القدم."],
+   ["Floating ribs", "The last two, No. 11 and 12: not attached anteriorly.", "آخر ضلعين (11 و12)، ومش متصلين من قدام."],
+   ["Phalanges twice", "The same word covers the finger bones and the toe bones.", "نفس الاسم لعظام الأصابع في اليد والقدم."]
+  ],
   "flash": [
-   [
-    "How many true ribs?",
-    "7 — attached to the sternum by cartilages"
-   ],
-   [
-    "Floating ribs?",
-    "The last 2 — No. 11 and 12, not attached anteriorly"
-   ],
-   [
-    "Vertebrae count?",
-    "7 cervical · 12 thoracic · 5 lumbar, then sacrum 5 and coccyx 4 fused"
-   ],
-   [
-    "Column length?",
-    "Male about 70 cm · female about 65 cm"
-   ],
-   [
-    "Longest and strongest bone?",
-    "The femur"
-   ],
-   [
-    "Pelvic girdle bones?",
-    "Ilium, ischium, pubis — I·I·P"
-   ],
-   [
-    "Single bone of the upper arm?",
-    "The humerus (radius and ulna are two)"
-   ],
-   [
-    "Hand order?",
-    "Carpals → metacarpals → phalanges"
-   ]
+   ["How many true ribs?", "Seven, attached to the sternum by cartilages", "كام ضلع حقيقي؟", "سبعة، متصلة بالقص بغضاريف"],
+   ["Which ribs float?", "No. 11 and 12, not attached anteriorly", "أنهي أضلاع عايمة؟", "11 و12، مش متصلين من قدام"],
+   ["Vertebrae counts?", "7 cervical, 12 thoracic, 5 lumbar", "عدد الفقرات؟", "7 عنقية، 12 صدرية، 5 قطنية"],
+   ["Which vertebrae are fused?", "Sacrum (5) and coccyx (4)", "أنهي فقرات مندمجة؟", "العجز (5) والعصعص (4)"],
+   ["Column length in adults?", "Male about 70 cm, female about 65 cm", "طول العمود عند البالغ؟", "الذكر 70 سم والأنثى 65 سم"],
+   ["Single bone of the upper arm?", "The humerus", "عظمة أعلى الذراع الوحيدة؟", "عظم العضد"],
+   ["Bones of the palm?", "Metacarpals", "عظام راحة اليد؟", "المشط (Metacarpals)"],
+   ["Three fused bones of the pelvis?", "Ilium, ischium, pubis", "العظام الثلاثة المندمجة في الحوض؟", "الحرقفي، الإسكي، العانة"],
+   ["Longest and strongest bone?", "The femur", "أطول وأقوى عظمة؟", "عظم الفخذ"]
   ],
   "quiz": [
    {
     "q": "How many true ribs are there?",
     "qAr": "كام ضلع حقيقي؟",
-    "opts": [
-     "5",
-     "7",
-     "12",
-     "2"
-    ],
+    "opts": ["5", "7", "12", "2"],
+    "optAr": ["5", "7", "12", "2"],
     "a": 1,
     "ex": "The upper 7 ribs are attached to the sternum by cartilages.",
-    "exAr": "٧ الأضلاع العلوية متصلة بالقص بغضاريف."
+    "exAr": "الـ 7 العلوية متصلة بالقص بغضاريف."
    },
    {
     "q": "Which ribs are the floating ribs?",
-    "qAr": "أنهي أضلاع هي الأضلاع العايمة؟",
-    "opts": [
-     "No. 11 and 12",
-     "No. 1 and 2",
-     "No. 7 and 8",
-     "No. 5 and 6"
-    ],
+    "qAr": "أنهي أضلاع هي العايمة؟",
+    "opts": ["No. 11 and 12", "No. 1 and 2", "No. 7 and 8", "No. 5 and 6"],
+    "optAr": ["11 و12", "1 و2", "7 و8", "5 و6"],
     "a": 0,
-    "ex": "The last 2 ribs, No. 11 and 12, are not attached anteriorly.",
-    "exAr": "آخر ضلعين (١١ و١٢) مش متصلين من قدام."
+    "ex": "The last two are not attached anteriorly.",
+    "exAr": "آخر ضلعين مش متصلين من قدام."
    },
    {
     "q": "Average length of the vertebral column in an adult female?",
-    "qAr": "متوسط طول العمود الفقري للأنثى البالغة؟",
-    "opts": [
-     "About 60 cm",
-     "About 75 cm",
-     "About 70 cm",
-     "About 65 cm"
-    ],
+    "qAr": "متوسط طول العمود الفقري عند الأنثى البالغة؟",
+    "opts": ["About 60 cm", "About 75 cm", "About 70 cm", "About 65 cm"],
+    "optAr": ["حوالي 60 سم", "حوالي 75 سم", "حوالي 70 سم", "حوالي 65 سم"],
     "a": 3,
     "ex": "Female about 65 cm; the male is about 70 cm.",
-    "exAr": "الأنثى حوالي ٦٥ سم، والذكر حوالي ٧٠ سم."
+    "exAr": "الأنثى حوالي 65 سم، والذكر حوالي 70 سم."
    },
    {
     "q": "Which vertebrae are fused?",
     "qAr": "أنهي فقرات مندمجة؟",
-    "opts": [
-     "Cervical 7 and thoracic 12",
-     "Sacrum (5) and coccyx (4)",
-     "Lumbar 5 and cervical 7",
-     "Thoracic 12 and lumbar 5"
-    ],
+    "opts": ["Cervical 7 and thoracic 12", "Sacrum (5) and coccyx (4)", "Lumbar 5 and cervical 7", "Thoracic 12 and lumbar 5"],
+    "optAr": ["العنقية 7 والصدرية 12", "العجز (5) والعصعص (4)", "القطنية 5 والعنقية 7", "الصدرية 12 والقطنية 5"],
     "a": 1,
-    "ex": "5 sacral and 4 coccygeal vertebrae are fused.",
-    "exAr": "٥ فقرات عجزية و٤ عصعصية مندمجة."
+    "ex": "The sacrum is 5 fused vertebrae and the coccyx 4.",
+    "exAr": "العجز 5 فقرات مندمجة والعصعص 4."
    },
    {
     "q": "Which is the longest and strongest bone in the body?",
     "qAr": "أنهي أطول وأقوى عظمة في الجسم؟",
-    "opts": [
-     "Humerus",
-     "Tibia",
-     "Femur",
-     "Fibula"
-    ],
+    "opts": ["Humerus", "Tibia", "Femur", "Fibula"],
+    "optAr": ["العضد", "الظنبوب", "الفخذ", "الشظية"],
     "a": 2,
-    "ex": "The femur is the longest and strongest bone.",
-    "exAr": "الفخذ أطول وأقوى عظم."
+    "ex": "The femur.",
+    "exAr": "عظم الفخذ."
    },
    {
     "q": "Which bones are the bones of the palm?",
     "qAr": "أنهي عظام راحة اليد؟",
-    "opts": [
-     "Carpals",
-     "Metacarpals",
-     "Phalanges",
-     "Radius & Ulna"
-    ],
+    "opts": ["Carpals", "Metacarpals", "Phalanges", "Radius and ulna"],
+    "optAr": ["الرسغ", "المشط", "السلاميات", "الكعبرة والزند"],
     "a": 1,
-    "ex": "Metacarpals are the bones of the palm.",
-    "exAr": "Metacarpals هي عظام راحة اليد."
+    "ex": "Metacarpals are the palm; carpals are the wrist.",
+    "exAr": "المشط هو الراحة، والرسغ هو المعصم."
    },
    {
     "q": "Which three fused bones form the pelvic girdle?",
-    "qAr": "أنهي ٣ عظام مندمجة بتكوّن الحزام الحوضي؟",
-    "opts": [
-     "Femur, Patella, Tibia",
-     "Ilium, Ischium, Pubis",
-     "Tarsals, Metatarsals, Phalanges",
-     "Humerus, Radius, Ulna"
-    ],
+    "qAr": "أنهي 3 عظام مندمجة بتكوّن الحزام الحوضي؟",
+    "opts": ["Femur, patella, tibia", "Ilium, ischium, pubis", "Tarsals, metatarsals, phalanges", "Humerus, radius, ulna"],
+    "optAr": ["الفخذ، الرضفة، الظنبوب", "الحرقفي، الإسكي، العانة", "الرصغ، المشط، السلاميات", "العضد، الكعبرة، الزند"],
     "a": 1,
-    "ex": "Ilium, ischium and pubis — remember I·I·P.",
-    "exAr": "الحرقفي والإسكي والعانة — افتكرها I·I·P."
+    "ex": "Ilium, ischium and pubis fuse into the hip bone.",
+    "exAr": "الحرقفي والإسكي والعانة بيندمجوا في عظمة الورك."
    },
    {
     "q": "What does the patella protect?",
     "qAr": "الرضفة بتحمي إيه؟",
-    "opts": [
-     "The hip",
-     "The ankle",
-     "The elbow",
-     "The knee joint"
-    ],
+    "opts": ["The hip", "The ankle", "The elbow", "The knee joint"],
+    "optAr": ["الورك", "الكاحل", "الكوع", "مفصل الركبة"],
     "a": 3,
-    "ex": "The patella is the small bone protecting the knee joint.",
-    "exAr": "الرضفة عظمة صغيرة بتحمي مفصل الركبة."
+    "ex": "It is the small bone protecting the knee joint.",
+    "exAr": "هي العظمة الصغيرة اللي بتحمي مفصل الركبة."
    }
-  ],
-  "mistakes": [
-   [
-    "Radius & Ulna are TWO bones",
-    "The humerus is the single bone of the upper arm.",
-    "العضد عظمة واحدة، والكعبرة والزند عظمتين."
-   ],
-   [
-    "Carpals vs Tarsals",
-    "Carpals = wrist · Tarsals = ankle · Metacarpals = palm · Metatarsals = mid-foot.",
-    "الرسغ Carpals، الكاحل Tarsals، الراحة Metacarpals، منتصف القدم Metatarsals."
-   ]
   ]
  },
  "anatomy-l1": {
@@ -1644,220 +1590,171 @@ const LESSONS = {
  },
  "anatomy-l2": {
   "titleAr": "المعدة: التركيب والجدار والخلايا",
-  "stops": [
+  "blocks": [
    {
-    "h": "Location and structure",
-    "hAr": "الموقع والتركيب",
-    "en": "The stomach is a J-shaped muscular organ in the upper left abdomen, below the diaphragm. It connects the esophagus to the small intestine (the duodenum).",
-    "ar": "المعدة عضو عضلي على شكل حرف J، في الجزء العلوي الأيسر من البطن تحت الحجاب الحاجز. بتربط المريء بالأمعاء الدقيقة (الاثنا عشر).",
-    "img": {
-     "src": "img/anatomy-l2-tract.jpg",
-     "cap": "The gastrointestinal tract: stomach between esophagus and duodenum.",
-     "capAr": "القناة الهضمية: المعدة بين المريء والاثنا عشر."
-    }
+    "t": "lead",
+    "en": "The stomach is a J-shaped muscular bag between the esophagus and the duodenum. It stores a meal, mixes it, and starts protein digestion.",
+    "ar": "المعدة كيس عضلي على شكل حرف J بين المريء والاثنا عشر: بتخزّن الوجبة، بتخلطها، وبتدي أول خطوة في هضم البروتين."
    },
    {
-    "h": "Parts of the stomach",
-    "hAr": "أجزاء المعدة",
-    "en": "The stomach has five parts: cardia, fundus, body, antrum and pylorus. The esophagus enters at the cardia, and the pylorus leads into the duodenum. The fundus is the upper rounded part that stores undigested food and gases, the body is the main central region that secretes gastric juices, and the antrum mixes food with the digestive enzymes.",
-    "ar": "المعدة ليها خمس أجزاء: الفؤاد والقاع والجسم والأنتروم والبواب. المريء بيدخل عند الفؤاد، والبواب بيوصّل للاثنا عشر. القاع هو الجزء العلوي المستدير وبيخزّن الطعام غير المهضوم والغازات، والجسم هو الجزء الأوسط الرئيسي وبيفرز العصارات المعدية، والأنتروم بيخلط الطعام بالإنزيمات الهضمية.",
-    "img": {
-     "src": "img/anatomy-l2-parts.jpg",
-     "cap": "Parts of the stomach: cardia, fundus, body, antrum, pylorus.",
-     "capAr": "أجزاء المعدة: الفؤاد، القاع، الجسم، الأنتروم، البواب."
-    },
-    "terms": [
-     [
-      "Cardia",
-      "الفؤاد"
-     ],
-     [
-      "Fundus",
-      "القاع"
-     ],
-     [
-      "Body",
-      "الجسم"
-     ],
-     [
-      "Antrum",
-      "الأنتروم"
-     ],
-     [
-      "Pylorus",
-      "البواب"
-     ]
+    "t": "h",
+    "en": "Where it sits",
+    "ar": "مكانها"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l2-tract.jpg",
+    "cap": "The gastrointestinal tract: the stomach between esophagus and duodenum.",
+    "capAr": "القناة الهضمية: المعدة بين المريء والاثنا عشر."
+   },
+   {
+    "t": "text",
+    "en": "Upper left abdomen, under the diaphragm, in front of the pancreas and behind the left lobe of the liver.",
+    "ar": "في الجزء العلوي الأيسر من البطن، تحت الحجاب الحاجز، قدام البنكرياس وورا الفص الشمال من الكبد."
+   },
+   {
+    "t": "h",
+    "en": "Five parts",
+    "ar": "خمسة أجزاء"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l2-parts.jpg",
+    "cap": "Parts of the stomach: cardia, fundus, body, antrum, pylorus.",
+    "capAr": "أجزاء المعدة: الفؤاد، القاع، الجسم، الأنتروم، البواب."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Cardia", "الفؤاد", "Where the esophagus enters.", "مدخل المريء للمعدة."],
+     ["Fundus", "القاع", "Upper dome that stores food and gas.", "الجزء العلوي المستدير، بيخزّن الطعام والغازات."],
+     ["Body", "الجسم", "Main region that secretes gastric juice.", "الجزء الأكبر، بيفرز العصارة المعدية."],
+     ["Antrum", "الأنتروم", "Grinds and mixes the food.", "بيطحن الطعام ويخلطه."],
+     ["Pylorus", "البواب", "Gate to the duodenum, with its sphincter.", "بوابة الاثنا عشر بعضلتها العاصرة."]
     ]
    },
    {
-    "h": "The path of food",
-    "hAr": "طريق الطعام خطوة بخطوة",
-    "en": "Food enters from the esophagus and leaves to the duodenum. Each part does one job on the way.",
-    "ar": "الطعام بيدخل من المريء وبيخرج للاثنا عشر، وكل جزء بيعمل شغلة في الطريق.",
-    "steps": [
-     [
-      "Esophagus",
-      "المريء"
-     ],
-     [
-      "Cardia",
-      "الفؤاد: المدخل"
-     ],
-     [
-      "Fundus",
-      "القاع: تخزين"
-     ],
-     [
-      "Body",
-      "الجسم: عصارات معدية"
-     ],
-     [
-      "Antrum",
-      "الأنتروم: خلط"
-     ],
-     [
-      "Pylorus, then duodenum",
-      "البواب ثم الاثنا عشر"
-     ]
+    "t": "h",
+    "en": "The path of food",
+    "ar": "طريق الطعام"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Esophagus", "المريء"],
+     ["Cardia", "الفؤاد: المدخل"],
+     ["Fundus", "القاع: التخزين"],
+     ["Body", "الجسم: العصارة المعدية"],
+     ["Antrum", "الأنتروم: الخلط والطحن"],
+     ["Pylorus, then duodenum", "البواب، وبعده الاثنا عشر"]
     ]
    },
    {
-    "h": "The wall of the stomach",
-    "hAr": "جدار المعدة",
-    "en": "The wall has four layers: mucosa, submucosa, muscularis and serosa. The mucosa secretes mucus, acid and enzymes; the submucosa carries blood vessels and nerves; the muscularis mixes the food; and the serosa is the outer protective covering.",
-    "ar": "الجدار فيه أربع طبقات: المخاطية وتحت المخاطية والعضلية والمصلية. المخاطية بتفرز المخاط والحمض والإنزيمات، وتحت المخاطية فيها الأوعية الدموية والأعصاب، والعضلية مسؤولة عن خلط الطعام، والمصلية هي الغطاء الخارجي الواقي.",
-    "img": {
-     "src": "img/anatomy-l2-histology.jpg",
-     "cap": "A section of the stomach wall with its layers labelled.",
-     "capAr": "قطاع في جدار المعدة بطبقاته المكتوبة."
-    },
-    "terms": [
-     [
-      "Mucosa",
-      "المخاطية"
-     ],
-     [
-      "Submucosa",
-      "تحت المخاطية"
-     ],
-     [
-      "Muscularis",
-      "العضلية"
-     ],
-     [
-      "Serosa",
-      "المصلية"
-     ]
+    "t": "h",
+    "en": "The wall in four layers",
+    "ar": "الجدار أربع طبقات"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l2-histology.jpg",
+    "cap": "A section of the stomach wall with its layers labelled.",
+    "capAr": "قطاع في جدار المعدة بطبقاته المكتوبة."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Mucosa", "المخاطية", "Folds and glands that make mucus, acid and enzymes.", "فيها الغدد، وبتفرز المخاط والحمض والإنزيمات."],
+     ["Submucosa", "تحت المخاطية", "Blood vessels, lymphatics and nerves.", "أوعية دموية ولمفاوية وأعصاب."],
+     ["Muscularis", "العضلية", "Three muscle layers that churn the food.", "تلات طبقات عضلية بتخلط الطعام."],
+     ["Serosa", "المصلية", "The outer protective coat.", "الغلاف الخارجي الواقي."]
     ]
    },
    {
-    "h": "Gastric glands and their cells",
-    "hAr": "الغدد المعدية وخلاياها",
-    "en": "Surface mucous cells and mucous neck cells make mucus. Along the gland sit the parietal cell (HCl and intrinsic factor) and the chief cell (pepsinogen and gastric lipase), and at the base the G-cell secretes gastrin. Intrinsic factor from the parietal cells is essential for absorbing vitamin B12 in the ileum.",
-    "ar": "الخلايا المخاطية السطحية وخلايا عنق الغدة بتنتج المخاط. وعلى طول الغدة فيه الخلية الجدارية (HCl والعامل الداخلي) والخلية الرئيسية (بيبسينوجين وليباز المعدة)، وفي القاع خلية G اللي بتفرز الجاسترين. العامل الداخلي من الخلايا الجدارية ضروري لامتصاص فيتامين B12 في اللفائفي.",
-    "img": {
-     "src": "img/anatomy-l2-glands.jpg",
-     "cap": "Gastric glands: mucous, parietal, chief and G-cells.",
-     "capAr": "الغدد المعدية: المخاطية والجدارية والرئيسية وخلايا G."
-    },
-    "terms": [
-     [
-      "Parietal cell",
-      "HCl + intrinsic factor"
-     ],
-     [
-      "Chief cell",
-      "Pepsinogen + lipase"
-     ],
-     [
-      "G-cell",
-      "Gastrin"
-     ]
+    "t": "h",
+    "en": "The gastric gland",
+    "ar": "الغدة المعدية"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l2-glands.jpg",
+    "cap": "Gastric glands: mucous, parietal, chief and G-cells.",
+    "capAr": "الغدد المعدية: المخاطية والجدارية والرئيسية وخلايا G."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Surface mucous cell", "الخلية المخاطية السطحية", "Mucus that protects the lining.", "مخاط بيحمي بطانة المعدة."],
+     ["Parietal cell", "الخلية الجدارية", "HCl and intrinsic factor.", "حمض الهيدروكلوريك والعامل الداخلي."],
+     ["Chief cell", "الخلية الرئيسية", "Pepsinogen and gastric lipase.", "بيبسينوجين وليباز المعدة."],
+     ["G-cell", "خلية G", "Gastrin, released into the blood.", "بتفرز الجاسترين في الدم."]
     ]
    },
    {
-    "h": "What the stomach does",
-    "hAr": "وظائف المعدة",
-    "en": "The stomach stores large meals so they can be digested slowly, mixes food mechanically with its three muscle layers, and digests chemically: HCl denatures proteins and activates pepsinogen into pepsin, and pepsin breaks the proteins into smaller peptides. It absorbs only a little water, ions and some drugs such as aspirin, and its mucus and acidity protect against ingested pathogens.",
-    "ar": "المعدة بتخزّن الوجبات الكبيرة علشان تتهضم ببطء، وبتخلط الطعام ميكانيكيًا بطبقاتها العضلية الثلاث، وبتهضم كيميائيًا: الحمض بيفكّك البروتينات وينشّط البيبسينوجين لبيبسين، والبيبسين بيكسّر البروتينات لببتيدات أصغر. بتمتص كمية بسيطة من الماء والأيونات وبعض الأدوية زي الأسبرين، والمخاط والحمض بيحموها من الكائنات الممرضة."
+    "t": "text",
+    "en": "Intrinsic factor from the parietal cells is what lets the ileum absorb vitamin B12.",
+    "ar": "العامل الداخلي من الخلايا الجدارية هو اللي بيخلّي اللفائفي يمتص فيتامين B12."
    },
    {
-    "h": "Chemical digestion of proteins",
-    "hAr": "الهضم الكيميائي للبروتينات",
-    "en": "Two cells work together: the chief cell releases the inactive pepsinogen and the parietal cell releases HCl, which activates it.",
-    "ar": "خليتين بيشتغلوا مع بعض: الخلية الرئيسية بتفرز البيبسينوجين غير النشط، والخلية الجدارية بتفرز الحمض اللي بينشّطه.",
-    "steps": [
-     [
-      "Chief cells secrete pepsinogen",
-      "الخلايا الرئيسية تفرز بيبسينوجين"
-     ],
-     [
-      "Parietal cells secrete HCl",
-      "الخلايا الجدارية تفرز الحمض"
-     ],
-     [
-      "HCl activates pepsinogen into pepsin",
-      "الحمض ينشّط البيبسينوجين لبيبسين"
-     ],
-     [
-      "HCl denatures proteins",
-      "الحمض يفكّك البروتينات"
-     ],
-     [
-      "Pepsin breaks proteins into peptides",
-      "البيبسين يكسّر البروتينات لببتيدات"
-     ]
+    "t": "h",
+    "en": "One job per part",
+    "ar": "كل جزء ووظيفته"
+   },
+   {
+    "t": "cmp",
+    "head": ["Part", "What it does"],
+    "headAr": ["الجزء", "وظيفته"],
+    "rows": [
+     ["Cardia", "Lets food in from the esophagus", "المدخل", "بيستقبل الطعام من المريء."],
+     ["Fundus", "Stores food and gas", "المخزن", "بيخزّن الطعام والغازات."],
+     ["Body", "Secretes acid, pepsinogen and mucus", "المصنع", "بيفرز الحمض والبيبسينوجين والمخاط."],
+     ["Antrum", "Mixes and grinds the food into chyme", "الخلاط", "بيخلط ويطحن لحد ما يبقى كيموس."],
+     ["Pylorus", "Controls emptying, one squirt at a time", "البوابة", "بيتحكم في التفريغ دفعة دفعة."],
+     ["Duodenum", "Receives the chyme: first part of the small intestine", "المستقبل", "بيستقبل الكيموس، وهو أول الأمعاء الدقيقة."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "What the stomach does",
+    "ar": "وظائف المعدة"
+   },
+   {
+    "t": "text",
+    "en": "Stores a large meal, mixes it with acid and enzymes, starts protein digestion, kills most swallowed microbes, and absorbs only a little water, ions and some drugs such as aspirin.",
+    "ar": "بتخزّن الوجبة الكبيرة، بتخلطها بالحمض والإنزيمات، بتبدأ هضم البروتين، بتقتل معظم الميكروبات المبلوعة، وبتمتص شوية ماء وأيونات وبعض الأدوية زي الأسبرين."
+   },
+   {
+    "t": "h",
+    "en": "Protein digestion, step by step",
+    "ar": "هضم البروتين خطوة بخطوة"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Chief cells release pepsinogen", "الخلايا الرئيسية بتفرز بيبسينوجين"],
+     ["Parietal cells release HCl", "الخلايا الجدارية بتفرز الحمض"],
+     ["HCl denatures the proteins", "الحمض بيفكّك البروتينات"],
+     ["HCl turns pepsinogen into pepsin", "الحمض بيحوّل البيبسينوجين لبيبسين"],
+     ["Pepsin cuts proteins into peptides", "البيبسين بيقصّ البروتينات لببتيدات"]
     ]
    }
   ],
   "flash": [
-   [
-    "Parts of the stomach, in order?",
-    "Cardia, fundus, body, antrum, pylorus — C F B A P"
-   ],
-   [
-    "Wall layers, inside out?",
-    "Mucosa, submucosa, muscularis, serosa — M S M S"
-   ],
-   [
-    "Parietal cells secrete?",
-    "HCl and intrinsic factor"
-   ],
-   [
-    "Chief cells secrete?",
-    "Pepsinogen and gastric lipase"
-   ],
-   [
-    "G-cells secrete?",
-    "Gastrin, which stimulates acid production"
-   ],
-   [
-    "Intrinsic factor is needed for?",
-    "Vitamin B12 absorption in the ileum"
-   ],
-   [
-    "What turns pepsinogen into pepsin?",
-    "HCl from the parietal cells"
-   ],
-   [
-    "What does the pylorus control?",
-    "Emptying of food into the duodenum"
-   ],
-   [
-    "Fundus vs body?",
-    "Fundus stores food and gases; body secretes gastric juices"
-   ]
+   ["Parts of the stomach, in order?", "Cardia, fundus, body, antrum, pylorus", "أجزاء المعدة بالترتيب؟", "الفؤاد، القاع، الجسم، الأنتروم، البواب"],
+   ["Wall layers, inside out?", "Mucosa, submucosa, muscularis, serosa", "طبقات الجدار من الداخل للخارج؟", "المخاطية، تحت المخاطية، العضلية، المصلية"],
+   ["Parietal cells secrete?", "HCl and intrinsic factor", "الخلايا الجدارية بتفرز إيه؟", "الحمض والعامل الداخلي"],
+   ["Chief cells secrete?", "Pepsinogen and gastric lipase", "الخلايا الرئيسية بتفرز إيه؟", "بيبسينوجين وليباز المعدة"],
+   ["G-cells secrete?", "Gastrin, which stimulates acid production", "خلايا G بتفرز إيه؟", "الجاسترين، اللي بيحفّز إفراز الحمض"],
+   ["Intrinsic factor is needed for?", "Vitamin B12 absorption in the ileum", "العامل الداخلي محتاجينه لإيه؟", "لامتصاص فيتامين B12 في اللفائفي"],
+   ["What turns pepsinogen into pepsin?", "HCl from the parietal cells", "إيه اللي بيحوّل البيبسينوجين لبيبسين؟", "الحمض اللي بتفرزه الخلايا الجدارية"],
+   ["What does the pylorus control?", "Emptying of food into the duodenum", "البواب بيتحكم في إيه؟", "مرور الطعام للاثنا عشر"],
+   ["Fundus vs body?", "Fundus stores food and gas; body secretes gastric juice", "القاع والجسم؟", "القاع بيخزّن، والجسم بيفرز العصارة"]
   ],
   "quiz": [
    {
     "q": "Which part controls the emptying of food into the small intestine?",
     "qAr": "أي جزء بيتحكم في مرور الطعام للأمعاء الدقيقة؟",
-    "opts": [
-     "Cardia",
-     "Fundus",
-     "Pylorus",
-     "Body"
-    ],
+    "opts": ["Cardia", "Fundus", "Pylorus", "Body"],
+    "optAr": ["الفؤاد", "القاع", "البواب", "الجسم"],
     "a": 2,
     "ex": "The pylorus controls emptying through the pyloric sphincter.",
     "exAr": "البواب بيتحكم في التفريغ من خلال العضلة العاصرة البوابية."
@@ -1865,12 +1762,8 @@ const LESSONS = {
    {
     "q": "Which cells secrete HCl and intrinsic factor?",
     "qAr": "أي خلايا بتفرز الحمض والعامل الداخلي؟",
-    "opts": [
-     "Parietal cells",
-     "Chief cells",
-     "Mucous cells",
-     "G-cells"
-    ],
+    "opts": ["Parietal cells", "Chief cells", "Mucous cells", "G-cells"],
+    "optAr": ["الخلايا الجدارية", "الخلايا الرئيسية", "الخلايا المخاطية", "خلايا G"],
     "a": 0,
     "ex": "Parietal cells secrete hydrochloric acid and intrinsic factor.",
     "exAr": "الخلايا الجدارية بتفرز حمض الهيدروكلوريك والعامل الداخلي."
@@ -1878,12 +1771,8 @@ const LESSONS = {
    {
     "q": "Which cells secrete the hormone gastrin?",
     "qAr": "أي خلايا بتفرز هرمون الجاسترين؟",
-    "opts": [
-     "Mucous cells",
-     "Parietal cells",
-     "Chief cells",
-     "G-cells"
-    ],
+    "opts": ["Mucous cells", "Parietal cells", "Chief cells", "G-cells"],
+    "optAr": ["الخلايا المخاطية", "الخلايا الجدارية", "الخلايا الرئيسية", "خلايا G"],
     "a": 3,
     "ex": "G-cells secrete gastrin, which stimulates acid production.",
     "exAr": "خلايا G بتفرز الجاسترين اللي بيحفّز إنتاج الحمض."
@@ -1891,12 +1780,8 @@ const LESSONS = {
    {
     "q": "Intrinsic factor is essential for the absorption of which vitamin?",
     "qAr": "العامل الداخلي ضروري لامتصاص أي فيتامين؟",
-    "opts": [
-     "Vitamin D",
-     "Vitamin B12",
-     "Vitamin K",
-     "Vitamin A"
-    ],
+    "opts": ["Vitamin D", "Vitamin B12", "Vitamin K", "Vitamin A"],
+    "optAr": ["فيتامين D", "فيتامين B12", "فيتامين K", "فيتامين A"],
     "a": 1,
     "ex": "Intrinsic factor is needed to absorb vitamin B12 in the ileum.",
     "exAr": "العامل الداخلي ضروري لامتصاص فيتامين B12 في اللفائفي."
@@ -1904,12 +1789,8 @@ const LESSONS = {
    {
     "q": "Pepsinogen is converted into:",
     "qAr": "البيبسينوجين بيتحول إلى:",
-    "opts": [
-     "Gastrin",
-     "Pepsin",
-     "Mucus",
-     "HCl"
-    ],
+    "opts": ["Gastrin", "Pepsin", "Mucus", "HCl"],
+    "optAr": ["جاسترين", "بيبسين", "مخاط", "حمض هيدروكلوريك"],
     "a": 1,
     "ex": "HCl activates pepsinogen into pepsin.",
     "exAr": "الحمض بينشّط البيبسينوجين لبيبسين."
@@ -1926,6 +1807,674 @@ const LESSONS = {
     "Parietal = acid + intrinsic factor. Chief = pepsinogen + gastric lipase.",
     "الجدارية = حمض وعامل داخلي. الرئيسية = بيبسينوجين وليباز."
    ]
+  ]
+ },
+  "anatomy-l3": {
+  "titleAr": "البنكرياس: مطبخ الإنزيمات وحُرّاس السكر",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "The pancreas is two organs in one: a kitchen that makes digestive enzymes, and a sugar-control system that keeps blood glucose steady.",
+    "ar": "البنكرياس عضوين في عضو واحد: مطبخ بيصنع الإنزيمات الهاضمة، ونظام بيحافظ على سكر الدم ثابت."
+   },
+   {
+    "t": "h",
+    "en": "Where it sits",
+    "ar": "مكانه"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l3-anatomy.jpg",
+    "cap": "The pancreas lies behind the stomach, between the duodenum and the spleen.",
+    "capAr": "البنكرياس ورا المعدة، بين الاثنا عشر والطحال."
+   },
+   {
+    "t": "text",
+    "en": "A soft, elongated gland in the upper abdomen, behind the stomach: it runs from the curve of the duodenum on the right to the spleen on the left. It belongs to the digestive system and the endocrine system at the same time.",
+    "ar": "غدة طرية مستطيلة في أعلى البطن ورا المعدة: بتمتد من انحناءة الاثنا عشر على اليمين للطحال على الشمال، وبتنتمي للجهاز الهضمي والجهاز الصماوي في نفس الوقت."
+   },
+   {
+    "t": "h",
+    "en": "Four parts",
+    "ar": "أربعة أجزاء"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l3-parts.jpg",
+    "cap": "Head, neck, body and tail.",
+    "capAr": "الرأس والعنق والجسم والذيل."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Head", "الرأس", "The widest part, fitting the curve of the duodenum.", "أعرض جزء، وبيدخل في انحناءة الاثنا عشر."],
+     ["Neck", "العنق", "Short section joining the head to the body.", "الجزء القصير اللي بيوصّل الرأس بالجسم."],
+     ["Body", "الجسم", "The long central part of the gland.", "الجزء الأوسط الطويل من الغدة."],
+     ["Tail", "الذيل", "Narrow end, lying near the spleen.", "الطرف الضيق، وقريب من الطحال."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The duct system",
+    "ar": "نظام القنوات"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l3-ducts.jpg",
+    "cap": "The main pancreatic duct joins the common bile duct at the duodenum.",
+    "capAr": "القناة البنكرياسية الرئيسية بتتحد مع القناة الصفراوية المشتركة عند الاثنا عشر."
+   },
+   {
+    "t": "text",
+    "en": "The main duct runs the length of the gland, joins the common bile duct, and opens into the duodenum. A smaller accessory duct may open separately.",
+    "ar": "القناة الرئيسية بتمتد على طول الغدة، وبتنضم للقناة الصفراوية المشتركة، وبتفتح في الاثنا عشر. والقناة الإضافية الأصغر ممكن تفتح لوحدها."
+   },
+   {
+    "t": "h",
+    "en": "Two jobs: 98% and 2%",
+    "ar": "وظيفتان: 98% و2%"
+   },
+   {
+    "t": "cmp",
+    "head": ["Exocrine", "Endocrine"],
+    "headAr": ["الجزء الخارجي", "الجزء الصماوي"],
+    "rows": [
+     ["About 98% of the gland", "About 2% of the gland", "النسبة", "حوالي 2% من الغدة."],
+     ["Acinar cells", "Islets of Langerhans", "الخلايا", "جزر لانجرهانس."],
+     ["Enzymes into the duodenum", "Hormones into the blood", "المخرَج", "هرمونات للدم مباشرة."],
+     ["Digests fats, proteins and carbohydrates", "Controls blood glucose", "الوظيفة", "بيضبط سكر الدم."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The enzyme kitchen",
+    "ar": "مطبخ الإنزيمات"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l3-enzymes.jpg",
+    "cap": "Six enzymes, each with its own target.",
+    "capAr": "ست إنزيمات، كل واحد ليه هدفه."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Trypsin", "التربسين", "Breaks proteins into smaller peptides.", "بيكسّر البروتينات لببتيدات أصغر."],
+     ["Chymotrypsin", "الكيموتربسين", "Cuts peptide bonds at aromatic amino acids.", "بيقطّع الروابط عند الأحماض الأمينية العطرية."],
+     ["Carboxypeptidase", "الكاربوكسي ببتيداز", "Cuts from the carboxyl (C-terminal) end.", "بيقصّ من الطرف الكربوكسيلي."],
+     ["Pancreatic lipase", "الليباز البنكرياسي", "Fats into fatty acids and glycerol.", "بيحوّل الدهون لأحماض دهنية وجلسرين."],
+     ["Pancreatic amylase", "الأميليز البنكرياسي", "Starch and glycogen into simple sugars.", "بيحوّل النشا والجليكوجين لسكريات بسيطة."],
+     ["Nucleases", "النيوكلييزات", "DNA and RNA into nucleotides.", "بيكسّروا DNA وRNA لنيوكليوتيدات."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The islets and their hormones",
+    "ar": "الجزر وهرموناتها"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l3-histology.jpg",
+    "cap": "Islets of Langerhans inside the pancreatic tissue.",
+    "capAr": "جزر لانجرهانس جوه نسيج البنكرياس."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Beta cell", "خلية بيتا", "Insulin: lowers blood glucose.", "الإنسولين: بيخفّض سكر الدم."],
+     ["Alpha cell", "خلية ألفا", "Glucagon: raises blood glucose.", "الجلوكاجون: بيرفع سكر الدم."],
+     ["Delta cell", "خلية دلتا", "Somatostatin: damps insulin and glucagon.", "السوماتوستاتين: بيثبّط الإنسولين والجلوكاجون."],
+     ["PP (F) cell", "خلية PP", "Pancreatic polypeptide: controls enzyme and bile secretion.", "الببتيد البنكرياسي: بيتحكم في إفراز الإنزيمات والصفراء."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Insulin, step by step",
+    "ar": "الإنسولين خطوة بخطوة"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Glucose enters the beta cells", "الجلوكوز بيدخل خلايا بيتا"],
+     ["Insulin is released into the blood", "الإنسولين بيتطلّق في الدم"],
+     ["It binds receptors on liver, muscle and fat", "بيرتبط بمستقبلاته على الكبد والعضلات والدهون"],
+     ["Glucose becomes glycogen and fat", "الجلوكوز بيتحول لجليكوجين ودهون"],
+     ["Blood glucose falls, secretion stops", "سكر الدم بيقل، فالإفراز بيقف"]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Glucagon, step by step",
+    "ar": "الجلوكاجون خطوة بخطوة"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Low glucose triggers the alpha cells", "انخفاض السكر بيحفّز خلايا ألفا"],
+     ["Glucagon binds receptors on liver cells", "الجلوكاجون بيرتبط بمستقبلات خلايا الكبد"],
+     ["Glycogen is broken into glucose", "الجليكوجين بيتكسّر لجلوكوز"],
+     ["New glucose is made from amino acids", "بيتصنع جلوكوز جديد من الأحماض الأمينية"],
+     ["Glucose leaves the liver into the blood", "الجلوكوز بيخرج من الكبد للدم"]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The seesaw",
+    "ar": "الميزان"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l3-feedback.jpg",
+    "cap": "The feedback loop that keeps blood glucose near 90 mg/dL.",
+    "capAr": "دورة التغذية الراجعة اللي بتحافظ على سكر الدم حوالي 90."
+   },
+   {
+    "t": "cmp",
+    "head": ["After a meal", "Fasting"],
+    "headAr": ["بعد الأكل", "في الصيام"],
+    "rows": [
+     ["Blood glucose is high", "Blood glucose is low", "السكر", "سكر الدم واطي."],
+     ["Insulin up, glucagon down", "Glucagon up, insulin down", "الهرمونات", "الجلوكاجون يزيد والإنسولين يقل."],
+     ["The liver stores glucose as glycogen", "The liver releases glucose", "الكبد", "الكبد بيطلّق الجلوكوز."],
+     ["Glucose comes down", "Glucose comes up", "النتيجة", "السكر بيطلع."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "Normal blood glucose is about 70 to 110 mg/dL. Both loops pull the level back to that set point.",
+    "ar": "المعدل الطبيعي لسكر الدم من 70 لـ 110 mg/dL تقريبًا، والدورتين بيرجّعوا المستوى للنقطة دي."
+   }
+  ],
+  "flash": [
+   ["Four parts of the pancreas?", "Head, neck, body, tail", "أجزاء البنكرياس الأربعة؟", "الرأس، العنق، الجسم، الذيل"],
+   ["Which part fits the duodenal curve?", "The head", "أنهي جزء بيدخل في انحناءة الاثنا عشر؟", "الرأس"],
+   ["Exocrine vs endocrine share?", "Exocrine about 98%, endocrine about 2%", "نسبة الخارجي والصماوي؟", "الخارجي 98% تقريبًا والصماوي 2%"],
+   ["Acinar cells make?", "Digestive enzymes for the duodenum", "الخلايا العنبية بتصنع إيه؟", "الإنزيمات الهاضمة اللي بتروح للاثنا عشر"],
+   ["Beta cells make?", "Insulin, which lowers blood glucose", "خلايا بيتا بتصنع إيه؟", "الإنسولين، اللي بيخفّض سكر الدم"],
+   ["Alpha cells make?", "Glucagon, which raises blood glucose", "خلايا ألفا بتصنع إيه؟", "الجلوكاجون، اللي بيرفع سكر الدم"],
+   ["Insulin puts glucose where?", "Into glycogen in liver and muscle, and into fat", "الإنسولين بيودّي الجلوكوز فين؟", "جليكوجين في الكبد والعضلات، ودهون في النسيج الدهني"],
+   ["Glycogenesis vs glycogenolysis?", "Making glycogen vs breaking it down", "تكوين الجليكوجين وتكسيره؟", "الإنسولين بيبني الجليكوجين، والجلوكاجون بيكسّره"],
+   ["Normal blood glucose?", "About 70 to 110 mg/dL", "المعدل الطبيعي لسكر الدم؟", "من 70 لـ 110 mg/dL تقريبًا"]
+  ],
+  "quiz": [
+   {
+    "q": "Which part of the pancreas fits into the curve of the duodenum?",
+    "qAr": "أي جزء من البنكرياس بيدخل في انحناءة الاثنا عشر؟",
+    "opts": ["Head", "Neck", "Body", "Tail"],
+    "optAr": ["الرأس", "العنق", "الجسم", "الذيل"],
+    "a": 0,
+    "ex": "The head is the widest part and sits in the duodenal curve.",
+    "exAr": "الرأس أعرض جزء، وبيدخل في انحناءة الاثنا عشر."
+   },
+   {
+    "q": "The exocrine part (about 98%) is made up of:",
+    "qAr": "الجزء الخارجي (حوالي 98%) مكوّن من:",
+    "opts": ["Beta cells", "Acinar cells", "Alpha cells", "PP cells"],
+    "optAr": ["خلايا بيتا", "الخلايا العنبية", "خلايا ألفا", "خلايا PP"],
+    "a": 1,
+    "ex": "Acinar cells produce the digestive enzymes.",
+    "exAr": "الخلايا العنبية هي اللي بتنتج الإنزيمات الهاضمة."
+   },
+   {
+    "q": "Which cells secrete insulin?",
+    "qAr": "أي خلايا بتفرز الإنسولين؟",
+    "opts": ["Alpha cells", "Delta cells", "Beta cells", "PP cells"],
+    "optAr": ["خلايا ألفا", "خلايا دلتا", "خلايا بيتا", "خلايا PP"],
+    "a": 2,
+    "ex": "Beta cells of the islets secrete insulin, which lowers blood glucose.",
+    "exAr": "خلايا بيتا في الجزر بتفرز الإنسولين اللي بيخفّض سكر الدم."
+   },
+   {
+    "q": "What does glucagon do in the liver?",
+    "qAr": "إيه اللي بيعمله الجلوكاجون في الكبد؟",
+    "opts": ["Forms glycogen", "Breaks glycogen down into glucose", "Makes fat", "Lowers blood glucose"],
+    "optAr": ["بيكوّن جليكوجين", "بيكسّر الجليكوجين لجلوكوز", "بيصنّع دهون", "بيخفّض سكر الدم"],
+    "a": 1,
+    "ex": "Glycogenolysis: glucagon breaks glycogen into glucose and releases it.",
+    "exAr": "تكسير الجليكوجين: الجلوكاجون بيحوّله لجلوكوز وبيطلّقه في الدم."
+   },
+   {
+    "q": "After a meal, what happens to insulin and glucagon?",
+    "qAr": "بعد الأكل، إيه اللي بيحصل للإنسولين والجلوكاجون؟",
+    "opts": ["Both go up", "Both go down", "Insulin down, glucagon up", "Insulin up, glucagon down"],
+    "optAr": ["الاتنين بيزيدوا", "الاتنين بيقلّوا", "الإنسولين يقل والجلوكاجون يزيد", "الإنسولين يزيد والجلوكاجون يقل"],
+    "a": 3,
+    "ex": "High glucose after a meal raises insulin and lowers glucagon, so glucose falls.",
+    "exAr": "بعد الأكل الجلوكوز عالي، فالإنسولين يزيد والجلوكاجون يقل، والسكر ينزل."
+   }
+  ],
+  "mistakes": [
+   [
+    "Insulin vs glucagon",
+    "Insulin lowers glucose (beta cells). Glucagon raises it (alpha cells). Do not swap them.",
+    "الإنسولين بيخفّض (بيتا)، والجلوكاجون بيرفع (ألفا). متبدّلهمش."
+   ],
+   [
+    "Glycogenesis vs glycogenolysis",
+    "Glycogenesis = building glycogen (insulin). Glycogenolysis = breaking it down (glucagon).",
+    "تكوين الجليكوجين بالإنسولين، وتكسيره بالجلوكاجون."
+   ],
+   [
+    "98% vs 2%",
+    "Exocrine is about 98% (enzymes to the duodenum). Endocrine is only about 2% (hormones to the blood).",
+    "الخارجي 98% (إنزيمات للاثنا عشر)، والصماوي 2% بس (هرمونات للدم)."
+   ]
+  ]
+ },
+  "anatomy-l4": {
+  "titleAr": "الكبد والأمعاء: رحلة الأكل",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "One tube, six to seven metres long, where food is finished, absorbed and turned into waste. The liver sits above it, making bile and running the body's chemistry.",
+    "ar": "أنبوبة واحدة طولها 6 لـ 7 أمتار، الأكل فيها بيتكمّل وبيتمتص ويتحوّل لفضلات. والكبد فوقها بيصنع الصفراء وبيشغّل كيمياء الجسم."
+   },
+   {
+    "t": "h",
+    "en": "The liver",
+    "ar": "الكبد"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l4-liver.jpg",
+    "cap": "The liver, gallbladder, ducts, pancreas and stomach.",
+    "capAr": "الكبد والمرارة والقنوات والبنكرياس والمعدة."
+   },
+   {
+    "t": "text",
+    "en": "A large reddish-brown organ in the right upper abdomen, just below the diaphragm and above the stomach and intestines. It is the largest internal organ: about 1.5 kg in adults.",
+    "ar": "عضو كبير لونه بني محمر في أعلى يمين البطن، تحت الحجاب الحاجز مباشرةً وفوق المعدة والأمعاء. وهو أكبر عضو داخلي: حوالي 1.5 كجم عند البالغين."
+   },
+   {
+    "t": "h",
+    "en": "Five functions of the liver",
+    "ar": "خمس وظائف للكبد"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Metabolism", "الأيض", "Of carbohydrates, fats and proteins.", "للكربوهيدرات والدهون والبروتينات."],
+     ["Detoxification", "إزالة السموم", "Of drugs and toxins.", "من الأدوية والسموم."],
+     ["Storage", "التخزين", "Of vitamins and minerals.", "للفيتامينات والمعادن."],
+     ["Bile production", "إنتاج الصفراء", "Bile helps digest fats.", "الصفراء بتساعد في هضم الدهون."],
+     ["Plasma proteins", "بروتينات البلازما", "Albumin and clotting factors.", "الألبومين وعوامل التجلط."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The food journey",
+    "ar": "رحلة الأكل"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Stomach", "المعدة"],
+     ["Duodenum: gets bile and pancreatic juice", "الاثنا عشر: بيستقبل الصفراء وعصارة البنكرياس"],
+     ["Jejunum: villi absorb nutrients", "الصائم: الزغابات بتمتص العناصر الغذائية"],
+     ["Ileum: absorbs vitamin B12", "اللفائفي: بيمتص فيتامين ب12"],
+     ["Large intestine: absorbs water, forms feces", "الأمعاء الغليظة: بتمتص الماء وبتكوّن البراز"],
+     ["Rectum then anus: waste leaves the body", "المستقيم ثم فتحة الشرج: خروج الفضلات"]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The small intestine",
+    "ar": "الأمعاء الدقيقة"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l4-small-parts.jpg",
+    "cap": "Duodenum, jejunum and ileum.",
+    "capAr": "الاثنا عشر، الصائم، واللفائفي."
+   },
+   {
+    "t": "text",
+    "en": "About 6 to 7 metres long, in the central and lower abdomen. It runs from the pylorus of the stomach to the large intestine, and it is where digestion finishes and nutrients are absorbed.",
+    "ar": "طولها حوالي 6 لـ 7 أمتار، في وسط وأسفل البطن. بتمتد من بوابة المعدة للأمعاء الغليظة، وفيها الهضم بيكتمل والعناصر الغذائية بتتمتص."
+   },
+   {
+    "t": "h",
+    "en": "Its three parts",
+    "ar": "أجزاؤها الثلاثة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Duodenum", "الاثنا عشر", "About 25 cm, shaped like a C. Gets bile and pancreatic juice; the main site of chemical digestion.", "حوالي 25 سم، وشكله زي حرف C. بيستقبل الصفراء وعصارة البنكرياس، وهو الموقع الرئيسي للهضم الكيميائي."],
+     ["Jejunum", "الصائم", "About 2.5 m. The middle part, rich in blood vessels and villi.", "حوالي 2.5 متر. الجزء الأوسط، غني بالأوعية الدموية والزغابات."],
+     ["Ileum", "اللفائفي", "About 3.5 m. The last part; absorbs vitamin B12 and what is left.", "حوالي 3.5 متر. الجزء الأخير، وبيمتص فيتامين ب12 والباقي."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Four layers of the wall",
+    "ar": "أربع طبقات في الجدار"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["Mucosa: villi and microvilli raise the absorbing surface", "المخاطية: الزغابات والزغيبات بتزوّد مساحة الامتصاص"],
+     ["Submucosa: blood vessels, nerves, lymph", "تحت المخاطية: أوعية دموية وأعصاب ولمف"],
+     ["Muscular layer: smooth muscle for peristalsis", "الطبقة العضلية: عضلات ملساء للحركة الدودية"],
+     ["Serosa: the outer protective layer", "المصلية: الطبقة الخارجية الواقية"]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The large intestine",
+    "ar": "الأمعاء الغليظة"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l4-colon.jpg",
+    "cap": "Cecum, ascending, transverse, descending and sigmoid colon, then the rectum.",
+    "capAr": "الأعور، ثم القولون الصاعد والمستعرض والهابط والسيني، ثم المستقيم."
+   },
+   {
+    "t": "text",
+    "en": "About 1.5 metres long. It frames the small intestine and ends at the anus. It absorbs water and electrolytes, forms and stores feces, and its bacteria make vitamin K.",
+    "ar": "طولها حوالي متر ونصف. بتحيط بالأمعاء الدقيقة وبتنتهي عند فتحة الشرج. بتمتص الماء والأيونات، وبتكوّن البراز وبتخزّنه، وبكتيرياها بتصنع فيتامين ك."
+   },
+   {
+    "t": "h",
+    "en": "Its parts, in order",
+    "ar": "أجزاؤها بالترتيب"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Cecum", "الأعور", "The first pouch-like section, connected to the appendix.", "أول جزء شكله كيس، ومتصل بالزائدة الدودية."],
+     ["Ascending colon", "القولون الصاعد", "Runs up the right side.", "بيطلع في الناحية اليمين."],
+     ["Transverse colon", "القولون المستعرض", "Crosses the abdomen.", "بيعدّي بالعرض."],
+     ["Descending colon", "القولون الهابط", "Runs down the left side.", "بينزل في الناحية الشمال."],
+     ["Sigmoid colon", "القولون السيني", "The S-shaped end of the colon.", "آخر جزء من القولون وشكله S."],
+     ["Rectum and anal canal", "المستقيم والقناة الشرجية", "Store feces, then expel them at the anus.", "بيخزّنوا البراز وبعدين بيطردوه من فتحة الشرج."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Small vs large intestine",
+    "ar": "الدقيقة مقابل الغليظة"
+   },
+   {
+    "t": "cmp",
+    "head": ["Small intestine", "Large intestine"],
+    "headAr": ["الأمعاء الدقيقة", "الأمعاء الغليظة"],
+    "rows": [
+     ["6 to 7 metres", "1.5 metres", "الطول", "متر ونصف."],
+     ["Narrow", "Wider", "القطر", "أوسع."],
+     ["Villi present", "No villi", "الزغابات", "مفيش زغابات."],
+     ["Digestion and absorption", "Water absorption and feces", "الوظيفة", "امتصاص ماء وتكوين براز."]
+    ]
+   },
+  ],
+  "mistakes": [
+   ["Villi are only in the small intestine", "The large intestine has none.", "الزغابات في الأمعاء الدقيقة بس، والغليظة ما فيهاش زغابات."],
+   ["Longer vs wider", "The small intestine is longer (6 to 7 m); the large one is wider but only 1.5 m long.", "الدقيقة أطول، والغليظة أوسع لكن طولها متر ونصف بس."],
+   ["Shortest but busiest", "The duodenum is the shortest part (25 cm) yet the main site of chemical digestion.", "الاثنا عشر أقصر جزء (25 سم) لكنه أهم مكان للهضم الكيميائي."],
+   ["B12 vs K", "Vitamin B12 is absorbed in the ileum; vitamin K is made by bacteria in the large intestine.", "ب12 بيتمتص في اللفائفي، وفيتامين ك بتصنعه بكتيريا الأمعاء الغليظة."]
+  ],
+  "flash": [
+   ["Largest internal organ?", "The liver, about 1.5 kg", "أكبر عضو داخلي؟", "الكبد، حوالي 1.5 كجم"],
+   ["Five liver functions?", "Metabolism, detox, storage, bile, plasma proteins", "خمس وظائف للكبد؟", "الأيض، إزالة السموم، التخزين، الصفراء، بروتينات البلازما"],
+   ["Length of the small intestine?", "6 to 7 metres", "طول الأمعاء الدقيقة؟", "من 6 لـ 7 أمتار"],
+   ["Three parts of the small intestine?", "Duodenum 25 cm, jejunum 2.5 m, ileum 3.5 m", "أجزاء الأمعاء الدقيقة الثلاثة؟", "اثنا عشر 25 سم، صائم 2.5 م، لفائفي 3.5 م"],
+   ["Which part receives bile?", "The duodenum, the main site of chemical digestion", "أنهي جزء بيستقبل الصفراء؟", "الاثنا عشر، وهو الموقع الرئيسي للهضم الكيميائي"],
+   ["Where is vitamin B12 absorbed?", "In the ileum", "فين بيتمتص فيتامين ب12؟", "في اللفائفي"],
+   ["Four wall layers?", "Mucosa, submucosa, muscular, serosa", "طبقات الجدار الأربعة؟", "مخاطية، تحت مخاطية، عضلية، مصلية"],
+   ["Length of the large intestine?", "About 1.5 metres", "طول الأمعاء الغليظة؟", "حوالي متر ونصف"],
+   ["Colon order?", "Ascending, transverse, descending, sigmoid", "ترتيب القولون؟", "صاعد، مستعرض، هابط، سيني"]
+  ],
+  "quiz": [
+   {
+    "q": "Which part of the small intestine is about 25 cm long and receives bile?",
+    "qAr": "أي جزء من الأمعاء الدقيقة طوله حوالي 25 سم وبيستقبل الصفراء؟",
+    "opts": ["Ileum", "Jejunum", "Duodenum", "Cecum"],
+    "optAr": ["اللفائفي", "الصائم", "الاثنا عشر", "الأعور"],
+    "a": 2,
+    "ex": "The duodenum is 25 cm, C-shaped, and receives bile and pancreatic juice.",
+    "exAr": "الاثنا عشر 25 سم، وشكله C، وبيستقبل الصفراء وعصارة البنكرياس."
+   },
+   {
+    "q": "Which organ is the largest internal organ in the human body?",
+    "qAr": "أي عضو هو أكبر عضو داخلي في جسم الإنسان؟",
+    "opts": ["Stomach", "Liver", "Small intestine", "Large intestine"],
+    "optAr": ["المعدة", "الكبد", "الأمعاء الدقيقة", "الأمعاء الغليظة"],
+    "a": 1,
+    "ex": "The liver weighs about 1.5 kg.",
+    "exAr": "الكبد وزنه حوالي 1.5 كجم."
+   },
+   {
+    "q": "Where is vitamin B12 absorbed?",
+    "qAr": "فين بيتمتص فيتامين ب12؟",
+    "opts": ["Duodenum", "Cecum", "Ileum", "Rectum"],
+    "optAr": ["الاثنا عشر", "الأعور", "اللفائفي", "المستقيم"],
+    "a": 2,
+    "ex": "The ileum, the last part of the small intestine, absorbs B12.",
+    "exAr": "اللفائفي، آخر جزء من الأمعاء الدقيقة، هو اللي بيمتص ب12."
+   },
+   {
+    "q": "Villi are present in which organ?",
+    "qAr": "الزغابات موجودة في أي عضو؟",
+    "opts": ["Large intestine", "Small intestine", "Rectum", "Anal canal"],
+    "optAr": ["الأمعاء الغليظة", "الأمعاء الدقيقة", "المستقيم", "القناة الشرجية"],
+    "a": 1,
+    "ex": "Villi and microvilli are in the small intestine only; the large one has none.",
+    "exAr": "الزغابات والزغيبات في الأمعاء الدقيقة بس، والغليظة ما فيهاش."
+   },
+   {
+    "q": "Which is a function of the large intestine?",
+    "qAr": "إيه وظيفة من وظائف الأمعاء الغليظة؟",
+    "opts": ["Production of bile", "Chemical digestion of fats", "Absorbing water and electrolytes", "Absorbing vitamin B12"],
+    "optAr": ["إنتاج الصفراء", "هضم الدهون كيميائيًا", "امتصاص الماء والأيونات", "امتصاص فيتامين ب12"],
+    "a": 2,
+    "ex": "It absorbs water and electrolytes and forms feces.",
+    "exAr": "بتمتص الماء والأيونات وبتكوّن البراز."
+   }
+  ]
+ },
+"anatomy-l6": {
+  "titleAr": "تشريح الدماغ: غرفة القيادة",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "The brain is the command centre of the nervous system: a shield around it, three parts inside it, four lobes on its surface, and a brainstem that keeps you alive without asking.",
+    "ar": "الدماغ غرفة قيادة الجهاز العصبي: درع حواليه، وتلات أجزاء جواه، وأربعة فصوص على سطحه، وجذع دماغ بيحافظ على حياتك من غير ما تفكر."
+   },
+   {
+    "t": "h",
+    "en": "The shield",
+    "ar": "الحماية"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Skull", "الجمجمة", "A hard bone that shields the brain from the outside.", "عظمة صلبة بتحمي الدماغ من برّه."],
+     ["Meninges", "السحايا", "Layers of membranes under the skull.", "طبقات من الأغشية تحت الجمجمة."],
+     ["Cerebrospinal fluid (CSF)", "السائل الدماغي الشوكي", "Fluid surrounding the brain; it absorbs shocks.", "سائل بيحيط بالدماغ وبيمتص الصدمات."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Three main parts",
+    "ar": "الأجزاء الثلاثة الرئيسية"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l6-parts.jpg",
+    "cap": "The cerebrum, the cerebellum and the brainstem.",
+    "capAr": "المخ والمخيخ وجذع الدماغ."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Cerebrum", "المخ", "The largest part: conscious thought, memory, emotion, voluntary movement.", "أكبر جزء: التفكير الواعي والذاكرة والمشاعر والحركة الإرادية."],
+     ["Cerebellum", "المخيخ", "Under the cerebrum at the back: coordination, posture, balance.", "أسفل المخ في الخلف: تنسيق الحركة ووضعية الجسم والتوازن."],
+     ["Brainstem", "جذع الدماغ", "Links the brain to the spinal cord and runs vital automatic functions.", "بيربط الدماغ بالحبل الشوكي ويدير الوظائف الحيوية اللاإرادية."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Two hemispheres, one bridge",
+    "ar": "نصين وكوبري"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Hemispheres", "نصفي المخ", "The cerebrum is split into a left and a right half, each with four lobes.", "المخ مقسوم نصين، أيمن وأيسر، وكل نص فيه أربعة فصوص."],
+     ["Corpus callosum", "الجسم الثفني", "A bundle of nerve fibres connecting the two hemispheres.", "حزمة من الألياف العصبية بتربط النصين مع بعض."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "The four lobes",
+    "ar": "الفصوص الأربعة"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l6-lobes.jpg",
+    "cap": "Frontal, parietal, occipital and temporal lobes.",
+    "capAr": "الفص الجبهي والجداري والقذالي والصدغي."
+   },
+   {
+    "t": "cmp",
+    "head": ["Lobe", "What it does"],
+    "headAr": ["الفص", "وظيفته"],
+    "rows": [
+     ["Frontal (front)", "Decisions, planning, voluntary movement", "الجبهي", "قرار وتخطيط وحركة إرادية."],
+     ["Parietal (behind frontal)", "Touch, pain, temperature", "الجداري", "لمس وألم وحرارة."],
+     ["Occipital (back)", "Visual processing", "القذالي", "معالجة البصر."],
+     ["Temporal (by the ear)", "Hearing, memory formation, language", "الصدغي", "سمع وتكوين ذاكرة وفهم لغة."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "Wernicke's area sits in the temporal lobe and handles language comprehension.",
+    "ar": "منطقة ويرنيك موجودة في الفص الصدغي ومسؤولة عن فهم اللغة."
+   },
+   {
+    "t": "h",
+    "en": "The brainstem: three parts",
+    "ar": "جذع الدماغ: ثلاثة أجزاء"
+   },
+   {
+    "t": "fig",
+    "src": "img/anatomy-l6-brainstem.jpg",
+    "cap": "Midbrain, pons and medulla oblongata.",
+    "capAr": "الدماغ الأوسط والجسر والنخاع المستطيل."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Midbrain", "الدماغ الأوسط", "Motor control, vision and hearing.", "تحكم في الحركة والرؤية والسمع."],
+     ["Pons", "الجسر", "A bridge between brain parts; involved in sleep and respiration.", "كوبري بين أجزاء الدماغ، وله دور في النوم والتنفس."],
+     ["Medulla oblongata", "النخاع المستطيل", "Directly above the spinal cord: heart rate, breathing, blood pressure.", "فوق الحبل الشوكي مباشرة: ضربات القلب والتنفس وضغط الدم."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Voluntary vs automatic",
+    "ar": "الإرادي واللاإرادي"
+   },
+   {
+    "t": "cmp",
+    "head": ["Cerebrum", "Brainstem"],
+    "headAr": ["المخ", "جذع الدماغ"],
+    "rows": [
+     ["Top of the brain, largest part", "Below, links to the spinal cord", "المكان", "تحت المخ والمخيخ، ويوصل للحبل الشوكي."],
+     ["Conscious thought and memory", "Vital automatic functions", "الشغل", "وظائف حيوية لا إرادية."],
+     ["Voluntary movement", "Breathing, heart rate, blood pressure", "أمثلة", "تنفس وضربات قلب وضغط دم."],
+     ["You decide it", "Runs without you", "التحكم", "بيشتغل من غير ما تفكر."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "In the exam",
+    "ar": "في الامتحان"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["The cerebrum is the largest part of the brain; it controls conscious thoughts, memory, emotion and voluntary movement.", "المخ أكبر جزء في الدماغ، وبيمسك التفكير الواعي والذاكرة والمشاعر والحركة الإرادية."],
+     ["The cerebellum lies under the cerebrum at the back and coordinates muscle movements, posture and balance.", "المخيخ أسفل المخ في الخلف، وبينسّق حركات العضلات ووضعية الجسم والتوازن."],
+     ["The brainstem connects the cerebrum and cerebellum to the spinal cord and controls vital automatic functions.", "جذع الدماغ بيربط المخ والمخيخ بالحبل الشوكي وبيتحكم في الوظائف الحيوية اللاإرادية."],
+     ["Each hemisphere is divided into four lobes: frontal, parietal, occipital and temporal.", "كل نص مقسوم أربعة فصوص: جبهي وجداري وقذالي وصدغي."],
+     ["The medulla oblongata regulates autonomic functions such as heart rate, breathing and blood pressure.", "النخاع المستطيل بينظّم الوظائف اللاإرادية زي ضربات القلب والتنفس وضغط الدم."]
+    ]
+   }
+  ],
+  "mistakes": [
+   ["Meninges are not bone", "The skull is bone, the meninges are membranes, the CSF is fluid: three different things.", "الجمجمة عظم، والسحايا غشاء، والـ CSF سائل: تلاتة مختلفين."],
+   ["Who moves you", "Voluntary movement belongs to the cerebrum; the cerebellum coordinates movement and balance.", "الحركة الإرادية للمخ، والمخيخ بينسّق ويحافظ على التوازن."],
+   ["Where memory lives", "Memory formation is in the temporal lobe, not the frontal one.", "تكوين الذاكرة في الفص الصدغي، مش الجبهي."],
+   ["Medulla is not the cord", "The medulla is part of the brainstem, sitting directly above the spinal cord.", "النخاع المستطيل جزء من جذع الدماغ، وفوق الحبل الشوكي مباشرة."]
+  ],
+  "flash": [
+   ["What protects the brain?", "Skull, meninges and CSF", "إيه اللي بيحمي الدماغ؟", "الجمجمة والسحايا والسائل الدماغي الشوكي"],
+   ["Three main parts of the brain?", "Cerebrum, cerebellum, brainstem", "الأجزاء الثلاثة الرئيسية؟", "المخ والمخيخ وجذع الدماغ"],
+   ["Largest part and its job?", "The cerebrum: thought, memory, emotion, voluntary movement", "أكبر جزء ووظيفته؟", "المخ: تفكير وذاكرة ومشاعر وحركة إرادية"],
+   ["What joins the two hemispheres?", "The corpus callosum", "إيه اللي بيربط نصفي المخ؟", "الجسم الثفني"],
+   ["Four lobes?", "Frontal, parietal, occipital, temporal", "الفصوص الأربعة؟", "جبهي، جداري، قذالي، صدغي"],
+   ["Where is Wernicke's area?", "In the temporal lobe; language comprehension", "فين منطقة ويرنيك؟", "في الفص الصدغي، ومسؤولة عن فهم اللغة"],
+   ["Three parts of the brainstem?", "Midbrain, pons, medulla oblongata", "أجزاء جذع الدماغ الثلاثة؟", "الدماغ الأوسط والجسر والنخاع المستطيل"],
+   ["What does the pons do?", "A bridge between brain parts; sleep and respiration", "الجسر بيعمل إيه؟", "كوبري بين أجزاء الدماغ، ونوم وتنفس"],
+   ["What does the medulla regulate?", "Heart rate, breathing and blood pressure", "النخاع المستطيل بينظّم إيه؟", "ضربات القلب والتنفس وضغط الدم"]
+  ],
+  "quiz": [
+   {
+    "q": "The brain is protected by...",
+    "qAr": "الدماغ محمي بـ...",
+    "opts": ["The skull, the meninges and the CSF", "The spinal cord only", "The cerebellum and the corpus callosum", "Wernicke's area"],
+    "optAr": ["الجمجمة والسحايا والسائل الدماغي الشوكي", "الحبل الشوكي بس", "المخيخ والجسم الثفني", "منطقة ويرنيك"],
+    "a": 0,
+    "ex": "Bone, membrane and fluid: three layers of protection.",
+    "exAr": "عظم وغشاء وسائل: تلات طبقات حماية."
+   },
+   {
+    "q": "The largest part of the brain is...",
+    "qAr": "أكبر جزء في الدماغ هو...",
+    "opts": ["The cerebellum", "The brainstem", "The cerebrum", "The medulla oblongata"],
+    "optAr": ["المخيخ", "جذع الدماغ", "المخ", "النخاع المستطيل"],
+    "a": 2,
+    "ex": "The cerebrum: thought, memory, emotion and voluntary movement.",
+    "exAr": "المخ: تفكير وذاكرة ومشاعر وحركة إرادية."
+   },
+   {
+    "q": "The frontal lobe is responsible for...",
+    "qAr": "الفص الجبهي مسؤول عن...",
+    "opts": ["Decisions, planning and voluntary movement", "Hearing and forming memories", "Visual processing", "Balance and posture"],
+    "optAr": ["اتخاذ القرار والتخطيط والحركة الإرادية", "السمع وتكوين الذاكرة", "معالجة البصر", "التوازن ووضعية الجسم"],
+    "a": 0,
+    "ex": "Front of the brain: decisions, planning, voluntary movement.",
+    "exAr": "مقدمة الدماغ: قرار وتخطيط وحركة إرادية."
+   },
+   {
+    "q": "Touch, pain and temperature are processed by...",
+    "qAr": "اللمس والألم والحرارة بيعالجها...",
+    "opts": ["The frontal lobe", "The parietal lobe", "The occipital lobe", "The temporal lobe"],
+    "optAr": ["الفص الجبهي", "الفص الجداري", "الفص القذالي", "الفص الصدغي"],
+    "a": 1,
+    "ex": "The parietal lobe, behind the frontal one, handles the senses.",
+    "exAr": "الفص الجداري، اللي ورا الجبهي، بيمسك الحواس."
+   },
+   {
+    "q": "The part that regulates heart rate, breathing and blood pressure is...",
+    "qAr": "الجزء اللي بينظّم ضربات القلب والتنفس وضغط الدم هو...",
+    "opts": ["The midbrain", "The pons", "The medulla oblongata", "The cerebellum"],
+    "optAr": ["الدماغ الأوسط", "الجسر", "النخاع المستطيل", "المخيخ"],
+    "a": 2,
+    "ex": "The medulla oblongata, directly above the spinal cord.",
+    "exAr": "النخاع المستطيل، فوق الحبل الشوكي مباشرة."
+   },
+   {
+    "q": "Which statement about the pons is correct?",
+    "qAr": "أي جملة عن الجسر صح؟",
+    "opts": ["It processes visual information", "It bridges brain parts and plays a role in sleep and breathing", "It joins the two hemispheres", "It protects the brain from the outside"],
+    "optAr": ["بيعالج البصر", "بيعمل كوبري بين أجزاء الدماغ وله دور في النوم والتنفس", "بيربط نصفي المخ", "بيحمي الدماغ من برّه"],
+    "a": 1,
+    "ex": "Pons means bridge: it links brain parts and helps with sleep and respiration.",
+    "exAr": "الجسر اسمه على وظيفته: بيربط أجزاء الدماغ وبيساعد في النوم والتنفس."
+   }
   ]
  }
 };
