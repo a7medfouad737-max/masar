@@ -159,3 +159,15 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-q3&v=48
 - Mechanics is now complete: l1–l7, q1–q3.
 - Remaining across the site: chem l1..l3 + s1..s4 + q1..q2 (9); quality l1..l8 (8); rights l1..l4, l6..l8 (7); infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
+
+## Subject pages — mechanics check (v=48)
+- `subject.html?subject=mechanics` shows two tabs: المحاضرات (7 cards, l1–l7) and الأسئلة (3 cards, q1–q3) = 10 cards total. All ten lesson pages were opened and rendered with content.
+- Tabs are client-side only, so a link-count check on the lectures tab alone looks like 7 cards; click «الأسئلة» before counting.
+
+## chem-l1 — Carbohydrates (Carbo Grand Prix) — published, v=49
+- Build script `build_cheml1.py`; 25 blocks in five laps (fuel and formula, rings, isomers, reactions and tests, disaccharides) plus the exam must-know list, 6 flashcards, 6 mistakes and a 6-question exam.
+- Figures come from the deck itself: `cl1-rings.png` (pyranose vs furanose), `cl1-anomers.png` (alpha/beta at C1), `cl1-bonds.png` (maltose, cellobiose, lactose, sucrose). The deck's `-4` media are the drawn figure areas; the `-1.jpg` files are backgrounds and the `-2/-3` files are chrome.
+- Source text: `/downloads/masar-src/cheml1/l1.txt` (91 slides). Quiz answers from slides 62–63.
+- Open item to confirm with Ahmed: the source slide titled «Aldonic acid» actually shows glucuronic acid; the lesson flags it as a `warn` block rather than picking a side.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-l1&v=49
+- Remaining: chem l2, l3, s1..s4, q1, q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
