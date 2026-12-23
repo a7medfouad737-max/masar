@@ -504,3 +504,14 @@ body.leaving{opacity:0;transform:translateY(-6px);transition:opacity .17s ease,t
 .lv .qan .ansb{display:block;font-size:12px;font-weight:800;color:#3E8E5A;letter-spacing:.02em}
 .lv .qan p.en{font-size:13px;line-height:1.7;color:var(--ink);margin:4px 0 0}
 .lv .qan p.ar{font-size:12.5px;line-height:1.85;color:var(--ink-soft);margin:3px 0 0}
+
+.lv .qgv{margin-top:10px;background:#F4F7FB;border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:12.5px;color:var(--ink);font-weight:600;direction:ltr;text-align:right}
+.lv .qfig{margin:11px 0 0}
+.lv .qfig img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#fff}
+.lv .qst{list-style:none;margin:11px 0 0;padding:0}
+.lv .qst li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px dashed var(--line)}
+.lv .qst li:first-child{border-top:0}
+.lv .qst .sn{flex:0 0 auto;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:var(--acc-soft,#FBEAE3);color:var(--acc,#D9553A);font-size:11.5px;font-weight:800}
+.lv .qst li>div{flex:1 1 auto;min-width:0}
+.lv .qst b{display:block;width:100%;font-size:13px;line-height:1.6;color:var(--ink);font-weight:600}
+.lv .qst i{display:block;width:100%;font-style:normal;font-size:12px;line-height:1.8;color:var(--ink-soft);margin-top:2px}

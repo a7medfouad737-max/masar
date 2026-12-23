@@ -241,8 +241,11 @@
         return `<ol class="dsteps${sh ? ' dsteps-short' : ''} a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`; }
       if (b.t === 'qa') return `<div class="qa a3 reveal">
         <div class="qah"><span class="qn">Q${b.n}</span><div><b><bdi dir="ltr">${b.q}</bdi></b>${b.qAr ? `<i><bdi dir="rtl">${b.qAr}</bdi></i>` : ''}</div></div>
-        <div class="qol">${b.opts.map(o => `<div class="qo${o[0] === b.a ? ' ok' : ''}"><span class="ol">${o[0]}</span><span class="ot"><b><bdi dir="ltr">${o[1]}</bdi></b><i><bdi dir="rtl">${o[2] || ''}</bdi></i></span></div>`).join('')}</div>
-        <div class="qan"><span class="tk">✓</span><div><span class="ansb">Answer ${b.a} · الإجابة ${b.a}</span><p class="en"><bdi dir="ltr">${b.ex || ''}</bdi></p><p class="ar"><bdi dir="rtl">${b.exAr || ''}</bdi></p></div></div>
+        ${b.given ? `<div class="qgv"><bdi dir="ltr">${b.given}</bdi></div>` : ''}
+        ${b.img ? `<figure class="qfig"><img src="${b.img}" alt="circuit for problem ${b.n}" loading="lazy" decoding="async"></figure>` : ''}
+        ${b.opts && b.opts.length ? `<div class="qol">${b.opts.map(o => `<div class="qo${o[0] === b.a ? ' ok' : ''}"><span class="ol">${o[0]}</span><span class="ot"><b><bdi dir="ltr">${o[1]}</bdi></b><i><bdi dir="rtl">${o[2] || ''}</bdi></i></span></div>`).join('')}</div>` : ''}
+        ${b.steps && b.steps.length ? `<ol class="qst">${b.steps.map((st, k) => `<li><span class="sn">${ar(k + 1)}</span><div><b><bdi dir="ltr">${st[0]}</bdi></b><i><bdi dir="rtl">${st[1] || ''}</bdi></i></div></li>`).join('')}</ol>` : ''}
+        <div class="qan"><span class="tk">✓</span><div>${b.a ? `<span class="ansb">Answer ${b.a} · الإجابة ${b.a}</span>` : `<span class="ansb">Answer · الإجابة</span>`}${b.ansText ? `<p class="en"><bdi dir="ltr">${b.ansText}</bdi></p>` : ''}<p class="en"><bdi dir="ltr">${b.ex || ''}</bdi></p><p class="ar"><bdi dir="rtl">${b.exAr || ''}</bdi></p></div></div>
       </div>`;
       if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span><bdi dir="ltr">${b.head[0]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[0]}</bdi></i>` : ''}</span><span><bdi dir="ltr">${b.head[1]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[1]}</bdi></i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k"><bdi dir="ltr">${r[0]}</bdi>${r[2] ? `<i><bdi dir="rtl">${r[2]}</bdi></i>` : ''}</span><span class="v"><bdi dir="ltr">${r[1]}</bdi>${r[3] ? `<i><bdi dir="rtl">${r[3]}</bdi></i>` : ''}</span></div>`).join('')}</div>`;
       return '';
