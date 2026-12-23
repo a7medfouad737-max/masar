@@ -14226,5 +14226,1238 @@ const LESSONS = {
    "exAr": "الوزن 58.9 نيوتن والحد 70.0، فالفارق 11 نيوتن بس."
   }
  ]
+},
+"mechanics-q2": {
+ "titleAr": "منارة الميناء — 35 سؤال مراجعة",
+ "detail": "Harbor Lantern: Mechanics 1 final revision — 35 worked questions across motion, equilibrium, moments and friction, each with its own diagram and a hidden solution",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Harbor Lantern: thirty-five questions from your own file, covering all four chapters in one pass. Every question keeps its diagram and givens, and the worked method with the answer stays hidden until you tap the card.",
+   "ar": "منارة الميناء: 35 سؤال من ملفك نفسه، بيغطوا الفصول الأربعة في مرور واحد. كل سؤال برسمه ومعطياته، والحل والإجابة مخفيين لحد ما تضغط على الكارت."
+  },
+  {
+   "t": "h",
+   "en": "How the deck is arranged",
+   "ar": "الديك متقسم إزاي"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Section",
+    "What it covers"
+   ],
+   "headAr": [
+    "القسم",
+    "بيغطي إيه"
+   ],
+   "rows": [
+    [
+     "C1 · Q1–Q7 — motion and vectors",
+     "Distance, displacement, speed, and the components of a tilted force",
+     "القسم 1 · س1–س7 — الحركة والمتجهات",
+     "المسافة والإزاحة والسرعة ومركبات القوة المايلة"
+    ],
+    [
+     "C2 · Q8–Q18 — forces and equilibrium",
+     "Free bodies, resultants, normal force, ropes and ramps",
+     "القسم 2 · س8–س18 — القوى والاتزان",
+     "الجسم الحر والمحصلة وقوة السطح والحبال والمنحدرات"
+    ],
+    [
+     "C3 · Q19–Q24 — moments and couples",
+     "Moment arms, signs, couples and one force replacing two",
+     "القسم 3 · س19–س24 — العزوم والأزواج",
+     "ذراع العزم والإشارات والأزواج وقوة واحدة بدل قوتين"
+    ],
+    [
+     "C4 · Q25–Q31 — friction and stability",
+     "Static friction, its limit, and ramps",
+     "القسم 4 · س25–س31 — الاحتكاك والاتزان",
+     "الاحتكاك السكوني وحده والمنحدرات"
+    ],
+    [
+     "MIX · Q32–Q35 — final mixed set",
+     "One full question from each chapter in a single pass",
+     "الميكس · س32–س35 — مراجعة شاملة",
+     "سؤال كامل من كل فصل في مرور واحد"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "C1 · Motion and vectors",
+   "ar": "القسم 1 · الحركة والمتجهات"
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "Q1 · Distance and displacement",
+   "qAr": "المسافة والإزاحة",
+   "given": "d₁ = 8.00 m east · d₂ = 3.00 m west",
+   "img": "mq2-01.png",
+   "steps": [
+    [
+     "Distance adds both legs: 8.00 + 3.00 = 11.0 m",
+     "المسافة بتجمع المشيتين: 8.00 + 3.00 = 11.0 متر"
+    ],
+    [
+     "Displacement adds the signs: +8.00 − 3.00 = +5.00 m",
+     "الإزاحة بالإشارات: +8.00 − 3.00 = +5.00 متر"
+    ],
+    [
+     "The plus sign means the finish is east of the start",
+     "الإشارة الموجبة معناها النهاية شرق البداية"
+    ]
+   ],
+   "ansText": "Distance = 11.0 m · displacement = 5.00 m east",
+   "ex": "Distance is a total length and never loses a metre; displacement keeps the direction as a sign.",
+   "exAr": "المسافة طول كلي ومبتضيعش متر، والإزاحة بتحفظ الاتجاه بإشارة."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "Q2 · Two legs at a right angle",
+   "qAr": "مشيتان بزاوية قائمة",
+   "given": "Δx = +4.00 m · Δy = +3.00 m",
+   "img": "mq2-02.png",
+   "steps": [
+    [
+     "Distance = 4.00 + 3.00 = 7.00 m",
+     "المسافة = 4.00 + 3.00 = 7.00 متر"
+    ],
+    [
+     "d = √(4.00² + 3.00²) = 5.00 m",
+     "مقدار الإزاحة = √(4.00² + 3.00²) = 5.00 متر"
+    ],
+    [
+     "θ = tan⁻¹(3.00 ÷ 4.00) = 36.9° north of east",
+     "الزاوية = 36.9 درجة شمال الشرق"
+    ]
+   ],
+   "ansText": "(a) 7.00 m · (b) 5.00 m at 36.9° north of east",
+   "ex": "The distance is the two legs added; the displacement is the straight line between start and finish.",
+   "exAr": "المسافة مجموع المشيتين، والإزاحة الخط المستقيم بين البداية والنهاية."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Q3 · Average speed and average velocity",
+   "qAr": "السرعة المتوسطة والسرعة المتجهة المتوسطة",
+   "given": "3.00 m east then 3.00 m west · t = 8.00 s",
+   "img": "mq2-03.png",
+   "steps": [
+    [
+     "Distance = 3.00 + 3.00 = 6.00 m",
+     "المسافة = 6.00 متر"
+    ],
+    [
+     "Average speed = 6.00 ÷ 8.00 = 0.750 m/s",
+     "السرعة المتوسطة = 0.750 م/ث"
+    ],
+    [
+     "Δx = +3.00 − 3.00 = 0, so average velocity = 0",
+     "الإزاحة = 0، فالسرعة المتجهة المتوسطة = 0"
+    ]
+   ],
+   "ansText": "Average speed = 0.750 m/s · average velocity = 0 m/s",
+   "ex": "A closed trip can have a speed and a zero velocity at the same time.",
+   "exAr": "الرحلة المغلقة ممكن يكون ليها سرعة وسرعة متجهة صفر في نفس الوقت."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "Q4 · Components of a rope pull",
+   "qAr": "مركبات شد حبل",
+   "given": "F = 50.0 N at 30° above +x",
+   "img": "mq2-04.png",
+   "steps": [
+    [
+     "Horizontal is adjacent: Fx = 50.0 cos 30° = +43.3 N",
+     "الأفقية مجاورة: +43.3 نيوتن"
+    ],
+    [
+     "Vertical is opposite: Fy = 50.0 sin 30° = +25.0 N",
+     "الرأسية مقابلة: +25.0 نيوتن"
+    ]
+   ],
+   "ansText": "Fx = +43.3 N · Fy = +25.0 N",
+   "ex": "With the angle from the horizontal, cos goes to x and sin goes to y.",
+   "exAr": "لو الزاوية من الأفق، الـcos للأفقي والـsin للرأسي."
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "Q5 · Force measured from the vertical",
+   "qAr": "قوة مقاسة من الرأسي",
+   "given": "F = 80.0 N · 30° from the upward vertical",
+   "img": "mq2-05.png",
+   "steps": [
+    [
+     "The angle is from the vertical, so the roles swap",
+     "الزاوية من الرأسي، فالمركبات بتتبدل"
+    ],
+    [
+     "Fx = 80.0 sin 30° = +40.0 N",
+     "الأفقية = 80.0 sin 30 = +40.0 نيوتن"
+    ],
+    [
+     "Fy = 80.0 cos 30° = +69.3 N",
+     "الرأسية = 80.0 cos 30 = +69.3 نيوتن"
+    ]
+   ],
+   "ansText": "Fx = +40.0 N · Fy = +69.3 N",
+   "ex": "Always check which axis the angle is measured from before choosing sin or cos.",
+   "exAr": "اتأكد الزاوية متقاسة من أي محور قبل ما تختار sin أو cos."
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "Q6 · Force given from the positive x-axis",
+   "qAr": "قوة معطاة من المحور الموجب",
+   "given": "F = 60.0 N · θ = 150° counterclockwise from +x",
+   "img": "mq2-06.png",
+   "steps": [
+    [
+     "The force points left and up, so the reference angle is 180 − 150 = 30°",
+     "القوة لليسار وفوق، فالزاوية المرجعية 30 درجة"
+    ],
+    [
+     "Fx = −60.0 cos 30° = −52.0 N",
+     "الأفقية = −52.0 نيوتن"
+    ],
+    [
+     "Fy = +60.0 sin 30° = +30.0 N",
+     "الرأسية = +30.0 نيوتن"
+    ]
+   ],
+   "ansText": "Fx = −52.0 N · Fy = +30.0 N",
+   "ex": "In the second quadrant the horizontal part is negative and the vertical part positive.",
+   "exAr": "في الربع التاني المركبة الأفقية سالبة والرأسية موجبة."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "Q7 · Force back from its components",
+   "qAr": "القوة من مركباتها",
+   "given": "Fx = −24.0 N · Fy = −18.0 N",
+   "img": "mq2-07.png",
+   "steps": [
+    [
+     "Both signs negative, so the force points down and left",
+     "الإشارتين سالبتين فالقوة لتحت ويسار"
+    ],
+    [
+     "F = √(24.0² + 18.0²) = 30.0 N",
+     "المقدار = 30.0 نيوتن"
+    ],
+    [
+     "θ = tan⁻¹(18.0 ÷ 24.0) = 36.9° below the leftward horizontal",
+     "الزاوية = 36.9 درجة تحت الأفق الأيسر"
+    ]
+   ],
+   "ansText": "F = 30.0 N at 36.9° below the leftward horizontal",
+   "ex": "The signs of the components tell you the quadrant before you touch the angle.",
+   "exAr": "إشارات المركبات بتقولك الربع قبل ما تحسب الزاوية."
+  },
+  {
+   "t": "h",
+   "en": "C2 · Forces and equilibrium",
+   "ar": "القسم 2 · القوى والاتزان"
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "Q8 · A book resting on a table",
+   "qAr": "كتاب ساكن على منضدة",
+   "given": "m = 1.50 kg · g = 9.81 m/s²",
+   "img": "mq2-08.png",
+   "steps": [
+    [
+     "Isolate the book: weight down, normal force up",
+     "اعزل الكتاب: الوزن لتحت وقوة السطح لفوق"
+    ],
+    [
+     "W = 1.50 × 9.81 = 14.7 N",
+     "الوزن = 14.7 نيوتن"
+    ],
+    [
+     "ΣFy = N − 14.7 = 0, so N = 14.7 N upward",
+     "N = 14.7 نيوتن لفوق"
+    ]
+   ],
+   "ansText": "W = 14.7 N down · N = 14.7 N up",
+   "ex": "A free-body diagram shows the object alone with only the forces acting on it.",
+   "exAr": "مخطط الجسم الحر بيوضح الجسم لوحده بالقوى المؤثرة عليه بس."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "Q9 · Resultant and equilibrant on a ring",
+   "qAr": "المحصلة والموازنة على حلقة",
+   "given": "30.0 N → · 12.0 N ← · 6.00 N ←",
+   "img": "mq2-09.png",
+   "steps": [
+    [
+     "Take right as positive",
+     "خد اليمين موجب"
+    ],
+    [
+     "Rx = +30.0 − 12.0 − 6.00 = +12.0 N",
+     "المحصلة = +12.0 نيوتن"
+    ],
+    [
+     "Equilibrant = −Rx = 12.0 N left",
+     "الموازنة = 12.0 نيوتن يسار"
+    ]
+   ],
+   "ansText": "Resultant 12.0 N right · equilibrant 12.0 N left",
+   "ex": "The equilibrant is always the opposite of the resultant.",
+   "exAr": "الموازنة دايمًا عكس المحصلة."
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "Q10 · The force needed for equilibrium",
+   "qAr": "القوة اللازمة للاتزان",
+   "given": "2500 N → · 800 N ←",
+   "img": "mq2-10.png",
+   "steps": [
+    [
+     "Right positive: +2500 and −800",
+     "اليمين موجب: +2500 و−800"
+    ],
+    [
+     "ΣFx = 2500 − 800 + Fx = 0",
+     "ΣFx = 2500 − 800 + Fx = 0"
+    ],
+    [
+     "Fx = −1700 N = 1.70 × 10³ N to the left",
+     "Fx = −1700 نيوتن يعني 1.70 × 10³ لليسار"
+    ]
+   ],
+   "ansText": "1.70 × 10³ N to the left",
+   "ex": "The extra force takes the opposite sign of the applied sum.",
+   "exAr": "القوة الإضافية بتاخد عكس إشارة مجموع القوى المؤثرة."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "Q11 · Two perpendicular forces",
+   "qAr": "قوتان متعامدتان",
+   "given": "45.0 N east · 28.0 N north",
+   "img": "mq2-11.png",
+   "steps": [
+    [
+     "R = √(45.0² + 28.0²) = 53.0 N",
+     "المحصلة = 53.0 نيوتن"
+    ],
+    [
+     "θ = tan⁻¹(28.0 ÷ 45.0) = 31.9° north of east",
+     "الزاوية = 31.9 درجة شمال الشرق"
+    ]
+   ],
+   "ansText": "53.0 N at 31.9° north of east",
+   "ex": "Perpendicular forces add by Pythagoras, with the angle from the larger axis.",
+   "exAr": "القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من المحور الأكبر."
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "Q12 · An angled force and a leftward force",
+   "qAr": "قوة مايلة وقوة لليسار",
+   "given": "50.0 N at 60° ↗ · 15.0 N ←",
+   "img": "mq2-12.png",
+   "steps": [
+    [
+     "Fx = 50.0 cos 60° = +25.0 N, Fy = 50.0 sin 60° = +43.30 N",
+     "المركبات +25.0 و+43.30 نيوتن"
+    ],
+    [
+     "Rx = 25.0 − 15.0 = +10.0 N, Ry = +43.30 N",
+     "المحصلة +10.0 و+43.30 نيوتن"
+    ],
+    [
+     "R = √(10.0² + 43.30²) = 44.4 N, θ = tan⁻¹(43.30 ÷ 10.0) = 77.0°",
+     "المحصلة 44.4 نيوتن والزاوية 77.0 درجة"
+    ],
+    [
+     "Equilibrant = (−10.0, −43.30) N",
+     "الموازنة = (−10.0، −43.30) نيوتن"
+    ]
+   ],
+   "ansText": "(a) (+10.0, +43.3) N · (b) 44.4 N at 77.0° above +x · (c) 44.4 N at 77.0° below the leftward horizontal",
+   "ex": "A small horizontal part with a large vertical one gives a steep angle.",
+   "exAr": "مركبة أفقية صغيرة مع رأسية كبيرة بتدي زاوية شديدة الانحدار."
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "Q13 · A pull that cancels itself",
+   "qAr": "قوة بتلغي نفسها",
+   "given": "40.0 N at 60° ↗ · 20.0 N ←",
+   "img": "mq2-13.png",
+   "steps": [
+    [
+     "Components of the first force: +20.0 N and +34.64 N",
+     "مركبات القوة الأولى +20.0 و+34.64 نيوتن"
+    ],
+    [
+     "Rx = 20.0 − 20.0 = 0",
+     "المحصلة الأفقية = 0"
+    ],
+    [
+     "Ry = +34.64 N, so the resultant is entirely upward",
+     "الرأسية = +34.64 نيوتن فالمحصلة لفوق بالكامل"
+    ]
+   ],
+   "ansText": "(Rx, Ry) = (0, +34.6) N · R = 34.6 N up · E = 34.6 N down",
+   "ex": "A horizontal part can be cancelled exactly, leaving a pure vertical resultant.",
+   "exAr": "المركبة الأفقية ممكن تتلغي بالظبط وتسيب محصلة رأسية بالكامل."
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "Q14 · A rope lifting part of the weight",
+   "qAr": "حبل بيشيل جزء من الوزن",
+   "given": "m = 12.0 kg · T = 45.0 N up",
+   "img": "mq2-14.png",
+   "steps": [
+    [
+     "W = 12.0 × 9.81 = 117.72 N down",
+     "الوزن = 117.72 نيوتن لتحت"
+    ],
+    [
+     "N + 45.0 − 117.72 = 0",
+     "N + 45.0 − 117.72 = 0"
+    ],
+    [
+     "N = 72.72 N upward",
+     "قوة السطح = 72.72 نيوتن لفوق"
+    ]
+   ],
+   "ansText": "N = 72.7 N upward",
+   "ex": "An upward rope carries part of the weight and the floor carries the rest.",
+   "exAr": "الحبل بيشيل جزء من الوزن والأرض بتشيل الباقي."
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "Q15 · Static friction on a crate",
+   "qAr": "الاحتكاك السكوني على صندوق",
+   "given": "m = 12.0 kg · P = 60.0 N → · at rest",
+   "img": "mq2-15.png",
+   "steps": [
+    [
+     "60.0 − fs = 0, so fs = 60.0 N to the left",
+     "fs = 60.0 نيوتن يسار"
+    ],
+    [
+     "W = 117.72 N, and N − 117.72 = 0 gives N = 117.72 N",
+     "الوزن 117.72 نيوتن، وقوة السطح = 117.72 نيوتن"
+    ]
+   ],
+   "ansText": "fs = 60.0 N left · N = 118 N up",
+   "ex": "The actual friction matches the pull; only the limit is μN.",
+   "exAr": "الاحتكاك الفعلي بيساوي قوة السحب، والحد بس هو μN."
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "Q16 · A push directed into the floor",
+   "qAr": "دفع داخل في الأرض",
+   "given": "m = 10.0 kg · P = 40.0 N at 30° below horizontal",
+   "img": "mq2-16.png",
+   "steps": [
+    [
+     "Px = +34.64 N, Py = −20.0 N",
+     "المركبات +34.64 و−20.0 نيوتن"
+    ],
+    [
+     "ΣFx = 0 gives fs = 34.64 N to the left",
+     "fs = 34.64 نيوتن يسار"
+    ],
+    [
+     "W = 98.1 N, and N − 20.0 − 98.1 = 0 gives N = 118.1 N",
+     "قوة السطح = 118.1 نيوتن"
+    ]
+   ],
+   "ansText": "fs = 34.6 N left · N = 118 N up",
+   "ex": "A downward push adds to the floor force, so the normal force rises.",
+   "exAr": "الدفع لتحت بيزوّد قوة السطح."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "Q17 · Box held on a smooth ramp",
+   "qAr": "صندوق متمسك على منحدر أملس",
+   "given": "m = 8.00 kg · θ = 25° · smooth ramp",
+   "img": "mq2-17.png",
+   "steps": [
+    [
+     "W = 78.48 N",
+     "الوزن = 78.48 نيوتن"
+    ],
+    [
+     "Along the ramp: T = W sin 25° = 33.17 N",
+     "الشد = 33.17 نيوتن"
+    ],
+    [
+     "Perpendicular: N = W cos 25° = 71.13 N",
+     "قوة السطح = 71.13 نيوتن"
+    ]
+   ],
+   "ansText": "T = 33.2 N uphill · N = 71.1 N away from the ramp",
+   "ex": "On a ramp the sine part runs along the slope and the cosine part presses into it.",
+   "exAr": "على المنحدر جزء الـsin على امتداد السطح والـcos بيضغط عليه."
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "Q18 · When the box leaves the floor",
+   "qAr": "لما الصندوق يسيب الأرض",
+   "given": "m = 7.00 kg · T = 85.0 N up",
+   "img": "mq2-18.png",
+   "steps": [
+    [
+     "W = 68.67 N down",
+     "الوزن = 68.67 نيوتن لتحت"
+    ],
+    [
+     "Try contact: N + 85.0 − 68.67 = 0 gives N = −16.33 N",
+     "بافتراض التلامس: N = −16.33 نيوتن"
+    ],
+    [
+     "The floor can only push up, so contact fails and N = 0",
+     "الأرض بتدفع لفوق بس، فالتلامس بيفشل"
+    ],
+    [
+     "Net force = 85.0 − 68.67 = +16.33 N upward",
+     "المحصلة = +16.33 نيوتن لفوق"
+    ]
+   ],
+   "ansText": "The box lifts off, with a net force of 16.3 N upward",
+   "ex": "A negative normal force is the signal that the body has left the surface.",
+   "exAr": "قوة سطح سالبة معناها إن الجسم ساب السطح."
+  },
+  {
+   "t": "h",
+   "en": "C3 · Moments and couples",
+   "ar": "القسم 3 · العزوم والأزواج"
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "Q19 · A moment about a pivot",
+   "qAr": "عزم حول نقطة ارتكاز",
+   "given": "F = 30.0 N up · d = 0.500 m right of O",
+   "img": "mq2-19.png",
+   "steps": [
+    [
+     "The force is perpendicular to the handle, so d⊥ = 0.500 m",
+     "القوة عمودية على المقبض فذراع العزم 0.500 متر"
+    ],
+    [
+     "Up on the right turns counterclockwise, so the sign is positive",
+     "لأعلى على اليمين لفة عكس عقارب الساعة، فالإشارة موجبة"
+    ],
+    [
+     "M = +(30.0)(0.500) = +15.0 N·m",
+     "العزم = +15.0 نيوتن·متر"
+    ]
+   ],
+   "ansText": "M = +15.0 N·m, counterclockwise",
+   "ex": "Up on the right and down on the left both turn counterclockwise.",
+   "exAr": "لأعلى على اليمين ولتحت على الشمال الاتنين بيلفوا عكس عقارب الساعة."
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "Q20 · A wrench on a bolt",
+   "qAr": "مفتاح على مسمار",
+   "given": "d⊥ = 0.250 m · F = 80.0 N down",
+   "img": "mq2-20.png",
+   "steps": [
+    [
+     "Down on the right is clockwise, so the moment is negative",
+     "لتحت على اليمين مع عقارب الساعة، فالعزم سالب"
+    ],
+    [
+     "(a) M = −(80.0)(0.250) = −20.0 N·m",
+     "(أ) العزم = −20.0 نيوتن·متر"
+    ],
+    [
+     "(b) F = 30.0 ÷ 0.250 = 120 N downward",
+     "(ب) القوة = 120 نيوتن لتحت"
+    ]
+   ],
+   "ansText": "(a) −20.0 N·m, clockwise · (b) 120 N downward",
+   "ex": "To get a stated moment from a fixed arm, divide the moment by the arm.",
+   "exAr": "لتحصل على عزم معلوم من ذراع ثابت، اقسم العزم على الذراع."
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "Q21 · A force at 30° on a handle",
+   "qAr": "قوة بزاوية 30 درجة على مقبض",
+   "given": "handle 0.500 m · F = 80.0 N at 30°",
+   "img": "mq2-21.png",
+   "steps": [
+    [
+     "d⊥ = 0.500 sin 30° = 0.250 m",
+     "ذراع العزم = 0.500 sin 30 = 0.250 متر"
+    ],
+    [
+     "Perpendicular part: 80.0 sin 30° = 40.0 N upward",
+     "المركبة العمودية = 40.0 نيوتن لأعلى"
+    ],
+    [
+     "M = +(80.0)(0.250) = +20.0 N·m, and (40.0)(0.500) agrees",
+     "العزم = +20.0 نيوتن·متر، والتحقق بيدي نفس الناتج"
+    ]
+   ],
+   "ansText": "(a) 0.250 m · (b) 40.0 N upward · (c) +20.0 N·m, counterclockwise",
+   "ex": "The moment arm is perpendicular to the line of action, not the handle length.",
+   "exAr": "ذراع العزم عمودي على خط العمل، مش طول المقبض."
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "Q22 · Three forces on a pivoted bar",
+   "qAr": "تلات قوى على ساق مرتكزة",
+   "given": "30.0 N ↓ at 2.00 m left · 20.0 N ↓ at 1.00 m right · 10.0 N ↑ at 3.00 m right",
+   "img": "mq2-22.png",
+   "steps": [
+    [
+     "Measure every arm from O: the third force is 1.00 + 2.00 = 3.00 m right",
+     "كل الأبعاد من O: التالتة على 3.00 متر يمين"
+    ],
+    [
+     "M₁ = +(30.0)(2.00) = +60.0, M₂ = −(20.0)(1.00) = −20.0",
+     "العزمين +60.0 و−20.0"
+    ],
+    [
+     "M₃ = +(10.0)(3.00) = +30.0",
+     "العزم التالت = +30.0"
+    ],
+    [
+     "ΣM = 60.0 − 20.0 + 30.0 = +70.0 N·m",
+     "المجموع = +70.0 نيوتن·متر"
+    ]
+   ],
+   "ansText": "+60.0, −20.0 and +30.0 N·m · total +70.0 N·m, counterclockwise",
+   "ex": "Down on the left is positive and down on the right is negative.",
+   "exAr": "لتحت على الشمال موجب ولتحت على اليمين سالب."
+  },
+  {
+   "t": "qa",
+   "n": 23,
+   "q": "Q23 · A couple on a bar",
+   "qAr": "زوجان على ساق",
+   "given": "F = 40.0 N each · lines 0.300 m apart",
+   "img": "mq2-23.png",
+   "steps": [
+    [
+     "Equal and opposite forces give a zero resultant",
+     "قوتين متساويتين ومتعاكستين محصلتهم صفر"
+    ],
+    [
+     "Moments about the left line: M = −(40.0)(0.300) = −12.0 N·m",
+     "العزم = −12.0 نيوتن·متر"
+    ],
+    [
+     "Equilibrium needs zero force and zero moment, and the couple gives −12.0",
+     "الاتزان محتاج قوة صفر وعزم صفر، والزوجين بيدّوا −12.0"
+    ]
+   ],
+   "ansText": "Resultant 0 N · couple 12.0 N·m clockwise · not in equilibrium",
+   "ex": "A couple spins without moving, so it breaks equilibrium on its own.",
+   "exAr": "الزوجان بيلفّوا من غير ما يحركوا، فبيكسروا الاتزان لوحدهم."
+  },
+  {
+   "t": "qa",
+   "n": 24,
+   "q": "Q24 · One force replacing two",
+   "qAr": "قوة واحدة بدل قوتين",
+   "given": "100 N at 0.500 m · 200 N at 2.00 m from A",
+   "img": "mq2-24.png",
+   "steps": [
+    [
+     "R = 100 + 200 = 300 N down",
+     "المحصلة = 300 نيوتن لتحت"
+    ],
+    [
+     "Moment about A = (100)(0.500) + (200)(2.00) = 450 N·m",
+     "العزم حول A = 450 نيوتن·متر"
+    ],
+    [
+     "300d = 450 gives d = 1.50 m",
+     "300d = 450 إذن d = 1.50 متر"
+    ]
+   ],
+   "ansText": "One 300 N downward force at 1.50 m to the right of A",
+   "ex": "Match both the resultant and the moment to replace several forces with one.",
+   "exAr": "ساوي المحصلة والعزم عشان تستبدل كذا قوة بقوة واحدة."
+  },
+  {
+   "t": "h",
+   "en": "C4 · Friction and stability",
+   "ar": "القسم 4 · الاحتكاك والاتزان"
+  },
+  {
+   "t": "qa",
+   "n": 25,
+   "q": "Q25 · A rough table with no push",
+   "qAr": "منضدة خشنة بدون دفع",
+   "given": "m = 2.00 kg · no applied force",
+   "img": "mq2-25.png",
+   "steps": [
+    [
+     "W = 19.62 N down",
+     "الوزن = 19.62 نيوتن لتحت"
+    ],
+    [
+     "N − 19.62 = 0 gives N = 19.62 N up",
+     "قوة السطح = 19.62 نيوتن لفوق"
+    ],
+    [
+     "ΣFx = fs = 0, so the rough table exerts no friction",
+     "الاحتكاك = 0، فالمنضدة مش بتعمل احتكاك"
+    ]
+   ],
+   "ansText": "W = 19.6 N down · N = 19.6 N up · f = 0 N",
+   "ex": "Friction is a response: with nothing pushing, it is zero even on a rough surface.",
+   "exAr": "الاحتكاك رد فعل: من غير دفع بيبقى صفر حتى على سطح خشن."
+  },
+  {
+   "t": "qa",
+   "n": 26,
+   "q": "Q26 · Below the friction limit",
+   "qAr": "تحت حد الاحتكاك",
+   "given": "m = 20.0 kg · μs = 0.350 · pushes of 20.0 N and 40.0 N",
+   "img": "mq2-26.png",
+   "steps": [
+    [
+     "N = 196.2 N",
+     "قوة السطح = 196.2 نيوتن"
+    ],
+    [
+     "Limit fs,max = (0.350)(196.2) = 68.67 N",
+     "الحد الأقصى = 68.67 نيوتن"
+    ],
+    [
+     "With 20.0 N the friction is 20.0 N, with 40.0 N it is 40.0 N",
+     "مع 20.0 الاحتكاك 20.0، ومع 40.0 الاحتكاك 40.0"
+    ],
+    [
+     "Sliding starts when the push reaches 68.67 N",
+     "الانزلاق يبدأ عند دفع 68.67 نيوتن"
+    ]
+   ],
+   "ansText": "(a) 20.0 N left · (b) 40.0 N left · (c) a 68.7 N push",
+   "ex": "The friction tracks the push until the limit, then stops growing.",
+   "exAr": "الاحتكاك بيمشي مع الدفع لحد الحد وبعدها بيقف."
+  },
+  {
+   "t": "qa",
+   "n": 27,
+   "q": "Q27 · Two pushes and a rough floor",
+   "qAr": "دفعتين وأرض خشنة",
+   "given": "m = 40.0 kg · 90.0 N → · 140 N ← · μs = 0.150",
+   "img": "mq2-27.png",
+   "steps": [
+    [
+     "Applied sum = 90.0 − 140 = −50.0 N, so the tendency is leftward",
+     "المجموع = −50.0 نيوتن، فالميل لليسار"
+    ],
+    [
+     "Friction must act right: 90.0 + fs − 140 = 0 gives fs = 50.0 N",
+     "الاحتكاك لليمين = 50.0 نيوتن"
+    ],
+    [
+     "N = 392.4 N and the limit is 58.86 N",
+     "قوة السطح = 392.4 والحد = 58.86 نيوتن"
+    ],
+    [
+     "50.0 N is below the limit, so the box stays at rest",
+     "50.0 أقل من الحد فالصندوق بيفضل ساكن"
+    ]
+   ],
+   "ansText": "fs = 50.0 N right · the box stays at rest",
+   "ex": "Compare the friction needed with the limit, not with the biggest force.",
+   "exAr": "قارن الاحتكاك المطلوب بالحد، مش بأكبر قوة."
+  },
+  {
+   "t": "qa",
+   "n": 28,
+   "q": "Q28 · An angled pull at the friction limit",
+   "qAr": "شد مايل عند حد الاحتكاك",
+   "given": "m = 15.0 kg · μs = 0.350 · pull at 25° above horizontal",
+   "img": "mq2-28.png",
+   "steps": [
+    [
+     "W = 147.15 N and N = 147.15 − P sin 25°",
+     "الوزن = 147.15 وقوة السطح = 147.15 − P sin 25"
+    ],
+    [
+     "At the limit: P cos 25° = 0.350(147.15 − P sin 25°)",
+     "عند الحد: P cos 25 = 0.350 × قوة السطح"
+    ],
+    [
+     "P = 48.85 N",
+     "الشد = 48.85 نيوتن"
+    ],
+    [
+     "N = 126.50 N and fs = 44.28 N, and N is positive so contact holds",
+     "قوة السطح = 126.50 والاحتكاك = 44.28، وقوة السطح موجبة فالتلامس مستمر"
+    ]
+   ],
+   "ansText": "P = 48.9 N · N = 127 N up · fs = 44.3 N left · contact holds",
+   "ex": "An angled pull lowers the normal force, which lowers the friction limit too.",
+   "exAr": "الشد المايل بيقلل قوة السطح، وده بيقلل حد الاحتكاك كمان."
+  },
+  {
+   "t": "qa",
+   "n": 29,
+   "q": "Q29 · A box on a 20° ramp",
+   "qAr": "صندوق على منحدر 20 درجة",
+   "given": "m = 15.0 kg · θ = 20.0° · μs = 0.400",
+   "img": "mq2-29.png",
+   "steps": [
+    [
+     "W = 147.15 N",
+     "الوزن = 147.15 نيوتن"
+    ],
+    [
+     "N = W cos 20° = 138.28 N",
+     "قوة السطح = 138.28 نيوتن"
+    ],
+    [
+     "Needed friction = W sin 20° = 50.33 N uphill",
+     "الاحتكاك المطلوب = 50.33 نيوتن لأعلى"
+    ],
+    [
+     "Limit = (0.400)(138.28) = 55.31 N, above 50.33 N, so it stays",
+     "الحد = 55.31 أكبر من 50.33 فبيفضل ساكن"
+    ]
+   ],
+   "ansText": "N = 138 N · fs = 50.3 N uphill · limit 55.3 N · stays at rest",
+   "ex": "On a ramp the friction needed is W sin θ and the limit is μ W cos θ.",
+   "exAr": "على المنحدر الاحتكاك المطلوب = W sin θ والحد = μ W cos θ."
+  },
+  {
+   "t": "qa",
+   "n": 30,
+   "q": "Q30 · When a ramp is too steep",
+   "qAr": "لما المنحدر يبقى شديد",
+   "given": "m = 8.00 kg · θ = 30.0° · μs = 0.500",
+   "img": "mq2-30.png",
+   "steps": [
+    [
+     "W = 78.48 N",
+     "الوزن = 78.48 نيوتن"
+    ],
+    [
+     "N = W cos 30° = 67.97 N",
+     "قوة السطح = 67.97 نيوتن"
+    ],
+    [
+     "Rest needs W sin 30° = 39.24 N uphill",
+     "الاتزان محتاج 39.24 نيوتن لأعلى"
+    ],
+    [
+     "Limit = (0.500)(67.97) = 33.98 N, below 39.24 N, so it slips downhill",
+     "الحد = 33.98 أقل من 39.24 فالبلوكة بتنزلق لتحت"
+    ]
+   ],
+   "ansText": "N = 68.0 N · need 39.2 N uphill · limit 34.0 N · slips downhill",
+   "ex": "When the needed friction is above the limit, the block slides down the slope.",
+   "exAr": "لما الاحتكاك المطلوب يزيد عن الحد، البلوكة بتنزلق لتحت."
+  },
+  {
+   "t": "qa",
+   "n": 31,
+   "q": "Q31 · The actual friction (multiple choice)",
+   "qAr": "الاحتكاك الفعلي (اختيار من متعدد)",
+   "given": "fs,max = 42.0 N · push = 25.0 N right",
+   "img": "mq2-31.png",
+   "steps": [
+    [
+     "The push tends to move the block right, so friction points left",
+     "الدفع ناحية اليمين فالاحتكاك لليسار"
+    ],
+    [
+     "25.0 − fs = 0 gives fs = 25.0 N",
+     "fs = 25.0 نيوتن"
+    ],
+    [
+     "Below the 42.0 N limit, so the answer is B",
+     "أقل من الحد 42.0 فالإجابة (ب)"
+    ]
+   ],
+   "ansText": "B: 25.0 N to the left",
+   "ex": "The maximum friction is only a ceiling, never the answer by default.",
+   "exAr": "أقصى احتكاك سقف بس، ومش الإجابة الافتراضية."
+  },
+  {
+   "t": "h",
+   "en": "MIX · Final mixed set",
+   "ar": "الميكس · مراجعة شاملة"
+  },
+  {
+   "t": "qa",
+   "n": 32,
+   "q": "Q32 · A whole trip in one question",
+   "qAr": "رحلة كاملة في سؤال واحد",
+   "given": "12.0 m east · 5.00 m west · t = 14.0 s",
+   "img": "mq2-32.png",
+   "steps": [
+    [
+     "Distance = 12.0 + 5.00 = 17.0 m",
+     "المسافة = 17.0 متر"
+    ],
+    [
+     "Δx = +12.0 − 5.00 = +7.00 m east",
+     "الإزاحة = +7.00 متر شرقًا"
+    ],
+    [
+     "Average speed = 17.0 ÷ 14.0 = 1.21 m/s",
+     "السرعة المتوسطة = 1.21 م/ث"
+    ],
+    [
+     "Average velocity = 7.00 ÷ 14.0 = 0.500 m/s east",
+     "السرعة المتجهة = 0.500 م/ث شرقًا"
+    ]
+   ],
+   "ansText": "(a) 17.0 m and 7.00 m east · (b) 1.21 m/s and 0.500 m/s east",
+   "ex": "Both averages divide by the same time, but only the velocity uses the displacement.",
+   "exAr": "الاتنين بيقسموا على نفس الزمن، لكن السرعة المتجهة بتستخدم الإزاحة."
+  },
+  {
+   "t": "qa",
+   "n": 33,
+   "q": "Q33 · Resolve, add, then find the angle",
+   "qAr": "حلّل واجمع وبعدين هات الزاوية",
+   "given": "70.0 N at 30° ↗ · 25.0 N ←",
+   "img": "mq2-33.png",
+   "steps": [
+    [
+     "Fx = 70.0 cos 30° = +60.62 N, Fy = +35.0 N",
+     "المركبات +60.62 و+35.0 نيوتن"
+    ],
+    [
+     "Rx = 60.62 − 25.0 = +35.62 N, Ry = +35.0 N",
+     "المحصلة +35.62 و+35.0 نيوتن"
+    ],
+    [
+     "R = √(35.62² + 35.0²) = 49.9 N",
+     "المحصلة = 49.9 نيوتن"
+    ],
+    [
+     "θ = tan⁻¹(35.0 ÷ 35.62) = 44.5°",
+     "الزاوية = 44.5 درجة"
+    ]
+   ],
+   "ansText": "(a) (+60.6, +35.0) N · (b) (+35.6, +35.0) N · (c) 49.9 N at 44.5°",
+   "ex": "Near-equal components give an angle near 45°, which is a useful sanity check.",
+   "exAr": "مركبات متقاربة بتدي زاوية قريبة من 45، وده اختبار سريع للمعقولية."
+  },
+  {
+   "t": "qa",
+   "n": 34,
+   "q": "Q34 · Moments at three points of a bar",
+   "qAr": "عزوم عند تلات نقط على ساق",
+   "given": "A: 24.0 N ↓ at 1.50 m left · B: 18.0 N ↓ at 0.800 m right · C: 12.0 N ↑ at 2.40 m right",
+   "img": "mq2-34.png",
+   "steps": [
+    [
+     "At A: +(24.0)(1.50) = +36.0 N·m",
+     "عند A: +36.0 نيوتن·متر"
+    ],
+    [
+     "At B: −(18.0)(0.800) = −14.4 N·m",
+     "عند B: −14.4 نيوتن·متر"
+    ],
+    [
+     "At C: +(12.0)(2.40) = +28.8 N·m",
+     "عند C: +28.8 نيوتن·متر"
+    ],
+    [
+     "Total: +36.0 − 14.4 + 28.8 = +50.4 N·m",
+     "المجموع = +50.4 نيوتن·متر"
+    ]
+   ],
+   "ansText": "+36.0, −14.4 and +28.8 N·m · total +50.4 N·m, counterclockwise",
+   "ex": "Fix the sign rule once, then every force follows the same rule.",
+   "exAr": "حدد قاعدة الإشارة مرة، وبعدها كل قوة بتمشي على نفس القاعدة."
+  },
+  {
+   "t": "qa",
+   "n": 35,
+   "q": "Q35 · Does the box move?",
+   "qAr": "الصندوق هيتحرك ولا لأ؟",
+   "given": "m = 18.0 kg · μs = 0.250 · P = 35.0 N →",
+   "img": "mq2-35.png",
+   "steps": [
+    [
+     "N = 18.0 × 9.81 = 176.58 N",
+     "قوة السطح = 176.58 نيوتن"
+    ],
+    [
+     "fs,max = (0.250)(176.58) = 44.145 N",
+     "أقصى احتكاك = 44.145 نيوتن"
+    ],
+    [
+     "Assume rest: 35.0 − fs = 0 gives fs = 35.0 N left",
+     "بافتراض السكون: fs = 35.0 نيوتن يسار"
+    ],
+    [
+     "35.0 N is below 44.145 N, so it stays at rest",
+     "35.0 أقل من 44.145 فبيفضل ساكن"
+    ]
+   ],
+   "ansText": "(a) N = 177 N up, fs,max = 44.1 N · (b) fs = 35.0 N left, stays at rest",
+   "ex": "The test is always: required friction against the limit.",
+   "exAr": "الاختبار دايمًا: الاحتكاك المطلوب مقابل الحد."
+  },
+  {
+   "t": "h",
+   "en": "Formula bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Formula",
+    "When it applies"
+   ],
+   "headAr": [
+    "القانون",
+    "امتى ينفع"
+   ],
+   "rows": [
+    [
+     "Distance = sum of legs, displacement = Σ signed legs",
+     "Any trip along a line",
+     "المسافة والإزاحة",
+     "أي رحلة على خط"
+    ],
+    [
+     "Average speed = distance ÷ t, average velocity = displacement ÷ t",
+     "Two averages from one trip",
+     "السرعتين المتوسطتين",
+     "متوسطين من رحلة واحدة"
+    ],
+    [
+     "Fx = F cos θ, Fy = F sin θ",
+     "θ measured from the horizontal",
+     "المركبات",
+     "الزاوية من الأفق"
+    ],
+    [
+     "R = √(Rx² + Ry²), tan θ = Ry ÷ Rx",
+     "Two perpendicular parts",
+     "المحصلة",
+     "مركبتين متعامدتين"
+    ],
+    [
+     "N = W − T sin θ  or  N = W + P sin θ",
+     "Rope pull up, push down",
+     "قوة السطح",
+     "شد لفوق أو دفع لتحت"
+    ],
+    [
+     "M = ±F d⊥",
+     "Moments, with the sign from the turning direction",
+     "العزم",
+     "الإشارة حسب اتجاه اللف"
+    ],
+    [
+     "Couple = F × distance between the lines",
+     "Equal and opposite pair",
+     "الزوجان",
+     "قوتين متساويتين ومتعاكستين"
+    ],
+    [
+     "fs,max = μs N, and the actual fs ≤ fs,max",
+     "Friction: needed against limit",
+     "الاحتكاك",
+     "المطلوب مقابل الحد"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The two mistakes that repeat across all 35 questions: taking the friction as μN when the body is at rest, and forgetting that on a ramp the weight splits into W sin θ along the slope and W cos θ into it.",
+   "ar": "الغلطتين اللي بيتكرروا في الـ35 سؤال: استخدام μN كاحتكاك فعلي والجسم ساكن، ونسيان إن الوزن على المنحدر بيتحلل لـ W sin θ على السطح و W cos θ داخله."
+  }
+ ],
+ "mistakes": [
+  [
+   "Treating distance and displacement as the same",
+   "Distance adds every leg; displacement adds them with signs.",
+   "المسافة بتجمع كل مشية، والإزاحة بتجمع بالإشارات."
+  ],
+  [
+   "Using cos for the vertical component",
+   "With θ from the horizontal, x takes cos and y takes sin; from the vertical they swap.",
+   "الزاوية من الأفق: x بالـcos وy بالـsin، ومن الرأسي بيتعكسوا."
+  ],
+  [
+   "Taking fs = μs N at rest",
+   "At rest the friction only matches the applied force, and the limit is the ceiling.",
+   "في السكون الاحتكاك بيساوي القوة المؤثرة، والحد هو السقف."
+  ],
+  [
+   "Accepting a negative normal force",
+   "N < 0 means contact is lost and the body lifts off.",
+   "قوة سطح سالبة معناها فقدان التلامس."
+  ],
+  [
+   "Using the handle length as the moment arm",
+   "d⊥ is perpendicular to the line of action: d = L sin θ for an angled force.",
+   "ذراع العزم عمودي على خط العمل: d = L sin θ للقوة المايلة."
+  ],
+  [
+   "Adding the two legs as the displacement",
+   "Two perpendicular legs give d = √(a² + b²), not a + b.",
+   "مشيتين متعامدتين بيدّوا √(a² + b²) مش a + b."
+  ]
+ ],
+ "flash": [
+  [
+   "When is the actual friction below the limit?",
+   "امتى الاحتكاك الفعلي أقل من الحد؟",
+   "Whenever the body is still at rest: the friction takes only the value needed.",
+   "طول ما الجسم ساكن: الاحتكاك بياخد القيمة اللي تلزم بس."
+  ],
+  [
+   "What does the sign of a moment tell you?",
+   "إشارة العزم بتقولك إيه؟",
+   "The turning direction: positive counterclockwise, negative clockwise.",
+   "اتجاه اللف: موجب عكس عقارب الساعة وسالب مع عقاربها."
+  ],
+  [
+   "How do you spot a lost contact?",
+   "إزاي تعرف إن التلامس ضاع؟",
+   "The balance gives a negative normal force, so N becomes 0 and the body lifts.",
+   "الاتزان بيدي قوة سطح سالبة، فبتصير صفر والجسم بيطير."
+  ],
+  [
+   "What splits on a ramp?",
+   "إيه اللي بيتحلل على المنحدر؟",
+   "The weight: W sin θ along the slope and W cos θ into it.",
+   "الوزن: W sin θ على السطح و W cos θ داخله."
+  ],
+  [
+   "Why can a couple break equilibrium alone?",
+   "ليه الزوجان يكسر الاتزان لوحده؟",
+   "It gives zero resultant but a nonzero moment.",
+   "بيدي محصلة صفر وعزم مش صفر."
+  ],
+  [
+   "What is the fastest way to replace two forces with one?",
+   "أسرع طريقة لاستبدال قوتين بقوة واحدة؟",
+   "Match the resultant and the moment about a chosen point.",
+   "ساوي المحصلة والعزم حول نقطة تختارها."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "A student walks 6.00 m east then 2.00 m west. The displacement is",
+   "qAr": "طالب مشي 6.00 متر شرقًا وبعدها 2.00 غربًا. الإزاحة",
+   "opts": [
+    "8.00 m east",
+    "4.00 m east",
+    "8.00 m",
+    "4.00 m west"
+   ],
+   "optAr": [
+    "8.00 متر شرقًا",
+    "4.00 متر شرقًا",
+    "8.00 متر",
+    "4.00 متر غربًا"
+   ],
+   "a": 1,
+   "ex": "+6.00 − 2.00 = +4.00 m.",
+   "exAr": "‎+6.00 − 2.00 = +4.00 متر."
+  },
+  {
+   "q": "A 40.0 N force acts at 30° above the horizontal. Its vertical component is",
+   "qAr": "قوة 40.0 نيوتن بزاوية 30 فوق الأفق. المركبة الرأسية",
+   "opts": [
+    "34.6 N",
+    "40.0 N",
+    "20.0 N",
+    "0"
+   ],
+   "optAr": [
+    "34.6 نيوتن",
+    "40.0 نيوتن",
+    "20.0 نيوتن",
+    "صفر"
+   ],
+   "a": 2,
+   "ex": "Fy = 40.0 sin 30° = 20.0 N.",
+   "exAr": "الرأسية = 40.0 sin 30 = 20.0 نيوتن."
+  },
+  {
+   "q": "A 20.0 kg box at rest on a floor with μs = 0.400 is pushed with 60.0 N. The friction is",
+   "qAr": "صندوق 20.0 كجم على أرض بـμs = 0.400 مدفوع بـ60.0 نيوتن. الاحتكاك",
+   "opts": [
+    "19.6 N",
+    "78.5 N",
+    "0 N",
+    "60.0 N"
+   ],
+   "optAr": [
+    "19.6 نيوتن",
+    "78.5 نيوتن",
+    "صفر",
+    "60.0 نيوتن"
+   ],
+   "a": 3,
+   "ex": "Limit = 0.400 × 196.2 = 78.5 N, above 60.0 N, so the actual friction is 60.0 N.",
+   "exAr": "الحد 78.5 أكبر من 60 فالتعليق بيساوي 60.0 نيوتن."
+  },
+  {
+   "q": "A 0.400 m handle is pushed with 50.0 N perpendicular to it. The moment about the pivot is",
+   "qAr": "مقبض 0.400 متر مدفوع بـ50.0 نيوتن عموديًا. العزم حول الارتكاز",
+   "opts": [
+    "0",
+    "125 N·m",
+    "50.0 N·m",
+    "20.0 N·m"
+   ],
+   "optAr": [
+    "صفر",
+    "125 نيوتن·متر",
+    "50.0 نيوتن·متر",
+    "20.0 نيوتن·متر"
+   ],
+   "a": 3,
+   "ex": "M = 50.0 × 0.400 = 20.0 N·m.",
+   "exAr": "العزم = 50.0 × 0.400 = 20.0 نيوتن·متر."
+  },
+  {
+   "q": "An 8.00 kg box sits on a 25° rough ramp with μs = 0.300. It",
+   "qAr": "صندوق 8.00 كجم على منحدر خشن 25 درجة بـμs = 0.300. هو",
+   "opts": [
+    "slides downhill",
+    "slides uphill",
+    "lifts off",
+    "stays at rest"
+   ],
+   "optAr": [
+    "ينزلق لتحت",
+    "ينزلق لفوق",
+    "يطير",
+    "يفضل ساكن"
+   ],
+   "a": 3,
+   "ex": "Needed = W sin 25° = 33.2 N, limit = 0.300 W cos 25° = 21.3 N, so it slides.",
+   "exAr": "المطلوب 33.2 والحد 21.3 فبينزلق."
+  }
+ ]
 }
 };
