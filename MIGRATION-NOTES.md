@@ -244,3 +244,8 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l3&v=60
 - Deploy note: a commit can land while an earlier HTML upload silently drops from the list. After every commit, curl each page for its `data.js?v=` value; if it is still the old number, re-upload that page.
 - Remaining quality: l4..l8 (5). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l4 — Introduction to Quality, Lecture 4 (The Self-Study Clinic) — published, v=61
+- Build script `build_qual4.py`; 18 blocks: self-evaluation and the self-study with the care pathway, the five goals, the two-part authority model, SWOT (inside against outside, plus the gap), documentary against field data with the five field tools, and the six-step methodology ending in review and audit; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l4&v=61
+- Remaining quality: l5..l8 (4). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
