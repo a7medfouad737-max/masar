@@ -4149,5 +4149,1245 @@ const LESSONS = {
     "exAr": "الشغل بيتناسب مع عدد اللفات، فمن 50 لـ 100 لفة الشغل بيروح من 332 لـ 664 جول."
    }
   ]
- }
+ },
+"physics-q1": {
+ "titleAr": "قطار الفيزياء — حل ورقة الأسئلة",
+ "detail": "Physics Express: 25 solved MCQs on both sections and the spherometer, a formula bank, a numbers bank, and a 10-question quick exam",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Physics Express: the whole answer sheet in one place. 25 solved MCQs across the two sections plus a spherometer sheet, then a 10-question quick exam. Each question shows the four options, the correct one in green, and the reason in English and Arabic.",
+   "ar": "قطار الفيزياء: ورقة الأسئلة كلها في مكان واحد. 25 سؤال محلول على السكشنين + ورقة السبيروميتر، وفي الآخر امتحان سريع 10 أسئلة. كل سؤال بيعرض الاختيارات الأربعة، والصح بإطار أخضر، وسبب الحل بالإنجليزي والعربي."
+  },
+  {
+   "t": "h",
+   "en": "What matters most for the exam",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "★★★★★ Heat balance and solving for c",
+     "اتزان الحرارة وحل c",
+     "Section 1, Q2 and Q3: heat released = heat absorbed, then isolate c of the metal.",
+     "السكشن 1، س2 و3: الحرارة المنطلقة = الممتصة، وبعدها تفضل c المعدن لوحدها."
+    ],
+    [
+     "★★★★★ Work, heat and the ratio W/Q = 1",
+     "الشغل والحرارة ونسبة W/Q = 1",
+     "Section 2, Q11 to Q13: W = 2πr·n·(F2 − F1), Q = c·m·(T2 − T1), ratio 1.00.",
+     "السكشن 2، س11 لحد 13: الشغل والحرارة والنسبة 1.00."
+    ],
+    [
+     "★★★★ Spherometer law R = a²/2h + h/2",
+     "قانون السبيروميتر R = a²/2h + h/2",
+     "Part 3, Q19: the sagitta h gives the radius of curvature.",
+     "الجزء 3، س19: السهم h بيدي نصف قطر التقوس."
+    ],
+    [
+     "★★★ The c values",
+     "قيم c",
+     "Aluminium 0.90 > iron 0.45 > brass 0.385, and water 4.2 J/(g·°C).",
+     "ألومنيوم 0.90 > حديد 0.45 > نحاس 0.385، والمية 4.2."
+    ],
+    [
+     "★★ Least count of the spherometer",
+     "أقل قراية للسبيروميتر",
+     "1 mm ÷ 100 divisions = 0.01 mm.",
+     "1 مم ÷ 100 قسمة = 0.01 مم."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Carriage 1: Section 1, specific heat of metals",
+   "ar": "العربة 1: السكشن 1، السعة الحرارية للمعادن"
+  },
+  {
+   "t": "text",
+   "en": "Nine questions on thermal equilibrium, the balance equation, solving for c, the definition and unit of specific heat, and the order aluminium then iron then brass.",
+   "ar": "تسع أسئلة عن الاتزان الحراري، ومعادلة الاتزان، وحل c، وتعريف السعة الحرارية ووحدتها، والترتيب ألومنيوم ثم حديد ثم نحاس."
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "When a hot metal body is immersed in cold water inside an insulated calorimeter, what is the fundamental theoretical condition for thermal equilibrium?",
+   "qAr": "لما جسم معدن سخن يتغطس في مية باردة جوه مسعر معزول، إيه الشرط النظري الأساسي للاتزان الحراري؟",
+   "opts": [
+    [
+     "A",
+     "Both materials reach a common final mixture temperature (T_mixture) where Heat Released = Heat Absorbed",
+     "الاتنين يوصلوا لدرجة حرارة نهائية واحدة (حرارة الخليط) والحرارة المنطلقة = الحرارة الممتصة"
+    ],
+    [
+     "B",
+     "Heat released equals the mechanical work done on the container",
+     "الحرارة المنطلقة تساوي الشغل الميكانيكي المبذول على الوعاء"
+    ],
+    [
+     "C",
+     "Water temperature drops until it reaches freezing point",
+     "حرارة المية تنزل لحد ما توصل نقطة التجمد"
+    ],
+    [
+     "D",
+     "Thermal energy is completely converted into chemical potential energy",
+     "الطاقة الحرارية تتحول بالكامل لطاقة كيميائية كامنة"
+    ]
+   ],
+   "a": "A",
+   "ex": "Heat flows from the hotter metal to the colder water until both share one mixture temperature, and heat released = heat absorbed.",
+   "exAr": "الحرارة بتمشي من المعدن الأسخن للمية الأبرد لحد حرارة خليط واحدة، واللي المعدن بيدّيه = اللي المية بتاخده."
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "Assuming zero heat loss to the environment or calorimeter body, which mathematical expression represents thermal equilibrium?",
+   "qAr": "بافتراض مفيش حرارة بتضيع للمحيط ولا لجسم المسعر، أنهي تعبير رياضي يمثل الاتزان الحراري؟",
+   "opts": [
+    [
+     "A",
+     "m_metal × c_metal × (T_metal − T_mixture) = m_water × c_water × (T_mixture − T_water)",
+     "حرارة المعدن = حرارة المية: كتلة × c × فرق الحرارة في كل ناحية"
+    ],
+    [
+     "B",
+     "m_metal × c_metal × T_metal = m_water × c_water × T_water",
+     "كتلة المعدن × c × حرارته = كتلة المية × c × حرارتها"
+    ],
+    [
+     "C",
+     "c_metal × (T_metal − T_water) = c_water × (T_mixture − T_metal)",
+     "c المعدن × (حرارة المعدن − حرارة المية) = c المية × (حرارة الخليط − حرارة المعدن)"
+    ],
+    [
+     "D",
+     "m_metal × m_water = c_metal × c_water × T_mixture",
+     "كتلة المعدن × كتلة المية = c المعدن × c المية × حرارة الخليط"
+    ]
+   ],
+   "a": "A",
+   "ex": "Metal side is m·c·(T_metal − T_mix) and water side is m·c·(T_mix − T_water): give equals take.",
+   "exAr": "ناحية المعدن: كتلة × c × (حرارة المعدن − حرارة الخليط)، وناحية المية: كتلة × c × (حرارة الخليط − حرارة المية)."
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c_metal)?",
+   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c_metal) صح؟",
+   "opts": [
+    [
+     "A",
+     "c_metal = c_water × (m_water / m_metal) × [(T_mixture − T_water) / (T_metal − T_mixture)]",
+     "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)"
+    ],
+    [
+     "B",
+     "c_metal = c_water × (m_metal / m_water) × [(T_metal − T_water) / T_mixture]",
+     "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط"
+    ],
+    [
+     "C",
+     "c_metal = (m_water / m_metal) × (T_mixture / T_water)",
+     "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)"
+    ],
+    [
+     "D",
+     "c_metal = c_water × (T_metal − T_water) / (T_mixture − T_water)",
+     "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
+    ]
+   ],
+   "a": "A",
+   "ex": "Divide the heat balance by m_metal × (T_metal − T_mix): the metal's own c is alone on the left.",
+   "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية."
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "How is specific heat capacity defined, and what is its standard unit?",
+   "qAr": "إزاي بتتعرف السعة الحرارية النوعية، وإيه وحدتها القياسية؟",
+   "opts": [
+    [
+     "A",
+     "Heat energy required to raise the temperature of 1 unit mass of a substance by 1 °C, measured in J/(g·°C) or J/(kg·K)",
+     "الحرارة اللازمة لرفع حرارة وحدة كتلة من المادة درجة واحدة، وتقاس بـ J/(g·°C) أو J/(kg·K)"
+    ],
+    [
+     "B",
+     "Temperature at which a solid melts, measured in Kelvin (K)",
+     "درجة الحرارة اللي ينصهر عندها الجسم الصلب، وتقاس بالكلفن"
+    ],
+    [
+     "C",
+     "Mechanical work produced by thermal expansion, measured in Newtons (N)",
+     "الشغل الميكانيكي الناتج عن التمدد الحراري، ويقاس بالنيوتن"
+    ],
+    [
+     "D",
+     "Rate of thermal conduction per unit area, measured in Watts (W)",
+     "معدل التوصيل الحراري لكل وحدة مساحة، ويقاس بالوات"
+    ]
+   ],
+   "a": "A",
+   "ex": "Heat needed to change 1 g by 1 °C: that is the deck's flashcard, in J/(g·°C) or J/(kg·K).",
+   "exAr": "الحرارة اللازمة لتغيير حرارة 1 جم درجة واحدة، ووحدتها J/(g·°C) أو J/(kg·K)."
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "What is the standard theoretical specific heat capacity of liquid water (c_water)?",
+   "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c_water)؟",
+   "opts": [
+    [
+     "A",
+     "4.2 J/(g·°C)",
+     "4.2 جول لكل (جم·°C)"
+    ],
+    [
+     "B",
+     "1.0 J/(g·°C)",
+     "1.0 جول لكل (جم·°C)"
+    ],
+    [
+     "C",
+     "0.385 J/(g·°C)",
+     "0.385 جول لكل (جم·°C)"
+    ],
+    [
+     "D",
+     "9.81 J/(g·°C)",
+     "9.81 جول لكل (جم·°C)"
+    ]
+   ],
+   "a": "A",
+   "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
+   "exAr": "السعة الحرارية للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن). و0.385 دي بتاعة النحاس و9.81 دي عجلة الجاذبية."
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "When equal masses of Aluminum, Iron, and Brass are heated to the same high temperature, which metal has the highest theoretical specific heat capacity?",
+   "qAr": "لما كتل متساوية من الألومنيوم والحديد والنحاس الأصفر تتسخن لنفس الحرارة العالية، أنهي معدن ليه أعلى سعة حرارية نوعية؟",
+   "opts": [
+    [
+     "A",
+     "Aluminum (Al)",
+     "الألومنيوم"
+    ],
+    [
+     "B",
+     "Iron (Fe)",
+     "الحديد"
+    ],
+    [
+     "C",
+     "Brass (Cu-Zn)",
+     "النحاس الأصفر"
+    ],
+    [
+     "D",
+     "All three metals have identical specific heat capacities",
+     "التلاتة ليهم نفس السعة الحرارية بالظبط"
+    ]
+   ],
+   "a": "A",
+   "ex": "Aluminum 0.89–0.90 is the highest, iron 0.45–0.46 in the middle, brass 0.38–0.39 the lowest.",
+   "exAr": "الألومنيوم 0.89–0.90 الأعلى، الحديد 0.45–0.46 في النص، والنحاس الأصفر 0.38–0.39 الأقل."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T_mixture − T_water)?",
+   "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
+   "opts": [
+    [
+     "A",
+     "Directly proportional; higher heat capacity metal stores more energy and causes a larger water temperature rise",
+     "طردية؛ المعدن اللي سعته الحرارية أعلى بيشيل طاقة أكتر فبيرفع حرارة المية أكتر"
+    ],
+    [
+     "B",
+     "Inversely proportional; higher heat capacity metal causes a smaller temperature rise",
+     "عكسية؛ المعدن اللي سعته الحرارية أعلى بيسبب ارتفاع أقل في حرارة المية"
+    ],
+    [
+     "C",
+     "No relationship exists between specific heat capacity and water temperature rise",
+     "مفيش أي علاقة بين السعة الحرارية وارتفاع حرارة المية"
+    ],
+    [
+     "D",
+     "Temperature rise depends strictly on the color of the metal block",
+     "الارتفاع بيعتمد على لون القطعة المعدن بس"
+    ]
+   ],
+   "a": "A",
+   "ex": "Higher c gives more heat out for the same temperature fall, so the water rises more: aluminum gives the biggest rise, brass the smallest.",
+   "exAr": "المعدن اللي سعته الحرارية أعلى بيطلّع حرارة أكتر لنفس انخفاض الحرارة، فالمية ترتفع أكتر: الألومنيوم أكبر ارتفاع والنحاس الأصفر أقل ارتفاع."
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "What is the correct descending order of the three metals by theoretical specific heat capacity?",
+   "qAr": "إيه الترتيب التنازلي الصح للتلات معادن حسب السعة الحرارية النوعية النظرية؟",
+   "opts": [
+    [
+     "A",
+     "Aluminum (0.90) > Iron (0.45) > Brass (0.38)",
+     "ألومنيوم (0.90) ثم حديد (0.45) ثم نحاس أصفر (0.38)"
+    ],
+    [
+     "B",
+     "Brass > Iron > Aluminum",
+     "نحاس أصفر ثم حديد ثم ألومنيوم"
+    ],
+    [
+     "C",
+     "Iron > Aluminum > Brass",
+     "حديد ثم ألومنيوم ثم نحاس أصفر"
+    ],
+    [
+     "D",
+     "Aluminum > Brass > Iron",
+     "ألومنيوم ثم نحاس أصفر ثم حديد"
+    ]
+   ],
+   "a": "A",
+   "ex": "0.90 aluminum, 0.45 iron, 0.38 brass: the same order as the biggest to smallest water rise.",
+   "exAr": "0.90 ألومنيوم، 0.45 حديد، 0.38 نحاس أصفر: نفس ترتيب ارتفاع حرارة المية من الأكبر للأصغر."
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "If water mass (m_water) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T_mixture − T_water) will:",
+   "qAr": "لو ضاعفنا كتلة المية في المسعر مع تثبيت كتلة المعدن ودرجات الحرارة الأولية، ارتفاع حرارة المية هيبقى:",
+   "opts": [
+    [
+     "A",
+     "Decrease to approximately half its original value",
+     "يقل لحوالي نص قيمته الأصلية"
+    ],
+    [
+     "B",
+     "Double in magnitude",
+     "يتضاعف"
+    ],
+    [
+     "C",
+     "Remain unchanged",
+     "يفضل زي ما هو"
+    ],
+    [
+     "D",
+     "Increase by a factor of four",
+     "يزيد أربع مرات"
+    ]
+   ],
+   "a": "A",
+   "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m_water × c_water × rise).",
+   "exAr": "نفس الحرارة بتسخّن ضعف كمية المية، فالارتفاع يبقى النص، لأن الممتص = كتلة المية × c × الارتفاع."
+  },
+  {
+   "t": "h",
+   "en": "Carriage 2: Section 2, mechanical equivalent of heat",
+   "ar": "العربة 2: السكشن 2، المكافئ الميكانيكي للحرارة"
+  },
+  {
+   "t": "text",
+   "en": "Eight questions on the experiment: the friction cylinder, the work formula with its symbols, the heat formula, the units, and why the ratio comes out 1.",
+   "ar": "تمانية أسئلة عن التجربة: أسطوانة الاحتكاك، وقانون الشغل ورموزه، وقانون الحرارة، والوحدات، وليه النسبة بتطلع 1."
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "What fundamental physical principle underlies the mechanical equivalent of heat experiment?",
+   "qAr": "إيه المبدأ الفيزيائي الأساسي اللي قايمة عليه تجربة المكافئ الميكانيكي للحرارة؟",
+   "opts": [
+    [
+     "A",
+     "Complete conversion of mechanical work (W) done against friction into thermal energy (Q)",
+     "التحول الكامل للشغل الميكانيكي (W) المبذول ضد الاحتكاك لطاقة حرارية (Q)"
+    ],
+    [
+     "B",
+     "Direct conversion of thermal energy into electrical energy",
+     "تحول مباشر للطاقة الحرارية لكهربية"
+    ],
+    [
+     "C",
+     "Generation of mechanical work from thermal contraction",
+     "إنتاج شغل ميكانيكي من الانكماش الحراري"
+    ],
+    [
+     "D",
+     "Conversion of gravitational potential energy into light energy",
+     "تحول طاقة الوضع الجاذبية لطاقة ضوئية"
+    ]
+   ],
+   "a": "A",
+   "ex": "Friction between the band and the rotating cylinder turns the work at the crank into heat: work in = heat out.",
+   "exAr": "الاحتكاك بين الشريط والأسطوانة اللي بتلف بيحوّل الشغل اللي دخل بالذراع لحرارة: الشغل الداخل = الحرارة الخارجة."
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "Which mathematical equation defines mechanical work (W) done during rotating cylinder friction?",
+   "qAr": "أنهي معادلة بتعرّف الشغل الميكانيكي (W) في احتكاك الأسطوانة اللي بتلف؟",
+   "opts": [
+    [
+     "A",
+     "W = 2 · π · r · n · (F2 − F1)",
+     "الشغل = 2 باي × نصف القطر × عدد اللفات × فرق القوتين"
+    ],
+    [
+     "B",
+     "W = m · g · h · n",
+     "الشغل = الكتلة × الجاذبية × الارتفاع × اللفات"
+    ],
+    [
+     "C",
+     "W = ½ · m · v²",
+     "الشغل = نص الكتلة × مربع السرعة"
+    ],
+    [
+     "D",
+     "W = 2 · π · r · (F2 + F1) / n",
+     "الشغل = 2 باي × نصف القطر × مجموع القوتين ÷ اللفات"
+    ]
+   ],
+   "a": "A",
+   "ex": "One turn sweeps the rim path 2πr; multiply by n turns and by the net force F2 − F1.",
+   "exAr": "اللفة الواحدة بتقطع محيط الأسطوانة 2πr، اضربها في عدد اللفات وفي القوة الصافية F2 − F1."
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "How is the thermal energy generated (Q) in the friction cylinder calculated?",
+   "qAr": "إزاي بتتحسب الطاقة الحرارية المتولدة (Q) في أسطوانة الاحتكاك؟",
+   "opts": [
+    [
+     "A",
+     "Q = c · m · (T2 − T1)",
+     "الحرارة = c × الكتلة × (الحرارة النهائية − الحرارة الأولية)"
+    ],
+    [
+     "B",
+     "Q = m · g · (T2 − T1)",
+     "الحرارة = الكتلة × الجاذبية × فرق الحرارة"
+    ],
+    [
+     "C",
+     "Q = W × r × n",
+     "الحرارة = الشغل × نصف القطر × اللفات"
+    ],
+    [
+     "D",
+     "Q = c · r · (F2 − F1)",
+     "الحرارة = c × نصف القطر × فرق القوتين"
+    ]
+   ],
+   "a": "A",
+   "ex": "Heat = c · m · (T2 − T1), with m in kg and c in J/(kg·K); brass uses 385.",
+   "exAr": "الحرارة = c × m × (T2 − T1)، والكتلة بالكجم وc بالجول/(كجم·كلفن)، وللنحاس 385."
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (W/Q)?",
+   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (W/Q) تساوي كام؟",
+   "opts": [
+    [
+     "A",
+     "Exactly 1.00",
+     "1.00 بالظبط"
+    ],
+    [
+     "B",
+     "4.184",
+     "4.184"
+    ],
+    [
+     "C",
+     "0.24",
+     "0.24"
+    ],
+    [
+     "D",
+     "9.81",
+     "9.81"
+    ]
+   ],
+   "a": "A",
+   "ex": "Both sides are joules, so the ratio is exactly 1.00; the deck's four runs all gave 1.00.",
+   "exAr": "الناحيتين بالجول، فالنسبة = 1.00 بالظبط، ولفات العرض الأربعة طلعت 1.00 كلها."
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "In the work formula W = 2·π·r·n·(F2 − F1), what does the term (F2 − F1) represent?",
+   "qAr": "في قانون الشغل W = 2·π·r·n·(F2 − F1)، الحد (F2 − F1) بيمثل إيه؟",
+   "opts": [
+    [
+     "A",
+     "Net tangential friction force acting on the rotating cylinder",
+     "قوة الاحتكاك المماسية الصافية المؤثرة على الأسطوانة اللي بتلف"
+    ],
+    [
+     "B",
+     "Total normal force on the axis",
+     "القوة العمودية الكلية على المحور"
+    ],
+    [
+     "C",
+     "Gravitational force of the hanging weight alone",
+     "قوة الثقل المعلّق لوحده"
+    ],
+    [
+     "D",
+     "Change in tension due to thermal expansion",
+     "تغيّر الشد بسبب التمدد الحراري"
+    ]
+   ],
+   "a": "A",
+   "ex": "F2 is the 50 N hanging weight and F1 the 3 N balance reading; the difference, 47 N, is the pull that actually rubs.",
+   "exAr": "الثقل المعلّق قوته 50 نيوتن وقراية الميزان 3 نيوتن، والفرق 47 نيوتن هو اللي بيحتك فعلاً."
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "What is the theoretical specific heat capacity of the standard brass friction cylinder (CuZn)?",
+   "qAr": "إيه السعة الحرارية النوعية النظرية لأسطوانة الاحتكاك النحاس الأصفر القياسية (CuZn)؟",
+   "opts": [
+    [
+     "A",
+     "0.385 J/(g·K) or 385 J/(kg·K)",
+     "0.385 جول لكل (جم·كلفن) أو 385 جول لكل (كجم·كلفن)"
+    ],
+    [
+     "B",
+     "0.890 J/(g·K) or 890 J/(kg·K)",
+     "0.890 جول لكل (جم·كلفن) أو 890 جول لكل (كجم·كلفن)"
+    ],
+    [
+     "C",
+     "4.184 J/(g·K) or 4184 J/(kg·K)",
+     "4.184 جول لكل (جم·كلفن) أو 4184 جول لكل (كجم·كلفن)"
+    ],
+    [
+     "D",
+     "1.000 J/(g·K) or 1000 J/(kg·K)",
+     "1.000 جول لكل (جم·كلفن) أو 1000 جول لكل (كجم·كلفن)"
+    ]
+   ],
+   "a": "A",
+   "ex": "Brass = 385 J/(kg·K) = 0.385 J/(g·K); 0.890 is aluminum and 4184 is water.",
+   "exAr": "النحاس 385 جول/(كجم·كلفن) يعني 0.385 جول/(جم·كلفن). و0.890 دي ألومنيوم و4184 دي مية."
+  },
+  {
+   "t": "qa",
+   "n": 16,
+   "q": "Theoretically, how do work (W) and temperature rise (ΔT) change if crank rotations (n) are doubled under constant friction load?",
+   "qAr": "نظريًا، الشغل (W) وارتفاع الحرارة (ΔT) بيتغيروا إزاي لو ضاعفنا عدد اللفات (n) بنفس حمل الاحتكاك؟",
+   "opts": [
+    [
+     "A",
+     "Both work done and temperature rise double proportionally",
+     "الشغل وارتفاع الحرارة الاتنين يتضاعفوا"
+    ],
+    [
+     "B",
+     "Work increases 4-fold while temperature rise decreases",
+     "الشغل يزيد أربع أضعاف وارتفاع الحرارة يقل"
+    ],
+    [
+     "C",
+     "Work remains constant and heat doubles",
+     "الشغل يفضل ثابت والحرارة تتضاعف"
+    ],
+    [
+     "D",
+     "Both work and heat are reduced by half",
+     "الشغل والحرارة الاتنين يقلوا للنص"
+    ]
+   ],
+   "a": "A",
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m), so it doubles too: 50 → 100 turns gave 332 → 664 J.",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
+  },
+  {
+   "t": "qa",
+   "n": 17,
+   "q": "Which SI unit measures mechanical work (W) when radius r is in meters and force F is in Newtons?",
+   "qAr": "أنهي وحدة دولية بتقيس الشغل الميكانيكي (W) لما نصف القطر بالمتر والقوة بالنيوتن؟",
+   "opts": [
+    [
+     "A",
+     "Joule (J = N·m)",
+     "الجول (1 جول = نيوتن·متر)"
+    ],
+    [
+     "B",
+     "Calorie",
+     "الكالوري"
+    ],
+    [
+     "C",
+     "Watt",
+     "الوات"
+    ],
+    [
+     "D",
+     "Pascal",
+     "الباسكال"
+    ]
+   ],
+   "a": "A",
+   "ex": "Work in SI is the joule, J = N·m; heat in this experiment is measured in the same joule.",
+   "exAr": "الشغل في الوحدات الدولية بالجول، و1 جول = نيوتن·متر، والحرارة في التجربة بتتقاس بنفس الجول."
+  },
+  {
+   "t": "h",
+   "en": "Carriage 3: the spherometer sheet (extra)",
+   "ar": "العربة 3: ورقة السبيروميتر (إضافي)"
+  },
+  {
+   "t": "text",
+   "en": "Eight questions on the spherometer: what it measures, the sagitta h, the least count, and the radius law R = a²/2h + h/2.",
+   "ar": "تمانية أسئلة عن السبيروميتر: بيقيس إيه، والسهم h، وأقل قراية، وقانون نصف القطر R = a²/2h + h/2."
+  },
+  {
+   "t": "qa",
+   "n": 18,
+   "q": "What is the primary physical and geometric purpose of using a spherometer?",
+   "qAr": "إيه الهدف الفيزيائي والهندسي الأساسي من استخدام السبيروميتر؟",
+   "opts": [
+    [
+     "A",
+     "Measure small vertical heights (sagitta h) to calculate the radius of curvature (R) of spherical surfaces",
+     "قياس ارتفاعات رأسية صغيرة (السهم h) لحساب نصف قطر التقوس (R) للأسطح الكرية"
+    ],
+    [
+     "B",
+     "Measure optical focal length directly without calculation",
+     "قياس البعد البؤري مباشرة بدون حساب"
+    ],
+    [
+     "C",
+     "Measure the refractive index of glass",
+     "قياس معامل انكسار الزجاج"
+    ],
+    [
+     "D",
+     "Determine the angular velocity of light waves",
+     "تحديد السرعة الزاوية لموجات الضوء"
+    ]
+   ],
+   "a": "A",
+   "ex": "The spherometer reads the small sagitta h, then R comes out of the geometry of the three legs.",
+   "exAr": "السبيروميتر بيقيس السهم الصغير h، وبعدين R بيطلع من هندسة الرجلين التلاتة."
+  },
+  {
+   "t": "qa",
+   "n": 19,
+   "q": "Which geometric formula relates radius of curvature (R), leg spacing distance (a), and sagitta (h)?",
+   "qAr": "أنهي قانون هندسي بيربط نصف قطر التقوس (R) والمسافة (a) والسهم (h)؟",
+   "opts": [
+    [
+     "A",
+     "R = (a² / 2h) + (h / 2)",
+     "R = (a² ÷ 2h) + (h ÷ 2)"
+    ],
+    [
+     "B",
+     "R = (a / 2h) + h²",
+     "R = (a ÷ 2h) + h²"
+    ],
+    [
+     "C",
+     "R = (2a² / h) − (h / 2)",
+     "R = (2a² ÷ h) − (h ÷ 2)"
+    ],
+    [
+     "D",
+     "R = a² · h / 2",
+     "R = a² × h ÷ 2"
+    ]
+   ],
+   "a": "A",
+   "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
+   "exAr": "من a × a = h (2R − h) بيطلع R = a²/(2h) + h/2، وa هي المسافة من المركز للرجل."
+  },
+  {
+   "t": "qa",
+   "n": 20,
+   "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
+   "qAr": "في قانون R = (a² ÷ 2h) + (h ÷ 2)، المعامل (a) بيمثل إيه هندسيًا؟",
+   "opts": [
+    [
+     "A",
+     "Horizontal distance from the central probe to each of the three outer tripod feet",
+     "المسافة الأفقية من المسمار المركزي لكل رجل من الرجلين التلاتة الخارجية"
+    ],
+    [
+     "B",
+     "Overall lens diameter measured with a ruler",
+     "قطر العدسة الكلي بالمسطرة"
+    ],
+    [
+     "C",
+     "Edge thickness of the glass lens",
+     "سُمك حرف العدسة الزجاج"
+    ],
+    [
+     "D",
+     "Radius of the dial gauge face",
+     "نصف قطر وش المؤشر"
+    ]
+   ],
+   "a": "A",
+   "ex": "a is the base-circle radius, centre to one leg; the leg-to-leg side is a different length (l = a·√3).",
+   "exAr": "الرمز a هو نصف قطر دايرة الرجلين: من المسمار المركزي لرجل واحدة، والمسافة بين رجلين حاجة تانية."
+  },
+  {
+   "t": "qa",
+   "n": 21,
+   "q": "What does parameter (h) represent for convex and concave surfaces, respectively?",
+   "qAr": "المعامل (h) بيمثل إيه في السطح المحدب والمقعر على الترتيب؟",
+   "opts": [
+    [
+     "A",
+     "Convex sagitta height above the feet plane for convex, and depression depth below the feet plane for concave",
+     "للمحدب: ارتفاع السهم فوق مستوى الرجلين، وللمقعر: عمق الانخفاض تحت مستوى الرجلين"
+    ],
+    [
+     "B",
+     "Focal length of the convex lens and of the concave lens",
+     "البعد البؤري للعدسة المحدبة والمقعرة"
+    ],
+    [
+     "C",
+     "Center glass thickness only for both lenses",
+     "سُمك الزجاج في النص للاتنين"
+    ],
+    [
+     "D",
+     "Height of the spherometer frame above the ground",
+     "ارتفاع إطار السبيروميتر عن الأرض"
+    ]
+   ],
+   "a": "A",
+   "ex": "h is the sagitta: a rise above the feet plane on a convex surface, a dip below it on a concave one.",
+   "exAr": "الرمز h هو السهم: ارتفاع فوق مستوى الرجلين في السطح المحدب، وانخفاض تحته في المقعر."
+  },
+  {
+   "t": "qa",
+   "n": 22,
+   "q": "Geometrically, where is the apex of a convex spherical lens located relative to the plane of the three tripod feet?",
+   "qAr": "هندسيًا، قمة العدسة الكرية المحدبة فين بالنسبة لمستوى الرجلين التلاتة؟",
+   "opts": [
+    [
+     "A",
+     "Above the plane of the three outer feet (rises upward)",
+     "فوق مستوى الرجلين التلاتة (طالعة لفوق)"
+    ],
+    [
+     "B",
+     "Below the plane of the three outer feet (dips downward)",
+     "تحت مستوى الرجلين التلاتة (غاطسة لتحت)"
+    ],
+    [
+     "C",
+     "Exactly coplanar with the three feet",
+     "في نفس مستوى الرجلين بالظبط"
+    ],
+    [
+     "D",
+     "Horizontally shifted to the side",
+     "متزحلقة أفقيًا لجنب"
+    ]
+   ],
+   "a": "A",
+   "ex": "On a convex surface the middle of the lens rises above the feet plane, so the central screw goes up.",
+   "exAr": "في السطح المحدب نص العدسة بيطلع فوق مستوى الرجلين، فالمسمار المركزي بيطلع لفوق."
+  },
+  {
+   "t": "qa",
+   "n": 23,
+   "q": "Geometrically, where is the center of a concave spherical lens located relative to the plane of the three tripod feet?",
+   "qAr": "هندسيًا، مركز العدسة الكرية المقعرة فين بالنسبة لمستوى الرجلين التلاتة؟",
+   "opts": [
+    [
+     "A",
+     "Below the plane of the three outer feet (dips downward)",
+     "تحت مستوى الرجلين التلاتة (غاطس لتحت)"
+    ],
+    [
+     "B",
+     "Above the plane of the three outer feet",
+     "فوق مستوى الرجلين التلاتة"
+    ],
+    [
+     "C",
+     "Exactly coplanar with the three feet",
+     "في نفس مستوى الرجلين بالظبط"
+    ],
+    [
+     "D",
+     "Shifted toward one tripod leg",
+     "متزحلق ناحية رجل واحدة"
+    ]
+   ],
+   "a": "A",
+   "ex": "On a concave surface the middle dips below the feet plane; the screw goes down and h is read as a depth.",
+   "exAr": "في السطح المقعر النص بيغوص تحت مستوى الرجلين، فالمسمار بينزل وh بتتقري كعمق."
+  },
+  {
+   "t": "qa",
+   "n": 24,
+   "q": "If one full revolution of the dial gauge pointer equals 1 mm and the circular scale has 100 divisions, what is the theoretical reading resolution?",
+   "qAr": "لو اللفة الكاملة للمؤشر بتساوي 1 مم والقرص مقسوم 100 قسمة، أقل قراية نظرية كام؟",
+   "opts": [
+    [
+     "A",
+     "0.01 mm",
+     "0.01 مم"
+    ],
+    [
+     "B",
+     "0.1 mm",
+     "0.1 مم"
+    ],
+    [
+     "C",
+     "0.001 mm",
+     "0.001 مم"
+    ],
+    [
+     "D",
+     "1.0 mm",
+     "1.0 مم"
+    ]
+   ],
+   "a": "A",
+   "ex": "Least count = pitch ÷ number of divisions = 1 mm ÷ 100 = 0.01 mm.",
+   "exAr": "أقل قراية = خطوة السلك ÷ عدد الأقسام = 1 مم ÷ 100 = 0.01 مم."
+  },
+  {
+   "t": "qa",
+   "n": 25,
+   "q": "For a fixed leg distance (a), how does increasing surface curvature (larger height or depth h) affect the curvature radius (R)?",
+   "qAr": "لو المسافة بين الرجلين (a) ثابتة، زيادة تقوس السطح (h أكبر) بتأثر على نصف قطر التقوس (R) إزاي؟",
+   "opts": [
+    [
+     "A",
+     "Curvature radius R decreases (steeper curve belongs to a smaller sphere)",
+     "نصف قطر التقوس R يقل (الانحناء الأشد بيبقى لدايرة أصغر)"
+    ],
+    [
+     "B",
+     "Curvature radius R increases to infinity",
+     "R يزيد لمالانهاية"
+    ],
+    [
+     "C",
+     "Curvature radius remains unchanged",
+     "R يفضل ثابت"
+    ],
+    [
+     "D",
+     "Curvature radius becomes negative",
+     "R يبقى سالب"
+    ]
+   ],
+   "a": "A",
+   "ex": "R = a²/(2h) + h/2: with a fixed, a bigger h makes the first term smaller, so R gets smaller.",
+   "exAr": "من قانون R = a²/(2h) + h/2: لو a ثابتة، زيادة h بتصغّر الحد الأول، فـ R يقل."
+  },
+  {
+   "t": "h",
+   "en": "Formula bank",
+   "ar": "بنك القوانين"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Formula",
+    "When to use it"
+   ],
+   "headAr": [
+    "القانون",
+    "امتى تستخدمه"
+   ],
+   "rows": [
+    [
+     "m·c·(T_metal − T_mix) = m·c·(T_mix − T_water)",
+     "Heat balance in the calorimeter",
+     "اتزان الحرارة في المسعر",
+     "حرارة المعدن = حرارة المية"
+    ],
+    [
+     "c_metal = c_water × (m_water / m_metal) × [(T_mix − T_water) / (T_metal − T_mix)]",
+     "Solve for the metal",
+     "حل المعادلة للمعدن",
+     "c المعدن لوحدها في ناحية"
+    ],
+    [
+     "W = 2·π·r·n·(F2 − F1)",
+     "Mechanical work of the crank",
+     "الشغل الميكانيكي للذراع",
+     "الشغل الداخل"
+    ],
+    [
+     "Q = c·m·(T2 − T1)",
+     "Heat gained by the cylinder",
+     "حرارة الأسطوانة",
+     "الحرارة الخارجة"
+    ],
+    [
+     "W / Q = 1.00",
+     "The ratio in SI units",
+     "النسبة في الوحدات الدولية",
+     "المكافئ الميكانيكي"
+    ],
+    [
+     "R = (a² / 2h) + (h / 2)",
+     "Radius of curvature",
+     "نصف قطر التقوس",
+     "قانون السبيروميتر"
+    ],
+    [
+     "1 mm ÷ 100 = 0.01 mm",
+     "Least count",
+     "أقل قراية",
+     "دقة الجهاز"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The numbers that repeat",
+   "ar": "الأرقام اللي بتتكرر"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Water",
+     "المية",
+     "c = 4.2 J/(g·°C) = 4184 J/(kg·K), mass 150 g.",
+     "c = 4.2 جول/(جم·°C) = 4184 جول/(كجم·كلفن)، والكتلة 150 جم."
+    ],
+    [
+     "Metals",
+     "المعادن",
+     "Aluminium 0.89–0.90, iron 0.45–0.46, brass 0.38–0.39 J/(g·°C), each 60 g.",
+     "ألومنيوم 0.89–0.90، حديد 0.45–0.46، نحاس أصفر 0.38–0.39، وكل واحد 60 جم."
+    ],
+    [
+     "Section 2 rig",
+     "جهاز السكشن 2",
+     "m = 0.64 kg, r = 0.0225 m, c = 385 J/(kg·K), F2 = 50 N, F1 = 3 N, net 47 N.",
+     "الكتلة 0.64 كجم، نصف القطر 0.0225 م، c = 385، F2 = 50، F1 = 3، والصافي 47."
+    ],
+    [
+     "Spherometer",
+     "السبيروميتر",
+     "1 mm per revolution ÷ 100 divisions = 0.01 mm; a is the centre-to-leg distance.",
+     "1 مم للفة ÷ 100 قسمة = 0.01 مم، و a من المركز لرجل واحدة."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Definitions bank",
+   "ar": "بنك التعريفات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Specific heat capacity",
+     "السعة الحرارية النوعية",
+     "Heat needed to change the temperature of 1 g of a substance by 1 °C.",
+     "الحرارة اللازمة لتغيير حرارة 1 جم من المادة درجة واحدة."
+    ],
+    [
+     "Thermal equilibrium",
+     "الاتزان الحراري",
+     "Hot metal and cold water reach one shared temperature inside an insulated calorimeter.",
+     "المعدن السخن والمية الباردة يوصلوا لدرجة حرارة واحدة مشتركة جوه مسعر معزول."
+    ],
+    [
+     "Mechanical equivalent of heat",
+     "المكافئ الميكانيكي للحرارة",
+     "The ratio W/Q; in SI units it equals exactly 1.",
+     "نسبة الشغل للحرارة، وفي الوحدات الدولية بتساوي 1 بالظبط."
+    ],
+    [
+     "Sagitta",
+     "السهم",
+     "The small rise or dip of the surface above the plane of the three feet.",
+     "الارتفاع أو الانخفاض الصغير للسطح عن مستوى الرجلين التلاتة."
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "In the sheet as received, the correct option is A in all 25 questions. If your copy shuffles the options, read the text, not the letter.",
+   "ar": "في الورقة اللي وصلت، الاختيار الصح في الـ25 سؤال كلهم A. لو نسختك ترتيبها مختلف، اقرا نص الاختيار مش الحرف."
+  }
+ ],
+ "mistakes": [
+  [
+   "All answers are A in this sheet",
+   "Do not answer by letter; the option text is what you learn.",
+   "متجاوبش بالحرف، النص هو اللي بتتعلمه."
+  ],
+  [
+   "Using the diameter in the work formula",
+   "W = 2·π·r·n·(F2 − F1) takes the radius, not the diameter.",
+   "قانون الشغل بياخد نصف القطر مش القطر."
+  ],
+  [
+   "Forgetting F1",
+   "The net force is F2 − F1 = 47 N, not 50 N.",
+   "القوة الصافية 47 نيوتن مش 50."
+  ],
+  [
+   "Mixing the c units",
+   "0.385 J/(g·K) is the same as 385 J/(kg·K); pick one before you divide.",
+   "0.385 جول/(جم·كلفن) زي 385 جول/(كجم·كلفن)، اختار واحدة قبل القسمة."
+  ],
+  [
+   "Least count",
+   "1 mm ÷ 100 divisions = 0.01 mm, not 0.1 mm.",
+   "1 مم ÷ 100 = 0.01 مم، مش 0.1."
+  ]
+ ],
+ "flash": [
+  [
+   "What does specific heat capacity mean?",
+   "The heat needed to raise 1 g of a material by 1 °C, in J/(g·°C).",
+   "إيه معنى السعة الحرارية النوعية؟",
+   "الحرارة اللازمة لرفع 1 جم من المادة درجة واحدة."
+  ],
+  [
+   "What is the mechanical equivalent of heat?",
+   "The ratio W/Q; in SI units it comes out exactly 1.00.",
+   "إيه المكافئ الميكانيكي للحرارة؟",
+   "نسبة W/Q، وفي الوحدات الدولية بتطلع 1.00 بالظبط."
+  ],
+  [
+   "What does the spherometer measure?",
+   "The sagitta h, which gives the radius of curvature R = a²/(2h) + h/2.",
+   "السبيروميتر بيقيس إيه؟",
+   "السهم h، ومنه بيطلع نصف قطر التقوس."
+  ],
+  [
+   "c of water?",
+   "4.2 J/(g·°C) = 4184 J/(kg·K).",
+   "c للمية؟",
+   "4.2 جول/(جم·°C)."
+  ],
+  [
+   "Least count of the spherometer?",
+   "1 mm ÷ 100 divisions = 0.01 mm.",
+   "أقل قراية للسبيروميتر؟",
+   "1 مم ÷ 100 قسمة = 0.01 مم."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "What is c of water in J/(g·°C)?",
+   "qAr": "كام c للمية بالجول/(جم·°C)؟",
+   "opts": [
+    "1.0",
+    "0.385",
+    "4.2",
+    "0.45"
+   ],
+   "optAr": [
+    "1.0",
+    "0.385",
+    "4.2",
+    "0.45"
+   ],
+   "a": 2,
+   "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K).",
+   "exAr": "c للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن)."
+  },
+  {
+   "q": "Which metal has the lowest specific heat capacity?",
+   "qAr": "أنهي معدن أقل سعة حرارية نوعية؟",
+   "opts": [
+    "Iron",
+    "Aluminum",
+    "All equal",
+    "Brass"
+   ],
+   "optAr": [
+    "الحديد",
+    "الألومنيوم",
+    "كلهم متساويين",
+    "النحاس الأصفر"
+   ],
+   "a": 3,
+   "ex": "Brass 0.38–0.39 is the lowest, so it gives the smallest rise in the water.",
+   "exAr": "النحاس الأصفر 0.38–0.39 هو الأقل، فبيدي أصغر ارتفاع في المية."
+  },
+  {
+   "q": "Why do we subtract F1 from F2 in the work formula?",
+   "qAr": "ليه بنطرح F1 من F2 في قانون الشغل؟",
+   "opts": [
+    "F1 is the mass of the cylinder",
+    "F1 is the opposing pull of the spring balance, so F2 − F1 is the net friction force",
+    "F1 is the number of turns",
+    "F1 is the initial temperature"
+   ],
+   "optAr": [
+    "F1 هي كتلة الأسطوانة",
+    "F1 هي القوة المعاكسة من الميزان الزنبركي، فـ F2 − F1 هي قوة الاحتكاك الصافية",
+    "F1 هي عدد اللفات",
+    "F1 هي درجة الحرارة الأولية"
+   ],
+   "a": 1,
+   "ex": "The band pulls with 50 N and the balance holds back 3 N, so 47 N is what actually rubs.",
+   "exAr": "الشريط بيشد 50 نيوتن والميزان بيعاكس 3 نيوتن، فاللي بيحتك فعلاً 47 نيوتن."
+  },
+  {
+   "q": "In SI units, the ratio W/Q equals…",
+   "qAr": "في الوحدات الدولية النسبة W/Q بتساوي…",
+   "opts": [
+    "It depends on n",
+    "0.24",
+    "Exactly 1",
+    "4.2"
+   ],
+   "optAr": [
+    "بتعتمد على عدد اللفات",
+    "0.24",
+    "1 بالظبط",
+    "4.2"
+   ],
+   "a": 2,
+   "ex": "Both work and heat are joules, so W/Q = 1.00; that is the whole point of the experiment.",
+   "exAr": "الشغل والحرارة الاتنين بالجول، فالنسبة = 1.00، وده هدف التجربة كلها."
+  },
+  {
+   "q": "What is the mass of the brass cylinder in Section 2?",
+   "qAr": "كتلة أسطوانة النحاس في السكشن 2 كام؟",
+   "opts": [
+    "0.15 kg",
+    "0.64 kg",
+    "0.39 kg",
+    "5 kg"
+   ],
+   "optAr": [
+    "0.15 كجم",
+    "0.64 كجم",
+    "0.39 كجم",
+    "5 كجم"
+   ],
+   "a": 1,
+   "ex": "Brass cylinder m = 0.64 kg; 0.39 kg is the optional aluminum cylinder.",
+   "exAr": "أسطوانة النحاس 0.64 كجم، و0.39 كجم دي أسطوانة الألومنيوم الاختيارية."
+  },
+  {
+   "q": "The radius of the brass cylinder in metres is…",
+   "qAr": "نصف قطر أسطوانة النحاس بالمتر هو…",
+   "opts": [
+    "0.225 m",
+    "0.64 m",
+    "0.0225 m",
+    "2.25 m"
+   ],
+   "optAr": [
+    "0.225 م",
+    "0.64 م",
+    "0.0225 م",
+    "2.25 م"
+   ],
+   "a": 2,
+   "ex": "r = 2.25 cm = 0.0225 m; the formula needs metres.",
+   "exAr": "نصف القطر 2.25 سم يعني 0.0225 متر، والقانون محتاج المتر."
+  },
+  {
+   "q": "With the leg distance a fixed, a bigger sagitta h means…",
+   "qAr": "لو المسافة a ثابتة، سهم h أكبر معناه…",
+   "opts": [
+    "A bigger radius R",
+    "R becomes zero",
+    "R stays the same",
+    "A smaller radius of curvature R"
+   ],
+   "optAr": [
+    "R أكبر",
+    "R يبقى صفر",
+    "R يفضل زي ما هو",
+    "نصف قطر تقوس R أصغر"
+   ],
+   "a": 3,
+   "ex": "R = a²/(2h) + h/2: a steeper curve belongs to a smaller sphere.",
+   "exAr": "من قانون R = a²/(2h) + h/2: الانحناء الأشد بيبقى لدايرة أصغر."
+  },
+  {
+   "q": "Spherometer: 1 mm per revolution, 100 divisions. The least count is…",
+   "qAr": "سبيروميتر: 1 مم للفة و100 قسمة. أقل قراية كام؟",
+   "opts": [
+    "0.001 mm",
+    "0.01 mm",
+    "1 mm",
+    "0.1 mm"
+   ],
+   "optAr": [
+    "0.001 مم",
+    "0.01 مم",
+    "1 مم",
+    "0.1 مم"
+   ],
+   "a": 1,
+   "ex": "Least count = pitch ÷ divisions = 1 ÷ 100 = 0.01 mm.",
+   "exAr": "أقل قراية = الخطوة ÷ الأقسام = 1 ÷ 100 = 0.01 مم."
+  },
+  {
+   "q": "In Section 1, the water and each metal block have masses of…",
+   "qAr": "في السكشن 1، كتلة المية وكتلة كل قطعة معدن هي…",
+   "opts": [
+    "Water 60 g, metal 150 g",
+    "Both 100 g",
+    "Water 150 g, metal 60 g",
+    "Water 250 g, metal 60 g"
+   ],
+   "optAr": [
+    "المية 60 جم والمعدن 150 جم",
+    "الاتنين 100 جم",
+    "المية 150 جم والمعدن 60 جم",
+    "المية 250 جم والمعدن 60 جم"
+   ],
+   "a": 2,
+   "ex": "150 g of water in the calorimeter, 60 g for each metal block, and c_water = 4.2.",
+   "exAr": "150 جم مية في المسعر و60 جم لكل قطعة معدن، وc للمية 4.2."
+  },
+  {
+   "q": "Doubling the turns n at a steady load does what to W and ΔT?",
+   "qAr": "مضاعفة اللفات بنفس الحمل بتعمل إيه في الشغل وارتفاع الحرارة؟",
+   "opts": [
+    "W doubles, ΔT halves",
+    "Both stay the same",
+    "W stays the same, ΔT doubles",
+    "Both double"
+   ],
+   "optAr": [
+    "الشغل يتضاعف والحرارة تقل للنص",
+    "الاتنين يفضلوا زي ما هم",
+    "الشغل ثابت والحرارة تتضاعف",
+    "الاتنين يتضاعفوا"
+   ],
+   "a": 3,
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m) doubles with it.",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف معاه."
+  }
+ ]
+}
 };
