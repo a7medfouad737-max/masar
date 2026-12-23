@@ -5389,5 +5389,1041 @@ const LESSONS = {
    "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف معاه."
   }
  ]
+},
+"physics-q2": {
+ "titleAr": "شيت 4 — الدوائر والمقاومة المكافئة",
+ "detail": "Circuit Sheet 4: 15 solved problems on equivalent resistance, inductance and capacitance, with the circuit drawings, numbered steps and an answer key",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Sheet 4, all 15 problems with their numbers unchanged: bridges, switches, ladders, coils and capacitors. Every problem shows the circuit drawing, the given values, numbered solution steps, then the right option in green with the reason.",
+   "ar": "شيت 4، كل الـ15 مسألة بأرقامها زي ما هي: قنطرة، مفتاح، سلم، ملفات ومكثفات. كل مسألة بتعرض رسمة الدائرة، والقيم المعطاة، وخطوات الحل مرقّمة، وبعدها الاختيار الصح بإطار أخضر وسبب الحل."
+  },
+  {
+   "t": "h",
+   "en": "Five moves that solve the whole sheet",
+   "ar": "خمس حركات بيحلوا الشيت كله"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Series adds: R = R1 + R2",
+     "التوالي بيجمع: المقاومات بتتجمع"
+    ],
+    [
+     "Parallel adds inverses: 1/R = 1/R1 + 1/R2, and two in parallel = a·b ÷ (a + b)",
+     "التوازي بيقلب: مقلوب المكافئة = مجموع المقلوبات، واتنين توازي = حاصل الضرب ÷ المجموع"
+    ],
+    [
+     "Bridge balance test: if R1/R3 = R2/R4 the middle resistor carries no current, so drop it",
+     "اختبار القنطرة: لو النسبة متساوية المقاومة الوسطى مابيمرهاش تيار فتشيلها"
+    ],
+    [
+     "Ladder: fold from the far shunts back towards A and B",
+     "السلم: ابدأ من الفروع البعيدة واطوِي لحد A و B"
+    ],
+    [
+     "Ideal wire wins: a zero-resistance wire shorts whatever sits beside it",
+     "السلك المثالي بيكسب: سلك مقاومته صفر بيعمل قصر على اللي جنبه"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "What adds and what inverts",
+   "ar": "اللي بيجمع واللي بيقلب"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Element",
+    "Series / parallel"
+   ],
+   "headAr": [
+    "العنصر",
+    "التوالي / التوازي"
+   ],
+   "rows": [
+    [
+     "Resistors R",
+     "series: R = R1 + R2 · parallel: 1/R = 1/R1 + 1/R2",
+     "المقاومات",
+     "توالي: بتتجمع · توازي: بتتقلب"
+    ],
+    [
+     "Inductors L",
+     "series: L = L1 + L2 · parallel: 1/L = 1/L1 + 1/L2",
+     "الملفات",
+     "زي المقاومات بالظبط"
+    ],
+    [
+     "Capacitors C",
+     "parallel: C = C1 + C2 · series: 1/C = 1/C1 + 1/C2",
+     "المكثفات",
+     "العكس: التوازي بيجمع والتوالي بيقلب"
+    ],
+    [
+     "Two in parallel",
+     "x = a·b ÷ (a + b), the product over the sum",
+     "اتنين توازي",
+     "حاصل الضرب ÷ المجموع"
+    ],
+    [
+     "Balanced bridge",
+     "R1/R3 = R2/R4, so the middle element is dropped",
+     "قنطرة متزنة",
+     "نشيل العنصر اللي في النص"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Problems 1 to 6: resistors",
+   "ar": "المسائل 1 لـ6: المقاومات"
+  },
+  {
+   "t": "text",
+   "en": "Bridges, a switch, three parallel branches, a ladder, an ideal wire and a symmetric bridge. Fold the parallel part first, then add what is in series.",
+   "ar": "قنطرة، ومفتاح، وتلات فروع متوازية، وسلم، وسلك مثالي، وقنطرة متماثلة. اطوي الجزء المتوازي الأول وبعدين اجمع المتوالي."
+  },
+  {
+   "t": "qa",
+   "n": 1,
+   "q": "Five resistors form a bridge between terminals A and B, and one central resistor joins the upper and lower nodes. Find the equivalent resistance Req between A and B.",
+   "qAr": "خمس مقاومات متوصلة على شكل قنطرة بين الطرفين A و B، ومقاومة في النص بتوصل النقطة العلوية بالنقطة السفلية. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    [
+     "A",
+     "4.0 Ω",
+     "4.0 أوم"
+    ],
+    [
+     "B",
+     "6.0 Ω",
+     "6.0 أوم"
+    ],
+    [
+     "C",
+     "9.0 Ω",
+     "9.0 أوم"
+    ],
+    [
+     "D",
+     "12.0 Ω",
+     "12.0 أوم"
+    ]
+   ],
+   "a": "B",
+   "ex": "6.0 أوم",
+   "exAr": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
+   "given": "R1 = 12 Ω · R2 = 6 Ω · R5 = 10 Ω · R3 = 6 Ω · R4 = 3 Ω",
+   "img": "q2-p1.jpg",
+   "steps": [
+    [
+     "Balance test: R1 / R3 = 12 / 6 = 2 and R2 / R4 = 6 / 3 = 2.",
+     "اختبار الاتزان: 12 ÷ 6 = 2 وكمان 6 ÷ 3 = 2، يبقى القنطرة متزنة."
+    ],
+    [
+     "Balanced bridge means no current in R5 = 10 Ω, so drop it.",
+     "القنطرة المتزنة معناها مفيش تيار في R5 = 10 أوم، فبنشيلها."
+    ],
+    [
+     "Top 12 + 6 = 18 parallel bottom 6 + 3 = 9, so 18 × 9 / 27 = 6 Ω.",
+     "العلوي 12 + 6 = 18 والتحتاني 6 + 3 = 9، والتوازي 18 × 9 ÷ 27 = 6 أوم."
+    ]
+   ],
+   "ansText": "B — 6.0 Ω"
+  },
+  {
+   "t": "qa",
+   "n": 2,
+   "q": "The circuit has an ideal switch K in a parallel branch. Find Req between A and B when K is open and when K is closed.",
+   "qAr": "الدائرة فيها مفتاح K مثالي في فرع موازي. احسب المقاومة المكافئة بين A و B والمفتاح مفتوح، وكمان لما يكون مقفول.",
+   "opts": [
+    [
+     "A",
+     "Open 13 Ω | Closed 11 Ω",
+     "مفتوح 13 | مقفول 11"
+    ],
+    [
+     "B",
+     "Open 10 Ω | Closed 8 Ω",
+     "مفتوح 10 | مقفول 8"
+    ],
+    [
+     "C",
+     "Open 15 Ω | Closed 12 Ω",
+     "مفتوح 15 | مقفول 12"
+    ],
+    [
+     "D",
+     "Open 12 Ω | Closed 9 Ω",
+     "مفتوح 12 | مقفول 9"
+    ]
+   ],
+   "a": "A",
+   "ex": "مفتوح 13 | مقفول 11",
+   "exAr": "The switch only decides whether the lower branch conducts; everything else stays the same.",
+   "given": "R1 = 4 Ω · R2 = 6 Ω · R3 = 12 Ω · R4 = 3 Ω",
+   "img": "q2-p2.jpg",
+   "steps": [
+    [
+     "K open: the 12 Ω branch is dead, so 4 + 6 + 3 = 13 Ω.",
+     "والمفتاح مفتوح: فرع الـ12 أوم مقطوع، يبقى 4 + 6 + 3 = 13 أوم."
+    ],
+    [
+     "K closed: 6 Ω parallel 12 Ω = 6 × 12 / 18 = 4 Ω.",
+     "والمفتاح مقفول: 6 مع 12 توازي = 6 × 12 ÷ 18 = 4 أوم."
+    ],
+    [
+     "Add the series parts: 4 + 4 + 3 = 11 Ω.",
+     "نجمع الأجزاء المتوالية: 4 + 4 + 3 = 11 أوم."
+    ]
+   ],
+   "ansText": "A — Open 13 Ω | Closed 11 Ω"
+  },
+  {
+   "t": "qa",
+   "n": 3,
+   "q": "Three parallel branches sit between an input lead resistor and an output exit resistor. Find the total equivalent resistance between A and B.",
+   "qAr": "تلات فروع متوازية بين مقاومة دخل ومقاومة خرج. احسب المقاومة المكافئة الكلية بين A و B.",
+   "opts": [
+    [
+     "A",
+     "10.0 Ω",
+     "10.0 أوم"
+    ],
+    [
+     "B",
+     "12.0 Ω",
+     "12.0 أوم"
+    ],
+    [
+     "C",
+     "14.0 Ω",
+     "14.0 أوم"
+    ],
+    [
+     "D",
+     "18.0 Ω",
+     "18.0 أوم"
+    ]
+   ],
+   "a": "C",
+   "ex": "14.0 أوم",
+   "exAr": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
+   "given": "R_in = 2 Ω · R1 = 15 Ω · R2 = 10 Ω · R3 = 30 Ω · R_out = 7 Ω",
+   "img": "q2-p3.jpg",
+   "steps": [
+    [
+     "The three branches: 1/15 + 1/10 + 1/30 = 6/30, so 5 Ω.",
+     "التلات فروع: 1/15 + 1/10 + 1/30 = 6/30، يبقى 5 أوم."
+    ],
+    [
+     "That block sits in series with R_in and R_out.",
+     "البلوك ده متوالي مع مقاومة الدخل ومقاومة الخرج."
+    ],
+    [
+     "2 + 5 + 7 = 14 Ω.",
+     "2 + 5 + 7 = 14 أوم."
+    ]
+   ],
+   "ansText": "C — 14.0 Ω"
+  },
+  {
+   "t": "qa",
+   "n": 4,
+   "q": "A two-stage ladder network has series top rails and parallel shunt cross-arms. Find the equivalent resistance Req between A and B.",
+   "qAr": "شبكة سلم من مرحلتين: مقاومات متوالية في الخط العلوي وفروع متوازية نازلة. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    [
+     "A",
+     "12.0 Ω",
+     "12.0 أوم"
+    ],
+    [
+     "B",
+     "15.0 Ω",
+     "15.0 أوم"
+    ],
+    [
+     "C",
+     "18.0 Ω",
+     "18.0 أوم"
+    ],
+    [
+     "D",
+     "24.0 Ω",
+     "24.0 أوم"
+    ]
+   ],
+   "a": "C",
+   "ex": "18.0 أوم",
+   "exAr": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
+   "given": "R1 = 8 Ω · R2 = 12 Ω · R5 = 4 Ω · R3 = 6 Ω · R4 = 6 Ω",
+   "img": "q2-p4.jpg",
+   "steps": [
+    [
+     "The two shunts hang on one bottom rail: R3 + R4 = 6 + 6 = 12 Ω.",
+     "الفرعين النازلين على نفس الخط السفلي: 6 + 6 = 12 أوم."
+    ],
+    [
+     "That 12 Ω is parallel with R2 = 12 Ω, so 6 Ω.",
+     "الـ12 أوم دي متوازية مع R2 = 12 أوم، يبقى 6 أوم."
+    ],
+    [
+     "Series: 8 + 6 + 4 = 18 Ω.",
+     "متوالي: 8 + 6 + 4 = 18 أوم."
+    ]
+   ],
+   "ansText": "C — 18.0 Ω"
+  },
+  {
+   "t": "qa",
+   "n": 5,
+   "q": "Three series resistors sit between A and B, and an ideal wire of zero resistance is placed across R2. Find the effective resistance.",
+   "qAr": "تلات مقاومات متوالية بين A و B، وفي سلك مثالي مقاومته صفر متوصل على R2. احسب المقاومة الفعالة.",
+   "opts": [
+    [
+     "A",
+     "6.0 Ω",
+     "6.0 أوم"
+    ],
+    [
+     "B",
+     "12.0 Ω",
+     "12.0 أوم"
+    ],
+    [
+     "C",
+     "18.0 Ω",
+     "18.0 أوم"
+    ],
+    [
+     "D",
+     "24.0 Ω",
+     "24.0 أوم"
+    ]
+   ],
+   "a": "B",
+   "ex": "12.0 أوم",
+   "exAr": "A zero-resistance path always wins: current takes the wire and the resistor beside it carries nothing.",
+   "given": "R1 = 6 Ω · R2 = 12 Ω · R3 = 6 Ω · bypass wire R = 0",
+   "img": "q2-p5.jpg",
+   "steps": [
+    [
+     "An ideal wire has zero resistance, so it carries all the current.",
+     "السلك المثالي مقاومته صفر، فبياخد التيار كله."
+    ],
+    [
+     "R2 = 12 Ω is shorted out and disappears from the sum.",
+     "يبقى R2 = 12 أوم متقفلة وبتختفي من الجمع."
+    ],
+    [
+     "What is left in series: 6 + 6 = 12 Ω.",
+     "اللي فاضل متوالي: 6 + 6 = 12 أوم."
+    ]
+   ],
+   "ansText": "B — 12.0 Ω"
+  },
+  {
+   "t": "qa",
+   "n": 6,
+   "q": "A symmetric bridge has four identical 10 Ω outer resistors and a 5 Ω central bridge resistor. Find the equivalent resistance between A and B.",
+   "qAr": "قنطرة متماثلة فيها أربع مقاومات 10 أوم زي بعض، ومقاومة وسطى 5 أوم. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    [
+     "A",
+     "5.0 Ω",
+     "5.0 أوم"
+    ],
+    [
+     "B",
+     "10.0 Ω",
+     "10.0 أوم"
+    ],
+    [
+     "C",
+     "15.0 Ω",
+     "15.0 أوم"
+    ],
+    [
+     "D",
+     "20.0 Ω",
+     "20.0 أوم"
+    ]
+   ],
+   "a": "B",
+   "ex": "10.0 أوم",
+   "exAr": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge.",
+   "given": "R1 = R2 = R3 = R4 = 10 Ω · R5 = 5 Ω",
+   "img": "q2-p6.jpg",
+   "steps": [
+    [
+     "Symmetry: 10 / 10 = 10 / 10, so the bridge is balanced.",
+     "التماثل: 10 ÷ 10 = 10 ÷ 10، يبقى القنطرة متزنة."
+    ],
+    [
+     "No current in the 5 Ω bridge resistor, so drop it.",
+     "مفيش تيار في مقاومة القنطرة 5 أوم، فبنشيلها."
+    ],
+    [
+     "(10 + 10) parallel (10 + 10) = 20 × 20 / 40 = 10 Ω.",
+     "(10 + 10) توازي (10 + 10) = 20 × 20 ÷ 40 = 10 أوم."
+    ]
+   ],
+   "ansText": "B — 10.0 Ω"
+  },
+  {
+   "t": "h",
+   "en": "Problems 7 to 11: inductors",
+   "ar": "المسائل 7 لـ11: الملفات"
+  },
+  {
+   "t": "text",
+   "en": "Inductors behave exactly like resistors: series adds, parallel inverts. One problem gives the total and asks for the unknown coil.",
+   "ar": "الملفات زي المقاومات بالظبط: التوالي بيجمع والتوازي بيقلب. ومسألة بتديك المحاثة الكلية وتطلب الملف المجهول."
+  },
+  {
+   "t": "qa",
+   "n": 7,
+   "q": "Five inductors of negligible resistance form a Wheatstone bridge between A and B. Find the total equivalent self-inductance Leq.",
+   "qAr": "خمس ملفات مقاومتها مهملة متوصلة على شكل قنطرة ويتستون بين A و B. احسب المحاثة الذاتية المكافئة Leq.",
+   "opts": [
+    [
+     "A",
+     "4.5 mH",
+     "4.5 mH"
+    ],
+    [
+     "B",
+     "6.0 mH",
+     "6.0 mH"
+    ],
+    [
+     "C",
+     "8.0 mH",
+     "8.0 mH"
+    ],
+    [
+     "D",
+     "12.0 mH",
+     "12.0 mH"
+    ]
+   ],
+   "a": "B",
+   "ex": "6.0 mH",
+   "exAr": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios.",
+   "given": "L1 = 12 mH · L2 = 6 mH · L5 = 10 mH · L3 = 6 mH · L4 = 3 mH",
+   "img": "q2-p7.jpg",
+   "steps": [
+    [
+     "Balance test: L1 / L3 = 12 / 6 = 2 and L2 / L4 = 6 / 3 = 2.",
+     "اختبار الاتزان: 12 ÷ 6 = 2 وكمان 6 ÷ 3 = 2."
+    ],
+    [
+     "Balanced, so L5 = 10 mH carries no current; drop it.",
+     "متزنة، يبقى L5 = 10 mH مفيش تيار فيها؛ بنشيلها."
+    ],
+    [
+     "(12 + 6) parallel (6 + 3) = 18 × 9 / 27 = 6 mH.",
+     "(12 + 6) توازي (6 + 3) = 18 × 9 ÷ 27 = 6 mH."
+    ]
+   ],
+   "ansText": "B — 6.0 mH"
+  },
+  {
+   "t": "qa",
+   "n": 8,
+   "q": "Three identical induction coils are in parallel, and that group is in series with a fourth inductor. Find the total Leq.",
+   "qAr": "تلات ملفات حث متطابقة متوازية، والمجموعة دي متوالية مع ملف رابع. احسب المحاثة الكلية Leq.",
+   "opts": [
+    [
+     "A",
+     "20.0 mH",
+     "20.0 mH"
+    ],
+    [
+     "B",
+     "25.33 mH",
+     "25.33 mH"
+    ],
+    [
+     "C",
+     "32.0 mH",
+     "32.0 mH"
+    ],
+    [
+     "D",
+     "52.0 mH",
+     "52.0 mH"
+    ]
+   ],
+   "a": "B",
+   "ex": "25.33 mH",
+   "exAr": "Equal inductors in parallel divide by their number, exactly like equal resistors.",
+   "given": "L1 = L2 = L3 = 40 mH · L4 = 12 mH",
+   "img": "q2-p8.jpg",
+   "steps": [
+    [
+     "Three equal coils in parallel: 40 / 3 = 13.33 mH.",
+     "تلات ملفات متساوية توازي: 40 ÷ 3 = 13.33 mH."
+    ],
+    [
+     "The group is in series with L4 = 12 mH.",
+     "المجموعة متوالية مع L4 = 12 mH."
+    ],
+    [
+     "13.33 + 12 = 25.33 mH.",
+     "13.33 + 12 = 25.33 mH."
+    ]
+   ],
+   "ansText": "B — 25.33 mH"
+  },
+  {
+   "t": "qa",
+   "n": 9,
+   "q": "L1 is in series with a parallel pair of L2 and an unknown Lx, and the total measured inductance is 22 mH. Find Lx.",
+   "qAr": "L1 متوالي مع توازي بين L2 وملف مجهول Lx، والمحاثة الكلية المقاسة 22 mH. احسب Lx.",
+   "opts": [
+    [
+     "A",
+     "15.0 mH",
+     "15.0 mH"
+    ],
+    [
+     "B",
+     "20.0 mH",
+     "20.0 mH"
+    ],
+    [
+     "C",
+     "25.0 mH",
+     "25.0 mH"
+    ],
+    [
+     "D",
+     "35.0 mH",
+     "35.0 mH"
+    ]
+   ],
+   "a": "B",
+   "ex": "20.0 mH",
+   "exAr": "Work backwards: subtract what you know in series, then solve the parallel formula for the unknown.",
+   "given": "L1 = 10 mH · L2 = 30 mH · Leq = 22 mH",
+   "img": "q2-p9.jpg",
+   "steps": [
+    [
+     "The parallel part must give 22 − 10 = 12 mH.",
+     "الجزء المتوازي لازم يدّي 22 − 10 = 12 mH."
+    ],
+    [
+     "So 30 · Lx / (30 + Lx) = 12, giving 30 Lx = 360 + 12 Lx.",
+     "يبقى 30 × Lx ÷ (30 + Lx) = 12، ومنها 30 Lx = 360 + 12 Lx."
+    ],
+    [
+     "18 Lx = 360, so Lx = 20 mH.",
+     "18 Lx = 360، يبقى Lx = 20 mH."
+    ]
+   ],
+   "ansText": "B — 20.0 mH"
+  },
+  {
+   "t": "qa",
+   "n": 10,
+   "q": "A switch K sits in series with coil L3 inside a parallel section, between series coils L1 and L4. Find Leq with K open and with K closed.",
+   "qAr": "المفتاح K متوالي مع الملف L3 جوه جزء متوازي، بين الملفين L1 و L4 المتواليين. احسب Leq والمفتاح مفتوح ومقفول.",
+   "opts": [
+    [
+     "A",
+     "Open 0.8 H | Closed 0.4 H",
+     "مفتوح 0.8 | مقفول 0.4"
+    ],
+    [
+     "B",
+     "Open 0.6 H | Closed 0.3 H",
+     "مفتوح 0.6 | مقفول 0.3"
+    ],
+    [
+     "C",
+     "Open 1.0 H | Closed 0.5 H",
+     "مفتوح 1.0 | مقفول 0.5"
+    ],
+    [
+     "D",
+     "Open 0.7 H | Closed 0.35 H",
+     "مفتوح 0.7 | مقفول 0.35"
+    ]
+   ],
+   "a": "A",
+   "ex": "مفتوح 0.8 | مقفول 0.4",
+   "exAr": "Same switch logic as the resistor case: open kills the branch, closed makes it a parallel pair.",
+   "given": "L1 = 0.1 H · L2 = 0.6 H · L3 = 0.3 H · L4 = 0.1 H",
+   "img": "q2-p10.jpg",
+   "steps": [
+    [
+     "K open: L3 is out, so 0.1 + 0.6 + 0.1 = 0.8 H.",
+     "والمفتاح مفتوح: L3 خارج الدائرة، يبقى 0.1 + 0.6 + 0.1 = 0.8 H."
+    ],
+    [
+     "K closed: 0.6 parallel 0.3 = 0.6 × 0.3 / 0.9 = 0.2 H.",
+     "والمفتاح مقفول: 0.6 مع 0.3 توازي = 0.6 × 0.3 ÷ 0.9 = 0.2 H."
+    ],
+    [
+     "Series again: 0.1 + 0.2 + 0.1 = 0.4 H.",
+     "متوالي تاني: 0.1 + 0.2 + 0.1 = 0.4 H."
+    ]
+   ],
+   "ansText": "A — Open 0.8 H | Closed 0.4 H"
+  },
+  {
+   "t": "qa",
+   "n": 11,
+   "q": "An inductive ladder has series top inductors L1, L2, L5 and parallel cross-inductors L3, L4. Find the total Leq.",
+   "qAr": "سلم حثي فيه ملفات متوالية في الأعلى L1 و L2 و L5 وملفات نازلة L3 و L4. احسب Leq الكلية.",
+   "opts": [
+    [
+     "A",
+     "28.50 mH",
+     "28.50 mH"
+    ],
+    [
+     "B",
+     "34.20 mH",
+     "34.20 mH"
+    ],
+    [
+     "C",
+     "39.29 mH",
+     "39.29 mH"
+    ],
+    [
+     "D",
+     "45.00 mH",
+     "45.00 mH"
+    ]
+   ],
+   "a": "C",
+   "ex": "39.29 mH",
+   "exAr": "Ladder first folds the shunts, then adds the rails. Do not add a rail before its shunt is folded.",
+   "given": "L1 = 15 mH · L2 = 20 mH · L5 = 10 mH · L3 = 30 mH · L4 = 20 mH",
+   "img": "q2-p11.jpg",
+   "steps": [
+    [
+     "The two cross coils share the bottom rail: 30 + 20 = 50 mH.",
+     "الملفين النازلين على نفس الخط السفلي: 30 + 20 = 50 mH."
+    ],
+    [
+     "Parallel with L2 = 20: 50 × 20 / 70 = 14.29 mH.",
+     "توازي مع L2 = 20: 50 × 20 ÷ 70 = 14.29 mH."
+    ],
+    [
+     "Series: 15 + 14.29 + 10 = 39.29 mH.",
+     "متوالي: 15 + 14.29 + 10 = 39.29 mH."
+    ]
+   ],
+   "ansText": "C — 39.29 mH"
+  },
+  {
+   "t": "h",
+   "en": "Problems 12 to 15: capacitors",
+   "ar": "المسائل 12 لـ15: المكثفات"
+  },
+  {
+   "t": "text",
+   "en": "Capacitors are the mirror image: parallel adds and series inverts. Problem 14 asks for two values, one with the switch open and one with it closed.",
+   "ar": "المكثفات صورة معكوسة: التوازي بيجمع والتوالي بيقلب. والمسألة 14 بتطلب قيمتين، واحدة والمفتاح مفتوح وواحدة مقفول."
+  },
+  {
+   "t": "qa",
+   "n": 12,
+   "q": "Four capacitors are in a mixed series-parallel arrangement between A and B. Find the total equivalent capacitance Ceq.",
+   "qAr": "أربع مكثفات موصلة توالي وتوازي مع بعض بين A و B. احسب السعة المكافئة الكلية Ceq.",
+   "opts": [
+    [
+     "A",
+     "15.0 μF",
+     "15.0 μF"
+    ],
+    [
+     "B",
+     "20.0 μF",
+     "20.0 μF"
+    ],
+    [
+     "C",
+     "25.0 μF",
+     "25.0 μF"
+    ],
+    [
+     "D",
+     "40.0 μF",
+     "40.0 μF"
+    ]
+   ],
+   "a": "B",
+   "ex": "20.0 μF",
+   "exAr": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds.",
+   "given": "C1 = 60 μF · C2 = 30 μF · C3 = 20 μF · C4 = 40 μF",
+   "img": "q2-p12.jpg",
+   "steps": [
+    [
+     "C1 and C2 in series: 60 × 30 / 90 = 20 μF.",
+     "C1 و C2 توالي: 60 × 30 ÷ 90 = 20 μF."
+    ],
+    [
+     "Parallel with C3 = 20: 20 + 20 = 40 μF.",
+     "توازي مع C3 = 20: 20 + 20 = 40 μF."
+    ],
+    [
+     "Series with C4 = 40: 40 × 40 / 80 = 20 μF.",
+     "توالي مع C4 = 40: 40 × 40 ÷ 80 = 20 μF."
+    ]
+   ],
+   "ansText": "B — 20.0 μF"
+  },
+  {
+   "t": "qa",
+   "n": 13,
+   "q": "Five capacitors form a bridge between A and B, with C5 bridging the upper and lower middle nodes. Find the total Ceq.",
+   "qAr": "خمس مكثفات على شكل قنطرة بين A و B، والمكثف C5 بيوصل النقطة العلوية بالسفلية في النص. احسب Ceq الكلية.",
+   "opts": [
+    [
+     "A",
+     "4.0 μF",
+     "4.0 μF"
+    ],
+    [
+     "B",
+     "6.0 μF",
+     "6.0 μF"
+    ],
+    [
+     "C",
+     "8.0 μF",
+     "8.0 μF"
+    ],
+    [
+     "D",
+     "12.0 μF",
+     "12.0 μF"
+    ]
+   ],
+   "a": "C",
+   "ex": "8.0 μF",
+   "exAr": "The same balance ratios work for capacitors, so the bridge capacitor can be removed.",
+   "given": "C1 = 8 μF · C2 = 16 μF · C5 = 10 μF · C3 = 4 μF · C4 = 8 μF",
+   "img": "q2-p13.jpg",
+   "steps": [
+    [
+     "Balance test: C1 / C3 = 8 / 4 = 2 and C2 / C4 = 16 / 8 = 2.",
+     "اختبار الاتزان: 8 ÷ 4 = 2 وكمان 16 ÷ 8 = 2."
+    ],
+    [
+     "Balanced, so C5 = 10 μF holds no charge; drop it.",
+     "متزنة، يبقى C5 = 10 μF مفيش شحنة عليها؛ بنشيلها."
+    ],
+    [
+     "C1+C2 in series = 5.33, C3+C4 in series = 2.67, parallel gives 8 μF.",
+     "C1 و C2 توالي = 5.33، و C3 و C4 توالي = 2.67، والتوازي بينهم 8 μF."
+    ]
+   ],
+   "ansText": "C — 8.0 μF"
+  },
+  {
+   "t": "qa",
+   "n": 14,
+   "q": "A capacitor bank has a series input C1, a parallel section with C2 and a switched C3, then a series output C4. Find Ceq with K open and with K closed.",
+   "qAr": "بنك مكثفات فيه C1 على التوالي، وبعدها جزء متوازي فيه C2 ومكثف C3 بمفتاح، وبعدها C4 على التوالي. احسب Ceq والمفتاح مفتوح ومقفول.",
+   "opts": [],
+   "a": null,
+   "ex": "والمفتاح مفتوح: 4.00 ميكروفاراد",
+   "exAr": "K closed:  Ceq = 5.14 μF",
+   "given": "C1 = 24 μF · C2 = 12 μF · C3 = 24 μF · C4 = 8 μF",
+   "img": "q2-p14.jpg",
+   "steps": [
+    [
+     "K open: only C2 = 12 μF sits in the middle, so 1/24 + 1/12 + 1/8 = 6/24.",
+     "والمفتاح مفتوح: C2 = 12 μF لوحدها في النص، يبقى 1/24 + 1/12 + 1/8 = 6/24."
+    ],
+    [
+     "That gives Ceq = 4.0 μF with K open.",
+     "يبقى Ceq = 4.0 μF والمفتاح مفتوح."
+    ],
+    [
+     "K closed: C2 + C3 = 36 μF, then 1/24 + 1/36 + 1/8 = 14/72, so 5.14 μF.",
+     "والمفتاح مقفول: C2 + C3 = 36 μF، وبعدها 1/24 + 1/36 + 1/8 = 14/72، يبقى 5.14 μF."
+    ]
+   ],
+   "ansText": "K open:  Ceq = 4.00 μF"
+  },
+  {
+   "t": "qa",
+   "n": 15,
+   "q": "A two-stage capacitive ladder has top rail capacitors C1, C2, C5 and shunt capacitors C3, C4. Find the total Ceq between A and B.",
+   "qAr": "سلم مكثفات من مرحلتين: مكثفات في الخط العلوي C1 و C2 و C5، وفروع نازلة C3 و C4. احسب Ceq الكلية بين A و B.",
+   "opts": [
+    [
+     "A",
+     "1.85 μF",
+     "1.85 μF"
+    ],
+    [
+     "B",
+     "2.44 μF",
+     "2.44 μF"
+    ],
+    [
+     "C",
+     "3.20 μF",
+     "3.20 μF"
+    ],
+    [
+     "D",
+     "4.10 μF",
+     "4.10 μF"
+    ]
+   ],
+   "a": "B",
+   "ex": "2.44 μF",
+   "exAr": "Capacitor ladder: shunts add in series with each other, then sit parallel to the rail above them.",
+   "given": "C1 = 12 μF · C2 = 6 μF · C5 = 4 μF · C3 = 18 μF · C4 = 12 μF",
+   "img": "q2-p15.jpg",
+   "steps": [
+    [
+     "The two shunts in series: 18 × 12 / 30 = 7.2 μF.",
+     "الفرعين النازلين توالي: 18 × 12 ÷ 30 = 7.2 μF."
+    ],
+    [
+     "Parallel with C2 = 6: 7.2 + 6 = 13.2 μF.",
+     "توازي مع C2 = 6: 7.2 + 6 = 13.2 μF."
+    ],
+    [
+     "Series with C1 and C5: 1/12 + 1/13.2 + 1/4 gives 2.44 μF.",
+     "توالي مع C1 و C5: 1/12 + 1/13.2 + 1/4 يدّي 2.44 μF."
+    ]
+   ],
+   "ansText": "B — 2.44 μF"
+  },
+  {
+   "t": "warn",
+   "en": "The order of operations is the whole trick: fold the parallel group first, then add the series parts. Adding first gives a wrong number that looks reasonable.",
+   "ar": "ترتيب الخطوات هو الحل كله: اطوي المجموعة المتوازية الأول وبعدين اجمع المتوالي. لو جمعت الأول هتطلع رقم غلط شكله معقول."
+  }
+ ],
+ "mistakes": [
+  [
+   "Adding parallel resistors directly",
+   "Parallel resistors add as inverses; only series adds directly.",
+   "المقاومات المتوازية بتتجمع بالمقلوب، والتوالي بس هو اللي بيجمع مباشرة."
+  ],
+  [
+   "Forgetting that capacitors are the mirror",
+   "Capacitors add in parallel and invert in series, the opposite of resistors.",
+   "المكثفات بتجمع في التوازي وبتقلب في التوالي، عكس المقاومات."
+  ],
+  [
+   "Balancing the bridge with the wrong ratio",
+   "The balance test is R1/R3 = R2/R4; check it before dropping the middle element.",
+   "اختبار الاتزان R1/R3 = R2/R4، اتأكد منه قبل ما تشيل العنصر الوسطي."
+  ],
+  [
+   "Ignoring the ideal wire",
+   "A zero-resistance wire shorts the element beside it, so that element leaves the circuit.",
+   "السلك المثالي بيعمل قصر على اللي جنبه، فالعنصر ده بيخرج من الدائرة."
+  ],
+  [
+   "Folding the ladder from the wrong end",
+   "Start at the far end from A and B and fold back towards the terminals.",
+   "ابدأ من الطرف البعيد عن A و B واطوي لحد الطرفين."
+  ]
+ ],
+ "flash": [
+  [
+   "Two resistors in parallel?",
+   "x = a·b ÷ (a + b), the product over the sum.",
+   "اتنين مقاومة توازي؟",
+   "حاصل الضرب ÷ المجموع."
+  ],
+  [
+   "Series inductors?",
+   "L = L1 + L2, exactly like resistors.",
+   "ملفات على التوالي؟",
+   "بتتجمع زي المقاومات."
+  ],
+  [
+   "Capacitors in series?",
+   "1/C = 1/C1 + 1/C2: series inverts for capacitors.",
+   "مكثفات على التوالي؟",
+   "بتتقلب، عكس المقاومات."
+  ],
+  [
+   "When is a bridge balanced?",
+   "When R1/R3 = R2/R4, and then the middle element is dropped.",
+   "امتى القنطرة متزنة؟",
+   "لما النسبة متساوية، وساعتها بنشيل العنصر الوسطي."
+  ],
+  [
+   "What does an ideal wire do?",
+   "Zero resistance shorts whatever sits beside it.",
+   "السلك المثالي بيعمل إيه؟",
+   "مقاومته صفر فبيعمل قصر على اللي جنبه."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Five resistors form a bridge between terminals A and B, and one central resistor joins the upper and lower nodes. Find the equivalent resistance Req between A and B.",
+   "qAr": "خمس مقاومات متوصلة على شكل قنطرة بين الطرفين A و B، ومقاومة في النص بتوصل النقطة العلوية بالنقطة السفلية. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    "4.0 Ω",
+    "6.0 Ω",
+    "9.0 Ω",
+    "12.0 Ω"
+   ],
+   "optAr": [
+    "4.0 أوم",
+    "6.0 أوم",
+    "9.0 أوم",
+    "12.0 أوم"
+   ],
+   "a": 1,
+   "ex": "6.0 أوم",
+   "exAr": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair."
+  },
+  {
+   "q": "The circuit has an ideal switch K in a parallel branch. Find Req between A and B when K is open and when K is closed.",
+   "qAr": "الدائرة فيها مفتاح K مثالي في فرع موازي. احسب المقاومة المكافئة بين A و B والمفتاح مفتوح، وكمان لما يكون مقفول.",
+   "opts": [
+    "Open 10 Ω | Closed 8 Ω",
+    "Open 13 Ω | Closed 11 Ω",
+    "Open 15 Ω | Closed 12 Ω",
+    "Open 12 Ω | Closed 9 Ω"
+   ],
+   "optAr": [
+    "مفتوح 10 | مقفول 8",
+    "مفتوح 13 | مقفول 11",
+    "مفتوح 15 | مقفول 12",
+    "مفتوح 12 | مقفول 9"
+   ],
+   "a": 1,
+   "ex": "مفتوح 13 | مقفول 11",
+   "exAr": "The switch only decides whether the lower branch conducts; everything else stays the same."
+  },
+  {
+   "q": "Three parallel branches sit between an input lead resistor and an output exit resistor. Find the total equivalent resistance between A and B.",
+   "qAr": "تلات فروع متوازية بين مقاومة دخل ومقاومة خرج. احسب المقاومة المكافئة الكلية بين A و B.",
+   "opts": [
+    "10.0 Ω",
+    "18.0 Ω",
+    "14.0 Ω",
+    "12.0 Ω"
+   ],
+   "optAr": [
+    "10.0 أوم",
+    "18.0 أوم",
+    "14.0 أوم",
+    "12.0 أوم"
+   ],
+   "a": 2,
+   "ex": "14.0 أوم",
+   "exAr": "Parallel first, then add what is in series: the order keeps the arithmetic clean."
+  },
+  {
+   "q": "A two-stage ladder network has series top rails and parallel shunt cross-arms. Find the equivalent resistance Req between A and B.",
+   "qAr": "شبكة سلم من مرحلتين: مقاومات متوالية في الخط العلوي وفروع متوازية نازلة. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    "18.0 Ω",
+    "24.0 Ω",
+    "12.0 Ω",
+    "15.0 Ω"
+   ],
+   "optAr": [
+    "18.0 أوم",
+    "24.0 أوم",
+    "12.0 أوم",
+    "15.0 أوم"
+   ],
+   "a": 0,
+   "ex": "18.0 أوم",
+   "exAr": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them."
+  },
+  {
+   "q": "A symmetric bridge has four identical 10 Ω outer resistors and a 5 Ω central bridge resistor. Find the equivalent resistance between A and B.",
+   "qAr": "قنطرة متماثلة فيها أربع مقاومات 10 أوم زي بعض، ومقاومة وسطى 5 أوم. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    "10.0 Ω",
+    "20.0 Ω",
+    "5.0 Ω",
+    "15.0 Ω"
+   ],
+   "optAr": [
+    "10.0 أوم",
+    "20.0 أوم",
+    "5.0 أوم",
+    "15.0 أوم"
+   ],
+   "a": 0,
+   "ex": "10.0 أوم",
+   "exAr": "Equal arms mean equal potential at the two middle nodes, so nothing flows through the bridge."
+  },
+  {
+   "q": "Five inductors of negligible resistance form a Wheatstone bridge between A and B. Find the total equivalent self-inductance Leq.",
+   "qAr": "خمس ملفات مقاومتها مهملة متوصلة على شكل قنطرة ويتستون بين A و B. احسب المحاثة الذاتية المكافئة Leq.",
+   "opts": [
+    "12.0 mH",
+    "6.0 mH",
+    "8.0 mH",
+    "4.5 mH"
+   ],
+   "optAr": [
+    "12.0 mH",
+    "6.0 mH",
+    "8.0 mH",
+    "4.5 mH"
+   ],
+   "a": 1,
+   "ex": "6.0 mH",
+   "exAr": "Inductors follow the same bridge rule as resistors: the balance test uses the same ratios."
+  },
+  {
+   "q": "Three identical induction coils are in parallel, and that group is in series with a fourth inductor. Find the total Leq.",
+   "qAr": "تلات ملفات حث متطابقة متوازية، والمجموعة دي متوالية مع ملف رابع. احسب المحاثة الكلية Leq.",
+   "opts": [
+    "25.33 mH",
+    "20.0 mH",
+    "32.0 mH",
+    "52.0 mH"
+   ],
+   "optAr": [
+    "25.33 mH",
+    "20.0 mH",
+    "32.0 mH",
+    "52.0 mH"
+   ],
+   "a": 0,
+   "ex": "25.33 mH",
+   "exAr": "Equal inductors in parallel divide by their number, exactly like equal resistors."
+  },
+  {
+   "q": "Four capacitors are in a mixed series-parallel arrangement between A and B. Find the total equivalent capacitance Ceq.",
+   "qAr": "أربع مكثفات موصلة توالي وتوازي مع بعض بين A و B. احسب السعة المكافئة الكلية Ceq.",
+   "opts": [
+    "20.0 μF",
+    "40.0 μF",
+    "25.0 μF",
+    "15.0 μF"
+   ],
+   "optAr": [
+    "20.0 μF",
+    "40.0 μF",
+    "25.0 μF",
+    "15.0 μF"
+   ],
+   "a": 0,
+   "ex": "20.0 μF",
+   "exAr": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds."
+  }
+ ]
 }
 };
