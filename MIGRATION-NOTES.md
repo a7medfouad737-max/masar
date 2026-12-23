@@ -328,3 +328,8 @@
 - Build script `build_inf5.py`; 13 blocks: the HAI definition and the four common types, then one section per peak — CAUTI with symptoms and the five prevention points, CLABSI with the four insertion sites, local and systemic symptoms, evaluation and the mandatory removal, the three layers of SSI with organ/space examples, HAP and VAP with prevention — plus a device-related against procedure-related table and a warning on inserting only when needed; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l5&v=76
 - Remaining infection: l6, l7, l8 (3). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
+
+## infection-l6 — Infection Control, Lecture 6 (Lab Lockdown: Basic Microbiology and Biosafety) — published, v=77
+- Build script `build_inf6.py`; 19 blocks: lab biosafety defined with the five biological agents, prions as misfolded proteins with no DNA and how templated misfolding works, the four routes of exposure and the six entry points one by one, the prevention list with the lab coat, gloves, eye and footwear rules, the never-in-the-lab and hygienic practice lists with hand washing and cleanup and disposal, aerosol control for tubes, pipetting, syringes, centrifugation and breakage, and the ten types of biological hazards with examples — plus a hazard-location table and two warnings; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=infection-l6&v=77
+- Remaining infection: l7, l8 (2). Then anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
