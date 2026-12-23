@@ -1524,6 +1524,12 @@ const LESSONS = {
      "Renal capsule",
      "Renal pelvis"
     ],
+    "optAr": [
+     "قشرة الكلية",
+     "اللب الكلوي",
+     "كبسولة الكلية",
+     "حوض الكلية"
+    ],
     "a": 1,
     "ex": "The pyramids sit in the inner layer, the renal medulla.",
     "exAr": "الأهرامات في الطبقة الداخلية، اللب الكلوي."
@@ -1536,6 +1542,12 @@ const LESSONS = {
      "PCT",
      "DCT",
      "Collecting duct"
+    ],
+    "optAr": [
+     "الجلوميرولس",
+     "الأنبوب الملتف القريب",
+     "الأنبوب الملتف البعيد",
+     "القناة الجامعة"
     ],
     "a": 0,
     "ex": "The glomerulus is the capillary network where blood is filtered.",
@@ -1550,6 +1562,12 @@ const LESSONS = {
      "Ascending limb",
      "Bowman's capsule"
     ],
+    "optAr": [
+     "الجزء الهابط",
+     "القناة الجامعة",
+     "الجزء الصاعد",
+     "كبسولة بومان"
+    ],
     "a": 2,
     "ex": "The ascending limb is impermeable to water and reabsorbs ions.",
     "exAr": "الجزء الصاعد لا يسمح بمرور الماء وبيعيد امتصاص الأيونات."
@@ -1563,6 +1581,12 @@ const LESSONS = {
      "Erythropoietin",
      "ADH"
     ],
+    "optAr": [
+     "الرينين",
+     "الألدوستيرون",
+     "الإريثروبويتين",
+     "الهرمون المضاد للإدرار ADH"
+    ],
     "a": 3,
     "ex": "ADH is stored and released by the posterior pituitary and increases water reabsorption.",
     "exAr": "ADH بيتخزّن ويتفرز من النخامية الخلفية وبيزوّد رجوع الماء."
@@ -1575,6 +1599,12 @@ const LESSONS = {
      "Angiotensin I into angiotensin II",
      "Angiotensin II into aldosterone",
      "Renin into angiotensinogen"
+    ],
+    "optAr": [
+     "الأنجيوتنسينوجين إلى أنجيوتنسين ١",
+     "أنجيوتنسين ١ إلى أنجيوتنسين ٢",
+     "أنجيوتنسين ٢ إلى ألدوستيرون",
+     "الرينين إلى أنجيوتنسينوجين"
     ],
     "a": 1,
     "ex": "ACE converts angiotensin I into angiotensin II.",

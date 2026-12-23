@@ -229,16 +229,16 @@
   function renderBlocks(L) {
     let n = 0;
     return `<div class="reading lv">${L.blocks.map(b => {
-      if (b.t === 'lead') return `<div class="lead reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
-      if (b.t === 'h') { n++; return `<div class="bh reveal"><span class="bn">${ar(n)}</span><h3>${b.en}<small>${b.ar || ''}</small></h3></div>`; }
+      if (b.t === 'lead') return `<div class="lead a1 reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
+      if (b.t === 'h') { n++; return `<div class="bh a${(n % 5) + 1} reveal"><span class="bn">${ar(n)}</span><h3>${b.en}<small>${b.ar || ''}</small></h3></div>`; }
       if (b.t === 'fig') return `<figure class="fig reveal">
         <img src="${b.src}" alt="${b.cap || ''}" ${b.eager ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"'} decoding="async">
         <figcaption><span class="cen">${b.cap}</span><span class="car">${b.capAr || ''}</span></figcaption>
       </figure>`;
       if (b.t === 'text') return `<div class="tx reveal"><p class="en">${b.en}</p>${b.ar ? `<p class="ar">${b.ar}</p>` : ''}</div>`;
-      if (b.t === 'defs') return `<div class="defs reveal">${b.items.map(d => `<div class="def"><b>${d[0]}</b><i>${d[1]}</i>${d[2] ? `<span>${d[2]}</span>` : ''}${d[3] ? `<span class="ar">${d[3]}</span>` : ''}</div>`).join('')}</div>`;
-      if (b.t === 'steps') return `<ol class="dsteps reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b>${s[0]}</b>${s[1] ? `<i>${s[1]}</i>` : ''}</div></li>`).join('')}</ol>`;
-      if (b.t === 'cmp') return `<div class="cmp reveal"><div class="cmp-h"><span>${b.head[0]}${b.headAr ? `<i>${b.headAr[0]}</i>` : ''}</span><span>${b.head[1]}${b.headAr ? `<i>${b.headAr[1]}</i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k">${r[0]}${r[2] ? `<i>${r[2]}</i>` : ''}</span><span class="v">${r[1]}${r[3] ? `<i>${r[3]}</i>` : ''}</span></div>`).join('')}</div>`;
+      if (b.t === 'defs') return `<div class="defs a2 reveal">${b.items.map(d => `<div class="def"><b>${d[0]}</b><i>${d[1]}</i>${d[2] ? `<span>${d[2]}</span>` : ''}${d[3] ? `<span class="ar">${d[3]}</span>` : ''}</div>`).join('')}</div>`;
+      if (b.t === 'steps') return `<ol class="dsteps a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b>${s[0]}</b>${s[1] ? `<i>${s[1]}</i>` : ''}</div></li>`).join('')}</ol>`;
+      if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span>${b.head[0]}${b.headAr ? `<i>${b.headAr[0]}</i>` : ''}</span><span>${b.head[1]}${b.headAr ? `<i>${b.headAr[1]}</i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k">${r[0]}${r[2] ? `<i>${r[2]}</i>` : ''}</span><span class="v">${r[1]}${r[3] ? `<i>${r[3]}</i>` : ''}</span></div>`).join('')}</div>`;
       return '';
     }).join('')}</div>`;
   }
@@ -377,7 +377,7 @@
           <h2>${q.q}</h2>
           <p class="qar">${q.qAr}</p>
           <div id="opts">${q.opts.map((o, k) =>
-            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span>${o}</span></button>`).join('')}</div>
+            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot">${o}${q.optAr && q.optAr[k] ? `<i>${q.optAr[k]}</i>` : ''}</span></button>`).join('')}</div>
           <div id="fb"></div>
           <div class="qfoot"><span>الإجابة بتتسجّل أول ما تختار</span><span id="nxt"></span></div>
         </div>`;
