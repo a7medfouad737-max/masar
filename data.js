@@ -29468,5 +29468,354 @@ const LESSONS = {
    "exAr": "اعتُمد 1966 ونفّذ 1976."
   }
  ]
+},
+"rights-l3": {
+ "titleAr": "حقوق الإنسان — المحاضرة 3",
+ "detail": "Human Rights, Lecture 3, the Dignity Garden: the ICESCR and its dates, progressive realisation, the six core rights with their conditions, the periodic reports and the committee, and the specialised treaties on women, children and torture",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "The Dignity Garden: five beds, each watered. The covenant on economic, social and cultural rights and its dates, progressive realisation, the six core rights with their conditions, how implementation is monitored, and the three specialised treaties for women, children and against torture.",
+   "ar": "حديقة الكرامة: خمس أحواض وكل واحد بيتسقى. العهد الاقتصادي والاجتماعي والثقافي وتواريخه، والإعمال التدريجي، والحقوق الستة الأساسية بشروطها، ومتابعة التنفيذ، والاتفاقيات المتخصصة التلاتة للمرأة والطفل ومناهضة التعذيب."
+  },
+  {
+   "t": "h",
+   "en": "Bed 1: the covenant",
+   "ar": "الحوض 1: العهد"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "ICESCR",
+     "العهد الاقتصادي والاجتماعي والثقافي",
+     "The covenant that guarantees welfare and dignity: conditions that help a person live",
+     "العهد اللي بيضمن الرفاهية والكرامة: ظروف تساعد الإنسان يعيش"
+    ],
+    [
+     "Adoption and force",
+     "الاعتماد والتنفيذ",
+     "Adopted 16 December 1966, entered into force in 1976",
+     "اعتُمد 16 ديسمبر 1966 ودخل حيز التنفيذ 1976"
+    ],
+    [
+     "The file's example",
+     "مثال الملف",
+     "A child who does not go to school because basic education is unavailable: the problem is not only education, it is the opportunities behind it",
+     "طفل مش بيروح المدرسة لأن التعليم الأساسي غير متوافر: المشكلة مش في التعليم بس، بل في الفرص اللي وراه"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Bed 2: progressive realisation",
+   "ar": "الحوض 2: الإعمال التدريجي"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Progressive realisation",
+     "الإعمال التدريجي",
+     "Some rights need funding, infrastructure and long plans, so they are realised step by step: continuous steps to the maximum of the available resources, which never means neglecting the right",
+     "بعض الحقوق محتاجة تمويل وبنية تحتية وخطط طويلة، فبتتحقق خطوة خطوة: خطوات مستمرة بأقصى ما تسمح به الموارد، ومش معناها إهمال الحق"
+    ],
+    [
+     "What counts",
+     "إيه اللي بيتحسب",
+     "Real steps and a continuing plan, not mere promises",
+     "خطوات حقيقية وخطة مستمرة، مش مجرد وعود"
+    ],
+    [
+     "An example",
+     "مثال",
+     "Equipping health units in the neediest areas, then widening the services gradually",
+     "تجهيز وحدات صحية في المناطق الأكثر احتياجاً، ثم توسيع الخدمات تدريجياً"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Bed 3: the six core rights",
+   "ar": "الحوض 3: الحقوق الستة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The right to work",
+     "الحق في العمل",
+     "Everyone has the chance to earn a living by work they freely choose or accept, with a fair wage, suitable hours, rest, and equal pay for equal work",
+     "لكل شخص فرصة يكسب رزقه من عمل يختاره بحرية، بأجر منصف وساعات مناسبة وراحة ومساواة في الأجر عند العمل المتساوي"
+    ],
+    [
+     "Social security and the family",
+     "الضمان الاجتماعي والأسرة",
+     "Support at retirement or injury at work, easing conditions that stop a person earning; and protecting the family, mothers and children",
+     "مساعدة عند التقاعد أو الإصابة، وتخفيف الظروف اللي بتمنع كسب الدخل، وحماية الأسرة والأطفال"
+    ],
+    [
+     "A decent standard of living",
+     "مستوى المعيشة اللائق",
+     "Adequate food, clothing, suitable housing, and continuous work to improve living conditions",
+     "غذاء كافٍ، وملبس، ومسكن ملائم، وعمل مستمر على تحسين ظروف المعيشة"
+    ],
+    [
+     "The right to health",
+     "الحق في الصحة",
+     "Seeking the highest attainable level of physical and mental health: medical services, fighting epidemics, and improving the work environment",
+     "السعي لأعلى مستوى ممكن من الصحة البدنية والعقلية: خدمات طبية، ومكافحة الأوبئة، وتحسين بيئة العمل"
+    ],
+    [
+     "The right to education",
+     "الحق في التعليم",
+     "Education develops the person and their capacities; primary education is compulsory and free, and the higher stages are made available gradually",
+     "التعليم بينمّي الشخصية والقدرات، والابتدائي إلزامي ومجاني، والمراحل الأعلى بتتاح تدريجياً"
+    ],
+    [
+     "Cultural life",
+     "الحياة الثقافية",
+     "Taking part in cultural life and enjoying its benefits",
+     "المشاركة في الحياة الثقافية والانتفاع بثمارها"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Bed 4: monitoring",
+   "ar": "الحوض 4: المتابعة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Periodic reports",
+     "التقارير الدورية",
+     "States submit reports showing the steps they took and the progress made, and the committee on economic, social and cultural rights reviews them",
+     "الدول بتقدم تقارير توضح الخطوات اللي اتخذتها والتقدم اللي حصل، ولجنة الحقوق الاقتصادية والاجتماعية والثقافية بتراجعها"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Bed 5: the specialised treaties",
+   "ar": "الحوض 5: الاتفاقيات المتخصصة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "CEDAW",
+     "اتفاقية القضاء على التمييز ضد المرأة",
+     "Real equality between women and men in political, social and economic life, and confronting all forms of discrimination against women",
+     "مساواة فعلية بين المرأة والرجل في الحياة السياسية والاجتماعية والاقتصادية، ومواجهة كل صور التمييز ضدها"
+    ],
+    [
+     "CRC",
+     "اتفاقية حقوق الطفل",
+     "The child's survival, growth and protection, and in any decision about a child's education or care the child's safety and needs come first",
+     "بقاء الطفل ونموه وحمايته، وفي أي قرار عن تعليمه أو رعايته سلامته واحتياجاته تيجي الأول"
+    ],
+    [
+     "CAT",
+     "اتفاقية مناهضة التعذيب",
+     "Preventing torture and other cruel, inhuman or degrading treatment or punishment · torture cannot be justified by exceptional circumstances such as war",
+     "منع التعذيب وغيره من المعاملة أو العقوبة القاسية أو المهينة · والتعذيب مبيتبررش بظروف استثنائية زي الحرب"
+    ],
+    [
+     "Why specialised treaties",
+     "ليه اتفاقيات متخصصة",
+     "The general covenants are the big garden; the specialised treaties are beds for particular groups, with more precise obligations",
+     "العهود العامة هي الحديقة الكبيرة، والاتفاقيات المتخصصة أحواض لفئات معينة بالتزامات أدق"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Reading progressive realisation as postponing the right",
+   "It means real continuous steps with the maximum available resources.",
+   "خطوات فعلية مستمرة بأقصى الموارد المتاحة."
+  ],
+  [
+   "Making primary education gradual",
+   "Primary education is compulsory and free.",
+   "الابتدائي إلزامي ومجاني."
+  ],
+  [
+   "Putting the covenant's adoption in 1948",
+   "Adopted 1966, in force 1976.",
+   "اعتُمد 1966 ونفّذ 1976."
+  ],
+  [
+   "Justifying torture in war",
+   "Torture is never justified by exceptional circumstances.",
+   "التعذيب مبيتبررش بظروف استثنائية."
+  ],
+  [
+   "Calling the committee the Security Council",
+   "The committee on economic, social and cultural rights reviews the reports.",
+   "لجنة الحقوق الاقتصادية والاجتماعية والثقافية هي اللي بتراجع."
+  ],
+  [
+   "Treating the specialised treaties as replacements",
+   "They sit beside the general covenants for particular groups.",
+   "بيجوا جنب العهود العامة لفئات معينة."
+  ]
+ ],
+ "flash": [
+  [
+   "When was the ICESCR adopted?",
+   "امتى اعتُمد العهد الاقتصادي والاجتماعي؟",
+   "16 December 1966, in force 1976.",
+   "16 ديسمبر 1966، ونفّذ 1976."
+  ],
+  [
+   "What is progressive realisation?",
+   "إيه الإعمال التدريجي؟",
+   "Continuous steps to the maximum of available resources, not neglect.",
+   "خطوات مستمرة بأقصى الموارد، مش إهمال."
+  ],
+  [
+   "What does the covenant say about primary education?",
+   "العهد بيقول إيه عن التعليم الابتدائي؟",
+   "It is compulsory and free.",
+   "إلزامي ومجاني."
+  ],
+  [
+   "Who reviews the states' reports?",
+   "مين بيراجع تقارير الدول؟",
+   "The committee on economic, social and cultural rights.",
+   "لجنة الحقوق الاقتصادية والاجتماعية والثقافية."
+  ],
+  [
+   "What is CEDAW about?",
+   "اتفاقية المرأة عن إيه؟",
+   "Real equality and confronting discrimination against women.",
+   "مساواة فعلية ومواجهة التمييز ضد المرأة."
+  ],
+  [
+   "Can war justify torture?",
+   "الحرب بتبرر التعذيب؟",
+   "No, never.",
+   "لا، أبداً."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The ICESCR was adopted in",
+   "qAr": "العهد الاقتصادي والاجتماعي اعتُمد في",
+   "opts": [
+    "1948",
+    "1989",
+    "1966",
+    "1976"
+   ],
+   "optAr": [
+    "1948",
+    "1989",
+    "1966",
+    "1976"
+   ],
+   "a": 2,
+   "ex": "16 December 1966, in force 1976.",
+   "exAr": "16 ديسمبر 1966، ونفّذ 1976."
+  },
+  {
+   "q": "Progressive realisation means",
+   "qAr": "الإعمال التدريجي يعني",
+   "opts": [
+    "continuous steps with the maximum available resources",
+    "neglecting the right",
+    "promises only",
+    "postponing without a plan"
+   ],
+   "optAr": [
+    "خطوات مستمرة بأقصى الموارد المتاحة",
+    "إهمال الحق",
+    "وعود فقط",
+    "تأجيل بلا خطة"
+   ],
+   "a": 0,
+   "ex": "Real steps and a continuing plan.",
+   "exAr": "خطوات حقيقية وخطة مستمرة."
+  },
+  {
+   "q": "Primary education in the covenant is",
+   "qAr": "التعليم الابتدائي في العهد",
+   "opts": [
+    "not mentioned",
+    "optional and paid",
+    "compulsory and free",
+    "gradual"
+   ],
+   "optAr": [
+    "غير مذكور",
+    "اختياري ومدفوع",
+    "إلزامي ومجاني",
+    "تدريجي"
+   ],
+   "a": 2,
+   "ex": "The covenant states it clearly.",
+   "exAr": "العهد بينص على كده."
+  },
+  {
+   "q": "Social security helps a person",
+   "qAr": "الضمان الاجتماعي بيساعد الشخص",
+   "opts": [
+    "in organising competition",
+    "at retirement or injury",
+    "in appointing judges",
+    "in raising taxes"
+   ],
+   "optAr": [
+    "في تنظيم المنافسة",
+    "عند التقاعد أو الإصابة",
+    "في تعيين القضاة",
+    "في رفع الضرائب"
+   ],
+   "a": 1,
+   "ex": "It eases conditions that stop earning.",
+   "exAr": "بيخفف الظروف اللي بتمنع كسب الدخل."
+  },
+  {
+   "q": "The right to health means seeking",
+   "qAr": "الحق في الصحة يعني السعي لـ",
+   "opts": [
+    "physical health only",
+    "private treatment only",
+    "the lowest level",
+    "the highest attainable level of physical and mental health"
+   ],
+   "optAr": [
+    "الصحة البدنية فقط",
+    "العلاج الخاص فقط",
+    "أدنى مستوى",
+    "أعلى مستوى ممكن من الصحة البدنية والعقلية"
+   ],
+   "a": 3,
+   "ex": "Physical and mental, to the highest attainable level.",
+   "exAr": "بدنية وعقلية لأعلى مستوى ممكن."
+  },
+  {
+   "q": "Torture in exceptional circumstances is",
+   "qAr": "التعذيب في الظروف الاستثنائية",
+   "opts": [
+    "sometimes justified",
+    "up to the state",
+    "always justified",
+    "never justified"
+   ],
+   "optAr": [
+    "مبرر أحياناً",
+    "حسب الدولة",
+    "مبرر دائماً",
+    "مبيتبررش أبداً"
+   ],
+   "a": 3,
+   "ex": "CAT forbids any justification, even war.",
+   "exAr": "اتفاقية مناهضة التعذيب بتمنع أي تبرير حتى الحرب."
+  }
+ ]
 }
 };
