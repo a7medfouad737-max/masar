@@ -260,3 +260,8 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l6&v=63
 - Deploy note: data.js uploads of about 1 MB can sit at "Uploading 1 of 1 files" for a minute; do not click commit until that line clears, and if the commit page returns to /upload/main, check raw.githubusercontent before assuming it landed.
 - Remaining quality: l7, l8 (2). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## quality-l7 — Introduction to Quality, Lecture 7 (Strategic Planning Quest) — published, v=64
+- Build script `build_qual7.py`; 16 blocks: the describe-measure-manage-improve chain, ideas against innovation and change as a necessity, what a plan is with planning as a system (seven inputs, nine processes, four outputs), the "nobody plans to fail" warning, the definition and the five questions, why we plan with the internal and external variables and institutional innovation, then strategic planning against operational planning with the levels and the gap; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=quality-l7&v=64
+- Remaining quality: l8 (1). Then rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
