@@ -18241,5 +18241,563 @@ const LESSONS = {
    "exAr": "الخواص التجميعية بتستخدم المولالية لأنها بتتجاهل تمدد الحجم."
   }
  ]
+},
+"chem-s1": {
+ "titleAr": "الكربوهيدرات — سكشن 1",
+ "detail": "General Chemistry Section 1: carbohydrate classification, physical properties, the six chemical tests with their exact observations, and how to write the practical answer sheet",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Section 1 in four parts: the classification of carbohydrates, their physical properties, the six chemical tests with their exact observations, and how to write the practical answer sheet. The tests are the part the exam and the lab both lean on.",
+   "ar": "السكشن الأول في أربع أجزاء: تصنيف الكربوهيدرات، وخواصها الفيزيائية، والاختبارات الكيميائية الستة بملاحظاتها بالظبط، وطريقة كتابة ورقة العملي. الاختبارات هي الجزء اللي الامتحان والمعمل بيعتمدوا عليه."
+  },
+  {
+   "t": "h",
+   "en": "Part 1: classification",
+   "ar": "الجزء 1: التصنيف"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Carbohydrate",
+     "الكربوهيدرات",
+     "An organic compound of carbon, hydrogen and oxygen · classified as polyhydroxy aldehydes or ketones",
+     "مركب عضوي من الكربون والهيدروجين والأكسجين · بيتصنف ألدهيدات أو كيتونات عديدة الهيدروكسيل"
+    ],
+    [
+     "Monosaccharide",
+     "سكر أحادي",
+     "One sugar unit · every monosaccharide is a reducing agent · glucose, fructose (fruit sugar), galactose",
+     "وحدة سكر واحدة · كل الأحادية عامل مختزل · جلوكوز وفركتوز وجالاكتوز"
+    ],
+    [
+     "Disaccharide",
+     "سكر ثنائي",
+     "Two sugar units · all reducing except sucrose",
+     "وحدتين سكر · كلهم مختزلين ما عدا السكروز"
+    ],
+    [
+     "Polysaccharide",
+     "سكر متعدد",
+     "Many monosaccharide units linked into long chains · starch is the example",
+     "وحدات أحادية كتير متصلة في سلاسل طويلة · والنشا هو المثال"
+    ],
+    [
+     "Reducing sugar",
+     "سكر مختزل",
+     "It gets oxidised, so Fehling and Benedict give a coloured precipitate",
+     "بيحصلوه أكسدة، ففهلنج وبندكت بيدّوا راسب ملوّن"
+    ],
+    [
+     "Non-reducing sugar",
+     "سكر غير مختزل",
+     "No oxidation, so the blue colour never changes · sucrose is the only one",
+     "مبيتأكسدش فالأزرق مبيتغيرش · والسكروز هو الوحيد"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Sugar",
+    "Built from"
+   ],
+   "headAr": [
+    "السكر",
+    "بيتبني من"
+   ],
+   "rows": [
+    [
+     "Sucrose",
+     "glucose + fructose · non-reducing",
+     "السكروز",
+     "جلوكوز + فركتوز · غير مختزل"
+    ],
+    [
+     "Lactose",
+     "glucose + galactose · reducing",
+     "اللاكتوز",
+     "جلوكوز + جالاكتوز · مختزل"
+    ],
+    [
+     "Maltose",
+     "glucose + glucose · reducing",
+     "المالتوز",
+     "جلوكوز + جلوكوز · مختزل"
+    ],
+    [
+     "Starch",
+     "a long chain of many sugar units",
+     "النشا",
+     "سلسلة طويلة من وحدات كتير"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Part 2: physical properties",
+   "ar": "الجزء 2: الخواص الفيزيائية"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Shape: crystals, powder, or pieces",
+     "الشكل: بلورات أو بودرة أو قطع"
+    ],
+    [
+     "Colour: yellow, brown, white, yellowish white",
+     "اللون: أصفر أو بني أو أبيض أو أبيض مصفر"
+    ],
+    [
+     "Solubility in cold water: mono and disaccharides dissolve",
+     "الذوبان في الماء البارد: الأحادية والثنائية بتدوب"
+    ],
+    [
+     "Starch is insoluble in cold water or only partly soluble",
+     "النشا مبيدوبش في الماء البارد أو بيدوب جزئيًا"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Part 3: the six chemical tests",
+   "ar": "الجزء 3: الاختبارات الكيميائية الستة"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Test",
+    "It answers"
+   ],
+   "headAr": [
+    "الاختبار",
+    "بيجاوب على"
+   ],
+   "rows": [
+    [
+     "Molish",
+     "Is it a carbohydrate at all?",
+     "موليش",
+     "هل هو كربوهيدرات أصلًا؟"
+    ],
+    [
+     "Iodine",
+     "Is it starch?",
+     "اليود",
+     "هل هو نشا؟"
+    ],
+    [
+     "Fehling and Benedict",
+     "Is it reducing or non-reducing?",
+     "فهلنج وبندكت",
+     "مختزل ولا غير مختزل؟"
+    ],
+    [
+     "Barfoed",
+     "Is it a mono or a disaccharide?",
+     "بارفويد",
+     "أحادي ولا ثنائي؟"
+    ],
+    [
+     "Seliwanoff",
+     "Is it fructose or glucose?",
+     "سيليوانوف",
+     "فركتوز ولا جلوكوز؟"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Molish: 2 mL of the unknown + 1 mL alpha naphthol, then conc. H2SO4 drop by drop on the wall of the tube",
+     "موليش: 2 مل محلول + 1 مل ألفا نفثول، وبعدها حمض كبريتيك مركز قطرة قطرة على جدار الأنبوبة"
+    ],
+    [
+     "Iodine: 2 mL of the unknown + 2 drops of I2",
+     "اليود: 2 مل محلول + نقطتين يود"
+    ],
+    [
+     "Fehling: 2 mL sugar solution + 1 mL F.A and 1 mL F.B, heat in a water bath 2 to 3 minutes",
+     "فهلنج: 2 مل محلول + 1 مل F.A و1 مل F.B، وسخّن في حمام مائي 2 لـ3 دقايق"
+    ],
+    [
+     "Benedict: 2 mL sugar solution + 1 mL Benedict's reagent, heat 2 to 3 minutes",
+     "بندكت: 2 مل محلول + 1 مل كاشف بندكت، وسخّن 2 لـ3 دقايق"
+    ],
+    [
+     "Barfoed: 2 mL Barfoed's reagent + 1 mL sample, heat 2 to 5 minutes",
+     "بارفويد: 2 مل كاشف + 1 مل عينة، وسخّن 2 لـ5 دقايق"
+    ],
+    [
+     "Seliwanoff: the solid unknown + resorcinol + 0.5 mL HCl, heat 2 to 3 minutes",
+     "سيليوانوف: المجهول الصلب + ريزورسينول + 0.5 مل حمض هيدروكلوريك، وسخّن 2 لـ3 دقايق"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs1-molisch.png",
+   "cap": "Molish in real tubes: the violet ring at the junction is the positive result for a carbohydrate.",
+   "capAr": "موليش في أنابيب حقيقية: الحلقة البنفسجية عند السطح الفاصل هي النتيجة الموجبة للكربوهيدرات."
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Test",
+    "Positive result"
+   ],
+   "headAr": [
+    "الاختبار",
+    "النتيجة الموجبة"
+   ],
+   "rows": [
+    [
+     "Molish",
+     "Violet ring: carbohydrate · no ring is negative, so not a carbohydrate",
+     "موليش",
+     "حلقة بنفسجية: كربوهيدرات · ومفيش حلقة يعني سالب مش كربوهيدرات"
+    ],
+    [
+     "Iodine",
+     "Blue or violet: starch · yellow is negative, so mono or disaccharide",
+     "اليود",
+     "أزرق أو بنفسجي: نشا · وأصفر سالب يعني أحادي أو ثنائي"
+    ],
+    [
+     "Fehling and Benedict",
+     "Brown, orange, red or green precipitate: reducing sugar · blue unchanged: sucrose",
+     "فهلنج وبندكت",
+     "راسب بني أو برتقالي أو أحمر أو أخضر: مختزل · والأزرق زي ما هو: سكروز"
+    ],
+    [
+     "Barfoed",
+     "Red precipitate within 2 to 5 minutes: reducing monosaccharide · only after more than 5 minutes: reducing disaccharide · no change: non-reducing",
+     "بارفويد",
+     "راسب أحمر في 2 لـ5 دقايق: أحادي مختزل · بعد أكتر من 5: ثنائي مختزل · مفيش تغيير: غير مختزل"
+    ],
+    [
+     "Seliwanoff",
+     "Cherry-red: fructose · faint pink: glucose",
+     "سيليوانوف",
+     "أحمر كرزي: فركتوز · وردي باهت: جلوكوز"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cs1-reducing.png",
+   "cap": "Fehling and Benedict side by side: blue stays blue for sucrose, and the red-orange precipitate means a reducing sugar.",
+   "capAr": "فهلنج وبندكت جنب بعض: الأزرق يفضل أزرق مع السكروز، والراسب الأحمر البرتقالي يعني سكر مختزل."
+  },
+  {
+   "t": "warn",
+   "en": "A negative result is not a mistake: it only means nothing formed. Say which test was negative and what that means, and never call sucrose reducing.",
+   "ar": "النتيجة السالبة مش غلطة: معناها إن مفيش حاجة اتكوّنت بس. قول أنهي اختبار كان سالب ومعناه إيه، ومتقولش أبدًا إن السكروز مختزل."
+  },
+  {
+   "t": "h",
+   "en": "Part 4: writing the practical sheet",
+   "ar": "الجزء 4: كتابة ورقة العملي"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Physical properties: shape, colour, solubility",
+     "الخواص الفيزيائية: الشكل واللون والذوبان"
+    ],
+    [
+     "A table of the chemical tests: test name, observation, result",
+     "جدول الاختبارات: اسم الاختبار والملاحظة والنتيجة"
+    ],
+    [
+     "The conclusion in one line: the unknown is ...",
+     "الخلاصة في سطر: المجهول هو ..."
+    ],
+    [
+     "Write the observation as you saw it, then the conclusion it proves",
+     "اكتب الملاحظة زي ما شفتها، وبعدها النتيجة اللي بتثبتها"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Unknown 1",
+    "Unknown 2"
+   ],
+   "headAr": [
+    "المجهول 1",
+    "المجهول 2"
+   ],
+   "rows": [
+    [
+     "Powder, white, insoluble in cold water",
+     "Powder, white, soluble in cold water",
+     "بودرة بيضاء مبيدوبش في الماء البارد",
+     "بودرة بيضاء بتدوب في الماء البارد"
+    ],
+    [
+     "Molish: violet ring, a carbohydrate",
+     "Molish: violet ring, a carbohydrate",
+     "موليش: حلقة بنفسجية، كربوهيدرات",
+     "موليش: حلقة بنفسجية، كربوهيدرات"
+    ],
+    [
+     "Iodine: blue, so starch",
+     "Iodine: negative, so mono or disaccharide",
+     "اليود: أزرق، يعني نشا",
+     "اليود: سالب، يعني أحادي أو ثنائي"
+    ],
+    [
+     "Conclusion: the unknown is starch",
+     "Fehling reddish brown and Benedict orange ppt: reducing · Seliwanoff cherry-red: fructose",
+     "الخلاصة: المجهول نشا",
+     "فهلنج بني محمر وبندكت راسب برتقالي: مختزل · سيليوانوف أحمر كرزي: فركتوز"
+    ],
+    [
+     "",
+     "Conclusion: the unknown is fructose",
+     "",
+     "الخلاصة: المجهول فركتوز"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Exam must-know",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Molish",
+     "موليش",
+     "Violet ring means carbohydrate · the general test",
+     "حلقة بنفسجية معناها كربوهيدرات · الاختبار العام"
+    ],
+    [
+     "Iodine",
+     "اليود",
+     "Blue or violet means starch · yellow means mono or disaccharide",
+     "أزرق أو بنفسجي معناه نشا · وأصفر معناه أحادي أو ثنائي"
+    ],
+    [
+     "Sucrose",
+     "السكروز",
+     "The only non-reducing sugar in the file",
+     "السكر الوحيد غير المختزل في الملف"
+    ],
+    [
+     "Barfoed",
+     "بارفويد",
+     "2 to 5 minutes means monosaccharide, more than 5 minutes means disaccharide",
+     "2 لـ5 دقايق أحادي، وأكتر من 5 ثنائي"
+    ],
+    [
+     "Seliwanoff",
+     "سيليوانوف",
+     "Cherry-red is fructose, faint pink is glucose",
+     "أحمر كرزي فركتوز، ووردي باهت جلوكوز"
+    ],
+    [
+     "Starch in cold water",
+     "النشا في الماء البارد",
+     "Insoluble or only partially soluble",
+     "مبيدوبش أو بيدوب جزئيًا"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Reading a negative result as a mistake",
+   "Negative only means nothing formed: state it and say what it proves.",
+   "السالب معناه مفيش حاجة اتكوّنت، اذكره وقول بيثبت إيه."
+  ],
+  [
+   "Calling sucrose reducing",
+   "Sucrose is the only non-reducing sugar in the file.",
+   "السكروز هو السكر الوحيد غير المختزل."
+  ],
+  [
+   "Mixing the Barfoed times",
+   "2 to 5 minutes is a monosaccharide, more than 5 minutes is a disaccharide.",
+   "2 لـ5 أحادي، وأكتر من 5 ثنائي."
+  ],
+  [
+   "Swapping fructose and glucose in Seliwanoff",
+   "Cherry-red is fructose, faint pink is glucose.",
+   "الكرزي فركتوز والوردي الباهت جلوكوز."
+  ],
+  [
+   "Writing the table without observations",
+   "The observation column is what earns the mark; the conclusion follows it.",
+   "عمود الملاحظة هو اللي بياخد الدرجة، والنتيجة بتتبعه."
+  ],
+  [
+   "Forgetting the Seliwanoff acid",
+   "The solid unknown needs resorcinol and 0.5 mL HCl before heating.",
+   "المجهول الصلب محتاج ريزورسينول و0.5 مل حمض قبل التسخين."
+  ]
+ ],
+ "flash": [
+  [
+   "What does a violet ring in Molish mean?",
+   "الحلقة البنفسجية في موليش معناها إيه؟",
+   "A carbohydrate; no ring is negative, so not a carbohydrate.",
+   "كربوهيدرات، ومفيش حلقة يعني سالب مش كربوهيدرات."
+  ],
+  [
+   "Blue or yellow with iodine?",
+   "أزرق ولا أصفر مع اليود؟",
+   "Blue or violet is starch; yellow is mono or disaccharide.",
+   "أزرق أو بنفسجي نشا، وأصفر أحادي أو ثنائي."
+  ],
+  [
+   "Which sugar never reduces?",
+   "أنهي سكر مش بيختزل أبدًا؟",
+   "Sucrose, the only non-reducing sugar in the file.",
+   "السكروز، الوحيد غير المختزل."
+  ],
+  [
+   "How do you tell mono from di with Barfoed?",
+   "إزاي تفرق الأحادي من الثنائي ببارفويد؟",
+   "Red precipitate within 2 to 5 minutes is mono; only after 5 minutes is di.",
+   "راسب أحمر في 2 لـ5 دقايق أحادي، وبعد 5 ثنائي."
+  ],
+  [
+   "Cherry-red or faint pink?",
+   "أحمر كرزي ولا وردي باهت؟",
+   "Cherry-red is fructose, faint pink is glucose.",
+   "الكرزي فركتوز والوردي الباهت جلوكوز."
+  ],
+  [
+   "What are the three parts of the answer sheet?",
+   "إيه تلات أجزاء ورقة الإجابة؟",
+   "Physical properties, the tests table, and the conclusion.",
+   "الخواص الفيزيائية، وجدول الاختبارات، والخلاصة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Carbohydrates are classified as polyhydroxy",
+   "qAr": "الكربوهيدرات بتتصف بأنها عديدة الهيدروكسيل",
+   "opts": [
+    "acids or bases",
+    "esters",
+    "aldehydes or ketones",
+    "ethers"
+   ],
+   "optAr": [
+    "أحماض أو قواعد",
+    "إسترات",
+    "ألدهيدات أو كيتونات",
+    "إيثرات"
+   ],
+   "a": 2,
+   "ex": "The definition names aldehydes or ketones.",
+   "exAr": "التعريف بيقول ألدهيدات أو كيتونات."
+  },
+  {
+   "q": "The general test for carbohydrates is",
+   "qAr": "الاختبار العام للكربوهيدرات هو",
+   "opts": [
+    "Molish",
+    "Iodine",
+    "Barfoed",
+    "Seliwanoff"
+   ],
+   "optAr": [
+    "موليش",
+    "اليود",
+    "بارفويد",
+    "سيليوانوف"
+   ],
+   "a": 0,
+   "ex": "Molish answers only whether it is a carbohydrate.",
+   "exAr": "موليش بيجاوب بس هل هو كربوهيدرات."
+  },
+  {
+   "q": "Starch with iodine gives",
+   "qAr": "النشا مع اليود بيدي",
+   "opts": [
+    "cherry-red",
+    "blue or violet",
+    "faint pink",
+    "yellow"
+   ],
+   "optAr": [
+    "أحمر كرزي",
+    "أزرق أو بنفسجي",
+    "وردي باهت",
+    "أصفر"
+   ],
+   "a": 1,
+   "ex": "The blue-violet colour is the starch-iodine result.",
+   "exAr": "اللون الأزرق البنفسجي هو نتيجة النشا مع اليود."
+  },
+  {
+   "q": "Benedict with no colour change means",
+   "qAr": "بندكت من غير تغير في اللون يعني",
+   "opts": [
+    "lactose",
+    "sucrose",
+    "maltose",
+    "glucose"
+   ],
+   "optAr": [
+    "لاكتوز",
+    "سكروز",
+    "مالتوز",
+    "جلوكوز"
+   ],
+   "a": 1,
+   "ex": "Blue stays blue only with a non-reducing sugar.",
+   "exAr": "الأزرق يفضل أزرق مع السكر غير المختزل بس."
+  },
+  {
+   "q": "Barfoed: red precipitate within 2 to 5 minutes means",
+   "qAr": "بارفويد: راسب أحمر في 2 لـ5 دقايق يعني",
+   "opts": [
+    "starch",
+    "reducing monosaccharide",
+    "reducing disaccharide",
+    "non-reducing sugar"
+   ],
+   "optAr": [
+    "نشا",
+    "أحادي مختزل",
+    "ثنائي مختزل",
+    "غير مختزل"
+   ],
+   "a": 1,
+   "ex": "Disaccharides need more than 5 minutes.",
+   "exAr": "الثنائيات محتاجة أكتر من 5 دقايق."
+  },
+  {
+   "q": "Seliwanoff faint pink means",
+   "qAr": "سيليوانوف وردي باهت يعني",
+   "opts": [
+    "sucrose",
+    "starch",
+    "glucose",
+    "fructose"
+   ],
+   "optAr": [
+    "سكروز",
+    "نشا",
+    "جلوكوز",
+    "فركتوز"
+   ],
+   "a": 2,
+   "ex": "Cherry-red is fructose and faint pink is glucose.",
+   "exAr": "الكرزي فركتوز والوردي الباهت جلوكوز."
+  }
+ ]
 }
 };
