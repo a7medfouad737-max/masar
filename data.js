@@ -31537,5 +31537,449 @@ const LESSONS = {
    "exAr": "الخمس عوامل بيحددوا العائل."
   }
  ]
+},
+"infection-l2": {
+ "titleAr": "مكافحة العدوى — المحاضرة 2",
+ "detail": "Infection Control, Lecture 2, the deep dive into standard precautions: hand hygiene and its moments, PPE and its principles, respiratory hygiene and safe injections, cleaning, disinfection and sterilisation with the sterilisation chart, and blood, body fluids and waste",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Deep dive into standard precautions: the measures that apply to every patient whether or not infection is known. Hand hygiene and its moments, PPE and its principles, respiratory hygiene and safe injections, the cleaning-disinfection-sterilisation ladder with its sterilisation chart, and blood, body fluids and waste.",
+   "ar": "غوص في الاحتياطات القياسية: الإجراءات اللي بتتطبق على كل مريض سواء العدوى معروفة أو مش معروفة. نظافة اليدين ولحظاتها، ومعدات الوقاية ومبادئها، ونظافة التنفس والحقن الآمن، وسلّم التنظيف والتطهير والتعقيم بجدول التعقيم، والدم وسوائل الجسم والمخلفات."
+  },
+  {
+   "t": "h",
+   "en": "Stop 1: standard precautions and hand hygiene",
+   "ar": "المحطة 1: الاحتياطات القياسية ونظافة اليدين"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Standard precautions",
+     "الاحتياطات القياسية",
+     "The basic infection prevention measures that apply to ALL patients, whether or not infection is known or suspected",
+     "إجراءات منع العدوى الأساسية اللي بتتطبق على كل المرضى، سواء العدوى معروفة أو مشتبه بها أو لا"
+    ],
+    [
+     "The four pillars",
+     "الأعمدة الأربعة",
+     "Hand hygiene · PPE · safe handling of medical equipment · environmental cleaning",
+     "نظافة اليدين · معدات الوقاية · التعامل الآمن مع الأدوات · نظافة البيئة"
+    ],
+    [
+     "The main components",
+     "المكونات الرئيسية",
+     "Hand hygiene, PPE, respiratory hygiene, safe injection practices and sharps safety, cleaning and disinfection, and waste management",
+     "نظافة اليدين، ومعدات الوقاية، ونظافة التنفس، والحقن الآمن والأدوات الحادة، والتنظيف والتطهير، وإدارة المخلفات"
+    ],
+    [
+     "Hand hygiene",
+     "نظافة اليدين",
+     "Cleaning the hands to remove or kill microorganisms: one of the most important measures against spread",
+     "تنظيف اليدين لإزالة أو قتل الميكروبات: من أهم الإجراءات ضد الانتشار"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Before and after contact with a patient",
+     "قبل وبعد ملامسة المريض"
+    ],
+    [
+     "Before a clean or aseptic procedure",
+     "قبل إجراء نظيف أو معقم"
+    ],
+    [
+     "After contact with blood or body fluids",
+     "بعد ملامسة الدم أو سوائل الجسم"
+    ],
+    [
+     "After contact with the patient's surroundings",
+     "بعد ملامسة محيط المريض"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Alcohol-based hand rub",
+     "معقم اليدين الكحولي",
+     "Preferred when the hands are not visibly dirty",
+     "الأفضل لما اليدين مش متسختين بشكل واضح"
+    ],
+    [
+     "Soap and water",
+     "الماء والصابون",
+     "Wet, soap, rub palms, backs, between fingers and under nails, then rinse and dry",
+     "بلل، وصابون، وافرك الراحتين والظهر وبين الأصابع وتحت الأظافر، ثم اشطف وجفف"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 2: PPE",
+   "ar": "المحطة 2: معدات الوقاية"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "PPE",
+     "معدات الوقاية الشخصية",
+     "Clothing or equipment worn to protect healthcare workers, laboratory staff and patients from exposure",
+     "ملابس أو معدات بتُلبس لحماية العاملين بالرعاية والمختبرات والمرضى من التعرض"
+    ],
+    [
+     "Gloves and masks",
+     "القفازات والكمامات",
+     "Gloves protect the hands from blood, body fluids, microorganisms and contaminated material; masks protect the mouth and nose",
+     "القفازات بتحمي اليدين من الدم والسوائل والميكروبات والمواد الملوثة، والكمامة بتحمي الفم والأنف"
+    ],
+    [
+     "Eye and face protection",
+     "حماية العين والوجه",
+     "Safety glasses or goggles protect the eyes from splashes and droplets; face shields protect the face and eyes together",
+     "النظارات الواقية بتحمي العين من التناثر والرذاذ، وواقي الوجه بيحمي الوجه والعينين مع بعض"
+    ],
+    [
+     "The full kit",
+     "الطقم الكامل",
+     "Cap, eye protection, mask or respirator, gown or apron, gloves, and boots or shoe covers",
+     "غطاء رأس، وحماية عين، وكمامة أو كمامة تنفسية، ومعطف أو مريلة، وقفازات، وحذاء أو أغطية حذاء"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Select the PPE according to the risk of exposure",
+     "اختر المعدات حسب خطر التعرض"
+    ],
+    [
+     "Put it on correctly before exposure",
+     "ارتدها بشكل صحيح قبل التعرض"
+    ],
+    [
+     "Avoid touching the outer surface while removing it",
+     "تجنب لمس السطح الخارجي أثناء الخلع"
+    ],
+    [
+     "Remove it carefully and perform hand hygiene after",
+     "اخلعها بعناية ونظّف يديك بعدها"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 3: respiratory hygiene and safe injections",
+   "ar": "المحطة 3: نظافة التنفس والحقن الآمن"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Respiratory hygiene",
+     "نظافة الجهاز التنفسي",
+     "Cover the mouth and nose when coughing or sneezing, with a tissue or the bent elbow, put the tissue in the bin, then decontaminate the hands",
+     "غطِّ الفم والأنف عند الكحة أو العطس بمنديل أو بثنية الكوع، وارمِ المنديل في السلة، ثم نظّف يديك"
+    ],
+    [
+     "Safe injection: do",
+     "الحقن الآمن: افعل",
+     "Prepare each injection in a clean dedicated area, and use a new sterile syringe and needle for every injection",
+     "جهّز كل حقنة في منطقة نظيفة مخصصة، واستخدم سرنجة وإبرة معقمتين جديدتين لكل حقنة"
+    ],
+    [
+     "Safe injection: do not",
+     "الحقن الآمن: لا تفعل",
+     "Do not give an injection when the oral route is appropriate, and never re-use syringes or needles",
+     "متعطيش حقنة لما الفموي مناسب، ومتعد استخدام السرنجات أو الإبر"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 4: cleaning, disinfection, sterilisation",
+   "ar": "المحطة 4: التنظيف والتطهير والتعقيم"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Cleaning",
+     "التنظيف",
+     "Removes dirt and organic matter from equipment and surfaces",
+     "بيزيل الأوساخ والمواد العضوية من الأدوات والأسطح"
+    ],
+    [
+     "Sanitisation",
+     "التطهير الصحي",
+     "Reduces the number of bacteria in a specific period of time",
+     "بيقلل عدد البكتيريا في مدة محددة"
+    ],
+    [
+     "Disinfection",
+     "التطهير",
+     "Kills many or most pathogenic microorganisms, but not always all of them and not the spores",
+     "بيقتل معظم الميكروبات الممرضة، لكن مش دايماً كلها ولا الجراثيم المتبوغة"
+    ],
+    [
+     "Sterilisation",
+     "التعقيم",
+     "Destroys or eliminates ALL forms of microbial life, including bacterial spores: the deepest clean",
+     "بيدمّر أو بيزيل كل أشكال الحياة الميكروبية، بما فيها الجراثيم المتبوغة: أعمق نظافة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Method",
+    "Conditions"
+   ],
+   "headAr": [
+    "الطريقة",
+    "الشروط"
+   ],
+   "rows": [
+    [
+     "Moist heat (autoclave)",
+     "121 °C for 15 minutes, kills spores",
+     "حرارة رطبة (أوتوكلاف)",
+     "121 درجة لمدة 15 دقيقة، بتقتل الجراثيم المتبوغة"
+    ],
+    [
+     "Dry heat (hot air oven)",
+     "160 to 170 °C for 2 hours",
+     "حرارة جافة (فرن هوائي)",
+     "160 لـ170 درجة لمدة ساعتين"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Stop 5: blood, body fluids and waste",
+   "ar": "المحطة 5: الدم والسوائل والمخلفات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The rule",
+     "القاعدة",
+     "Treat blood and certain body fluids as potentially infectious, and gear up before contact",
+     "تعامل مع الدم وسوائل معينة كأنها معدية محتملة، وارتدِ معداتك قبل التعامل"
+    ],
+    [
+     "Body fluids",
+     "سوائل الجسم",
+     "Blood, saliva, sweat, tears, urine, stool and others",
+     "الدم واللعاب والعرق والدموع والبول والبراز وغيرها"
+    ],
+    [
+     "Waste management",
+     "إدارة المخلفات",
+     "Healthcare and laboratory waste must be segregated, handled, transported, treated and disposed of properly to prevent infection and environmental contamination",
+     "مخلفات الرعاية والمعامل لازم تتفرز وتُتعامل وتُنقل وتُعالج وتُتخلص منها بشكل صحيح لمنع العدوى والتلوث البيئي"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Standard precautions are not for suspected cases only: they apply to every patient, every time, because the risk is assumed before it is known.",
+   "ar": "الاحتياطات القياسية مش للحالات المشتبه بها بس: بتتطبق على كل مريض وكل مرة، لأن الخطر بيتفترض قبل ما يتعرف."
+  }
+ ],
+ "mistakes": [
+  [
+   "Applying standard precautions only to known cases",
+   "They apply to all patients, every time.",
+   "بتتطبق على كل المرضى وكل مرة."
+  ],
+  [
+   "Using alcohol rub on visibly dirty hands",
+   "Soap and water is for visibly soiled hands.",
+   "الماء والصابون لليدين المتسختين بشكل واضح."
+  ],
+  [
+   "Re-using a needle or syringe",
+   "A new sterile syringe and needle for every injection.",
+   "سرنجة وإبرة معقمتين جديدتين لكل حقنة."
+  ],
+  [
+   "Calling disinfection sterilisation",
+   "Disinfection kills most germs; sterilisation kills all, including spores.",
+   "التطهير بيقتل معظم، والتعقيم بيقتل الكل حتى الجراثيم المتبوغة."
+  ],
+  [
+   "Skipping hand hygiene after removing PPE",
+   "Remove carefully, then clean the hands.",
+   "اخلع بعناية ثم نظّف يديك."
+  ],
+  [
+   "Treating body fluids as harmless",
+   "Treat blood and certain fluids as potentially infectious.",
+   "الدم وسوائل معينة معدية محتملة."
+  ]
+ ],
+ "flash": [
+  [
+   "To whom do standard precautions apply?",
+   "الاحتياطات القياسية بتتطبق على مين؟",
+   "All patients, whether infection is known or not.",
+   "كل المرضى، سواء العدوى معروفة أو لا."
+  ],
+  [
+   "When is alcohol rub preferred?",
+   "امتى المعقم الكحولي أفضل؟",
+   "When the hands are not visibly dirty.",
+   "لما اليدين مش متسختين بشكل واضح."
+  ],
+  [
+   "What are the four PPE principles?",
+   "إيه مبادئ الوقاية الأربعة؟",
+   "Choose by risk, wear before exposure, avoid the outer surface, remove and clean hands.",
+   "اختر حسب الخطر، والبس قبل التعرض، وتجنب السطح الخارجي، واخلع ونظّف يديك."
+  ],
+  [
+   "What does sterilisation kill?",
+   "التعقيم بيقتل إيه؟",
+   "All microbial life, including bacterial spores.",
+   "كل الحياة الميكروبية، حتى الجراثيم المتبوغة."
+  ],
+  [
+   "Autoclave conditions?",
+   "شروط الأوتوكلاف؟",
+   "121 °C for 15 minutes.",
+   "121 درجة لمدة 15 دقيقة."
+  ],
+  [
+   "What is the blood rule?",
+   "إيه قاعدة الدم؟",
+   "Treat it as potentially infectious and gear up first.",
+   "اعتبره معدي محتمل وارتدِ معداتك الأول."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Standard precautions apply to",
+   "qAr": "الاحتياطات القياسية بتتطبق على",
+   "opts": [
+    "all patients",
+    "suspected cases only",
+    "staff only",
+    "known infections only"
+   ],
+   "optAr": [
+    "كل المرضى",
+    "الحالات المشتبه بها فقط",
+    "العاملين فقط",
+    "العدوى المعروفة فقط"
+   ],
+   "a": 0,
+   "ex": "Every patient, every time.",
+   "exAr": "كل مريض وكل مرة."
+  },
+  {
+   "q": "Hand hygiene is needed",
+   "qAr": "نظافة اليدين مطلوبة",
+   "opts": [
+    "after shifts only",
+    "before and after patient contact",
+    "once a day",
+    "when hands look dirty only"
+   ],
+   "optAr": [
+    "بعد الوردية فقط",
+    "قبل وبعد ملامسة المريض",
+    "مرة في اليوم",
+    "لما اليدين يبانوا متسختين بس"
+   ],
+   "a": 1,
+   "ex": "Before and after contact, before aseptic work, after fluids.",
+   "exAr": "قبل وبعد الملامسة، وقبل الإجراء المعقم، وبعد السوائل."
+  },
+  {
+   "q": "Alcohol-based hand rub is preferred when",
+   "qAr": "المعقم الكحولي أفضل لما",
+   "opts": [
+    "hands are not visibly dirty",
+    "hands are soiled with blood",
+    "there is no soap",
+    "gloves are worn"
+   ],
+   "optAr": [
+    "اليدين مش متسختين بشكل واضح",
+    "اليدين فيها دم",
+    "مفيش صابون",
+    "فيه قفازات"
+   ],
+   "a": 0,
+   "ex": "Visible dirt needs soap and water.",
+   "exAr": "الوسخ الواضح محتاج ماء وصابون."
+  },
+  {
+   "q": "Sterilisation destroys",
+   "qAr": "التعقيم بيدمّر",
+   "opts": [
+    "most germs only",
+    "all microbial life including spores",
+    "bacteria only",
+    "dirt only"
+   ],
+   "optAr": [
+    "معظم الجراثيم فقط",
+    "كل الحياة الميكروبية حتى الجراثيم المتبوغة",
+    "البكتيريا فقط",
+    "الأوساخ فقط"
+   ],
+   "a": 1,
+   "ex": "Nothing survives sterilisation.",
+   "exAr": "مفيش حاجة بتنجو من التعقيم."
+  },
+  {
+   "q": "The autoclave works at",
+   "qAr": "الأوتوكلاف بيشتغل على",
+   "opts": [
+    "100 °C for 5 minutes",
+    "60 °C for an hour",
+    "160 °C for 2 hours",
+    "121 °C for 15 minutes"
+   ],
+   "optAr": [
+    "100 درجة لمدة 5 دقايق",
+    "60 درجة لمدة ساعة",
+    "160 درجة لمدة ساعتين",
+    "121 درجة لمدة 15 دقيقة"
+   ],
+   "a": 3,
+   "ex": "Moist heat, 121 for 15 minutes.",
+   "exAr": "حرارة رطبة 121 لمدة 15 دقيقة."
+  },
+  {
+   "q": "For every injection you must use",
+   "qAr": "لكل حقنة لازم تستخدم",
+   "opts": [
+    "a disinfected needle",
+    "whichever is available",
+    "the same syringe",
+    "a new sterile needle and syringe"
+   ],
+   "optAr": [
+    "إبرة مطهرة",
+    "اللي متاح",
+    "نفس السرنجة",
+    "إبرة وسرنجة معقمتين جديدتين"
+   ],
+   "a": 3,
+   "ex": "Never reuse.",
+   "exAr": "ممنوع إعادة الاستخدام."
+  }
+ ]
 }
 };
