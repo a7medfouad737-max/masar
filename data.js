@@ -25854,5 +25854,603 @@ const LESSONS = {
    "exAr": "وعشان كده مش متساوية في كل الأحوال."
   }
  ]
+},
+"quality-l3": {
+ "titleAr": "مدخل إلى علم الجودة — المحاضرة 3",
+ "detail": "Introduction to Quality, Lecture 3, Mission Planet Quality: the meaning of quality and the four pioneer definitions, the seven dimensions of PRDSAFQ, the six principles and the quality policy, the university glossary, the maps from plan to vision and the accreditation journey",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Mission Planet Quality: six planets, one idea each. What quality means and the four pioneer definitions, the seven dimensions behind PRDSAFQ, the six principles and the quality policy, the university's glossary of terms, the maps from plan to vision, and the accreditation journey.",
+   "ar": "مهمة كوكب الجودة: ستة كواكب، فكرة في كل واحد. معنى الجودة وتعريفات الرواد الأربعة، والأبعاد السبعة في كلمة PRDSAFQ، والمبادئ الستة وسياسة الجودة، وقاموس مصطلحات الجامعة، والخرائط من الخطة للرؤية، ورحلة الاعتماد."
+  },
+  {
+   "t": "h",
+   "en": "Planet 1: what quality means",
+   "ar": "الكوكب 1: يعني إيه جودة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "The everyday view",
+     "النظرة الشائعة",
+     "Many people take quality to mean good grade or original material: the how, not the how many",
+     "كتير بيفهموا الجودة على أنها النوعية الجيدة أو الخامة الأصلية: الكيف مش الكم"
+    ],
+    [
+     "Feigenbaum 1956",
+     "فيجنبوم 1956",
+     "Total customer satisfaction",
+     "الرضا التام للعميل"
+    ],
+    [
+     "Crosby 1979",
+     "كروسبي 1979",
+     "Conformance with requirements",
+     "المطابقة مع المتطلبات"
+    ],
+    [
+     "Juran 1989",
+     "جوران 1989",
+     "Accuracy of use as the beneficiary sees it",
+     "دقة الاستخدام كما يراها المستفيد"
+    ],
+    [
+     "Deming 1986",
+     "ديمنج 1986",
+     "Meeting the customer's requirements as they wish and want",
+     "تحقيق متطلبات العميل لما يرغب ويريد"
+    ],
+    [
+     "The combined definition",
+     "التعريف الجامع",
+     "Quality is meeting the customer's needs and reasonable expectations",
+     "الجودة هي تلبية احتياجات العميل وتوقعاته المعقولة"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The customer expects a certain performance",
+     "العميل بيتوقع أداءً معيناً"
+    ],
+    [
+     "The product delivers an actual performance",
+     "المنتج بيقدّم أداءً فعلياً"
+    ],
+    [
+     "Compare the two and judge: quality or poor quality",
+     "قارن الاتنين واحكم: جودة أو رداءة"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The judgement comes from the customer's side, not the factory's. Juran looks at use, Deming looks at desire, and both put the customer's eye on the product.",
+   "ar": "الحكم بيطلع من ناحية العميل مش من ناحية المصنع. جوران بينظر للاستخدام وديمنج للرغبة، والاتنين بيحطوا عين العميل على المنتج."
+  },
+  {
+   "t": "h",
+   "en": "Planet 2: the seven dimensions",
+   "ar": "الكوكب 2: الأبعاد السبعة"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "P · Performance",
+     "الأداء",
+     "How well the product does the functions required of it",
+     "مدى قدرة المنتج على القيام بالوظائف المطلوبة"
+    ],
+    [
+     "R · Reliability",
+     "الصلاحية",
+     "The longest time the product stays fit for use",
+     "أقصى مدة يظل فيها المنتج صالحاً للاستخدام"
+    ],
+    [
+     "D · Durability",
+     "الصمود",
+     "The longest life the product can live",
+     "أقصى مدة يمكن أن يعيشها المنتج"
+    ],
+    [
+     "S · Serviceability",
+     "خدمة المنتج",
+     "How easily the product is repaired and brought back to work",
+     "مدى سهولة إصلاح المنتج وإعادته لحالته"
+    ],
+    [
+     "A · Aesthetics",
+     "المظهر",
+     "How elegant and attractive the product is",
+     "مدى أناقة المنتج وجاذبيته"
+    ],
+    [
+     "F · Features",
+     "المزايا",
+     "The ability to add new functions that update and develop the product",
+     "إمكانية إضافة وظائف جديدة لتحديث المنتج وتطويره"
+    ],
+    [
+     "Q · Perceived quality",
+     "السمعة",
+     "The reputation of the company that made the product",
+     "سمعة الشركة المصنّعة للمنتج"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Conformance to standards",
+     "الالتزام بالمواصفات",
+     "The factory commits to the standard specifications, so the consumer's requirements are met before the product is launched",
+     "المصنع بيلتزم بالمواصفات القياسية، فتتحقق متطلبات المستهلك قبل طرح المنتج"
+    ],
+    [
+     "Total quality management",
+     "إدارة الجودة الشاملة",
+     "Applying quality to every employee in the institution, which lowers expected costs and raises profitability",
+     "تطبيق الجودة على كل موظفي المؤسسة، وده بيقلل التكاليف المتوقعة ويزيد الربحية"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Planet 3: the six principles and the policy",
+   "ar": "الكوكب 3: المبادئ الستة والسياسة"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Quality is a cumulative, continuous process",
+     "الجودة عملية تراكمية متواصلة"
+    ],
+    [
+     "Quality is teamwork that every employee takes part in",
+     "الجودة عمل جماعي يشارك فيه كل العاملين"
+    ],
+    [
+     "Quality covers every aspect of the institution",
+     "الجودة تشمل جميع نواحي المؤسسة"
+    ],
+    [
+     "The beneficiaries decide whether quality is effective",
+     "المستفيدون هم من يقرّرون فاعلية الجودة"
+    ],
+    [
+     "Quality improves when employees are given the authority to find and solve problems",
+     "الجودة بتتحسن لما نمنح العاملين صلاحيات لتحديد المشكلات وحلها"
+    ],
+    [
+     "Collective management at every level is the engine of total quality",
+     "الإدارة الجماعية بكل مستوياتها هي قاطرة الجودة الشاملة"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Quality policy",
+     "سياسة الجودة",
+     "A declaration of the institution's intentions towards quality, announced formally by top management · it frames the quality objectives and their review",
+     "إعلان نوايا المؤسسة تجاه الجودة تعلنه الإدارة العليا رسمياً · وبيكوّن إطاراً لأهداف الجودة ومراجعتها"
+    ],
+    [
+     "Why it matters",
+     "أهميتها",
+     "The institution uses its resources within that frame, and the results written into the policy are the ones that must be achieved",
+     "المؤسسة بتستغل مواردها في الإطار ده، والنتائج المكتوبة في السياسة هي اللي لازم تتحقق"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Planet 4: the glossary",
+   "ar": "الكوكب 4: قاموس المصطلحات"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Quality",
+     "الجودة",
+     "The degree to which the customer's expectations are met, or what was agreed with them",
+     "درجة تحقيق ما يتوقعه العميل، أو ما اتفقنا عليه معه"
+    ],
+    [
+     "Quality management system",
+     "نظام إدارة الجودة",
+     "Setting a quality policy and objectives, then achieving them, to lead the institution",
+     "نضع سياسة وأهدافاً للجودة ثم نحققها لنقود المؤسسة"
+    ],
+    [
+     "Quality control",
+     "ضبط الجودة",
+     "Part of quality management: meeting the quality standards",
+     "جزء من إدارة الجودة همه تلبية معايير الجودة"
+    ],
+    [
+     "Quality improvement",
+     "تحسين الجودة",
+     "Part of quality management: increasing and raising our ability to reach the standards continuously",
+     "جزء من إدارة الجودة همه زيادة قدرتنا على بلوغ المعايير والارتقاء بها"
+    ],
+    [
+     "Quality planning",
+     "تخطيط الجودة",
+     "Part of quality management: setting the quality objectives and describing the means to reach them",
+     "جزء من إدارة الجودة همه وضع أهداف الجودة ووصف وسائل بلوغها"
+    ],
+    [
+     "Quality assurance",
+     "ضمان الجودة",
+     "The means by which we confirm that the academic standards derived from the mission are set and met, and that learning, research and community opportunities are suitable",
+     "وسيلة نتأكد بها أن المعايير الأكاديمية المشتقة من الرسالة حُددت وتحققت، وأن فرص التعلم والبحث والمشاركة ملائمة"
+    ],
+    [
+     "Accreditation",
+     "الاعتماد",
+     "The body's acknowledgement that the institution or programme has reached a defined standard level, and has effective systems for assuring and improving quality",
+     "إقرار الهيئة بأن المؤسسة أو البرنامج بلغ مستوى معيارياً محدداً، وعنده نظم فعالة لضمان الجودة وتحسينها"
+    ],
+    [
+     "Subject and academic accreditation",
+     "الاعتماد التخصصي والأكاديمي",
+     "Subject accreditation looks at each specialised academic programme on its own; academic accreditation confirms the programmes reached the required level of efficiency and quality",
+     "التخصصي بيهتم بكل برنامج أكاديمي لوحده، والأكاديمي بيعترف بأن البرامج وصلت للحد المطلوب"
+    ],
+    [
+     "Mission and vision",
+     "الرسالة والرؤية",
+     "The mission is the institution's declared constitution, its task and targeted outcomes; the vision is its image, ambitions and long-term goals",
+     "الرسالة دستور المؤسسة المعلن ومهمتها ومخرجاتها، والرؤية صورتها وطموحاتها وأهدافها البعيدة"
+    ],
+    [
+     "Credibility and criterion",
+     "المصداقية والمعيار",
+     "Credibility is the institution's ability to honour its obligations to its students; a criterion is the basis something is measured against",
+     "المصداقية قدرة المؤسسة على الوفاء بالتزاماتها، والمعيار الأساس اللي بيقاس عليه"
+    ],
+    [
+     "NARS and ARS",
+     "المعايير القومية والمرجعية",
+     "NARS are the national academic reference standards with the minimum knowledge and skills a graduate should gain; ARS are the reference points a programme's quality is measured against",
+     "القومية فيها الحد الأدنى من المعرفة والمهارات للخريج، والمرجعية نقاط نقارن بها جودة البرنامج"
+    ],
+    [
+     "Site visit",
+     "الزيارة الميدانية",
+     "A visit by outside reviewers to confirm the self-study the institution submitted is accurate",
+     "زيارة من مراجعين خارجيين للتأكد من صحة الدراسة الذاتية"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Programme and ILOs",
+     "البرنامج والمخرجات",
+     "An educational programme is the set of courses a student studies for a degree; the ILOs are the knowledge, understanding and skills the institution wants students to gain, written as outcomes not as a syllabus",
+     "البرنامج مجموعة مقررات لنيل درجة، والمخرجات هي المعرفة والمهارات المطلوب اكتسابها، وتُصاغ كنتائج مش كمنهج"
+    ],
+    [
+     "Course file",
+     "ملف المقرر",
+     "The file the teacher keeps to follow the course: description, term activities, student survey, exam results, pass or withdrawal",
+     "ملف بيعده القائم بالتدريس: التوصيف وأنشطة الفصل والاستطلاع ونتائج الامتحانات"
+    ],
+    [
+     "Graduate attributes and work environment",
+     "مواصفات الخريج وبيئة العمل",
+     "The attributes a graduate must carry: knowledge, concepts and professional and ethical skills; the work environment is the place and conditions around the job",
+     "صفات لازم تتوافر في الخريج: معلومات ومفاهيم ومهارات مهنية وأخلاقية، وبيئة العمل هي المكان والظروف المحيطة"
+    ],
+    [
+     "Process capability and peer reviewer",
+     "قدرة العملية والمراجع النظير",
+     "Process capability is a statistical measure of how well a process meets its requirements; a peer reviewer is someone from the same profession but outside the institution",
+     "قدرة العملية مقياس إحصائي للوفاء بالمتطلبات، والمراجع النظير من نفس المهنة لكن من خارج المؤسسة"
+    ],
+    [
+     "Plan and strategy",
+     "الخطة والاستراتيجية",
+     "A plan is a sequence of activities with a time ceiling that serves the mission then the vision; strategy is the art of using the means to reach the goals; strategic planning is the systematic process that adopts them",
+     "الخطة أنشطة بسقف زمني تخدم الرسالة ثم الرؤية، والاستراتيجية فن استخدام الوسائل، والتخطيط الاستراتيجي العملية المنهجية"
+    ],
+    [
+     "Assessment and evaluation",
+     "التقييم والتقويم",
+     "Assessment is a qualitative judgement on the quality of performance, aimed at future improvement; evaluation collects and analyses data, then issues the ruling: continue and develop, or stop",
+     "التقييم حكم كيفي هدفه التحسين، والتقويم تجميع بيانات وتحليلها ثم إصدار الحكم"
+    ],
+    [
+     "Stakeholders and strategic objectives",
+     "المستفيدون والأهداف الاستراتيجية",
+     "Stakeholders are the parties with a legitimate interest: students, graduates, staff, boards, employers, sponsors; strategic objectives come out of the mission and set the medium-term direction",
+     "المستفيدون: طلبة وخريجون وهيئة تدريس ومجالس وجهات توظيف ورعاة، والأهداف الاستراتيجية تخرج من الرسالة وتحدد الاتجاه المتوسط"
+    ],
+    [
+     "Benchmarking",
+     "المقارنة المرجعية",
+     "Comparing performance with high-performing organisations",
+     "مقارنة الأداء بمنظمات عالية الأداء"
+    ],
+    [
+     "TQM and the annual report",
+     "الجودة الشاملة والتقرير السنوي",
+     "TQM is a continuous means that includes every component and every person; the annual report is the college's yearly self-assessment report built on its programmes' reports",
+     "الجودة الشاملة وسيلة مستمرة تضم كل مكون وكل فرد، والتقرير السنوي تقرير التقييم الذاتي السنوي"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Planet 5: the maps",
+   "ar": "الكوكب 5: الخرائط"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The plan and its successive activities",
+     "الخطة وأنشطتها المتتالية"
+    ],
+    [
+     "The defined objectives are achieved",
+     "تتحقق الأهداف المحددة"
+    ],
+    [
+     "The mission is achieved",
+     "فتتحقق الرسالة"
+    ],
+    [
+     "And in the end the vision is achieved",
+     "وفي النهاية تتحقق الرؤية"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The institution runs a self-study: strengths, weaknesses, improvement",
+     "المؤسسة بتجري دراسة ذاتية: قوة وضعف وتحسين"
+    ],
+    [
+     "It applies for accreditation and submits the study",
+     "بتتقدم للاعتماد وتقدم دراستها"
+    ],
+    [
+     "Outside reviewers visit the site to confirm it",
+     "مراجعون خارجيون بيزوروا الموقع للتأكد"
+    ],
+    [
+     "The body rules that the requirements are met",
+     "الهيئة بتقرّ استيفاء المتطلبات"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Assessment",
+    "Evaluation"
+   ],
+   "headAr": [
+    "التقييم",
+    "التقويم"
+   ],
+   "rows": [
+    [
+     "A qualitative judgement on the quality of performance across the institution",
+     "Collecting and analysing the data, then issuing the ruling",
+     "حكم كيفي على جودة الأداء في كل الأنشطة",
+     "تجميع البيانات وتحليلها ثم إصدار الحكم"
+    ],
+    [
+     "Its aim is continuous future improvement",
+     "Its outcome is continue and develop, or stop",
+     "هدفه التحسين المستمر مستقبلاً",
+     "نتيجته الاستمرار والتطوير أو الإيقاف"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Taking quality to mean expensive material only",
+   "The customer and their expectations are the judge, and quality has seven dimensions.",
+   "العميل وتوقعاته هم الحكم، وللجودة سبعة أبعاد."
+  ],
+  [
+   "Giving Juran's definition to Crosby",
+   "Crosby is conformance to requirements; accuracy of use is Juran.",
+   "كروسبي المطابقة مع المتطلبات، ودقة الاستخدام لجوران."
+  ],
+  [
+   "Mixing assessment with evaluation",
+   "Assessment judges performance; evaluation collects and analyses, then rules.",
+   "التقييم يحكم على الأداء، والتقويم يجمع ويحلل ثم يحكم."
+  ],
+  [
+   "Saying quality is one department's job",
+   "Quality is collective and covers every part of the institution.",
+   "الجودة جماعية وتشمل كل نواحي المؤسسة."
+  ],
+  [
+   "Treating the mission as a plan",
+   "The mission is the declared constitution; the plan is the activities that serve it.",
+   "الرسالة دستور معلن، والخطة أنشطة تخدمها."
+  ],
+  [
+   "Reading accreditation as a price tag",
+   "Accreditation is the body's acknowledgement of a defined standard level.",
+   "الاعتماد إقرار الهيئة ببلوغ مستوى معياري محدد."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the combined definition of quality?",
+   "إيه التعريف الجامع للجودة؟",
+   "Meeting the customer's needs and reasonable expectations.",
+   "تلبية احتياجات العميل وتوقعاته المعقولة."
+  ],
+  [
+   "What does PRDSAFQ stand for?",
+   "كلمة PRDSAFQ معناها إيه؟",
+   "Performance, reliability, durability, serviceability, aesthetics, features, perceived quality.",
+   "الأداء والصلاحية والصمود وخدمة المنتج والمظهر والمزايا والسمعة."
+  ],
+  [
+   "How many quality principles are there?",
+   "كام مبدأ للجودة؟",
+   "Six, and the first is that quality is cumulative and continuous.",
+   "ستة، وأولها أن الجودة عملية تراكمية متواصلة."
+  ],
+  [
+   "Who announces the quality policy?",
+   "مين بيعلن سياسة الجودة؟",
+   "Top management, formally.",
+   "الإدارة العليا رسمياً."
+  ],
+  [
+   "What happens in a site visit?",
+   "بيحصل إيه في الزيارة الميدانية؟",
+   "Outside reviewers confirm the self-study is accurate.",
+   "مراجعون خارجيون بيتأكدوا من صحة الدراسة الذاتية."
+  ],
+  [
+   "What is the ambition ladder?",
+   "إيه سلّم الطموح؟",
+   "Plan, then objectives, then mission, then vision.",
+   "خطة ثم أهداف ثم رسالة ثم رؤية."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Conformance with requirements is the definition of",
+   "qAr": "المطابقة مع المتطلبات تعريف",
+   "opts": [
+    "Deming",
+    "Crosby",
+    "Feigenbaum",
+    "Juran"
+   ],
+   "optAr": [
+    "ديمنج",
+    "كروسبي",
+    "فيجنبوم",
+    "جوران"
+   ],
+   "a": 1,
+   "ex": "Crosby 1979.",
+   "exAr": "كروسبي 1979."
+  },
+  {
+   "q": "Which dimension is the longest time the product stays fit for use?",
+   "qAr": "أنهي بُعد هو أقصى مدة يظل المنتج صالحاً للاستخدام؟",
+   "opts": [
+    "aesthetics",
+    "features",
+    "reliability",
+    "durability"
+   ],
+   "optAr": [
+    "المظهر",
+    "المزايا",
+    "الصلاحية",
+    "الصمود"
+   ],
+   "a": 2,
+   "ex": "Reliability is fitness for use over time.",
+   "exAr": "الصلاحية هي صلاحية الاستخدام عبر الزمن."
+  },
+  {
+   "q": "The letter A in PRDSAFQ means",
+   "qAr": "حرف A في PRDSAFQ يعني",
+   "opts": [
+    "durability",
+    "perceived quality",
+    "performance",
+    "aesthetics"
+   ],
+   "optAr": [
+    "الصمود",
+    "السمعة",
+    "الأداء",
+    "المظهر"
+   ],
+   "a": 3,
+   "ex": "A is aesthetics, the elegance and attraction of the product.",
+   "exAr": "A هي المظهر، أناقة المنتج وجاذبيته."
+  },
+  {
+   "q": "Which is not one of the six quality principles?",
+   "qAr": "أنهي واحد مش من المبادئ الستة؟",
+   "opts": [
+    "quality is one department's responsibility",
+    "beneficiaries decide whether it is effective",
+    "quality is teamwork",
+    "quality is a cumulative continuous process"
+   ],
+   "optAr": [
+    "الجودة مسؤولية قسم واحد",
+    "المستفيدون يقررون الفاعلية",
+    "الجودة عمل جماعي",
+    "الجودة عملية تراكمية"
+   ],
+   "a": 0,
+   "ex": "Quality covers every part of the institution.",
+   "exAr": "الجودة تشمل كل نواحي المؤسسة."
+  },
+  {
+   "q": "Who carries out the site visit?",
+   "qAr": "مين بيجري الزيارة الميدانية؟",
+   "opts": [
+    "the exam committee",
+    "outside reviewers",
+    "the programme's students",
+    "the institution's own management"
+   ],
+   "optAr": [
+    "لجنة الامتحانات",
+    "مراجعون خارجيون",
+    "طلاب البرنامج",
+    "إدارة المؤسسة"
+   ],
+   "a": 1,
+   "ex": "Outside reviewers confirm the self-study.",
+   "exAr": "مراجعون خارجيون بيتأكدوا من الدراسة الذاتية."
+  },
+  {
+   "q": "Benchmarking means",
+   "qAr": "المقارنة المرجعية تعني",
+   "opts": [
+    "choosing the team leader",
+    "preparing the exam",
+    "comparing performance with high-performing organisations",
+    "writing the annual report"
+   ],
+   "optAr": [
+    "اختيار قائد الفريق",
+    "إعداد الامتحان",
+    "مقارنة الأداء بمنظمات عالية الأداء",
+    "كتابة التقرير السنوي"
+   ],
+   "a": 2,
+   "ex": "It is a comparison against the best performers.",
+   "exAr": "مقارنة مع الأفضل أداءً."
+  }
+ ]
 }
 };
