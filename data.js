@@ -3760,12 +3760,12 @@ const LESSONS = {
    {
     "t": "steps",
     "items": [
-     ["1. Water bath setup: tie fishing line to each block, hang them in the flask with 250 ml water and boiling beads, keep them off the bottom and walls, and heat to boiling.", "1. تجهيز حمام المية: اربط خيط صنارة في كل قطعة، علّقهم في الدورق مع 250 مل مية وخرز غليان، خلّيهم مش لامسين القاع ولا الجوانب، وسخّن لحد الغليان."],
-     ["2. Calorimeter preparation: assemble the two beakers with the felt insulation, measure 150 ml (150 g) of room-temperature water, pour it in the inner beaker and seal the lid.", "2. تجهيز المسعر: ركّب الكوبايتين مع لباد العزل، قيس 150 مل (150 جم) مية بحرارة الأوضة، صبّها في الكوباية الجوانية واقفل الغطا."],
-     ["3. Baseline temperature: put the sensor in the water, run measureApp at 1 Hz, and record until T water stays constant for at least 100 seconds.", "3. قياس الحرارة الأساسية: حط المجس في المية، شغّل measureApp على 1 هرتز، وسجّل لحد ما T water تثبت 100 ثانية على الأقل."],
-     ["4. Thermal transfer: quickly move one hot block from the boiling bath into the calorimeter and close the lid immediately.", "4. نقل الحرارة: انقل بسرعة قطعة سخنة من حمام الغليان للمسعر واقفل الغطا فورًا."],
-     ["5. Equilibrium recording: stir gently with the agitator rod and watch the temperature until it peaks at T mixture, then save the graph.", "5. تسجيل الاتزان: حرّك بهدوء بقضيب التقليب وراقب الحرارة لحد ما توصل لأعلى قيمة T mixture، وبعدين احفظ الرسم."],
-     ["6. Repetition: repeat the same steps for the other two metals.", "6. التكرار: كرّر نفس الخطوات مع المعدنين التانيين."]
+     ["Water bath setup: tie fishing line to each block, hang them in the flask with 250 ml water and boiling beads, keep them off the bottom and walls, and heat to boiling.", "تجهيز حمام المية: اربط خيط صنارة في كل قطعة، علّقهم في الدورق مع 250 مل مية وخرز غليان، خلّيهم مش لامسين القاع ولا الجوانب، وسخّن لحد الغليان."],
+     ["Calorimeter preparation: assemble the two beakers with the felt insulation, measure 150 ml (150 g) of room-temperature water, pour it in the inner beaker and seal the lid.", "تجهيز المسعر: ركّب الكوبايتين مع لباد العزل، قيس 150 مل (150 جم) مية بحرارة الأوضة، صبّها في الكوباية الجوانية واقفل الغطا."],
+     ["Baseline temperature: put the sensor in the water, run measureApp at 1 Hz, and record until T water stays constant for at least 100 seconds.", "قياس الحرارة الأساسية: حط المجس في المية، شغّل measureApp على 1 هرتز، وسجّل لحد ما T water تثبت 100 ثانية على الأقل."],
+     ["Thermal transfer: quickly move one hot block from the boiling bath into the calorimeter and close the lid immediately.", "نقل الحرارة: انقل بسرعة قطعة سخنة من حمام الغليان للمسعر واقفل الغطا فورًا."],
+     ["Equilibrium recording: stir gently with the agitator rod and watch the temperature until it peaks at T mixture, then save the graph.", "تسجيل الاتزان: حرّك بهدوء بقضيب التقليب وراقب الحرارة لحد ما توصل لأعلى قيمة T mixture، وبعدين احفظ الرسم."],
+     ["Repetition: repeat the same steps for the other two metals.", "التكرار: كرّر نفس الخطوات مع المعدنين التانيين."]
     ]
    },
    {
