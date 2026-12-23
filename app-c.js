@@ -12,6 +12,7 @@
     let s = {};
     try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
     s.done = s.done || {}; s.quiz = s.quiz || {}; s.cards = s.cards || {}; s.visits = s.visits || [];
+    s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null;
     if (!s.visits.includes(today())) { s.visits.push(today()); }
     return s;
   }
@@ -220,6 +221,7 @@
       host.insertBefore(sec, foot || null);
     }
     wireSearch();
+    homeExtras();
   }
 
   function stat(k, v, barPct, color) {
@@ -618,13 +620,287 @@
     upd();
   }
 
+
+  /* ================= المرحلة ج: المذاكرة (١٩–٢٧) ================= */
+  const unsureList = () => Object.keys(S.unsure).map(k => S.unsure[k]);
+
+  function badgeDefs() {
+    const doneN = Object.keys(S.done).length;
+    const anySubj = SUBJECTS.some(sb => { const fs = filesOf(sb.id); return fs.length && fs.every(f => S.done[f.id]); });
+    const perfect = Object.keys(S.quiz).some(k => (S.quiz[k].best || 0) >= 100);
+    return [
+      { id: 'subj', name: 'خلصت مادة كاملة', got: anySubj, icon: '🏆' },
+      { id: 'ten', name: 'خلصت ١٠ دروس', got: doneN >= 10, icon: '🔟' },
+      { id: 'perfect', name: 'جبت ١٠/١٠ في كويز', got: perfect, icon: '🎯' }
+    ];
+  }
+  function badgesHTML() {
+    return badgeDefs().map(b => `<div class="badge${b.got ? ' got' : ''}"><span class="bi">${b.icon}</span><span class="bn">${b.name}</span><span class="bs">${b.got ? 'واخدها' : 'لسه'}</span></div>`).join('');
+  }
+
+  /* مش فاهم */
+  function unsureBtn(key, label) {
+    const on = !!S.unsure[key];
+    return `<button class="ubtn${on ? ' on' : ''}" data-key="${key}" data-label="${label.replace(/"/g, '&quot;')}">${on ? '✓ علّمتها مش فاهم' : 'مش فاهم'}</button>`;
+  }
+  function wireUnsure(host) {
+    host.querySelectorAll('.ubtn').forEach(b => b.onclick = ev => {
+      ev.stopPropagation();
+      const k = b.dataset.key;
+      if (S.unsure[k]) delete S.unsure[k];
+      else S.unsure[k] = { key: k, label: b.dataset.label, id: qs('id') || '', ts: Date.now() };
+      save();
+      b.classList.toggle('on');
+      b.textContent = b.classList.contains('on') ? '✓ علّمتها مش فاهم' : 'مش فاهم';
+      updateDock();
+    });
+  }
+
+  /* كويز سريع في آخر الدرس */
+  function quickQuizHTML(f, L) {
+    const Q = L.quiz || [];
+    if (Q.length < 2) return '';
+    const n = Q.length;
+    const idxs = n >= 3 ? [0, Math.floor(n / 2), n - 1] : [0, 1];
+    const pick = [...new Set(idxs)];
+    const rec = (S.quiz[f.id] || {}).quick || null;
+    return `<div class="qk reveal" id="qk">
+      <div class="section-head v4"><h2>كويز سريع</h2><span>${ar(pick.length)} أسئلة · النتيجة فورًا</span></div>
+      <div class="qk-body" id="qkBody" data-q='${JSON.stringify(pick)}'></div>
+      ${rec ? `<div class="qk-prev">أعلى نتيجة في الكويز السريع: <b>${ar(rec)}%</b></div>` : ''}
+    </div>`;
+  }
+  function wireQuickQuiz(f, L) {
+    const host = document.getElementById('qkBody');
+    if (!host) return;
+    const pick = JSON.parse(host.dataset.q);
+    const Q = pick.map(i => L.quiz[i]);
+    let i = 0, score = 0, answered = false;
+    function paint() {
+      if (i >= Q.length) {
+        const p = Math.round(score / Q.length * 100);
+        const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
+        rec.quick = Math.max(rec.quick || 0, p);
+        S.quiz[f.id] = rec; save();
+        host.innerHTML = `<div class="qk-score"><b>${ar(score)}/${ar(Q.length)}</b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
+          <button class="btn ghost" id="qkAgain" style="width:100%;margin-top:10px">أعِد الكويز السريع</button>`;
+        document.getElementById('qkAgain').onclick = () => { i = 0; score = 0; paint(); };
+        return;
+      }
+      const q = Q[i];
+      host.innerHTML = `<div class="qk-q"><span class="qk-n">${ar(i + 1)}/${ar(Q.length)}</span>
+        <b><bdi dir="ltr">${q.q}</bdi></b><i><bdi dir="rtl">${q.qAr || ''}</bdi></i></div>
+        <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
+      host.querySelectorAll('.qk-opt').forEach(b => b.onclick = () => {
+        if (answered) return; answered = true;
+        const k = +b.dataset.k, ok = k === q.a;
+        if (ok) score++;
+        host.querySelectorAll('.qk-opt').forEach((x, j) => { x.disabled = true; if (j === q.a) x.classList.add('correct'); else if (j === k) x.classList.add('wrong'); });
+        setTimeout(() => { answered = false; i++; paint(); }, 700);
+      });
+    }
+    paint();
+  }
+
+  /* وقفة ٣٠ ثانية */
+  function wirePause(f, L) {
+    const btn = document.getElementById('pauseBtn');
+    if (!btn) return;
+    btn.onclick = () => {
+      const items = (L.flash || []).slice(0, 3);
+      const ov = document.createElement('div');
+      ov.className = 'pause-ov';
+      ov.innerHTML = `<div class="pause-card">
+        <div class="pause-t">وقفة ٣٠ ثانية · <b id="psec">30</b> ث</div>
+        <div class="pause-list">${items.map(c => `<div class="pause-i"><b><bdi dir="ltr">${c[0]}</bdi></b><span><bdi dir="ltr">${c[1]}</bdi></span>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>`).join('')}</div>
+        <button class="btn" id="pclose" style="width:100%">رجعت أركز</button>
+      </div>`;
+      document.body.appendChild(ov);
+      let t = 30;
+      const tick = setInterval(() => {
+        t--; const el = document.getElementById('psec'); if (el) el.textContent = ar(t);
+        if (t <= 0) { clearInterval(tick); }
+      }, 1000);
+      document.getElementById('pclose').onclick = () => { clearInterval(tick); ov.remove(); };
+      ov.onclick = e => { if (e.target === ov) { clearInterval(tick); ov.remove(); } };
+    };
+  }
+
+  /* مؤقت ٢٥ / ٥ */
+  function updateDock() {
+    const c = document.getElementById('unsureCount');
+    if (c) c.textContent = ar(unsureList().length);
+  }
+  function buildDock() {
+    if (document.getElementById('dock')) return;
+    const d = document.createElement('div');
+    d.id = 'dock';
+    d.className = 'dock';
+    d.innerHTML = `
+      <button class="dock-b" id="timerBtn" title="مؤقت مذاكرة ٢٥/٥"><span>⏱</span><i id="timerTxt">٢٥:٠٠</i></button>
+      <a class="dock-b" href="quickreview.html" title="مراجعة سريعة"><span>👎</span><i id="unsureCount">0</i></a>
+      <button class="dock-b" id="badgeBtn" title="شارات"><span>🏅</span></button>`;
+    document.body.appendChild(d);
+    const panel = document.createElement('div');
+    panel.className = 'timer-panel';
+    panel.id = 'timerPanel';
+    panel.innerHTML = `<div class="tp-h">مؤقت مذاكرة <b id="tpMode">شغل ٢٥ دقيقة</b></div>
+      <div class="tp-t" id="tpTime">25:00</div>
+      <div class="tp-b"><button class="btn" id="tpStart">ابدأ</button><button class="btn ghost" id="tpReset">صفّر</button></div>
+      <div class="tp-n">٢٥ شغل · ٥ راحة · بيتحفظ لو قفلت الصفحة</div>`;
+    document.body.appendChild(panel);
+    document.getElementById('timerBtn').onclick = () => panel.classList.toggle('open');
+    document.getElementById('badgeBtn').onclick = () => {
+      let b = document.getElementById('badgePanel');
+      if (b) { b.remove(); return; }
+      b = document.createElement('div');
+      b.id = 'badgePanel'; b.className = 'badge-panel';
+      b.innerHTML = `<div class="bp-h">شاراتك</div><div class="badge-list">${badgesHTML()}</div>`;
+      document.body.appendChild(b);
+      setTimeout(() => document.addEventListener('click', function off(e) {
+        if (!e.target.closest('#badgePanel') && !e.target.closest('#badgeBtn')) { b.remove(); document.removeEventListener('click', off); }
+      }), 0);
+    };
+    timerTick(); setInterval(timerTick, 1000);
+    document.getElementById('tpStart').onclick = () => {
+      if (S.timer && S.timer.run) { S.timer.run = false; } else {
+        if (!S.timer) S.timer = { phase: 'work', left: 25 * 60, run: true };
+        else S.timer.run = true;
+      }
+      save(); timerTick();
+    };
+    document.getElementById('tpReset').onclick = () => { S.timer = { phase: 'work', left: 25 * 60, run: false }; save(); timerTick(); };
+  }
+  let lastTick = 0;
+  function timerTick() {
+    const t = document.getElementById('timerTxt'); if (!t) return;
+    const now = Date.now();
+    if (S.timer && S.timer.run && lastTick) {
+      const d = Math.round((now - lastTick) / 1000);
+      if (d > 0) {
+        S.timer.left -= d;
+        if (S.timer.left <= 0) {
+          S.timer.phase = S.timer.phase === 'work' ? 'rest' : 'work';
+          S.timer.left = (S.timer.phase === 'work' ? 25 : 5) * 60;
+        }
+        save();
+      }
+    }
+    lastTick = now;
+    const T = S.timer;
+    if (!T) { t.textContent = '٢٥:٠٠'; return; }
+    const m = Math.floor(Math.max(0, T.left) / 60), sec = Math.max(0, T.left) % 60;
+    const str = String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    t.textContent = str;
+    const tt = document.getElementById('tpTime'), tm = document.getElementById('tpMode'), st = document.getElementById('tpStart');
+    if (tt) tt.textContent = str;
+    if (tm) tm.textContent = T.phase === 'work' ? 'شغل' : 'راحة';
+    if (st) st.textContent = T.run ? 'وقّف' : 'ابدأ';
+  }
+
+  /* صفحة المراجعة السريعة */
+  function renderReview() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    const items = unsureList();
+    document.title = 'مراجعة سريعة · مسار';
+    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">مراجعة سريعة</div><h1>اللي علّمته «مش فاهم»</h1>
+      <div class="meta"><span class="chip">${ar(items.length)} عنصر</span></div></div>`;
+    if (!body) return;
+    if (!items.length) {
+      body.innerHTML = `<div class="empty-state">لسه مفيش حاجة معلّمة. افتح أي درس واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.</div>`;
+    } else {
+      const byId = {};
+      items.forEach(it => { const k = it.id || 'other'; (byId[k] = byId[k] || []).push(it); });
+      body.innerHTML = Object.keys(byId).map(id => {
+        const f = fileById(id);
+        const name = f ? f.title : 'بدون درس';
+        const href = f ? `lesson.html?subject=${f.subject}&id=${f.id}` : '#';
+        return `<div class="rev-g"><a class="rev-h" href="${href}">${name} ←</a>
+          <div class="rev-l">${byId[id].map(it => `<button class="rev-i" data-key="${it.key}">${it.label}<span>✓ شيلها</span></button>`).join('')}</div></div>`;
+      }).join('');
+      body.querySelectorAll('.rev-i').forEach(b => b.onclick = () => { delete S.unsure[b.dataset.key]; save(); renderReview(); updateDock(); });
+    }
+    if (foot) foot.innerHTML = footerHTML();
+  }
+
+  /* ربط المرحلة ج بصفحة الدرس */
+  function lessonExtras(f, L) {
+    const body = $('#lbody');
+    if (!body || !L) return;
+    // أزرار «مش فاهم» على البلوكات
+    const blocks = Array.from(body.querySelectorAll('.reading.lv > *'));
+    blocks.forEach((el, i) => {
+      if (el.classList.contains('section-head')) return;
+      const h = el.querySelector('h3, .en, b');
+      let label = (h ? h.textContent : el.textContent).replace(/\s+/g, ' ').trim().slice(0, 70);
+      if (!label) label = 'بلوك ' + ar(i + 1);
+      const key = f.id + '#' + i;
+      const wrap = document.createElement('div');
+      wrap.className = 'ubar';
+      wrap.innerHTML = unsureBtn(key, label);
+      el.appendChild(wrap);
+    });
+    wireUnsure(body);
+
+    // كويز سريع + وقفة ٣٠ ثانية
+    const qk = quickQuizHTML(f, L);
+    if (qk) {
+      const holder = document.createElement('div');
+      holder.innerHTML = qk;
+      const fileSec = Array.from(body.querySelectorAll('.section-head')).find(x => x.textContent.includes('الملف الأصلي'));
+      if (fileSec) body.insertBefore(holder.firstChild, fileSec);
+      else body.appendChild(holder.firstChild);
+      wireQuickQuiz(f, L);
+    }
+    const pause = document.createElement('button');
+    pause.className = 'pause-btn';
+    pause.id = 'pauseBtn';
+    pause.innerHTML = '⏸ وقفة ٣٠ ثانية مراجعة';
+    const firstHead = body.querySelector('.reading.lv');
+    if (firstHead) firstHead.parentNode.insertBefore(pause, firstHead);
+    wirePause(f, L);
+  }
+
+  function homeExtras() {
+    const hero = document.querySelector('.hero-card');
+    if (hero && !document.getElementById('lastLec')) {
+      const f = S.last && fileById(S.last);
+      const box = document.createElement('div');
+      box.id = 'lastLec';
+      box.className = 'lastlec';
+      box.innerHTML = `<span class="ll-k">آخر درس فتحته</span>
+        <a class="ll-v" href="${resumeHref()}">${f ? f.title : 'لسه مفتحتش حاجة'}</a>`;
+      hero.appendChild(box);
+    }
+    const st = document.getElementById('stats');
+    if (st && !document.getElementById('extraStats')) {
+      const box = document.createElement('div');
+      box.id = 'extraStats';
+      box.className = 'xstats';
+      box.innerHTML = `<div class="xs"><b>${ar(Object.keys(S.done).length)}</b><span>درس خلصته من ${ar(FILES.length)}</span></div>
+        <div class="xs"><b>${ar(quizCount())}</b><span>كويز حليته</span></div>`;
+      st.insertAdjacentElement('afterend', box);
+    }
+    const heroWrap = document.querySelector('.hero-card');
+    if (heroWrap && !document.getElementById('badgeRow')) {
+      const row = document.createElement('div');
+      row.id = 'badgeRow';
+      row.className = 'badge-row';
+      row.innerHTML = badgesHTML();
+      const target = document.getElementById('extraStats') || document.getElementById('strip');
+      if (target) target.insertAdjacentElement('afterend', row);
+    }
+  }
+
   /* ---------------- boot ---------------- */
   const page = document.body.dataset.page;
   buildChrome();
+  buildDock();
   if (page === 'home') renderHome();
   if (page === 'subject') renderSubject();
-  if (page === 'lesson') renderLesson();
+  if (page === 'lesson') { renderLesson(); const _f = fileById(qs('id')); if (_f && LESSONS[_f.id]) lessonExtras(_f, LESSONS[_f.id]); }
   if (page === 'quiz') renderQuiz();
+  if (page === 'review') renderReview();
   if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
   wireReveal();
   wirePageTransition();
