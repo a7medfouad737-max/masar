@@ -17524,5 +17524,722 @@ const LESSONS = {
    "exAr": "إضافة الهيدروجين على الرابطة المزدوجة بتشبعها لبروبان."
   }
  ]
+},
+"chem-l3": {
+ "titleAr": "المحاليل والتركيز — المحاضرة الثالثة",
+ "detail": "General Chemistry Lecture 3: Solutions and concentration — what a solution is, polarity and electrolytes, solubility and its factors, the nine concentration units with worked drills, and the look-alikes, with a formula bank",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Oasis Trek in five legs: what a solution is, the polarity match test, the fill line of solubility, the ration scale of concentration units, and the mirage alerts that catch the look-alikes. Concentration is the biggest leg, and the one the exam leans on.",
+   "ar": "رحلة الواحة في خمس مراحل: إيه هو المحلول، واختبار التوافق القطبي، وخط امتلاء الذوبانية، ومقياس حصص وحدات التركيز، وإنذارات السراب اللي بتكشف المتشابهات. التركيز أكبر مرحلة وهو اللي الامتحان بيعتمد عليه."
+  },
+  {
+   "t": "h",
+   "en": "Leg 1: the vanishing",
+   "ar": "المرحلة 1: الاختفاء"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Solution",
+     "المحلول",
+     "A homogeneous mixture of solute and solvent · one phase, no layers, nothing settles, and no filter splits it",
+     "مخلوط متجانس من مذاب ومذيب · طور واحد، بلا طبقات ولا ترسيب، والفلتر مش بيفصله"
+    ],
+    [
+     "Solute",
+     "المذاب",
+     "The substance that dissolves away · always the smaller amount",
+     "المادة اللي بتذوب · دايما الكمية الأقل"
+    ],
+    [
+     "Solvent",
+     "المذيب",
+     "The substance doing the dissolving · always the larger amount",
+     "المادة اللي بتعمل الإذابة · دايما الكمية الأكبر"
+    ],
+    [
+     "Aqueous solution",
+     "محلول مائي",
+     "A solution whose solvent is water · written (aq) in equations",
+     "محلول مذيبه الماء · بيتكتب (aq) في المعادلات"
+    ],
+    [
+     "Homogeneous",
+     "متجانس",
+     "The same composition in every sample, which is the word the examiner wants",
+     "نفس التركيب في أي عينة، وهي الكلمة اللي الممتحن عايزها"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Water molecules pull particles off the crystal and carry them everywhere",
+     "جزيئات الماء بتشد دقائق البلورة وتوزعها في كل مكان"
+    ],
+    [
+     "The spread continues until no corner holds more than another",
+     "الانتشار بيكمل لحد ما مفيش حتة فيها أكتر من غيرها"
+    ],
+    [
+     "That even, invisible spread is dissolving",
+     "الانتشار المتساوي غير المرئي هو الذوبان"
+    ],
+    [
+     "Name the two roles and the definition is yours",
+     "سمّي الدورين والتعريف يبقى معاك"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Type",
+    "Example"
+   ],
+   "headAr": [
+    "النوع",
+    "مثال"
+   ],
+   "rows": [
+    [
+     "Gas in gas",
+     "Air",
+     "غاز في غاز",
+     "الهواء"
+    ],
+    [
+     "Gas in liquid",
+     "Soda water, CO2 in water",
+     "غاز في سائل",
+     "الصودا"
+    ],
+    [
+     "Liquid in liquid",
+     "Vinegar",
+     "سائل في سائل",
+     "الخل"
+    ],
+    [
+     "Solid in liquid",
+     "Seawater",
+     "صلب في سائل",
+     "ماء البحر"
+    ],
+    [
+     "Solid in solid",
+     "Brass, dental amalgam",
+     "صلب في صلب",
+     "النحاس الأصفر والملغم"
+    ],
+    [
+     "Solid in gas",
+     "Smoke particles in air",
+     "صلب في غاز",
+     "دقائق الدخان"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "A solution is not always a liquid: air and brass are solutions too, because the rule is the even mix, not the liquid state.",
+   "ar": "المحلول مش دايمًا سائل: الهواء والنحاس محاليل برضه، لأن القاعدة هي التجانس مش السيولة."
+  },
+  {
+   "t": "h",
+   "en": "Leg 2: the match test",
+   "ar": "المرحلة 2: اختبار التوافق"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Like dissolves like",
+     "المثل يذيب المثل",
+     "Polar and ionic solutes dissolve in polar solvents · nonpolar solutes dissolve in nonpolar solvents",
+     "المذاب القطبي والأيوني بيذوب في مذيب قطبي · وغير القطبي في مذيب غير قطبي"
+    ],
+    [
+     "Polar solvent",
+     "مذيب قطبي",
+     "Water · its molecules carry partial charges that pull ions off the crystal",
+     "الماء · جزيئاته عليها شحنات جزئية بتشد الأيونات من البلورة"
+    ],
+    [
+     "Nonpolar solvent",
+     "مذيب غير قطبي",
+     "Kerosene and oils · no charges, so nothing pulls an ion free, and salt never dissolves",
+     "الكيروسين والزيوت · مفيش شحنات فمفيش حاجة تحرر أيون، والملح مش بيذوب"
+    ],
+    [
+     "Electrolyte",
+     "إلكتروليت",
+     "A solute whose solution holds ions and conducts electricity · the brighter the bulb, the more ions",
+     "مذاب محلوله فيه أيونات فيوصل الكهرباء · ولمبة أقوى معناها أيونات أكتر"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Class",
+    "Behaviour"
+   ],
+   "headAr": [
+    "الصنف",
+    "السلوك"
+   ],
+   "rows": [
+    [
+     "Strong electrolyte",
+     "Complete dissociation, ions only, conducts very well · NaCl, KBr, MgCl2, NaNO3, KOH, HCl, HBr, HI, HNO3, HClO4, H2SO4",
+     "إلكتروليت قوي",
+     "تفكك كامل، أيونات بس، توصيل قوي"
+    ],
+    [
+     "Weak electrolyte",
+     "Partial dissociation, mostly molecules, conducts poorly · HF, H2O, NH3, acetic acid",
+     "إلكتروليت ضعيف",
+     "تفكك جزئي، أغلبه جزيئات، توصيل ضعيف"
+    ],
+    [
+     "Nonelectrolyte",
+     "No ions, molecules only, no conduction · CH3OH, C2H5OH, C12H22O11, CH4N2O",
+     "غير إلكتروليتي",
+     "مفيش أيونات، جزيئات بس، مبيوصلش"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Leg 3: the fill line",
+   "ar": "المرحلة 3: خط الامتلاء"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Take exactly 100 g of water at 20 °C",
+     "خد بالظبط 100 جرام ماء عند 20 درجة"
+    ],
+    [
+     "Add NaCl slowly while stirring",
+     "ضيف الملح بالراحة مع التقليب"
+    ],
+    [
+     "At 36 g everything still dissolves, so the water holds it all",
+     "عند 36 جرام كل حاجة لسه بتذوب، فالماء شايلها كلها"
+    ],
+    [
+     "The 37th gram sinks and stays: the water is full",
+     "الجرام الـ37 بيرسب ويفضل: الماء امتلت"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Solubility of NaCl",
+     "ذوبانية الملح",
+     "36 g per 100 g of water at 20 °C · memorize this number",
+     "36 جرام لكل 100 جرام ماء عند 20 درجة · احفظ الرقم ده"
+    ],
+    [
+     "The three locks",
+     "التلات أقفال",
+     "An amount of solute · in 100 g of solvent, never solution · at a given temperature",
+     "كمية مذاب · في 100 جرام مذيب مش محلول · عند درجة حرارة معينة"
+    ],
+    [
+     "Unsaturated",
+     "غير مشبع",
+     "Below the mark, so there is room for more solute",
+     "تحت العلامة ففيه مكان لمزيد"
+    ],
+    [
+     "Saturated",
+     "مشبع",
+     "Exactly at the mark: dissolving and crystallising run at the same speed",
+     "عند العلامة بالظبط: الذوبان والتبلور بنفس السرعة"
+    ],
+    [
+     "Supersaturated",
+     "فوق مشبع",
+     "Above the mark and unstable, so one shake crashes the extra out",
+     "فوق العلامة وغير مستقر، فرهزة واحدة بتنزّل الزيادة"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Control",
+    "Effect"
+   ],
+   "headAr": [
+    "العامل",
+    "التأثير"
+   ],
+   "rows": [
+    [
+     "Disorder",
+     "Particles spread out on their own, and mixing is easier than separating",
+     "الفوضى",
+     "الجسيمات بتنتشر لوحدها، والامتزاج أسهل من الانفصال"
+    ],
+    [
+     "Attraction",
+     "Dissolving wins only when the solute-solvent pull beats the other two pulls",
+     "التجاذب",
+     "الذوبان لما تجاذب المذاب والمذيب يغلب الاتنين التانيين"
+    ],
+    [
+     "Temperature",
+     "Most solids dissolve more when heated, and gases dissolve less",
+     "الحرارة",
+     "معظم الصلب بيذوب أكتر بالحرارة والغازات أقل"
+    ],
+    [
+     "Pressure",
+     "Solids ignore it, and gases dissolve more under higher pressure",
+     "الضغط",
+     "الصلب مبتفرقش معاه والغازات بتذوب أكتر بالضغط"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cl3-curves.png",
+   "cap": "The two curves: the solid curve climbs with temperature while the gas curve falls.",
+   "capAr": "المنحنيان: منحنى الصلب بيطلع مع الحرارة ومنحنى الغاز بينزل."
+  },
+  {
+   "t": "text",
+   "en": "Henry's law in one line: S = Kh times P, so more pressure above the liquid pushes more gas in, and opening the cap lets it rush out as fizz.",
+   "ar": "قانون هنري في سطر: الذوبانية = ثابت هنري × الضغط، فضغط أكبر بيدخل غاز أكتر، وفتح الغطا بيخلي الغاز يهرب فوران."
+  },
+  {
+   "t": "h",
+   "en": "Leg 4: the ration scale",
+   "ar": "المرحلة 4: مقياس الحصص"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Concentration",
+     "التركيز",
+     "The relative amount of solute in a given amount of solution · diluted and concentrated are only words, not numbers",
+     "الكمية النسبية للمذاب في كمية معينة من المحلول · مخفف ومركز كلام مش أرقام"
+    ],
+    [
+     "% w/w",
+     "النسبة الوزنية",
+     "Grams of solute per 100 g of the final solution · mass-based, so temperature cannot move it",
+     "جرام لكل 100 جرام من المحلول النهائي · كتلية فالحرارة مش بتحركها"
+    ],
+    [
+     "% w/v",
+     "الكتلية الحجمية",
+     "Grams of solute per 100 mL of the final solution · lab and biological formulations",
+     "جرام لكل 100 ملليلتر من المحلول النهائي · للمعمل والتركيبات الحيوية"
+    ],
+    [
+     "% v/v",
+     "الحجمية",
+     "mL of solute per 100 mL of final solution · for mixing liquids",
+     "ملليلتر لكل 100 ملليلتر محلول · لمزج السوائل"
+    ],
+    [
+     "ppm and ppb",
+     "المليوني والبليوني",
+     "In dilute aqueous solutions 1 ppm is about 1 mg per liter and 1 ppb about 1 µg per liter",
+     "في المحاليل المخففة: المليوني ملليجرام لكل لتر والبليوني ميكروجرام لكل لتر"
+    ],
+    [
+     "Formality F",
+     "الصيغية",
+     "Formula moles of solute added over the final volume · suits ionic compounds because it counts what was added",
+     "مولات الصيغة المضافة على الحجم النهائي · تناسب المركبات الأيونية لأنها بتعد المضاف"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "All three percent units put 100 parts of the FINAL solution on the bottom, never 100 parts of the solvent alone.",
+   "ar": "التلات وحدات المئوية بتحط 100 جزء من المحلول النهائي في المقام، مش 100 جزء من المذيب لوحده."
+  },
+  {
+   "t": "fig",
+   "src": "cl3-mtriangle.png",
+   "cap": "The molarity triangle: n over M and V, and the flask filled to the mark, not topped with a fixed litre of water.",
+   "capAr": "مثلث المولارية: المولات فوق المولارية والحجم، والدورق بيكمل لحد العلامة مش بإضافة لتر ماء ثابت."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Molarity M = moles of solute ÷ liters of SOLUTION",
+     "المولارية = مولات المذاب ÷ لترات المحلول"
+    ],
+    [
+     "Moles n = mass W ÷ molar mass MW",
+     "المولات = الكتلة ÷ الكتلة المولية"
+    ],
+    [
+     "Drill: n in 27.4 mL of 0.08543 M NaOH: 0.0274 L times 0.08543 = 0.00234 mol",
+     "تدريب: 27.4 ملليلتر من 0.08543 مولار تعطي 0.00234 مول"
+    ],
+    [
+     "Drill: 250 mL of 0.2 M CuSO4·5H2O with MW 249.5: 0.05 mol gives 12.475 g",
+     "تدريب: 250 ملليلتر من 0.2 مولار كبريتات نحاس بكتلة مولية 249.5 تعطي 12.475 جرام"
+    ],
+    [
+     "Drill: 32.0 g NaOH in 185 mL of solution: 0.8 mol ÷ 0.185 L = 4.32 M",
+     "تدريب: 32 جرام في 185 ملليلتر تعطي 4.32 مولار"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Molality m",
+     "المولالية",
+     "Moles of solute per KILOGRAM of solvent · mass-based, so heating never changes it · used for colligative properties",
+     "مولات المذاب لكل كيلوجرام من المذيب · كتلية فالحرارة مش بتغيرها · تستخدم للخواص التجميعية"
+    ],
+    [
+     "Normality N",
+     "النورمالية",
+     "Equivalents per liter · the n-factor counts reactive H+ or OH- or electrons · N = M times the hands, for the same solution",
+     "مكافئات لكل لتر · عامل التكافؤ بيعد H+ أو OH- أو الإلكترونات · والنورمالية = المولارية × عدد الإيدين"
+    ],
+    [
+     "Grams per liter to molarity",
+     "من جرام لكل لتر لمولارية",
+     "Divide the mass concentration by the molar mass: 5.85 g/L NaCl ÷ 58.44 gives 0.10 M",
+     "اقسم التركيز الكتلي على الكتلة المولية: 5.85 ÷ 58.44 = 0.10 مولار"
+    ],
+    [
+     "Dilution",
+     "التخفيف",
+     "The moles never change, so C1 V1 = C2 V2 · dilute by completing to a final volume",
+     "المولات مبتتغيرش فـ C1V1 = C2V2 · وخفف بالإكمال لحجم نهائي"
+    ],
+    [
+     "Density bridge",
+     "جسر الكثافة",
+     "Density turns solution volume into solvent mass, which is how you cross between M and m",
+     "الكثافة بتحول حجم المحلول لكتلة المذيب، وبها تعبر بين المولارية والمولالية"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Job",
+    "Unit"
+   ],
+   "headAr": [
+    "الشغلانة",
+    "الوحدة"
+   ],
+   "rows": [
+    [
+     "Prepare a reagent for a reaction",
+     "Molarity, it ties moles to solution volume",
+     "تحضير كاشف لتفاعل",
+     "المولارية لأنها تربط المولات بالحجم"
+    ],
+    [
+     "Boiling-point elevation or freezing-point depression",
+     "Molality, mass-based and unaffected by expansion",
+     "رفع الغليان أو خفض التجمد",
+     "المولالية لأنها كتلية ثابتة"
+    ],
+    [
+     "Commercial formulation by weight",
+     "% w/w, convenient when ingredients are weighed",
+     "تركيبة تجارية بالوزن",
+     "النسبة الوزنية"
+    ],
+    [
+     "Mixing two liquids by volume",
+     "% v/v",
+     "مزج سائلين بالحجم",
+     "النسبة الحجمية"
+    ],
+    [
+     "Trace contaminant in water",
+     "ppm or ppb, and state the basis",
+     "ملوث نزر في الماء",
+     "المليوني أو البليوني مع ذكر الأساس"
+    ],
+    [
+     "Titration",
+     "Molarity, with normality to simplify equivalents",
+     "معايرة",
+     "المولارية وأحيانا النورمالية"
+    ],
+    [
+     "Thermodynamic composition",
+     "Mole fraction, a dimensionless variable",
+     "حسابات حرارية",
+     "الكسر المولي بلا وحدات"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Leg 5: mirage alerts",
+   "ar": "المرحلة 5: إنذارات السراب"
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Look-alike",
+    "The difference"
+   ],
+   "headAr": [
+    "المتشابه",
+    "الفرق"
+   ],
+   "rows": [
+    [
+     "Solute vs solvent",
+     "The solute dissolves and is the lesser amount; the solvent dissolves it and is larger",
+     "المذاب والمذيب",
+     "المذاب بيذوب وبكمية أقل، والمذيب بيذيب وبكمية أكبر"
+    ],
+    [
+     "Molarity vs molality",
+     "M is moles per liter of the whole solution; m is moles per kilogram of solvent only",
+     "المولارية والمولالية",
+     "المولارية لكل لتر محلول، والمولالية لكل كيلوجرام مذيب"
+    ],
+    [
+     "Saturated vs supersaturated",
+     "Saturated holds the maximum at that temperature; supersaturated holds more and is unstable",
+     "المشبع وفوق المشبع",
+     "المشبع عند الحد الأقصى، وفوق المشبع أكتر وغير مستقر"
+    ],
+    [
+     "% w/w vs % w/v",
+     "w/w is grams per 100 g of solution; w/v is grams per 100 mL of solution",
+     "الوزنية والكتلية الحجمية",
+     "الوزنية لكل 100 جرام، والكتلية الحجمية لكل 100 ملليلتر"
+    ],
+    [
+     "ppm vs ppb",
+     "ppm is a part in a million, about 1 mg/L; ppb is a part in a billion, about 1 µg/L",
+     "المليوني والبليوني",
+     "المليوني ملليجرام لكل لتر، والبليوني ميكروجرام لكل لتر"
+    ],
+    [
+     "Normality vs molarity",
+     "Normality counts equivalents and depends on the reaction; molarity counts moles",
+     "النورمالية والمولارية",
+     "النورمالية مكافئات وتتعتمد على التفاعل، والمولارية مولات"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The four smudges on this trek: molarity taken from the starting solvent volume, molality written per liter, ppm and ppb quoted with no basis, and normality treated as a fixed property.",
+   "ar": "أربع بقع في الرحلة: المولارية من حجم المذيب الابتدائي، والمولالية لكل لتر، والمليوني بدون أساس، والنورمالية كخاصية ثابتة."
+  }
+ ],
+ "mistakes": [
+  [
+   "Molarity from the solvent volume",
+   "The liter is a liter of the whole solution, filled to the mark.",
+   "اللتر من المحلول كله لحد العلامة."
+  ],
+  [
+   "Molality written per liter",
+   "Molality is moles per kilogram of solvent only.",
+   "المولالية لكل كيلوجرام من المذيب بس."
+  ],
+  [
+   "ppm or ppb with no basis",
+   "Always state mass/mass, mass/volume or the other basis.",
+   "اذكر الأساس دايمًا."
+  ],
+  [
+   "Normality treated as fixed",
+   "It depends on the reaction, so name the basis.",
+   "بتعتمد على التفاعل فاذكر الأساس."
+  ],
+  [
+   "100 g of solvent under a percent",
+   "Percent units put the final solution on the bottom.",
+   "النسب المئوية مقامها المحلول النهائي."
+  ],
+  [
+   "Forgetting to convert mL to L",
+   "27.4 mL is 0.0274 L before any molarity step.",
+   "27.4 ملليلتر = 0.0274 لتر قبل أي خطوة."
+  ]
+ ],
+ "flash": [
+  [
+   "What are the three locks of solubility?",
+   "إيه التلات أقفال في الذوبانية؟",
+   "An amount of solute, in 100 g of solvent, at a given temperature.",
+   "كمية مذاب، في 100 جرام مذيب، عند درجة حرارة معينة."
+  ],
+  [
+   "Which unit never changes with heating?",
+   "أنهي وحدة مبتتغيرش بالحرارة؟",
+   "Molality, because it is mass-based: moles per kilogram of solvent.",
+   "المولالية لأنها كتلية: مولات لكل كيلوجرام مذيب."
+  ],
+  [
+   "What is the difference between M and m?",
+   "الفرق بين المولارية والمولالية؟",
+   "M divides by liters of solution, m divides by kilograms of solvent.",
+   "المولارية على لتر المحلول، والمولالية على كيلوجرام المذيب."
+  ],
+  [
+   "How do you go from grams per liter to molarity?",
+   "إزاي تحول من جرام لكل لتر لمولارية؟",
+   "Divide the mass concentration by the molar mass.",
+   "اقسم التركيز الكتلي على الكتلة المولية."
+  ],
+  [
+   "What does dilution keep constant?",
+   "التخفيف بيحافظ على إيه؟",
+   "The moles of solute, so C1 V1 = C2 V2.",
+   "مولات المذاب، فـ C1V1 = C2V2."
+  ],
+  [
+   "Why is normality reaction-dependent?",
+   "ليه النورمالية بتعتمد على التفاعل؟",
+   "It counts equivalents: reactive H+, OH- or electrons per formula unit.",
+   "بتعد المكافئات: أيونات أو إلكترونات لكل وحدة صيغة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Solubility of NaCl at 20 °C is",
+   "qAr": "ذوبانية الملح عند 20 درجة",
+   "opts": [
+    "3.6 g per 100 g of solvent",
+    "36 g per 100 g of water",
+    "360 g per liter",
+    "36 g per 100 mL of solution"
+   ],
+   "optAr": [
+    "3.6 جرام لكل 100 جرام مذيب",
+    "36 جرام لكل 100 جرام ماء",
+    "360 جرام لكل لتر",
+    "36 جرام لكل 100 ملليلتر محلول"
+   ],
+   "a": 1,
+   "ex": "The number is per 100 g of solvent at that temperature.",
+   "exAr": "الرقم لكل 100 جرام مذيب عند الدرجة دي."
+  },
+  {
+   "q": "Molality is moles of solute per",
+   "qAr": "المولالية هي مولات المذاب لكل",
+   "opts": [
+    "liter of solvent",
+    "liter of solution",
+    "kilogram of solution",
+    "kilogram of solvent"
+   ],
+   "optAr": [
+    "لتر مذيب",
+    "لتر محلول",
+    "كيلوجرام محلول",
+    "كيلوجرام مذيب"
+   ],
+   "a": 3,
+   "ex": "Mass-based, so heating cannot change it.",
+   "exAr": "كتلية فالحرارة مش بتغيرها."
+  },
+  {
+   "q": "32.0 g of NaOH (MW 40) in 185 mL of solution gives",
+   "qAr": "32 جرام هيدروكسيد (40) في 185 ملليلتر محلول تعطي",
+   "opts": [
+    "4.32 M",
+    "17.3 M",
+    "0.80 M",
+    "1.73 M"
+   ],
+   "optAr": [
+    "4.32 مولار",
+    "17.3 مولار",
+    "0.80 مولار",
+    "1.73 مولار"
+   ],
+   "a": 0,
+   "ex": "0.8 mol ÷ 0.185 L = 4.32 M.",
+   "exAr": "0.8 مول ÷ 0.185 لتر = 4.32."
+  },
+  {
+   "q": "Which solution lights the bulb brightest?",
+   "qAr": "أنهي محلول بيولّع اللمبة أقوى؟",
+   "opts": [
+    "ethanol",
+    "sugar",
+    "HF",
+    "NaCl"
+   ],
+   "optAr": [
+    "الإيثانول",
+    "السكر",
+    "الفلوريد",
+    "الملح"
+   ],
+   "a": 3,
+   "ex": "A strong electrolyte dissociates completely, so it carries the most ions.",
+   "exAr": "الإلكتروليت القوي بيتفكك كامل فبيحمل أكتر أيونات."
+  },
+  {
+   "q": "Diluting a solution keeps constant the",
+   "qAr": "التخفيف بيحافظ على",
+   "opts": [
+    "mass of solvent",
+    "moles of solute",
+    "volume",
+    "molarity"
+   ],
+   "optAr": [
+    "كتلة المذيب",
+    "مولات المذاب",
+    "الحجم",
+    "المولارية"
+   ],
+   "a": 1,
+   "ex": "C1 V1 = C2 V2 because the moles never change.",
+   "exAr": "المولات مبتتغيرش فـ C1V1 = C2V2."
+  },
+  {
+   "q": "Which unit suits boiling-point elevation?",
+   "qAr": "أنهي وحدة تناسب رفع درجة الغليان؟",
+   "opts": [
+    "normality",
+    "% w/v",
+    "molarity",
+    "molality"
+   ],
+   "optAr": [
+    "النورمالية",
+    "الكتلية الحجمية",
+    "المولارية",
+    "المولالية"
+   ],
+   "a": 3,
+   "ex": "Colligative properties use molality because it ignores volume expansion.",
+   "exAr": "الخواص التجميعية بتستخدم المولالية لأنها بتتجاهل تمدد الحجم."
+  }
+ ]
 }
 };
