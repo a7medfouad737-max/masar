@@ -302,3 +302,9 @@
 - Build script `build_rights7.py`; 11 blocks: the violation as an act or an omission by the state or its bodies, the four types (physical safety, public freedoms, economic and social, collective) with their examples, the four reasons (no rule of law, impunity, crisis, poverty), and the three levels of response with the warning that no single boat is enough; 6 mistakes, 6 flashcards, 6-question exam.
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l7&v=71
 - Remaining rights: l8 (1). Then infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2).
+
+## rights-l8 — Human Rights, Lecture 8 (The Rights App) — published, v=72
+- Build script `build_rights8.py`; 11 blocks: the digital shift with privacy, algorithmic bias and hate speech, refugees with non-refoulement and camp rights, conflict with counter-terrorism laws and the security-freedom dilemma, globalisation with transnational companies and the right to a clean environment, then awareness, governments, civil society, active citizenship and rights facing duties; 6 mistakes, 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=rights-l8&v=72
+- RIGHTS IS COMPLETE: l1, l2, l3, l4, l6, l7, l8 (7 of 7 in the library; there is no l5).
+- Remaining site work: infection l1..l3, l5..l8 (7); anatomy q1,q2 + s1..s4 (6); physics s1,s2 (2). Mechanics, chemistry, quality and rights are done.
