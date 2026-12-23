@@ -32733,5 +32733,564 @@ const LESSONS = {
    "exAr": "التنفس الصناعي هو الجهاز."
   }
  ]
+},
+"infection-l6": {
+ "titleAr": "مكافحة العدوى — المحاضرة 6",
+ "detail": "Infection Control, Lecture 6, lab lockdown: laboratory biosafety and biological hazards, prions with no genetic material, the routes of exposure and six entry points, prevention and the safe lab rules, aerosol control, and the ten types of biological hazards with examples",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Lab lockdown: five rooms, five keys. Laboratory biosafety and the biological hazards behind the locked door, prions that carry no genetic material, the routes of exposure and the six entry points, the prevention list and the safe lab rules, aerosol control step by step, and the ten types of biological hazards with an example of each.",
+   "ar": "قفل المعمل: خمس غرف وخمس مفاتيح. السلامة الحيوية بالمعمل والمخاطر البيولوجية وراء الباب المقفول، والبريونات اللي ملهاش مادة وراثية، وطرق التعرض ونقاط الدخول الستة، وقايمة الوقاية وقواعد المعمل الآمن، والتحكم في الهباء خطوة بخطوة، والأنواع العشرة للمخاطر البيولوجية بمثال لكل نوع."
+  },
+  {
+   "t": "h",
+   "en": "Room 1: biosafety and biohazards",
+   "ar": "الغرفة 1: السلامة الحيوية والمخاطر"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Laboratory biosafety",
+     "السلامة الحيوية بالمعمل",
+     "The practices and procedures used to protect laboratory workers, the environment and the community from exposure to biological hazards",
+     "الممارسات والإجراءات اللي بتحمي العاملين بالمعمل والبيئة والمجتمع من التعرض للمخاطر البيولوجية"
+    ],
+    [
+     "Biological hazards",
+     "المخاطر البيولوجية",
+     "Biological agents that can cause infection, disease, allergic reactions or other health effects in humans",
+     "عوامل بيولوجية قد تسبب العدوى أو المرض أو الحساسية أو تأثيرات صحية أخرى للإنسان"
+    ],
+    [
+     "The five agents",
+     "العوامل الخمسة",
+     "Bacteria, viruses, fungi, parasites and prions",
+     "بكتيريا وفيروسات وفطريات وطفيليات وبريونات"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Prions: an infectious agent with no DNA",
+   "ar": "البريونات: عامل معدٍ بلا DNA"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "What a prion is",
+     "إيه هو البريون",
+     "A misfolded protein that acts as an infectious agent, with no genetic material, no DNA and no RNA",
+     "بروتين مطوي خطأ بيعمل كعامل معدٍ، ومفيهوش مادة وراثية، لا DNA ولا RNA"
+    ],
+    [
+     "How it works",
+     "إزاي بيشتغل",
+     "A disease-causing prion touches a normal cellular prion protein, especially in the nervous system, and makes it misfold into the dangerous shape, then the misfolded proteins aggregate",
+     "بريون مسبب للمرض يلامس بروتين بريون طبيعي خاصة في الجهاز العصبي ويخليه يلتف خطأ للشكل الخطير، وبعدها البروتينات المطوية خطأ تتجمع"
+    ],
+    [
+     "Where they are found",
+     "فين بتوجد",
+     "Blood and other body fluids, and contaminated tissues and laboratory specimens",
+     "الدم وسوائل الجسم الأخرى، والأنسجة الملوثة وعينات المعمل"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Prions break the usual rule: an infectious agent does not need DNA or RNA. Handle specimens carefully, because this is where the safe lab rules start.",
+   "ar": "البريونات بتكسر القاعدة المعتادة: العامل المعدي مش محتاج DNA أو RNA. تعامل مع العينات بحذر، لأن من هنا بتبدأ قواعد المعمل الآمن."
+  },
+  {
+   "t": "h",
+   "en": "Room 2: routes of exposure",
+   "ar": "الغرفة 2: طرق التعرض"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Inhalation",
+     "الاستنشاق",
+     "Breathing in infectious aerosols",
+     "استنشاق الهباء المعدي"
+    ],
+    [
+     "Digestion",
+     "الهضم",
+     "Eating or drinking contaminated food or water",
+     "هضم طعام أو ماء ملوث"
+    ],
+    [
+     "Skin contact",
+     "ملامسة الجلد",
+     "Touching infectious materials with the skin",
+     "ملامسة الجلد للمواد المعدية"
+    ],
+    [
+     "Needlestick and sharps",
+     "وخز الإبر والأدوات الحادة",
+     "Injuries from needles or sharp instruments",
+     "إصابات من الإبر أو الأدوات الحادة"
+    ],
+    [
+     "Mucous membranes",
+     "الأغشية المخاطية",
+     "Splashes to the eyes, nose or mouth",
+     "الرذاذ على العين أو الأنف أو الفم"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. Respiratory tract",
+     "1. الجهاز التنفسي",
+     "Entry through the nose, mouth or airways by inhaled droplets or aerosols",
+     "دخول من الأنف أو الفم أو المجاري الهوائية بالرذاذ أو الهباء المستنشق"
+    ],
+    [
+     "2. Alimentary tract",
+     "2. الجهاز الهضمي",
+     "Entry through the mouth and digestive tract with contaminated food or water",
+     "دخول من الفم والجهاز الهضمي بطعام أو ماء ملوث"
+    ],
+    [
+     "3. Genitourinary tract",
+     "3. الجهاز البولي التناسلي",
+     "Entry through the urinary and genital tracts",
+     "دخول من المسالك البولية والتناسلية"
+    ],
+    [
+     "4. Broken skin",
+     "4. الجلد المجروح",
+     "Entry through breaches in the skin such as cuts, wounds or abrasions",
+     "دخول من فتحات في الجلد زي القطوع أو الجروح أو الخدوش"
+    ],
+    [
+     "5. Parenteral route",
+     "5. الطريق الحقني",
+     "Entry by direct inoculation through needles, bites or injuries",
+     "دخول بحقن مباشر بالإبر أو العضات أو الإصابات"
+    ],
+    [
+     "6. Conjunctiva",
+     "6. الملتحمة",
+     "Entry through the eye's mucous membrane",
+     "دخول من الغشاء المخاطي للعين"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Not touching your face is a rule, not a habit: the eyes, nose and mouth are open doors.",
+   "ar": "عدم لمس الوجه قاعدة مش عادة: العين والأنف والفم أبواب مفتوحة."
+  },
+  {
+   "t": "h",
+   "en": "Room 3: prevention and safe lab rules",
+   "ar": "الغرفة 3: الوقاية وقواعد المعمل"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Prevention and control",
+     "الوقاية والسيطرة",
+     "Proper hand hygiene · appropriate PPE · standard precautions · safe sharps handling and sharps containers · clean, disinfect and sterilise equipment · follow biosafety procedures · manage biological waste · report any exposure or accident immediately",
+     "نظافة يدين صحيحة · معدات وقاية مناسبة · احتياطات قياسية · تعامل آمن مع الحادة وحاوياتها · تنظيف وتطهير وتعقيم المعدات · اتباع إجراءات السلامة الحيوية · إدارة النفايات البيولوجية · الإبلاغ الفوري عن أي تعرض أو حادث"
+    ],
+    [
+     "Lab coat",
+     "معطف المعمل",
+     "Worn and fastened until all experiments are completed, and never worn outside the laboratory",
+     "يُرتدى ويُغلق حتى تنتهي كل التجارب، ولا يُلبس خارج المعمل أبداً"
+    ],
+    [
+     "Gloves",
+     "القفازات",
+     "Worn when handling infectious material, removed and properly disposed of before leaving the laboratory",
+     "تُلبس عند التعامل مع مواد معدية، وتُخلع وتُتخلص منها قبل مغادرة المعمل"
+    ],
+    [
+     "Eyes, face and feet",
+     "العين والوجه والقدم",
+     "Eye and face protection when there is a risk of splashes or flying objects, and closed-toe, closed-heel shoes inside the lab",
+     "حماية للعين والوجه عند احتمال الرذاذ أو الأجسام المتطايرة، وحذاء مغلق الأصابع والكعب داخل المعمل"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Never in the lab",
+     "ممنوع في المعمل",
+     "No cosmetics, no smoking, no contact lenses put in or taken out, no eating or drinking, no storing food, drinks or belongings, and never mouth pipetting",
+     "لا مستحضرات تجميل، ولا تدخين، ولا وضع أو خلع عدسات لاصقة، ولا أكل أو شرب، ولا تخزين طعام أو مشروبات أو أغراض، ولا سحب أي مادة بالفم"
+    ],
+    [
+     "Hygienic practices",
+     "الممارسات الصحية",
+     "No jewellery, cover open wounds with waterproof dressings, and tie back long hair",
+     "لا مجوهرات، وتغطية الجروح المفتوحة بضمادات مقاومة للماء، وربط الشعر الطويل"
+    ],
+    [
+     "Hand washing",
+     "غسل اليدين",
+     "The most important practice: wash after removing gloves, for as long as it takes to sing the happy birthday song to yourself twice",
+     "أهم ممارسة: اغسل بعد خلع القفازات، بقدر ما يستغرقه غناء أغنية عيد الميلاد مرتين"
+    ],
+    [
+     "Cleanup and disposal",
+     "التنظيف والتخلص",
+     "Clean work surfaces with disinfectant at the end of every experiment and after any spill, decontaminate glassware, instruments and equipment, put broken glass in a puncture-resistant sharps container, and report any incident to the supervisor at once",
+     "نظف الأسطح بمطهر في نهاية كل تجربة وبعد أي انسكاب، وطهّر الزجاجيات والأدوات والمعدات، وضع الزجاج المكسور في حاوية حادة مقاومة للثقب، وبلغ المشرف فوراً عن أي حادث"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Room 4: aerosols",
+   "ar": "الغرفة 4: الهباء"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Opening tubes and loops",
+     "فتح الأنابيب والعروات",
+     "Work inside a biological safety cabinet: unscrew the cap slightly and wait a few seconds before removing it, and use a micro-incinerator or a disposable loop instead of a Bunsen burner",
+     "اشتغل داخل خزانة السلامة الحيوية: فك الغطاء شوية واستنى ثواني قبل ما تشيله، واستخدم محرقة صغيرة أو عروة للاستخدام الواحد بدل موقد بنزن"
+    ],
+    [
+     "Pipetting",
+     "استخدام الممصات",
+     "Use to-deliver pipettes calibrated to retain the last drop, use pipettes with plugs, and discharge close to the fluid level so the contents run down the wall",
+     "استخدم ممصات توصيل معايرة تحتفظ بآخر قطرة، وبسدادات، وفرّغ قريب من سطح السائل عشان المحتوى ينزل على جدار الإناء"
+    ],
+    [
+     "Syringes and pouring",
+     "الحقن والصب",
+     "Withdraw needles through a disinfectant-soaked pad wrapped around the bottle cap, and use locking syringes",
+     "اسحب الإبرة عبر وسادة ماصة مبللة بالمطهر ملفوفة حول غطاء الزجاجة، واستخدم محاقن قافلة"
+    ],
+    [
+     "Centrifugation",
+     "الطرد المركزي",
+     "Run infectious material in closed containers inside sealed safety cups or rotors, open the cups in a biological safety cabinet, and wait 5 minutes after the run before opening",
+     "اطرد المادة المعدية في حاويات مغلقة داخل أكواب أو rotors محكمة، وافتح الأكواب داخل خزانة السلامة الحيوية، واستنى 5 دقايق بعد الدورة قبل الفتح"
+    ],
+    [
+     "Breakage and mixing",
+     "الكسر والخلط",
+     "Prefer plastic tubes, flasks and bottles with screw caps over glass and snap caps, and avoid vigorous mixing that throws droplets into the air",
+     "فضّل الأنابيب والقوارير والزجاجات البلاستيك بأغطية لولبية على الزجاج والأغطية المقلوظة، وابتعد عن الخلط العنيف اللي بيرمي رزاز في الهوا"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Room 5: the ten types of biological hazards",
+   "ar": "الغرفة 5: الأنواع العشرة للمخاطر"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "1. Human blood and blood products",
+     "1. الدم البشري ومنتجاته",
+     "Fluids and tissues carrying blood, serum, plasma or other blood components",
+     "سوائل وأنسجة تحمل الدم أو المصل أو البلازما أو مكونات الدم — أمثلة: HIV والتهاب الكبد B وC"
+    ],
+    [
+     "2. Animal waste",
+     "2. نفايات الحيوانات",
+     "Any animal body part, or the bedding of infected animals",
+     "أي جزء من جسم حيوان أو فرش الحيوانات المصابة — أمثلة: الجمرة الخبيثة وهانتا والسعار"
+    ],
+    [
+     "3. Human bodily matter",
+     "3. المواد الجسدية البشرية",
+     "Direct contact with blood, saliva, urine and mucus in the workplace",
+     "ملامسة مباشرة للدم واللعاب والبول والمخاط في مكان العمل — أمثلة: السل والإنفلونزا ونزلة البرد"
+    ],
+    [
+     "4. Microbiological waste",
+     "4. النفايات الميكروبيولوجية",
+     "Concentrated infectious products, specimen cultures and viruses, usually in laboratories",
+     "منتجات معدية مركزة ومزارع عينات وفيروسات، غالباً في المعامل — أمثلة: إيبولا وسارس وميرس"
+    ],
+    [
+     "5. Pathological waste",
+     "5. النفايات الباثولوجية",
+     "Any human body part, tissue or organ taken out during surgical procedures",
+     "أي جزء أو نسيج أو عضو بشري أُزيل في العمليات الجراحية — أمثلة: السرطان وأمراض البريون وجنون البقر"
+    ],
+    [
+     "6. Sharp waste",
+     "6. النفايات الحادة",
+     "Syringes, sharp tools and broken glass that can pierce the skin and cross-contaminate",
+     "محاقن وأدوات حادة وزجاج مكسور قد يثقب الجلد ويسبب تلوثاً متبادلاً — أمثلة: وخز الإبر وHIV والتهاب الكبد B"
+    ],
+    [
+     "7. Molds and yeasts",
+     "7. العفن والخمائر",
+     "Found in nature breaking down plant debris, entering a building directly or carried by air, and spores can cause serious problems when inhaled",
+     "موجودة في الطبيعة لتحلل بقايا النباتات، وتدخل المبنى مباشرة أو بالهواء، والجراثيم قد تسبب مشاكل خطيرة عند استنشاقها — أمثلة: الربو والحساسية والعدوى الفطرية"
+    ],
+    [
+     "8. Organic material",
+     "8. المواد العضوية",
+     "Rubbish, waste water and sewerage, plant materials and organic dust",
+     "القمامة ومياه الصرف والنباتات والغبار العضوي — أمثلة: الإشريكية القولونية والسالمونيلا والليجيونيلا"
+    ],
+    [
+     "9. Airborne pathogens",
+     "9. مسببات المرض المحمولة بالهواء",
+     "Microorganisms transmitted by droplets or aerosols that cause respiratory infections",
+     "كائنات دقيقة تنتقل بالرذاذ أو الهباء وتسبب عدوى تنفسية — أمثلة: الإنفلونزا والسل والحصبة"
+    ],
+    [
+     "10. Stinging insects",
+     "10. الحشرات اللاسعة",
+     "Insects that inject venom or cause allergic reactions with a sting or bite",
+     "حشرات تحقن السم أو تسبب حساسية باللسع أو العض — أمثلة: النحل والدبابير والبعوض"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Hazard",
+    "Where it shows up"
+   ],
+   "headAr": [
+    "الخطر",
+    "فين بيظهر"
+   ],
+   "rows": [
+    [
+     "Prion",
+     "Misfolded protein, no DNA or RNA",
+     "بريون",
+     "بروتين مطوي خطأ بلا DNA أو RNA"
+    ],
+    [
+     "Aerosol",
+     "Tubes, pipettes, centrifuges, spills",
+     "هباء",
+     "أنابيب وممصات وطرد مركزي وانسكابات"
+    ],
+    [
+     "Sharps",
+     "Needlesticks, broken glass",
+     "أدوات حادة",
+     "وخز الإبر والزجاج المكسور"
+    ],
+    [
+     "Waste",
+     "Microbiological, pathological, animal",
+     "نفايات",
+     "ميكروبيولوجية وباثولوجية وحيوانية"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "Nothing goes in the mouth and hands stay off the face: that single rule covers most of the never list.",
+   "ar": "مفيش حاجة تدخل الفم واليدين بعيد عن الوجه: القاعدة الواحدة دي بتغطي معظم قايمة الممنوعات."
+  }
+ ],
+ "mistakes": [
+  [
+   "Wearing the lab coat outside the lab",
+   "It stays in the laboratory, worn and fastened until the experiments are done.",
+   "يفضل جوه المعمل، مرتدي ومغلق حتى تنتهي التجارب."
+  ],
+  [
+   "Leaving gloves on when exiting",
+   "Remove and properly dispose of them before leaving.",
+   "تخلع وتتخلص منها قبل المغادرة."
+  ],
+  [
+   "Skipping hand washing because gloves were worn",
+   "Wash after removing gloves, long enough to sing happy birthday twice.",
+   "اغسل بعد خلع القفازات بقدر غناء عيد الميلاد مرتين."
+  ],
+  [
+   "Opening a centrifuge straight after the run",
+   "Wait 5 minutes, and open the cups in a biological safety cabinet.",
+   "استنى 5 دقايق وافتح الأكواب داخل خزانة السلامة."
+  ],
+  [
+   "Thinking a prion needs DNA to spread",
+   "It is a misfolded protein with no genetic material.",
+   "بروتين مطوي خطأ بلا مادة وراثية."
+  ],
+  [
+   "Throwing broken glass in ordinary trash",
+   "It goes in a puncture-resistant sharps container.",
+   "يتوضع في حاوية حادة مقاومة للثقب."
+  ]
+ ],
+ "flash": [
+  [
+   "What does lab biosafety protect?",
+   "السلامة الحيوية بتحمي إيه؟",
+   "Workers, the environment and the community.",
+   "العاملين والبيئة والمجتمع."
+  ],
+  [
+   "What is a prion?",
+   "إيه هو البريون؟",
+   "A misfolded protein with no DNA or RNA.",
+   "بروتين مطوي خطأ بلا DNA أو RNA."
+  ],
+  [
+   "Name the four routes of exposure.",
+   "اذكر طرق التعرض الأربعة.",
+   "Inhalation, digestion, skin contact, and needlestick or sharps.",
+   "الاستنشاق والهضم وملامسة الجلد ووخز الإبر."
+  ],
+  [
+   "What are the six entry points?",
+   "إيه نقاط الدخول الستة؟",
+   "Respiratory, alimentary, genitourinary, broken skin, parenteral and conjunctiva.",
+   "التنفسي والهضمي والبولي التناسلي والجلد المجروح والحقني والملتحمة."
+  ],
+  [
+   "How long should hand washing last?",
+   "غسل اليدين يستمر قد إيه؟",
+   "As long as singing happy birthday twice.",
+   "بقدر غناء عيد الميلاد مرتين."
+  ],
+  [
+   "What is pathological waste?",
+   "إيه النفايات الباثولوجية؟",
+   "A human body part, tissue or organ removed during surgery.",
+   "جزء أو نسيج أو عضو بشري أُزيل في الجراحة."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "Laboratory biosafety protects",
+   "qAr": "السلامة الحيوية بالمعمل تحمي",
+   "opts": [
+    "workers, the environment and the community",
+    "nobody",
+    "visitors only",
+    "the equipment only"
+   ],
+   "optAr": [
+    "العاملين والبيئة والمجتمع",
+    "لا أحد",
+    "الزوار فقط",
+    "المعدات فقط"
+   ],
+   "a": 0,
+   "ex": "Three targets, not one.",
+   "exAr": "تلات أهداف مش هدف واحد."
+  },
+  {
+   "q": "Prions contain",
+   "qAr": "البريونات تحتوي على",
+   "opts": [
+    "both DNA and RNA",
+    "RNA only",
+    "no genetic material",
+    "DNA only"
+   ],
+   "optAr": [
+    "الاثنان معاً",
+    "RNA فقط",
+    "لا مادة وراثية",
+    "DNA فقط"
+   ],
+   "a": 2,
+   "ex": "A protein, not a genome.",
+   "exAr": "بروتين مش جينوم."
+  },
+  {
+   "q": "A disease-causing prion makes a normal protein",
+   "qAr": "البريون المسبب للمرض بيجعل البروتين الطبيعي",
+   "opts": [
+    "misfold into the dangerous shape",
+    "disappear",
+    "grow DNA",
+    "turn into a virus"
+   ],
+   "optAr": [
+    "يلتف خطأ للشكل الخطير",
+    "يختفي",
+    "ينمو له DNA",
+    "يتحول لفيروس"
+   ],
+   "a": 0,
+   "ex": "Templated misfolding.",
+   "exAr": "التطوي الخطأ بالقالب."
+  },
+  {
+   "q": "The parenteral route means entry by",
+   "qAr": "الطريق الحقني يعني الدخول بـ",
+   "opts": [
+    "breathing",
+    "touching a desk",
+    "eating",
+    "direct inoculation via needles, bites or injuries"
+   ],
+   "optAr": [
+    "التنفس",
+    "لمس مكتب",
+    "الأكل",
+    "حقن مباشر بالإبر أو العضات أو الإصابات"
+   ],
+   "a": 3,
+   "ex": "Inoculation, not contact.",
+   "exAr": "حقن مش ملامسة."
+  },
+  {
+   "q": "After a centrifuge run, wait before opening for",
+   "qAr": "بعد الطرد المركزي استنى قبل الفتح",
+   "opts": [
+    "1 day",
+    "0 minutes",
+    "5 minutes",
+    "1 second"
+   ],
+   "optAr": [
+    "يوم",
+    "صفر",
+    "5 دقايق",
+    "ثانية"
+   ],
+   "a": 2,
+   "ex": "Aerosols need time to settle.",
+   "exAr": "الهباء محتاج وقت يستقر."
+  },
+  {
+   "q": "A human organ removed during surgery is",
+   "qAr": "عضو بشري أُزيل في الجراحة هو",
+   "opts": [
+    "pathological waste",
+    "sharp waste",
+    "animal waste",
+    "organic dust"
+   ],
+   "optAr": [
+    "نفايات باثولوجية",
+    "نفايات حادة",
+    "نفايات حيوانية",
+    "غبار عضوي"
+   ],
+   "a": 0,
+   "ex": "Body parts go under pathological.",
+   "exAr": "أجزاء الجسم باثولوجية."
+  }
+ ]
 }
 };
