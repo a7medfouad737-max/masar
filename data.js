@@ -3281,4 +3281,323 @@ const LESSONS = {
    }
   ]
  },
+"physics-l4": {
+  "titleAr": "العدسات والأوسيلوسكوب",
+  "detail": "Convex vs concave lenses, focal point and focal length, image formation, thin lens equation, magnification, oscilloscope and ECG/EMG/EEG",
+  "blocks": [
+   {
+    "t": "lead",
+    "en": "A lens is a piece of transparent material shaped so that light rays bend in a specific way: either they converge to one point or they diverge as if they came from one point. This lecture takes the two types of lens, the four key terms, the thin lens equation and the magnification, then moves to the oscilloscope and the three medical traces it draws: ECG, EMG and EEG.",
+    "ar": "العدسة قطعة من مادة شفافة متشكّلة بشكل يخلّي أشعة الضوء تنحني بطريقة معينة: إما تتجمّع في نقطة واحدة، أو تتباعد كأنها جاية من نقطة واحدة. المحاضرة دي بتاخد نوعين العدسات، والمصطلحات الأربعة، ومعادلة العدسة الرقيقة والتكبير، وبعدها تنتقل للأوسيلوسكوب والتلات رسومات الطبية اللي بيرسمها: ECG وEMG وEEG."
+   },
+   {
+    "t": "h",
+    "en": "What a lens is",
+    "ar": "إيه هي العدسة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Lens", "العدسة", "A piece of transparent material shaped so as to cause light rays to bend in a specific way as they pass through it, either making them converge to a point or diverge as if from a point.", "قطعة من مادة شفافة متشكّلة بحيث تجعل أشعة الضوء تنحني بطريقة معينة أثناء مرورها منها، إما بتجمّعها في نقطة أو بتباعدها كأنها من نقطة."],
+     ["Convex (converging) lens", "العدسة المحدبة (المجمّعة)", "Thicker in the middle: rays parallel to the optical axis converge after passing through it and meet at a single point.", "أتخن في النص: الأشعة الموازية للمحور البصري بتتجمّع بعد ما تعدي منها وبتتقابل في نقطة واحدة."],
+     ["Concave (diverging) lens", "العدسة المقعرة (المفرّقة)", "Thinner in the middle: rays parallel to the optical axis diverge after passing through it, as if they came from a point on the same side.", "أرفع في النص: الأشعة الموازية للمحور البصري بتتباعد بعد ما تعدي منها، كأنها جاية من نقطة في نفس الناحية."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Types of lenses",
+    "ar": "أنواع العدسات"
+   },
+   {
+    "t": "fig",
+    "src": "l4-lens-types.jpg",
+    "cap": "The biconvex and plano-convex lenses converge light; the biconcave lens diverges it.",
+    "capAr": "العدسة المحدبة الوجهين والمحدبة المستوية بيجمّعوا الضوء، والمقعرة الوجهين بتفرّقه."
+   },
+   {
+    "t": "h",
+    "en": "Convex lens: parallel rays converge",
+    "ar": "العدسة المحدبة: الأشعة المتوازية بتتجمّع"
+   },
+   {
+    "t": "fig",
+    "src": "l4-convex.jpg",
+    "cap": "Parallel rays leave the convex lens and meet at the focal point F, a distance f from the centre.",
+    "capAr": "الأشعة المتوازية بتخرج من العدسة المحدبة وبتتقابل عند البؤرة F، على بعد f من مركز العدسة."
+   },
+   {
+    "t": "text",
+    "en": "Every ray that enters parallel to the optical axis leaves the convex lens through the same point, the focal point, so the lens is also called converging.",
+    "ar": "كل شعاع بيدخل موازي للمحور البصري بيخرج من العدسة المحدبة من نفس النقطة، وهي البؤرة، وعشان كده العدسة بتتسمى كمان مُجمّعة."
+   },
+   {
+    "t": "h",
+    "en": "Concave lens: parallel rays diverge",
+    "ar": "العدسة المقعرة: الأشعة المتوازية بتتباعد"
+   },
+   {
+    "t": "fig",
+    "src": "l4-concave.jpg",
+    "cap": "Parallel rays spread out after the concave lens; extended backwards they meet at the focal point on the same side.",
+    "capAr": "الأشعة المتوازية بتتباعد بعد العدسة المقعرة، ولو مدّيناها لورا بتتقابل عند البؤرة في نفس الناحية."
+   },
+   {
+    "t": "text",
+    "en": "The concave lens is called diverging because the rays never actually meet: their backward extensions meet at the focal point, so the image it makes is always virtual.",
+    "ar": "العدسة المقعرة بتتسمى مُفرّقة لأن الأشعة مش بتتقابل فعليًا: امتدادها لورا هو اللي بيتقابل عند البؤرة، وعشان كده الصورة اللي بتعملها دايمًا تقديرية."
+   },
+   {
+    "t": "h",
+    "en": "The four key terms",
+    "ar": "المصطلحات الأربعة"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Focal point", "البؤرة", "The point where parallel rays converge after passing through the lens.", "النقطة اللي الأشعة المتوازية بتتقابل فيها بعد مرورها من العدسة."],
+     ["Focal length", "البعد البؤري", "The distance from the centre of the lens to the focal point; it defines the bending power of the lens.", "المسافة من مركز العدسة للبؤرة، وهي اللي بتحدد قوة انحناء العدسة."],
+     ["Optical axis", "المحور البصري", "The line of symmetry of the lens.", "خط تماثل العدسة."],
+     ["Light ray", "شعاع الضوء", "An approximation of the path of light, drawn as a straight line to represent the motion of light waves or photons.", "تقريب لمسار الضوء، بيترسم خط مستقيم لتمثيل حركة موجات الضوء أو الفوتونات."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Forming an image",
+    "ar": "تكوين الصورة"
+   },
+   {
+    "t": "fig",
+    "src": "l4-image.jpg",
+    "cap": "Object beyond 2F: the ray parallel to the axis passes through F, the ray through the centre goes straight, and they cross between F and 2F.",
+    "capAr": "الجسم أبعد من 2F: الشعاع الموازي للمحور بيعدي من البؤرة F، والشعاع اللي بيعدي من المركز بيمشي مستقيم، والاتنين بيتقاطعوا بين F و 2F."
+   },
+   {
+    "t": "text",
+    "en": "With the object beyond 2F the image is real, inverted and smaller than the object, and it forms between F and 2F on the other side of the lens.",
+    "ar": "لما الجسم يكون أبعد من 2F، الصورة بتكون حقيقية ومقلوبة وأصغر من الجسم، وبتتكوّن بين F و 2F على الناحية التانية من العدسة."
+   },
+   {
+    "t": "h",
+    "en": "The thin lens equation",
+    "ar": "معادلة العدسة الرقيقة"
+   },
+   {
+    "t": "text",
+    "en": "The equation that relates the object distance, the image distance and the focal length is 1/f = 1/do + 1/di, the same equation used for spherical mirrors.",
+    "ar": "المعادلة اللي بتربط بعد الجسم وبعد الصورة والبعد البؤري هي 1/f = 1/do + 1/di، وهي نفس معادلة المرايا الكروية."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["do", "do", "Object distance: from the lens to the object.", "بعد الجسم: من العدسة للجسم."],
+     ["di", "di", "Image distance: from the lens to the image.", "بعد الصورة: من العدسة للصورة."],
+     ["f", "f", "Focal length of the lens.", "البعد البؤري للعدسة."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Lateral magnification",
+    "ar": "التكبير الجانبي"
+   },
+   {
+    "t": "text",
+    "en": "Lateral magnification is M = hi/ho = -di/do, found the same way as for mirrors. A minus sign means the image is inverted.",
+    "ar": "التكبير الجانبي M = hi/ho = -di/do، وبيتحسب بنفس طريقة المرايا. الإشارة السالبة معناها إن الصورة مقلوبة."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["ho", "ho", "Object height.", "ارتفاع الجسم."],
+     ["hi", "hi", "Image height.", "ارتفاع الصورة."],
+     ["M", "M", "Lateral magnification: minus means an inverted image.", "التكبير الجانبي: الإشارة السالبة معناها صورة مقلوبة."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Worked example",
+    "ar": "مثال محلول"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["An object 4 cm tall is 30 cm from a thin lens with f = 10 cm. Write the equation: 1/f = 1/do + 1/di.", "جسم ارتفاعه 4 سم على بعد 30 سم من عدسة رقيقة بعدها البؤري 10 سم. اكتب المعادلة: 1/f = 1/do + 1/di."],
+     ["Put in the numbers: 1/10 = 1/30 + 1/di.", "عوّض بالأرقام: 1/10 = 1/30 + 1/di."],
+     ["Move 1/30 across: 1/di = 1/10 - 1/30 = 2/30.", "انقل 1/30 للناحية التانية: 1/di = 1/10 - 1/30 = 2/30."],
+     ["Flip it: di = 15 cm, so the image is real and on the other side.", "اقلب الكسر: di = 15 سم، يعني الصورة حقيقية وعلى الناحية التانية."],
+     ["Magnification: M = -di/do = -15/30 = -0.5, so the image is inverted and half size.", "التكبير: M = -di/do = -15/30 = -0.5، يعني الصورة مقلوبة ونص الحجم."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "What an oscilloscope is",
+    "ar": "إيه هو الأوسيلوسكوب"
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Oscilloscope", "الأوسيلوسكوب", "A diagnostic instrument that draws a graph of an electrical signal on a screen. Informally called a scope or O-scope.", "أداة تشخيصية بترسم رسم بياني لإشارة كهربية على شاشة. وبتتسمى بشكل غير رسمي scope أو O-scope."]
+    ]
+   },
+   {
+    "t": "fig",
+    "src": "l4-scope.jpg",
+    "cap": "The screen plots the signal: the height is the voltage and the width is the time.",
+    "capAr": "الشاشة بترسم الإشارة: الارتفاع هو الجهد والعرض هو الزمن."
+   },
+   {
+    "t": "h",
+    "en": "The vertical system",
+    "ar": "النظام الرأسي"
+   },
+   {
+    "t": "fig",
+    "src": "l4-vsystem.jpg",
+    "cap": "The vertical system shapes the signal before it reaches the screen.",
+    "capAr": "النظام الرأسي بيظبط الإشارة قبل ما توصل للشاشة."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["Attenuator", "المُخفِّض", "Makes a big signal smaller.", "بيصغّر الإشارة الكبيرة."],
+     ["Amplifier", "المُكبِّر", "Makes a small signal bigger.", "بيكبّر الإشارة الصغيرة."],
+     ["Filter", "الفلتر", "Removes the unwanted parts of the signal.", "بيشيل الأجزاء غير المطلوبة من الإشارة."],
+     ["ADC", "محوّل تناظري رقمي", "Converts the analog signal into digital numbers the display can draw.", "بيحوّل الإشارة التناظرية لأرقام رقمية الشاشة تقدر ترسمها."],
+     ["Trigger system", "نظام الزناد", "Starts the drawing at the same point of the signal every time, so the trace stands still on the screen.", "بيبدأ الرسم من نفس نقطة الإشارة كل مرة، فالخط بيفضل ثابت على الشاشة."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "Uses of the oscilloscope",
+    "ar": "استخدامات الأوسيلوسكوب"
+   },
+   {
+    "t": "steps",
+    "items": [
+     ["It converts electrical signals into visible graphs displayed on the screen.", "بيحوّل الإشارات الكهربية لرسومات بيانية ظاهرة على الشاشة."],
+     ["Engineers use it to test and fix problems in electronic devices.", "المهندسين بيستخدموه لاختبار وإصلاح أعطال الأجهزة الإلكترونية."],
+     ["It is used in the medical field to record the body's electrical activity.", "بيتستخدم في المجال الطبي لتسجيل النشاط الكهربي للجسم."],
+     ["It is a primary instrument in physics labs and student experiments.", "وهو أداة أساسية في معامل الفيزياء وتجارب الطلبة."]
+    ]
+   },
+   {
+    "t": "h",
+    "en": "ECG, EMG and EEG",
+    "ar": "ECG وEMG وEEG"
+   },
+   {
+    "t": "fig",
+    "src": "l4-ecg.jpg",
+    "cap": "Three different traces: the heart, the muscles and the brain.",
+    "capAr": "تلات رسومات مختلفة: القلب والعضلات والمخ."
+   },
+   {
+    "t": "defs",
+    "items": [
+     ["ECG", "تخطيط القلب", "Records the electrical activity of the heart: C for cardio.", "بيسجّل النشاط الكهربي للقلب: حرف C من كارديو."],
+     ["EMG", "تخطيط العضلات", "Records the electrical activity of muscles: M for muscle.", "بيسجّل النشاط الكهربي للعضلات: حرف M من muscle."],
+     ["EEG", "تخطيط المخ", "Records the electrical activity of the brain: the two E look like two eyes thinking.", "بيسجّل النشاط الكهربي للمخ: حرفين E زي عينين بتفكر."]
+    ]
+   },
+   {
+    "t": "text",
+    "en": "The three names differ by one letter, and that letter names the organ: C for the heart, M for the muscles, and the double E for the brain.",
+    "ar": "التلات أسماء بيختلفوا في حرف واحد، والحرف ده هو اسم العضو: C للقلب، وM للعضلات، والـ E المكررة للمخ."
+   }
+  ],
+  "mistakes": [
+   ["Convex and concave are not the same", "Convex converges the rays; concave diverges them.", "المحدبة بتجمّع الأشعة، والمقعرة بتفرّقها."],
+   ["Swapping do and di", "do is the distance to the object and di is the distance to the image.", "do بعد الجسم و di بعد الصورة."],
+   ["Stopping at 1/di", "You have to flip the fraction at the end to get di itself.", "لازم تقلب الكسر في الآخر عشان تطلع di نفسها."],
+   ["Dropping the minus in M", "A negative magnification means the image is inverted.", "التكبير السالب معناه إن الصورة مقلوبة."],
+   ["A scope does not measure light", "It draws a graph of an electrical signal, not light.", "الأوسيلوسكوب بيرسم إشارة كهربية مش ضوء."],
+   ["Mixing ECG, EMG and EEG", "Heart, muscle, brain: C, M, and the double E.", "قلب وعضلة ومخ: C و M و E المكررة."]
+  ],
+  "flash": [
+   ["What is a lens?", "Transparent material shaped to bend light rays in a specific way", "إيه هي العدسة؟", "مادة شفافة متشكّلة عشان تحني أشعة الضوء بطريقة معينة"],
+   ["Convex lens?", "Converging: parallel rays meet at the focal point", "العدسة المحدبة؟", "مجمّعة: الأشعة المتوازية بتتقابل عند البؤرة"],
+   ["Concave lens?", "Diverging: parallel rays spread out, as if from a point on the same side", "العدسة المقعرة؟", "مفرّقة: الأشعة المتوازية بتتباعد كأنها من نقطة في نفس الناحية"],
+   ["Focal point?", "Where parallel rays converge after passing through the lens", "البؤرة؟", "النقطة اللي الأشعة المتوازية بتتقابل فيها بعد مرورها من العدسة"],
+   ["Focal length?", "Distance from the centre of the lens to the focal point", "البعد البؤري؟", "المسافة من مركز العدسة للبؤرة"],
+   ["Optical axis?", "The line of symmetry of the lens", "المحور البصري؟", "خط تماثل العدسة"],
+   ["Thin lens equation?", "1/f = 1/do + 1/di", "معادلة العدسة الرقيقة؟", "1/f = 1/do + 1/di"],
+   ["Magnification?", "M = hi/ho = -di/do, and a minus sign means inverted", "التكبير؟", "M = hi/ho = -di/do، والإشارة السالبة معناها مقلوبة"],
+   ["What does an oscilloscope draw?", "A graph of an electrical signal", "الأوسيلوسكوب بيرسم إيه؟", "رسم بياني لإشارة كهربية"],
+   ["Vertical system blocks?", "Attenuator, amplifier, filter, then the ADC", "بلوكات النظام الرأسي؟", "المخفّض والمكبّر والفلتر وبعدهم محوّل تناظري رقمي"],
+   ["ECG, EMG, EEG?", "Heart, muscle, brain", "ECG وEMG وEEG؟", "القلب والعضلة والمخ"]
+  ],
+  "quiz": [
+   {
+    "q": "What does a convex lens do to rays that arrive parallel to the optical axis?",
+    "qAr": "العدسة المحدبة بتعمل إيه في الأشعة اللي بتيجي موازية للمحور البصري؟",
+    "opts": ["It converges them at one point", "It spreads them apart", "It reflects them back", "It stops them completely"],
+    "optAr": ["بتجمّعها في نقطة واحدة", "بتفرّقها", "بتردّها لورا", "بتمنعها تمامًا"],
+    "a": 0,
+    "ex": "A convex (converging) lens brings parallel rays to the focal point.",
+    "exAr": "العدسة المحدبة (المجمّعة) بتجيب الأشعة المتوازية للبؤرة."
+   },
+   {
+    "q": "After a concave lens, the parallel rays spread out. Extended backwards they meet at...",
+    "qAr": "بعد العدسة المقعرة الأشعة المتوازية بتتباعد. ولو مدّيناها لورا بتتقابل عند...",
+    "opts": ["the focal point on the same side", "the focal point on the other side", "the centre of the lens", "no point at all"],
+    "optAr": ["البؤرة في نفس الناحية", "البؤرة في الناحية التانية", "مركز العدسة", "مفيش نقطة خالص"],
+    "a": 0,
+    "ex": "A diverging lens makes the rays appear to come from its focal point on the incoming side.",
+    "exAr": "العدسة المفرّقة بتخلّي الأشعة كأنها جاية من بؤرتها اللي في ناحية السقوط."
+   },
+   {
+    "q": "An object is 30 cm from a lens with f = 10 cm. Find di.",
+    "qAr": "جسم على بعد 30 سم من عدسة بعدها البؤري 10 سم. احسب di.",
+    "opts": ["10 cm", "15 cm", "20 cm", "40 cm"],
+    "optAr": ["10 سم", "15 سم", "20 سم", "40 سم"],
+    "a": 1,
+    "ex": "1/di = 1/10 - 1/30 = 2/30, so di = 15 cm.",
+    "exAr": "1/di = 1/10 - 1/30 = 2/30، يعني di = 15 سم."
+   },
+   {
+    "q": "With do = 30 cm and di = 15 cm, the magnification M is...",
+    "qAr": "لما do = 30 سم و di = 15 سم، التكبير M يساوي...",
+    "opts": ["+0.5", "-0.5", "-2", "+2"],
+    "optAr": ["+0.5", "-0.5", "-2", "+2"],
+    "a": 1,
+    "ex": "M = -di/do = -15/30 = -0.5: inverted and half size.",
+    "exAr": "M = -di/do = -15/30 = -0.5: مقلوبة ونص الحجم."
+   },
+   {
+    "q": "For an object beyond 2F of a convex lens, the image is...",
+    "qAr": "لجسم أبعد من 2F من عدسة محدبة، الصورة بتكون...",
+    "opts": ["real, inverted and smaller", "virtual, upright and bigger", "real, upright and bigger", "at the focal point exactly"],
+    "optAr": ["حقيقية ومقلوبة وأصغر", "تقديرية ومعدولة وأكبر", "حقيقية ومعدولة وأكبر", "عند البؤرة بالظبط"],
+    "a": 0,
+    "ex": "It forms between F and 2F on the other side, real, inverted and diminished.",
+    "exAr": "بتتكوّن بين F و 2F على الناحية التانية، حقيقية ومقلوبة وأصغر."
+   },
+   {
+    "q": "Which part of the vertical system makes a big signal smaller?",
+    "qAr": "أنهي جزء في النظام الرأسي بيصغّر الإشارة الكبيرة؟",
+    "opts": ["Attenuator", "Amplifier", "Filter", "Trigger"],
+    "optAr": ["المُخفِّض", "المُكبِّر", "الفلتر", "الزناد"],
+    "a": 0,
+    "ex": "The attenuator reduces the signal; the amplifier does the opposite.",
+    "exAr": "المخفّض بيقلّل الإشارة، والمكبّر بيعمل العكس."
+   },
+   {
+    "q": "Which test records the electrical activity of the muscles?",
+    "qAr": "أنهي فحص بيسجّل النشاط الكهربي للعضلات؟",
+    "opts": ["ECG", "EMG", "EEG", "ADC"],
+    "optAr": ["ECG", "EMG", "EEG", "ADC"],
+    "a": 1,
+    "ex": "M stands for muscle: EMG. ECG is the heart and EEG is the brain.",
+    "exAr": "حرف M من muscle: يعني EMG. وECG للقلب وEEG للمخ."
+   },
+   {
+    "q": "An oscilloscope draws a graph of...",
+    "qAr": "الأوسيلوسكوب بيرسم رسم بياني لـ...",
+    "opts": ["an electrical signal", "the temperature", "the light intensity", "the pressure"],
+    "optAr": ["إشارة كهربية", "درجة الحرارة", "شدة الضوء", "الضغط"],
+    "a": 0,
+    "ex": "It is a diagnostic instrument that graphs an electrical signal on a screen.",
+    "exAr": "هو أداة تشخيصية بترسم إشارة كهربية على شاشة."
+   }
+  ]
+ }
 };
