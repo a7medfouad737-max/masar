@@ -45,7 +45,7 @@ h1{font-size:44px;line-height:1.15;margin:0 0 10px;font-weight:400}
 .code{font-size:12px;letter-spacing:.3em;color:var(--ink2)}
 .ring{width:96px;height:96px;border-radius:50%;background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--rule) 0);display:grid;place-items:center;position:relative}
 .ring::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--paper)}
-.ring span{position:relative;font-size:16px}
+.ring span{position:relative;font-size:16px;z-index:2}
 .lhead{border-bottom:3px double var(--ink);padding-bottom:16px;margin-bottom:22px}
 .kick{font-size:12px;letter-spacing:.24em;color:var(--accent)}
 .lhead h1{font-size:38px;margin:8px 0}
