@@ -131,7 +131,7 @@
       <a class="hlogo" href="index.html">مسار</a>
       <a class="hall" href="index.html">كل المواد</a>
     </header>` + drawerHTML();
-    document.body.insertBefore(host, document.body.firstChild);
+    document.documentElement.appendChild(host);
 
     const drawer = $('#drawer'), scrim = $('#scrim');
     const open = () => { document.body.classList.add('nav-open'); drawer.setAttribute('aria-hidden', 'false'); };
@@ -715,7 +715,7 @@
         <div class="pause-list">${items.map(c => `<div class="pause-i"><b><bdi dir="ltr">${c[0]}</bdi></b><span><bdi dir="ltr">${c[1]}</bdi></span>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>`).join('')}</div>
         <button class="btn" id="pclose" style="width:100%">رجعت أركز</button>
       </div>`;
-      document.body.appendChild(ov);
+      document.documentElement.appendChild(ov);
       let t = 30;
       const tick = setInterval(() => {
         t--; const el = document.getElementById('psec'); if (el) el.textContent = ar(t);
@@ -740,7 +740,7 @@
       <button class="dock-b" id="timerBtn" title="مؤقت مذاكرة ٢٥/٥"><span>⏱</span><i id="timerTxt">٢٥:٠٠</i></button>
       <a class="dock-b" href="quickreview.html" title="مراجعة سريعة"><span>👎</span><i id="unsureCount">0</i></a>
       <button class="dock-b" id="badgeBtn" title="شارات"><span>🏅</span></button>`;
-    document.body.appendChild(d);
+    document.documentElement.appendChild(d);
     const panel = document.createElement('div');
     panel.className = 'timer-panel';
     panel.id = 'timerPanel';
@@ -748,7 +748,7 @@
       <div class="tp-t" id="tpTime">25:00</div>
       <div class="tp-b"><button class="btn" id="tpStart">ابدأ</button><button class="btn ghost" id="tpReset">صفّر</button></div>
       <div class="tp-n">٢٥ شغل · ٥ راحة · بيتحفظ لو قفلت الصفحة</div>`;
-    document.body.appendChild(panel);
+    document.documentElement.appendChild(panel);
     document.getElementById('timerBtn').onclick = () => panel.classList.toggle('open');
     document.getElementById('badgeBtn').onclick = () => {
       let b = document.getElementById('badgePanel');
@@ -756,7 +756,7 @@
       b = document.createElement('div');
       b.id = 'badgePanel'; b.className = 'badge-panel';
       b.innerHTML = `<div class="bp-h">شاراتك</div><div class="badge-list">${badgesHTML()}</div>`;
-      document.body.appendChild(b);
+      document.documentElement.appendChild(b);
       setTimeout(() => document.addEventListener('click', function off(e) {
         if (!e.target.closest('#badgePanel') && !e.target.closest('#badgeBtn')) { b.remove(); document.removeEventListener('click', off); }
       }), 0);
