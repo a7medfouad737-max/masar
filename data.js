@@ -16961,5 +16961,568 @@ const LESSONS = {
    "exAr": "من غير كربون أنوميري حر الحلقة مش بتفتح."
   }
  ]
+},
+"chem-l2": {
+ "titleAr": "الألكانات — المحاضرة الثانية",
+ "detail": "General Chemistry Lecture 2: Alkanes — hydrocarbons and carbon classes, the IUPAC name factory, the eight naming rules, alkyl groups, and the three preparations, with the exam must-know list",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Chain Works: alkanes from the factory floor. Foundations and carbon classes, then the IUPAC name factory, the eight naming rules on the assembly line, the alkyl parts shop, and the three ways to build an alkane.",
+   "ar": "مصنع السلاسل: الألكانات من أرض المصنع. الأساسيات وأنواع الكربون، وبعدها مصنع أسماء أيوباك، والقواعد الثمانية على خط التجميع، ومتجر مجموعات الألكيل، والطرق الثلاثة لبناء ألكان."
+  },
+  {
+   "t": "h",
+   "en": "Foundations: hydrocarbons and carbon classes",
+   "ar": "الأساسيات: الهيدروكربونات وأنواع الكربون"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Hydrocarbon",
+     "هيدروكربون",
+     "A compound of carbon and hydrogen only",
+     "مركب من الكربون والهيدروجين بس"
+    ],
+    [
+     "Alkane",
+     "ألكان",
+     "A saturated hydrocarbon: every C—C bond is single · formula CnH2n+2 · each extra carbon adds CH2",
+     "هيدروكربون مشبع كل روابط الكربون أحادية · صيغته CnH2n+2 · وكل كربون إضافي بيضيف CH2"
+    ],
+    [
+     "Primary carbon 1°",
+     "كربون أولي",
+     "Touches exactly one other carbon · its hydrogens are 1° hydrogens",
+     "بيلمس كربون واحد بس · وهيدروجيناته أولية"
+    ],
+    [
+     "Secondary carbon 2°",
+     "كربون ثانوي",
+     "Touches two carbons",
+     "بيلمس كربونين"
+    ],
+    [
+     "Tertiary carbon 3°",
+     "كربون ثالثي",
+     "Touches three carbons · its one hydrogen is a 3° hydrogen",
+     "بيلمس تلات كربونات · وهيدروجينه الوحيد ثالثي"
+    ],
+    [
+     "Alkyl group",
+     "مجموعة ألكيل",
+     "An alkane minus one hydrogen · formula CnH2n+1 · R stands for any alkyl group",
+     "ألكان ناقص هيدروجين · صيغتها CnH2n+1 · والرمز R لأي مجموعة ألكيل"
+    ]
+   ]
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Count the carbons each carbon touches, never the hydrogens",
+     "عد الكربونات اللي كل كربون بيلمسها، مش الهيدروجينات"
+    ],
+    [
+     "One carbon attached: 1°, two: 2°, three: 3°",
+     "كربون واحد متصل: أولي، واتنين: ثانوي، وتلاتة: ثالثي"
+    ],
+    [
+     "The hydrogens take the class of the carbon they sit on",
+     "الهيدروجينات بتاخد نوع الكربون اللي هي عليه"
+    ],
+    [
+     "Alkyl name: drop -ane from the alkane and add -yl",
+     "اسم الألكيل: احذف ane من الألكان وأضف yl"
+    ],
+    [
+     "C2H6 is ethane, so C2H5 is ethyl",
+     "C2H6 إيثان فـ C2H5 إيثيل"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "The name factory: IUPAC",
+   "ar": "مصنع الأسماء: أيوباك"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Common name",
+     "اسم شائع",
+     "The older, unsystematic name · the n- prefix belongs here only",
+     "الاسم القديم غير المنتظم · وبادئة n تخصه هو بس"
+    ],
+    [
+     "IUPAC name",
+     "اسم أيوباك",
+     "The systematic name from the International Union of Pure and Applied Chemistry · n-butane is common, butane is IUPAC",
+     "الاسم المنتظم من المنظمة الدولية للكيمياء البحتة والتطبيقية · n-butane شائع و butane أيوباك"
+    ],
+    [
+     "Root and suffix",
+     "الجذر والنهاية",
+     "A Greek or Latin root for the carbon count plus -ane: hex + ane gives hexane",
+     "جذر يوناني أو لاتيني لعدد الكربونات مع ane: هكس + ane = هكسان"
+    ]
+   ]
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Carbons",
+    "Name"
+   ],
+   "headAr": [
+    "عدد الكربونات",
+    "الاسم"
+   ],
+   "rows": [
+    [
+     "5",
+     "pentane · CH3(CH2)3CH3",
+     "5",
+     "بنتان"
+    ],
+    [
+     "6",
+     "hexane · CH3(CH2)4CH3",
+     "6",
+     "هكسان"
+    ],
+    [
+     "7",
+     "heptane · CH3(CH2)5CH3",
+     "7",
+     "هبتان"
+    ],
+    [
+     "8",
+     "octane · CH3(CH2)6CH3",
+     "8",
+     "أوكتان"
+    ],
+    [
+     "9",
+     "nonane · CH3(CH2)7CH3",
+     "9",
+     "نونان"
+    ],
+    [
+     "10",
+     "decane · CH3(CH2)8CH3",
+     "10",
+     "ديكان"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cl2-naming.png",
+   "cap": "Worked example: a methyl on carbon 3 of a six-carbon chain gives 3-methylhexane.",
+   "capAr": "مثال محلول: ميثيل على الكربون الثالث لسلسلة ستة كربونات يعطي 3-ميثيل هكسان."
+  },
+  {
+   "t": "text",
+   "en": "C6H14 has more than one skeleton: the same formula can be a straight hexane chain or a branched one, and each skeleton gets its own IUPAC name.",
+   "ar": "C6H14 ليه أكتر من هيكل: نفس الصيغة ممكن تكون سلسلة هكسان مستقيمة أو متفرعة، وكل هيكل له اسم أيوباك خاص."
+  },
+  {
+   "t": "h",
+   "en": "The assembly line: the eight rules",
+   "ar": "خط التجميع: القواعد الثمانية"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "1 — Find the longest continuous chain: it is the parent, and it may bend",
+     "1 — أطول سلسلة متصلة هي الأصل، وممكن تكون منحنية"
+    ],
+    [
+     "2 — Number from the end nearer the substituent",
+     "2 — رقّم من الطرف الأقرب للمتفرع"
+    ],
+    [
+     "3 — Give every substituent its number, then the parent name last",
+     "3 — كل متفرع بياخد رقمه، واسم الأصل في الآخر"
+    ],
+    [
+     "4 — List substituents alphabetically, whatever their position in the molecule",
+     "4 — رتب المتفرعات أبجديًا مهما كان موقعها"
+    ],
+    [
+     "5 — Identical groups take di-, tri-, tetra-, and these prefixes are ignored in alphabetizing",
+     "5 — المتكرر بياخد ثنائي وثلاثي ورباعي، والبادئات دي بتتجاهل في الترتيب الأبجدي"
+    ],
+    [
+     "6 — Two substituents on one carbon: repeat the number twice",
+     "6 — متفرعين على كربون واحد: كرر الرقم مرتين"
+    ],
+    [
+     "7 — Equal-length chains: take the one with more substituents",
+     "7 — سلاسل متساوية الطول: خد الأكتر متفرعات"
+    ],
+    [
+     "8 — Branching at equal distance from both ends: take the lower number at the first difference",
+     "8 — تعادل المسافة من الطرفين: خد الرقم الأقل عند أول اختلاف"
+    ]
+   ]
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Substituent names",
+     "أسماء المتفرعات",
+     "Cl is chloro, Br bromo, I iodo, NO2 nitro, CN cyano, NH2 amino",
+     "الكلور كلورو، والبروم برومو، واليود يودو، وNO2 نيترو، وCN سيانو، وNH2 أمينو"
+    ],
+    [
+     "Alphabetical order",
+     "الترتيب الأبجدي",
+     "Amino, bromo, chloro, cyano, iodo, nitro",
+     "أمينو ثم برومو ثم كلورو ثم سيانو ثم يودو ثم نيترو"
+    ],
+    [
+     "Halo plus alkyl",
+     "هالوجين مع ألكيل",
+     "Number from the end nearer the first substituent, then alphabetize everything",
+     "رقّم من الطرف الأقرب لأول متفرع، وبعدها رتب الكل أبجديًا"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "en": "The classic trap: dimethyl is alphabetized under m, not under d, because di- is a multiplying prefix and never counts in the alphabet.",
+   "ar": "الفخ الكلاسيكي: ثنائي الميثيل بيت رتب على حرف الميم مش على الدال، لأن di بادئة تكرار ومش بتتحسب في الأبجدية."
+  },
+  {
+   "t": "h",
+   "en": "The parts shop: propyl and butyl",
+   "ar": "متجر القطع: بروبيل وبيوتيل"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Propyl",
+     "بروبيل",
+     "Propane minus a terminal hydrogen · a straight three-carbon piece",
+     "البروبان ناقص هيدروجين طرفي · قطعة مستقيمة من تلات كربونات"
+    ],
+    [
+     "Isopropyl",
+     "أيزوبروبيل",
+     "Propane minus the central hydrogen · attached at the middle carbon · also called 1-methylethyl",
+     "البروبان ناقص الهيدروجين المركزي · الاتصال بالكربون الأوسط · ويسمى ميثيل إيثيل"
+    ]
+   ]
+  },
+  {
+   "t": "fig",
+   "src": "cl2-butyl.png",
+   "cap": "Four butyl groups: butyl and sec-butyl from n-butane, isobutyl and tert-butyl from isobutane.",
+   "capAr": "أربع مجموعات بيوتيل: البيوتيل والثانوي من البيوتان العادي، والأيزو والثالثي من الأيزوبيوتان."
+  },
+  {
+   "t": "cmp",
+   "head": [
+    "Group",
+    "Structure"
+   ],
+   "headAr": [
+    "المجموعة",
+    "التركيب"
+   ],
+   "rows": [
+    [
+     "butyl",
+     "CH3CH2CH2CH2–",
+     "بيوتيل",
+     "من البيوتان العادي"
+    ],
+    [
+     "sec-butyl",
+     "CH3CH(–)CH2CH3, also 1-methylpropyl",
+     "بيوتيل ثانوي",
+     "الاتصال عند الكربون الثاني، ويسمى ميثيل بروبيل"
+    ],
+    [
+     "isobutyl",
+     "(CH3)2CHCH2–, also 2-methylpropyl",
+     "أيزوبيوتيل",
+     "من الأيزوبيوتان، ويسمى ميثيل بروبيل"
+    ],
+    [
+     "tert-butyl",
+     "(CH3)3C–, also 1,1-dimethylethyl",
+     "بيوتيل ثالثي",
+     "من الأيزوبيوتان، ويسمى ثنائي ميثيل إيثيل"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Build an alkane: three preparations",
+   "ar": "بناء ألكان: ثلاث طرق تحضير"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Hydrogenation over Pt: propene + H2 gives propane, and propyne + 2H2 also gives propane",
+     "هدرجة على البلاتين: بروبين + هيدروجين يعطي بروبان، وبروباين + 2 هيدروجين كذلك"
+    ],
+    [
+     "Grignard then hydrolysis: CH3CH2Br + Mg in dry ether gives CH3CH2MgBr, and H3O+ releases ethane",
+     "جرينيار ثم تحلل: بروميد الإيثيل + مغنيسيوم في إيثر جاف يعطي الكاشف، و H3O+ بيحرر الإيثان"
+    ],
+    [
+     "Cuprate coupling: (CH3CH2)2CuLi + CH3Br gives propane, so the pieces join into a longer alkane",
+     "اقتران الكوبرات: كوبرات الإيثيل + بروميد الميثيل يعطي بروبان، فالقطع بتتحد في ألكان أطول"
+    ],
+    [
+     "Keep each reagent with its own method",
+     "احفظ كل كاشف مع طريقته"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Exam must-know",
+   "ar": "الأهم للامتحان"
+  },
+  {
+   "t": "defs",
+   "items": [
+    [
+     "Alkanes are saturated",
+     "الألكانات مشبعة",
+     "All C—C bonds are single, formula CnH2n+2",
+     "كل روابط الكربون أحادية، والصيغة CnH2n+2"
+    ],
+    [
+     "Carbon classes",
+     "أنواع الكربون",
+     "1°, 2° or 3° by how many carbons they touch, and hydrogens follow the carbon",
+     "أولي أو ثانوي أو ثالثي بعدد الكربونات الملموسة، والهيدروجينات بتتبع الكربون"
+    ],
+    [
+     "Parent chain",
+     "السلسلة الأصلية",
+     "The longest continuous chain, even when it bends",
+     "أطول سلسلة متصلة حتى لو انحنت"
+    ],
+    [
+     "Numbering",
+     "الترقيم",
+     "From the end nearer the substituent, or the lower number at the first difference",
+     "من الطرف الأقرب للمتفرع، أو الرقم الأقل عند أول اختلاف"
+    ],
+    [
+     "Multiplying prefixes",
+     "بادئات التكرار",
+     "di-, tri-, tetra- count the groups but never count alphabetically",
+     "دي وتري وتترا بتعد المجموعات ومش بتتحسب أبجديًا"
+    ],
+    [
+     "Propane and butane groups",
+     "مجموعات البروبان والبيوتان",
+     "Propane gives propyl and isopropyl; butane skeletons give four butyls",
+     "البروبان بيدي بروبيل وأيزوبروبيل، وهياكل البيوتان بتدي أربع بيوتيل"
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  [
+   "Thinking the parent chain must be straight",
+   "The longest continuous chain can bend through a branch.",
+   "أطول سلسلة متصلة ممكن تنحني خلال المتفرع."
+  ],
+  [
+   "Always numbering from the left",
+   "Number from the end nearer the substituent.",
+   "رقّم من الطرف الأقرب للمتفرع."
+  ],
+  [
+   "Counting di- in the alphabet",
+   "Multiplying prefixes are ignored: dimethyl files under m.",
+   "بادئات التكرار بتتجاهل: ثنائي الميثيل على الميم."
+  ],
+  [
+   "Giving propane only one alkyl group",
+   "Two: propyl from a terminal H and isopropyl from the central H.",
+   "اتنين: بروبيل من طرفي وأيزوبروبيل من المركزي."
+  ],
+  [
+   "Counting hydrogens to class a carbon",
+   "Count carbon-carbon links only, then give the hydrogens that carbon's class.",
+   "عد روابط الكربون بالكربون بس، وبعدها الهيدروجينات تاخد نوع الكربون."
+  ],
+  [
+   "Mixing the three preparations",
+   "Hydrogenation over Pt, Grignard then hydrolysis, cuprate coupling: keep each reagent with its method.",
+   "الهدرجة والجرينيار والكوبرات: احفظ كل كاشف مع طريقته."
+  ]
+ ],
+ "flash": [
+  [
+   "What is the formula of an alkane?",
+   "إيه صيغة الألكان؟",
+   "CnH2n+2, and every extra carbon adds CH2.",
+   "‎CnH2n+2 وكل كربون إضافي بيضيف CH2."
+  ],
+  [
+   "How do you class a carbon?",
+   "إزاي تحدد نوع الكربون؟",
+   "Count the carbons it touches: one is 1°, two 2°, three 3°.",
+   "عد الكربونات اللي بيلمسها: واحد أولي، واتنين ثانوي، وتلاتة ثالثي."
+  ],
+  [
+   "How is an alkyl group named?",
+   "إزاي تسمي مجموعة ألكيل؟",
+   "Drop -ane and add -yl: ethane gives ethyl.",
+   "احذف ane وأضف yl: إيثان يعطي إيثيل."
+  ],
+  [
+   "What decides the parent name?",
+   "إيه اللي بيحدد اسم الأصل؟",
+   "The longest continuous carbon chain, even if it bends.",
+   "أطول سلسلة كربونية متصلة حتى لو انحنت."
+  ],
+  [
+   "What does rule 7 add?",
+   "القاعدة 7 بتضيف إيه؟",
+   "Two chains of equal length: take the one with more substituents.",
+   "سلسلتين متساويتين: خد الأكتر متفرعات."
+  ],
+  [
+   "Which groups come from butane?",
+   "أنهي مجموعات من البيوتان؟",
+   "Four butyls: butyl and sec-butyl from n-butane, isobutyl and tert-butyl from isobutane.",
+   "أربع بيوتيل: البيوتيل والثانوي من العادي، والأيزو والثالثي من الأيزوبيوتان."
+  ]
+ ],
+ "quiz": [
+  {
+   "q": "The general formula of an alkane is",
+   "qAr": "الصيغة العامة للألكان",
+   "opts": [
+    "CnH2n",
+    "CnH2n-2",
+    "CnHn",
+    "CnH2n+2"
+   ],
+   "optAr": [
+    "CnH2n",
+    "CnH2n-2",
+    "CnHn",
+    "‎CnH2n+2"
+   ],
+   "a": 3,
+   "ex": "Every C—C bond is single, so the chain carries the maximum hydrogens.",
+   "exAr": "كل الروابط أحادية فالسلسلة شايلة أقصى هيدروجين."
+  },
+  {
+   "q": "A carbon bonded to three other carbons is",
+   "qAr": "كربون متصل بتلات كربونات يكون",
+   "opts": [
+    "quaternary",
+    "primary",
+    "tertiary",
+    "secondary"
+   ],
+   "optAr": [
+    "رباعي",
+    "أولي",
+    "ثالثي",
+    "ثانوي"
+   ],
+   "a": 2,
+   "ex": "Class by the number of carbon-carbon links.",
+   "exAr": "النوع بعدد روابط الكربون بالكربون."
+  },
+  {
+   "q": "The IUPAC name of CH3CH2CH2CH2CH3 is",
+   "qAr": "اسم أيوباك لـ CH3CH2CH2CH2CH3",
+   "opts": [
+    "pentane",
+    "hexane",
+    "heptane",
+    "butane"
+   ],
+   "optAr": [
+    "بنتان",
+    "هكسان",
+    "هبتان",
+    "بيوتان"
+   ],
+   "a": 0,
+   "ex": "Five carbons take the root pent- and the suffix -ane.",
+   "exAr": "خمس كربونات بتاخد الجذر بنت والنهاية ane."
+  },
+  {
+   "q": "In 3,4-dimethylhexane the parent chain has",
+   "qAr": "في 3,4-ثنائي ميثيل هكسان السلسلة الأصلية فيها",
+   "opts": [
+    "5 carbons",
+    "8 carbons",
+    "6 carbons",
+    "4 carbons"
+   ],
+   "optAr": [
+    "5 كربونات",
+    "8 كربونات",
+    "6 كربونات",
+    "4 كربونات"
+   ],
+   "a": 2,
+   "ex": "The parent is hexane: six carbons, with two methyls on 3 and 4.",
+   "exAr": "الأصل هكسان: ستة كربونات وعليها ميثيلان في 3 و4."
+  },
+  {
+   "q": "Removing the central hydrogen of propane gives",
+   "qAr": "فقد الهيدروجين المركزي في البروبان بيدي",
+   "opts": [
+    "ethyl",
+    "propyl",
+    "butyl",
+    "isopropyl"
+   ],
+   "optAr": [
+    "إيثيل",
+    "بروبيل",
+    "بيوتيل",
+    "أيزوبروبيل"
+   ],
+   "a": 3,
+   "ex": "The attachment moves to the middle carbon, so it is isopropyl.",
+   "exAr": "الاتصال بيروح للكربون الأوسط فيبقى أيزوبروبيل."
+  },
+  {
+   "q": "Hydrogenation of propene over Pt gives",
+   "qAr": "هدرجة البروبين على البلاتين بتدي",
+   "opts": [
+    "propane",
+    "butane",
+    "propene",
+    "propyl bromide"
+   ],
+   "optAr": [
+    "بروبان",
+    "بيوتان",
+    "بروبين",
+    "بروميد البروبيل"
+   ],
+   "a": 0,
+   "ex": "Adding H2 across the double bond saturates it into propane.",
+   "exAr": "إضافة الهيدروجين على الرابطة المزدوجة بتشبعها لبروبان."
+  }
+ ]
 }
 };
