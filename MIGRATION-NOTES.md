@@ -211,3 +211,10 @@
 - Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-s4&v=55
 - Note for the parent: the deck itself flags example 1 (weight "49" with no unit, and a 1 L volume the problem never states); that is carried as a `warn` block in the lesson.
 - Remaining chemistry: q1, q2. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+
+## chem-q1 — Answer Reef (chemistry question bank) — published, v=56
+- Build script `build_chemq1.py`; 58 blocks: how the sheet works, 34 MCQ cards (carbohydrates Q1–17, acids and unknowns Q18–24, concentration units Q25–34), 9 "how do you distinguish between" cards (D1–D9), the 2 calculation problems (H2SO4 in 500 mL and the HCl titration), the one-page test table and the five laws with four traps; 6 mistakes, 6 flashcards, 6-question exam.
+- Every `qa` card keeps the source options and hides the answer until tapped (the user's standing rule for question sheets). Cards show the source answer letter, so the letters match the deck.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=chem-q1&v=56
+- Remaining chemistry: q2 only. Then quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8; anatomy q1,q2 + s1..s4; physics s1,s2.
+- Deploy note: the GitHub upload page must finish "Uploading n of n files" before the commit button is clicked, otherwise the commit lands empty. Wait for that line to clear, then commit.
