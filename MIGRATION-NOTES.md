@@ -93,6 +93,12 @@
 - تحذير: `replace_lesson` بيكتب على `data.js` بنفسه — ممنوع `python build_x.py > data.js`، لأن ده بيمسح الملف. لو حصل، اسحب النسخة المنشورة: `curl -o data_live.js https://raw.githubusercontent.com/a7medfouad737-max/masar/main/data.js` وابنِ فوقها.
 - `lib_lessons.py` اتظبط: بقى بيتقبل فاصلة زايدة في آخر آخر محاضرة في `data.js` وقت الإضافة.
 
+- `build_mech1.py` + `draw_m1.py`: محاضرة `mechanics-l1` (Runway 01). الـpptx مفيهوش أي رسمة حقيقية (كل الصور أيقونات 400×400)، فالرسومات الثلاثة مرسومة بـPillow: `m1-path.jpg` (المسافة مقابل الإزاحة)، `m1-runway.jpg` (العجلة في مشوار الإقلاع)، `m1-forces.jpg` (القوى الأربعة على الطيارة) — كلها 1000×760.
+- `build_mech2.py` + `draw_m2m3.py`: محاضرة `mechanics-l2` (Summit Line). صور: `m2-four-forces.jpg`، `m2-components.jpg`، `m2-slope.jpg` (منحدر 30° بالوزن ومركبتيه والعمودية). برضه مرسومة لأن الـpptx أيقونات بس.
+- `build_mech3.py` (نفس سكربت الرسم): محاضرة `mechanics-l3` (Dune Compass). صور: `m3-units.jpg` (الأساسية بتبني المشتقة)، `m3-mass-weight.jpg`، `m3-reference.jpg` (الزاوية من الأفقي مقابل من الرأسي).
+- **درس مهم في التفريغ:** تفريغ الـpptx لازم يكون شكل بشكل (shape) مش باراجرافات متلزقة؛ سكربت التفريغ بيطلع `<tag>shapes.json` (كل شكل = ليستة باراجرافات) و`<tag>.txt` للقراية السريعة.
+- **درس في الرسم:** أي نص إنجليزي طويل في العنوان بيتقطع من اليمين — خلي العنوان قصير (٣٠px Bold كفاية)، واختبر الصورة بـ`tools read` قبل النشر.
+
 ## ملاحظات تقنية
 
 - `styles.css`: المسافة بين عنوان القسم وأول بلوك تحته موحّدة (`.lv .bh + *{margin-top:8px}`)، وكل بلوك بياخد لون أكسنت من البالِت بالتبديل عبر `.a1`–`.a5`.
@@ -106,3 +112,31 @@
 
 - `lib_lessons.py`: بيستبدل أو يضيف محاضرة جوه `LESSONS` بأمان (بيقرا الأقواس صح).
 - `build_phys1.py`: مثال كامل لسكربت بناء محاضرة.
+
+## mechanics-l4 — Forces and Equilibrium (Dawn Lift) — published, v=42
+- Lesson shape must match the others exactly: keys `titleAr`, `detail`, `blocks`, `mistakes`, `flash`, `quiz`. No `id`/`title`/`sub` keys; a lesson without `detail` renders an empty page.
+- **Never use a 3-column `cmp` block.** The renderer breaks and the whole lesson body comes out empty. Keep every `cmp` at 2 columns (put the symbol inside the first cell, e.g. "Weight  W").
+- Figures: `m4-equilibrium.jpg`, `m4-fbd.jpg`, `m4-resultant.jpg`, `m4-perpendicular.jpg`, `m4-angled.jpg` (drawn by `draw_m4m5.py`, all 1000x760, checked visually).
+- Build script: `build_mech4.py` (6 stations, practice answers, banks, 10-question quiz).
+- Deploy order that works: data.js + images first, then the 5 HTML files when the `?v=` cache-buster changes. Images land on Pages ~40-90 s after the commit.
+- Next: mechanics-l5 (Bell Tower · moments). Figures already drawn and checked: `m5-moment.jpg`, `m5-angled.jpg`, `m5-lever.jpg`. Build script `build_mech5.py` still to write; content in `/downloads/masar-src/mech5/mech5.txt`.
+
+## mechanics-l5 — Moments and Rotational Equilibrium (Bell Tower) — published, v=43
+- Build script `build_mech5.py`; lesson shape same as the rest (`titleAr`, `detail`, `blocks`, `mistakes`, `flash`, `quiz`), every `cmp` at 2 columns.
+- 6 stations (moment, perpendicular distance, force from a moment, the couple, pivot and lever, exam room), 3 figures (`m5-moment.jpg`, `m5-angled.jpg`, `m5-lever.jpg`), 6 flashcards, 6-question exam (the deck has six).
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-l5&v=43
+- Remaining: mechanics l6, l7, q1..q3; chem l1..l3 + s1..s4 + q1..q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8.
+
+## mechanics-l6 — Friction and Equilibrium (Stone Anchor) — published, v=44
+- Build script `build_mech6.py`, figures `draw_m6.py` → `m6-normal.jpg`, `m6-limit.jpg`, `m6-angled.jpg`, `m6-ramp.jpg`.
+- 6 stations (contact forces, static friction limit, friction direction, angled pull vs push, ramp, exam room), 6 flashcards, 6-question exam.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-l6&v=44
+- Remaining: mechanics l7, q1..q3; chem l1..l3 + s1..s4 + q1..q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8.
+
+## mechanics-l7 — Circular Motion and Centripetal Force (Whirl Mill) — published, v=45
+- Build script `build_mech7.py`, figures `draw_m7.py` → `m7-circle.jpg`, `m7-rpm.jpg`, `m7-square.jpg` (1000x760, checked visually).
+- 6 stations (the circle, period and frequency, speed on the path, turning velocity, inward force, exam room), 30 blocks, 3 figures, 6 flashcards, 5-question exam (the deck has five).
+- The deck's own pptx has only 10 icon images, so the figures are drawn; the two "safe speed" slides are kept as `warn` blocks (a calculation is never a safe operating speed).
+- Note: lesson figures use `loading="lazy"`, so a broken-image check in the browser reports the below-the-fold figure until the page is scrolled.
+- Live: https://a7medfouad737-max.github.io/masar/lesson.html?id=mechanics-l7&v=45
+- Remaining: mechanics q1..q3 (question sheets, answers hidden until tap); chem l1..l3 + s1..s4 + q1..q2; quality l1..l8; rights l1..l4, l6..l8; infection l1..l3, l5..l8.
