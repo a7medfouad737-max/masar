@@ -2,6 +2,8 @@
 (function () {
   'use strict';
   var CFG = window.MASAR_FB || {};
+  /* أسماء الدخول المسموح لها تفتح الصفحة دي — لازم تتطابق مع نفس اللستة في قواعد Firestore */
+  var ADMINS = ['ahmedfouad'];
   var head = document.getElementById('adhead');
   var body = document.getElementById('adbody');
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); };
@@ -18,7 +20,8 @@
   var cached = null;
   try { cached = JSON.parse(localStorage.getItem('masar.session') || 'null'); } catch (e) { cached = null; }
   if (!cached) { shell('<div class="s5-empty">ادخل بحسابك الأول.</div>'); return; }
-  if (cached.role !== 'admin') { shell('<div class="s5-empty">الصفحة دي لحساب أحمد بس.</div>'); return; }
+  var uname = String(cached.username || '').toLowerCase();
+  if (ADMINS.indexOf(uname) === -1) { shell('<div class="s5-empty">الصفحة دي لحساب أحمد بس.</div>'); return; }
 
   var base = CFG.sdk;
   function load(src) { return new Promise(function (res, rej) { var s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
