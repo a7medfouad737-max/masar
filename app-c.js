@@ -2461,7 +2461,7 @@ document.addEventListener('click', function (e) {
         + '</div></div>'
         + '<div class="ask-in"><input id="askInput" placeholder="اكتب سؤالك…" autocomplete="off"><button id="askGo">اسأل</button></div>'
         + '</div>';
-      document.body.appendChild(wrap);
+      document.documentElement.appendChild(wrap);
       wrap.querySelector('.ask-x').onclick = function () { wrap.classList.remove('on'); };
       wrap.onclick = function (ev) { if (ev.target === wrap) wrap.classList.remove('on'); };
       var go = function (q) {
@@ -2496,7 +2496,7 @@ document.addEventListener('click', function (e) {
     b.className = 'ask-fab'; b.type = 'button';
     b.innerHTML = '<b>💬</b> اسأل مسار';
     b.onclick = open;
-    document.body.appendChild(b);
+    document.documentElement.appendChild(b);
   }
 
   window.MASAR_ASK = { search: search, open: open, build: function () { return build().entries; } };
