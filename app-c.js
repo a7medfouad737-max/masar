@@ -2362,7 +2362,7 @@ document.addEventListener('click', function (e) {
       var main = [], extra = [];
       clean(txt).split('\n').forEach(function (l) {
         if (/^\s*(إضافي|اضافي)\s*:/.test(l)) extra.push(l.replace(/^\s*(إضافي|اضافي)\s*:\s*/, ''));
-        else main.push(l);
+        else main.push(l.replace(/^\s*(EN|AR)\s*:\s*/, ''));
       });
       var text = main.join('\n').replace(/\n{3,}/g, '\n\n').trim();
       if (!text && !extra.length) { drop(); return; }
