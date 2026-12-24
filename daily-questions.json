@@ -1,5 +1,6 @@
 {
  "generated": "2026-12-24",
+ "format": "plain text (no HTML) — safe for chat",
  "source": "مسار — بنك أسئلة الموقع (من بيانات الموقع المتحقق منها)",
  "count": 60,
  "questions": [
@@ -342,466 +343,466 @@
   {
    "id": "q22",
    "subject": "chem",
-   "source": "chem-q2#3",
-   "q": "In an aqueous solution, the solvent is:",
-   "qAr": "في المحلول المائي يكون المذيب:",
+   "source": "chem-q2#2",
+   "q": "The substance that does the dissolving and is usually in the larger amount is the:",
+   "qAr": "المادة التي تُذيب وتكون عادةً بكمية أكبر هي:",
    "opts": [
-    "Water",
-    "Oil",
-    "Ethanol",
-    "Kerosene"
+    "Solvent",
+    "Electrolyte",
+    "Solute",
+    "Ion"
    ],
    "a": 0,
-   "ex": "Aqueous means water, so water is the solvent.",
-   "exAr": "كلمة aqueous معناها مائي، يعني الماء هو المذيب."
+   "ex": "The solvent dissolves the solute and is usually the larger amount.",
+   "exAr": "المذيب هو اللي بيذيب المذاب، وموجود بكمية أكبر."
   },
   {
    "id": "q23",
    "subject": "chem",
-   "source": "chem-q2#6",
-   "q": "The principle 'like dissolves like' means that:",
-   "qAr": "مبدأ «الشبيه يذيب الشبيه» معناه:",
+   "source": "chem-q2#5",
+   "q": "In vinegar, the solute is:",
+   "qAr": "في الخل، المذاب هو:",
    "opts": [
-    "Solubility is independent of polarity",
-    "Polar substances tend to dissolve in polar solvents",
-    "All substances dissolve in water",
-    "Nonpolar substances dissolve only in water"
+    "Isopropyl alcohol",
+    "Water",
+    "Acetic acid",
+    "Sodium chloride"
    ],
-   "a": 1,
-   "ex": "Polar dissolves in polar, nonpolar in nonpolar.",
-   "exAr": "القطبي يذوب في القطبي، وغير القطبي يذوب في غير القطبي."
+   "a": 2,
+   "ex": "Vinegar is an aqueous solution of acetic acid.",
+   "exAr": "الخل محلول مائي فيه حمض الأسيتيك مذاب في الماء."
   },
   {
    "id": "q24",
    "subject": "chem",
-   "source": "chem-q2#10",
-   "q": "After NaCl dissolves in water, the particles shown in the lecture are:",
-   "qAr": "بعد ذوبان NaCl في الماء، الجزيئات المذكورة هي:",
+   "source": "chem-q2#8",
+   "q": "A solution that contains ions and can conduct electric current is a(n):",
+   "qAr": "المحلول اللي فيه أيونات ويوصّل التيار الكهربي هو:",
    "opts": [
-    "Electrons only",
-    "Neutral sodium atoms",
-    "NaCl molecules only",
-    "Na+ and Cl- ions"
+    "Suspension",
+    "Colloid",
+    "Nonelectrolyte",
+    "Electrolyte"
    ],
    "a": 3,
-   "ex": "Dissociation gives separate Na+ and Cl- ions.",
-   "exAr": "التفكك بيدّينا أيونات Na+ و Cl- منفصلة."
+   "ex": "Free ions are what let the solution conduct.",
+   "exAr": "وجود الأيونات الحرة هو اللي بيخلي المحلول يوصّل الكهرباء."
   },
   {
    "id": "q25",
    "subject": "chem",
-   "source": "chem-q2#13",
-   "q": "A nonelectrolyte:",
-   "qAr": "غير الإلكتروليت:",
+   "source": "chem-q2#11",
+   "q": "A weak electrolyte is characterized by:",
+   "qAr": "الإلكتروليت الضعيف يتميز بـ:",
    "opts": [
-    "Must be an ionic solid",
-    "Conducts electricity strongly",
-    "Does not form ions in solution",
-    "Forms many ions"
+    "Only solid particles",
+    "Complete ionization",
+    "No ions at all",
+    "Only a few ions in solution"
    ],
-   "a": 2,
-   "ex": "No ions means no conduction.",
-   "exAr": "من غير أيونات مفيش توصيل كهربي."
+   "a": 3,
+   "ex": "It ionizes partially, so few ions and weak conduction.",
+   "exAr": "بيتأين جزئيًا، فبيدّي أيونات قليلة وتوصيل ضعيف."
   },
   {
    "id": "q26",
+   "subject": "chem",
+   "source": "chem-q2#14",
+   "q": "Which substance is listed as a nonelectrolyte?",
+   "qAr": "إيه المادة المذكورة كغير إلكتروليت؟",
+   "opts": [
+    "HCl",
+    "Sucrose",
+    "KOH",
+    "MgCl2"
+   ],
+   "a": 1,
+   "ex": "Sucrose dissolves as molecules, with no ions.",
+   "exAr": "السكروز سكر جزيئي بيذوب كجزيئات من غير أيونات."
+  },
+  {
+   "id": "q27",
    "subject": "chem",
    "source": "chem-q2#16",
    "q": "The stated solubility of NaCl at 20 °C is:",
    "qAr": "ذوبانية NaCl عند ٢٠°م المذكورة هي:",
    "opts": [
-    "18 g per 100 g water",
-    "36 g per 100 g water",
     "28 g per 100 g water",
-    "50 g per 100 g water"
+    "18 g per 100 g water",
+    "50 g per 100 g water",
+    "36 g per 100 g water"
    ],
-   "a": 1,
+   "a": 3,
    "ex": "36 g of NaCl per 100 g of water at 20 °C.",
    "exAr": "٣٦ جم NaCl لكل ١٠٠ جم ماء عند ٢٠°م."
   },
   {
-   "id": "q27",
-   "subject": "chem",
-   "source": "chem-q2#20",
-   "q": "At equilibrium in a saturated solution, the rate of dissolving is:",
-   "qAr": "عند الاتزان في محلول مشبع، سرعة الذوبان:",
-   "opts": [
-    "Less than the crystallization rate",
-    "Greater than the crystallization rate",
-    "Always zero",
-    "Equal to the rate of crystallization"
-   ],
-   "a": 3,
-   "ex": "Equilibrium means dissolving rate = crystallization rate.",
-   "exAr": "الاتزان معناه معدل الذوبان = معدل التبلور."
-  },
-  {
    "id": "q28",
    "subject": "chem",
-   "source": "chem-q2#23",
-   "q": "The solubility of most solids in water generally:",
-   "qAr": "ذوبانية معظم المواد الصلبة في الماء عمومًا:",
+   "source": "chem-q2#19",
+   "q": "A supersaturated solution contains:",
+   "qAr": "المحلول فوق المشبع يحتوي على:",
    "opts": [
-    "Is always unchanged by temperature",
-    "Decreases as temperature increases",
-    "Becomes zero at high temperature",
-    "Increases as temperature increases"
+    "No solute",
+    "Less solute than a saturated solution",
+    "Only undissolved crystals",
+    "More dissolved solute than a saturated solution at a definite temperature"
    ],
    "a": 3,
-   "ex": "Most solid salts dissolve more as the temperature rises.",
-   "exAr": "أغلب الأملاح الصلبة ذوبانيتها بتزيد بالحرارة."
+   "ex": "It holds more than the solubility limit, and any disturbance precipitates it.",
+   "exAr": "فيه مذاب أكتر من حد الذوبانية، وأي اضطراب بيرسّبه."
   },
   {
    "id": "q29",
    "subject": "chem",
-   "source": "chem-q2#26",
-   "q": "Henry's law in the lecture is expressed as:",
-   "qAr": "قانون هنري في المحاضرة مكتوب كالتالي:",
+   "source": "chem-q2#22",
+   "q": "Which interaction favors dissolving?",
+   "qAr": "أي تفاعل بين الجزيئات يشجّع الذوبان؟",
    "opts": [
-    "S = P / KH",
-    "S = KH × P",
-    "S = KH + P",
-    "S = KH / P"
+    "Attraction between solute and solvent particles",
+    "Solvent-solvent attraction only",
+    "No intermolecular attraction",
+    "Solute-solute attraction only"
    ],
-   "a": 1,
-   "ex": "Solubility is directly proportional to the partial pressure of the gas.",
-   "exAr": "الذوبانية تتناسب طرديًا مع الضغط الجزئي للغاز."
+   "a": 0,
+   "ex": "Solute-solvent attraction breaks the separate bonds and allows mixing.",
+   "exAr": "التجاذب بين المذاب والمذيب بيكسر روابط كل منهما ويسمح بالانتشار."
   },
   {
    "id": "q30",
+   "subject": "chem",
+   "source": "chem-q2#25",
+   "q": "Pressure changes have little effect on the solubility of:",
+   "qAr": "تغيرات الضغط تأثيرها ضعيف على ذوبانية:",
+   "opts": [
+    "Gases in water",
+    "All liquids",
+    "Ionic substances in water",
+    "All gases"
+   ],
+   "a": 2,
+   "ex": "Henry's law covers gases; pressure barely affects ionic solids.",
+   "exAr": "قانون هنري للغازات، والضغط مش بيأثر في ذوبانية الأملاح الأيونية."
+  },
+  {
+   "id": "q31",
+   "subject": "chem",
+   "source": "chem-q2#28",
+   "q": "Soda is carbonated at high pressure to increase the solubility of:",
+   "qAr": "المياه الغازية بتتشبع بضغط عالي لزيادة ذوبانية:",
+   "opts": [
+    "N2",
+    "O2",
+    "NaCl",
+    "CO2"
+   ],
+   "a": 3,
+   "ex": "High pressure dissolves more CO2, and it escapes when the can is opened.",
+   "exAr": "الضغط العالي بيحل CO2 أكتر، ولما تفتح العلبة الضغط يقل والغاز يطلع."
+  },
+  {
+   "id": "q32",
    "subject": "chem",
    "source": "chem-q2#30",
    "q": "The terms concentrated and dilute are described as:",
    "qAr": "مصطلحَي «مركّز» و«مخفف»:",
    "opts": [
-    "Absolute terms",
-    "Units of molarity",
     "Relative qualitative terms",
-    "Measures of density"
+    "Measures of density",
+    "Units of molarity",
+    "Absolute terms"
    ],
-   "a": 2,
+   "a": 0,
    "ex": "They carry no number; they compare two solutions qualitatively.",
    "exAr": "مفيش رقم محدد؛ نسبة وصفية للمقارنة بين محلولين."
   },
   {
-   "id": "q31",
+   "id": "q33",
    "subject": "chem",
-   "source": "chem-q2#33",
-   "q": "Mass/volume percentage (% w/v) is based on:",
-   "qAr": "النسبة الوزنية/الحجمية (% w/v) مبنية على:",
+   "source": "chem-q2#34",
+   "q": "Molarity is the number of moles of solute per:",
+   "qAr": "المولارية هي عدد مولات المذاب لكل:",
    "opts": [
-    "Grams of solvent per litre",
-    "mL of solute per 100 g solvent",
-    "Grams of solute per 100 mL final solution",
-    "Moles per kg solvent"
+    "100 g of solution",
+    "Kilogram of solvent",
+    "Litre of solution",
+    "Litre of solvent only"
    ],
    "a": 2,
-   "ex": "% w/v = grams of solute in 100 mL of the final solution.",
-   "exAr": "وزن/حجم = جرامات المذاب في ١٠٠ مل من المحلول النهائي."
+   "ex": "Molarity divides by the final solution volume in litres.",
+   "exAr": "المولارية بتقسم على حجم المحلول النهائي باللتر."
   },
   {
-   "id": "q32",
+   "id": "q34",
    "subject": "chem",
-   "source": "chem-q2#36",
-   "q": "Molality is the number of moles of solute per:",
-   "qAr": "المولالية هي عدد مولات المذاب لكل:",
+   "source": "chem-q2#37",
+   "q": "Molality is useful in colligative-property studies because it is:",
+   "qAr": "المولالية مفيدة في الخصائص التجميعية لأنها:",
    "opts": [
-    "Kilogram of solvent",
-    "Kilogram of solution",
-    "100 mL of solution",
-    "Litre of solution"
+    "Dependent on solution volume expansion",
+    "Independent of temperature-related volume changes",
+    "Measured in equivalents per litre",
+    "Always equal to molarity"
    ],
-   "a": 0,
-   "ex": "Molality divides by the mass of solvent in kilograms, not the solution volume.",
-   "exAr": "المولالية بتقسم على كتلة المذيب بالكيلوجرام، مش على حجم المحلول."
+   "a": 1,
+   "ex": "Mass does not change with temperature the way volume does.",
+   "exAr": "الكتلة مش بتتغير بالحرارة زي الحجم، فالنتيجة تفضل ثابتة."
   },
   {
-   "id": "q33",
+   "id": "q35",
    "subject": "chem",
    "source": "chem-q2#40",
    "q": "The n-factor may represent the number of reactive H+ or OH- units, or:",
    "qAr": "معامل n ممكن يمثل عدد وحدات H+ أو OH- التفاعلية، أو:",
    "opts": [
-    "The solution density",
     "The number of solvent molecules",
-    "The number of electrons transferred per formula unit in redox",
-    "The molar mass"
+    "The solution density",
+    "The molar mass",
+    "The number of electrons transferred per formula unit in redox"
    ],
-   "a": 2,
+   "a": 3,
    "ex": "In redox reactions n is the number of electrons exchanged.",
    "exAr": "في تفاعلات الأكسدة والاختزال n = عدد الإلكترونات المتبادلة."
   },
   {
-   "id": "q34",
-   "subject": "chem",
-   "source": "chem-q2#43",
-   "q": "Mole fraction of component i is:",
-   "qAr": "الكسر المولي للمكوّن i هو:",
-   "opts": [
-    "n<sub>i</sub> divided by total moles",
-    "Mass of solute divided by volume",
-    "Equivalents per litre",
-    "Moles per litre"
-   ],
-   "a": 0,
-   "ex": "Mole fraction = moles of the component over the total moles.",
-   "exAr": "الكسر المولي = مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
-  },
-  {
-   "id": "q35",
-   "subject": "chem",
-   "source": "chem-q2#46",
-   "q": "The mass-basis expression for ppb is:",
-   "qAr": "صيغة ppb على أساس الكتلة هي:",
-   "opts": [
-    "(mass solute / mass mixture) × 10<sup>6</sup>",
-    "moles / volume",
-    "mass / 100 g",
-    "(mass solute / mass mixture) × 10<sup>9</sup>"
-   ],
-   "a": 3,
-   "ex": "Parts per billion multiplies the mass ratio by 10<sup>9</sup>.",
-   "exAr": "جزء في البليون = النسبة × ١٠⁹."
-  },
-  {
    "id": "q36",
    "subject": "chem",
-   "source": "chem-q2#50",
-   "q": "Formality is useful particularly for:",
-   "qAr": "الفورماليتي مفيدة بشكل خاص مع:",
+   "source": "chem-q2#44",
+   "q": "The sum of mole fractions of all components in a mixture is:",
+   "qAr": "مجموع الكسور المولية لكل المكونات يساوي:",
    "opts": [
-    "Ionic compounds that dissociate in solution",
-    "Pure solvents",
-    "Suspensions",
-    "Nonpolar gases only"
+    "0.5",
+    "1",
+    "100",
+    "0"
    ],
-   "a": 0,
-   "ex": "The particle count changes after dissociation, so we count the formula added.",
-   "exAr": "عدد الجزيئات بيختلف بعد التفكك، فبنحسب على الصيغة المضافة."
+   "a": 1,
+   "ex": "Mole fractions always add up to 1.",
+   "exAr": "مجموع الكسور المولية دايمًا = ١."
   },
   {
    "id": "q37",
    "subject": "chem",
-   "source": "chem-q2#53",
-   "q": "A solution contains 0.30 mol solute in 0.75 kg solvent. Its molality is:",
-   "qAr": "محلول فيه 0.30 مول في 0.75 كجم مذيب. المولالية:",
+   "source": "chem-q2#48",
+   "q": "For the same dilute solutions, 1 ppb is approximately:",
+   "qAr": "في نفس المحاليل المخففة، الـ1 ppb تساوي تقريبًا:",
    "opts": [
-    "0.75 m",
-    "0.225 m",
-    "0.40 m",
-    "2.50 m"
+    "1 microgram/L",
+    "1 mg/L",
+    "1 g/L",
+    "1 mol/L"
    ],
-   "a": 2,
-   "ex": "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…",
-   "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+   "a": 0,
+   "ex": "ppb is a thousand times smaller than ppm, so it is micrograms per litre.",
+   "exAr": "ppb أصغر من ppm بألف مرة، يعني ميكروجرام لكل لتر."
   },
   {
    "id": "q38",
    "subject": "chem",
-   "source": "chem-q2#56",
-   "q": "A mixture contains 3 mol A and 7 mol B. The mole fraction of A is:",
-   "qAr": "خليط فيه ٣ مول A و٧ مول B. الكسر المولي لـ A:",
+   "source": "chem-q2#51",
+   "q": "In the molarity formula M = n/L, L represents:",
+   "qAr": "في قانون المولارية، الرمز L يعني:",
    "opts": [
-    "0.43",
-    "3.0",
-    "0.30",
-    "0.70"
+    "Volume of final solution in litres",
+    "Number of ions",
+    "Mass of solvent in kg",
+    "Molar mass"
    ],
-   "a": 2,
-   "ex": "Mole fraction = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…",
-   "exAr": "الكسر المولي = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+   "a": 0,
+   "ex": "Always the final solution volume, not the solvent volume.",
+   "exAr": "دايمًا حجم المحلول النهائي، مش حجم المذيب."
   },
   {
    "id": "q39",
    "subject": "chem",
-   "source": "chem-q2#60",
-   "q": "Molarity can be calculated from mass concentration using:",
-   "qAr": "المولارية تتحسب من التركيز الكتلي بـ:",
+   "source": "chem-q2#59",
+   "q": "When preparing a solution to a specified final volume, the correct procedure is to:",
+   "qAr": "عند تحضير محلول بحجم نهائي محدد، الخطوات الصح:",
    "opts": [
-    "M = molar mass / concentration",
-    "M = density / molar mass",
-    "M = concentration × molar mass",
-    "M = concentration (g/L) / molar mass (g/mol)"
+    "Measure the solvent volume first and add solute without adjustment",
+    "Use the initial solvent volume as the final solution volume",
+    "Add solute after reaching the final mark",
+    "Dissolve the solute first, then make up to the calibration mark"
    ],
    "a": 3,
-   "ex": "Divide the mass concentration by the molar mass.",
-   "exAr": "اقسم التركيز الكتلي على الكتلة المولية تطلع المولارية."
+   "ex": "The volume changes on dissolving, so dissolve in less water and then make up to the mark.",
+   "exAr": "الحجم بيتغير بعد الذوبان، فبنذيب في ماء أقل وبعدين نكمّل للعلامة."
   },
   {
    "id": "q40",
    "subject": "chem",
-   "source": "chem-q2#63",
-   "q": "For molality calculations, the mass of solvent should be in:",
-   "qAr": "في حساب المولالية، كتلة المذيب لازم تكون بـ:",
+   "source": "chem-q2#64",
+   "q": "Which concentration unit is most directly suited to preparing a reagent for a reaction?",
+   "qAr": "أي وحدة تركيز أنسب لتحضير كاشف لتفاعل كيميائي؟",
    "opts": [
-    "Milligrams",
-    "Kilograms",
-    "Litres",
-    "Grams only"
+    "% v/v",
+    "Mole fraction",
+    "ppb",
+    "Molarity"
    ],
-   "a": 1,
-   "ex": "Molality = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…",
-   "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+   "a": 3,
+   "ex": "Reactions need moles per litre of solution, which is molarity.",
+   "exAr": "في التفاعلات بنحتاج مولات لكل لتر محلول، وده المولارية."
   },
   {
    "id": "q41",
-   "subject": "physics",
-   "source": "physics-q1#0",
-   "q": "When a hot metal body is immersed in cold water inside an insulated calorimeter, what is the fundamental theoretical condition for thermal equilibrium?",
-   "qAr": "لما جسم معدن سخن يتغطس في مية باردة جوه مسعر معزول، إيه الشرط النظري الأساسي للاتزان الحراري؟",
-   "opts": [
-    "Heat released equals the mechanical work done on the container",
-    "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed",
-    "Water temperature drops until it reaches freezing point",
-    "Thermal energy is completely converted into chemical potential energy"
-   ],
-   "a": 1,
-   "ex": "Heat flows from the hotter metal to the colder water until both share one mixture temperature, and heat released = heat absorbed.",
-   "exAr": "الحرارة بتمشي من المعدن الأسخن للمية الأبرد لحد حرارة خليط واحدة، واللي المعدن بيدّيه = اللي المية بتاخده."
-  },
-  {
-   "id": "q42",
    "subject": "physics",
    "source": "physics-q1#3",
    "q": "How is specific heat capacity defined, and what is its standard unit?",
    "qAr": "إزاي بتتعرف السعة الحرارية النوعية، وإيه وحدتها القياسية؟",
    "opts": [
-    "Rate of thermal conduction per unit area, measured in Watts (W)",
-    "Heat energy required to raise the temperature of 1 unit mass of a substance by 1 °C, measured in J/(g·°C) or J/(kg·K)",
     "Temperature at which a solid melts, measured in Kelvin (K)",
-    "Mechanical work produced by thermal expansion, measured in Newtons (N)"
+    "Heat energy required to raise the temperature of 1 unit mass of a substance by 1 °C, measured in J/(g·°C) or J/(kg·K)",
+    "Mechanical work produced by thermal expansion, measured in Newtons (N)",
+    "Rate of thermal conduction per unit area, measured in Watts (W)"
    ],
    "a": 1,
    "ex": "Heat needed to change 1 g by 1 °C: that is the deck's flashcard, in J/(g·°C) or J/(kg·K).",
    "exAr": "الحرارة اللازمة لتغيير حرارة 1 جم درجة واحدة، ووحدتها J/(g·°C) أو J/(kg·K)."
   },
   {
+   "id": "q42",
+   "subject": "physics",
+   "source": "physics-q1#7",
+   "q": "What is the correct descending order of the three metals by theoretical specific heat capacity?",
+   "qAr": "إيه الترتيب التنازلي الصح للتلات معادن حسب السعة الحرارية النوعية النظرية؟",
+   "opts": [
+    "Aluminum > Brass > Iron",
+    "Aluminum (0.90) > Iron (0.45) > Brass (0.38)",
+    "Brass > Iron > Aluminum",
+    "Iron > Aluminum > Brass"
+   ],
+   "a": 1,
+   "ex": "0.90 aluminum, 0.45 iron, 0.38 brass: the same order as the biggest to smallest water rise.",
+   "exAr": "0.90 ألومنيوم، 0.45 حديد، 0.38 نحاس أصفر: نفس ترتيب ارتفاع حرارة المية من الأكبر للأصغر."
+  },
+  {
    "id": "q43",
    "subject": "physics",
-   "source": "physics-q1#6",
-   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T<sub>mixture</sub> − T<sub>water</sub>)?",
-   "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
+   "source": "physics-q1#10",
+   "q": "Which mathematical equation defines mechanical work (W) done during rotating cylinder friction?",
+   "qAr": "أنهي معادلة بتعرّف الشغل الميكانيكي (W) في احتكاك الأسطوانة اللي بتلف؟",
    "opts": [
-    "Temperature rise depends strictly on the color of the metal block",
-    "No relationship exists between specific heat capacity and water temperature rise",
-    "Directly proportional; higher heat capacity metal stores more energy and causes a larger water temperature rise",
-    "Inversely proportional; higher heat capacity metal causes a smaller temperature rise"
+    "W = 2 · π · r · (F2 + F1) / n",
+    "W = ½ · m · v²",
+    "W = 2 · π · r · n · (F2 − F1)",
+    "W = m · g · h · n"
    ],
    "a": 2,
-   "ex": "Higher c gives more heat out for the same temperature fall, so the water rises more: aluminum gives the biggest rise, brass the smallest.",
-   "exAr": "المعدن اللي سعته الحرارية أعلى بيطلّع حرارة أكتر لنفس انخفاض الحرارة، فالمية ترتفع أكتر: الألومنيوم أكبر ارتفاع والنحاس الأصفر أقل ارتفاع."
+   "ex": "One turn sweeps the rim path 2πr; multiply by n turns and by the net force F2 − F1.",
+   "exAr": "اللفة الواحدة بتقطع محيط الأسطوانة 2πr، اضربها في عدد اللفات وفي القوة الصافية F2 − F1."
   },
   {
    "id": "q44",
-   "subject": "physics",
-   "source": "physics-q1#9",
-   "q": "What fundamental physical principle underlies the mechanical equivalent of heat experiment?",
-   "qAr": "إيه المبدأ الفيزيائي الأساسي اللي قايمة عليه تجربة المكافئ الميكانيكي للحرارة؟",
-   "opts": [
-    "Conversion of gravitational potential energy into light energy",
-    "Generation of mechanical work from thermal contraction",
-    "Direct conversion of thermal energy into electrical energy",
-    "Complete conversion of mechanical work (W) done against friction into thermal energy (Q)"
-   ],
-   "a": 3,
-   "ex": "Friction between the band and the rotating cylinder turns the work at the crank into heat: work in = heat out.",
-   "exAr": "الاحتكاك بين الشريط والأسطوانة اللي بتلف بيحوّل الشغل اللي دخل بالذراع لحرارة: الشغل الداخل = الحرارة الخارجة."
-  },
-  {
-   "id": "q45",
    "subject": "physics",
    "source": "physics-q1#12",
    "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (W/Q)?",
    "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (W/Q) تساوي كام؟",
    "opts": [
+    "9.81",
     "0.24",
     "4.184",
-    "Exactly 1.00",
-    "9.81"
+    "Exactly 1.00"
    ],
-   "a": 2,
+   "a": 3,
    "ex": "Both sides are joules, so the ratio is exactly 1.00; the deck's four runs all gave 1.00.",
    "exAr": "الناحيتين بالجول، فالنسبة = 1.00 بالظبط، ولفات العرض الأربعة طلعت 1.00 كلها."
   },
   {
-   "id": "q46",
+   "id": "q45",
    "subject": "physics",
    "source": "physics-q1#16",
    "q": "Which SI unit measures mechanical work (W) when radius r is in meters and force F is in Newtons?",
    "qAr": "أنهي وحدة دولية بتقيس الشغل الميكانيكي (W) لما نصف القطر بالمتر والقوة بالنيوتن؟",
    "opts": [
+    "Watt",
     "Calorie",
     "Joule (J = N·m)",
-    "Pascal",
-    "Watt"
+    "Pascal"
    ],
-   "a": 1,
+   "a": 2,
    "ex": "Work in SI is the joule, J = N·m; heat in this experiment is measured in the same joule.",
    "exAr": "الشغل في الوحدات الدولية بالجول، و1 جول = نيوتن·متر، والحرارة في التجربة بتتقاس بنفس الجول."
   },
   {
+   "id": "q46",
+   "subject": "physics",
+   "source": "physics-q1#18",
+   "q": "Which geometric formula relates radius of curvature (R), leg spacing distance (a), and sagitta (h)?",
+   "qAr": "أنهي قانون هندسي بيربط نصف قطر التقوس (R) والمسافة (a) والسهم (h)؟",
+   "opts": [
+    "R = (a / 2h) + h²",
+    "R = (a² / 2h) + (h / 2)",
+    "R = a² · h / 2",
+    "R = (2a² / h) − (h / 2)"
+   ],
+   "a": 1,
+   "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
+   "exAr": "من a × a = h (2R − h) بيطلع R = a²/(2h) + h/2، وa هي المسافة من المركز للرجل."
+  },
+  {
    "id": "q47",
    "subject": "physics",
-   "source": "physics-q1#19",
-   "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
-   "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
+   "source": "physics-q1#21",
+   "q": "Geometrically, where is the apex of a convex spherical lens located relative to the plane of the three tripod feet?",
+   "qAr": "هندسيًا، قمة العدسة الكرية المحدبة فين بالنسبة لمستوى الرجلين التلاتة؟",
    "opts": [
-    "Radius of the dial gauge face",
-    "Edge thickness of the glass lens",
-    "Horizontal distance from the central probe to each of the three outer tripod feet",
-    "Overall lens diameter measured with a ruler"
+    "Horizontally shifted to the side",
+    "Exactly coplanar with the three feet",
+    "Above the plane of the three outer feet (rises upward)",
+    "Below the plane of the three outer feet (dips downward)"
    ],
    "a": 2,
-   "ex": "a is the base-circle radius, centre to one leg; the leg-to-leg side is a different length (l = a·√3).",
-   "exAr": "الرمز a هو نصف قطر دايرة الرجلين: من المسمار المركزي لرجل واحدة، والمسافة بين رجلين حاجة تانية."
+   "ex": "On a convex surface the middle of the lens rises above the feet plane, so the central screw goes up.",
+   "exAr": "في السطح المحدب نص العدسة بيطلع فوق مستوى الرجلين، فالمسمار المركزي بيطلع لفوق."
   },
   {
    "id": "q48",
-   "subject": "physics",
-   "source": "physics-q1#22",
-   "q": "Geometrically, where is the center of a concave spherical lens located relative to the plane of the three tripod feet?",
-   "qAr": "هندسيًا، مركز العدسة الكرية المقعرة فين بالنسبة لمستوى الرجلين التلاتة؟",
-   "opts": [
-    "Shifted toward one tripod leg",
-    "Above the plane of the three outer feet",
-    "Exactly coplanar with the three feet",
-    "Below the plane of the three outer feet (dips downward)"
-   ],
-   "a": 3,
-   "ex": "On a concave surface the middle dips below the feet plane; the screw goes down and h is read as a depth.",
-   "exAr": "في السطح المقعر النص بيغوص تحت مستوى الرجلين، فالمسمار بينزل وh بتتقري كعمق."
-  },
-  {
-   "id": "q49",
    "subject": "physics",
    "source": "physics-q2#0",
    "q": "Five resistors form a bridge between terminals A and B, and one central resistor joins the upper and lower nodes. Find the equivalent resistance Req between A and B.",
    "qAr": "خمس مقاومات متوصلة على شكل قنطرة بين الطرفين A و B، ومقاومة في النص بتوصل النقطة العلوية بالنقطة السفلية. احسب المقاومة المكافئة بين A و B.",
    "opts": [
-    "4.0 Ω",
     "12.0 Ω",
     "6.0 Ω",
-    "9.0 Ω"
+    "9.0 Ω",
+    "4.0 Ω"
    ],
-   "a": 2,
+   "a": 1,
    "ex": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
    "exAr": "القنطرة المتزنة بتخليك تشيل المقاومة اللي في النص، وبعدها الجانبين بيبقوا توازي بسيط."
   },
   {
+   "id": "q49",
+   "subject": "physics",
+   "source": "physics-q2#2",
+   "q": "Three parallel branches sit between an input lead resistor and an output exit resistor. Find the total equivalent resistance between A and B.",
+   "qAr": "تلات فروع متوازية بين مقاومة دخل ومقاومة خرج. احسب المقاومة المكافئة الكلية بين A و B.",
+   "opts": [
+    "10.0 Ω",
+    "18.0 Ω",
+    "12.0 Ω",
+    "14.0 Ω"
+   ],
+   "a": 3,
+   "ex": "Parallel first, then add what is in series: the order keeps the arithmetic clean.",
+   "exAr": "التوازي الأول وبعدين نجمع المتوالي: الترتيب ده بيخلي الحساب بسيط."
+  },
+  {
    "id": "q50",
    "subject": "physics",
-   "source": "physics-q2#3",
-   "q": "A two-stage ladder network has series top rails and parallel shunt cross-arms. Find the equivalent resistance Req between A and B.",
-   "qAr": "شبكة سلم من مرحلتين: مقاومات متوالية في الخط العلوي وفروع متوازية نازلة. احسب المقاومة المكافئة بين A و B.",
+   "source": "physics-q2#4",
+   "q": "Three series resistors sit between A and B, and an ideal wire of zero resistance is placed across R2. Find the effective resistance.",
+   "qAr": "تلات مقاومات متوالية بين A و B، وفي سلك مثالي مقاومته صفر متوصل على R2. احسب المقاومة الفعالة.",
    "opts": [
-    "12.0 Ω",
+    "6.0 Ω",
     "24.0 Ω",
     "18.0 Ω",
-    "15.0 Ω"
+    "12.0 Ω"
    ],
-   "a": 2,
-   "ex": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
-   "exAr": "في السلم بتبدأ من الفروع النازلة: بتجمعهم وبعدين تحسبهم توازي مع الخط اللي فوقهم."
+   "a": 3,
+   "ex": "A zero-resistance path always wins: current takes the wire and the resistor beside it carries nothing.",
+   "exAr": "مسار مقاومته صفر بيكسب دايمًا: التيار بيمشي في السلك والمقاومة اللي جنبه مبيعديش فيها حاجة."
   },
   {
    "id": "q51",
@@ -822,82 +823,82 @@
   {
    "id": "q52",
    "subject": "physics",
-   "source": "physics-q2#10",
-   "q": "An inductive ladder has series top inductors L1, L2, L5 and parallel cross-inductors L3, L4. Find the total Leq.",
-   "qAr": "سلم حثي فيه ملفات متوالية في الأعلى L1 و L2 و L5 وملفات نازلة L3 و L4. احسب Leq الكلية.",
+   "source": "physics-q2#9",
+   "q": "A switch K sits in series with coil L3 inside a parallel section, between series coils L1 and L4. Find Leq with K open and with K closed.",
+   "qAr": "المفتاح K متوالي مع الملف L3 جوه جزء متوازي، بين الملفين L1 و L4 المتواليين. احسب Leq والمفتاح مفتوح ومقفول.",
    "opts": [
-    "34.20 mH",
-    "39.29 mH",
-    "28.50 mH",
-    "45.00 mH"
+    "Open 0.6 H | Closed 0.3 H",
+    "Open 1.0 H | Closed 0.5 H",
+    "Open 0.8 H | Closed 0.4 H",
+    "Open 0.7 H | Closed 0.35 H"
    ],
-   "a": 1,
-   "ex": "Ladder first folds the shunts, then adds the rails. Do not add a rail before its shunt is folded.",
-   "exAr": "السلم بيطبق الفروع النازلة الأول وبعدين يجمع الخطوط. متجمعش خط قبل ما تحسب الفرع اللي تحته."
+   "a": 2,
+   "ex": "Same switch logic as the resistor case: open kills the branch, closed makes it a parallel pair.",
+   "exAr": "نفس منطق المفتاح في المقاومات: مفتوح بيقطع الفرع، ومقفول بيخليه توازي."
   },
   {
    "id": "q53",
+   "subject": "physics",
+   "source": "physics-q2#11",
+   "q": "Four capacitors are in a mixed series-parallel arrangement between A and B. Find the total equivalent capacitance Ceq.",
+   "qAr": "أربع مكثفات موصلة توالي وتوازي مع بعض بين A و B. احسب السعة المكافئة الكلية Ceq.",
+   "opts": [
+    "15.0 μF",
+    "20.0 μF",
+    "40.0 μF",
+    "25.0 μF"
+   ],
+   "a": 1,
+   "ex": "Capacitors are the mirror of resistors: series uses the product over sum, parallel just adds.",
+   "exAr": "المكثفات عكس المقاومات: التوالي حاصل الضرب على المجموع، والتوازي جمع على طول."
+  },
+  {
+   "id": "q54",
    "subject": "physics",
    "source": "physics-q2#13",
    "q": "A two-stage capacitive ladder has top rail capacitors C1, C2, C5 and shunt capacitors C3, C4. Find the total Ceq between A and B.",
    "qAr": "سلم مكثفات من مرحلتين: مكثفات في الخط العلوي C1 و C2 و C5، وفروع نازلة C3 و C4. احسب Ceq الكلية بين A و B.",
    "opts": [
-    "1.85 μF",
-    "2.44 μF",
+    "3.20 μF",
     "4.10 μF",
-    "3.20 μF"
+    "1.85 μF",
+    "2.44 μF"
    ],
-   "a": 1,
+   "a": 3,
    "ex": "Capacitor ladder: shunts add in series with each other, then sit parallel to the rail above them.",
    "exAr": "سلم المكثفات: الفروع النازلة بتتجمع توالي مع بعضها، وبعدين تبقى توازي مع الخط اللي فوقها."
   },
   {
-   "id": "q54",
-   "subject": "physics",
-   "source": "physics-q3#2",
-   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
-   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
-   "opts": [
-    "c<sub>metal</sub> = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>T<sub>mixture</sub></span><span style='padding:0 4px'>T<sub>water</sub></span></span>)",
-    "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)",
-    "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
-    "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>metal</sub></span><span style='padding:0 4px'>m<sub>water</sub></span></span>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]"
-   ],
-   "a": 2,
-   "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
-   "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية."
-  },
-  {
    "id": "q55",
    "subject": "physics",
-   "source": "physics-q3#5",
-   "q": "When equal masses of Aluminum, Iron, and Brass are heated to the same high temperature, which metal has the highest theoretical specific heat capacity?",
-   "qAr": "لما كتل متساوية من الألومنيوم والحديد والنحاس الأصفر تتسخن لنفس الحرارة العالية، أنهي معدن ليه أعلى سعة حرارية نوعية؟",
+   "source": "physics-q3#7",
+   "q": "What is the correct descending order of the three metals by theoretical specific heat capacity?",
+   "qAr": "إيه الترتيب التنازلي الصح للتلات معادن حسب السعة الحرارية النوعية النظرية؟",
    "opts": [
-    "All three metals have identical specific heat capacities",
-    "Iron (Fe)",
-    "Brass (Cu-Zn)",
-    "Aluminum (Al)"
+    "Aluminum > Brass > Iron",
+    "Brass > Iron > Aluminum",
+    "Iron > Aluminum > Brass",
+    "Aluminum (0.90) > Iron (0.45) > Brass (0.38)"
    ],
    "a": 3,
-   "ex": "Aluminum 0.89–0.90 is the highest, iron 0.45–0.46 in the middle, brass 0.38–0.39 the lowest.",
-   "exAr": "الألومنيوم 0.89–0.90 الأعلى، الحديد 0.45–0.46 في النص، والنحاس الأصفر 0.38–0.39 الأقل."
+   "ex": "0.90 aluminum, 0.45 iron, 0.38 brass: the same order as the biggest to smallest water rise.",
+   "exAr": "0.90 ألومنيوم، 0.45 حديد، 0.38 نحاس أصفر: نفس ترتيب ارتفاع حرارة المية من الأكبر للأصغر."
   },
   {
    "id": "q56",
    "subject": "physics",
-   "source": "physics-q3#9",
-   "q": "What fundamental physical principle underlies the mechanical equivalent of heat experiment?",
-   "qAr": "إيه المبدأ الفيزيائي الأساسي اللي قايمة عليه تجربة المكافئ الميكانيكي للحرارة؟",
+   "source": "physics-q3#10",
+   "q": "Which mathematical equation defines mechanical work (W) done during rotating cylinder friction?",
+   "qAr": "أنهي معادلة بتعرّف الشغل الميكانيكي (W) في احتكاك الأسطوانة اللي بتلف؟",
    "opts": [
-    "Generation of mechanical work from thermal contraction",
-    "Complete conversion of mechanical work (W) done against friction into thermal energy (Q)",
-    "Direct conversion of thermal energy into electrical energy",
-    "Conversion of gravitational potential energy into light energy"
+    "W = ½ · m · v²",
+    "W = 2 · π · r · n · (F2 − F1)",
+    "W = m · g · h · n",
+    "W = 2 · π · r · (F2 + F1) / n"
    ],
    "a": 1,
-   "ex": "Friction between the band and the rotating cylinder turns the work at the crank into heat: work in = heat out.",
-   "exAr": "الاحتكاك بين الشريط والأسطوانة اللي بتلف بيحوّل الشغل اللي دخل بالذراع لحرارة: الشغل الداخل = الحرارة الخارجة."
+   "ex": "One turn sweeps the rim path 2πr; multiply by n turns and by the net force F2 − F1.",
+   "exAr": "اللفة الواحدة بتقطع محيط الأسطوانة 2πr، اضربها في عدد اللفات وفي القوة الصافية F2 − F1."
   },
   {
    "id": "q57",
@@ -918,18 +919,18 @@
   {
    "id": "q58",
    "subject": "physics",
-   "source": "physics-q3#15",
-   "q": "Theoretically, how do work (W) and temperature rise (ΔT) change if crank rotations (n) are doubled under constant friction load?",
-   "qAr": "نظريًا، الشغل (W) وارتفاع الحرارة (ΔT) بيتغيروا إزاي لو ضاعفنا عدد اللفات (n) بنفس حمل الاحتكاك؟",
+   "source": "physics-q3#16",
+   "q": "Which SI unit measures mechanical work (W) when radius r is in meters and force F is in Newtons?",
+   "qAr": "أنهي وحدة دولية بتقيس الشغل الميكانيكي (W) لما نصف القطر بالمتر والقوة بالنيوتن؟",
    "opts": [
-    "Both work done and temperature rise double proportionally",
-    "Work remains constant and heat doubles",
-    "Both work and heat are reduced by half",
-    "Work increases 4-fold while temperature rise decreases"
+    "Joule (J = N·m)",
+    "Watt",
+    "Pascal",
+    "Calorie"
    ],
    "a": 0,
-   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin…",
-   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0…"
+   "ex": "Work in SI is the joule, J = N·m; heat in this experiment is measured in the same joule.",
+   "exAr": "الشغل في الوحدات الدولية بالجول، و1 جول = نيوتن·متر، والحرارة في التجربة بتتقاس بنفس الجول."
   },
   {
    "id": "q59",
