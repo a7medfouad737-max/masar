@@ -709,6 +709,414 @@ const FILES = [
  }
 ];
 const LESSONS = {
+ "math-l1": {
+ "titleAr": "شرح محاضرة ١ — الخط المستقيم (تمارين محلولة)",
+ "blocks": [
+  {
+   "t": "lead",
+   "en": "Sixteen exercises on the straight line, solved step by step from the sheet. Every answer here matches the sheet: slope forms, parallel and perpendicular lines, the parameter k, and the distance between two points.",
+   "ar": "ستاشر تمرين على الخط المستقيم، محلولين خطوة بخطوة من الورقة. كل جواب هنا مطابق للورقة: صور الميل، الخطوط المتوازية والمتعامدة، البارامتر k، والمسافة بين نقطتين."
+  },
+  {
+   "t": "h",
+   "en": "The forms you need",
+   "ar": "الصور اللي هتحتاجها"
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Slope-intercept form: y = m x + C, where m is the slope and C is the y-intercept",
+     "صورة الميل والجزء المقطوع: y = m x + C، حيث m الميل و C الجزء المقطوع من محور y"
+    ],
+    [
+     "Intercept form: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>x</span><span style='padding:0 4px'>a</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>b</span></span> = 1, where a is the x-intercept and b is the y-intercept",
+     "صورة الجزئين المقطوعين: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>x</span><span style='padding:0 4px'>a</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>b</span></span> = 1، حيث a من محور x و b من محور y"
+    ],
+    [
+     "General form a x + b y + C = 0 has slope m = −<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>b</span></span>",
+     "الصورة العامة a x + b y + C = 0 ميلها m = −<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>b</span></span>"
+    ],
+    [
+     "Two points: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − y₁</span><span style='padding:0 4px'>x − x₁</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y₂ − y₁</span><span style='padding:0 4px'>x₂ − x₁</span></span>",
+     "النقطتين: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − y₁</span><span style='padding:0 4px'>x − x₁</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y₂ − y₁</span><span style='padding:0 4px'>x₂ − x₁</span></span>"
+    ],
+    [
+     "Parallel lines have equal slopes; perpendicular lines have m₁ × m₂ = −1",
+     "الخطوط المتوازية ميلها متساوي، والمتعامدة m₁ × m₂ = −1"
+    ],
+    [
+     "Distance: |AB| = √((x₂ − x₁)<sup>2</sup> + (y₂ − y₁)<sup>2</sup>)",
+     "المسافة: |AB| = √((x₂ − x₁)<sup>2</sup> + (y₂ − y₁)<sup>2</sup>)"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q1. Derive the equation of the line whose slope is 6 and whose y-intercept is (0, 6).",
+   "ar": "س1. استنتج معادلة الخط اللي ميله 6 والجزء المقطوع من محور y فيه (0, 6)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Start from the slope-intercept form: y = m x + C, where m is the slope and C is the y-intercept.",
+     "ابدأ من الصورة y = m x + C، اللي فيها m هو الميل و C هو الجزء المقطوع من محور y."
+    ],
+    [
+     "Here m = 6 and C = 6.",
+     "هنا m = 6 و C = 6."
+    ],
+    [
+     "So the required equation is y = 6x + 6.",
+     "يبقى المعادلة المطلوبة هي y = 6x + 6."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q2. Derive the equation of the straight line whose intercepts are (7, 0) and (0, 5).",
+   "ar": "س2. استنتج معادلة الخط المستقيم اللي الجزئين المقطوعين منه (7, 0) و (0, 5)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "A line that cuts a from the x-axis and b from the y-axis has the intercept form <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>x</span><span style='padding:0 4px'>a</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>b</span></span> = 1.",
+     "الخط اللي بيقطع a من محور x و b من محور y معادلته <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>x</span><span style='padding:0 4px'>a</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>b</span></span> = 1."
+    ],
+    [
+     "Here a = 7 (the x-intercept) and b = 5 (the y-intercept).",
+     "هنا a = 7 (الجزء المقطوع من محور x) و b = 5 (من محور y)."
+    ],
+    [
+     "So the equation is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>x</span><span style='padding:0 4px'>7</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>5</span></span> = 1.",
+     "يبقى المعادلة هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>x</span><span style='padding:0 4px'>7</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>5</span></span> = 1."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q3. Find the slope m and the y-intercept for the line 2y + 3x = 7.",
+   "ar": "س3. هات الميل m والجزء المقطوع من محور y للخط 2y + 3x = 7."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Put the equation in the form y = m x + C first.",
+     "لازم نحط المعادلة في الصورة y = m x + C الأول."
+    ],
+    [
+     "2y = 7 − 3x, then divide both sides by 2: y = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−3</span><span style='padding:0 4px'>2</span></span> x + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7</span><span style='padding:0 4px'>2</span></span>.",
+     "2y = 7 − 3x، وبعدين نقسم الطرفين على 2: y = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−3</span><span style='padding:0 4px'>2</span></span> x + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7</span><span style='padding:0 4px'>2</span></span>."
+    ],
+    [
+     "So m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−3</span><span style='padding:0 4px'>2</span></span> and the y-intercept is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7</span><span style='padding:0 4px'>2</span></span>.",
+     "يبقى m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−3</span><span style='padding:0 4px'>2</span></span> والجزء المقطوع من محور y هو <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7</span><span style='padding:0 4px'>2</span></span>."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q4. Show that the line joining (3, −4) and (−2, 6) is parallel to the line passing through (−3, 6) and (9, −18).",
+   "ar": "س4. اثبت إن الخط الواصل بين (3, −4) و (−2, 6) موازي للخط اللي بيعدي على (−3, 6) و (9, −18)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Slope of the first line: m₁ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6 + 4</span><span style='padding:0 4px'>−2 − 3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>−5</span></span> = −2.",
+     "ميل الخط الأول: m₁ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6 + 4</span><span style='padding:0 4px'>−2 − 3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>−5</span></span> = −2."
+    ],
+    [
+     "Slope of the second line: m₂ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−18 − 6</span><span style='padding:0 4px'>9 + 3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−24</span><span style='padding:0 4px'>12</span></span> = −2.",
+     "ميل الخط التاني: m₂ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−18 − 6</span><span style='padding:0 4px'>9 + 3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−24</span><span style='padding:0 4px'>12</span></span> = −2."
+    ],
+    [
+     "m₁ = m₂, so the two lines are parallel.",
+     "بما إن m₁ = m₂ فالخطين متوازيين."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q5. Determine the value of the parameter k so that 3kx + 5y + k − 2 = 0 passes through (−1, 4).",
+   "ar": "س5. عين قيمة البارامتر k بحيث يعدي الخط 3kx + 5y + k − 2 = 0 على النقطة (−1, 4)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The point (−1, 4) satisfies the equation of the line.",
+     "النقطة (−1, 4) بتحقق معادلة الخط."
+    ],
+    [
+     "Put x = −1 and y = 4: 3(−1)k + 5(4) + k − 2 = 0.",
+     "نحط x = −1 و y = 4: 3(−1)k + 5(4) + k − 2 = 0."
+    ],
+    [
+     "−3k + 20 + k − 2 = 0, so −2k + 18 = 0.",
+     "−3k + 20 + k − 2 = 0، يعني −2k + 18 = 0."
+    ],
+    [
+     "Then k = 9.",
+     "يبقى k = 9."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q6. Determine the value of the parameter k so that 4x − ky − 7 = 0 has the slope 3.",
+   "ar": "س6. عين قيمة البارامتر k بحيث يكون ميل الخط 4x − ky − 7 = 0 هو 3."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "For a x + b y + C = 0 the slope is m = −<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>coefficient of x</span><span style='padding:0 4px'>coefficient of y</span></span>.",
+     "في الصورة a x + b y + C = 0 الميل هو m = −<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>معامل x</span><span style='padding:0 4px'>معامل y</span></span>."
+    ],
+    [
+     "Here m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−4</span><span style='padding:0 4px'>−k</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>k</span></span>.",
+     "هنا m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−4</span><span style='padding:0 4px'>−k</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>k</span></span>."
+    ],
+    [
+     "So <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>k</span></span> = 3, which gives k = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>3</span></span>.",
+     "يبقى <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>k</span></span> = 3، ومنها k = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>3</span></span>."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q7. If the line joining (−5, 7) and (0, −2) is perpendicular to the line joining (1, 3) and (4, k), find k.",
+   "ar": "س7. لو الخط الواصل بين (−5, 7) و (0, −2) عمودي على الخط الواصل بين (1, 3) و (4, k)، هات k."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "m₁ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−2 − 7</span><span style='padding:0 4px'>0 + 5</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−9</span><span style='padding:0 4px'>5</span></span>.",
+     "m₁ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−2 − 7</span><span style='padding:0 4px'>0 + 5</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−9</span><span style='padding:0 4px'>5</span></span>."
+    ],
+    [
+     "m₂ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>k − 3</span><span style='padding:0 4px'>4 − 1</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>k − 3</span><span style='padding:0 4px'>3</span></span>.",
+     "m₂ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>k − 3</span><span style='padding:0 4px'>4 − 1</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>k − 3</span><span style='padding:0 4px'>3</span></span>."
+    ],
+    [
+     "Perpendicular means m₁ × m₂ = −1: (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−9</span><span style='padding:0 4px'>5</span></span>)(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>k − 3</span><span style='padding:0 4px'>3</span></span>) = −1.",
+     "التعامد معناه m₁ × m₂ = −1: (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−9</span><span style='padding:0 4px'>5</span></span>)(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>k − 3</span><span style='padding:0 4px'>3</span></span>) = −1."
+    ],
+    [
+     "So −9(k − 3) = −15, then k − 3 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>9</span></span> and k = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>9</span></span> + 3 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>42</span><span style='padding:0 4px'>9</span></span>.",
+     "يبقى −9(k − 3) = −15، ومنها k − 3 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>9</span></span> و k = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>9</span></span> + 3 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>42</span><span style='padding:0 4px'>9</span></span>."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q8. Find the equation of the straight line passing through the point (5, 9) and having slope 4.",
+   "ar": "س8. هات معادلة الخط المستقيم اللي بيعدي على النقطة (5, 9) وميله 4."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The equation of a line through (x₁, y₁) with slope m is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − y₁</span><span style='padding:0 4px'>x − x₁</span></span> = m.",
+     "معادلة الخط اللي بيعدي على (x₁, y₁) وميله m هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − y₁</span><span style='padding:0 4px'>x − x₁</span></span> = m."
+    ],
+    [
+     "Here (x₁, y₁) = (5, 9) and m = 4.",
+     "هنا (x₁, y₁) = (5, 9) و m = 4."
+    ],
+    [
+     "So the required equation is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 9</span><span style='padding:0 4px'>x − 5</span></span> = 4.",
+     "يبقى المعادلة المطلوبة هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 9</span><span style='padding:0 4px'>x − 5</span></span> = 4."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q9. Find the equation of the straight line passing through (7, 1) and parallel to the line joining the points (2, −2) and (4, 8).",
+   "ar": "س9. هات معادلة الخط المستقيم اللي بيعدي على (7, 1) وموازي للخط الواصل بين (2, −2) و (4, 8)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "(x₁, y₁) = (7, 1), and the required line is parallel to the line through (2, −2) and (4, 8).",
+     "(x₁, y₁) = (7, 1)، والخط المطلوب موازي للخط اللي بيعدي على (2, −2) و (4, 8)."
+    ],
+    [
+     "So it has the same slope: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>8 − (−2)</span><span style='padding:0 4px'>4 − 2</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>2</span></span> = 5.",
+     "يعني ليه نفس الميل: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>8 − (−2)</span><span style='padding:0 4px'>4 − 2</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>2</span></span> = 5."
+    ],
+    [
+     "So the required equation is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 1</span><span style='padding:0 4px'>x − 7</span></span> = 5.",
+     "يبقى المعادلة المطلوبة هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 1</span><span style='padding:0 4px'>x − 7</span></span> = 5."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q10. Find the equation of the straight line perpendicular to the line √3 x − y + 5 = 0 and cutting off 4 units from the y-axis in the negative direction.",
+   "ar": "س10. هات معادلة الخط المستقيم العمودي على الخط √3 x − y + 5 = 0 واللي بيقطع 4 وحدات من محور y في الاتجاه السالب."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Slope of the given line: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−√3</span><span style='padding:0 4px'>−1</span></span> = √3.",
+     "ميل الخط المعطى: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−√3</span><span style='padding:0 4px'>−1</span></span> = √3."
+    ],
+    [
+     "The required line is perpendicular, so its slope is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>√3</span></span>.",
+     "الخط المطلوب عمودي عليه، فميله <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>√3</span></span>."
+    ],
+    [
+     "It cuts 4 units from the y-axis in the negative direction, so C = −4.",
+     "بيقطع 4 وحدات من محور y في الاتجاه السالب، يبقى C = −4."
+    ],
+    [
+     "So y = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>√3</span></span> x − 4.",
+     "يبقى y = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>√3</span></span> x − 4."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q11. Find the equation of the straight line passing through (0, 2) and parallel to the line x + 3y = 2.",
+   "ar": "س11. هات معادلة الخط المستقيم اللي بيعدي على (0, 2) وموازي للخط x + 3y = 2."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "(x₁, y₁) = (0, 2), and the required line is parallel to x + 3y = 2.",
+     "(x₁, y₁) = (0, 2)، والخط المطلوب موازي للخط x + 3y = 2."
+    ],
+    [
+     "Slope of x + 3y = 2 is m = −<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>coefficient of x</span><span style='padding:0 4px'>coefficient of y</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>3</span></span>.",
+     "ميل الخط x + 3y = 2 هو m = −<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>معامل x</span><span style='padding:0 4px'>معامل y</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>3</span></span>."
+    ],
+    [
+     "So the required equation is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 2</span><span style='padding:0 4px'>x</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>3</span></span>.",
+     "يبقى المعادلة المطلوبة هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 2</span><span style='padding:0 4px'>x</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>3</span></span>."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q12. Find the equation of the straight line passing through the points (13, 6) and (−4, 7).",
+   "ar": "س12. هات معادلة الخط المستقيم اللي بيعدي على النقطتين (13, 6) و (−4, 7)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Two-point form: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − y₁</span><span style='padding:0 4px'>x − x₁</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y₂ − y₁</span><span style='padding:0 4px'>x₂ − x₁</span></span>.",
+     "صيغة النقطتين: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − y₁</span><span style='padding:0 4px'>x − x₁</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y₂ − y₁</span><span style='padding:0 4px'>x₂ − x₁</span></span>."
+    ],
+    [
+     "Here (x₁, y₁) = (13, 6) and (x₂, y₂) = (−4, 7).",
+     "هنا (x₁, y₁) = (13, 6) و (x₂, y₂) = (−4, 7)."
+    ],
+    [
+     "The slope is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7 − 6</span><span style='padding:0 4px'>−4 − 13</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>−17</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>17</span></span>.",
+     "الميل هو <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7 − 6</span><span style='padding:0 4px'>−4 − 13</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>−17</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>17</span></span>."
+    ],
+    [
+     "So the required equation is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 6</span><span style='padding:0 4px'>x − 13</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>17</span></span>.",
+     "يبقى المعادلة المطلوبة هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 6</span><span style='padding:0 4px'>x − 13</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>17</span></span>."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q13. Find the equation of the straight line that passes through the origin and the point (−5, −1).",
+   "ar": "س13. هات معادلة الخط المستقيم اللي بيعدي على نقطة الأصل والنقطة (−5, −1)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "(x₁, y₁) = (0, 0) and (x₂, y₂) = (−5, −1).",
+     "(x₁, y₁) = (0, 0) و (x₂, y₂) = (−5, −1)."
+    ],
+    [
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 0</span><span style='padding:0 4px'>x − 0</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1 − 0</span><span style='padding:0 4px'>−5 − 0</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>−5</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>5</span></span>.",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y − 0</span><span style='padding:0 4px'>x − 0</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1 − 0</span><span style='padding:0 4px'>−5 − 0</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−1</span><span style='padding:0 4px'>−5</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>5</span></span>."
+    ],
+    [
+     "So <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>x</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>5</span></span>, which gives 5y = x.",
+     "يبقى <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y</span><span style='padding:0 4px'>x</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>5</span></span>، ومنها 5y = x."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q14. Find the equation of the straight line passing through (4, −4) and perpendicular to the line 3x + 5y = 11.",
+   "ar": "س14. هات معادلة الخط المستقيم اللي بيعدي على (4, −4) والعمودي على الخط 3x + 5y = 11."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "The point (4, −4) is (x₁, y₁).",
+     "النقطة (4, −4) هي (x₁, y₁)."
+    ],
+    [
+     "The slope of 3x + 5y = 11 is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−3</span><span style='padding:0 4px'>5</span></span>.",
+     "ميل الخط 3x + 5y = 11 هو <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−3</span><span style='padding:0 4px'>5</span></span>."
+    ],
+    [
+     "The required line is perpendicular, so its slope is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>3</span></span>.",
+     "الخط المطلوب عمودي عليه، فميله <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>3</span></span>."
+    ],
+    [
+     "So <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y + 4</span><span style='padding:0 4px'>x − 4</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>3</span></span>.",
+     "يبقى <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>y + 4</span><span style='padding:0 4px'>x − 4</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>3</span></span>."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q15. Find the distance between A(3, 4) and B(0, −7).",
+   "ar": "س15. هات المسافة بين A(3, 4) و B(0, −7)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Distance between two points: |AB| = √((x₂ − x₁)<sup>2</sup> + (y₂ − y₁)<sup>2</sup>).",
+     "المسافة بين نقطتين: |AB| = √((x₂ − x₁)<sup>2</sup> + (y₂ − y₁)<sup>2</sup>)."
+    ],
+    [
+     "|AB| = √((0 − 3)<sup>2</sup> + (−7 − 4)<sup>2</sup>) = √(9 + 121) = √130 units.",
+     "|AB| = √((0 − 3)<sup>2</sup> + (−7 − 4)<sup>2</sup>) = √(9 + 121) = √130 وحدة."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "en": "Q16. Find the length of PQ and its slope, where P(2, 1) and Q(3, −6).",
+   "ar": "س16. هات طول PQ وميله، حيث P(2, 1) و Q(3, −6)."
+  },
+  {
+   "t": "steps",
+   "items": [
+    [
+     "Length: |PQ| = √((3 − 2)<sup>2</sup> + (−6 − 1)<sup>2</sup>) = √(1 + 49) = √50 units.",
+     "الطول: |PQ| = √((3 − 2)<sup>2</sup> + (−6 − 1)<sup>2</sup>) = √(1 + 49) = √50 وحدة."
+    ],
+    [
+     "Slope: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−6 − 1</span><span style='padding:0 4px'>3 − 2</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−7</span><span style='padding:0 4px'>1</span></span> = −7.",
+     "الميل: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−6 − 1</span><span style='padding:0 4px'>3 − 2</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>−7</span><span style='padding:0 4px'>1</span></span> = −7."
+    ]
+   ]
+  }
+ ]
+},
  "anatomy-l7": {
   "titleAr": "الجهاز الهيكلي: رحلة في العظام",
   "blocks": [
