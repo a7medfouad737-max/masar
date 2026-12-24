@@ -1523,8 +1523,19 @@
         <div class="lbl">${pctv >= 80 ? 'تمام، مستواك حلو' : pctv >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${pctv}%"></i></div>
         ${analysis}
-        <a class="btn ghost" style="width:100%;margin-top:14px" href="mistakes.html">افتح دفتر الأخطاء</a>
+        <button class="btn terra" id="shBtn" style="width:100%;margin-top:14px">شارك نتيجتك</button>
+        <a class="btn ghost" style="width:100%;margin-top:8px" href="mistakes.html">افتح دفتر الأخطاء</a>
       </div>`;
+      const sb = host.querySelector('#shBtn');
+      if (sb) sb.onclick = () => {
+        const rows2 = (opts.analysis && res.length) ? (function () {
+          const bySub = {};
+          res.forEach(r => { const f = fileById(r.id) || {}; const sid = f.subject || 'other'; bySub[sid] = bySub[sid] || { ok: 0, n: 0 }; bySub[sid].n++; if (r.ok) bySub[sid].ok++; });
+          return Object.keys(bySub).map(sid => ({ name: subj(sid).name, ok: bySub[sid].ok, n: bySub[sid].n, pct: Math.round(bySub[sid].ok / bySub[sid].n * 100) })).sort((a, b) => a.pct - b.pct);
+        })() : [];
+        const weakName = rows2.length ? (rows2[0].name + ' (' + ar(rows2[0].ok) + ' من ' + ar(rows2[0].n) + ')') : '';
+        openShare(host, score, Q.length, rows2, weakName);
+      };
     }
     paint();
     if (opts.timer) {
@@ -1536,6 +1547,84 @@
       }, 1000);
     }
   }
+
+  /* ---------- صورة النتيجة للمشاركة ---------- */
+  function shareCard(score, total, rows, weak, weakFiles) {
+    const W = 1080, H = 1350;
+    const c = document.createElement('canvas'); c.width = W; c.height = H;
+    const x = c.getContext('2d');
+    x.direction = 'rtl'; x.textAlign = 'center';
+    const rr = (a, b, w, h, r) => { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); };
+    x.fillStyle = '#FFF6EA'; x.fillRect(0, 0, W, H);
+    x.fillStyle = 'rgba(35,35,91,.06)'; rr(0, 0, W, 26, 0); x.fill();
+    // header
+    x.fillStyle = '#23235B'; rr(60, 70, W - 120, 250, 44); x.fill();
+    x.fillStyle = '#FFF6EA'; x.font = '700 96px Amiri, Tajawal, serif';
+    x.fillText('مسار', W / 2, 190);
+    x.fillStyle = '#F3C98B'; x.font = '700 34px Tajawal, sans-serif';
+    x.fillText('امتحان محاكاة للفايل', W / 2, 258);
+    // score
+    const pct = total ? Math.round(score / total * 100) : 0;
+    x.fillStyle = '#23235B'; x.font = '800 160px Tajawal, sans-serif';
+    x.fillText(ar(score) + ' من ' + ar(total), W / 2, 500);
+    x.fillStyle = '#6B6B8A'; x.font = '700 36px Tajawal, sans-serif';
+    x.fillText(pct >= 80 ? 'تمام، مستواك حلو' : pct >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد', W / 2, 560);
+    // bar
+    x.fillStyle = 'rgba(35,35,91,.10)'; rr(120, 600, W - 240, 26, 13); x.fill();
+    x.fillStyle = pct >= 70 ? '#3E8E5A' : pct >= 40 ? '#C77D2E' : '#C8533A';
+    rr(120, 600, Math.max(26, (W - 240) * pct / 100), 26, 13); x.fill();
+    // per subject rows
+    let y = 710;
+    x.textAlign = 'right';
+    (rows || []).slice(0, 5).forEach(r => {
+      x.fillStyle = '#23235B'; x.font = '700 36px Tajawal, sans-serif';
+      x.fillText(r.name, W - 120, y + 22);
+      x.fillStyle = 'rgba(35,35,91,.10)'; rr(140, y + 2, 470, 22, 11); x.fill();
+      x.fillStyle = r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A';
+      rr(140, y + 2, Math.max(22, 470 * r.pct / 100), 22, 11); x.fill();
+      x.textAlign = 'left'; x.fillStyle = '#6B6B8A'; x.font = '800 30px Tajawal, sans-serif';
+      x.fillText(ar(r.ok) + '/' + ar(r.n), 120, y + 26);
+      x.textAlign = 'right';
+      y += 78;
+    });
+    // weakest
+    if (weak) {
+      x.textAlign = 'center'; x.fillStyle = '#C8533A'; x.font = '800 34px Tajawal, sans-serif';
+      x.fillText('أضعف نقطة: ' + weak, W / 2, y + 60);
+    }
+    // footer
+    x.fillStyle = '#23235B'; x.font = '700 30px Tajawal, sans-serif';
+    x.fillText('a7medfouad737-max.github.io/masar', W / 2, H - 90);
+    x.fillStyle = '#9A9AB0'; x.font = '700 26px Tajawal, sans-serif';
+    x.fillText(new Date().toLocaleDateString('ar-EG'), W / 2, H - 46);
+    return c;
+  }
+
+  function openShare(host, score, total, rows, weak) {
+    const c = shareCard(score, total, rows, weak);
+    const url = c.toDataURL('image/png');
+    const old = document.getElementById('shOv'); if (old) old.remove();
+    const ov = document.createElement('div');
+    ov.id = 'shOv';
+    ov.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,20,40,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:10px;overflow:auto';
+    ov.innerHTML = '<img src="' + url + '" style="width:100%;max-width:420px;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.4)">' +
+      '<div style="display:flex;gap:8px;width:100%;max-width:420px">' +
+      '<button class="btn terra" id="shGo" style="flex:1">شارك</button>' +
+      '<a class="btn ghost" id="shSave" download="masar-score.png" href="' + url + '" style="flex:1;text-align:center">احفظ الصورة</a>' +
+      '</div><button class="btn ghost" id="shX" style="width:100%;max-width:420px">اقفل</button>';
+    document.body.appendChild(ov);
+    ov.querySelector('#shX').onclick = () => ov.remove();
+    ov.querySelector('#shGo').onclick = async () => {
+      try {
+        const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+        const file = new File([blob], 'masar-score.png', { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title: 'نتيجتي في مسار' });
+        } else { ov.querySelector('#shSave').click(); }
+      } catch (e) { /* المستخدم قفل المشاركة */ }
+    };
+  }
+
   function fmtTime(s) { const m = Math.floor(s / 60), r = s % 60; return ar(m) + ':' + ar(String(r).padStart(2, '0')); }
 
   function buildDaily() {
