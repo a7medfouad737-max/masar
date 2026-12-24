@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<title>جدول الامتحانات · مسار</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<link rel="stylesheet" href="exams.css?v=1">
+</head>
+<body data-page="exams">
+<div class="wrap">
+  <section id="xhead"></section>
+  <section id="xbody"></section>
+  <div id="xfoot"></div>
+</div>
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=90"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=5"></script>
+<script src="app-c.js?v=27"></script>
+<script src="notify.js?v=1"></script>
+<script>
+(function () {
+  'use strict';
+  var E = (window.MASAR_EXAMS || []).slice().sort(function (a, b) { return MASAR_EXAM_START(a) - MASAR_EXAM_START(b); });
+  var subj = function (id) { return (window.SUBJECTS || []).filter(function (s) { return s.id === id; })[0] || { name: '', color: '#D9553A' }; };
+  var AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+  var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
+
+  /* كل حاجة بتتقرا من نص التاريخ نفسه (بتوقيت مصر) مش من ساعة الجهاز */
+  function isoDay(iso) {
+    var p = iso.slice(0, 10).split('-');
+    return AR[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()];
+  }
+  function dateText(iso) {
+    var p = iso.slice(0, 10).split('-');
+    return isoDay(iso) + ' ' + ar(+p[2]) + '/' + ar(+p[1]) + '/' + ar(+p[0]);
+  }
+  function hm(iso) { return iso.slice(11, 16); }
+
+  var head = document.getElementById('xhead');
+  var body = document.getElementById('xbody');
+  var foot = document.getElementById('xfoot');
+
+  if (!E.length) {
+    body.innerHTML = '<div class="x-empty">مفيش جدول امتحانات محمّل.</div>';
+    if (window.footerHTML) foot.innerHTML = window.footerHTML();
+    return;
+  }
+
+  var next = window.MASAR_NEXT_EXAM ? window.MASAR_NEXT_EXAM() : E[0];
+  var ns = next ? MASAR_EXAM_START(next) : 0;
+
+  head.innerHTML = '<div class="x-wrap">' +
+    '<a class="back" href="index.html">→ الرئيسية</a>' +
+    '<div class="x-hero">' +
+      '<p class="x-kick">الامتحان الجاي</p>' +
+      '<h1 class="x-h1">' + (next ? next.name : 'خلص جدول الامتحانات') + '</h1>' +
+      '<p class="x-sub">' + (next ? dateText(next.start) + ' · ' + hm(next.start) + '–' + hm(next.end) + ' بتوقيت مصر' : '') + '</p>' +
+      '<div class="x-clock" id="xclock">' +
+        '<div class="x-unit"><b id="xd">—</b><span>يوم</span></div>' +
+        '<div class="x-unit"><b id="xh">—</b><span>ساعة</span></div>' +
+        '<div class="x-unit"><b id="xm">—</b><span>دقيقة</span></div>' +
+        '<div class="x-unit"><b id="xs">—</b><span>ثانية</span></div>' +
+      '</div>' +
+      (next ? '<div class="x-meta"><span class="x-code">' + next.code + '</span><span>العدّاد بيتحسب على توقيت مصر</span></div>' : '') +
+    '</div></div>';
+
+  body.innerHTML = '<div class="x-wrap"><div class="x-list">' + E.map(function (e) {
+    var s = subj(e.subject), st = MASAR_EXAM_START(e), en = MASAR_EXAM_END(e);
+    return '<a class="x-item" href="subject.html?subject=' + e.subject + '">' +
+      '<span class="x-dot" style="background:' + (s.color || '#D9553A') + '"></span>' +
+      '<span class="x-b">' +
+        '<p class="x-n">' + e.name + '<small>' + (s.name && s.name !== e.name ? s.name + ' · ' : '') + e.code + '</small></p>' +
+        '<span class="x-when"><span>' + dateText(e.start) + '</span><span class="x-time">' + hm(e.start) + ' – ' + hm(e.end) + '</span></span>' +
+        '<span class="x-left" data-start="' + st + '" data-end="' + en + '">…</span>' +
+      '</span></a>';
+  }).join('') + '</div>' +
+  '<p class="x-note">الجدول ده هو المرجع — كل المواعيد بتوقيت مصر (UTC+2).</p></div>';
+
+  if (window.footerHTML) foot.innerHTML = window.footerHTML();
+
+  var elD = document.getElementById('xd'), elH = document.getElementById('xh'),
+      elM = document.getElementById('xm'), elS = document.getElementById('xs');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('.x-left[data-start]'));
+
+  function tick() {
+    var now = Date.now();
+    if (elD && ns) {
+      var p = MASAR_SPLIT(ns - now);
+      elD.textContent = ar(p.d); elH.textContent = ar(p.h); elM.textContent = ar(p.m); elS.textContent = ar(p.s);
+    }
+    rows.forEach(function (r) {
+      var st = +r.getAttribute('data-start'), en = +r.getAttribute('data-end');
+      r.classList.remove('done', 'soon');
+      if (now >= en) { r.textContent = 'خلص'; r.classList.add('done'); return; }
+      if (now >= st) { r.textContent = 'شغال دلوقتي'; r.classList.add('soon'); return; }
+      var p = MASAR_SPLIT(st - now);
+      r.textContent = p.d > 0 ? ('باقي ' + ar(p.d) + ' يوم و' + ar(p.h) + ' ساعة')
+        : ('باقي ' + ar(p.h) + ' ساعة و' + ar(p.m) + ' دقيقة');
+      if (p.d === 0 && p.h <= 6) r.classList.add('soon');
+    });
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>

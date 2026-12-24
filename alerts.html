@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<title>التنبيهات · مسار</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="exams.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<style>
+  .n-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);margin-top:14px}
+  .n-h{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+  .n-t{margin:0;font-size:16px;font-weight:800}
+  .n-p{margin:0;font-size:12.5px;color:var(--ink-soft);font-weight:600;line-height:1.7}
+  .n-state{display:inline-block;border-radius:999px;padding:3px 11px;font-size:11.5px;font-weight:800;border:1px solid}
+  .n-yes{background:#E8F5EF;color:#2E8B7A;border-color:#BFE3D5}
+  .n-no{background:#FDECEA;color:#B03A2E;border-color:#F5C6C0}
+  .n-mid{background:#FFF6E3;color:#9A6B12;border-color:#F2DCA8}
+  .n-btn{display:block;width:100%;margin-top:12px;border:0;border-radius:14px;padding:13px;font-size:15px;font-weight:800;
+    background:var(--terra);color:#fff;font-family:inherit;cursor:pointer}
+  .n-btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);margin-top:8px}
+  .n-btn[disabled]{opacity:.55}
+  .n-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+  .n-row:last-child{border-bottom:0}
+  .n-row .lbl{font-size:14px;font-weight:700}
+  .n-row .hint{display:block;font-size:11.5px;color:var(--ink-soft);font-weight:600;margin-top:2px}
+  .n-sw{width:50px;height:29px;border-radius:999px;border:1px solid var(--line);background:#E9E4DC;position:relative;cursor:pointer;flex:0 0 auto}
+  .n-sw i{position:absolute;top:3px;right:3px;width:21px;height:21px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.2);transition:.18s}
+  .n-sw.on{background:var(--green)}
+  .n-sw.on i{right:24px}
+  .n-rem{font-size:12.5px;font-weight:700;color:var(--ink-soft);padding:9px 0;border-bottom:1px solid var(--line-soft)}
+  .n-rem:last-child{border-bottom:0}
+  .n-note{font-size:11.5px;color:var(--ink-soft);font-weight:600;line-height:1.8;margin:12px 0 0}
+  .n-warn{background:#FFF8E8;border:1px solid #F2DCA8;border-radius:14px;padding:12px;font-size:12px;font-weight:700;color:#8A5F0B;margin-top:12px;line-height:1.8}
+</style>
+</head>
+<body data-page="alerts">
+<div class="wrap">
+  <section id="nhead"></section>
+  <section id="nbody"></section>
+  <div id="nfoot"></div>
+</div>
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=90"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=5"></script>
+<script src="app-c.js?v=27"></script>
+<script src="notify.js?v=1"></script>
+<script>
+(function () {
+  'use strict';
+  var head = document.getElementById('nhead'), body = document.getElementById('nbody'), foot = document.getElementById('nfoot');
+  var N = window.MASAR_NOTIFY;
+
+  head.innerHTML = '<a class="back" href="index.html">→ الرئيسية</a>' +
+    '<div class="lhead"><div class="kicker">الإعدادات</div><h1>التنبيهات</h1>' +
+    '<div class="meta"><span class="chip">تذكير بالامتحانات</span><span class="chip">محتوى جديد</span></div></div>';
+
+  if (!N) {
+    body.innerHTML = '<div class="n-card"><p class="n-p">ملف الإشعارات مش محمّل. حدّث الصفحة.</p></div>';
+    if (window.footerHTML) foot.innerHTML = window.footerHTML();
+    return;
+  }
+
+  var perm = N.permission();
+  var st = N.settings();
+
+  function stateChip() {
+    var p = N.permission();
+    if (p === 'granted') return '<span class="n-state n-yes">مسموح</span>';
+    if (p === 'denied') return '<span class="n-state n-no">مرفوض</span>';
+    if (p === 'unsupported') return '<span class="n-state n-no">مش مدعوم</span>';
+    return '<span class="n-state n-mid">مش متسأل</span>';
+  }
+
+  function remindersHTML() {
+    var now = Date.now();
+    var list = N.reminders(now).sort(function (a, b) { return a.at - b.at; }).slice(0, 4);
+    if (!list.length) return '<div class="n-rem">مفيش امتحانات جاية في الجدول.</div>';
+    return list.map(function (r) {
+      var d = new Date(r.at);
+      var date = d.toLocaleDateString('ar-EG-u-nu-latn', { day: '2-digit', month: '2-digit', year: 'numeric' });
+      var time = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+      var kind = r.kind === 'day' ? 'قبل الامتحان بيوم' : 'قبل الامتحان بساعة';
+      return '<div class="n-rem">' + r.exam.name + ' — ' + kind + '<br><small>' + date + ' الساعة ' + time + ' (توقيت مصر)</small></div>';
+    }).join('');
+  }
+
+  function render() {
+    var p = N.permission(), s = N.settings();
+    body.innerHTML =
+      '<div class="n-card">' +
+        '<div class="n-h"><h2 class="n-t">حالة الإشعارات</h2>' + stateChip() + '</div>' +
+        '<p class="n-p">' + N.statusText() + '</p>' +
+        (p === 'default' ? '<button class="n-btn" id="nAsk">تشغيل الإشعارات</button>' : '') +
+        (p === 'denied' ? '<div class="n-warn">الإشعارات مرفوضة للموقع ده. افتح إعدادات المتصفح ← إعدادات الموقع (Site settings) ← الإشعارات، وسمح لمسار، وبعدين حدّث الصفحة.</div>' : '') +
+        (p === 'granted' ? '<button class="n-btn ghost" id="nTest">جرّب إشعار دلوقتي</button>' : '') +
+      '</div>' +
+
+      '<div class="n-card">' +
+        '<div class="n-h"><h2 class="n-t">إيه اللي هيوصلك</h2></div>' +
+        '<div class="n-row"><div><span class="lbl">تذكير قبل الامتحان بيوم</span><span class="hint">إشعار الساعة ١٠:٣٠ صباح اليوم اللي قبل الامتحان</span></div>' +
+          '<div class="n-sw' + (s.examDay ? ' on' : '') + '" data-k="examDay"><i></i></div></div>' +
+        '<div class="n-row"><div><span class="lbl">تذكير قبل الامتحان بساعة</span><span class="hint">إشعار الساعة ٩:٣٠ صباح يوم الامتحان</span></div>' +
+          '<div class="n-sw' + (s.examHour ? ' on' : '') + '" data-k="examHour"><i></i></div></div>' +
+        '<div class="n-row"><div><span class="lbl">محتوى جديد على الموقع</span><span class="hint">لما ينزل ملفات أو دروس جديدة</span></div>' +
+          '<div class="n-sw' + (s.newContent ? ' on' : '') + '" data-k="newContent"><i></i></div></div>' +
+      '</div>' +
+
+      '<div class="n-card">' +
+        '<div class="n-h"><h2 class="n-t">التذكيرات الجاية</h2></div>' +
+        remindersHTML() +
+        '<p class="n-note">التذكيرات دي بتتجهّز على جهازك وبتتخزن في المتصفح — مفيش سيرفر بيبعتلك حاجة.</p>' +
+      '</div>' +
+
+      '<div class="n-card">' +
+        '<div class="n-h"><h2 class="n-t">إمتى الإشعار بيوصل؟</h2></div>' +
+        '<p class="n-p">بيوصل طالما الموقع مفتوح في تاب — حتى لو التاب في الخلفية أو الشاشة مقفولة والموبايل في إيدك. لو قفلت التاب أو المتصفح خالص، مفيش إشعار في ميعاده؛ أول ما تفتح الموقع تاني أي تذكير فات بيظهر على طول.</p>' +
+        '<div class="n-warn">الإشعار والموقع مقفول تمامًا محتاج خدمة إرسال (Firebase Cloud Messaging) وسيرفر يبعت — ده مش متاح على الخطة المجانية الحالية.</div>' +
+      '</div>';
+
+    if (window.footerHTML) foot.innerHTML = window.footerHTML();
+    wire();
+  }
+
+  function wire() {
+    var ask = document.getElementById('nAsk');
+    if (ask) ask.onclick = function () {
+      ask.disabled = true;
+      N.request().then(function (p) {
+        if (p === 'granted') { N.save({ on: true }); N.refresh(); N.show('إشعارات مسار اتشغلت', 'من هنا هيوصلك تذكير بالامتحانات وأي محتوى جديد.', 'masar-welcome', 'alerts.html'); }
+        render();
+      }).catch(function () { ask.disabled = false; });
+    };
+    var test = document.getElementById('nTest');
+    if (test) test.onclick = function () {
+      N.show('إشعار تجربة من مسار', 'لو وصلك ده، يبقى الإشعارات شغالة تمام.', 'masar-test-' + Date.now(), 'alerts.html');
+    };
+    Array.prototype.forEach.call(document.querySelectorAll('.n-sw'), function (sw) {
+      sw.onclick = function () {
+        var k = sw.getAttribute('data-k');
+        var cur = N.settings()[k];
+        var patch = {}; patch[k] = !cur;
+        var s = N.save(patch);
+        if (s.on === false) N.save({ on: true });
+        sw.classList.toggle('on', !!s[k]);
+        N.refresh();
+      };
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

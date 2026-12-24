@@ -104,6 +104,35 @@
 
 
   /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
+  /* ترتيب المواد على حسب أقرب امتحان: اللي امتحانه أقرب يجي الأول،
+     والمواد اللي ملهاش امتحان في الجدول تيجي في الآخر. */
+  function examOfSubject(id) {
+    return (typeof window.MASAR_EXAM_OF === 'function') ? window.MASAR_EXAM_OF(id) : null;
+  }
+  function sortByExam(list) {
+    if (typeof window.MASAR_EXAMS === 'undefined') return list.slice();
+    var now = Date.now();
+    return list.slice().sort(function (a, b) {
+      var ea = examOfSubject(a.id), eb = examOfSubject(b.id);
+      var ta = ea ? new Date(ea.start).getTime() : Infinity;
+      var tb = eb ? new Date(eb.start).getTime() : Infinity;
+      if (ta !== tb) return ta - tb;
+      return 0;
+    });
+  }
+  /* سطر «الامتحان الجاي» في الرئيسية */
+  function examStripHTML() {
+    if (typeof window.MASAR_NEXT_EXAM !== 'function') return '';
+    var e = window.MASAR_NEXT_EXAM();
+    if (!e) return '';
+    var st = new Date(e.start).getTime(), p = window.MASAR_SPLIT(st - Date.now());
+    var num = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+    var left = p.d > 1 ? ('باقي ' + num(p.d) + ' أيام') : (p.d === 1 ? 'باقي يوم' :
+      (p.h > 0 ? ('باقي ' + num(p.h) + ' ساعة') : ('باقي ' + num(p.m) + ' دقيقة')));
+    return '<a class="x-strip" href="exams.html"><span class="xs-t">الامتحان الجاي</span>' +
+      '<span class="xs-n">' + e.name + '</span><span class="xs-c">' + left + '</span></a>';
+  }
+
   /* زرار الإدارة — بيظهر بس لحساب أحمد، ومش بيتضاف خالص لغيره */
   function adminItemHTML() {
     try {
@@ -118,7 +147,7 @@
   }
 
   function drawerHTML() {
-    const subs = SUBJECTS.filter(s => filesOf(s.id).length);
+    const subs = sortByExam(SUBJECTS.filter(s => filesOf(s.id).length));
     return `<div class="scrim" id="scrim"></div>
     <aside class="drawer" id="drawer" aria-hidden="true">
       <div class="dhead"><span class="dlogo">مسار</span><button class="dclose" id="dclose">✕</button></div>
@@ -132,6 +161,8 @@
         <a class="ditem" href="notes.html"><span class="di">✎</span><span>ملاحظاتي</span></a>
         <a class="ditem" href="search.html"><span class="di">⌕</span><span>دوّر جوه المحتوى</span></a>
         <a class="ditem" href="examsoon.html"><span class="di">⚑</span><span>الامتحان قرّب</span></a>
+        <a class="ditem" href="exams.html"><span class="di">▤</span><span>جدول الامتحانات</span></a>
+        <a class="ditem" href="alerts.html"><span class="di">⚙</span><span>التنبيهات</span></a>
         <a class="ditem" href="explain.html"><span class="di">✍</span><span>اشرحه بكلامك</span></a>
         <a class="ditem" href="sleep.html"><span class="di">☾</span><span>مراجعة قبل النوم</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
@@ -170,7 +201,7 @@
 
   /* ---------------- الرئيسية (مرحلة ب٢) ---------------- */
   function stripHTML() {
-    return SUBJECTS.filter(s => filesOf(s.id).length).map(s => {
+    return sortByExam(SUBJECTS.filter(s => filesOf(s.id).length)).map(s => {
       const p = subjPct(s.id);
       return `<a class="chip-sub" href="subject.html?subject=${s.id}" style="--c:${s.color}">
         <span class="ci">${GLYPH[s.id] || '●'}</span>
@@ -209,6 +240,7 @@
         </div>
         <div class="tbar"><i style="width:${term}%"></i></div>
         <div class="tmeta">خلصت <b>${ar(Object.keys(S.done).length)}</b> من <b>${ar(FILES.length)}</b> ملف · ${ar(term)}%</div>
+        ${examStripHTML()}
         <a class="resume" href="${resumeHref()}">تابع من حيث وقفت ←</a>
       </div>`;
     }
@@ -1484,7 +1516,7 @@
     head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
       <div class="lhead"><div class="kicker">مراجعة الامتحان</div><h1>الامتحان قرّب</h1>
       <div class="meta"><span class="chip">أهم المصطلحات</span><span class="chip">أكتر الأخطاء</span></div></div>`;
-    const cards = SUBJECTS.filter(s => filesOf(s.id).length).map(s => {
+    const cards = sortByExam(SUBJECTS.filter(s => filesOf(s.id).length)).map(s => {
       const fs = filesOf(s.id);
       const terms = [], warns = [];
       fs.forEach(f => {
@@ -1505,7 +1537,7 @@
         <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل ملفات ${s.name}</a>
       </div>`;
     }).join('');
-    body.innerHTML = `<div class="soonwrap">${cards}</div>`;
+    body.innerHTML = (typeof window.MASAR_EXAMS_BLOCK === 'function' ? window.MASAR_EXAMS_BLOCK() : '') + `<div class="soonwrap">${cards}</div>`;
     foot.innerHTML = footerHTML();
   }
 

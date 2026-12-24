@@ -1,11 +1,11 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v8-3';
+const VER = 'masar-v9-0';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
   './notes.html', './search.html', './examsoon.html', './explain.html', './sleep.html', './share.html',
   './study.html', './catalog.html', './progress.html', './week.html', './sync.html',
-  './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './data.js',
+  './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './data.js', './exams.js', './exams.css', './notify.js', './exams.html', './alerts.html',
   './manifest.json', './icon-192.png', './icon-512.png'
 ];
 
@@ -57,4 +57,45 @@ self.addEventListener('fetch', e => {
       return r || new Response('', { status: 504 });
     })());
   }
+});
+
+/* ---------- الإشعارات ---------- */
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const url = (e.notification.data && e.notification.data.url) || './index.html';
+  e.waitUntil((async () => {
+    const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) {
+      if (c.url.indexOf(url) !== -1 && 'focus' in c) return c.focus();
+    }
+    if (self.clients.openWindow) return self.clients.openWindow(url);
+  })());
+});
+
+/* فحص التذكيرات في الخلفية لما المتصفح يسمح (best effort، مش مضمون) */
+self.addEventListener('periodicsync', e => {
+  if (e.tag !== 'masar-check') return;
+  e.waitUntil((async () => {
+    try {
+      const c = await caches.open('masar-notify');
+      const r = await c.match(new Request('reminders.json'));
+      if (!r) return;
+      const data = await r.json();
+      if (!data || !data.on || data.permission !== 'granted') return;
+      const now = Date.now();
+      const due = (data.reminders || []).filter(x => x.at <= now);
+      for (const d of due) {
+        await self.registration.showNotification(d.title, {
+          body: d.body, tag: 'masar-' + d.key, icon: 'icon-192.png', badge: 'icon-192.png',
+          dir: 'rtl', lang: 'ar', data: { url: d.url || 'exams.html' }
+        });
+      }
+      if (due.length) {
+        const keys = due.map(d => d.key);
+        data.reminders = (data.reminders || []).filter(x => keys.indexOf(x.key) === -1);
+        data.updated = now;
+        await c.put(new Request('reminders.json'), new Response(JSON.stringify(data), { headers: { 'Content-Type': 'application/json' } }));
+      }
+    } catch (err) { }
+  })());
 });
