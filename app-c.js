@@ -104,6 +104,17 @@
 
 
   /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
+  /* زرار الإدارة — بيظهر بس لحساب أحمد، ومش بيتضاف خالص لغيره */
+  function adminItemHTML() {
+    try {
+      const s = JSON.parse(localStorage.getItem('masar.session') || 'null');
+      if (s && String(s.username || '').toLowerCase() === 'ahmedfouad') {
+        return '<a class="ditem" id="ditemAdmin" href="who2.html"><span class="di">\u2605</span><span>\u0645\u064a\u0646 \u0633\u062c\u0644</span></a>';
+      }
+    } catch (e) { }
+    return '';
+  }
+
   function drawerHTML() {
     const subs = SUBJECTS.filter(s => filesOf(s.id).length);
     return `<div class="scrim" id="scrim"></div>
@@ -122,6 +133,7 @@
         <a class="ditem" href="explain.html"><span class="di">✍</span><span>اشرحه بكلامك</span></a>
         <a class="ditem" href="sleep.html"><span class="di">☾</span><span>مراجعة قبل النوم</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
+        ${adminItemHTML()}
       </nav>
       <div class="dsep">المواد</div>
       <nav class="dnav">
@@ -135,6 +147,7 @@
   }
 
   function buildChrome() {
+    if (document.getElementById('chrome')) return;   /* القائمة بتترسم مرة واحدة بس */
     const host = document.createElement('div');
     host.id = 'chrome';
     host.innerHTML = `<header class="hdr">
