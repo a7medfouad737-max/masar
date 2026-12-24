@@ -1475,7 +1475,7 @@
         (L.blocks || []).forEach(b => {
           if (b.t === 'defs') (b.items || []).forEach(d => { if (d[0]) terms.push([d[0], d[1] || '', f.id]); });
         });
-        (L.mistakes || []).forEach(m => warns.push([m[0], m[1], f.id]));
+        (L.mistakes || []).forEach(m => warns.push([m[0], m[1], m[2], f.subject, f.id]));
       });
       const seen = new Set();
       const uniqT = terms.filter(t => { const k = t[0].toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
