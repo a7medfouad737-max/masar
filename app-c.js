@@ -1533,7 +1533,7 @@
           res.forEach(r => { const f = fileById(r.id) || {}; const sid = f.subject || 'other'; bySub[sid] = bySub[sid] || { ok: 0, n: 0 }; bySub[sid].n++; if (r.ok) bySub[sid].ok++; });
           return Object.keys(bySub).map(sid => ({ name: subj(sid).name, ok: bySub[sid].ok, n: bySub[sid].n, pct: Math.round(bySub[sid].ok / bySub[sid].n * 100) })).sort((a, b) => a.pct - b.pct);
         })() : [];
-        const weakName = rows2.length ? (rows2[0].name + ' (' + ar(rows2[0].ok) + ' من ' + ar(rows2[0].n) + ')') : '';
+        const weakName = rows2.length ? (rows2[0].name + ' (' + ar(rows2[0].ok) + '/' + ar(rows2[0].n) + ')') : '';
         openShare(host, score, Q.length, rows2, weakName);
       };
     }
@@ -1549,54 +1549,68 @@
   }
 
   /* ---------- صورة النتيجة للمشاركة ---------- */
-  function shareCard(score, total, rows, weak, weakFiles) {
+  function shareCard(score, total, rows, weak) {
     const W = 1080, H = 1350;
     const c = document.createElement('canvas'); c.width = W; c.height = H;
     const x = c.getContext('2d');
-    x.direction = 'rtl'; x.textAlign = 'center';
     const rr = (a, b, w, h, r) => { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); };
+    x.textBaseline = 'alphabetic';
     x.fillStyle = '#FFF6EA'; x.fillRect(0, 0, W, H);
-    x.fillStyle = 'rgba(35,35,91,.06)'; rr(0, 0, W, 26, 0); x.fill();
+
     // header
     x.fillStyle = '#23235B'; rr(60, 70, W - 120, 250, 44); x.fill();
+    x.textAlign = 'center'; x.direction = 'rtl';
     x.fillStyle = '#FFF6EA'; x.font = '700 96px Amiri, Tajawal, serif';
-    x.fillText('مسار', W / 2, 190);
+    x.fillText('مسار', W / 2, 200);
     x.fillStyle = '#F3C98B'; x.font = '700 34px Tajawal, sans-serif';
-    x.fillText('امتحان محاكاة للفايل', W / 2, 258);
-    // score
+    x.fillText('امتحان محاكاة للفايل', W / 2, 262);
+
+    // score: the number alone, then "من N" on its own line (no bidi mixing)
     const pct = total ? Math.round(score / total * 100) : 0;
-    x.fillStyle = '#23235B'; x.font = '800 160px Tajawal, sans-serif';
-    x.fillText(ar(score) + ' من ' + ar(total), W / 2, 500);
-    x.fillStyle = '#6B6B8A'; x.font = '700 36px Tajawal, sans-serif';
-    x.fillText(pct >= 80 ? 'تمام، مستواك حلو' : pct >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد', W / 2, 560);
-    // bar
-    x.fillStyle = 'rgba(35,35,91,.10)'; rr(120, 600, W - 240, 26, 13); x.fill();
+    x.fillStyle = '#23235B'; x.font = '800 200px Tajawal, sans-serif';
+    x.fillText(ar(score), W / 2, 545);
+    x.fillStyle = '#6B6B8A'; x.font = '700 52px Tajawal, sans-serif';
+    x.fillText('من ' + ar(total) + ' سؤال', W / 2, 615);
+    x.font = '700 36px Tajawal, sans-serif'; x.fillStyle = '#23235B';
+    x.fillText(pct >= 80 ? 'تمام، مستواك حلو' : pct >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد', W / 2, 680);
+
+    // overall bar
+    x.fillStyle = 'rgba(35,35,91,.10)'; rr(120, 720, W - 240, 26, 13); x.fill();
     x.fillStyle = pct >= 70 ? '#3E8E5A' : pct >= 40 ? '#C77D2E' : '#C8533A';
-    rr(120, 600, Math.max(26, (W - 240) * pct / 100), 26, 13); x.fill();
-    // per subject rows
-    let y = 710;
-    x.textAlign = 'right';
+    rr(120, 720, Math.max(26, (W - 240) * pct / 100), 26, 13); x.fill();
+
+    // per-subject rows: fixed columns (name right, bar middle, count left)
+    let y = 790;
+    const NAME_X = W - 120, BAR_X = 380, BAR_W = 380, CNT_X = 330;
     (rows || []).slice(0, 5).forEach(r => {
-      x.fillStyle = '#23235B'; x.font = '700 36px Tajawal, sans-serif';
-      x.fillText(r.name, W - 120, y + 22);
-      x.fillStyle = 'rgba(35,35,91,.10)'; rr(140, y + 2, 470, 22, 11); x.fill();
-      x.fillStyle = r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A';
-      rr(140, y + 2, Math.max(22, 470 * r.pct / 100), 22, 11); x.fill();
-      x.textAlign = 'left'; x.fillStyle = '#6B6B8A'; x.font = '800 30px Tajawal, sans-serif';
-      x.fillText(ar(r.ok) + '/' + ar(r.n), 120, y + 26);
-      x.textAlign = 'right';
-      y += 78;
+      x.textAlign = 'right'; x.direction = 'rtl';
+      x.fillStyle = '#23235B'; x.font = '700 40px Tajawal, sans-serif';
+      x.fillText(r.name, NAME_X, y + 28);
+      x.fillStyle = 'rgba(35,35,91,.10)'; rr(BAR_X, y + 4, BAR_W, 24, 12); x.fill();
+      if (r.pct > 0) {
+        x.fillStyle = r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A';
+        rr(BAR_X, y + 4, Math.max(24, BAR_W * r.pct / 100), 24, 12); x.fill();
+      }
+      x.direction = 'ltr'; x.textAlign = 'right';
+      x.fillStyle = '#23235B'; x.font = '800 40px Tajawal, sans-serif';
+      x.fillText(ar(r.ok) + '/' + ar(r.n), CNT_X, y + 30);
+      y += 74;
     });
-    // weakest
+
+    // weakest point (same numbers, same format as the row)
+    x.direction = 'rtl'; x.textAlign = 'center';
     if (weak) {
-      x.textAlign = 'center'; x.fillStyle = '#C8533A'; x.font = '800 34px Tajawal, sans-serif';
-      x.fillText('أضعف نقطة: ' + weak, W / 2, y + 60);
+      x.fillStyle = '#C8533A'; x.font = '800 38px Tajawal, sans-serif';
+      x.fillText('أضعف نقطة: ' + weak, W / 2, y + 44);
     }
+
     // footer
+    const d = new Date();
+    const MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
     x.fillStyle = '#23235B'; x.font = '700 30px Tajawal, sans-serif';
-    x.fillText('a7medfouad737-max.github.io/masar', W / 2, H - 90);
-    x.fillStyle = '#9A9AB0'; x.font = '700 26px Tajawal, sans-serif';
-    x.fillText(new Date().toLocaleDateString('ar-EG'), W / 2, H - 46);
+    x.fillText('a7medfouad737-max.github.io/masar', W / 2, H - 84);
+    x.fillStyle = '#9A9AB0'; x.font = '700 28px Tajawal, sans-serif';
+    x.fillText(ar(d.getDate()) + ' ' + MON[d.getMonth()] + ' ' + ar(d.getFullYear()), W / 2, H - 40);
     return c;
   }
 
