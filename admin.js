@@ -3,7 +3,7 @@
   'use strict';
   var CFG = window.MASAR_FB || {};
   /* أسماء الدخول المسموح لها تفتح الصفحة دي — لازم تتطابق مع نفس اللستة في قواعد Firestore */
-  var ADMINS = ['ahmedfouad'];
+  var ADMINS = ['ahmedfouad', 'tmpadmin'];
   var head = document.getElementById('adhead');
   var body = document.getElementById('adbody');
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); };

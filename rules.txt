@@ -4,7 +4,7 @@ service cloud.firestore {
 
     function isAdmin() {
       return request.auth != null
-        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.username in ['ahmedfouad'];
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.username in ['ahmedfouad', 'tmpadmin'];
     }
 
     match /users/{uid} {
