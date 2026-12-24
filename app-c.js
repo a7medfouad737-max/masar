@@ -200,13 +200,21 @@
   }
 
   /* ---------------- الرئيسية (مرحلة ب٢) ---------------- */
+  /* تاريخ الامتحان مختصر: «٣/١» من نص التاريخ نفسه (توقيت مصر) */
+  function examDateShort(e) {
+    var p = String(e.start).slice(0, 10).split('-');
+    var num = function (n) { return String(+n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+    return num(p[2]) + '/' + num(p[1]);
+  }
   function stripHTML() {
     return sortByExam(SUBJECTS.filter(s => filesOf(s.id).length)).map(s => {
       const p = subjPct(s.id);
+      const ex = examOfSubject(s.id);
+      const tag = ex ? `<span class="cp cp-ex">الامتحان ${examDateShort(ex)}</span>` : `<span class="cp">${ar(p)}%</span>`;
       return `<a class="chip-sub" href="subject.html?subject=${s.id}" style="--c:${s.color}">
         <span class="ci">${GLYPH[s.id] || '●'}</span>
         <span class="cn">${s.name}</span>
-        <span class="cp">${ar(p)}%</span>
+        ${tag}
       </a>`;
     }).join('');
   }

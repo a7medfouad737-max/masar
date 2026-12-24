@@ -36,3 +36,6 @@
 .x-strip .xs-t{font-size:11px;font-weight:800;color:var(--terra);flex:0 0 auto}
 .x-strip .xs-n{font-size:13px;font-weight:800;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .x-strip .xs-c{font-size:12px;font-weight:800;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* تاريخ الامتحان على كارت المادة */
+.chip-sub .cp-ex{background:var(--ink);color:#fff;border-radius:8px;padding:1px 6px;font-size:10.5px;font-weight:800;white-space:nowrap}
