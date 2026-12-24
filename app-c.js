@@ -2310,60 +2310,55 @@ document.addEventListener('click', function (e) {
   function esc2(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function cut(t, n) { t = String(t || ''); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
 
-  /* ---------- الشرح المبسّط (نداء مباشر لـ Gemini من المتصفح) ---------- */
-  var GEM = {
-    key: '', /* بيتحدد وقت النشر — الكارت ما بيظهرش لو فاضي */
-    model: 'gemini-3.5-flash-lite',
-    timeout: 14000
+  /* ---------- الشرح المبسّط (عن طريق وسيط Apps Script) ---------- */
+  var PROXY = {
+    url: 'https://script.google.com/macros/s/AKfycbxtZSJJxowTtJ25uBcHwn-OFAFOShdoNFh8WbLK3KQ8CgxUVrE1Q9dPRKiuDBmndmLQZA/exec',
+    token: 'masar_tEGTxplfg3dw',
+    timeout: 18000
   };
-  var SYS = 'أنت «مسار»، مساعد مذاكرة لطالب في كلية تكنولوجيا صحية. مهمتك الوحيدة: تبسّط وتشرح المحتوى الموجود في المقاطع المرفقة.\n'
-    + 'قواعد صارمة:\n'
-    + '1) استخدم المعلومات الموجودة في المقاطع فقط. ممنوع منعًا تامًا إضافة أي معلومة من معرفتك العامة أو من الإنترنت.\n'
-    + '2) لو المقاطع مش كافية للإجابة، اكتب: «الشرح الموجود على مسار مش كافي للإجابة عن الجزء ده» وبس.\n'
-    + '3) أي حاجة مش في المقاطع وممكن تضيفها للفهم، اكتبها في سطر منفصل في الآخر يبدأ بـ «إضافي:» — ولو مفيش، متكتبش السطر ده خالص.\n'
-    + '4) اشرح بالعربي المصري المبسط جدًا، جمل قصيرة، وخطوات مرقّمة لو الشرح خطوات. سيب المصطلح الإنجليزي بين قوسين لو موجود في المقطع.\n'
-    + '5) متكتبش أي كلام عن نفسك ولا تعتذر ولا تسأل أسئلة.\n'
-    + '6) الطول الأقصى 120 كلمة.';
-
+  function deviceId() {
+    try {
+      var v = localStorage.getItem('masar_dev');
+      if (!v) { v = 'd' + Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem('masar_dev', v); }
+      return v;
+    } catch (e) { return 'anon'; }
+  }
   function simplify(q, res, mount) {
-    if (!GEM.key || !res || !res.length) return;
+    if (!PROXY.url || !res || !res.length) return;
     var box = document.createElement('div');
     box.className = 'ask-sim';
     box.innerHTML = '<div class="ask-sim-h"><b>شرح مبسّط</b><span>من نفس المحتوى</span></div>'
       + '<div class="ask-sim-b"><span class="ask-dots">بجهّزلك شرح مبسّط…</span></div>';
     mount.appendChild(box);
 
-    var src = res.map(function (r, i) {
-      return '[' + (i + 1) + '] المادة: ' + r.e.sname + ' | المحاضرة: ' + r.e.title + ' | نوع البلوك: ' + r.e.tlabel
-        + '\nEN: ' + cut(r.e.en, 900) + '\nAR: ' + cut(r.e.ar, 900);
-    }).join('\n\n');
-    var body = {
-      systemInstruction: { parts: [{ text: SYS }] },
-      contents: [{ role: 'user', parts: [{ text: 'سؤال الطالب: ' + q + '\n\nالمقاطع من الشرح:\n' + src }] }],
-      generationConfig: { temperature: 0.25, maxOutputTokens: 700, topP: 0.9 }
-    };
+    var passages = res.map(function (r) {
+      return { t: r.e.title, s: r.e.sname, ty: r.e.tlabel, en: cut(r.e.en, 900), ar: cut(r.e.ar, 900) };
+    });
     var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    var to = setTimeout(function () { if (ctl) ctl.abort(); }, GEM.timeout);
-    fetch('https://generativelanguage.googleapis.com/v1beta/models/' + GEM.model + ':generateContent?key=' + encodeURIComponent(GEM.key), {
+    var to = setTimeout(function () { if (ctl) ctl.abort(); }, PROXY.timeout);
+    fetch(PROXY.url, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ token: PROXY.token, device: deviceId(), q: q, passages: passages }),
       signal: ctl ? ctl.signal : undefined
     }).then(function (r) { return r.json(); })
       .then(function (d) {
         clearTimeout(to);
-        var cand = (d && d.candidates && d.candidates[0]) || null;
-        var parts = (cand && cand.content && cand.content.parts) ? cand.content.parts : [];
-        var txt = parts.map(function (x) { return x.text || ''; }).join('').trim();
-        if (!txt) { drop(); return; }
-        render(txt);
+        if (!d || !d.ok || !d.answer) { drop(); return; }
+        render(d.answer);
       })['catch'](function () { clearTimeout(to); drop(); });
 
     function drop() { if (box.parentNode) box.parentNode.removeChild(box); }
+    function clean(t) {
+      t = String(t || '').trim();
+      var m = t.match(/^(أنا\s*«?مسار»?[^\n.]{0,60}[.\n])/);
+      if (m) t = t.slice(m[0].length).trim();
+      return t;
+    }
     function render(txt) {
       var b = box.querySelector('.ask-sim-b'); if (!b) return;
       var main = [], extra = [];
-      txt.split('\n').forEach(function (l) {
+      clean(txt).split('\n').forEach(function (l) {
         if (/^\s*(إضافي|اضافي)\s*:/.test(l)) extra.push(l.replace(/^\s*(إضافي|اضافي)\s*:\s*/, ''));
         else main.push(l);
       });
