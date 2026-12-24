@@ -705,3 +705,13 @@ body.has-vbar{padding-bottom:150px}
 .opt.no{background:#FFE7E1;border-color:#B23A2E}
 .opt.dis{opacity:1}
 .opt.dis:not(.ok):not(.no){opacity:.55}
+
+/* ===== مواد عربي بالكامل (حقوق الإنسان والجودة): من غير إنجليزي ===== */
+body.arabic-only .reading p.en,
+body.arabic-only .reading .en,
+body.arabic-only .reading .cen,
+body.arabic-only .reading bdi[dir="ltr"],
+body.arabic-only .reading figcaption .cen { display: none !important; }
+body.arabic-only .reading p.ar { font-size: 15.5px; color: #151515; }
+body.arabic-only .reading h3 small { font-size: 1em; font-weight: 800; color: #151515; }
+body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; }
