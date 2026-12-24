@@ -168,6 +168,7 @@
         <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
         <a class="ditem" href="daily.html"><span class="di">▶</span><span>مراجعة يومية</span></a>
         <a class="ditem" href="exam.html"><span class="di">⏳</span><span>امتحان محاكاة</span></a>
+        <a class="ditem" href="lastday.html"><span class="di">⚡</span><span>مراجعة آخر يوم</span></a>
         <a class="ditem" href="review.html"><span class="di">⏱</span><span>مراجعة النهاردة</span></a>
         <a class="ditem" href="mistakes.html"><span class="di">✗</span><span>دفتر الأخطاء</span></a>
         <a class="ditem" href="notes.html"><span class="di">✎</span><span>ملاحظاتي</span></a>
