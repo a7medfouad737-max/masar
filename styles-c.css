@@ -2,6 +2,7 @@
    طبقة تجميل فوق styles.css: ألوان المادة، حدود سميكة، ظلال مُزاحة، أيقونات، صور مصغرة. */
 
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap');
+:root{color-scheme:light only}
 
 :root{
   --sand:#FFF6E9;
