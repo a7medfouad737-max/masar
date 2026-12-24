@@ -120,6 +120,8 @@
         <a class="ditem" href="notes.html"><span class="di">✎</span><span>ملاحظاتي</span></a>
         <a class="ditem" href="search.html"><span class="di">⌕</span><span>دوّر جوه المحتوى</span></a>
         <a class="ditem" href="examsoon.html"><span class="di">⚑</span><span>الامتحان قرّب</span></a>
+        <a class="ditem" href="explain.html"><span class="di">✍</span><span>اشرحه بكلامك</span></a>
+        <a class="ditem" href="sleep.html"><span class="di">☾</span><span>مراجعة قبل النوم</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
       </nav>
       <div class="dsep">المواد</div>
@@ -509,6 +511,7 @@
     nav.innerHTML = `${prev ? `<a class="btn ghost" href="lesson.html?subject=${f.subject}&id=${prev.id}">→ السابق</a>` : '<span></span>'}
       ${next ? `<a class="btn" href="lesson.html?subject=${f.subject}&id=${next.id}">التالي ←</a>` : '<span></span>'}`;
     decorateReading(f);
+    document.dispatchEvent(new CustomEvent('masar:lesson', { detail: { id: f.id } }));
     $('#lfoot').innerHTML = footerHTML();
   }
 
@@ -1508,6 +1511,8 @@
   }
 
   /* ---------------- boot ---------------- */
+  window.FILES = FILES; window.LESSONS = LESSONS; window.SUBJECTS = SUBJECTS;
+  window.footerHTML = footerHTML; window.ICON = ICON;
   const page = document.body.dataset.page;
   buildChrome();
   buildDock();
