@@ -58,7 +58,7 @@ if (page === 'home') {
   app.innerHTML = `<div class="wrap">${heroHTML()}${subjectsHTML()}
     <h2 class="sh">أحدث الدروس</h2>
     <div class="grid">${[...FILES.slice(0,5), ...FILES.slice(-4)].reverse().map(cardHTML).join('')}</div>
-    <footer class="foot">صنعه أحمد فؤاد · Created By Ahmed Fouad</footer></div>`;
+    <footer class="foot">CREATED BY AHMED FOUAD</footer></div>`;
 }
 
 if (page === 'subject') {
@@ -73,7 +73,7 @@ if (page === 'subject') {
       <div class="ring" style="--p:${pct(s.id)}"><span>${arNum(pct(s.id))}٪</span></div>
     </header>
     <div class="grid">${fs.map(cardHTML).join('')}</div>
-    <footer class="foot">صنعه أحمد فؤاد · Created By Ahmed Fouad</footer></div>`;
+    <footer class="foot">CREATED BY AHMED FOUAD</footer></div>`;
 }
 
 if (page === 'lesson') {
@@ -95,5 +95,5 @@ if (page === 'lesson') {
     ${defs.map(d => `<section class="blk"><h2>${(d.items[0] || [''])[1] || (d.items[0] || [''])[0] || ''}</h2>
       <ul>${d.items.map(it => `<li><b>${(it[0] ? `<bdi dir="ltr">${it[0]}</bdi>` : '')}${it[1] ? `<i><bdi dir="rtl">${it[1]}</bdi></i>` : ''}</b><span>${(it[2] ? `<em><bdi dir="ltr">${it[2]}</bdi></em>` : '')}${it[3] ? `<u><bdi dir="rtl">${it[3]}</bdi></u>` : ''}</span></li>`).join('')}</ul></section>`).join('')}
     <div class="cta"><a class="btn" href="preview-a-subject.html?s=${f.subject}">ارجع للمادة</a></div>
-    <footer class="foot">صنعه أحمد فؤاد · Created By Ahmed Fouad</footer></div>`;
+    <footer class="foot">CREATED BY AHMED FOUAD</footer></div>`;
 }

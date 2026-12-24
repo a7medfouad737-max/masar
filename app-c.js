@@ -97,8 +97,7 @@
 
   function footerHTML() {
     return `<footer>
-      <div class="made">صنعه أحمد فؤاد</div>
-      <div class="en">Created By Ahmed Fouad</div>
+      <div class="made">CREATED BY AHMED FOUAD</div>
       <div class="links"><a href="about.html">عن الموقع</a><a href="index.html">الرئيسية</a></div>
     </footer>`;
   }
@@ -131,7 +130,7 @@
           <span>${s.name}</span>
           <span class="dp">${ar(subjPct(s.id))}%</span></a>`).join('')}
       </nav>
-      <div class="dfoot">صنعه أحمد فؤاد</div>
+      <div class="dfoot">CREATED BY AHMED FOUAD</div>
     </aside>`;
   }
 

@@ -1,0 +1,73 @@
+/* مسار — شاشة الحساب */
+html.auth-locked body * { visibility: hidden; }
+html.auth-locked .auth-gate, html.auth-locked .auth-gate * { visibility: visible; }
+html.auth-locked { overflow: hidden; }
+
+.auth-gate {
+  position: fixed !important; top: 0 !important; right: 0 !important; bottom: 0 !important; left: 0 !important;
+  width: 100% !important; height: 100vh !important; height: 100dvh !important; z-index: 9999 !important;
+  background: linear-gradient(160deg, #FFF6E9 0%, #FFE9C7 55%, #FFD9D2 100%);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px 16px; overflow: auto; direction: rtl;
+  font-family: 'Tajawal', 'Noto Sans Arabic', system-ui, sans-serif;
+}
+.auth-card {
+  width: 100%; max-width: 350px; background: #fff;
+  border: 3px solid var(--line, #151515); border-radius: 22px;
+  box-shadow: 8px 8px 0 var(--line, #151515);
+  padding: 20px 18px 16px; text-align: center;
+}
+.auth-mark {
+  width: 54px; height: 54px; margin: 0 auto 8px; border-radius: 16px;
+  background: #23235B; color: #fff; font-weight: 900; font-size: 26px;
+  display: flex; align-items: center; justify-content: center;
+}
+.auth-title { margin: 0 0 4px; font-size: 26px; font-weight: 900; color: var(--ink, #151515); }
+.auth-lead { margin: 0 0 14px; font-size: 13px; line-height: 1.7; color: var(--ink-soft, #4A453F); }
+
+.auth-f { display: block; text-align: right; margin-bottom: 10px; }
+.auth-f > span { display: block; font-size: 12px; font-weight: 700; color: var(--ink-soft, #4A453F); margin-bottom: 5px; }
+.auth-f input {
+  width: 100%; box-sizing: border-box; padding: 11px 12px; font: inherit; font-size: 15px;
+  border: 2px solid var(--line, #151515); border-radius: 12px; background: #FFFDF8; color: var(--ink, #151515);
+}
+.auth-f input:focus { outline: 3px solid #FFD166; outline-offset: 1px; }
+
+.auth-g { text-align: right; margin: 4px 0 12px; }
+.auth-g > span { display: block; font-size: 12px; font-weight: 700; color: var(--ink-soft, #4A453F); margin-bottom: 6px; }
+.auth-gb { display: flex; gap: 8px; }
+.auth-gbtn {
+  flex: 1; padding: 10px 0; font: inherit; font-weight: 900; font-size: 14px; cursor: pointer;
+  background: #fff; color: var(--ink, #151515);
+  border: 2px solid var(--line, #151515); border-radius: 12px;
+}
+.auth-gbtn.on { background: #FFD166; box-shadow: 3px 3px 0 var(--line, #151515); }
+
+.auth-go {
+  width: 100%; margin-top: 6px; padding: 12px 0; font: inherit; font-weight: 900; font-size: 16px;
+  background: #F2762E; color: #fff; border: 3px solid var(--line, #151515); border-radius: 99px;
+  box-shadow: 5px 5px 0 var(--line, #151515); cursor: pointer;
+}
+.auth-go:active { transform: translate(2px, 2px); box-shadow: 3px 3px 0 var(--line, #151515); }
+.auth-go[disabled] { opacity: .6; }
+
+.auth-err { min-height: 18px; margin-top: 8px; font-size: 12.5px; font-weight: 700; color: #C0392B; }
+.auth-switch {
+  margin-top: 6px; background: none; border: 0; font: inherit; font-size: 13px;
+  font-weight: 700; color: #23235B; text-decoration: underline; cursor: pointer;
+}
+.auth-note { margin: 10px 0 0; font-size: 11px; line-height: 1.7; color: #8A8279; }
+
+.acc-bar {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  margin: 26px auto 18px; padding: 8px 12px; max-width: 340px;
+  background: #fff; border: 2px solid var(--line, #151515); border-radius: 99px;
+  box-shadow: 3px 3px 0 var(--line, #151515); font-size: 12.5px; font-weight: 700;
+  direction: rtl; font-family: 'Tajawal', system-ui, sans-serif;
+}
+.acc-n { color: var(--ink, #151515); }
+.acc-g, .acc-o {
+  font: inherit; font-size: 12px; font-weight: 900; cursor: pointer;
+  border: 2px solid var(--line, #151515); border-radius: 99px; padding: 4px 10px; background: #FFF6E9;
+}
+.acc-o { background: #fff; color: #C0392B; }

@@ -1,0 +1,378 @@
+/* مسار — الحساب: Firebase Auth + Firestore، وصيغة الكلام حسب النوع
+   لو firebase-config.js لسه configured:false الملف ده مبيعملش حاجة والموقع شغال عادي. */
+(function () {
+  'use strict';
+
+  var CFG = window.MASAR_FB || {};
+  var A_KEY = 'masar.session';          // الحساب المخزّن على الجهاز (بيشتغل أوفلاين)
+  var DATA_KEYS = ['masar.v1', 'masar.p5', 'masar.p6'];
+  var LS = window.localStorage;
+  var P = Object.getPrototypeOf(LS);
+  var rawGet = P.getItem, rawSet = P.setItem, rawDel = P.removeItem;
+  var getRaw = function (k) { return rawGet.call(LS, k); };
+  var setRaw = function (k, v) { return rawSet.call(LS, k, v); };
+  var delRaw = function (k) { return rawDel.call(LS, k); };
+
+  var cached = null;
+  try { cached = JSON.parse(getRaw(A_KEY) || 'null'); } catch (e) { cached = null; }
+
+  var NS = cached && cached.uid ? cached.uid : '';
+  var own = function (k) { return k === A_KEY; };
+  var mapKey = function (k) {
+    k = String(k);
+    if (!NS || own(k) || k.indexOf('masar.') !== 0) return k;
+    return k + '@' + NS;
+  };
+
+  var onWrite = null; // بيتظبط لما المزامنة تشتغل
+  P.getItem = function (k) { return rawGet.call(this, mapKey(k)); };
+  P.setItem = function (k, v) {
+    var r = rawSet.call(this, mapKey(k), v);
+    if (onWrite) onWrite();
+    return r;
+  };
+  P.removeItem = function (k) { var r = rawDel.call(this, mapKey(k)); if (onWrite) onWrite(); return r; };
+
+  if (!CFG.configured) return; // لسه مفيش مشروع Firebase — الموقع شغال من غير حساب
+
+  /* ---------- صيغة الكلام حسب النوع ---------- */
+  var L = '\u0621-\u064A';
+  function wb(w) { return new RegExp('(?<![' + L + '])' + w + '(?![' + L + '])', 'g'); }
+  var WORDS = {
+    'إنت': 'إنتي', 'أنت': 'أنتي', 'انت': 'انتي',
+    'عايز': 'عايزة', 'عاوز': 'عاوزة', 'حابب': 'حابة', 'متأكد': 'متأكدة',
+    'جاهز': 'جاهزة', 'مشغول': 'مشغولة', 'واثق': 'واثقة', 'قادر': 'قادرة',
+    'فاكر': 'فاكرة', 'ناسي': 'ناسية', 'غلطان': 'غلطانة', 'شاطر': 'شاطرة',
+    'مسجل': 'مسجلة', 'بتاعك': 'بتاعتك'
+  };
+  var IMP = {
+    'تابع': 'تابعي', 'دوس': 'دوسي', 'اضغط': 'اضغطي', 'اختار': 'اختاري', 'اكتب': 'اكتبي',
+    'افتح': 'افتحي', 'جرب': 'جربي', 'كمل': 'كملي', 'ذاكر': 'ذاكري',
+    'راجع': 'راجعي', 'حدد': 'حددي', 'اعمل': 'اعملي', 'احفظ': 'احفظي',
+    'اقرا': 'اقري', 'اقرأ': 'اقرأي', 'شوف': 'شوفي', 'خد': 'خدي',
+    'سيب': 'سيبي', 'قول': 'قولي', 'روح': 'روحي', 'تعال': 'تعالي',
+    'استخدم': 'استخدمي', 'حاول': 'حاولي', 'افتكر': 'افتكري',
+    'سمّع': 'سمّعي', 'علّق': 'علّقي', 'علق': 'علقي', 'انزل': 'انزلي',
+    'اطلع': 'اطلعي', 'بص': 'بصي', 'احسب': 'احسبي'
+  };
+  var STEMS = ['خلص', 'فهم', 'عمل', 'فتح', 'نسي', 'قدر', 'عرف', 'كتب', 'حفظ', 'ضاف', 'ضف',
+    'اختبر', 'جرب', 'ذاكر', 'راجع', 'كمل', 'سجل', 'دخل', 'خرج', 'حط', 'ساب', 'جاب', 'جب',
+    'شاف', 'شف', 'قال', 'ساعد', 'تابع', 'حمل', 'نزل', 'رفع', 'استخدم', 'قرا', 'قرأ', 'لعب',
+    'حل', 'رتب', 'قفل', 'فكر', 'خطط', 'قسم', 'حسب', 'قارن', 'جمع', 'ظبط'];
+
+  function fem(t) {
+    var out = t, k;
+    for (k in WORDS) out = out.replace(wb(k), WORDS[k]);
+    for (k in IMP) out = out.replace(wb(k), IMP[k]);
+    for (var i = 0; i < STEMS.length; i++) {
+      var s = STEMS[i];
+      out = out.replace(new RegExp(s + 'ت(?=ها|هم|ه|ك)', 'g'), s + 'تي');
+      out = out.replace(new RegExp(s + 'ت(?![' + L + '])', 'g'), s + 'تي');
+    }
+    return out;
+  }
+
+  var G = (cached && cached.gender) || 'm';
+  var applied = new WeakMap();
+  var SKIP = /^(SCRIPT|STYLE|TEXTAREA|INPUT|OPTION|CANVAS)$/;
+
+  function doText(n) {
+    var cur = n.nodeValue;
+    if (!cur || !cur.trim()) return;
+    if (applied.get(n) === cur) return;
+    var t = G === 'f' ? fem(cur) : cur;
+    applied.set(n, t);
+    if (t !== cur) n.nodeValue = t;
+  }
+  function doTree(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { doText(root); return; }
+    if (root.nodeType !== 1) return;
+    if (SKIP.test(root.tagName) || (root.classList && root.classList.contains('auth-gate'))) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = w.nextNode())) doText(n);
+  }
+  function watchGender() {
+    doTree(document.body);
+    new MutationObserver(function (muts) {
+      for (var i = 0; i < muts.length; i++) {
+        var m = muts[i];
+        if (m.type === 'characterData') doText(m.target);
+        else for (var j = 0; j < m.addedNodes.length; j++) doTree(m.addedNodes[j]);
+      }
+    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+
+  /* ---------- Firebase ---------- */
+  var app = null, auth = null, db = null, uid = null;
+
+  function loadScript(src) {
+    return new Promise(function (res, rej) {
+      var s = document.createElement('script');
+      s.src = src; s.onload = res; s.onerror = rej;
+      document.head.appendChild(s);
+    });
+  }
+  function boot() {
+    return loadScript(CFG.sdk + 'firebase-app-compat.js')
+      .then(function () { return loadScript(CFG.sdk + 'firebase-auth-compat.js'); })
+      .then(function () { return loadScript(CFG.sdk + 'firebase-firestore-compat.js'); })
+      .then(function () {
+        app = firebase.initializeApp({
+          apiKey: CFG.apiKey, authDomain: CFG.authDomain, projectId: CFG.projectId,
+          storageBucket: CFG.storageBucket, messagingSenderId: CFG.messagingSenderId, appId: CFG.appId
+        });
+        auth = firebase.auth();
+        db = firebase.firestore();
+        try { db.enablePersistence({ synchronizeTabs: true }).catch(function () { }); } catch (e) { }
+        return true;
+      });
+  }
+
+  var email = function (u) { return String(u).trim().toLowerCase().replace(/\s+/g, '') + '@' + CFG.emailDomain; };
+
+  function pack() {
+    var o = {};
+    DATA_KEYS.forEach(function (k) { var v = getRaw(k + '@' + NS); if (v) o[k] = v; });
+    return o;
+  }
+  function pull(remote) {
+    if (!remote) return false;
+    var changed = false;
+    DATA_KEYS.forEach(function (k) {
+      var r = remote[k];
+      if (!r) return;
+      var local = getRaw(k + '@' + NS);
+      if (!local) { setRaw(k + '@' + NS, r); changed = true; return; }
+      try {
+        var a = JSON.parse(local), b = JSON.parse(r), m = merge(a, b);
+        var s = JSON.stringify(m);
+        if (s !== local) { setRaw(k + '@' + NS, s); changed = true; }
+      } catch (e) { }
+    });
+    return changed;
+  }
+  function merge(a, b) {
+    if (Array.isArray(a) || Array.isArray(b)) {
+      var u = [].concat(a || [], b || []);
+      var out = [];
+      u.forEach(function (x) { if (out.indexOf(x) < 0) out.push(x); });
+      return out;
+    }
+    if (a && b && typeof a === 'object' && typeof b === 'object') {
+      var o = {}, k;
+      for (k in a) o[k] = a[k];
+      for (k in b) {
+        if (!(k in o)) { o[k] = b[k]; continue; }
+        var x = o[k], y = b[k];
+        if (typeof x === 'number' && typeof y === 'number') o[k] = Math.max(x, y);
+        else if (x && y && typeof x === 'object' && typeof y === 'object') o[k] = merge(x, y);
+        else if (y && y.ts && x && x.ts) o[k] = y.ts > x.ts ? y : x;
+      }
+      return o;
+    }
+    return (b === undefined || b === null) ? a : b;
+  }
+
+  var pushT = null;
+  function schedulePush() {
+    if (!uid || !db) return;
+    clearTimeout(pushT);
+    pushT = setTimeout(function () {
+      db.collection('users').doc(uid).set({
+        progress: pack(), lastSeen: firebase.firestore.FieldValue.serverTimestamp()
+      }, { merge: true }).catch(function () { });
+    }, 1800);
+  }
+
+  function saveSession(u) {
+    cached = u;
+    setRaw(A_KEY, JSON.stringify(u));
+  }
+
+  function afterLogin(u) {
+    NS = u.uid;
+    uid = u.uid;
+    saveSession(u);
+    G = u.gender || 'm';
+    return db.collection('users').doc(u.uid).get().then(function (snap) {
+      var d = snap.exists ? snap.data() : null;
+      if (d) {
+        var merged = { uid: u.uid, name: d.name || u.name, username: d.username || u.username, gender: d.gender || u.gender, role: d.role || 'student' };
+        saveSession(merged);
+        pull(d.progress);
+        G = merged.gender;
+      }
+      db.collection('users').doc(u.uid).set({ lastSeen: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true }).catch(function () { });
+      onWrite = schedulePush;
+      return true;
+    }).catch(function () { onWrite = schedulePush; return true; });
+  }
+
+  /* ---------- شاشة الحساب ---------- */
+  var esc = function (t) {
+    return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  };
+  var ERR = {
+    'auth/email-already-in-use': 'الاسم ده محجوز، اختار اسم تاني.',
+    'auth/invalid-email': 'الاسم فيه حروف مش مسموحة.',
+    'auth/weak-password': 'الباسورد ضعيف — ٦ حروف على الأقل.',
+    'auth/wrong-password': 'الاسم أو الباسورد غلط.',
+    'auth/user-not-found': 'الاسم أو الباسورد غلط.',
+    'auth/invalid-credential': 'الاسم أو الباسورد غلط.',
+    'auth/network-request-failed': 'مفيش نت — جرب تاني لما النت يرجع.',
+    'auth/too-many-requests': 'محاولات كتير — استنى شوية وجرب تاني.'
+  };
+
+  function gate() {
+    var mode = location.hash === '#login' ? 'login' : 'signup';
+    var el = document.createElement('div');
+    el.className = 'auth-gate';
+    el.id = 'authGate';
+    el.innerHTML =
+      '<div class="auth-card">' +
+        '<div class="auth-mark">م</div>' +
+        '<h1 class="auth-title">مسار</h1>' +
+        '<p class="auth-lead" id="auLead">اعمل حسابك — اسمك وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.</p>' +
+        '<form id="authForm" novalidate>' +
+          '<label class="auth-f"><span>الاسم</span><input id="auName" type="text" autocomplete="username" placeholder="اسمك على الموقع" autocapitalize="off"></label>' +
+          '<label class="auth-f"><span>الباسورد</span><input id="auPass" type="password" autocomplete="new-password" placeholder="••••••"></label>' +
+          '<label class="auth-f" id="auPass2w"><span>الباسورد تاني</span><input id="auPass2" type="password" autocomplete="new-password" placeholder="••••••"></label>' +
+          '<div class="auth-g" id="auGw"><span>النوع</span>' +
+            '<div class="auth-gb"><button type="button" class="auth-gbtn on" data-g="m">ذكر</button>' +
+            '<button type="button" class="auth-gbtn" data-g="f">أنثى</button></div></div>' +
+          '<button class="auth-go" type="submit" id="auGo">اعمل الحساب</button>' +
+          '<div class="auth-err" id="auErr"></div>' +
+        '</form>' +
+        '<button type="button" class="auth-switch" id="auSwitch">عندك حساب؟ ادخل</button>' +
+        '<p class="auth-note">الباسورد محفوظ في خدمة الحسابات مش عندنا، والموقع مش بيشوفه.</p>' +
+      '</div>';
+    document.documentElement.appendChild(el);
+    document.documentElement.classList.add('auth-locked');
+
+    var gender = 'm';
+    var gb = el.querySelectorAll('.auth-gbtn');
+    for (var i = 0; i < gb.length; i++) {
+      gb[i].addEventListener('click', function () {
+        gender = this.getAttribute('data-g');
+        for (var k = 0; k < gb.length; k++) gb[k].classList.toggle('on', gb[k] === this);
+      });
+    }
+
+    function setMode(m) {
+      mode = m;
+      var signup = mode === 'signup';
+      el.querySelector('#auLead').textContent = signup
+        ? 'اعمل حسابك — اسمك وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.'
+        : 'أهلاً تاني — اكتب اسمك والباسورد.';
+      el.querySelector('#auPass2w').style.display = signup ? '' : 'none';
+      el.querySelector('#auGw').style.display = signup ? '' : 'none';
+      el.querySelector('#auGo').textContent = signup ? 'اعمل الحساب' : 'دخول';
+      el.querySelector('#auSwitch').textContent = signup ? 'عندك حساب؟ ادخل' : 'معندكش حساب؟ اعمل واحد';
+      el.querySelector('#auPass').setAttribute('autocomplete', signup ? 'new-password' : 'current-password');
+      el.querySelector('#auErr').textContent = '';
+    }
+    setMode(mode);
+    el.querySelector('#auSwitch').addEventListener('click', function () {
+      setMode(mode === 'signup' ? 'login' : 'signup');
+    });
+
+    el.querySelector('#authForm').addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var err = el.querySelector('#auErr'), go = el.querySelector('#auGo');
+      var name = el.querySelector('#auName').value.trim();
+      var pw = el.querySelector('#auPass').value;
+      err.textContent = '';
+      if (mode === 'signup') {
+        if (!/^[\u0621-\u064Aa-zA-Z0-9._-]{2,20}$/.test(name)) { err.textContent = 'الاسم من ٢ لـ ٢٠ حرف، من غير مسافات أو رموز غريبة.'; return; }
+        if (pw.length < 6) { err.textContent = 'الباسورد ٦ حروف على الأقل.'; return; }
+        if (pw !== el.querySelector('#auPass2').value) { err.textContent = 'الباسوردين مش زي بعض.'; return; }
+        go.disabled = true; go.textContent = '...';
+        auth.createUserWithEmailAndPassword(email(name), pw).then(function (cred) {
+          var u = cred.user;
+          return u.updateProfile({ displayName: name }).then(function () {
+            return db.collection('users').doc(u.uid).set({
+              name: name, username: name.toLowerCase(), gender: gender, role: 'student',
+              createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+              lastSeen: firebase.firestore.FieldValue.serverTimestamp(),
+              progress: {}
+            }, { merge: true });
+          }).then(function () {
+            /* التقدّم القديم على الجهاز يترحّل للحساب الجديد */
+            DATA_KEYS.forEach(function (k) {
+              var old = getRaw(k);
+              if (old && !getRaw(k + '@' + u.uid)) setRaw(k + '@' + u.uid, old);
+            });
+            return afterLogin({ uid: u.uid, name: name, username: name.toLowerCase(), gender: gender });
+          }).then(function () {
+            db.collection('users').doc(u.uid).set({ progress: pack() }, { merge: true }).catch(function () { });
+            location.reload();
+          });
+        }).catch(function (e) { err.textContent = ERR[e.code] || 'حصلت مشكلة، جرب تاني.'; go.disabled = false; go.textContent = 'اعمل الحساب'; });
+      } else {
+        if (!name || !pw) { err.textContent = 'اكتب الاسم والباسورد.'; return; }
+        go.disabled = true; go.textContent = '...';
+        auth.signInWithEmailAndPassword(email(name), pw).then(function (cred) {
+          var u = cred.user;
+          return db.collection('users').doc(u.uid).get().then(function (snap) {
+            var d = snap.exists ? snap.data() : {};
+            return afterLogin({ uid: u.uid, name: d.name || u.displayName || name, username: d.username || name.toLowerCase(), gender: d.gender || 'm', role: d.role || 'student' });
+          }).then(function () { location.reload(); });
+        }).catch(function (e) { err.textContent = ERR[e.code] || 'الاسم أو الباسورد غلط.'; go.disabled = false; go.textContent = 'دخول'; });
+      }
+    });
+  }
+
+  /* ---------- شريط الحساب ---------- */
+  function accountBar() {
+    if (document.querySelector('.acc-bar')) return;
+    var bar = document.createElement('div');
+    bar.className = 'acc-bar';
+    bar.innerHTML = '<span class="acc-n">' + esc(cached.name || '') + '</span>' +
+      '<button type="button" class="acc-g" id="accGender">' + (G === 'f' ? 'أنثى' : 'ذكر') + '</button>' +
+      '<button type="button" class="acc-o" id="accOut">خروج</button>';
+    document.body.appendChild(bar);
+    bar.querySelector('#accOut').addEventListener('click', function () {
+      try { auth && auth.signOut(); } catch (e) { }
+      delRaw(A_KEY);
+      location.reload();
+    });
+    bar.querySelector('#accGender').addEventListener('click', function () {
+      var g = G === 'f' ? 'm' : 'f';
+      if (db && uid) db.collection('users').doc(uid).set({ gender: g }, { merge: true }).catch(function () { });
+      cached.gender = g;
+      setRaw(A_KEY, JSON.stringify(cached));
+      location.reload();
+    });
+  }
+
+  function start() {
+    if (!cached) {
+      var shown = false;
+      var show = function () { if (shown) return; shown = true; try { gate(); } catch (e) { } };
+      boot().then(show).catch(show);
+      setTimeout(show, 7000);
+      return;
+    }
+    /* داخِل قبل كده: الموقع بيفتح عادي (حتى أوفلاين) والمزامنة بتحصل في الخلفية */
+    G = cached.gender || 'm';
+    uid = cached.uid;
+    accountBar();
+    watchGender();
+    setTimeout(function () { try { doTree(document.body); } catch (e) { } }, 1200);
+    boot().then(function () {
+      onWrite = schedulePush;
+      auth.onAuthStateChanged(function (u) {
+        if (!u) { delRaw(A_KEY); location.reload(); return; }
+        afterLogin({ uid: u.uid, name: cached.name, username: cached.username, gender: cached.gender, role: cached.role })
+          .then(function () { schedulePush(); });
+      });
+    }).catch(function () { });
+  }
+
+  function guard() { try { document.documentElement.setAttribute('data-g1', cached? 'cached':'nul'); start(); } catch (e) { document.documentElement.setAttribute('data-g1', 'ERR ' + (e && e.message) + ' @' + String((e && e.stack)||'').split('\n')[1]); } }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', guard);
+  else guard();
+})();

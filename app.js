@@ -72,8 +72,7 @@
 
   function footerHTML() {
     return `<footer>
-      <div class="made">صنعه أحمد فؤاد</div>
-      <div class="en">Created By Ahmed Fouad</div>
+      <div class="made">CREATED BY AHMED FOUAD</div>
       <div class="links"><a href="about.html">عن الموقع</a><a href="index.html">الرئيسية</a></div>
     </footer>`;
   }

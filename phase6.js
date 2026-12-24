@@ -180,7 +180,7 @@
     c.font = '900 74px Tajawal, Cairo, sans-serif';
     c.fillText('مسار', W / 2, 130);
     c.font = '500 34px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
-    c.fillText('تقدّم أحمد فؤاد', W / 2, 190);
+    c.fillText('CREATED BY AHMED FOUAD', W / 2, 190);
     const done = Object.keys(S.done || {}).length, total = (window.FILES || []).length || 0;
     const p = pctv(done, total);
     c.fillStyle = '#151515'; c.font = '900 190px Tajawal, sans-serif';
