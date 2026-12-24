@@ -1938,38 +1938,158 @@ document.addEventListener('click', function (e) {
 /* ================= مساعد مسار — إجابات من الشرح الموجود بس ================= */
 (function () {
   if (window.MASAR_ASK) return;
+
   var DIAC = /[\u064B-\u0652\u0670\u0640]/g;
+
   function norm(s) {
     return String(s == null ? '' : s).toLowerCase().replace(DIAC, '')
       .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
       .replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
-      .replace(/[^\u0621-\u064A0-9a-z ]+/g, ' ')
-      .replace(/\s+/g, ' ').trim();
+      .replace(/[^\u0621-\u064A0-9a-z]+/g, ' ')
+      .replace(/[\u0660-\u0669]/g, function (d) { return '\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'.indexOf(d); })
+      .replace(/\s+/g, ' ').trim()
+      .replace(/isation/g, 'ization')
+      .replace(/ise\b/g, 'ize').replace(/ised\b/g, 'ized').replace(/ising\b/g, 'izing')
+      .replace(/yse\b/g, 'yze').replace(/ysed\b/g, 'yzed')
+      .replace(/colour/g, 'color').replace(/centre/g, 'center').replace(/metre/g, 'meter')
+      .replace(/litre/g, 'liter').replace(/fibre/g, 'fiber').replace(/oedema/g, 'edema')
+      .replace(/paediatric/g, 'pediatric').replace(/haemo/g, 'hemo').replace(/aemia/g, 'emia')
+      .replace(/oesophagus/g, 'esophagus').replace(/tumour/g, 'tumor');
   }
+
+  /* ---------- خرايط المرادفات (عربي ⇄ إنجليزي) ---------- */
   var SYN = {
-    'ضغط': 'pressure', 'كليه': 'kidney', 'كلي': 'kidney', 'قلب': 'heart', 'دم': 'blood',
-    'تنفس': 'respiration breathing', 'جهاز': 'system', 'خليه': 'cell', 'خلايا': 'cell',
-    'ميل': 'slope', 'خط': 'line', 'مسافه': 'distance', 'ازاحه': 'displacement',
-    'سرعه': 'speed velocity', 'تعجيل': 'acceleration', 'عجله': 'acceleration', 'قوه': 'force',
-    'طاقه': 'energy', 'شغل': 'work', 'كتله': 'mass', 'كثافه': 'density', 'حجم': 'volume',
-    'حراره': 'heat temperature', 'كهربا': 'electric', 'تيار': 'current', 'جهد': 'voltage',
-    'مقاومه': 'resistance', 'ذره': 'atom', 'جزيء': 'molecule', 'تفاعل': 'reaction',
-    'حمض': 'acid', 'قاعده': 'base', 'محلول': 'solution', 'مول': 'mole', 'تركيز': 'concentration',
+    'ضغط': 'pressure', 'كليه': 'kidney renal', 'كلي': 'kidney renal', 'قلب': 'heart cardiac',
+    'دم': 'blood', 'تنفس': 'respiration breathing respiratory', 'جهاز': 'system',
+    'خليه': 'cell', 'خلايا': 'cell', 'نسيج': 'tissue', 'عضو': 'organ',
+    'ميل': 'slope gradient', 'خط': 'line', 'مسافه': 'distance', 'ازاحه': 'displacement',
+    'سرعه': 'speed velocity', 'تعجيل': 'acceleration', 'عجله': 'acceleration', 'تسارع': 'acceleration',
+    'قوه': 'force', 'طاقه': 'energy', 'شغل': 'work', 'كتله': 'mass', 'وزن': 'weight',
+    'كثافه': 'density', 'حجم': 'volume', 'حراره': 'heat temperature', 'درجه': 'degree temperature',
+    'كهربا': 'electric electricity', 'تيار': 'current', 'جهد': 'voltage potential', 'مقاومه': 'resistance',
+    'ذره': 'atom', 'جزيء': 'molecule', 'تفاعل': 'reaction', 'حمض': 'acid', 'قاعده': 'base',
+    'محلول': 'solution', 'مول': 'mole', 'تركيز': 'concentration', 'ايون': 'ion', 'رابطه': 'bond',
     'جوده': 'quality', 'شوهارت': 'shewhart', 'ديمنج': 'deming', 'باريتو': 'pareto',
-    'حقوق': 'rights', 'انسان': 'human', 'قانون': 'law', 'معاهده': 'treaty', 'امم': 'nations',
-    'عدوي': 'infection', 'ميكروب': 'microbe bacteria', 'مناعه': 'immunity', 'تعقيم': 'sterilization',
-    'عظم': 'bone', 'عضله': 'muscle', 'عصب': 'nerve', 'هضم': 'digestion', 'كبد': 'liver',
-    'فرق': 'difference', 'تعريف': 'definition', 'مثال': 'example', 'سبب': 'cause', 'نتيجه': 'result',
-    'قانون نيوتن': 'newton', 'تسارع': 'acceleration', 'معدل': 'rate', 'نسبه': 'ratio',
-    'كسر': 'fraction', 'معادله': 'equation', 'مساحه': 'area', 'محيط': 'perimeter',
+    'تحسين': 'improvement', 'قياس': 'measurement', 'مواصفه': 'specification standard',
+    'حقوق': 'rights', 'انسان': 'human', 'قانون': 'law', 'معاهده': 'treaty convention',
+    'امم': 'nations', 'متحد': 'united', 'دستور': 'constitution', 'حريه': 'freedom liberty',
+    'عدوي': 'infection', 'ميكروب': 'microbe bacteria', 'مناعه': 'immunity immune',
+    'تعقيم': 'sterilization', 'تطهير': 'disinfection', 'نظافه': 'hygiene', 'قفاز': 'glove',
+    'عظم': 'bone skeletal', 'عضله': 'muscle muscular', 'عصب': 'nerve nervous', 'مخ': 'brain',
+    'هضم': 'digestion digestive', 'كبد': 'liver hepatic', 'معده': 'stomach gastric',
+    'امعاء': 'intestine bowel', 'بنكرياس': 'pancreas', 'رئه': 'lung pulmonary',
+    'نيفرون': 'nephron', 'بول': 'urine urinary', 'كبدي': 'hepatic',
+    'فرق': 'difference', 'تعريف': 'definition', 'مثال': 'example', 'سبب': 'cause',
+    'نتيجه': 'result', 'اهميه': 'importance', 'وظيفه': 'function role', 'انواع': 'types',
+    'خصائص': 'properties characteristics', 'مكونات': 'components parts',
+    'كسر': 'fraction', 'معادله': 'equation', 'مساحه': 'area', 'محيط': 'perimeter circumference',
     'داله': 'function', 'مشتقه': 'derivative', 'تكامل': 'integral', 'زاويه': 'angle',
-    'مثلث': 'triangle', 'دائره': 'circle', 'متجه': 'vector', 'محور': 'axis'
+    'مثلث': 'triangle', 'دائره': 'circle', 'متجه': 'vector', 'محور': 'axis',
+    'تقاطع': 'intercept intersection', 'توازي': 'parallel', 'عمودي': 'perpendicular',
+    'نيوتن': 'newton', 'جذب': 'gravity gravitational', 'احتكاك': 'friction',
+    'شغل مبذول': 'work done', 'قدره': 'power', 'زخم': 'momentum',
+    'خطوات': 'steps procedure', 'مراحل': 'steps stages', 'اجراءات': 'procedure measures',
+    'طريقه': 'method way', 'اسلوب': 'method', 'قواعد': 'rules principles',
+    'اسباب': 'causes reasons', 'عوامل': 'factors', 'شروط': 'conditions requirements',
+    'مزايا': 'advantages benefits', 'عيوب': 'disadvantages drawbacks',
+    'تطبيق': 'application', 'مقارنه': 'comparison', 'جدول': 'table',
+    'رسم': 'graph figure', 'معطيات': 'given data', 'مطلوب': 'required',
+    'مسافه بين نقطتين': 'distance between two points', 'نقطه': 'point', 'منتصف': 'midpoint',
+    'صيغه': 'formula', 'قيمه': 'value', 'تقاطع مع المحور': 'intercept',
+    'ضمان الجوده': 'quality assurance', 'ضبط الجوده': 'quality control', 'اداره الجوده': 'quality management',
+    'تحسين مستمر': 'continuous improvement', 'مواصفات': 'standards specifications',
+    'ايزو': 'iso', 'فريق': 'team', 'عميل': 'customer', 'عملاء': 'customer',
+    'سبب ونتيجه': 'cause and effect', 'هيكل عظمي': 'fishbone', 'خريطه': 'chart',
+    'خريطه ضبط': 'control chart', 'مدرج تكراري': 'histogram',
+    'اعلان عالمي': 'universal declaration', 'اعلان': 'declaration', 'عهد': 'covenant',
+    'تصديق': 'ratification', 'لجنه': 'committee', 'مجلس': 'council', 'محكمه': 'court',
+    'عقوبه': 'punishment penalty', 'تمييز': 'discrimination', 'عبوديه': 'slavery',
+    'تعذيب': 'torture', 'طفل': 'child', 'مراه': 'adolescent', 'امراه': 'woman',
+    'تعليم': 'education', 'صحه': 'health', 'سكن': 'housing',
+    'تلوث': 'contamination', 'غسل الايدي': 'hand hygiene',
+    'كمامه': 'mask', 'واقي': 'ppe protective', 'حقن': 'injection needle', 'مخلفات': 'waste',
+    'جهاز بولي': 'urinary system', 'مثانه': 'bladder', 'حالب': 'ureter',
+    'ترشيح': 'filtration', 'ارتشاف': 'reabsorption', 'اخراج': 'secretion excretion',
+    'انزيم': 'enzyme', 'امتصاص': 'absorption',
+    'حراره نوعيه': 'specific heat', 'مسعر': 'calorimeter', 'اتزان حراري': 'thermal equilibrium',
+    'حراره كامنه': 'latent heat', 'انصهار': 'melting fusion', 'تبخر': 'vaporization',
+    'مولاريه': 'molarity', 'معايره': 'titration',
+    'اتزان': 'equilibrium', 'اكسده': 'oxidation', 'اختزال': 'reduction',
+    'حركه دائريه': 'circular motion', 'تردد': 'frequency', 'زمن دوري': 'period',
+    'مقذوف': 'projectile', 'سقوط حر': 'free fall',
+    'يد': 'hand hygiene', 'ايدي': 'hand hygiene', 'ايدينا': 'hand hygiene',
+    'غسل': 'hand hygiene wash', 'بنغسل': 'hand hygiene', 'نغسل': 'hand hygiene',
+    'ميكانيكا': 'mechanics', 'ميكانيك': 'mechanics', 'فيزيا': 'physics', 'فيزياء': 'physics',
+    'كيميا': 'chemistry', 'كيمياء': 'chemistry', 'رياضه': 'mathematics math',
+    'احياء': 'anatomy', 'اناتومي': 'anatomy', 'فسيولوجي': 'physiology',
+    'تاني': 'second', 'الثاني': 'second', 'اول': 'first', 'تالت': 'third',
+    'فصيل': 'detail', 'تفصيل': 'detail', 'استخدم': 'use', 'استخدام': 'use',
+    'سؤال': 'question', 'مساله': 'problem', 'تمرين': 'exercise', 'امتحان': 'exam',
+    'ضرر': 'harm', 'فايده': 'benefit', 'نظافه اليدين': 'hand hygiene',
+    'ميكروب': 'microbe bacteria', 'فيروس': 'virus', 'عدوي': 'infection'
   };
+  var SYNREV = {};
+  Object.keys(SYN).forEach(function (k) {
+    SYN[k].split(' ').forEach(function (e) { if (e && e !== k) (SYNREV[e] = SYNREV[e] || []).push(k); });
+  });
+
+  var STOP = {};
+  ('ايه اي هو هي هم ال في من علي على عن ما ماذا يعني ازاي ليه لماذا اشرح اشرحلي قولي عايز اعرف اذكر وضح كده ده دي ' +
+   'بين الفرق فرق ممكن لو سمحت يا مع او و ثم كل بس دا عرف عرفني يعني ايه-دي كام ايه؟ ازاى عرفني بردو كمان تاني ' +
+   'احسب احسبلي اوجد حل احلها اذكر اشرحلي وضح قارن اكتب اشتق برهن عدد صنف استنتج ناقش عرفلي فيه فين امتي ' +
+   'امتى قد محتاج عاوز بشكل بالتفصيل تفصيل مختصر باختصار سريع بسرعه مهم واحده واحد كمان برضه تاني ' +
+   'the a an is are was were be been what how why of to in on and for it that this these those do does did can could ' +
+   'please tell me explain about which when where who whom whose with from by as at or if not ' +
+   'define describe mention list state give show find calculate compute determine solve discuss compare name write ' +
+   'meaning means summary summarize').split(/\s+/)
+    .forEach(function (w) { if (w) STOP[w] = 1; });
+
+  function stemAr(w) {
+    if (w.length > 4) w = w.replace(/^(وال|بال|كال|فال|ولل|لل|ال)/, '');
+    if (w.length > 5) w = w.replace(/(ها|هم|هما|كم|نا|ات|ين|ون)$/, '');
+    return w;
+  }
+  function stemEn(w) {
+    if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + 'y';
+    if (w.length > 5 && /(sses|shes|ches|xes)$/.test(w)) return w.slice(0, -2);
+    if (w.length > 3 && /s$/.test(w) && !/(ss|us|is)$/.test(w)) return w.slice(0, -1);
+    if (w.length > 5 && /ing$/.test(w)) return w.slice(0, -3);
+    if (w.length > 4 && /ed$/.test(w) && !/eed$/.test(w)) return w.slice(0, -2);
+    return w;
+  }
+  function stem(w) { return /^[a-z0-9]+$/.test(w) ? stemEn(w) : stemAr(w); }
+
+  function tokens(s) {
+    return norm(s).split(' ').filter(Boolean).map(stem).filter(function (t) { return t.length > 1; });
+  }
+
+  /* ---------- ليفنشتاين سريع ---------- */
+  function lev(a, b, max) {
+    var la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > max) return max + 1;
+    var prev = new Array(lb + 1), cur = new Array(lb + 1), i, j;
+    for (j = 0; j <= lb; j++) prev[j] = j;
+    for (i = 1; i <= la; i++) {
+      cur[0] = i;
+      var best = cur[0];
+      for (j = 1; j <= lb; j++) {
+        var cost = a.charCodeAt(i - 1) === b.charCodeAt(j - 1) ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+        if (cur[j] < best) best = cur[j];
+      }
+      if (best > max) return max + 1;
+      var t = prev; prev = cur; cur = t;
+    }
+    return prev[lb];
+  }
+
+  /* ---------- بناء الفهرس ---------- */
   var TYPE = {
     lead: 'مقدمة', h: 'عنوان', text: 'شرح', defs: 'تعريفات', steps: 'خطوات',
     cmp: 'مقارنة', warn: 'تحذير مهم', qa: 'سؤال محلول', fig: 'شكل'
   };
-  var INDEX = null;
+
+  function stripHtml(t) { return String(t).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); }
 
   function collect(v, en, ar) {
     if (v == null) return;
@@ -1983,95 +2103,276 @@ document.addEventListener('click', function (e) {
       });
     }
   }
-  function stripHtml(t) { return String(t).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); }
+
+  var IDX = null, INDEX = null;
 
   function build() {
-    if (INDEX) return INDEX;
-    INDEX = [];
-    var F = (typeof FILES !== 'undefined' && FILES) || [];
-    var L = (typeof LESSONS !== 'undefined' && LESSONS) || {};
-    var S = (typeof SUBJECTS !== 'undefined' && SUBJECTS) || [];
+    if (IDX) return IDX;
+    var F = (FILES || []), L = (LESSONS || {}), S = (SUBJECTS || []);
     var subjName = {};
     S.forEach(function (s) { subjName[s.id] = s.name; });
+    var entries = [], post = {}, df = {}, i = 0;
+
+    function add(o) {
+      var text = norm(o.en + ' ' + o.ar);
+      if (text.length < 12) return;
+      var tks = tokens(text), tf = {}, seen = {};
+      for (var k = 0; k < tks.length; k++) {
+        var t = tks[k];
+        tf[t] = (tf[t] || 0) + 1;
+        if (!seen[t]) { seen[t] = 1; df[t] = (df[t] || 0) + 1; (post[t] = post[t] || []).push(i); }
+      }
+      o.text = text; o.tf = tf; o.idx = i; o.toks = tks;
+      entries.push(o); i++;
+    }
+
     F.forEach(function (f) {
       var les = L[f.id]; if (!les) return;
-      (les.blocks || []).forEach(function (b, i) {
-        var en = [], ar = [];
-        collect(b, en, ar);
-        var enT = stripHtml(en.join(' ')), arT = stripHtml(ar.join(' '));
-        var text = norm(enT + ' ' + arT);
-        if (text.length < 12) return;
-        INDEX.push({
+      (les.blocks || []).forEach(function (b, bi) {
+        var en = [], ar = []; collect(b, en, ar);
+        add({
           fid: f.id, subj: f.subject, sname: subjName[f.subject] || f.subject,
           title: f.title, type: b.t || 'text', tlabel: TYPE[b.t] || 'شرح',
-          en: enT, ar: arT, text: text, i: i
+          en: stripHtml(en.join(' ')), ar: stripHtml(ar.join(' ')), i: bi
         });
       });
-      (les.quiz || []).forEach(function (q, i) {
+      (les.quiz || []).forEach(function (q, qi) {
         var en = [], ar = []; collect(q, en, ar);
-        var enT = stripHtml(en.join(' ')), arT = stripHtml(ar.join(' '));
-        INDEX.push({
+        add({
           fid: f.id, subj: f.subject, sname: subjName[f.subject] || f.subject,
           title: f.title, type: 'quiz', tlabel: 'سؤال في الكويز',
-          en: enT, ar: arT, text: norm(enT + ' ' + arT), i: 'q' + i
+          en: stripHtml(en.join(' ')), ar: stripHtml(ar.join(' ')), i: 'q' + qi
         });
       });
     });
-    return INDEX;
+
+    var N = entries.length, idf = {};
+    Object.keys(df).forEach(function (t) { idf[t] = Math.log(1 + N / df[t]); });
+    IDX = { entries: entries, post: post, idf: idf, N: N, vocab: Object.keys(post) };
+    INDEX = entries;
+    return IDX;
   }
 
-  var STOP = { 'ايه':1,'اي':1,'هو':1,'هي':1,'هم':1,'ال':1,'في':1,'من':1,'علي':1,'على':1,'عن':1,'ما':1,'ماذا':1,'يعني':1,
-    'ازاي':1,'ليه':1,'لماذا':1,'اشرح':1,'اشرحلي':1,'قولي':1,'عايز':1,'اعرف':1,'اذكر':1,'وضح':1,'كده':1,'ده':1,'دي':1,
-    'بين':1,'الفرق':1,'فرق':1,'ممكن':1,'لو':1,'سمحت':1,'يا':1,'مع':1,'او':1,'و':1,'ثم':1,'كل':1,'بس':1,'دا':1,
-    'the':1,'a':1,'an':1,'is':1,'are':1,'what':1,'how':1,'why':1,'of':1,'to':1,'in':1,'on':1,'and':1,'for':1,'it':1,'that':1,'this':1,'difference':1,'between':1 };
-  function terms(q) {
-    var n = norm(q), out = {}, raw = n.split(' ').filter(function (w) { return w.length > 1 && !STOP[w]; });
-    if (!raw.length) raw = n.split(' ').filter(function (w) { return w.length > 1; });
-    raw.forEach(function (w) {
-      out[w] = 1;
-      var noAl = w.replace(/^ال/, '');
-      if (noAl.length > 1) out[noAl] = 1;
-      if (SYN[w]) SYN[w].split(' ').forEach(function (e) { out[e] = 1; });
-      if (SYN[noAl]) SYN[noAl].split(' ').forEach(function (e) { out[e] = 1; });
-      Object.keys(SYN).forEach(function (k) { if (SYN[k].split(' ').indexOf(w) >= 0) out[k] = 1; });
-    });
-    return Object.keys(out);
+  function idfOf(t) {
+    var x = IDX.idf[t];
+    if (x != null) return x;
+    if (IDX.defIdf == null) IDX.defIdf = Math.log(1 + IDX.N / 12);
+    return IDX.defIdf;
   }
+
+  /* ---------- توسيع توكن الاستعلام ---------- */
+  function expand(t) {
+    var out = [{ t: t, w: 1 }];
+    (SYN[t] || '').split(' ').forEach(function (e) { if (e) out.push({ t: stem(e), w: 0.7 }); });
+    (SYNREV[t] || []).forEach(function (a) { out.push({ t: stem(a), w: 0.7 }); });
+    return out;
+  }
+
+  function fuzzy(t) {
+    if (IDX.post[t]) return null;
+    var maxd = t.length >= 8 ? 2 : (t.length >= 3 ? 1 : 0);
+    if (!maxd) return null;
+    var best = null, bestd = maxd + 1, c0 = t.charAt(0);
+    var V = IDX.vocab;
+    for (var k = 0; k < V.length; k++) {
+      var v = V[k];
+      if (Math.abs(v.length - t.length) > maxd) continue;
+      if (v.charAt(0) !== c0) continue;
+      if (t.length < 5 && v.length !== t.length) continue;
+      var d = lev(t, v, maxd);
+      if (d < bestd) { bestd = d; best = v; if (d === 0) break; }
+    }
+    return bestd <= maxd ? best : null;
+  }
+
+  function hasPrefix(t) {
+    var V = IDX.vocab;
+    for (var k = 0; k < V.length; k++) { if (V[k].length > t.length + 1 && V[k].indexOf(t) === 0) return true; }
+    return false;
+  }
+
+  /* ---------- البحث ---------- */
+  var CACHE = {}, CACHE_KEYS = [];
 
   function search(q, limit) {
-    var idx = build(), ts = terms(q);
-    if (!ts.length) return [];
-    var scored = [];
-    idx.forEach(function (e) {
-      var sc = 0, hit = 0;
-      for (var i = 0; i < ts.length; i++) {
-        var t = ts[i];
-        if (e.text.indexOf(t) < 0) continue;
-        hit++;
-        sc += 1;
-        if (e.type === 'h') sc += 2.5;
-        if (e.type === 'defs' || e.type === 'qa') sc += 0.8;
-        var cnt = e.text.split(t).length - 1;
-        sc += Math.min(cnt, 4) * 0.25;
+    build();
+    var lim = limit || 3;
+    var key = norm(q) + '|' + lim;
+    if (CACHE[key]) return CACHE[key];
+
+    var raw = norm(q).split(' ').filter(Boolean);
+    var qs = raw.filter(function (w) { return w.length > 1 && !STOP[w]; });
+    if (!qs.length) qs = raw.filter(function (w) { return w.length > 1; });
+    if (!qs.length) return [];
+
+    // كل كلمة في السؤال: أصلها + بدائلها (مرادفات + الشكل الخام)
+    var words = [], totalW = 0, seen = {}, unknown = 0;
+    qs.forEach(function (w) {
+      var st = stem(w);
+      if (seen[st]) return;
+      seen[st] = 1;
+      var vs = [{ t: st, w: 1 }], seenV = {};
+      seenV[st] = 1;
+      function push(t, wt) { if (t && !seenV[t]) { seenV[t] = 1; vs.push({ t: t, w: wt }); } }
+      (SYN[st] || '').split(' ').forEach(function (e) { push(stem(e), 0.75); });
+      (SYNREV[st] || []).forEach(function (a) { push(stem(a), 0.75); });
+      if (st !== w) push(w, 0.9);
+      var known = false;
+      for (var vv = 0; vv < vs.length && !known; vv++) {
+        var t0 = vs[vv].t;
+        if (IDX.post[t0] || fuzzy(t0) || (t0.length >= 5 && hasPrefix(t0))) known = true;
       }
-      if (!hit) return;
-      var need = ts.length >= 2 ? Math.min(2, ts.length) : 1;
-      if (hit < need) return;
-      sc *= (1 + 0.6 * (hit / ts.length));
-      var phrase = ts.join(' ');
-      if (ts.length > 1 && e.text.indexOf(phrase) >= 0) sc *= 1.9;
-      if (e.text.length > 900) sc *= 0.9;
-      if (sc / ts.length < 3.5) return;
-      scored.push({ e: e, sc: sc, hit: hit });
+      if (!known && !/^[0-9]+$/.test(st)) { unknown++; return; }
+      var idf = idfOf(st);
+      words.push({ st: st, idf: idf, variants: vs });
+      totalW += idf;
     });
-    scored.sort(function (a, b) { return b.sc - a.sc; });
-    return scored.slice(0, limit || 3);
+    if (!words.length) return [];
+    if (unknown > 0 && words.length === 1) {
+      // كلمة واحدة معروفة + كلام كتير مش من المنهج: لازم الكلمة تكون محددة
+      var onlyIdf = words[0].idf;
+      if (onlyIdf < 4.2) return [];
+    }
+
+    var scores = {}, covered = {};
+    words.forEach(function (wd, wi) {
+      wd.variants.forEach(function (v) {
+        var tok = IDX.post[v.t] ? v.t : fuzzy(v.t);
+        var factor = v.w;
+        if (!tok && v.t.length >= 4) {
+          // بادئة: nephro → nephron
+          var V = IDX.vocab, cands = [];
+          for (var k = 0; k < V.length && cands.length < 8; k++) {
+            if (V[k].length > v.t.length + 1 && V[k].indexOf(v.t) === 0) cands.push(V[k]);
+          }
+          cands.forEach(function (c) { addPost(c, factor * 0.6); });
+          return;
+        }
+        if (tok) addPost(tok, factor);
+      });
+      function addPost(tok, factor) {
+        var list = IDX.post[tok]; if (!list) return;
+        var widf = idfOf(tok);
+        for (var j = 0; j < list.length; j++) {
+          var id = list[j], e = IDX.entries[id];
+          var tf = e.tf[tok] || 1;
+          var s = widf * factor * (1 + 0.35 * Math.log(1 + tf));
+          scores[id] = (scores[id] || 0) + s;
+          var c = covered[id] || (covered[id] = {});
+          var prev = c[wi] || 0;
+          var got = wd.idf * Math.min(1, factor);
+          if (got > prev) c[wi] = got;
+        }
+      }
+    });
+
+    if (!Object.keys(scores).length) return [];
+
+    var qn = ' ' + norm(q) + ' ';
+    var wantSteps = /(خطوات|مراحل|ازاي|كيف|طريقه|steps|how|procedure)/.test(qn);
+    var phrase = qs.join(' ');
+    var res = [];
+    Object.keys(scores).forEach(function (id) {
+      var e = IDX.entries[+id], c = covered[id] || {};
+      var covW = 0, hits = 0;
+      Object.keys(c).forEach(function (wi) { covW += c[wi]; hits++; });
+      var coverage = totalW ? Math.min(1, covW / totalW) : 1;
+      var sc = scores[id] * (0.5 + 0.9 * coverage);
+      if (hits > 1) sc *= (1 + 0.12 * (hits - 1));
+      if (e.type === 'h') sc *= 1.4;
+      if (e.type === 'defs' || e.type === 'qa') sc *= 1.1;
+      if (wantSteps && (e.type === 'steps' || e.type === 'h')) sc *= 1.3;
+      if (coverage > 0.95 && e.text.length < 140) sc *= 1.2;
+      if (words.length > 1 && e.text.indexOf(phrase) >= 0) sc *= 1.8;
+      if (e.text.length > 1200) sc *= 0.92;
+      res.push({ e: e, sc: sc, coverage: coverage, hits: hits });
+    });
+
+    res.sort(function (a, b) { return b.sc - a.sc; });
+
+    // شرط القبول: تغطية كافية للكلمات المهمة، أو كلمة واحدة نادرة
+    var need = words.length >= 3 ? 0.5 : (words.length === 2 ? 0.6 : 0.85);
+    var out = [];
+    for (var k = 0; k < res.length && out.length < lim; k++) {
+      var r = res[k];
+      if (words.length > 1 && r.coverage < need) continue;
+      if (words.length === 1 && r.e.text.indexOf(words[0].st) < 0 && r.hits < 1) continue;
+      if (!out.length && r.sc < (unknown ? 3.2 : 2.2)) break;
+      out.push(r);
+    }
+
+    CACHE[key] = out;
+    CACHE_KEYS.push(key);
+    if (CACHE_KEYS.length > 40) delete CACHE[CACHE_KEYS.shift()];
+    return out;
   }
 
   function ard(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function esc2(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function cut(t, n) { t = String(t || ''); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
 
+  /* ---------- الشرح المبسّط (اختياري: لو الوسيط متاح) ---------- */
+  var PROXY = {
+    url: 'https://script.google.com/macros/s/AKfycbxtZSJJxowTtJ25uBcHwn-OFAFOShdoNFh8WbLK3KQ8CgxUVrE1Q9dPRKiuDBmndmLQZA/exec',
+    token: 'masar_tEGTxplfg3dw',
+    timeout: 13000
+  };
+  function deviceId() {
+    try {
+      var v = localStorage.getItem('masar_dev');
+      if (!v) { v = 'd' + Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem('masar_dev', v); }
+      return v;
+    } catch (e) { return 'anon'; }
+  }
+  function simplify(q, res, mount) {
+    if (!PROXY.url || !res || !res.length) return;
+    var box = document.createElement('div');
+    box.className = 'ask-sim';
+    box.innerHTML = '<div class="ask-sim-h"><b>شرح مبسّط</b><span>من نفس المحتوى</span></div>'
+      + '<div class="ask-sim-b"><span class="ask-dots">بجهّزلك شرح مبسّط…</span></div>';
+    mount.appendChild(box);
+    var passages = res.map(function (r) {
+      return { t: r.e.title, s: r.e.sname, ty: r.e.tlabel, en: cut(r.e.en, 900), ar: cut(r.e.ar, 900) };
+    });
+    var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var to = setTimeout(function () { if (ctl) ctl.abort(); }, PROXY.timeout);
+    fetch(PROXY.url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ token: PROXY.token, device: deviceId(), q: q, passages: passages }),
+      signal: ctl ? ctl.signal : undefined
+    }).then(function (r) { return r.json(); })
+      .then(function (d) {
+        clearTimeout(to);
+        if (!d || !d.ok) { fail(d && d.error); return; }
+        render(d.answer);
+      })['catch'](function () { clearTimeout(to); fail('net'); });
+
+    function fail(code) {
+      var b = box.querySelector('.ask-sim-b'); if (!b) return;
+      box.className = 'ask-sim muted';
+      b.textContent = (code === 'device_cap' || code === 'daily_cap')
+        ? 'الشرح المبسّط وصل لحد الاستخدام النهارده. المقاطع اللي فوق هي الشرح نفسه وشغالة عادي.'
+        : 'الشرح المبسّط مش متاح دلوقتي — المقاطع اللي فوق هي الشرح نفسه.';
+    }
+    function render(txt) {
+      var b = box.querySelector('.ask-sim-b'); if (!b) return;
+      var main = [], extra = [];
+      String(txt || '').split('\n').forEach(function (l) {
+        if (/^\s*(إضافي|اضافي)\s*:/.test(l)) extra.push(l.replace(/^\s*(إضافي|اضافي)\s*:\s*/, ''));
+        else main.push(l);
+      });
+      var body = main.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+      if (!body && !extra.length) { fail('empty'); return; }
+      b.textContent = body;
+      if (extra.length) {
+        var ex = document.createElement('div');
+        ex.className = 'ask-extra';
+        ex.innerHTML = '<b>إضافي</b>' + esc2(extra.join('\n'));
+        box.appendChild(ex);
+      }
+    }
+  }
   var CSS = '.ask-fab{position:fixed;inset-inline-start:14px;bottom:86px;z-index:60;display:flex;align-items:center;gap:7px;'
     + 'background:#23235B;color:#fff;border:3px solid #151515;border-radius:99px;padding:9px 15px;font:800 13px Tajawal,sans-serif;'
     + 'box-shadow:4px 4px 0 #151515;cursor:pointer}'
@@ -2097,7 +2398,14 @@ document.addEventListener('click', function (e) {
     + '.ask-q{font:800 14px Tajawal,sans-serif;color:#151515;margin:2px 0 4px}'
     + '.ask-none{background:#FFF8D8;border:2.5px dashed #151515;border-radius:14px;padding:12px;font:700 13.5px Tajawal,sans-serif;color:#151515}'
     + '.ask-chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 4px}'
-    + '.ask-chip{border:2px solid #151515;background:#fff;border-radius:99px;padding:4px 10px;font:700 12px Tajawal,sans-serif;cursor:pointer}';
+    + '.ask-chip{border:2px solid #151515;background:#fff;border-radius:99px;padding:4px 10px;font:700 12px Tajawal,sans-serif;cursor:pointer}'
+    + '.ask-sim{margin-top:2px;background:#EFF4FF;border:2.5px solid #151515;border-radius:14px;padding:10px 12px;box-shadow:3px 3px 0 #151515}'
+    + '.ask-sim.muted{background:#FFF8D8;box-shadow:none;border-style:dashed}'
+    + '.ask-sim-h{display:flex;gap:6px;align-items:center;font:800 11.5px Tajawal,sans-serif;color:#6B6558;margin-bottom:6px;flex-wrap:wrap}'
+    + '.ask-sim-h b{background:#23235B;color:#fff;border:2px solid #151515;border-radius:8px;padding:1px 7px;font-size:11px}'
+    + '.ask-sim-b{font:600 14px Tajawal,sans-serif;line-height:1.85;color:#151515;white-space:pre-wrap}'
+    + '.ask-extra{margin-top:8px;background:#FFF8D8;border:2px dashed #151515;border-radius:10px;padding:8px 10px;font:600 13px Tajawal,sans-serif;line-height:1.7;white-space:pre-wrap}'
+    + '.ask-extra b{display:inline-block;background:#D9553A;color:#fff;border-radius:6px;padding:0 6px;font-size:10.5px;margin-inline-end:6px}';
 
   function inject() {
     if (document.getElementById('askCss')) return;
@@ -2164,6 +2472,7 @@ document.addEventListener('click', function (e) {
         }
         body.innerHTML = '<div class="ask-none" style="background:#DFF6EE">لقيت ' + ard(res.length) + (res.length === 1 ? ' مقطع' : ' مقاطع') + ' في الشرح:</div>'
           + res.map(cardHTML).join('');
+        simplify(q, res, body);
       };
       wrap.querySelector('#askGo').onclick = function () {
         var v = wrap.querySelector('#askInput').value.trim();
@@ -2188,7 +2497,7 @@ document.addEventListener('click', function (e) {
     document.body.appendChild(b);
   }
 
-  window.MASAR_ASK = { search: search, open: open, build: build };
+  window.MASAR_ASK = { search: search, open: open, build: function () { return build().entries; } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
   else setTimeout(mount, 400);
 })();
