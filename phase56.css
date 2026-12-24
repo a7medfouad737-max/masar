@@ -15,15 +15,17 @@
   box-shadow:4px 4px 0 var(--line);cursor:pointer;font-family:inherit;transition:transform .12s}
 .s5-card:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line)}
 .s5-card.on{background:#FFF1D6}
-.s5-ico{font-size:22px;line-height:1}
+.s5-ico{display:block;width:26px;height:26px;line-height:0}
+.s5-ico svg{width:26px;height:26px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .s5-nm{font-weight:800;font-size:15px}
 .s5-sb{font-size:12px;color:var(--ink-soft);line-height:1.5}
 
 /* لوحة الأداة */
-.s5-panel{margin-top:18px;background:var(--paper);border:3px solid var(--line);border-radius:20px;
+.s5-panel{scroll-margin-top:86px;margin-top:18px;background:var(--paper);border:3px solid var(--line);border-radius:20px;
   box-shadow:6px 6px 0 var(--line);padding:16px 14px 20px}
 .s5-ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.s5-ph h2{font-size:19px;margin:0;font-weight:900}
+.s5-ph h2{font-size:19px;margin:0;font-weight:900;display:flex;align-items:center;gap:8px}
+.s5-ph h2 svg{width:20px;height:20px;flex:0 0 20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .s5-x{background:none;border:2px solid var(--line);border-radius:50%;width:30px;height:30px;font-size:14px;cursor:pointer;font-family:inherit}
 .s5-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
 .s5-chip{background:#F3ECDF;border:2px solid var(--line);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
@@ -81,10 +83,10 @@
 .s5-stat span{font-size:11px;color:var(--ink-soft)}
 .s5-goal{background:#FFF7E8;border:2px solid var(--line);border-radius:14px;padding:12px;margin:12px 0}
 .s5-gh{font-size:13px;font-weight:800;margin-bottom:8px}
-.s5-bar{height:12px;background:rgba(21,21,21,.12);border-radius:999px;overflow:hidden}
-.s5-bar i{display:block;height:100%;background:var(--c,var(--acc));border-radius:999px}
+.s5-bar{height:16px;background:#fff;border:2px solid var(--line);border-radius:999px;overflow:hidden}
+.s5-bar i{display:block;height:100%;background:var(--acc);border-radius:999px}
 .s5-week{display:flex;gap:6px;margin:12px 0}
-.s5-wd{flex:1;text-align:center;border:2px solid var(--line);border-radius:10px;padding:6px 2px;font-size:11px;background:#fff}
+.s5-wd{flex:1;text-align:center;border:2px solid var(--line);border-radius:10px;padding:5px 1px;font-size:10px;background:#fff;white-space:nowrap}
 .s5-wd.on{background:#DFF5E6}
 .s5-wd b{display:block;font-size:13px}
 
@@ -137,7 +139,8 @@ html.s5-zen #chrome,html.s5-zen #dock,html.s5-zen .s5-head,html.s5-zen .s5-grid{
 .s5-badges{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .s5-badge{background:#F6F1E6;border:2px dashed var(--line);border-radius:14px;padding:10px;text-align:center;opacity:.72}
 .s5-badge.got{background:#FFF1D6;border-style:solid;opacity:1;box-shadow:3px 3px 0 var(--line)}
-.s5-bi{display:block;font-size:22px}
+.s5-bi{display:block;font-size:22px;line-height:0}
+.s5-bi svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .s5-bn{display:block;font-size:12px;font-weight:800;line-height:1.4;margin:4px 0 2px}
 .s5-bs{font-size:11px;color:var(--ink-soft)}
 .s5-share{background:#fff;border:3px solid var(--line);border-radius:16px;padding:10px;box-shadow:4px 4px 0 var(--line);margin:10px 0}

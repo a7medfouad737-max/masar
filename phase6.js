@@ -18,6 +18,20 @@
   const subj = id => (window.SUBJECTS || []).find(s => s.id === id) || { name: id, color: '#23235B' };
   const filesOf = id => (window.FILES || []).filter(f => f.subject === id);
   const fileById = id => (window.FILES || []).find(f => f.id === id);
+  const IC = {
+    book: '<path d="M4 5.5A2 2 0 0 1 6 3.5h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 19.5V5.5"/>',
+    hash: '<path d="M9 4 7 20M17 4l-2 16M4 9h16M3 15h16"/>',
+    trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/>',
+    target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>',
+    flame: '<path d="M12 3c3 4 5 6 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 .5 2 1.5 2.5 2 2 .5-2 1-5 1-7z"/>',
+    pen: '<path d="M4 20h4L20 8l-4-4L4 16z"/><path d="M14 6l4 4"/>',
+    check: '<circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/>',
+    bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3 11v2h6v-2a6 6 0 0 0-3-11z"/>',
+    folder: '<path d="M3 7h6l2 2h10v10H3z"/>',
+    stack: '<path d="M4 8l8-4 8 4-8 4z"/><path d="M4 13l8 4 8-4M4 17l8 4 8-4"/>'
+  };
+  const ic = k => '<svg viewBox="0 0 24 24" aria-hidden="true">' + (IC[k] || '') + '</svg>';
+
   const pctv = (a, b) => b ? Math.round(a / b * 100) : 0;
   const AR_DAYS = ['الأحد', 'الاتنين', 'التلاتا', 'الأربعا', 'الخميس', 'الجمعة', 'السبت'];
 
@@ -142,16 +156,16 @@
     const mist = Object.keys(S.mist || {}).length;
     const notes = Object.keys(S.notes || {}).length;
     return [
-      { icon: '🌱', name: 'أول درس خلصته', got: done >= 1, now: done, need: 1 },
-      { icon: '🔟', name: '١٠ دروس خلصتها', got: done >= 10, now: done, need: 10 },
-      { icon: '🏆', name: 'مادة كاملة خلصتها', got: anySubj, now: 0, need: 0 },
-      { icon: '🎯', name: 'جبت ١٠٠٪ في كويز', got: perfect, now: 0, need: 0 },
-      { icon: '🔥', name: '٧ أيام متتالية', got: run >= 7, now: run, need: 7 },
-      { icon: '📓', name: 'أول ملاحظة كتبتها', got: notes >= 1, now: notes, need: 1 },
-      { icon: '🧹', name: 'دفتر أخطاء فاضي', got: mist === 0 && done > 0, now: mist, need: 0 },
-      { icon: '💡', name: 'علّمت ٥ حاجات «مش فاهم»', got: Object.keys(S.unsure || {}).length >= 5, now: Object.keys(S.unsure || {}).length, need: 5 },
-      { icon: '🗂', name: 'فتحت ٢٠ درس', got: Object.keys(S.opened || {}).length >= 20, now: Object.keys(S.opened || {}).length, need: 20 },
-      { icon: '📚', name: 'كل دروس الترم', got: done >= (window.FILES || []).length && (window.FILES || []).length > 0, now: done, need: (window.FILES || []).length }
+      { icon: ic('book'), name: 'أول درس خلصته', got: done >= 1, now: done, need: 1 },
+      { icon: ic('hash'), name: '١٠ دروس خلصتها', got: done >= 10, now: done, need: 10 },
+      { icon: ic('trophy'), name: 'مادة كاملة خلصتها', got: anySubj, now: 0, need: 0 },
+      { icon: ic('target'), name: 'جبت ١٠٠٪ في كويز', got: perfect, now: 0, need: 0 },
+      { icon: ic('flame'), name: '٧ أيام متتالية', got: run >= 7, now: run, need: 7 },
+      { icon: ic('pen'), name: 'أول ملاحظة كتبتها', got: notes >= 1, now: notes, need: 1 },
+      { icon: ic('check'), name: 'دفتر أخطاء فاضي', got: mist === 0 && done > 0, now: mist, need: 0 },
+      { icon: ic('bulb'), name: 'علّمت ٥ حاجات «مش فاهم»', got: Object.keys(S.unsure || {}).length >= 5, now: Object.keys(S.unsure || {}).length, need: 5 },
+      { icon: ic('folder'), name: 'فتحت ٢٠ درس', got: Object.keys(S.opened || {}).length >= 20, now: Object.keys(S.opened || {}).length, need: 20 },
+      { icon: ic('stack'), name: 'كل دروس الترم', got: done >= (window.FILES || []).length && (window.FILES || []).length > 0, now: done, need: (window.FILES || []).length }
     ];
   }
 
@@ -189,7 +203,7 @@
     let run = 0; const d = new Date(todayISO());
     for (; ;) { const k = d.toISOString().slice(0, 10); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
     c.textAlign = 'center'; c.fillStyle = '#151515'; c.font = '800 44px Tajawal, sans-serif';
-    c.fillText(run ? `🔥 ${ar(run)} يوم ورا بعض` : 'ابدأ سلسلتك النهاردة', W / 2, H - 150);
+    c.fillText(run ? `${ar(run)} يوم ورا بعض` : 'ابدأ سلسلتك النهاردة', W / 2, H - 150);
     c.font = '500 30px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
     c.fillText('a7medfouad737-max.github.io/masar', W / 2, H - 90);
   }
@@ -327,7 +341,7 @@
       <div class="s6-grid">
         <a class="s6-t" href="study.html"><b>🧰 أدوات مذاكرة</b><span>١٠ أدوات على بياناتك</span></a>
         <a class="s6-t" href="week.html"><b>🗓 خطة الأسبوع</b><span>تذاكر إيه كل يوم</span></a>
-        <a class="s6-t" href="catalog.html"><b>📚 الفهرس الكامل</b><span>كل الملفات وحالتها</span></a>
+        <a class="s6-t" href="catalog.html"><b>الفهرس الكامل</b><span>كل الملفات وحالتها</span></a>
         <a class="s6-t" href="catalog.html?missing=1"><b>🕳 إيه اللي ناقصني</b><span>${miss ? ar(miss) + ' درس لسه مفتحتهوش' : 'فتحت كل حاجة'}</span></a>
         <a class="s6-t" href="progress.html"><b>🏅 تقدّمك وشاراتك</b><span>صورة تشاركها</span></a>
         <a class="s6-t" href="sync.html"><b>🔄 مزامنة بكود</b><span>موبايل ↔ لابتوب</span></a>

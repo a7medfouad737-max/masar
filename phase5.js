@@ -20,8 +20,9 @@
   const pctv = (a, b) => b ? Math.round(a / b * 100) : 0;
   const subjPct = (S, id) => { const fs = filesOf(id); return pctv(fs.filter(f => S.done && S.done[f.id]).length, fs.length); };
   const AR_DAYS = ['الأحد', 'الاتنين', 'التلاتا', 'الأربعا', 'الخميس', 'الجمعة', 'السبت'];
-  const AR_SHORT = ['أحد', 'اثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت'];
+  const AR_SHORT = ['أحد', 'إتنين', 'تلات', 'أربع', 'خميس', 'جمعة', 'سبت'];
   const fmtDate = d => `${d.getDate()}/${d.getMonth() + 1}`;
+  const cut = (t, n) => { const x = String(t || '').trim(); if (x.length <= n) return x; const p = x.slice(0, n); const sp = p.lastIndexOf(' '); return (sp > n * .6 ? p.slice(0, sp) : p).replace(/[\s,.;:—-]+$/, '') + '…'; };
 
   /* عدّاد الدروس المكتملة النهاردة — بيشتغل على كل الصفحات */
   (function dayCounter() {
@@ -35,16 +36,16 @@
   })();
 
   const TOOLS = [
-    { id: 'errors', icon: '✗', name: 'كويز من أخطائي', sub: 'الأسئلة اللي غلطت فيها بس' },
-    { id: 'forgot', icon: '⏳', name: 'نسيت؟', sub: 'دروس عدّى عليها ٣ أيام' },
-    { id: 'plan', icon: '🗓', name: 'جدول قبل الامتحان', sub: 'يوزّع اللي فاضل على الأيام' },
-    { id: 'streak', icon: '🔥', name: 'سلسلة أيام وهدف', sub: 'سلسلتك وهدفك اليومي' },
-    { id: 'map', icon: '🗺', name: 'خريطة ذهنية', sub: 'المحاضرة في فروع' },
-    { id: 'summary', icon: '📝', name: 'ملخص في ٥ نقاط', sub: 'أهم ٥ حاجات في المحاضرة' },
-    { id: 'glossary', icon: '📖', name: 'قاموس مصطلحات', sub: 'مصطلح ومعناه والنطق' },
-    { id: 'analysis', icon: '📊', name: 'تحليل أخطائي', sub: 'أكتر ٣ أنواع غلط' },
-    { id: 'focus', icon: '🎯', name: 'وضع تركيز', sub: '٢٥ دقيقة شغل متواصل' },
-    { id: 'sprint', icon: '⚡', name: 'تحدّي ٦٠ ثانية', sub: '٣ أسئلة قبل ما تبدأ' }
+    { id: 'errors', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>', name: 'كويز من أخطائي', sub: 'الأسئلة اللي غلطت فيها بس' },
+    { id: 'forgot', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>', name: 'نسيت؟', sub: 'دروس عدّى عليها ٣ أيام' },
+    { id: 'plan', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>', name: 'جدول قبل الامتحان', sub: 'يوزّع اللي فاضل على الأيام' },
+    { id: 'streak', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 6 6 10a6 6 0 0 1-12 0c0-2 1-3 2-4 0 2 1 3 2 3 1-3 1-6 2-9z"/></svg>', name: 'سلسلة أيام وهدف', sub: 'سلسلتك وهدفك اليومي' },
+    { id: 'map', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M12 7.5v4M12 11.5L7 16M12 11.5L17 16"/></svg>', name: 'خريطة ذهنية', sub: 'المحاضرة في فروع' },
+    { id: 'summary', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>', name: 'ملخص في ٥ نقاط', sub: 'أهم ٥ حاجات في المحاضرة' },
+    { id: 'glossary', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v18H6.5A2.5 2.5 0 0 0 4 18.5z"/><path d="M4 18.5V5.5"/></svg>', name: 'قاموس مصطلحات', sub: 'مصطلح ومعناه والنطق' },
+    { id: 'analysis', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>', name: 'تحليل أخطائي', sub: 'أكتر ٣ أنواع غلط' },
+    { id: 'focus', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>', name: 'وضع تركيز', sub: '٢٥ دقيقة شغل متواصل' },
+    { id: 'sprint', icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>', name: 'تحدّي ٦٠ ثانية', sub: '٣ أسئلة قبل ما تبدأ' }
   ];
 
   /* ---------- هيكل الصفحة ---------- */
@@ -262,17 +263,19 @@
       if (!heads.length) { $('#s5mapout').innerHTML = `<div class="s5-empty">المحاضرة دي مش مقسّمة بعناوين، فمفيش فروع نعملها.</div>`; return; }
       const lead = (blocks.find(b => b.t === 'lead') || {});
       const branches = heads.map((h, n) => {
-        const after = blocks.slice(h.i + 1).find(b => b.t === 'text' || b.t === 'defs' || b.t === 'steps');
+        let end = blocks.length;
+        for (let j = h.i + 1; j < blocks.length; j++) { if (blocks[j].t === 'h') { end = j; break; } }
+        const after = blocks.slice(h.i + 1, end).find(b => b.t === 'text' || b.t === 'defs' || b.t === 'steps');
         let hint = '';
         if (after && after.t === 'text') hint = after.en || '';
         if (after && after.t === 'defs' && after.items && after.items[0]) hint = after.items[0][0] + ' — ' + (after.items[0][2] || '');
         if (after && after.t === 'steps' && after.items && after.items[0]) hint = after.items[0][0];
         return `<div class="s5-br"><span class="s5-bn">${ar(n + 1)}</span>
           <div class="s5-bb"><b><bdi dir="ltr">${esc(h.en || '')}</bdi></b>${h.ar ? `<i>${esc(h.ar)}</i>` : ''}
-          ${hint ? `<span class="s5-bh"><bdi dir="ltr">${esc(String(hint).slice(0, 90))}</bdi></span>` : ''}</div></div>`;
+          ${hint ? `<span class="s5-bh"><bdi dir="ltr">${esc(cut(hint, 88))}</bdi></span>` : ''}</div></div>`;
       }).join('');
       $('#s5mapout').innerHTML = `<div class="s5-mm">
-        <div class="s5-mroot"><b>${esc(L.titleAr || '')}</b>${lead.en ? `<span><bdi dir="ltr">${esc(String(lead.en).slice(0, 110))}</bdi></span>` : ''}</div>
+        <div class="s5-mroot"><b>${esc(L.titleAr || '')}</b>${lead.en ? `<span><bdi dir="ltr">${esc(cut(lead.en, 110))}</bdi></span>` : ''}</div>
         <div class="s5-branches">${branches}</div>
         <a class="btn ghost" href="lesson.html?id=${id}&subject=${fileById(id) ? fileById(id).subject : ''}">افتح المحاضرة</a>
       </div>`;
@@ -297,7 +300,7 @@
       if (pts.length < 5) blocks.filter(b => b.t === 'warn').forEach(w => { if (pts.length < 5) pts.push({ k: 'خد بالك', en: Array.isArray(w.items) ? String(w.items[0]) : (w.en || ''), ar: Array.isArray(w.items) ? String(w.items[1] || '') : (w.ar || '') }); });
       if (!pts.length) { $('#s5sumout').innerHTML = `<div class="s5-empty">المحاضرة دي مفيهاش محتوى أقدر ألخّصه.</div>`; return; }
       const txt = pts.map((p, i) => `${i + 1}) ${p.k}${p.en ? ' — ' + p.en : ''}`).join('\n');
-      $('#s5sumout').innerHTML = `<ol class="s5-sum">${pts.slice(0, 5).map(p => `<li><b>${esc(p.k)}</b>${p.en ? `<span class="en"><bdi dir="ltr">${esc(String(p.en).slice(0, 180))}</bdi></span>` : ''}${p.ar ? `<span class="ar">${esc(String(p.ar).slice(0, 180))}</span>` : ''}</li>`).join('')}</ol>
+      $('#s5sumout').innerHTML = `<ol class="s5-sum">${pts.slice(0, 5).map(p => `<li><b>${esc(p.k)}</b>${p.en ? `<span class="en"><bdi dir="ltr">${esc(cut(p.en, 180))}</bdi></span>` : ''}${p.ar ? `<span class="ar">${esc(cut(p.ar, 180))}</span>` : ''}</li>`).join('')}</ol>
         <div class="s5-row"><button class="btn ghost" id="s5copy">انسخ الملخص</button><a class="btn ghost" href="lesson.html?id=${id}&subject=${fileById(id) ? fileById(id).subject : ''}">افتح المحاضرة</a></div>`;
       $('#s5copy').onclick = () => { navigator.clipboard && navigator.clipboard.writeText(txt).then(() => { $('#s5copy').textContent = 'اتنسخ ✓'; }).catch(() => { }); };
     };
@@ -324,7 +327,7 @@
       $('#s5gcount').textContent = list.length ? ar(list.length) + ' مصطلح' : '—';
       $('#s5glist').innerHTML = list.length ? list.map((r, i) => `<div class="s5-gi">
         <div class="s5-gt"><b><bdi dir="ltr">${esc(r.term)}</bdi></b>${r.ar ? `<i>${esc(r.ar)}</i>` : ''}
-        <button class="s5-spk" data-i="${i}" title="انطق المصطلح">🔊</button></div>
+        <button class="s5-spk" data-i="${i}" title="انطق المصطلح">نطق</button></div>
         ${r.def ? `<div class="en"><bdi dir="ltr">${esc(r.def)}</bdi></div>` : ''}
         ${r.defAr ? `<div class="ar">${esc(r.defAr)}</div>` : ''}
         <a class="s5-gl" href="lesson.html?id=${r.id}&subject=${r.subject}">من المحاضرة →</a></div>`).join('')
