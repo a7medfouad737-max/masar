@@ -531,19 +531,19 @@
             </section>`).join('')}
         </div>`}
 
-        <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · اضغط على أي كارت تشوف إجابته</span></div>
+        ${(L.flash && L.flash.length) ? `<div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar(L.flash.length)} بطاقة · اضغط على أي كارت تشوف إجابته</span></div>
         <div class="cards reveal" id="cards">
           ${L.flash.map((c, i) => `<div class="card a${(i % 5) + 1}" data-i="${i}">
             <div class="q"><bdi dir="ltr">${c[0]}</bdi>${c[2] ? `<i><bdi dir="rtl">${c[2]}</bdi></i>` : ''}</div>
             <div class="a"><bdi dir="ltr">${c[1]}</bdi>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>
           </div>`).join('')}
-        </div>
+        </div>` : ''}
 
-        <div class="section-head reveal"><h2>غلط شائع</h2></div>
+        ${(L.mistakes && L.mistakes.length) ? `<div class="section-head reveal"><h2>غلط شائع</h2></div>
         <div class="reading mistakes reveal">
           ${L.mistakes.map(m => `<div class="warn"><p class="en"><b><bdi dir="ltr">${m[0]}</bdi></b> — <bdi dir="ltr">${m[1]}</bdi></p>
             <p class="ar"><bdi dir="rtl">${m[2]}</bdi></p></div>`).join('')}
-        </div>
+        </div>` : ''}
 
         ${L.review
           ? `<div class="section-head reveal"><h2>راجع حلك</h2><span>${ar(L.review.length)} مسألة</span></div>
