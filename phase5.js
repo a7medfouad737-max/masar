@@ -99,12 +99,13 @@
       if (stop) return;
       if (i >= items.length) return finish();
       const it = items[i], q = it.q;
+      const LET = (window.MASAR_LETTERS ? window.MASAR_LETTERS(it.id) : 'ABCD');
       host.innerHTML = `<div class="s5-q">
         <div class="s5-qtop"><span>سؤال ${ar(i + 1)} من ${ar(items.length)}</span><span class="s5-score">صح ${ar(score)}</span>${opts.clock ? `<span class="s5-clock" id="s5clock">0:60</span>` : ''}</div>
         <div class="s5-qen"><bdi dir="ltr">${esc(q.q)}</bdi></div>
         ${q.qAr ? `<div class="s5-qar">${esc(q.qAr)}</div>` : ''}
         <div class="s5-opts" id="s5opts">${(q.opts || []).map((op, k) => `<button class="s5-opt" data-k="${k}">
-          <b>${'ABCD'[k]}</b><span class="en"><bdi dir="ltr">${esc(op)}</bdi></span><span class="ar">${esc((q.optAr || [])[k] || '')}</span></button>`).join('')}</div>
+          <b>${LET[k]}</b><span class="en"><bdi dir="ltr">${esc(op)}</bdi></span><span class="ar">${esc((q.optAr || [])[k] || '')}</span></button>`).join('')}</div>
         <div id="s5fb"></div></div>`;
       answered = false;
       $$('#s5opts .s5-opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
@@ -112,6 +113,7 @@
     function pick(k) {
       if (answered) return; answered = true;
       const it = items[i], q = it.q, ok = k === q.a;
+      const LET = (window.MASAR_LETTERS ? window.MASAR_LETTERS(it.id) : 'ABCD');
       if (ok) score++;
       const S = load(); S.mist = S.mist || {};
       const mk = it.id + '#' + it.qi;
@@ -121,7 +123,7 @@
       } else if (S.mist[mk]) delete S.mist[mk];
       save(S);
       $$('#s5opts .s5-opt').forEach((b, j) => { b.disabled = true; if (j === q.a) b.classList.add('ok'); else if (j === k) b.classList.add('no'); });
-      $('#s5fb').innerHTML = `<div class="s5-ex ${ok ? 'ok' : 'no'}"><b>${ok ? 'صح ✓' : 'الصح: ' + 'ABCD'[q.a]}</b>
+      $('#s5fb').innerHTML = `<div class="s5-ex ${ok ? 'ok' : 'no'}"><b>${ok ? 'صح ✓' : 'الصح: ' + LET[q.a]}</b>
         ${q.ex ? `<div class="en"><bdi dir="ltr">${esc(q.ex)}</bdi></div>` : ''}
         ${q.exAr ? `<div class="ar">${esc(q.exAr)}</div>` : ''}</div>
         <button class="btn s5-next" id="s5next">${i + 1 < items.length ? 'التالي' : 'شوف النتيجة'}</button>`;

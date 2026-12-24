@@ -4,6 +4,9 @@
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
   const qs = k => new URLSearchParams(location.search).get(k);
+  /* حروف الاختيارات: كل درس يقدر يحدد حروفه (مثلاً أ ب ج د) وإلا الافتراضي A B C D */
+  const LETTERS = id => ((typeof LESSONS !== 'undefined' && LESSONS[id] && LESSONS[id].letters) || 'ABCD');
+  window.MASAR_LETTERS = LETTERS;
 
   /* ---------------- store ---------------- */
   const KEY = 'masar.v1';
@@ -680,6 +683,7 @@
     const id = qs('id');
     const f = fileById(id) || fileById('anatomy-l7');
     const L = LESSONS[f.id];
+    const LET = LETTERS(f.id);
     const s = subj(f.subject);
     document.title = 'كويز · ' + f.title;
     $('#qhead').innerHTML = `<a class="back" href="lesson.html?subject=${f.subject}&id=${f.id}">→ ${f.title}</a>`;
@@ -703,7 +707,7 @@
           <h2><bdi dir="ltr">${q.q}</bdi></h2>
           <p class="qar"><bdi dir="rtl">${q.qAr}</bdi></p>
           <div id="opts">${q.opts.map((o, k) =>
-            `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
+            `<button class="opt" data-k="${k}"><span class="l">${LET[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
           <div id="fb"></div>
           <div class="qfoot"><span>الإجابة تظهر أول ما تختار</span><span id="nxt"></span></div>
         </div>`;
@@ -731,7 +735,7 @@
         else if (idx === k) b.classList.add('wrong');
       });
       $('#fb').innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}">
-        <b>${ok ? 'إجابة صحيحة' : 'الإجابة الصح: ' + 'ABCD'[q.a]}</b>
+        <b>${ok ? 'إجابة صحيحة' : 'الإجابة الصح: ' + LET[q.a]}</b>
         <div class="exen"><bdi dir="ltr">${q.ex}</bdi></div><div class="ar"><bdi dir="rtl">${q.exAr}</bdi></div></div>`;
       $('#nxt').innerHTML = `<button class="btn" id="nextBtn">${i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
       $('#nextBtn').onclick = () => { i++; paint(); };
@@ -855,6 +859,7 @@
     </div>`;
   }
   function wireQuickQuiz(f, L) {
+    const LET = LETTERS(f.id);
     const host = document.getElementById('qkBody');
     if (!host) return;
     const pick = JSON.parse(host.dataset.q);
@@ -874,7 +879,7 @@
       const q = Q[i];
       host.innerHTML = `<div class="qk-q"><span class="qk-n">${ar(i + 1)}/${ar(Q.length)}</span>
         <b><bdi dir="ltr">${q.q}</bdi></b><i><bdi dir="rtl">${q.qAr || ''}</bdi></i></div>
-        <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
+        <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l">${LET[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
       host.querySelectorAll('.qk-opt').forEach(b => b.onclick = () => {
         if (answered) return; answered = true;
         const k = +b.dataset.k, ok = k === q.a;
@@ -1318,7 +1323,7 @@
     function stopTimer() { if (tick) { clearInterval(tick); tick = null; } }
     function paint() {
       if (i >= Q.length) return finish();
-      const it = Q[i], q = it.q;
+      const it = Q[i], q = it.q, LET = LETTERS(it.id);
       host.innerHTML = `<div class="qcard run">
         <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
           <span>النتيجة ${ar(score)}</span>
@@ -1327,7 +1332,7 @@
         <div class="rq-src">${fileById(it.id) ? fileById(it.id).title : ''}</div>
         <h2><bdi dir="ltr">${q.q}</bdi></h2>
         <p class="qar"><bdi dir="rtl">${q.qAr || ''}</bdi></p>
-        <div id="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}"><span class="l">${'ABCD'[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
+        <div id="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}"><span class="l">${LET[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
         <div id="fb"></div>`;
       answered = false;
       host.querySelectorAll('.opt').forEach(b => b.onclick = () => pick(+b.dataset.k));
@@ -1344,7 +1349,7 @@
       save();
       host.querySelectorAll('.opt').forEach((b, j) => { b.disabled = true; if (j === q.a) b.classList.add('correct'); else if (j === k) b.classList.add('wrong'); });
       const fb = host.querySelector('#fb');
-      if (fb) fb.innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}"><b>${ok ? 'صح' : 'الصح: ' + 'ABCD'[q.a]}</b><div class="ar"><bdi dir="rtl">${q.exAr || q.ex || ''}</bdi></div></div>`;
+      if (fb) fb.innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}"><b>${ok ? 'صح' : 'الصح: ' + LETTERS(it.id)[q.a]}</b><div class="ar"><bdi dir="rtl">${q.exAr || q.ex || ''}</bdi></div></div>`;
       setTimeout(() => { i++; paint(); }, 650);
     }
     function finish() {

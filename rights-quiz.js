@@ -671,4 +671,5 @@
   L.titleAr = META.titleAr;
   L.detail = META.detail;
   L.quiz = QUIZ;
+  L.letters = 'أبجد';
 })();
