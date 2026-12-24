@@ -412,7 +412,7 @@
             <div class="mh-t"><b>خريطة المادة</b><span>${ar(doneN)} من ${ar(fs.length)} خلصتها</span></div>
             <div class="mh-bar"><i style="width:${pct}%;--c:${s.color}"></i></div>
           </div>` + groups.map(g => `<div class="mgroup">
-            <div class="mgt"><span>${g.label}</span><i>${ar(g.rows.filter(f => S.done[f.id]).length)}/${ar(g.rows.length)}</i></div>
+            <div class="mgt"><span>${g.label}</span><i><bdi dir="ltr">${ar(g.rows.filter(f => S.done[f.id]).length)}/${ar(g.rows.length)}</bdi></i></div>
             <div class="map">${g.rows.map(f => {
               const st = S.done[f.id] ? 'done' : (S.opened[f.id] ? 'open' : '');
               const lbl = st === 'done' ? '✓ خلصتها' : st === 'open' ? 'بدأتها' : 'لسه';
@@ -1009,13 +1009,13 @@
         const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
         rec.quick = Math.max(rec.quick || 0, p);
         S.quiz[f.id] = rec; save();
-        host.innerHTML = `<div class="qk-score"><b>${ar(score)}/${ar(Q.length)}</b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
+        host.innerHTML = `<div class="qk-score"><b><bdi dir="ltr">${ar(score)}/${ar(Q.length)}</bdi></b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
           <button class="btn ghost" id="qkAgain" style="width:100%;margin-top:10px">أعِد الكويز السريع</button>`;
         document.getElementById('qkAgain').onclick = () => { i = 0; score = 0; paint(); };
         return;
       }
       const q = Q[i];
-      host.innerHTML = `<div class="qk-q"><span class="qk-n">${ar(i + 1)}/${ar(Q.length)}</span>
+      host.innerHTML = `<div class="qk-q"><span class="qk-n"><bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
         <b><bdi dir="ltr">${q.q}</bdi></b><i><bdi dir="rtl">${q.qAr || ''}</bdi></i></div>
         <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l"${LST}>${LET[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
       host.querySelectorAll('.qk-opt').forEach(b => b.onclick = () => {
@@ -1418,7 +1418,7 @@
     return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} ملف</span></div>
       <div class="pb-total">
         <div><b>${totBlocks ? ar(Math.round(totGot / totBlocks * 100)) + '%' : '—'}</b><span>بلوكات فهمتها</span></div>
-        <div><b>${ar(openedN)}/${ar(fs.length)}</b><span>ملفات فتحتها</span></div>
+        <div><b><bdi dir="ltr">${ar(openedN)}/${ar(fs.length)}</bdi></b><span>ملفات فتحتها</span></div>
         <div><b>${totMist ? ar(totMist) : '—'}</b><span>أخطاء في الدفتر</span></div>
       </div>
       <div class="pb">${rows}</div>`;
@@ -1744,7 +1744,7 @@
         const pctv = x.n ? Math.round(x.score / x.n * 100) : 0;
         return `<div class="sess-r"><span class="sess-k">${KIND_AR[x.kind] || 'جلسة'}</span>
           <span class="sess-t">${f ? f.title : (x.id === 'all' ? 'كل المواد' : '')}</span>
-          <span class="sess-s">${ar(x.score)}/${ar(x.n)} · ${ar(pctv)}%</span>
+          <span class="sess-s"><bdi dir="ltr">${ar(x.score)}/${ar(x.n)}</bdi> · ${ar(pctv)}%</span>
           <span class="sess-d">${agoText(x.ts)}</span></div>`;
       }).join('')}</div>`;
   }
