@@ -1097,9 +1097,9 @@
      "S = KH + P"
     ],
     "optAr": [
-     "S = KH ÷ P",
+     "S = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>KH</span><span style='padding:0 4px'>P</span></span>",
      "S = KH × P",
-     "S = P ÷ KH",
+     "S = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>P</span><span style='padding:0 4px'>KH</span></span>",
      "S = KH + P"
     ],
     "a": 1,
@@ -1198,8 +1198,8 @@
      "مولات لكل كجم مذيب"
     ],
     "a": 0,
-    "ex": "% w/w = (mass of solute ÷ mass of solution) × 100.",
-    "exAr": "النسبة الوزنية = (كتلة المذاب ÷ كتلة المحلول) × ١٠٠."
+    "ex": "% w/w = (mass of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>mass</span></span> of solution) × 100.",
+    "exAr": "النسبة الوزنية = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>كتلة</span></span> المحلول) × ١٠٠."
    },
    {
     "q": "Volume percentage (% v/v) is based on:",
@@ -1328,7 +1328,7 @@
      "مولات لكل كجم مذيب",
      "مكافئات لكل لتر محلول",
      "جرامات لكل ١٠٠ مل محلول",
-     "مولات المكوّن ÷ مجموع المولات"
+     "مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> المولات"
     ],
     "a": 1,
     "ex": "Normality is the number of equivalents in one litre of solution.",
@@ -1344,7 +1344,7 @@
      "N = M squared"
     ],
     "optAr": [
-     "N = M ÷ n",
+     "N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>M</span><span style='padding:0 4px'>n</span></span>",
      "N = M × n",
      "N = M + n",
      "N = M²"
@@ -1420,14 +1420,14 @@
      "Equivalents per litre"
     ],
     "optAr": [
-     "مولات المكوّن ÷ مجموع المولات",
-     "كتلة المذاب ÷ الحجم",
+     "مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> المولات",
+     "كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>الحجم</span></span>",
      "مولات لكل لتر",
      "مكافئات لكل لتر"
     ],
     "a": 0,
     "ex": "Mole fraction = moles of the component over the total moles.",
-    "exAr": "الكسر المولي = مولات المكوّن ÷ مجموع مولات كل المكونات."
+    "exAr": "الكسر المولي = مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> مولات كل المكونات."
    },
    {
     "q": "The sum of mole fractions of all components in a mixture is:",
@@ -1479,8 +1479,8 @@
     "optAr": [
      "النسبة × ١٠⁶",
      "النسبة × ١٠⁹",
-     "مولات ÷ حجم",
-     "كتلة ÷ ١٠٠ جم"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مولات</span><span style='padding:0 4px'>حجم</span></span>",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>كتلة</span><span style='padding:0 4px'>١٠٠</span></span> جم"
     ],
     "a": 1,
     "ex": "Parts per billion multiplies the mass ratio by 10<sup>9</sup>.",
@@ -1597,8 +1597,8 @@
      "2.0"
     ],
     "a": 2,
-    "ex": "500 mL is 0.5 L, so M = 0.25 ÷ 0.5 = 0.50 M.",
-    "exAr": "٥٠٠ مل = ٠٫٥ لتر، وM = 0.25 ÷ 0.5 = 0.50."
+    "ex": "500 mL is 0.5 L, so M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.25</span><span style='padding:0 4px'>0.5</span></span> = 0.50 M.",
+    "exAr": "٥٠٠ مل = ٠٫٥ لتر، وM = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.25</span><span style='padding:0 4px'>0.5</span></span> = 0.50."
    },
    {
     "q": "A solution contains 0.30 mol solute in 0.75 kg solvent. Its molality is:",
@@ -1616,8 +1616,8 @@
      "2.50"
     ],
     "a": 1,
-    "ex": "m = 0.30 ÷ 0.75 = 0.40 mol/kg.",
-    "exAr": "المولالية = 0.30 ÷ 0.75 = 0.40."
+    "ex": "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.30</span><span style='padding:0 4px'>0.75</span></span> = 0.40 mol/kg.",
+    "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.30</span><span style='padding:0 4px'>0.75</span></span> = 0.40."
    },
    {
     "q": "A mixture contains 12 g solute and 188 g solvent. Its mass percentage is:",
@@ -1654,8 +1654,8 @@
      "٥٪"
     ],
     "a": 1,
-    "ex": "% w/v = (3 ÷ 150) × 100 = 2%.",
-    "exAr": "وزن/حجم = (3 ÷ 150) × 100 = 2٪."
+    "ex": "% w/v = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>150</span></span>) × 100 = 2%.",
+    "exAr": "وزن/حجم = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>150</span></span>) × 100 = 2٪."
    },
    {
     "q": "A mixture contains 3 mol A and 7 mol B. The mole fraction of A is:",
@@ -1673,8 +1673,8 @@
      "3.0"
     ],
     "a": 0,
-    "ex": "Mole fraction = 3 ÷ (3 + 7) = 0.30.",
-    "exAr": "الكسر المولي = 3 ÷ (3 + 7) = 0.30."
+    "ex": "Mole fraction = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>(3 + 7)</span></span> = 0.30.",
+    "exAr": "الكسر المولي = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>(3 + 7)</span></span> = 0.30."
    },
    {
     "q": "The dilution equation given in the lecture is:",
@@ -1688,7 +1688,7 @@
     "optAr": [
      "C1 + V1 = C2 + V2",
      "C1V1 = C2V2",
-     "C1 ÷ C2 = V1V2",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>C1</span><span style='padding:0 4px'>C2</span></span> = V1V2",
      "C1V2 = C2V1²"
     ],
     "a": 1,
@@ -1711,8 +1711,8 @@
      "١٠٠ مل"
     ],
     "a": 2,
-    "ex": "V1 = (0.10 × 100) ÷ 1.0 = 10 mL, then make up to 100 mL with water.",
-    "exAr": "الحجم = (0.10 × 100) ÷ 1.0 = ١٠ مل، وبعدين نكمّل بالماء لـ١٠٠ مل."
+    "ex": "V1 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.10 × 100)</span><span style='padding:0 4px'>1.0</span></span> = 10 mL, then make up to 100 mL with water.",
+    "exAr": "الحجم = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.10 × 100)</span><span style='padding:0 4px'>1.0</span></span> = ١٠ مل، وبعدين نكمّل بالماء لـ١٠٠ مل."
    },
    {
     "q": "When preparing a solution to a specified final volume, the correct procedure is to:",
@@ -1743,10 +1743,10 @@
      "M = density / molar mass"
     ],
     "optAr": [
-     "M = الكتلة المولية ÷ التركيز",
-     "M = التركيز (جم/لتر) ÷ الكتلة المولية",
+     "M = الكتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المولية</span><span style='padding:0 4px'>التركيز</span></span>",
+     "M = التركيز <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(جم/لتر)</span><span style='padding:0 4px'>الكتلة</span></span> المولية",
      "M = التركيز × الكتلة المولية",
-     "M = الكثافة ÷ الكتلة المولية"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الكثافة</span><span style='padding:0 4px'>الكتلة</span></span> المولية"
     ],
     "a": 1,
     "ex": "Divide the mass concentration by the molar mass.",
@@ -1768,8 +1768,8 @@
      "10.0"
     ],
     "a": 1,
-    "ex": "M = 5.85 ÷ 58.44 ≈ 0.100 M.",
-    "exAr": "المولارية = 5.85 ÷ 58.44 ≈ 0.100."
+    "ex": "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5.85</span><span style='padding:0 4px'>58.44</span></span> ≈ 0.100 M.",
+    "exAr": "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5.85</span><span style='padding:0 4px'>58.44</span></span> ≈ 0.100."
    },
    {
     "q": "Which volume should be used when calculating molarity?",
@@ -1806,8 +1806,8 @@
      "لترات"
     ],
     "a": 1,
-    "ex": "Molality = moles ÷ kg of solvent, so a volume will not do.",
-    "exAr": "المولالية = مول ÷ كجم مذيب، فالحجم مش مناسب."
+    "ex": "Molality = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>moles</span><span style='padding:0 4px'>kg</span></span> of solvent, so a volume will not do.",
+    "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مول</span><span style='padding:0 4px'>كجم</span></span> مذيب، فالحجم مش مناسب."
    },
    {
     "q": "Which concentration unit is most directly suited to preparing a reagent for a reaction?",

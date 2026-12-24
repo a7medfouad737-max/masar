@@ -1,5 +1,5 @@
 /* مسار — مراجعة مسائل الميكانيكا بالحل («راجع حلك»)
-   مفيش اختيارات ولا تصحيح تلقائي: المسألة، وبضغطة الحل كامل، وبعدها هو بيقول حلها صح ولا غلط.
+   بتضيف وضع «راجع حلك» لكل ملف أسئلة في المادة، من غير ما تلمس باقي البيانات في data.js.
    لازم تتحمّل بعد data.js وقبل app-c.js. */
 (function () {
   'use strict';
@@ -116,13 +116,13 @@
       "المحصلة = √(24.0² + 18.0²) = 30.0 نيوتن"
      ],
      [
-      "θ = tan⁻¹(18.0 ÷ 24.0) = 36.9°",
-      "الزاوية = tan⁻¹(18.0 ÷ 24.0) = 36.9 درجة"
+      "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>18.0</span><span style='padding:0 4px'>24.0</span></span>) = 36.9°",
+      "الزاوية = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>18.0</span><span style='padding:0 4px'>24.0</span></span>) = 36.9 درجة"
      ]
     ],
     "ans": "R = 30.0 N at 36.9° north of east",
-    "ex": "Perpendicular forces add by Pythagoras, and the angle comes from tan θ = Ry ÷ Rx.",
-    "exAr": "القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من tan = الرأسي ÷ الأفقي."
+    "ex": "Perpendicular forces add by Pythagoras, and the angle comes from tan θ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>Ry</span><span style='padding:0 4px'>Rx.</span></span>",
+    "exAr": "القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من tan = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الرأسي</span><span style='padding:0 4px'>الأفقي.</span></span>"
    },
    {
     "q": "An inclined force and a horizontal force",
@@ -170,7 +170,7 @@
       "المقدار = √(16.0² + 12.0²) = 20.0 نيوتن"
      ],
      [
-      "α = tan⁻¹(12.0 ÷ 16.0) = 36.9°",
+      "α = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12.0</span><span style='padding:0 4px'>16.0</span></span>) = 36.9°",
       "الزاوية = 36.9 درجة"
      ]
     ],
@@ -289,7 +289,7 @@
       "ΣFy = الشد sin 40° − 80.0 = 0"
      ],
      [
-      "T = 80.0 ÷ sin 40° = 124 N",
+      "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>80.0</span><span style='padding:0 4px'>sin</span></span> 40° = 124 N",
       "الشد = 124 نيوتن"
      ],
      [
@@ -324,7 +324,7 @@
       "ΣFy = 2 الشد sin 35° − 150 = 0"
      ],
      [
-      "T = 150 ÷ (2 sin 35°) = 131 N",
+      "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>(2 sin 35°)</span></span> = 131 N",
       "الشد = 131 نيوتن"
      ]
     ],
@@ -343,7 +343,7 @@
       "ΣFx: −TL cos 20° + TR cos 50° = 0"
      ],
      [
-      "TR = (cos 20° ÷ cos 50°) TL = 1.46 TL",
+      "TR = (cos <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20°</span><span style='padding:0 4px'>cos</span></span> 50°) TL = 1.46 TL",
       "TR = 1.46 × TL"
      ],
      [
@@ -444,7 +444,7 @@
       "أقصى وزن = 2 × 180 × sin 25° = 152 نيوتن"
      ],
      [
-      "mmax = 152.14 ÷ 9.81 = 15.5 kg",
+      "mmax = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>152.14</span><span style='padding:0 4px'>9.81</span></span> = 15.5 kg",
       "أقصى كتلة = 15.5 كجم"
      ]
     ],
@@ -519,7 +519,7 @@
       "مقدار الإزاحة = √(4.00² + 3.00²) = 5.00 متر"
      ],
      [
-      "θ = tan⁻¹(3.00 ÷ 4.00) = 36.9° north of east",
+      "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3.00</span><span style='padding:0 4px'>4.00</span></span>) = 36.9° north of east",
       "الزاوية = 36.9 درجة شمال الشرق"
      ]
     ],
@@ -538,7 +538,7 @@
       "المسافة = 6.00 متر"
      ],
      [
-      "Average speed = 6.00 ÷ 8.00 = 0.750 m/s",
+      "Average speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6.00</span><span style='padding:0 4px'>8.00</span></span> = 0.750 m/s",
       "السرعة المتوسطة = 0.750 م/ث"
      ],
      [
@@ -630,7 +630,7 @@
       "المقدار = 30.0 نيوتن"
      ],
      [
-      "θ = tan⁻¹(18.0 ÷ 24.0) = 36.9° below the leftward horizontal",
+      "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>18.0</span><span style='padding:0 4px'>24.0</span></span>) = 36.9° below the leftward horizontal",
       "الزاوية = 36.9 درجة تحت الأفق الأيسر"
      ]
     ],
@@ -718,7 +718,7 @@
       "المحصلة = 53.0 نيوتن"
      ],
      [
-      "θ = tan⁻¹(28.0 ÷ 45.0) = 31.9° north of east",
+      "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>28.0</span><span style='padding:0 4px'>45.0</span></span>) = 31.9° north of east",
       "الزاوية = 31.9 درجة شمال الشرق"
      ]
     ],
@@ -741,7 +741,7 @@
       "المحصلة +10.0 و+43.30 نيوتن"
      ],
      [
-      "R = √(10.0² + 43.30²) = 44.4 N, θ = tan⁻¹(43.30 ÷ 10.0) = 77.0°",
+      "R = √(10.0² + 43.30²) = 44.4 N, θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>43.30</span><span style='padding:0 4px'>10.0</span></span>) = 77.0°",
       "المحصلة 44.4 نيوتن والزاوية 77.0 درجة"
      ],
      [
@@ -929,7 +929,7 @@
       "(أ) العزم = −20.0 نيوتن·متر"
      ],
      [
-      "(b) F = 30.0 ÷ 0.250 = 120 N downward",
+      "(b) F = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>30.0</span><span style='padding:0 4px'>0.250</span></span> = 120 N downward",
       "(ب) القوة = 120 نيوتن لتحت"
      ]
     ],
@@ -1229,11 +1229,11 @@
       "الإزاحة = +7.00 متر شرقًا"
      ],
      [
-      "Average speed = 17.0 ÷ 14.0 = 1.21 m/s",
+      "Average speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>17.0</span><span style='padding:0 4px'>14.0</span></span> = 1.21 m/s",
       "السرعة المتوسطة = 1.21 م/ث"
      ],
      [
-      "Average velocity = 7.00 ÷ 14.0 = 0.500 m/s east",
+      "Average velocity = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7.00</span><span style='padding:0 4px'>14.0</span></span> = 0.500 m/s east",
       "السرعة المتجهة = 0.500 م/ث شرقًا"
      ]
     ],
@@ -1260,7 +1260,7 @@
       "المحصلة = 49.9 نيوتن"
      ],
      [
-      "θ = tan⁻¹(35.0 ÷ 35.62) = 44.5°",
+      "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>35.0</span><span style='padding:0 4px'>35.62</span></span>) = 44.5°",
       "الزاوية = 44.5 درجة"
      ]
     ],
@@ -1431,12 +1431,12 @@
     "img": "q3-rotor.jpg",
     "steps": [
      [
-      "f = 1,200 ÷ 60 = 20 Hz",
-      "التردد = 1200 ÷ 60 = 20 هرتز"
+      "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>200</span><span style='padding:0 4px'>60</span></span> = 20 Hz",
+      "التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1200</span><span style='padding:0 4px'>60</span></span> = 20 هرتز"
      ],
      [
-      "T = 1 ÷ 20 = 0.050 s",
-      "الزمن الدوري = 1 ÷ 20 = 0.050 ثانية"
+      "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 s",
+      "الزمن الدوري = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 ثانية"
      ]
     ],
     "ans": "f = 20 Hz · T = 0.050 s",
@@ -1496,8 +1496,8 @@
     "img": "q3-rotor.jpg",
     "steps": [
      [
-      "F = m v squared ÷ r = 0.020(25) ÷ 0.10",
-      "القوة = 0.020 × 25 ÷ 0.10"
+      "F = m v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> = 0.020<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(25)</span><span style='padding:0 4px'>0.10</span></span>",
+      "القوة = 0.020 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>25</span><span style='padding:0 4px'>0.10</span></span>"
      ],
      [
       "F = 5.0 N",
@@ -1519,7 +1519,7 @@
     "img": "q3-rotor.jpg",
     "steps": [
      [
-      "f = 1,800 ÷ 60 = 30 Hz",
+      "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>800</span><span style='padding:0 4px'>60</span></span> = 30 Hz",
       "التردد = 30 هرتز"
      ],
      [
@@ -1546,11 +1546,11 @@
     "img": "q3-rotor.jpg",
     "steps": [
      [
-      "f = 900 ÷ 60 = 15 Hz",
+      "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>900</span><span style='padding:0 4px'>60</span></span> = 15 Hz",
       "التردد = 15 هرتز"
      ],
      [
-      "T = 1 ÷ 15 s = 0.0667 s",
+      "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>15</span></span> s = 0.0667 s",
       "الزمن الدوري = 0.0667 ثانية"
      ],
      [
@@ -1588,8 +1588,8 @@
     "img": "q3-rotor.jpg",
     "steps": [
      [
-      "a = v squared ÷ r = 36 ÷ 0.30",
-      "العجلة = 36 ÷ 0.30"
+      "a = v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>36</span><span style='padding:0 4px'>0.30</span></span>",
+      "العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>36</span><span style='padding:0 4px'>0.30</span></span>"
      ],
      [
       "a = 120 m/s²",
@@ -1611,7 +1611,7 @@
     "img": "q3-rotor.jpg",
     "steps": [
      [
-      "f = 1,500 ÷ 60 = 25 Hz and v = 2 pi r f = 18.85 m/s",
+      "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>60</span></span> = 25 Hz and v = 2 pi r f = 18.85 m/s",
       "التردد = 25 هرتز والسرعة = 18.85"
      ],
      [
@@ -1642,11 +1642,11 @@
       "العجلة بتتناسب مع مربع التردد، فالنسبة هي مربع نسبة الترددين"
      ],
      [
-      "ratio = (15 ÷ 10) squared = 2.25",
-      "النسبة = (15 ÷ 10) تربيع = 2.25"
+      "ratio = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>10</span></span>) squared = 2.25",
+      "النسبة = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>10</span></span>) تربيع = 2.25"
      ]
     ],
-    "ans": "aB ÷ aA = 2.25, so the acceleration rises by 125%",
+    "ans": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>aB</span><span style='padding:0 4px'>aA</span></span> = 2.25, so the acceleration rises by 125%",
     "ex": "A ratio of 2.25 means the value grew by 1.25, which is 125%.",
     "exAr": "نسبة 2.25 معناها إن القيمة زادت 1.25 يعني 125%."
    },
@@ -1676,15 +1676,15 @@
     "img": "q3-scaling.jpg",
     "steps": [
      [
-      "a = v squared ÷ r at a fixed v",
-      "العجلة = مربع السرعة ÷ نصف القطر عند سرعة ثابتة"
+      "a = v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> at a fixed v",
+      "العجلة = مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر عند سرعة ثابتة"
      ],
      [
       "Doubling r halves the acceleration",
       "مضاعفة نصف القطر بتنصّف العجلة"
      ]
     ],
-    "ans": "aB ÷ aA = 1/2: the acceleration halves when the radius doubles",
+    "ans": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>aB</span><span style='padding:0 4px'>aA</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>2</span></span>: the acceleration halves when the radius doubles",
     "ex": "The radius sits under the line, so a bigger radius means a gentler turn.",
     "exAr": "نصف القطر في المقام، فنصف قطر أكبر يعني لفة أهدى."
    },
@@ -1703,7 +1703,7 @@
       "الاتنين بيتناسبوا مع نصف القطر، فالاتنين بيتضاعفوا"
      ]
     ],
-    "ans": "vB ÷ vA = 2 and aB ÷ aA = 2",
+    "ans": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>vB</span><span style='padding:0 4px'>vA</span></span> = 2 and <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>aB</span><span style='padding:0 4px'>aA</span></span> = 2",
     "ex": "At a fixed frequency the radius is the only thing changing, and both formulas carry it once.",
     "exAr": "عند تردد ثابت نصف القطر هو المتغير الوحيد، والقانونين فيهم نصف القطر مرة واحدة."
    },
@@ -1733,8 +1733,8 @@
     "img": "q3-scaling.jpg",
     "steps": [
      [
-      "f = 1 ÷ T, so the frequency halves",
-      "التردد = 1 ÷ الزمن، فبيقل للنص"
+      "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>T</span></span>, so the frequency halves",
+      "التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>الزمن،</span></span> فبيقل للنص"
      ],
      [
       "Speed halves with it",
@@ -1756,15 +1756,15 @@
     "img": "q3-scaling.jpg",
     "steps": [
      [
-      "F = m v squared ÷ r",
-      "القوة = الكتلة × مربع السرعة ÷ نصف القطر"
+      "F = m v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span>",
+      "القوة = الكتلة × مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر"
      ],
      [
       "v triples, so F goes up nine times",
       "السرعة بتتلات، فالقوة بتزيد تسع مرات"
      ]
     ],
-    "ans": "FB ÷ FA = 9",
+    "ans": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>FB</span><span style='padding:0 4px'>FA</span></span> = 9",
     "ex": "The force follows the square of the speed, so three times the speed is nine times the force.",
     "exAr": "القوة بتتبع مربع السرعة، فتلات أضعاف السرعة = تسع أضعاف القوة."
    },

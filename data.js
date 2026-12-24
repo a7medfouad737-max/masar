@@ -3000,8 +3000,8 @@ const LESSONS = {
     "opts": ["0.25 kg/m³", "4 kg/m³", "36 kg/m³", "12 kg/m³"],
     "optAr": ["0.25 كجم لكل متر مكعب", "4 كجم لكل متر مكعب", "36 كجم لكل متر مكعب", "12 كجم لكل متر مكعب"],
     "a": 0,
-    "ex": "Density is mass over volume: 3 ÷ 12 = 0.25 kg/m³.",
-    "exAr": "الكثافة كتلة على حجم: 3 ÷ 12 = 0.25."
+    "ex": "Density is mass over volume: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>12</span></span> = 0.25 kg/m³.",
+    "exAr": "الكثافة كتلة على حجم: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>12</span></span> = 0.25."
    },
    {
     "q": "A pot of water boils on a stove with no lid. Which type of system is it?",
@@ -3276,7 +3276,7 @@ const LESSONS = {
     "q": "A metal rod of length L is heated by ΔT. Its change in length is...",
     "qAr": "قضيب معدني طوله L اتسخّن بمقدار ΔT. التغير في طوله...",
     "opts": ["α L ΔT", "α L / ΔT", "α ΔT / L", "mcΔT"],
-    "optAr": ["α L ΔT", "α L ÷ ΔT", "α ΔT ÷ L", "mcΔT"],
+    "optAr": ["α L ΔT", "α <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>L</span><span style='padding:0 4px'>ΔT</span></span>", "α <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>ΔT</span><span style='padding:0 4px'>L</span></span>", "mcΔT"],
     "a": 0,
     "ex": "Linear expansion is ΔL = α L ΔT.",
     "exAr": "التمدد الطولي ΔL = α L ΔT."
@@ -3432,10 +3432,10 @@ const LESSONS = {
     "t": "steps",
     "items": [
      ["An object 4 cm tall is 30 cm from a thin lens with f = 10 cm. Write the equation: 1/f = 1/do + 1/di.", "جسم ارتفاعه 4 سم على بعد 30 سم من عدسة رقيقة بعدها البؤري 10 سم. اكتب المعادلة: 1/f = 1/do + 1/di."],
-     ["Put in the numbers: 1/10 = 1/30 + 1/di.", "عوّض بالأرقام: 1/10 = 1/30 + 1/di."],
-     ["Move 1/30 across: 1/di = 1/10 - 1/30 = 2/30.", "انقل 1/30 للناحية التانية: 1/di = 1/10 - 1/30 = 2/30."],
+     ["Put in the numbers: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + 1/di.", "عوّض بالأرقام: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + 1/di."],
+     ["Move <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> across: 1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30.", "انقل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> للناحية التانية: 1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30."],
      ["Flip it: di = 15 cm, so the image is real and on the other side.", "اقلب الكسر: di = 15 سم، يعني الصورة حقيقية وعلى الناحية التانية."],
-     ["Magnification: M = -di/do = -15/30 = -0.5, so the image is inverted and half size.", "التكبير: M = -di/do = -15/30 = -0.5، يعني الصورة مقلوبة ونص الحجم."]
+     ["Magnification: M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5, so the image is inverted and half size.", "التكبير: M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5، يعني الصورة مقلوبة ونص الحجم."]
     ]
    },
    {
@@ -3561,8 +3561,8 @@ const LESSONS = {
     "opts": ["10 cm", "15 cm", "20 cm", "40 cm"],
     "optAr": ["10 سم", "15 سم", "20 سم", "40 سم"],
     "a": 1,
-    "ex": "1/di = 1/10 - 1/30 = 2/30, so di = 15 cm.",
-    "exAr": "1/di = 1/10 - 1/30 = 2/30، يعني di = 15 سم."
+    "ex": "1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>30</span></span>, so di = 15 cm.",
+    "exAr": "1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>30</span></span>، يعني di = 15 سم."
    },
    {
     "q": "With do = 30 cm and di = 15 cm, the magnification M is...",
@@ -3570,8 +3570,8 @@ const LESSONS = {
     "opts": ["+0.5", "-0.5", "-2", "+2"],
     "optAr": ["+0.5", "-0.5", "-2", "+2"],
     "a": 1,
-    "ex": "M = -di/do = -15/30 = -0.5: inverted and half size.",
-    "exAr": "M = -di/do = -15/30 = -0.5: مقلوبة ونص الحجم."
+    "ex": "M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5: inverted and half size.",
+    "exAr": "M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5: مقلوبة ونص الحجم."
    },
    {
     "q": "For an object beyond 2F of a convex lens, the image is...",
@@ -3670,8 +3670,8 @@ const LESSONS = {
    },
    {
     "t": "text",
-    "en": "Rearranged, the specific heat of the metal is C metal = (m water × C water × (T mixture − T water)) ÷ (m metal × (T metal − T mixture)). Three temperatures and two masses are all you need.",
-    "ar": "بعد الترتيب، السعة الحرارية للمعدن هي C metal = (m water × C water × (T mixture − T water)) ÷ (m metal × (T metal − T mixture)). تلات درجات حرارة وكتلتين وخلاص."
+    "en": "Rearranged, the specific heat of the metal is C metal = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(m water × C water × (T mixture − T water))</span><span style='padding:0 4px'>(m metal × (T metal − T mixture))</span></span>. Three temperatures and two masses are all you need.",
+    "ar": "بعد الترتيب، السعة الحرارية للمعدن هي C metal = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(m water × C water × (T mixture − T water))</span><span style='padding:0 4px'>(m metal × (T metal − T mixture))</span></span>. تلات درجات حرارة وكتلتين وخلاص."
    },
    {
     "t": "h",
@@ -4062,8 +4062,8 @@ const LESSONS = {
    },
    {
     "t": "text",
-    "en": "Doubling the turns doubles the work, and the heat follows: T2 − T1 = W ÷ (c·m), and c·m = 385 × 0.64 = 246.4 J per °C.",
-    "ar": "لو ضاعفنا اللفات الشغل بيتضاعف، والحرارة بتتبعه: T2 − T1 = W ÷ (c·m)، و c·m = 385 × 0.64 = 246.4 جول لكل درجة."
+    "en": "Doubling the turns doubles the work, and the heat follows: T2 − T1 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span>, and c·m = 385 × 0.64 = 246.4 J per °C.",
+    "ar": "لو ضاعفنا اللفات الشغل بيتضاعف، والحرارة بتتبعه: T2 − T1 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span>، و c·m = 385 × 0.64 = 246.4 جول لكل درجة."
    }
   ],
   "mistakes": [
@@ -4129,8 +4129,8 @@ const LESSONS = {
     "opts": ["5.39 °C", "1.35 °C", "2.70 °C", "10.8 °C"],
     "optAr": ["5.39 درجة", "1.35 درجة", "2.70 درجة", "10.8 درجة"],
     "a": 0,
-    "ex": "T2 − T1 = W ÷ (c·m) with c·m = 246.4 J per °C.",
-    "exAr": "T2 − T1 = W ÷ (c·m) و c·m = 246.4 جول لكل درجة."
+    "ex": "T2 − T1 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span> with c·m = 246.4 J per °C.",
+    "exAr": "T2 − T1 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span> و c·m = 246.4 جول لكل درجة."
    },
    {
     "q": "What does the plastic band do?",
@@ -4205,8 +4205,8 @@ const LESSONS = {
     [
      "★★ Least count of the spherometer",
      "أقل قراية للسبيروميتر",
-     "1 mm ÷ 100 divisions = 0.01 mm.",
-     "1 مم ÷ 100 قسمة = 0.01 مم."
+     "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> divisions = 0.01 mm.",
+     "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> قسمة = 0.01 مم."
     ]
    ]
   },
@@ -4290,23 +4290,23 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
-     "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)"
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (ارتفاع حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>انخفاض</span></span> حرارة المعدن)"
     ],
     [
      "B",
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
-     "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط"
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>metal</sub></span><span style='padding:0 4px'>m<sub>water</sub></span></span>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المعدن</span><span style='padding:0 4px'>كتلة</span></span> المية) × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>حرارة</span></span> الخليط"
     ],
     [
      "C",
-     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
-     "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)"
+     "c<sub>metal</sub> = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>T<sub>mixture</sub></span><span style='padding:0 4px'>T<sub>water</sub></span></span>)",
+     "c المعدن = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الخليط</span><span style='padding:0 4px'>حرارة</span></span> المية)"
     ],
     [
      "D",
      "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)",
-     "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
+     "c المعدن = c المية × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>(حرارة الخليط − حرارة المية)</span></span>"
     ]
    ],
    "a": "A",
@@ -4564,7 +4564,7 @@ const LESSONS = {
     [
      "D",
      "W = 2 · π · r · (F2 + F1) / n",
-     "الشغل = 2 باي × نصف القطر × مجموع القوتين ÷ اللفات"
+     "الشغل = 2 باي × نصف القطر × مجموع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>القوتين</span><span style='padding:0 4px'>اللفات</span></span>"
     ]
    ],
    "a": "A",
@@ -4723,8 +4723,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m), so it doubles too: 50 → 100 turns gave 332 → 664 J.",
-   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span>, so it doubles too: 50 → 100 turns gave 332 → 664 J.",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>(c × الكتلة)</span></span> فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
   },
   {
    "t": "qa",
@@ -4807,22 +4807,22 @@ const LESSONS = {
     [
      "A",
      "R = (a² / 2h) + (h / 2)",
-     "R = (a² ÷ 2h) + (h ÷ 2)"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
      "B",
      "R = (a / 2h) + h²",
-     "R = (a ÷ 2h) + h²"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²"
     ],
     [
      "C",
      "R = (2a² / h) − (h / 2)",
-     "R = (2a² ÷ h) − (h ÷ 2)"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
      "D",
      "R = a² · h / 2",
-     "R = a² × h ÷ 2"
+     "R = a² × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>"
     ]
    ],
    "a": "A",
@@ -4833,7 +4833,7 @@ const LESSONS = {
    "t": "qa",
    "n": 20,
    "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
-   "qAr": "في قانون R = (a² ÷ 2h) + (h ÷ 2)، المعامل (a) بيمثل إيه هندسيًا؟",
+   "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
    "opts": [
     [
      "A",
@@ -4981,8 +4981,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "Least count = pitch ÷ number of divisions = 1 mm ÷ 100 = 0.01 mm.",
-   "exAr": "أقل قراية = خطوة السلك ÷ عدد الأقسام = 1 مم ÷ 100 = 0.01 مم."
+   "ex": "Least count = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>pitch</span><span style='padding:0 4px'>number</span></span> of divisions = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm.",
+   "exAr": "أقل قراية = خطوة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السلك</span><span style='padding:0 4px'>عدد</span></span> الأقسام = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم."
   },
   {
    "t": "qa",
@@ -5038,7 +5038,7 @@ const LESSONS = {
      "حرارة المعدن = حرارة المية"
     ],
     [
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mix</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mix</sub>)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mix</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mix</sub>)]",
      "Solve for the metal",
      "حل المعادلة للمعدن",
      "c المعدن لوحدها في ناحية"
@@ -5068,7 +5068,7 @@ const LESSONS = {
      "قانون السبيروميتر"
     ],
     [
-     "1 mm ÷ 100 = 0.01 mm",
+     "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm",
      "Least count",
      "أقل قراية",
      "دقة الجهاز"
@@ -5104,8 +5104,8 @@ const LESSONS = {
     [
      "Spherometer",
      "السبيروميتر",
-     "1 mm per revolution ÷ 100 divisions = 0.01 mm; a is the centre-to-leg distance.",
-     "1 مم للفة ÷ 100 قسمة = 0.01 مم، و a من المركز لرجل واحدة."
+     "1 mm per <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>revolution</span><span style='padding:0 4px'>100</span></span> divisions = 0.01 mm; a is the centre-to-leg distance.",
+     "1 مم <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>للفة</span><span style='padding:0 4px'>100</span></span> قسمة = 0.01 مم، و a من المركز لرجل واحدة."
     ]
    ]
   },
@@ -5172,8 +5172,8 @@ const LESSONS = {
   ],
   [
    "Least count",
-   "1 mm ÷ 100 divisions = 0.01 mm, not 0.1 mm.",
-   "1 مم ÷ 100 = 0.01 مم، مش 0.1."
+   "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> divisions = 0.01 mm, not 0.1 mm.",
+   "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم، مش 0.1."
   ]
  ],
  "flash": [
@@ -5203,9 +5203,9 @@ const LESSONS = {
   ],
   [
    "Least count of the spherometer?",
-   "1 mm ÷ 100 divisions = 0.01 mm.",
+   "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> divisions = 0.01 mm.",
    "أقل قراية للسبيروميتر؟",
-   "1 مم ÷ 100 قسمة = 0.01 مم."
+   "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> قسمة = 0.01 مم."
   ]
  ],
  "quiz": [
@@ -5358,8 +5358,8 @@ const LESSONS = {
     "0.1 مم"
    ],
    "a": 1,
-   "ex": "Least count = pitch ÷ divisions = 1 ÷ 100 = 0.01 mm.",
-   "exAr": "أقل قراية = الخطوة ÷ الأقسام = 1 ÷ 100 = 0.01 مم."
+   "ex": "Least count = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>pitch</span><span style='padding:0 4px'>divisions</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>100</span></span> = 0.01 mm.",
+   "exAr": "أقل قراية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الخطوة</span><span style='padding:0 4px'>الأقسام</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>100</span></span> = 0.01 مم."
   },
   {
    "q": "In Section 1, the water and each metal block have masses of…",
@@ -5396,8 +5396,8 @@ const LESSONS = {
     "الاتنين يتضاعفوا"
    ],
    "a": 3,
-   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m) doubles with it.",
-   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف معاه."
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span> doubles with it.",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>(c × الكتلة)</span></span> فبتتضاعف معاه."
   }
  ]
 },
@@ -5423,8 +5423,8 @@ const LESSONS = {
      "التوالي بيجمع: المقاومات بتتجمع"
     ],
     [
-     "Parallel adds inverses: 1/R = 1/R1 + 1/R2, and two in parallel = a·b ÷ (a + b)",
-     "التوازي بيقلب: مقلوب المكافئة = مجموع المقلوبات، واتنين توازي = حاصل الضرب ÷ المجموع"
+     "Parallel adds inverses: 1/R = 1/R1 + 1/R2, and two in parallel = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a·b</span><span style='padding:0 4px'>(a + b)</span></span>",
+     "التوازي بيقلب: مقلوب المكافئة = مجموع المقلوبات، واتنين توازي = حاصل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الضرب</span><span style='padding:0 4px'>المجموع</span></span>"
     ],
     [
      "Bridge balance test: if R1/R3 = R2/R4 the middle resistor carries no current, so drop it",
@@ -5476,9 +5476,9 @@ const LESSONS = {
     ],
     [
      "Two in parallel",
-     "x = a·b ÷ (a + b), the product over the sum",
+     "x = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a·b</span><span style='padding:0 4px'>(a + b)</span></span>, the product over the sum",
      "اتنين توازي",
-     "حاصل الضرب ÷ المجموع"
+     "حاصل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الضرب</span><span style='padding:0 4px'>المجموع</span></span>"
     ],
     [
      "Balanced bridge",
@@ -5532,16 +5532,16 @@ const LESSONS = {
    "img": "q2c-p1.jpg",
    "steps": [
     [
-     "Balance test: R1 / R3 = 12 / 6 = 2 and R2 / R4 = 6 / 3 = 2.",
-     "اختبار الاتزان: 12 ÷ 6 = 2 وكمان 6 ÷ 3 = 2، يبقى القنطرة متزنة."
+     "Balance test: R1 / R3 = 12 / 6 = 2 and R2 / R4 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6</span><span style='padding:0 4px'>3</span></span> = 2.",
+     "اختبار الاتزان: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12</span><span style='padding:0 4px'>6</span></span> = 2 وكمان <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6</span><span style='padding:0 4px'>3</span></span> = 2، يبقى القنطرة متزنة."
     ],
     [
      "Balanced bridge means no current in R5 = 10 Ω, so drop it.",
      "القنطرة المتزنة معناها مفيش تيار في R5 = 10 أوم، فبنشيلها."
     ],
     [
-     "Top 12 + 6 = 18 parallel bottom 6 + 3 = 9, so 18 × 9 / 27 = 6 Ω.",
-     "العلوي 12 + 6 = 18 والتحتاني 6 + 3 = 9، والتوازي 18 × 9 ÷ 27 = 6 أوم."
+     "Top 12 + 6 = 18 parallel bottom 6 + 3 = 9, so 18 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9</span><span style='padding:0 4px'>27</span></span> = 6 Ω.",
+     "العلوي 12 + 6 = 18 والتحتاني 6 + 3 = 9، والتوازي 18 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9</span><span style='padding:0 4px'>27</span></span> = 6 أوم."
     ]
    ],
    "ansText": "B — 6.0 Ω"
@@ -5584,8 +5584,8 @@ const LESSONS = {
      "والمفتاح مفتوح: فرع الـ12 أوم مقطوع، يبقى 4 + 6 + 3 = 13 أوم."
     ],
     [
-     "K closed: 6 Ω parallel 12 Ω = 6 × 12 / 18 = 4 Ω.",
-     "والمفتاح مقفول: 6 مع 12 توازي = 6 × 12 ÷ 18 = 4 أوم."
+     "K closed: 6 Ω parallel 12 Ω = 6 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12</span><span style='padding:0 4px'>18</span></span> = 4 Ω.",
+     "والمفتاح مقفول: 6 مع 12 توازي = 6 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12</span><span style='padding:0 4px'>18</span></span> = 4 أوم."
     ],
     [
      "Add the series parts: 4 + 4 + 3 = 11 Ω.",
@@ -5628,8 +5628,8 @@ const LESSONS = {
    "img": "q2c-p3.jpg",
    "steps": [
     [
-     "The three branches: 1/15 + 1/10 + 1/30 = 6/30, so 5 Ω.",
-     "التلات فروع: 1/15 + 1/10 + 1/30 = 6/30، يبقى 5 أوم."
+     "The three branches: 1/15 + 1/10 + 1/30 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6</span><span style='padding:0 4px'>30</span></span>, so 5 Ω.",
+     "التلات فروع: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>15</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6</span><span style='padding:0 4px'>30</span></span>، يبقى 5 أوم."
     ],
     [
      "That block sits in series with R_in and R_out.",
@@ -5773,15 +5773,15 @@ const LESSONS = {
    "steps": [
     [
      "Symmetry: 10 / 10 = 10 / 10, so the bridge is balanced.",
-     "التماثل: 10 ÷ 10 = 10 ÷ 10، يبقى القنطرة متزنة."
+     "التماثل: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>10،</span></span> يبقى القنطرة متزنة."
     ],
     [
      "No current in the 5 Ω bridge resistor, so drop it.",
      "مفيش تيار في مقاومة القنطرة 5 أوم، فبنشيلها."
     ],
     [
-     "(10 + 10) parallel (10 + 10) = 20 × 20 / 40 = 10 Ω.",
-     "(10 + 10) توازي (10 + 10) = 20 × 20 ÷ 40 = 10 أوم."
+     "(10 + 10) parallel (10 + 10) = 20 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>40</span></span> = 10 Ω.",
+     "(10 + 10) توازي (10 + 10) = 20 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>40</span></span> = 10 أوم."
     ]
    ],
    "ansText": "B — 10.0 Ω"
@@ -5830,16 +5830,16 @@ const LESSONS = {
    "img": "q2c-p7.jpg",
    "steps": [
     [
-     "Balance test: L1 / L3 = 12 / 6 = 2 and L2 / L4 = 6 / 3 = 2.",
-     "اختبار الاتزان: 12 ÷ 6 = 2 وكمان 6 ÷ 3 = 2."
+     "Balance test: L1 / L3 = 12 / 6 = 2 and L2 / L4 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6</span><span style='padding:0 4px'>3</span></span> = 2.",
+     "اختبار الاتزان: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12</span><span style='padding:0 4px'>6</span></span> = 2 وكمان <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6</span><span style='padding:0 4px'>3</span></span> = 2."
     ],
     [
      "Balanced, so L5 = 10 mH carries no current; drop it.",
      "متزنة، يبقى L5 = 10 mH مفيش تيار فيها؛ بنشيلها."
     ],
     [
-     "(12 + 6) parallel (6 + 3) = 18 × 9 / 27 = 6 mH.",
-     "(12 + 6) توازي (6 + 3) = 18 × 9 ÷ 27 = 6 mH."
+     "(12 + 6) parallel (6 + 3) = 18 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9</span><span style='padding:0 4px'>27</span></span> = 6 mH.",
+     "(12 + 6) توازي (6 + 3) = 18 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9</span><span style='padding:0 4px'>27</span></span> = 6 mH."
     ]
    ],
    "ansText": "B — 6.0 mH"
@@ -5879,7 +5879,7 @@ const LESSONS = {
    "steps": [
     [
      "Three equal coils in parallel: 40 / 3 = 13.33 mH.",
-     "تلات ملفات متساوية توازي: 40 ÷ 3 = 13.33 mH."
+     "تلات ملفات متساوية توازي: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>40</span><span style='padding:0 4px'>3</span></span> = 13.33 mH."
     ],
     [
      "The group is in series with L4 = 12 mH.",
@@ -5931,7 +5931,7 @@ const LESSONS = {
     ],
     [
      "So 30 · Lx / (30 + Lx) = 12, giving 30 Lx = 360 + 12 Lx.",
-     "يبقى 30 × Lx ÷ (30 + Lx) = 12، ومنها 30 Lx = 360 + 12 Lx."
+     "يبقى 30 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>Lx</span><span style='padding:0 4px'>(30 + Lx)</span></span> = 12، ومنها 30 Lx = 360 + 12 Lx."
     ],
     [
      "18 Lx = 360, so Lx = 20 mH.",
@@ -5978,8 +5978,8 @@ const LESSONS = {
      "والمفتاح مفتوح: L3 خارج الدائرة، يبقى 0.1 + 0.6 + 0.1 = 0.8 H."
     ],
     [
-     "K closed: 0.6 parallel 0.3 = 0.6 × 0.3 / 0.9 = 0.2 H.",
-     "والمفتاح مقفول: 0.6 مع 0.3 توازي = 0.6 × 0.3 ÷ 0.9 = 0.2 H."
+     "K closed: 0.6 parallel 0.3 = 0.6 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.3</span><span style='padding:0 4px'>0.9</span></span> = 0.2 H.",
+     "والمفتاح مقفول: 0.6 مع 0.3 توازي = 0.6 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.3</span><span style='padding:0 4px'>0.9</span></span> = 0.2 H."
     ],
     [
      "Series again: 0.1 + 0.2 + 0.1 = 0.4 H.",
@@ -6026,8 +6026,8 @@ const LESSONS = {
      "الملفين النازلين على نفس الخط السفلي: 30 + 20 = 50 mH."
     ],
     [
-     "Parallel with L2 = 20: 50 × 20 / 70 = 14.29 mH.",
-     "توازي مع L2 = 20: 50 × 20 ÷ 70 = 14.29 mH."
+     "Parallel with L2 = 20: 50 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>70</span></span> = 14.29 mH.",
+     "توازي مع L2 = 20: 50 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>70</span></span> = 14.29 mH."
     ],
     [
      "Series: 15 + 14.29 + 10 = 39.29 mH.",
@@ -6081,15 +6081,15 @@ const LESSONS = {
    "steps": [
     [
      "C1 and C2 in series: 60 × 30 / 90 = 20 μF.",
-     "C1 و C2 توالي: 60 × 30 ÷ 90 = 20 μF."
+     "C1 و C2 توالي: 60 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>30</span><span style='padding:0 4px'>90</span></span> = 20 μF."
     ],
     [
      "Parallel with C3 = 20: 20 + 20 = 40 μF.",
      "توازي مع C3 = 20: 20 + 20 = 40 μF."
     ],
     [
-     "Series with C4 = 40: 40 × 40 / 80 = 20 μF.",
-     "توالي مع C4 = 40: 40 × 40 ÷ 80 = 20 μF."
+     "Series with C4 = 40: 40 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>40</span><span style='padding:0 4px'>80</span></span> = 20 μF.",
+     "توالي مع C4 = 40: 40 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>40</span><span style='padding:0 4px'>80</span></span> = 20 μF."
     ]
    ],
    "ansText": "B — 20.0 μF"
@@ -6128,8 +6128,8 @@ const LESSONS = {
    "img": "q2c-p13.jpg",
    "steps": [
     [
-     "Balance test: C1 / C3 = 8 / 4 = 2 and C2 / C4 = 16 / 8 = 2.",
-     "اختبار الاتزان: 8 ÷ 4 = 2 وكمان 16 ÷ 8 = 2."
+     "Balance test: C1 / C3 = 8 / 4 = 2 and C2 / C4 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>16</span><span style='padding:0 4px'>8</span></span> = 2.",
+     "اختبار الاتزان: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>8</span><span style='padding:0 4px'>4</span></span> = 2 وكمان <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>16</span><span style='padding:0 4px'>8</span></span> = 2."
     ],
     [
      "Balanced, so C5 = 10 μF holds no charge; drop it.",
@@ -6155,16 +6155,16 @@ const LESSONS = {
    "img": "q2c-p14.jpg",
    "steps": [
     [
-     "K open: only C2 = 12 μF sits in the middle, so 1/24 + 1/12 + 1/8 = 6/24.",
-     "والمفتاح مفتوح: C2 = 12 μF لوحدها في النص، يبقى 1/24 + 1/12 + 1/8 = 6/24."
+     "K open: only C2 = 12 μF sits in the middle, so <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>24</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>12</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>8</span></span> = 6/24.",
+     "والمفتاح مفتوح: C2 = 12 μF لوحدها في النص، يبقى <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>24</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>12</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>8</span></span> = 6/24."
     ],
     [
      "That gives Ceq = 4.0 μF with K open.",
      "يبقى Ceq = 4.0 μF والمفتاح مفتوح."
     ],
     [
-     "K closed: C2 + C3 = 36 μF, then 1/24 + 1/36 + 1/8 = 14/72, so 5.14 μF.",
-     "والمفتاح مقفول: C2 + C3 = 36 μF، وبعدها 1/24 + 1/36 + 1/8 = 14/72، يبقى 5.14 μF."
+     "K closed: C2 + C3 = 36 μF, then <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>24</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>36</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>8</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>14</span><span style='padding:0 4px'>72</span></span>, so 5.14 μF.",
+     "والمفتاح مقفول: C2 + C3 = 36 μF، وبعدها <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>24</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>36</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>8</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>14</span><span style='padding:0 4px'>72</span></span>، يبقى 5.14 μF."
     ]
    ],
    "ansText": "K open:  Ceq = 4.00 μF"
@@ -6204,15 +6204,15 @@ const LESSONS = {
    "steps": [
     [
      "The two shunts in series: 18 × 12 / 30 = 7.2 μF.",
-     "الفرعين النازلين توالي: 18 × 12 ÷ 30 = 7.2 μF."
+     "الفرعين النازلين توالي: 18 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12</span><span style='padding:0 4px'>30</span></span> = 7.2 μF."
     ],
     [
      "Parallel with C2 = 6: 7.2 + 6 = 13.2 μF.",
      "توازي مع C2 = 6: 7.2 + 6 = 13.2 μF."
     ],
     [
-     "Series with C1 and C5: 1/12 + 1/13.2 + 1/4 gives 2.44 μF.",
-     "توالي مع C1 و C5: 1/12 + 1/13.2 + 1/4 يدّي 2.44 μF."
+     "Series with C1 and C5: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>12</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>13.2</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>4</span></span> gives 2.44 μF.",
+     "توالي مع C1 و C5: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>12</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>13.2</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>4</span></span> يدّي 2.44 μF."
     ]
    ],
    "ansText": "B — 2.44 μF"
@@ -6253,9 +6253,9 @@ const LESSONS = {
  "flash": [
   [
    "Two resistors in parallel?",
-   "x = a·b ÷ (a + b), the product over the sum.",
+   "x = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a·b</span><span style='padding:0 4px'>(a + b)</span></span>, the product over the sum.",
    "اتنين مقاومة توازي؟",
-   "حاصل الضرب ÷ المجموع."
+   "حاصل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الضرب</span><span style='padding:0 4px'>المجموع.</span></span>"
   ],
   [
    "Series inductors?",
@@ -6497,34 +6497,34 @@ const LESSONS = {
    ],
    "rows": [
     [
-     "5/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>5</span></span>",
      "Heat balance and solving for c of the metal · Section 1, Q1–Q3",
-     "5/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>5</span></span>",
      "اتزان الحرارة وحل c للمعدن · السكشن 1، س1–س3"
     ],
     [
-     "5/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>5</span></span>",
      "Work law, heat law, and the ratio W/Q = 1 · Section 2, Q10–Q13",
-     "5/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>5</span></span>",
      "قانون الشغل وقانون الحرارة والنسبة = 1 · السكشن 2، س10–س13"
     ],
     [
-     "4/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>5</span></span>",
      "The spherometer law R = a²/2h + h/2 · Part 3, Q19",
-     "4/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>5</span></span>",
      "قانون السبيروميتر R = a²/2h + h/2 · الجزء 3، س19"
     ],
     [
-     "3/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>5</span></span>",
      "c values: aluminum 0.90 > iron 0.45 > brass 0.385 · Q6, Q8, Q15",
-     "3/5",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>5</span></span>",
      "قيم c: ألومنيوم 0.90 ثم حديد 0.45 ثم نحاس 0.385 · س6، س8، س15"
     ],
     [
-     "2/5",
-     "Least count = 1 mm ÷ 100 = 0.01 mm · Q24",
-     "2/5",
-     "أقل قراية = 1 مم ÷ 100 = 0.01 مم · س24"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>5</span></span>",
+     "Least count = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm · Q24",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>5</span></span>",
+     "أقل قراية = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم · س24"
     ]
    ]
   },
@@ -6578,8 +6578,8 @@ const LESSONS = {
     [
      "The masses",
      "الكتل",
-     "water 150 g and metal 60 g, so 150 ÷ 60 = 2.5",
-     "مية 150 جم ومعدن 60 جم، يعني 150 ÷ 60 = 2.5"
+     "water 150 g and metal 60 g, so <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>60</span></span> = 2.5",
+     "مية 150 جم ومعدن 60 جم، يعني <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>60</span></span> = 2.5"
     ],
     [
      "The temperatures",
@@ -6590,8 +6590,8 @@ const LESSONS = {
     [
      "The working form",
      "الصيغة العملية",
-     "c<sub>metal</sub> = 10.5 × (water rise ÷ metal drop)",
-     "c المعدن = 10.5 × (ارتفاع المية ÷ انخفاض المعدن)"
+     "c<sub>metal</sub> = 10.5 × (water <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rise</span><span style='padding:0 4px'>metal</span></span> drop)",
+     "c المعدن = 10.5 × (ارتفاع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>انخفاض</span></span> المعدن)"
     ],
     [
      "Expected c",
@@ -6738,23 +6738,23 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
-     "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)"
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (ارتفاع حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>انخفاض</span></span> حرارة المعدن)"
     ],
     [
      "B",
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
-     "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط"
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>metal</sub></span><span style='padding:0 4px'>m<sub>water</sub></span></span>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المعدن</span><span style='padding:0 4px'>كتلة</span></span> المية) × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>حرارة</span></span> الخليط"
     ],
     [
      "C",
-     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
-     "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)"
+     "c<sub>metal</sub> = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>T<sub>mixture</sub></span><span style='padding:0 4px'>T<sub>water</sub></span></span>)",
+     "c المعدن = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الخليط</span><span style='padding:0 4px'>حرارة</span></span> المية)"
     ],
     [
      "D",
      "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)",
-     "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
+     "c المعدن = c المية × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>(حرارة الخليط − حرارة المية)</span></span>"
     ]
    ],
    "a": "A",
@@ -6775,7 +6775,7 @@ const LESSONS = {
      "تفضل c المعدن لوحدها في ناحية."
     ]
    ],
-   "ansText": "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]"
+   "ansText": "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]"
   },
   {
    "t": "qa",
@@ -7097,7 +7097,7 @@ const LESSONS = {
     [
      "The ratio",
      "النسبة",
-     "W ÷ Q comes out exactly 1.00 in every run",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> comes out exactly 1.00 in every run",
      "النسبة بتطلع 1.00 بالظبط في كل لفة"
     ],
     [
@@ -7141,8 +7141,8 @@ const LESSONS = {
   },
   {
    "t": "text",
-   "en": "Each turn adds about 6.6 J, so W grows in a straight line with n. c·m = 385 × 0.64 = 246.4 J per °C, so the rise is W ÷ 246.4, and the ratio stays at 1.00.",
-   "ar": "كل لفة بتزوّد حوالي 6.6 جول، فالشغل بيكبر في خط مستقيم مع اللفات. و c × الكتلة = 385 × 0.64 = 246.4 جول لكل درجة، فالارتفاع = الشغل ÷ 246.4، والنسبة تفضل 1.00."
+   "en": "Each turn adds about 6.6 J, so W grows in a straight line with n. c·m = 385 × 0.64 = 246.4 J per °C, so the rise is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>246.4</span></span>, and the ratio stays at 1.00.",
+   "ar": "كل لفة بتزوّد حوالي 6.6 جول، فالشغل بيكبر في خط مستقيم مع اللفات. و c × الكتلة = 385 × 0.64 = 246.4 جول لكل درجة، فالارتفاع = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>246.4،</span></span> والنسبة تفضل 1.00."
   },
   {
    "t": "h",
@@ -7225,7 +7225,7 @@ const LESSONS = {
     [
      "D",
      "W = 2 · π · r · (F2 + F1) / n",
-     "الشغل = 2 باي × نصف القطر × مجموع القوتين ÷ اللفات"
+     "الشغل = 2 باي × نصف القطر × مجموع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>القوتين</span><span style='padding:0 4px'>اللفات</span></span>"
     ]
    ],
    "a": "A",
@@ -7460,8 +7460,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m), so it doubles too: 50 → 100 turns gave 332 → 664 J.",
-   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول.",
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span>, so it doubles too: 50 → 100 turns gave 332 → 664 J.",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>(c × الكتلة)</span></span> فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول.",
    "given": "n = 50, 100, 150, 200",
    "steps": [
     [
@@ -7644,22 +7644,22 @@ const LESSONS = {
     [
      "A",
      "R = (a² / 2h) + (h / 2)",
-     "R = (a² ÷ 2h) + (h ÷ 2)"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
      "B",
      "R = (a / 2h) + h²",
-     "R = (a ÷ 2h) + h²"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²"
     ],
     [
      "C",
      "R = (2a² / h) − (h / 2)",
-     "R = (2a² ÷ h) − (h ÷ 2)"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
      "D",
      "R = a² · h / 2",
-     "R = a² × h ÷ 2"
+     "R = a² × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>"
     ]
    ],
    "a": "A",
@@ -7686,7 +7686,7 @@ const LESSONS = {
    "t": "qa",
    "n": 20,
    "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
-   "qAr": "في قانون R = (a² ÷ 2h) + (h ÷ 2)، المعامل (a) بيمثل إيه هندسيًا؟",
+   "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
    "opts": [
     [
      "A",
@@ -7898,8 +7898,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "Least count = pitch ÷ number of divisions = 1 mm ÷ 100 = 0.01 mm.",
-   "exAr": "أقل قراية = خطوة السلك ÷ عدد الأقسام = 1 مم ÷ 100 = 0.01 مم.",
+   "ex": "Least count = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>pitch</span><span style='padding:0 4px'>number</span></span> of divisions = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm.",
+   "exAr": "أقل قراية = خطوة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السلك</span><span style='padding:0 4px'>عدد</span></span> الأقسام = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم.",
    "given": "1 mm",
    "steps": [
     [
@@ -7994,9 +7994,9 @@ const LESSONS = {
     ],
     [
      "Part 3",
-     "1 mm ÷ 100 = 0.01 mm · a centre to one leg · bigger h at fixed a means smaller R",
+     "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm · a centre to one leg · bigger h at fixed a means smaller R",
      "الجزء 3",
-     "1 مم ÷ 100 = 0.01 مم · a من المركز لرجل · h أكبر مع a ثابتة معناها R أصغر"
+     "1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم · a من المركز لرجل · h أكبر مع a ثابتة معناها R أصغر"
     ]
    ]
   },
@@ -8072,8 +8072,8 @@ const LESSONS = {
   ],
   [
    "Forgetting the factor 2.5",
-   "150 ÷ 60 = 2.5, so c<sub>metal</sub> = 4.2 × 2.5 × (water rise ÷ metal drop).",
-   "150 ÷ 60 = 2.5، يبقى c المعدن = 4.2 × 2.5 × (ارتفاع المية ÷ انخفاض المعدن)."
+   "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>60</span></span> = 2.5, so c<sub>metal</sub> = 4.2 × 2.5 × (water <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rise</span><span style='padding:0 4px'>metal</span></span> drop).",
+   "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>60</span></span> = 2.5، يبقى c المعدن = 4.2 × 2.5 × (ارتفاع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>انخفاض</span></span> المعدن)."
   ],
   [
    "Writing W without 2πr",
@@ -8105,7 +8105,7 @@ const LESSONS = {
   ],
   [
    "What is the mechanical equivalent of heat?",
-   "The ratio W ÷ Q; in SI units it comes out exactly 1.00.",
+   "The ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>; in SI units it comes out exactly 1.00.",
    "إيه المكافئ الميكانيكي للحرارة؟",
    "نسبة الشغل للحرارة، وفي الوحدات الدولية بتطلع 1.00 بالظبط."
   ],
@@ -8266,8 +8266,8 @@ const LESSONS = {
     "0.001 مم"
    ],
    "a": 1,
-   "ex": "Least count = pitch ÷ divisions = 1 ÷ 100 = 0.01 mm.",
-   "exAr": "أقل قراية = الخطوة ÷ الأقسام = 1 ÷ 100 = 0.01 مم."
+   "ex": "Least count = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>pitch</span><span style='padding:0 4px'>divisions</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>100</span></span> = 0.01 mm.",
+   "exAr": "أقل قراية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الخطوة</span><span style='padding:0 4px'>الأقسام</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>100</span></span> = 0.01 مم."
   },
   {
    "q": "In Section 1, the water and each metal block have masses of…",
@@ -8304,8 +8304,8 @@ const LESSONS = {
     "الشغل يتضاعف والحرارة تقل للنص"
    ],
    "a": 1,
-   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m) doubles with it.",
-   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف معاه."
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span> doubles with it.",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>(c × الكتلة)</span></span> فبتتضاعف معاه."
   }
  ]
 },
@@ -8524,14 +8524,14 @@ const LESSONS = {
      "إزاي بسرعة وفي أنهي اتجاه · متجهة · الوحدة: متر/ثانية (m/s)"
     ],
     [
-     "Speed = distance ÷ time",
-     "السرعة = المسافة ÷ الزمن",
+     "Speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>distance</span><span style='padding:0 4px'>time</span></span>",
+     "السرعة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المسافة</span><span style='padding:0 4px'>الزمن</span></span>",
      "The numerator is the whole path",
      "البسط هو المسار كله"
     ],
     [
-     "Velocity = displacement ÷ time",
-     "السرعة المتجهة = الإزاحة ÷ الزمن",
+     "Velocity = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>displacement</span><span style='padding:0 4px'>time</span></span>",
+     "السرعة المتجهة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الإزاحة</span><span style='padding:0 4px'>الزمن</span></span>",
      "The numerator is the straight line, so the direction comes with it",
      "البسط هو الخط المستقيم، فالاتجاه بييجي معاه"
     ]
@@ -8582,12 +8582,12 @@ const LESSONS = {
      "المعطى: عربية قطعت 150 متر في 10 ثواني"
     ],
     [
-     "Law: speed = distance ÷ time",
-     "القانون: السرعة = المسافة ÷ الزمن"
+     "Law: speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>distance</span><span style='padding:0 4px'>time</span></span>",
+     "القانون: السرعة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المسافة</span><span style='padding:0 4px'>الزمن</span></span>"
     ],
     [
-     "Substitute: 150 m ÷ 10 s = 15 m/s",
-     "التعويض: 150 متر ÷ 10 ثانية = 15 متر/ثانية"
+     "Substitute: 150 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m</span><span style='padding:0 4px'>10</span></span> s = 15 m/s",
+     "التعويض: 150 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>متر</span><span style='padding:0 4px'>10</span></span> ثانية = 15 متر/ثانية"
     ],
     [
      "Distance in meters and time in seconds, so the answer lands in m/s",
@@ -8621,8 +8621,8 @@ const LESSONS = {
      "معدل تغير السرعة بالنسبة للزمن · متجهة · الوحدة: متر/ثانية تربيع"
     ],
     [
-     "a = (v − u) ÷ t",
-     "العجلة = (v − u) ÷ t",
+     "a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(v − u)</span><span style='padding:0 4px'>t</span></span>",
+     "العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(v − u)</span><span style='padding:0 4px'>t</span></span>",
      "Subtract first, then divide by the time",
      "نطرح الأول، وبعدين نقسم على الزمن"
     ],
@@ -8638,12 +8638,12 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "A car starts from rest and reaches 20 m/s in 5 s: a = (20 − 0) ÷ 5 = 4 m/s²",
-     "عربية تبدأ من السكون وتوصل 20 متر/ثانية في 5 ثواني: العجلة = (20 − 0) ÷ 5 = 4 متر/ثانية تربيع"
+     "A car starts from rest and reaches 20 m/s in 5 s: a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(20 − 0)</span><span style='padding:0 4px'>5</span></span> = 4 m/s²",
+     "عربية تبدأ من السكون وتوصل 20 متر/ثانية في 5 ثواني: العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(20 − 0)</span><span style='padding:0 4px'>5</span></span> = 4 متر/ثانية تربيع"
     ],
     [
-     "A runner speeds up from 2 m/s to 10 m/s in 4 s: a = (10 − 2) ÷ 4 = 2 m/s²",
-     "لاعب جري زوّد سرعته من 2 لـ10 متر/ثانية في 4 ثواني: العجلة = (10 − 2) ÷ 4 = 2 متر/ثانية تربيع"
+     "A runner speeds up from 2 m/s to 10 m/s in 4 s: a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(10 − 2)</span><span style='padding:0 4px'>4</span></span> = 2 m/s²",
+     "لاعب جري زوّد سرعته من 2 لـ10 متر/ثانية في 4 ثواني: العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(10 − 2)</span><span style='padding:0 4px'>4</span></span> = 2 متر/ثانية تربيع"
     ],
     [
      "\"From rest\" means u = 0, so the first substitution starts from zero",
@@ -8852,8 +8852,8 @@ const LESSONS = {
      "وده نفسه القسمة على 3.6، فالحيلة قسمة واحدة"
     ],
     [
-     "72 km/h ÷ 3.6 = 20 m/s, which is the lecture's own example",
-     "72 ÷ 3.6 = 20 متر/ثانية، وده مثال المحاضرة نفسه"
+     "72 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>km/h</span><span style='padding:0 4px'>3.6</span></span> = 20 m/s, which is the lecture's own example",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>72</span><span style='padding:0 4px'>3.6</span></span> = 20 متر/ثانية، وده مثال المحاضرة نفسه"
     ],
     [
      "Cancel the units like fractions: km goes with km and h with h, and m/s is what stays",
@@ -8879,16 +8879,16 @@ const LESSONS = {
      "مشي 8 متر شرق وبعدين 3 متر غرب: المسافة = 8 + 3 = 11 متر، والإزاحة = 8 − 3 = 5 متر شرق"
     ],
     [
-     "150 m in 10 s: speed = 150 ÷ 10 = 15 m/s",
-     "150 متر في 10 ثواني: السرعة = 150 ÷ 10 = 15 متر/ثانية"
+     "150 m in 10 s: speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>10</span></span> = 15 m/s",
+     "150 متر في 10 ثواني: السرعة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>10</span></span> = 15 متر/ثانية"
     ],
     [
-     "From 2 m/s to 10 m/s in 4 s: a = (10 − 2) ÷ 4 = 2 m/s², positive so the runner was speeding up",
-     "من 2 لـ10 متر/ثانية في 4 ثواني: العجلة = (10 − 2) ÷ 4 = 2 متر/ثانية تربيع، موجبة يعني اللاعب كان بيتسرع"
+     "From 2 m/s to 10 m/s in 4 s: a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(10 − 2)</span><span style='padding:0 4px'>4</span></span> = 2 m/s², positive so the runner was speeding up",
+     "من 2 لـ10 متر/ثانية في 4 ثواني: العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(10 − 2)</span><span style='padding:0 4px'>4</span></span> = 2 متر/ثانية تربيع، موجبة يعني اللاعب كان بيتسرع"
     ],
     [
-     "90 km/h to m/s: 90 ÷ 3.6 = 25 m/s",
-     "90 كم/ساعة لمتر/ثانية: 90 ÷ 3.6 = 25 متر/ثانية"
+     "90 km/h to m/s: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>90</span><span style='padding:0 4px'>3.6</span></span> = 25 m/s",
+     "90 كم/ساعة لمتر/ثانية: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>90</span><span style='padding:0 4px'>3.6</span></span> = 25 متر/ثانية"
     ]
    ]
   },
@@ -8956,21 +8956,21 @@ const LESSONS = {
    "rows": [
     [
      "Speed",
-     "v = distance ÷ time · m/s",
+     "v = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>distance</span><span style='padding:0 4px'>time</span></span> · m/s",
      "السرعة",
-     "المسافة ÷ الزمن · م/ث"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المسافة</span><span style='padding:0 4px'>الزمن</span></span> · م/ث"
     ],
     [
      "Velocity",
-     "v = displacement ÷ time · m/s",
+     "v = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>displacement</span><span style='padding:0 4px'>time</span></span> · m/s",
      "السرعة المتجهة",
-     "الإزاحة ÷ الزمن · م/ث"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الإزاحة</span><span style='padding:0 4px'>الزمن</span></span> · م/ث"
     ],
     [
      "Acceleration",
-     "a = (v − u) ÷ t · m/s²",
+     "a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(v − u)</span><span style='padding:0 4px'>t</span></span> · m/s²",
      "العجلة",
-     "(v − u) ÷ t · م/ث²"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(v − u)</span><span style='padding:0 4px'>t</span></span> · م/ث²"
     ],
     [
      "Force",
@@ -9100,10 +9100,10 @@ const LESSONS = {
     "displacement divided by time"
    ],
    "optAr": [
-    "المسافة ÷ الزمن",
-    "الزمن ÷ المسافة",
+    "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المسافة</span><span style='padding:0 4px'>الزمن</span></span>",
+    "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الزمن</span><span style='padding:0 4px'>المسافة</span></span>",
     "القوة × الزمن",
-    "الإزاحة ÷ الزمن"
+    "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الإزاحة</span><span style='padding:0 4px'>الزمن</span></span>"
    ],
    "a": 0,
    "ex": "Speed uses distance; velocity is the one that uses displacement.",
@@ -9144,8 +9144,8 @@ const LESSONS = {
     "4 م/ث²"
    ],
    "a": 3,
-   "ex": "(20 − 0) ÷ 5 = 4 m/s².",
-   "exAr": "(20 − 0) ÷ 5 = 4 متر/ثانية تربيع."
+   "ex": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(20 − 0)</span><span style='padding:0 4px'>5</span></span> = 4 m/s².",
+   "exAr": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(20 − 0)</span><span style='padding:0 4px'>5</span></span> = 4 متر/ثانية تربيع."
   },
   {
    "q": "Negative acceleration means the body is…",
@@ -9220,8 +9220,8 @@ const LESSONS = {
     "200 م/ث"
    ],
    "a": 2,
-   "ex": "72 ÷ 3.6 = 20 m/s.",
-   "exAr": "72 ÷ 3.6 = 20 متر/ثانية."
+   "ex": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>72</span><span style='padding:0 4px'>3.6</span></span> = 20 m/s.",
+   "exAr": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>72</span><span style='padding:0 4px'>3.6</span></span> = 20 متر/ثانية."
   },
   {
    "q": "Weight is given by…",
@@ -9230,13 +9230,13 @@ const LESSONS = {
     "W = m g",
     "W = F t",
     "W = m a",
-    "W = m ÷ g"
+    "W = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m</span><span style='padding:0 4px'>g</span></span>"
    ],
    "optAr": [
     "W = m g",
     "W = F t",
     "W = m a",
-    "W = m ÷ g"
+    "W = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m</span><span style='padding:0 4px'>g</span></span>"
    ],
    "a": 0,
    "ex": "Weight is the mass times the acceleration of gravity.",
@@ -9371,8 +9371,8 @@ const LESSONS = {
      "قانون نيوتن التاني: القوة المحصلة = الكتلة × العجلة"
     ],
     [
-     "Add the forces first, then divide by the mass: a = ΣF ÷ m",
-     "اجمع القوى الأول، وبعدين اقسم على الكتلة: العجلة = المحصلة ÷ الكتلة"
+     "Add the forces first, then divide by the mass: a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>ΣF</span><span style='padding:0 4px'>m</span></span>",
+     "اجمع القوى الأول، وبعدين اقسم على الكتلة: العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المحصلة</span><span style='padding:0 4px'>الكتلة</span></span>"
     ],
     [
      "ΣF in newtons, m in kilograms, a in m/s²",
@@ -9580,16 +9580,16 @@ const LESSONS = {
      "العمودية = الوزن = 98 نيوتن، والقوى الرأسية بيلغي بعضها"
     ],
     [
-     "ΣFx = 30 − 10 = 20 N, so a = 20 ÷ 10 = 2 m/s²",
-     "المحصلة الأفقية = 30 − 10 = 20 نيوتن، فالعجلة = 20 ÷ 10 = 2 متر/ثانية تربيع"
+     "ΣFx = 30 − 10 = 20 N, so a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>10</span></span> = 2 m/s²",
+     "المحصلة الأفقية = 30 − 10 = 20 نيوتن، فالعجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>10</span></span> = 2 متر/ثانية تربيع"
     ],
     [
      "Slope: on a smooth 30° slope, W sin 30° = 98 × 0.5 = 49 N pulls it down",
      "المنحدر: على منحدر أملس 30 درجة، مركبة الوزن على السطح = 98 × 0.5 = 49 نيوتن بتشده لتحت"
     ],
     [
-     "N = W cos 30° ≈ 84.9 N, and a = 49 ÷ 10 = 4.9 m/s²",
-     "العمودية = 84.9 نيوتن، والعجلة = 49 ÷ 10 = 4.9 متر/ثانية تربيع"
+     "N = W cos 30° ≈ 84.9 N, and a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>49</span><span style='padding:0 4px'>10</span></span> = 4.9 m/s²",
+     "العمودية = 84.9 نيوتن، والعجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>49</span><span style='padding:0 4px'>10</span></span> = 4.9 متر/ثانية تربيع"
     ]
    ]
   },
@@ -9639,7 +9639,7 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "m = 4 kg, push 20 N, friction 4 N: ΣF = 16 N, so a = 16 ÷ 4 = 4 m/s²",
+     "m = 4 kg, push 20 N, friction 4 N: ΣF = 16 N, so a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>16</span><span style='padding:0 4px'>4</span></span> = 4 m/s²",
      "كتلة 4 كجم، دفع 20 نيوتن، احتكاك 4 نيوتن: المحصلة 16، فالعجلة = 4 متر/ثانية تربيع"
     ],
     [
@@ -9647,8 +9647,8 @@ const LESSONS = {
      "قوة 80 نيوتن بزاوية 30: الأفقية 69.3 نيوتن، والرأسية 40.0 نيوتن"
     ],
     [
-     "m = 5 kg on a smooth 30° slope: W sin 30° = 49 N, so a = 49 ÷ 5 = 9.8 m/s²",
-     "كتلة 5 كجم على منحدر أملس 30: مركبة الوزن 49 نيوتن، فالعجلة = 49 ÷ 5 = 9.8 متر/ثانية تربيع"
+     "m = 5 kg on a smooth 30° slope: W sin 30° = 49 N, so a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>49</span><span style='padding:0 4px'>5</span></span> = 9.8 m/s²",
+     "كتلة 5 كجم على منحدر أملس 30: مركبة الوزن 49 نيوتن، فالعجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>49</span><span style='padding:0 4px'>5</span></span> = 9.8 متر/ثانية تربيع"
     ]
    ]
   },
@@ -10219,8 +10219,8 @@ const LESSONS = {
      "1800 جرام × (1 كجم / 1000 جرام) = 1.80 كجم"
     ],
     [
-     "72.0 km/h ÷ 3.6 = 20.0 m/s",
-     "72.0 كم/ساعة ÷ 3.6 = 20.0 متر/ثانية"
+     "72.0 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>km/h</span><span style='padding:0 4px'>3.6</span></span> = 20.0 m/s",
+     "72.0 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>كم/ساعة</span><span style='padding:0 4px'>3.6</span></span> = 20.0 متر/ثانية"
     ],
     [
      "A board 30.0 cm by 10.0 cm becomes 0.300 m by 0.100 m, so A = 0.0300 m²",
@@ -10279,8 +10279,8 @@ const LESSONS = {
      "كتلة 3.20 كجم: الوزن = 3.20 × 9.81 = 31.392، وبنقرّبها لـ31.4 نيوتن لتحت"
     ],
     [
-     "W = 147 N: m = 147 ÷ 9.81 = 14.98, which rounds to 15.0 kg",
-     "وزن 147 نيوتن: الكتلة = 147 ÷ 9.81 = 14.98، وبنقرّبها لـ15.0 كجم"
+     "W = 147 N: m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>147</span><span style='padding:0 4px'>9.81</span></span> = 14.98, which rounds to 15.0 kg",
+     "وزن 147 نيوتن: الكتلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>147</span><span style='padding:0 4px'>9.81</span></span> = 14.98، وبنقرّبها لـ15.0 كجم"
     ],
     [
      "Round the final answer to three significant figures, as the lecture does",
@@ -10419,8 +10419,8 @@ const LESSONS = {
     [
      "The triangle tools",
      "أدوات المثلث",
-     "sin = opposite ÷ hypotenuse · cos = adjacent ÷ hypotenuse · tan = opposite ÷ adjacent",
-     "الجيب = المقابل ÷ الوتر · جيب التمام = المجاور ÷ الوتر · الظل = المقابل ÷ المجاور"
+     "sin = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>opposite</span><span style='padding:0 4px'>hypotenuse</span></span> · cos = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>adjacent</span><span style='padding:0 4px'>hypotenuse</span></span> · tan = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>opposite</span><span style='padding:0 4px'>adjacent</span></span>",
+     "الجيب = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المقابل</span><span style='padding:0 4px'>الوتر</span></span> · جيب التمام = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المجاور</span><span style='padding:0 4px'>الوتر</span></span> · الظل = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المقابل</span><span style='padding:0 4px'>المجاور</span></span>"
     ]
    ]
   },
@@ -10444,7 +10444,7 @@ const LESSONS = {
      "والعكس: من المركبتين −30.0 و+40.0 المقدار = 50.0 نيوتن"
     ],
     [
-     "And the angle: α = tan⁻¹(40.0 ÷ 30.0) = 53.1° above −x, or 126.9° from +x",
+     "And the angle: α = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>40.0</span><span style='padding:0 4px'>30.0</span></span>) = 53.1° above −x, or 126.9° from +x",
      "والزاوية = 53.1 درجة فوق المحور السالب، أو 126.9 درجة من الموجب"
     ]
    ]
@@ -10463,8 +10463,8 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "450 mm to metres: 450 ÷ 1000 = 0.450 m",
-     "450 مم لمتر: 450 ÷ 1000 = 0.450 متر"
+     "450 mm to metres: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>450</span><span style='padding:0 4px'>1000</span></span> = 0.450 m",
+     "450 مم لمتر: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>450</span><span style='padding:0 4px'>1000</span></span> = 0.450 متر"
     ],
     [
      "A 4.50 kg bag: W = 4.50 × 9.81 = 44.1 N, vertically downward",
@@ -10569,7 +10569,7 @@ const LESSONS = {
      "من جرام لكجم"
     ],
     [
-     "km/h ÷ 3.6",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>km/h</span><span style='padding:0 4px'>3.6</span></span>",
      "kilometres per hour to m/s",
      "السرعة",
      "من كم/ساعة لمتر/ثانية"
@@ -10614,8 +10614,8 @@ const LESSONS = {
   ],
   [
    "Multiplying by 60 to change km/h",
-   "km/h to m/s is one division by 3.6, because 1000 ÷ 3600 = 1 ÷ 3.6.",
-   "من كم/ساعة لمتر/ثانية قسمة واحدة على 3.6، لأن 1000 ÷ 3600 = 1 ÷ 3.6."
+   "km/h to m/s is one division by 3.6, because <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1000</span><span style='padding:0 4px'>3600</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>3.6.</span></span>",
+   "من كم/ساعة لمتر/ثانية قسمة واحدة على 3.6، لأن <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1000</span><span style='padding:0 4px'>3600</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>3.6.</span></span>"
   ],
   [
    "A calculator in radian mode",
@@ -10642,9 +10642,9 @@ const LESSONS = {
   ],
   [
    "How do you convert units?",
-   "Multiply by a ratio that equals one: 250 cm = 2.50 m, 1800 g = 1.80 kg, km/h ÷ 3.6 = m/s.",
+   "Multiply by a ratio that equals one: 250 cm = 2.50 m, 1800 g = 1.80 kg, <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>km/h</span><span style='padding:0 4px'>3.6</span></span> = m/s.",
    "إزاي تحول الوحدات؟",
-   "اضرب في نسبة بتساوي واحد: 250 سم = 2.50 متر، و1800 جرام = 1.80 كجم، وكم/ساعة ÷ 3.6 = م/ث."
+   "اضرب في نسبة بتساوي واحد: 250 سم = 2.50 متر، و1800 جرام = 1.80 كجم، <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>وكم/ساعة</span><span style='padding:0 4px'>3.6</span></span> = م/ث."
   ],
   [
    "Mass or weight?",
@@ -10720,8 +10720,8 @@ const LESSONS = {
     "2500 متر"
    ],
    "a": 1,
-   "ex": "250 ÷ 100 = 2.50 m.",
-   "exAr": "250 ÷ 100 = 2.50 متر."
+   "ex": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>250</span><span style='padding:0 4px'>100</span></span> = 2.50 m.",
+   "exAr": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>250</span><span style='padding:0 4px'>100</span></span> = 2.50 متر."
   },
   {
    "q": "1800 g in kilograms is",
@@ -10739,8 +10739,8 @@ const LESSONS = {
     "180 كجم"
    ],
    "a": 0,
-   "ex": "1800 ÷ 1000 = 1.80 kg.",
-   "exAr": "1800 ÷ 1000 = 1.80 كجم."
+   "ex": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1800</span><span style='padding:0 4px'>1000</span></span> = 1.80 kg.",
+   "exAr": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1800</span><span style='padding:0 4px'>1000</span></span> = 1.80 كجم."
   },
   {
    "q": "The weight of a 4.50 kg bag is",
@@ -11254,7 +11254,7 @@ const LESSONS = {
      "المحصلة = الجذر التربيعي لمجموع المربعين = 50.0 نيوتن"
     ],
     [
-     "θ = tan⁻¹(40.0 / 30.0) = 53.1°, measured from the east axis towards north",
+     "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>40.0</span><span style='padding:0 4px'>30.0</span></span>) = 53.1°, measured from the east axis towards north",
      "الزاوية = 53.1 درجة، متقاسة من محور الشرق ناحية الشمال"
     ],
     [
@@ -11295,7 +11295,7 @@ const LESSONS = {
      "اجمع على المحور الأفقي بالإشارات: 11.96 نيوتن، والرأسي 30.0 نيوتن"
     ],
     [
-     "R = √(11.96² + 30.0²) = 32.3 N at tan⁻¹(30.0 / 11.96) = 68.3° above the right",
+     "R = √(11.96² + 30.0²) = 32.3 N at tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>30.0</span><span style='padding:0 4px'>11.96</span></span>) = 68.3° above the right",
      "المحصلة = 32.3 نيوتن بزاوية 68.3 فوق اليمين"
     ]
    ]
@@ -11644,7 +11644,7 @@ const LESSONS = {
     "70.0 نيوتن"
    ],
    "a": 2,
-   "ex": "√(30.0² + 40.0²) = 50.0 N at tan⁻¹(40.0/30.0) = 53.1° north of east.",
+   "ex": "√(30.0² + 40.0²) = 50.0 N at tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>40.0</span><span style='padding:0 4px'>30.0</span></span>) = 53.1° north of east.",
    "exAr": "المحصلة 50.0 نيوتن بزاوية 53.1 شمال الشرق."
   },
   {
@@ -11902,8 +11902,8 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Rearrange the law: F = M ÷ d⊥",
-     "أعد ترتيب القانون: القوة = العزم ÷ المسافة العمودية"
+     "Rearrange the law: F = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>M</span><span style='padding:0 4px'>d⊥</span></span>",
+     "أعد ترتيب القانون: القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>العزم</span><span style='padding:0 4px'>المسافة</span></span> العمودية"
     ],
     [
      "Convert every length to metres first: 200 mm = 0.200 m, 35.0 cm = 0.350 m",
@@ -11914,8 +11914,8 @@ const LESSONS = {
      "اكتب العزم بإشارته وبعدها اقسم"
     ],
     [
-     "+24.0 ÷ 0.400 = 60.0 N upward at the right end, and the sign matches the counterclockwise turn",
-     "24.0 ÷ 0.400 = 60.0 نيوتن لفوق عند الطرف اليمين، والإشارة مطابقة للدوران عكس عقارب الساعة"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>+24.0</span><span style='padding:0 4px'>0.400</span></span> = 60.0 N upward at the right end, and the sign matches the counterclockwise turn",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>24.0</span><span style='padding:0 4px'>0.400</span></span> = 60.0 نيوتن لفوق عند الطرف اليمين، والإشارة مطابقة للدوران عكس عقارب الساعة"
     ]
    ]
   },
@@ -12039,8 +12039,8 @@ const LESSONS = {
      "عزم قوة مائلة"
     ],
     [
-     "F = M ÷ d⊥",
-     "القوة = العزم ÷ المسافة",
+     "F = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>M</span><span style='padding:0 4px'>d⊥</span></span>",
+     "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>العزم</span><span style='padding:0 4px'>المسافة</span></span>",
      "The force needed for a stated moment",
      "القوة اللازمة لعزم معين"
     ],
@@ -12118,9 +12118,9 @@ const LESSONS = {
   ],
   [
    "How do you find the force from a moment?",
-   "F = M ÷ d⊥, after converting mm and cm to metres: 24.0 ÷ 0.400 = 60.0 N.",
+   "F = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>M</span><span style='padding:0 4px'>d⊥</span></span>, after converting mm and cm to metres: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>24.0</span><span style='padding:0 4px'>0.400</span></span> = 60.0 N.",
    "إزاي تجيب القوة من العزم؟",
-   "القوة = العزم ÷ المسافة، بعد تحويل المليمتر والسم للمتر."
+   "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>العزم</span><span style='padding:0 4px'>المسافة،</span></span> بعد تحويل المليمتر والسم للمتر."
   ],
   [
    "What is a couple?",
@@ -12190,8 +12190,8 @@ const LESSONS = {
     "24.4 نيوتن"
    ],
    "a": 1,
-   "ex": "F = 24.0 ÷ 0.400 = 60.0 N.",
-   "exAr": "القوة = 24.0 ÷ 0.400 = 60.0 نيوتن."
+   "ex": "F = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>24.0</span><span style='padding:0 4px'>0.400</span></span> = 60.0 N.",
+   "exAr": "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>24.0</span><span style='padding:0 4px'>0.400</span></span> = 60.0 نيوتن."
   },
   {
    "q": "Two 20.0 N forces, opposite and 0.500 m apart, give",
@@ -12911,7 +12911,7 @@ const LESSONS = {
    "rows": [
     [
      "★★★",
-     "Convert rpm to hertz with f = rpm ÷ 60 before any other step",
+     "Convert rpm to hertz with f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60</span></span> before any other step",
      "★★★",
      "حوّل لفة كل دقيقة لهرتز بالقسمة على 60 قبل أي خطوة"
     ],
@@ -12999,7 +12999,7 @@ const LESSONS = {
   {
    "t": "fig",
    "src": "m7-rpm.jpg",
-   "cap": "1,200 rpm is 20 Hz, and the period is 1 ÷ 20 = 0.050 s, which is 50 ms.",
+   "cap": "1,200 rpm is 20 Hz, and the period is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 s, which is 50 ms.",
    "capAr": "1200 لفة كل دقيقة يعني 20 هرتز، والدورة = 0.050 ثانية يعني 50 مللي ثانية."
   },
   {
@@ -13008,14 +13008,14 @@ const LESSONS = {
     [
      "Period  T",
      "الدورة",
-     "The time of one complete revolution, in seconds · T = 1 ÷ f · a bigger T means slower rotation",
-     "زمن اللفة الكاملة بالثواني · الدورة = 1 ÷ التردد · دورة أكبر يعني دوران أبطأ"
+     "The time of one complete revolution, in seconds · T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> · a bigger T means slower rotation",
+     "زمن اللفة الكاملة بالثواني · الدورة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>التردد</span></span> · دورة أكبر يعني دوران أبطأ"
     ],
     [
      "Frequency  f",
      "التردد",
-     "The number of revolutions each second, in hertz · f = 1 ÷ T · a bigger f means faster rotation",
-     "عدد اللفات كل ثانية بالهرتز · التردد = 1 ÷ الدورة · تردد أكبر يعني دوران أسرع"
+     "The number of revolutions each second, in hertz · f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>T</span></span> · a bigger f means faster rotation",
+     "عدد اللفات كل ثانية بالهرتز · التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>الدورة</span></span> · تردد أكبر يعني دوران أسرع"
     ],
     [
      "Hertz",
@@ -13033,12 +13033,12 @@ const LESSONS = {
      "المعطى 1200 لفة كل دقيقة"
     ],
     [
-     "f = 1,200 ÷ 60 = 20 revolutions each second = 20 Hz",
-     "التردد = 1200 ÷ 60 = 20 لفة كل ثانية = 20 هرتز"
+     "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>200</span><span style='padding:0 4px'>60</span></span> = 20 revolutions each second = 20 Hz",
+     "التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1200</span><span style='padding:0 4px'>60</span></span> = 20 لفة كل ثانية = 20 هرتز"
     ],
     [
-     "T = 1 ÷ 20 = 0.050 s = 50 ms",
-     "الدورة = 1 ÷ 20 = 0.050 ثانية = 50 مللي ثانية"
+     "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 s = 50 ms",
+     "الدورة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 ثانية = 50 مللي ثانية"
     ],
     [
      "Divide by 60 first, because every later formula needs hertz",
@@ -13064,8 +13064,8 @@ const LESSONS = {
      "اللفة الواحدة حول الدايرة هي المحيط = 2πr"
     ],
     [
-     "Distance ÷ time gives v = C ÷ T = 2πrf",
-     "المسافة ÷ الزمن تعطي السرعة = 2π × نصف القطر × التردد"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>Distance</span><span style='padding:0 4px'>time</span></span> gives v = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>C</span><span style='padding:0 4px'>T</span></span> = 2πrf",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المسافة</span><span style='padding:0 4px'>الزمن</span></span> تعطي السرعة = 2π × نصف القطر × التردد"
     ],
     [
      "r = 0.10 m and f = 8.0 Hz: v = 2 × π × 0.10 × 8.0 = 5.0265 m/s",
@@ -13122,8 +13122,8 @@ const LESSONS = {
     [
      "Centripetal acceleration",
      "التسارع الجاذب نحو المركز",
-     "a = v² ÷ r = 4π²rf², in m/s², always toward the axis · perpendicular to the velocity",
-     "التسارع = مربع السرعة ÷ نصف القطر = 4π² × نصف القطر × مربع التردد، واتجاهه نحو المحور دايمًا"
+     "a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>v²</span><span style='padding:0 4px'>r</span></span> = 4π²rf², in m/s², always toward the axis · perpendicular to the velocity",
+     "التسارع = مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر = 4π² × نصف القطر × مربع التردد، واتجاهه نحو المحور دايمًا"
     ],
     [
      "Passenger feeling pushed outward",
@@ -13155,7 +13155,7 @@ const LESSONS = {
     [
      "Centripetal force  Fc",
      "القوة الجاذبة المركزية",
-     "Fc = m a = m v² ÷ r = 4π²mrf², in newtons, toward the axis · it is the net inward force and not a new kind of force",
+     "Fc = m a = m <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>v²</span><span style='padding:0 4px'>r</span></span> = 4π²mrf², in newtons, toward the axis · it is the net inward force and not a new kind of force",
      "القوة = الكتلة × التسارع، بالنيوتن، واتجاهها نحو المحور · دي المحصلة نحو الداخل ومش نوع جديد من القوى"
     ],
     [
@@ -13178,8 +13178,8 @@ const LESSONS = {
      "الكتلة 0.020 كجم والسرعة 5.0 متر لكل ثانية ونصف القطر 0.10 متر"
     ],
     [
-     "Fc = (0.020 × 25) ÷ 0.10 = 5.0 N inward, from the tube holder contact force",
-     "القوة = (0.020 × 25) ÷ 0.10 = 5.0 نيوتن للداخل من قوة تلامس حامل الأنبوب"
+     "Fc = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.020 × 25)</span><span style='padding:0 4px'>0.10</span></span> = 5.0 N inward, from the tube holder contact force",
+     "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.020 × 25)</span><span style='padding:0 4px'>0.10</span></span> = 5.0 نيوتن للداخل من قوة تلامس حامل الأنبوب"
     ],
     [
      "1,800 rpm gives f = 30 Hz, v = 18.85 m/s, a = 3.55×10³ m/s² and Fc = 88.8 N inward",
@@ -13210,14 +13210,14 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "f = 1 ÷ T and T = 1 ÷ f",
-     "التردد = 1 ÷ الدورة والعكس",
+     "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>T</span></span> and T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span>",
+     "التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>الدورة</span></span> والعكس",
      "The two are inverses, in hertz and seconds",
      "الاتنين معكوسين، بالهرتز والثواني"
     ],
     [
-     "f = rpm ÷ 60",
-     "التردد = لفة كل دقيقة ÷ 60",
+     "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60</span></span>",
+     "التردد = لفة كل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>دقيقة</span><span style='padding:0 4px'>60</span></span>",
      "Convert revolutions per minute first",
      "حوّل لفة كل دقيقة الأول"
     ],
@@ -13228,13 +13228,13 @@ const LESSONS = {
      "سرعة المسار، والمحيط = 2πr للفة واحدة"
     ],
     [
-     "a = v² ÷ r = 4π²rf²",
-     "التسارع = مربع السرعة ÷ نصف القطر",
+     "a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>v²</span><span style='padding:0 4px'>r</span></span> = 4π²rf²",
+     "التسارع = مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر",
      "The inward acceleration in m/s²",
      "التسارع للداخل بالمتر لكل ثانية تربيع"
     ],
     [
-     "F = m a = m v² ÷ r",
+     "F = m a = m <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>v²</span><span style='padding:0 4px'>r</span></span>",
      "القوة = الكتلة × التسارع",
      "The inward resultant force in newtons",
      "القوة المحصلة للداخل بالنيوتن"
@@ -13245,11 +13245,11 @@ const LESSONS = {
  "mistakes": [
   [
    "Using the diameter as the radius",
-   "r is measured from the axis to the object, so r = d ÷ 2 and every answer doubles otherwise.",
-   "نصف القطر من المحور للجسم، فـ r = d ÷ 2، وإلا كل إجابة تتضاعف."
+   "r is measured from the axis to the object, so r = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>d</span><span style='padding:0 4px'>2</span></span> and every answer doubles otherwise.",
+   "نصف القطر من المحور للجسم، فـ r = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>d</span><span style='padding:0 4px'>2،</span></span> وإلا كل إجابة تتضاعف."
   ],
   [
-   "Forgetting rpm ÷ 60",
+   "Forgetting <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60</span></span>",
    "1,200 rpm is 20 Hz: every formula after the conversion needs hertz.",
    "1200 لفة كل دقيقة يعني 20 هرتز، وكل قانون بعد التحويل محتاج هرتز."
   ],
@@ -13283,9 +13283,9 @@ const LESSONS = {
   ],
   [
    "How do you change rpm to hertz?",
-   "f = rpm ÷ 60: 1,200 rpm is 20 Hz, and then T = 1 ÷ f = 0.050 s.",
+   "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60</span></span>: 1,200 rpm is 20 Hz, and then T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = 0.050 s.",
    "إزاي تحول لفة كل دقيقة لهرتز؟",
-   "التردد = لفة كل دقيقة ÷ 60: 1200 تعني 20 هرتز، والدورة 0.050 ثانية."
+   "التردد = لفة كل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>دقيقة</span><span style='padding:0 4px'>60</span></span>: 1200 تعني 20 هرتز، والدورة 0.050 ثانية."
   ],
   [
    "What is the path speed?",
@@ -13295,13 +13295,13 @@ const LESSONS = {
   ],
   [
    "Why is there an acceleration at constant speed?",
-   "The velocity direction keeps turning, and any change of velocity is an acceleration: a = v² ÷ r, at 90° to v.",
+   "The velocity direction keeps turning, and any change of velocity is an acceleration: a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>v²</span><span style='padding:0 4px'>r</span></span>, at 90° to v.",
    "ليه فيه تسارع والمقدار ثابت؟",
-   "اتجاه السرعة بيلف باستمرار، وأي تغير تسارع: التسارع = مربع السرعة ÷ نصف القطر، وعمودي على السرعة."
+   "اتجاه السرعة بيلف باستمرار، وأي تغير تسارع: التسارع = مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر، وعمودي على السرعة."
   ],
   [
    "What is the centripetal force?",
-   "The inward resultant, Fc = m v² ÷ r, never an extra arrow: name the contact, tension or friction that provides it.",
+   "The inward resultant, Fc = m <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>v²</span><span style='padding:0 4px'>r</span></span>, never an extra arrow: name the contact, tension or friction that provides it.",
    "إيه هي القوة الجاذبة المركزية؟",
    "المحصلة للداخل، ومش سهم إضافي: سمّي التلامس أو الشد أو الاحتكاك اللي بيديها."
   ],
@@ -13329,7 +13329,7 @@ const LESSONS = {
     "0.050 ثانية"
    ],
    "a": 3,
-   "ex": "f = 20 Hz and T = 1 ÷ 20 = 0.050 s.",
+   "ex": "f = 20 Hz and T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 s.",
    "exAr": "التردد 20 هرتز والدورة = 0.050 ثانية."
   },
   {
@@ -13367,7 +13367,7 @@ const LESSONS = {
     "50 نيوتن"
    ],
    "a": 2,
-   "ex": "Fc = (0.020 × 25) ÷ 0.10 = 5.0 N inward.",
+   "ex": "Fc = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.020 × 25)</span><span style='padding:0 4px'>0.10</span></span> = 5.0 N inward.",
    "exAr": "القوة = 5.0 نيوتن للداخل."
   },
   {
@@ -13603,13 +13603,13 @@ const LESSONS = {
      "المحصلة = √(24.0² + 18.0²) = 30.0 نيوتن"
     ],
     [
-     "θ = tan⁻¹(18.0 ÷ 24.0) = 36.9°",
-     "الزاوية = tan⁻¹(18.0 ÷ 24.0) = 36.9 درجة"
+     "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>18.0</span><span style='padding:0 4px'>24.0</span></span>) = 36.9°",
+     "الزاوية = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>18.0</span><span style='padding:0 4px'>24.0</span></span>) = 36.9 درجة"
     ]
    ],
    "ansText": "R = 30.0 N at 36.9° north of east",
-   "ex": "Perpendicular forces add by Pythagoras, and the angle comes from tan θ = Ry ÷ Rx.",
-   "exAr": "القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من tan = الرأسي ÷ الأفقي."
+   "ex": "Perpendicular forces add by Pythagoras, and the angle comes from tan θ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>Ry</span><span style='padding:0 4px'>Rx.</span></span>",
+   "exAr": "القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من tan = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الرأسي</span><span style='padding:0 4px'>الأفقي.</span></span>"
   },
   {
    "t": "h",
@@ -13666,7 +13666,7 @@ const LESSONS = {
      "المقدار = √(16.0² + 12.0²) = 20.0 نيوتن"
     ],
     [
-     "α = tan⁻¹(12.0 ÷ 16.0) = 36.9°",
+     "α = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>12.0</span><span style='padding:0 4px'>16.0</span></span>) = 36.9°",
      "الزاوية = 36.9 درجة"
     ]
    ],
@@ -13795,7 +13795,7 @@ const LESSONS = {
      "ΣFy = الشد sin 40° − 80.0 = 0"
     ],
     [
-     "T = 80.0 ÷ sin 40° = 124 N",
+     "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>80.0</span><span style='padding:0 4px'>sin</span></span> 40° = 124 N",
      "الشد = 124 نيوتن"
     ],
     [
@@ -13832,7 +13832,7 @@ const LESSONS = {
      "ΣFy = 2 الشد sin 35° − 150 = 0"
     ],
     [
-     "T = 150 ÷ (2 sin 35°) = 131 N",
+     "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>150</span><span style='padding:0 4px'>(2 sin 35°)</span></span> = 131 N",
      "الشد = 131 نيوتن"
     ]
    ],
@@ -13858,7 +13858,7 @@ const LESSONS = {
      "ΣFx: −TL cos 20° + TR cos 50° = 0"
     ],
     [
-     "TR = (cos 20° ÷ cos 50°) TL = 1.46 TL",
+     "TR = (cos <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20°</span><span style='padding:0 4px'>cos</span></span> 50°) TL = 1.46 TL",
      "TR = 1.46 × TL"
     ],
     [
@@ -13965,7 +13965,7 @@ const LESSONS = {
      "أقصى وزن = 2 × 180 × sin 25° = 152 نيوتن"
     ],
     [
-     "mmax = 152.14 ÷ 9.81 = 15.5 kg",
+     "mmax = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>152.14</span><span style='padding:0 4px'>9.81</span></span> = 15.5 kg",
      "أقصى كتلة = 15.5 كجم"
     ]
    ],
@@ -14027,7 +14027,7 @@ const LESSONS = {
      "في كل اتجاه لوحده"
     ],
     [
-     "R = √(Rx² + Ry²),  tan θ = Ry ÷ Rx",
+     "R = √(Rx² + Ry²),  tan θ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>Ry</span><span style='padding:0 4px'>Rx</span></span>",
      "Two perpendicular parts, magnitude and angle",
      "المحصلة",
      "مركبتين متعامدتين"
@@ -14342,7 +14342,7 @@ const LESSONS = {
      "مقدار الإزاحة = √(4.00² + 3.00²) = 5.00 متر"
     ],
     [
-     "θ = tan⁻¹(3.00 ÷ 4.00) = 36.9° north of east",
+     "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3.00</span><span style='padding:0 4px'>4.00</span></span>) = 36.9° north of east",
      "الزاوية = 36.9 درجة شمال الشرق"
     ]
    ],
@@ -14363,7 +14363,7 @@ const LESSONS = {
      "المسافة = 6.00 متر"
     ],
     [
-     "Average speed = 6.00 ÷ 8.00 = 0.750 m/s",
+     "Average speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>6.00</span><span style='padding:0 4px'>8.00</span></span> = 0.750 m/s",
      "السرعة المتوسطة = 0.750 م/ث"
     ],
     [
@@ -14463,7 +14463,7 @@ const LESSONS = {
      "المقدار = 30.0 نيوتن"
     ],
     [
-     "θ = tan⁻¹(18.0 ÷ 24.0) = 36.9° below the leftward horizontal",
+     "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>18.0</span><span style='padding:0 4px'>24.0</span></span>) = 36.9° below the leftward horizontal",
      "الزاوية = 36.9 درجة تحت الأفق الأيسر"
     ]
    ],
@@ -14564,7 +14564,7 @@ const LESSONS = {
      "المحصلة = 53.0 نيوتن"
     ],
     [
-     "θ = tan⁻¹(28.0 ÷ 45.0) = 31.9° north of east",
+     "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>28.0</span><span style='padding:0 4px'>45.0</span></span>) = 31.9° north of east",
      "الزاوية = 31.9 درجة شمال الشرق"
     ]
    ],
@@ -14589,7 +14589,7 @@ const LESSONS = {
      "المحصلة +10.0 و+43.30 نيوتن"
     ],
     [
-     "R = √(10.0² + 43.30²) = 44.4 N, θ = tan⁻¹(43.30 ÷ 10.0) = 77.0°",
+     "R = √(10.0² + 43.30²) = 44.4 N, θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>43.30</span><span style='padding:0 4px'>10.0</span></span>) = 77.0°",
      "المحصلة 44.4 نيوتن والزاوية 77.0 درجة"
     ],
     [
@@ -14798,7 +14798,7 @@ const LESSONS = {
      "(أ) العزم = −20.0 نيوتن·متر"
     ],
     [
-     "(b) F = 30.0 ÷ 0.250 = 120 N downward",
+     "(b) F = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>30.0</span><span style='padding:0 4px'>0.250</span></span> = 120 N downward",
      "(ب) القوة = 120 نيوتن لتحت"
     ]
    ],
@@ -15132,11 +15132,11 @@ const LESSONS = {
      "الإزاحة = +7.00 متر شرقًا"
     ],
     [
-     "Average speed = 17.0 ÷ 14.0 = 1.21 m/s",
+     "Average speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>17.0</span><span style='padding:0 4px'>14.0</span></span> = 1.21 m/s",
      "السرعة المتوسطة = 1.21 م/ث"
     ],
     [
-     "Average velocity = 7.00 ÷ 14.0 = 0.500 m/s east",
+     "Average velocity = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7.00</span><span style='padding:0 4px'>14.0</span></span> = 0.500 m/s east",
      "السرعة المتجهة = 0.500 م/ث شرقًا"
     ]
    ],
@@ -15165,7 +15165,7 @@ const LESSONS = {
      "المحصلة = 49.9 نيوتن"
     ],
     [
-     "θ = tan⁻¹(35.0 ÷ 35.62) = 44.5°",
+     "θ = tan⁻¹(<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>35.0</span><span style='padding:0 4px'>35.62</span></span>) = 44.5°",
      "الزاوية = 44.5 درجة"
     ]
    ],
@@ -15254,7 +15254,7 @@ const LESSONS = {
      "أي رحلة على خط"
     ],
     [
-     "Average speed = distance ÷ t, average velocity = displacement ÷ t",
+     "Average speed = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>distance</span><span style='padding:0 4px'>t</span></span>, average velocity = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>displacement</span><span style='padding:0 4px'>t</span></span>",
      "Two averages from one trip",
      "السرعتين المتوسطتين",
      "متوسطين من رحلة واحدة"
@@ -15266,7 +15266,7 @@ const LESSONS = {
      "الزاوية من الأفق"
     ],
     [
-     "R = √(Rx² + Ry²), tan θ = Ry ÷ Rx",
+     "R = √(Rx² + Ry²), tan θ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>Ry</span><span style='padding:0 4px'>Rx</span></span>",
      "Two perpendicular parts",
      "المحصلة",
      "مركبتين متعامدتين"
@@ -15671,12 +15671,12 @@ const LESSONS = {
    "img": "q3-rotor.jpg",
    "steps": [
     [
-     "f = 1,200 ÷ 60 = 20 Hz",
-     "التردد = 1200 ÷ 60 = 20 هرتز"
+     "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>200</span><span style='padding:0 4px'>60</span></span> = 20 Hz",
+     "التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1200</span><span style='padding:0 4px'>60</span></span> = 20 هرتز"
     ],
     [
-     "T = 1 ÷ 20 = 0.050 s",
-     "الزمن الدوري = 1 ÷ 20 = 0.050 ثانية"
+     "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 s",
+     "الزمن الدوري = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>20</span></span> = 0.050 ثانية"
     ]
    ],
    "ansText": "f = 20 Hz · T = 0.050 s",
@@ -15742,8 +15742,8 @@ const LESSONS = {
    "img": "q3-rotor.jpg",
    "steps": [
     [
-     "F = m v squared ÷ r = 0.020(25) ÷ 0.10",
-     "القوة = 0.020 × 25 ÷ 0.10"
+     "F = m v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> = 0.020<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(25)</span><span style='padding:0 4px'>0.10</span></span>",
+     "القوة = 0.020 × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>25</span><span style='padding:0 4px'>0.10</span></span>"
     ],
     [
      "F = 5.0 N",
@@ -15767,7 +15767,7 @@ const LESSONS = {
    "img": "q3-rotor.jpg",
    "steps": [
     [
-     "f = 1,800 ÷ 60 = 30 Hz",
+     "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>800</span><span style='padding:0 4px'>60</span></span> = 30 Hz",
      "التردد = 30 هرتز"
     ],
     [
@@ -15796,11 +15796,11 @@ const LESSONS = {
    "img": "q3-rotor.jpg",
    "steps": [
     [
-     "f = 900 ÷ 60 = 15 Hz",
+     "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>900</span><span style='padding:0 4px'>60</span></span> = 15 Hz",
      "التردد = 15 هرتز"
     ],
     [
-     "T = 1 ÷ 15 s = 0.0667 s",
+     "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>15</span></span> s = 0.0667 s",
      "الزمن الدوري = 0.0667 ثانية"
     ],
     [
@@ -15847,8 +15847,8 @@ const LESSONS = {
    "img": "q3-rotor.jpg",
    "steps": [
     [
-     "a = v squared ÷ r = 36 ÷ 0.30",
-     "العجلة = 36 ÷ 0.30"
+     "a = v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>36</span><span style='padding:0 4px'>0.30</span></span>",
+     "العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>36</span><span style='padding:0 4px'>0.30</span></span>"
     ],
     [
      "a = 120 m/s²",
@@ -15872,7 +15872,7 @@ const LESSONS = {
    "img": "q3-rotor.jpg",
    "steps": [
     [
-     "f = 1,500 ÷ 60 = 25 Hz and v = 2 pi r f = 18.85 m/s",
+     "f = 1,<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>60</span></span> = 25 Hz and v = 2 pi r f = 18.85 m/s",
      "التردد = 25 هرتز والسرعة = 18.85"
     ],
     [
@@ -15905,11 +15905,11 @@ const LESSONS = {
      "العجلة بتتناسب مع مربع التردد، فالنسبة هي مربع نسبة الترددين"
     ],
     [
-     "ratio = (15 ÷ 10) squared = 2.25",
-     "النسبة = (15 ÷ 10) تربيع = 2.25"
+     "ratio = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>10</span></span>) squared = 2.25",
+     "النسبة = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>10</span></span>) تربيع = 2.25"
     ]
    ],
-   "ansText": "aB ÷ aA = 2.25, so the acceleration rises by 125%",
+   "ansText": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>aB</span><span style='padding:0 4px'>aA</span></span> = 2.25, so the acceleration rises by 125%",
    "ex": "A ratio of 2.25 means the value grew by 1.25, which is 125%.",
    "exAr": "نسبة 2.25 معناها إن القيمة زادت 1.25 يعني 125%."
   },
@@ -15948,15 +15948,15 @@ const LESSONS = {
    "img": "q3-scaling.jpg",
    "steps": [
     [
-     "a = v squared ÷ r at a fixed v",
-     "العجلة = مربع السرعة ÷ نصف القطر عند سرعة ثابتة"
+     "a = v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> at a fixed v",
+     "العجلة = مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر عند سرعة ثابتة"
     ],
     [
      "Doubling r halves the acceleration",
      "مضاعفة نصف القطر بتنصّف العجلة"
     ]
    ],
-   "ansText": "aB ÷ aA = 1/2: the acceleration halves when the radius doubles",
+   "ansText": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>aB</span><span style='padding:0 4px'>aA</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>2</span></span>: the acceleration halves when the radius doubles",
    "ex": "The radius sits under the line, so a bigger radius means a gentler turn.",
    "exAr": "نصف القطر في المقام، فنصف قطر أكبر يعني لفة أهدى."
   },
@@ -15977,7 +15977,7 @@ const LESSONS = {
      "الاتنين بيتناسبوا مع نصف القطر، فالاتنين بيتضاعفوا"
     ]
    ],
-   "ansText": "vB ÷ vA = 2 and aB ÷ aA = 2",
+   "ansText": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>vB</span><span style='padding:0 4px'>vA</span></span> = 2 and <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>aB</span><span style='padding:0 4px'>aA</span></span> = 2",
    "ex": "At a fixed frequency the radius is the only thing changing, and both formulas carry it once.",
    "exAr": "عند تردد ثابت نصف القطر هو المتغير الوحيد، والقانونين فيهم نصف القطر مرة واحدة."
   },
@@ -16011,8 +16011,8 @@ const LESSONS = {
    "img": "q3-scaling.jpg",
    "steps": [
     [
-     "f = 1 ÷ T, so the frequency halves",
-     "التردد = 1 ÷ الزمن، فبيقل للنص"
+     "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>T</span></span>, so the frequency halves",
+     "التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>الزمن،</span></span> فبيقل للنص"
     ],
     [
      "Speed halves with it",
@@ -16036,15 +16036,15 @@ const LESSONS = {
    "img": "q3-scaling.jpg",
    "steps": [
     [
-     "F = m v squared ÷ r",
-     "القوة = الكتلة × مربع السرعة ÷ نصف القطر"
+     "F = m v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span>",
+     "القوة = الكتلة × مربع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السرعة</span><span style='padding:0 4px'>نصف</span></span> القطر"
     ],
     [
      "v triples, so F goes up nine times",
      "السرعة بتتلات، فالقوة بتزيد تسع مرات"
     ]
    ],
-   "ansText": "FB ÷ FA = 9",
+   "ansText": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>FB</span><span style='padding:0 4px'>FA</span></span> = 9",
    "ex": "The force follows the square of the speed, so three times the speed is nine times the force.",
    "exAr": "القوة بتتبع مربع السرعة، فتلات أضعاف السرعة = تسع أضعاف القوة."
   },
@@ -16111,13 +16111,13 @@ const LESSONS = {
    ],
    "rows": [
     [
-     "f = rpm ÷ 60",
+     "f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60</span></span>",
      "Frequency in hertz from revolutions per minute",
      "التردد من لفة كل دقيقة",
      "التردد بالهرتز"
     ],
     [
-     "T = 1 ÷ f",
+     "T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span>",
      "The time of one full turn",
      "الزمن الدوري",
      "زمن اللفة الكاملة"
@@ -16135,13 +16135,13 @@ const LESSONS = {
      "السرعة على الحافة"
     ],
     [
-     "a = v squared ÷ r = 4 pi squared r f squared",
+     "a = v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> = 4 pi squared r f squared",
      "The centripetal acceleration",
      "العجلة المركزية",
      "التسارع ناحية المركز"
     ],
     [
-     "F = m v squared ÷ r = m a",
+     "F = m v <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>squared</span><span style='padding:0 4px'>r</span></span> = m a",
      "The inward resultant force",
      "القوة الداخلية",
      "المحصلة ناحية المركز"
@@ -16210,13 +16210,13 @@ const LESSONS = {
  "mistakes": [
   [
    "Putting rpm straight into a formula",
-   "Convert first: f = rpm ÷ 60, then everything else uses hertz.",
-   "حوّل الأول: التردد = اللفات ÷ 60، وبعدها كل حاجة بالهرتز."
+   "Convert first: f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60</span></span>, then everything else uses hertz.",
+   "حوّل الأول: التردد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>اللفات</span><span style='padding:0 4px'>60،</span></span> وبعدها كل حاجة بالهرتز."
   ],
   [
    "Using the diameter as the radius",
-   "r runs from the axis to the sample, so r = D ÷ 2.",
-   "نصف القطر من المحور للعينة، فـ r = D ÷ 2."
+   "r runs from the axis to the sample, so r = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>D</span><span style='padding:0 4px'>2.</span></span>",
+   "نصف القطر من المحور للعينة، فـ r = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>D</span><span style='padding:0 4px'>2.</span></span>"
   ],
   [
    "Forgetting to square v or f",
@@ -16242,9 +16242,9 @@ const LESSONS = {
  "flash": [
   [
    "What is the first step in any rotor question?",
-   "Convert rpm to hertz with f = rpm ÷ 60.",
+   "Convert rpm to hertz with f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60.</span></span>",
    "إيه أول خطوة في أي سؤال دوّار؟",
-   "حوّل اللفات لهرتز بـ f = rpm ÷ 60."
+   "حوّل اللفات لهرتز بـ f = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>rpm</span><span style='padding:0 4px'>60.</span></span>"
   ],
   [
    "Which way does the velocity point?",
@@ -16294,7 +16294,7 @@ const LESSONS = {
     "9.0 مللي ثانية"
    ],
    "a": 0,
-   "ex": "f = 15 Hz, so T = 1/15 = 0.0667 s = 66.7 ms.",
+   "ex": "f = 15 Hz, so T = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>15</span></span> = 0.0667 s = 66.7 ms.",
    "exAr": "التردد 15 هرتز فالزمن 66.7 مللي ثانية."
   },
   {
@@ -16351,8 +16351,8 @@ const LESSONS = {
     "12 متر لكل ثانية تربيع"
    ],
    "a": 1,
-   "ex": "a = 36 ÷ 0.30 = 120 m/s².",
-   "exAr": "العجلة = 36 ÷ 0.30 = 120."
+   "ex": "a = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>36</span><span style='padding:0 4px'>0.30</span></span> = 120 m/s².",
+   "exAr": "العجلة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>36</span><span style='padding:0 4px'>0.30</span></span> = 120."
   },
   {
    "q": "At fixed r and f the sample mass doubles. The inward force",
@@ -17895,12 +17895,12 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Molarity M = moles of solute ÷ liters of SOLUTION",
-     "المولارية = مولات المذاب ÷ لترات المحلول"
+     "Molarity M = moles of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>liters</span></span> of SOLUTION",
+     "المولارية = مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>لترات</span></span> المحلول"
     ],
     [
-     "Moles n = mass W ÷ molar mass MW",
-     "المولات = الكتلة ÷ الكتلة المولية"
+     "Moles n = mass <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>molar</span></span> mass MW",
+     "المولات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الكتلة</span><span style='padding:0 4px'>الكتلة</span></span> المولية"
     ],
     [
      "Drill: n in 27.4 mL of 0.08543 M NaOH: 0.0274 L times 0.08543 = 0.00234 mol",
@@ -17911,7 +17911,7 @@ const LESSONS = {
      "تدريب: 250 ملليلتر من 0.2 مولار كبريتات نحاس بكتلة مولية 249.5 تعطي 12.475 جرام"
     ],
     [
-     "Drill: 32.0 g NaOH in 185 mL of solution: 0.8 mol ÷ 0.185 L = 4.32 M",
+     "Drill: 32.0 g NaOH in 185 mL of solution: 0.8 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mol</span><span style='padding:0 4px'>0.185</span></span> L = 4.32 M",
      "تدريب: 32 جرام في 185 ملليلتر تعطي 4.32 مولار"
     ]
    ]
@@ -17934,8 +17934,8 @@ const LESSONS = {
     [
      "Grams per liter to molarity",
      "من جرام لكل لتر لمولارية",
-     "Divide the mass concentration by the molar mass: 5.85 g/L NaCl ÷ 58.44 gives 0.10 M",
-     "اقسم التركيز الكتلي على الكتلة المولية: 5.85 ÷ 58.44 = 0.10 مولار"
+     "Divide the mass concentration by the molar mass: 5.85 g/L <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>NaCl</span><span style='padding:0 4px'>58.44</span></span> gives 0.10 M",
+     "اقسم التركيز الكتلي على الكتلة المولية: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5.85</span><span style='padding:0 4px'>58.44</span></span> = 0.10 مولار"
     ],
     [
      "Dilution",
@@ -18191,8 +18191,8 @@ const LESSONS = {
     "1.73 مولار"
    ],
    "a": 0,
-   "ex": "0.8 mol ÷ 0.185 L = 4.32 M.",
-   "exAr": "0.8 مول ÷ 0.185 لتر = 4.32."
+   "ex": "0.8 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mol</span><span style='padding:0 4px'>0.185</span></span> L = 4.32 M.",
+   "exAr": "0.8 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مول</span><span style='padding:0 4px'>0.185</span></span> لتر = 4.32."
   },
   {
    "q": "Which solution lights the bulb brightest?",
@@ -19581,14 +19581,14 @@ const LESSONS = {
     [
      "Moles from weight",
      "المولات من الوزن",
-     "n = W ÷ MW, where W is grams of solute",
-     "المواد = الوزن بالجرام ÷ الكتلة المولية"
+     "n = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>MW</span></span>, where W is grams of solute",
+     "المواد = الوزن <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>بالجرام</span><span style='padding:0 4px'>الكتلة</span></span> المولية"
     ],
     [
      "The combined formula",
      "القانون المجمع",
-     "M = W ÷ (MW × V in liters)",
-     "المولارية = الوزن ÷ (الكتلة المولية × الحجم باللتر)"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(MW × V in liters)</span></span>",
+     "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>(الكتلة المولية × الحجم باللتر)</span></span>"
     ]
    ]
   },
@@ -19596,16 +19596,16 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Convert the volume: V in liters = mL ÷ 1000",
-     "حوّل الحجم: اللتر = الملليلتر ÷ 1000"
+     "Convert the volume: V in liters = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mL</span><span style='padding:0 4px'>1000</span></span>",
+     "حوّل الحجم: اللتر = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الملليلتر</span><span style='padding:0 4px'>1000</span></span>"
     ],
     [
-     "Find the moles: n = W ÷ MW",
-     "هات المولات: n = W ÷ MW"
+     "Find the moles: n = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>MW</span></span>",
+     "هات المولات: n = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>MW</span></span>"
     ],
     [
-     "Divide: M = n ÷ V in liters",
-     "اقسم: المولارية = n ÷ الحجم باللتر"
+     "Divide: M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>V</span></span> in liters",
+     "اقسم: المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Write the unit with the answer: mol/L",
@@ -19645,8 +19645,8 @@ const LESSONS = {
     [
      "The combined formula",
      "القانون المجمع",
-     "m = W ÷ (MW × s in kg)",
-     "المولالية = الوزن ÷ (الكتلة المولية × كتلة المذيب بالكيلوجرام)"
+     "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(MW × s in kg)</span></span>",
+     "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>(الكتلة المولية × كتلة المذيب بالكيلوجرام)</span></span>"
     ]
    ]
   },
@@ -19658,12 +19658,12 @@ const LESSONS = {
      "18 جرام جلوكوز بكتلة مولية 180 تعطي 0.1 مول"
     ],
     [
-     "200 g of water is 200 ÷ 1000 = 0.2 kg of solvent",
+     "200 g of water is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>200</span><span style='padding:0 4px'>1000</span></span> = 0.2 kg of solvent",
      "200 جرام ماء = 0.2 كيلوجرام مذيب"
     ],
     [
-     "m = 0.1 ÷ 0.2 = 0.5 mol/kg",
-     "المولالية = 0.1 ÷ 0.2 = 0.5 مول لكل كيلوجرام"
+     "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.2</span></span> = 0.5 mol/kg",
+     "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.2</span></span> = 0.5 مول لكل كيلوجرام"
     ]
    ]
   },
@@ -19679,10 +19679,10 @@ const LESSONS = {
    ],
    "rows": [
     [
-     "M = n ÷ V in liters",
-     "m = n ÷ s in kilograms",
-     "المولارية = n ÷ الحجم باللتر",
-     "المولالية = n ÷ كتلة المذيب بالكيلوجرام"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>V</span></span> in liters",
+     "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>s</span></span> in kilograms",
+     "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>الحجم</span></span> باللتر",
+     "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>كتلة</span></span> المذيب بالكيلوجرام"
     ],
     [
      "Divides by the volume of the whole solution",
@@ -19756,38 +19756,38 @@ const LESSONS = {
     [
      "Moles from weight",
      "المولات من الوزن",
-     "n = W ÷ MW",
-     "المواد = الوزن ÷ الكتلة المولية"
+     "n = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>MW</span></span>",
+     "المواد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>الكتلة</span></span> المولية"
     ],
     [
      "Molarity",
      "المولارية",
-     "M = n ÷ V in liters = W ÷ (MW × V)",
-     "المولارية = n ÷ الحجم باللتر"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>V</span></span> in liters = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(MW × V)</span></span>",
+     "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Molality",
      "المولالية",
-     "m = n ÷ s in kg = W ÷ (MW × s)",
-     "المولالية = n ÷ كتلة المذيب بالكيلوجرام"
+     "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>s</span></span> in kg = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(MW × s)</span></span>",
+     "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>كتلة</span></span> المذيب بالكيلوجرام"
     ],
     [
      "% w/v",
      "وزن/حجم",
-     "(grams of solute ÷ mL of solution) × 100",
-     "(جرام المذاب ÷ مل المحلول) × 100"
+     "(grams of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>mL</span></span> of solution) × 100",
+     "(جرام <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>مل</span></span> المحلول) × 100"
     ],
     [
      "% v/v",
      "حجم/حجم",
-     "(mL of solute ÷ mL of solution) × 100",
-     "(مل المذاب ÷ مل المحلول) × 100"
+     "(mL of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>mL</span></span> of solution) × 100",
+     "(مل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>مل</span></span> المحلول) × 100"
     ],
     [
      "% w/w",
      "وزن/وزن",
-     "(grams of solute ÷ grams of solution) × 100",
-     "(جرام المذاب ÷ جرام المحلول) × 100"
+     "(grams of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>grams</span></span> of solution) × 100",
+     "(جرام <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>جرام</span></span> المحلول) × 100"
     ]
    ]
   }
@@ -19851,9 +19851,9 @@ const LESSONS = {
   ],
   [
    "How do you find moles from weight?",
-   "n = W ÷ MW.",
+   "n = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>MW.</span></span>",
    "إزاي تجيب المولات من الوزن؟",
-   "المواد = الوزن ÷ الكتلة المولية."
+   "المواد = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>الكتلة</span></span> المولية."
   ],
   [
    "Which percentage uses grams for both sides?",
@@ -20066,20 +20066,20 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Equivalent weight = molecular weight ÷ n-factor",
-     "الوزن المكافئ = الوزن الجزيئي ÷ n-factor"
+     "Equivalent weight = molecular <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>n-factor</span></span>",
+     "الوزن المكافئ = الوزن <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الجزيئي</span><span style='padding:0 4px'>n-factor</span></span>"
     ],
     [
-     "Number of equivalents = weight ÷ equivalent weight",
-     "عدد المكافئات = الوزن ÷ الوزن المكافئ"
+     "Number of equivalents = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>equivalent</span></span> weight",
+     "عدد المكافئات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>الوزن</span></span> المكافئ"
     ],
     [
-     "Convert the volume to litres: mL ÷ 1000",
-     "حوّل الحجم للتر: الملليلتر ÷ 1000"
+     "Convert the volume to litres: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mL</span><span style='padding:0 4px'>1000</span></span>",
+     "حوّل الحجم للتر: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الملليلتر</span><span style='padding:0 4px'>1000</span></span>"
     ],
     [
-     "Normality = equivalents ÷ volume in litres",
-     "النورمالية = المكافئات ÷ الحجم باللتر"
+     "Normality = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>equivalents</span><span style='padding:0 4px'>volume</span></span> in litres",
+     "النورمالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكافئات</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Shortcut: N = M × n-factor, when the molarity is given",
@@ -20110,10 +20110,10 @@ const LESSONS = {
      "عدد المكافئات، رقم بس من غير وحدة"
     ],
     [
-     "Eq.Wt = molecular weight ÷ n-factor",
-     "Equivalents = weight ÷ Eq.Wt",
-     "الوزن المكافئ = الوزن الجزيئي ÷ n-factor",
-     "المكافئات = الوزن ÷ الوزن المكافئ"
+     "Eq.Wt = molecular <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>n-factor</span></span>",
+     "Equivalents = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>Eq.Wt</span></span>",
+     "الوزن المكافئ = الوزن <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الجزيئي</span><span style='padding:0 4px'>n-factor</span></span>",
+     "المكافئات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>الوزن</span></span> المكافئ"
     ]
    ]
   },
@@ -20134,16 +20134,16 @@ const LESSONS = {
      "n-factor = 2 لأنه بيدّي أيونين هيدروجين"
     ],
     [
-     "Eq.Wt = 98 ÷ 2 = 49 g/eq",
-     "الوزن المكافئ = 98 ÷ 2 = 49 جم/مكافئ"
+     "Eq.Wt = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>98</span><span style='padding:0 4px'>2</span></span> = 49 g/eq",
+     "الوزن المكافئ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>98</span><span style='padding:0 4px'>2</span></span> = 49 جم/مكافئ"
     ],
     [
-     "Equivalents = 49 ÷ 49 = 1 equivalent",
-     "عدد المكافئات = 49 ÷ 49 = 1"
+     "Equivalents = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>49</span><span style='padding:0 4px'>49</span></span> = 1 equivalent",
+     "عدد المكافئات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>49</span><span style='padding:0 4px'>49</span></span> = 1"
     ],
     [
-     "N = 1 ÷ 1 L = 1 N · the file used a volume of 1 L",
-     "النورمالية = 1 ÷ 1 لتر = 1 N · والملف استخدم حجم 1 لتر"
+     "N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>1</span></span> L = 1 N · the file used a volume of 1 L",
+     "النورمالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>1</span></span> لتر = 1 N · والملف استخدم حجم 1 لتر"
     ]
    ]
   },
@@ -20155,20 +20155,20 @@ const LESSONS = {
      "مثال 2 · 37 جم هيدروكسيد كالسيوم في 500 مل، الوزن الجزيئي 74 و n-factor 2"
     ],
     [
-     "Eq.Wt = 74 ÷ 2 = 37 g/eq",
-     "الوزن المكافئ = 74 ÷ 2 = 37 جم/مكافئ"
+     "Eq.Wt = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>74</span><span style='padding:0 4px'>2</span></span> = 37 g/eq",
+     "الوزن المكافئ = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>74</span><span style='padding:0 4px'>2</span></span> = 37 جم/مكافئ"
     ],
     [
-     "Equivalents = 37 ÷ 37 = 1",
-     "عدد المكافئات = 37 ÷ 37 = 1"
+     "Equivalents = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>37</span><span style='padding:0 4px'>37</span></span> = 1",
+     "عدد المكافئات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>37</span><span style='padding:0 4px'>37</span></span> = 1"
     ],
     [
-     "Volume = 500 ÷ 1000 = 0.5 L",
-     "الحجم = 500 ÷ 1000 = 0.5 لتر"
+     "Volume = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>1000</span></span> = 0.5 L",
+     "الحجم = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>1000</span></span> = 0.5 لتر"
     ],
     [
-     "N = 1 ÷ 0.5 = 2 N",
-     "النورمالية = 1 ÷ 0.5 = 2 N"
+     "N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>0.5</span></span> = 2 N",
+     "النورمالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>0.5</span></span> = 2 N"
     ]
    ]
   },
@@ -20180,19 +20180,19 @@ const LESSONS = {
      "سؤال · 7.4 جم في 500 مل، الوزن الجزيئي 74 و n-factor 2: احسب المولارية ثم النورمالية"
     ],
     [
-     "Moles = 7.4 ÷ 74 = 0.1 mol",
-     "عدد المولات = 7.4 ÷ 74 = 0.1 مول"
+     "Moles = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7.4</span><span style='padding:0 4px'>74</span></span> = 0.1 mol",
+     "عدد المولات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7.4</span><span style='padding:0 4px'>74</span></span> = 0.1 مول"
     ],
     [
-     "M = 0.1 ÷ 0.5 L = 0.2 mol/L",
-     "المولارية = 0.1 ÷ 0.5 = 0.2 مول/لتر"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.5</span></span> L = 0.2 mol/L",
+     "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.5</span></span> = 0.2 مول/لتر"
     ],
     [
      "N = M × n-factor = 0.2 × 2 = 0.4 N",
      "النورمالية = 0.2 × 2 = 0.4 N"
     ],
     [
-     "Second route: Eq.Wt = 37, equivalents = 7.4 ÷ 37 = 0.2, N = 0.2 ÷ 0.5 = 0.4 N, the same answer",
+     "Second route: Eq.Wt = 37, equivalents = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>7.4</span><span style='padding:0 4px'>37</span></span> = 0.2, N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.2</span><span style='padding:0 4px'>0.5</span></span> = 0.4 N, the same answer",
      "الطريق التاني: الوزن المكافئ 37، والمكافئات 0.2، والنورمالية 0.4، نفس الإجابة"
     ]
    ]
@@ -20219,8 +20219,8 @@ const LESSONS = {
     [
      "The law with masses",
      "القانون بالكتلتين",
-     "PPM = (mass of solute ÷ mass of solution) × 10<sup>6</sup> · both masses in the same unit",
-     "جزء في المليون = (كتلة المذاب ÷ كتلة المحلول) × مليون · والكتلتين بنفس الوحدة"
+     "PPM = (mass of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>mass</span></span> of solution) × 10<sup>6</sup> · both masses in the same unit",
+     "جزء في المليون = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>كتلة</span></span> المحلول) × مليون · والكتلتين بنفس الوحدة"
     ],
     [
      "The note to remember",
@@ -20255,7 +20255,7 @@ const LESSONS = {
    "rows": [
     [
      "Mass of solute and mass of solution",
-     "PPM = (solute ÷ solution) × 10<sup>6</sup>",
+     "PPM = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>solution</span></span>) × 10<sup>6</sup>",
      "كتلة المذاب وكتلة المحلول",
      "اقسم الكتلتين واضرب في مليون"
     ],
@@ -20281,8 +20281,8 @@ const LESSONS = {
      "مثال 1 · 2 مللي جرام ملح في 1 كيلوجرام محلول: الكيلو = مليون مللي جرام"
     ],
     [
-     "PPM = (2 ÷ 10<sup>6</sup>) × 10<sup>6</sup> = 2 PPM",
-     "جزء في المليون = (2 ÷ مليون) × مليون = 2"
+     "PPM = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>10<sup>6</sup></span></span>) × 10<sup>6</sup> = 2 PPM",
+     "جزء في المليون = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>مليون</span></span>) × مليون = 2"
     ],
     [
      "Example 2 · NaOH with M = 0.01 and molecular weight 40: PPM = 0.01 × 40 × 1000 = 400 PPM",
@@ -20317,8 +20317,8 @@ const LESSONS = {
     [
      "The law",
      "القانون",
-     "Strength = mass in grams ÷ volume in litres",
-     "القوة = الكتلة بالجرام ÷ الحجم باللتر"
+     "Strength = mass in <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>grams</span><span style='padding:0 4px'>volume</span></span> in litres",
+     "القوة = الكتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>بالجرام</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Strength from PPM",
@@ -20342,12 +20342,12 @@ const LESSONS = {
      "مثال · 20 جم هيدروكسيد صوديوم اتكمّلوا لحجم نهائي 1 لتر"
     ],
     [
-     "Strength = 20 ÷ 1 = 20 g/L",
-     "القوة = 20 ÷ 1 = 20 جم/لتر"
+     "Strength = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>1</span></span> = 20 g/L",
+     "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>20</span><span style='padding:0 4px'>1</span></span> = 20 جم/لتر"
     ],
     [
-     "Example · a solution of 500 PPM: strength = 500 ÷ 1000 = 0.5 g/L",
-     "مثال · محلول 500 جزء في المليون: القوة = 500 ÷ 1000 = 0.5 جم/لتر"
+     "Example · a solution of 500 PPM: strength = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>1000</span></span> = 0.5 g/L",
+     "مثال · محلول 500 جزء في المليون: القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>1000</span></span> = 0.5 جم/لتر"
     ],
     [
      "The other way: strength 2 g/L gives PPM = 2 × 1000 = 2000 PPM",
@@ -20397,20 +20397,20 @@ const LESSONS = {
     [
      "Equivalent weight",
      "الوزن المكافئ",
-     "Eq.Wt = molecular weight ÷ n-factor",
-     "الوزن الجزيئي ÷ n-factor"
+     "Eq.Wt = molecular <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>n-factor</span></span>",
+     "الوزن <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الجزيئي</span><span style='padding:0 4px'>n-factor</span></span>"
     ],
     [
      "Number of equivalents",
      "عدد المكافئات",
-     "weight ÷ Eq.Wt",
-     "الوزن ÷ الوزن المكافئ"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>Eq.Wt</span></span>",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>الوزن</span></span> المكافئ"
     ],
     [
      "Normality",
      "النورمالية",
-     "N = equivalents ÷ volume in litres",
-     "المكافئات ÷ الحجم باللتر"
+     "N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>equivalents</span><span style='padding:0 4px'>volume</span></span> in litres",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكافئات</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Normality from molarity",
@@ -20421,14 +20421,14 @@ const LESSONS = {
     [
      "PPM",
      "جزء في المليون",
-     "(mass of solute ÷ mass of solution) × 10<sup>6</sup> · or M × molecular weight × 1000 · or N × Eq.Wt × 1000",
+     "(mass of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>mass</span></span> of solution) × 10<sup>6</sup> · or M × molecular weight × 1000 · or N × Eq.Wt × 1000",
      "الكتلتين × مليون · أو المولارية × الوزن الجزيئي × 1000 · أو النورمالية × الوزن المكافئ × 1000"
     ],
     [
      "Strength",
      "القوة",
-     "mass in grams ÷ volume in litres · g/L · strength = PPM ÷ 1000",
-     "الكتلة ÷ الحجم · والقوة = الـ PPM ÷ 1000"
+     "mass in <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>grams</span><span style='padding:0 4px'>volume</span></span> in litres · g/L · strength = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>PPM</span><span style='padding:0 4px'>1000</span></span>",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الكتلة</span><span style='padding:0 4px'>الحجم</span></span> · والقوة = الـ <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>PPM</span><span style='padding:0 4px'>1000</span></span>"
     ]
    ]
   },
@@ -20503,9 +20503,9 @@ const LESSONS = {
   ],
   [
    "How do you get strength from PPM?",
-   "Strength = PPM ÷ 1000, in g/L.",
+   "Strength = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>PPM</span><span style='padding:0 4px'>1000</span></span>, in g/L.",
    "إزاي تجيب القوة من الـ PPM؟",
-   "الـ PPM ÷ 1000، والوحدة جم/لتر."
+   "الـ <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>PPM</span><span style='padding:0 4px'>1000،</span></span> والوحدة جم/لتر."
   ]
  ],
  "quiz": [
@@ -20620,8 +20620,8 @@ const LESSONS = {
     "0.5 جم/لتر"
    ],
    "a": 3,
-   "ex": "Strength = PPM ÷ 1000 = 0.5 g/L.",
-   "exAr": "القوة = 500 ÷ 1000 = 0.5."
+   "ex": "Strength = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>PPM</span><span style='padding:0 4px'>1000</span></span> = 0.5 g/L.",
+   "exAr": "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>500</span><span style='padding:0 4px'>1000</span></span> = 0.5."
   }
  ]
 },
@@ -21852,15 +21852,15 @@ const LESSONS = {
    "a": "",
    "steps": [
     [
-     "Moles = 9.8 ÷ 98 = 0.1 mol, so M = 0.1 ÷ 0.5 = 0.2 mol/L",
-     "المولات = 9.8 ÷ 98 = 0.1 مول، والمولارية = 0.1 ÷ 0.5 = 0.2 مول/لتر"
+     "Moles = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9.8</span><span style='padding:0 4px'>98</span></span> = 0.1 mol, so M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.5</span></span> = 0.2 mol/L",
+     "المولات = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9.8</span><span style='padding:0 4px'>98</span></span> = 0.1 مول، والمولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.5</span></span> = 0.2 مول/لتر"
     ],
     [
-     "Molality = 0.1 ÷ 0.490 = 0.204 mol/kg",
-     "المولالية = 0.1 ÷ 0.490 = 0.204 مول/كجم"
+     "Molality = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.490</span></span> = 0.204 mol/kg",
+     "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.1</span><span style='padding:0 4px'>0.490</span></span> = 0.204 مول/كجم"
     ],
     [
-     "Equivalents = 9.8 ÷ 49 = 0.2, so N = 0.2 ÷ 0.5 = 0.4 N, or N = M × n-factor = 0.4",
+     "Equivalents = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9.8</span><span style='padding:0 4px'>49</span></span> = 0.2, so N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.2</span><span style='padding:0 4px'>0.5</span></span> = 0.4 N, or N = M × n-factor = 0.4",
      "المكافئات = 0.2، والنورمالية = 0.4، أو المولارية × n-factor = 0.4"
     ],
     [
@@ -21868,8 +21868,8 @@ const LESSONS = {
      "الـ PPM = 0.2 × 98 × 1000 = 19 600"
     ],
     [
-     "Strength = 9.8 ÷ 0.5 = 19.6 g/L",
-     "القوة = 9.8 ÷ 0.5 = 19.6 جم/لتر"
+     "Strength = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9.8</span><span style='padding:0 4px'>0.5</span></span> = 19.6 g/L",
+     "القوة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>9.8</span><span style='padding:0 4px'>0.5</span></span> = 19.6 جم/لتر"
     ]
    ],
    "ansText": "M = 0.2 · m = 0.204 · N = 0.4 · 19 600 ppm · 19.6 g/L",
@@ -21886,8 +21886,8 @@ const LESSONS = {
    "a": "",
    "steps": [
     [
-     "M1V1 = M2V2, so M(HCl) = (0.1 × 20) ÷ 25 = 0.08 mol/L",
-     "تركيز × حجم = تركيز × حجم، فالمولارية = (0.1 × 20) ÷ 25 = 0.08 مول/لتر"
+     "M1V1 = M2V2, so M(HCl) = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.1 × 20)</span><span style='padding:0 4px'>25</span></span> = 0.08 mol/L",
+     "تركيز × حجم = تركيز × حجم، فالمولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.1 × 20)</span><span style='padding:0 4px'>25</span></span> = 0.08 مول/لتر"
     ],
     [
      "n-factor of HCl is 1, so N = 0.08 × 1 = 0.08 eq/L",
@@ -22011,32 +22011,32 @@ const LESSONS = {
     [
      "Moles",
      "المولات",
-     "n = weight ÷ molecular weight",
-     "الوزن ÷ الوزن الجزيئي"
+     "n = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>weight</span><span style='padding:0 4px'>molecular</span></span> weight",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الوزن</span><span style='padding:0 4px'>الوزن</span></span> الجزيئي"
     ],
     [
      "Molarity",
      "المولارية",
-     "M = n ÷ volume in litres",
-     "المولات ÷ الحجم باللتر"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>volume</span></span> in litres",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المولات</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Molality",
      "المولالية",
-     "m = n ÷ mass of solvent in kg",
-     "المولات ÷ كتلة المذيب بالكجم"
+     "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>mass</span></span> of solvent in kg",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المولات</span><span style='padding:0 4px'>كتلة</span></span> المذيب بالكجم"
     ],
     [
      "Normality",
      "النورمالية",
-     "N = equivalents ÷ volume in litres",
-     "المكافئات ÷ الحجم باللتر"
+     "N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>equivalents</span><span style='padding:0 4px'>volume</span></span> in litres",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكافئات</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ],
     [
      "Strength",
      "القوة",
-     "S = mass in grams ÷ volume in litres",
-     "الكتلة بالجرام ÷ الحجم باللتر"
+     "S = mass in <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>grams</span><span style='padding:0 4px'>volume</span></span> in litres",
+     "الكتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>بالجرام</span><span style='padding:0 4px'>الحجم</span></span> باللتر"
     ]
    ]
   },
@@ -22209,8 +22209,8 @@ const LESSONS = {
     "0.02"
    ],
    "a": 1,
-   "ex": "M = (0.1 × 20) ÷ 25 = 0.08 mol/L.",
-   "exAr": "المولارية = (0.1 × 20) ÷ 25 = 0.08."
+   "ex": "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.1 × 20)</span><span style='padding:0 4px'>25</span></span> = 0.08 mol/L.",
+   "exAr": "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.1 × 20)</span><span style='padding:0 4px'>25</span></span> = 0.08."
   },
   {
    "q": "Yellow turbidity in the iodoform test means",
@@ -23150,7 +23150,7 @@ const LESSONS = {
     [
      "A",
      "S = KH / P",
-     "S = KH ÷ P"
+     "S = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>KH</span><span style='padding:0 4px'>P</span></span>"
     ],
     [
      "B",
@@ -23160,7 +23160,7 @@ const LESSONS = {
     [
      "C",
      "S = P / KH",
-     "S = P ÷ KH"
+     "S = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>P</span><span style='padding:0 4px'>KH</span></span>"
     ],
     [
      "D",
@@ -23341,8 +23341,8 @@ const LESSONS = {
    "a": "A",
    "steps": [],
    "ansText": "A · Grams of solute per 100 g of solution",
-   "ex": "% w/w = (mass of solute ÷ mass of solution) × 100.",
-   "exAr": "النسبة الوزنية = (كتلة المذاب ÷ كتلة المحلول) × ١٠٠."
+   "ex": "% w/w = (mass of <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>solute</span><span style='padding:0 4px'>mass</span></span> of solution) × 100.",
+   "exAr": "النسبة الوزنية = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>كتلة</span></span> المحلول) × ١٠٠."
   },
   {
    "t": "qa",
@@ -23566,7 +23566,7 @@ const LESSONS = {
     [
      "D",
      "Moles of component over total moles",
-     "مولات المكوّن ÷ مجموع المولات"
+     "مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> المولات"
     ]
    ],
    "a": "B",
@@ -23584,7 +23584,7 @@ const LESSONS = {
     [
      "A",
      "N = M / n-factor",
-     "N = M ÷ n"
+     "N = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>M</span><span style='padding:0 4px'>n</span></span>"
     ],
     [
      "B",
@@ -23716,12 +23716,12 @@ const LESSONS = {
     [
      "A",
      "n<sub>i</sub> divided by total moles",
-     "مولات المكوّن ÷ مجموع المولات"
+     "مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> المولات"
     ],
     [
      "B",
      "Mass of solute divided by volume",
-     "كتلة المذاب ÷ الحجم"
+     "كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المذاب</span><span style='padding:0 4px'>الحجم</span></span>"
     ],
     [
      "C",
@@ -23738,7 +23738,7 @@ const LESSONS = {
    "steps": [],
    "ansText": "A · n<sub>i</sub> divided by total moles",
    "ex": "Mole fraction = moles of the component over the total moles.",
-   "exAr": "الكسر المولي = مولات المكوّن ÷ مجموع مولات كل المكونات."
+   "exAr": "الكسر المولي = مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> مولات كل المكونات."
   },
   {
    "t": "qa",
@@ -23825,12 +23825,12 @@ const LESSONS = {
     [
      "C",
      "moles / volume",
-     "مولات ÷ حجم"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مولات</span><span style='padding:0 4px'>حجم</span></span>"
     ],
     [
      "D",
      "mass / 100 g",
-     "كتلة ÷ ١٠٠ جم"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>كتلة</span><span style='padding:0 4px'>١٠٠</span></span> جم"
     ]
    ],
    "a": "B",
@@ -24039,8 +24039,8 @@ const LESSONS = {
    "a": "C",
    "steps": [],
    "ansText": "C · 0.50 M",
-   "ex": "500 mL is 0.5 L, so M = 0.25 ÷ 0.5 = 0.50 M.",
-   "exAr": "٥٠٠ مل = ٠٫٥ لتر، وM = 0.25 ÷ 0.5 = 0.50."
+   "ex": "500 mL is 0.5 L, so M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.25</span><span style='padding:0 4px'>0.5</span></span> = 0.50 M.",
+   "exAr": "٥٠٠ مل = ٠٫٥ لتر، وM = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.25</span><span style='padding:0 4px'>0.5</span></span> = 0.50."
   },
   {
    "t": "qa",
@@ -24072,8 +24072,8 @@ const LESSONS = {
    "a": "B",
    "steps": [],
    "ansText": "B · 0.40 m",
-   "ex": "m = 0.30 ÷ 0.75 = 0.40 mol/kg.",
-   "exAr": "المولالية = 0.30 ÷ 0.75 = 0.40."
+   "ex": "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.30</span><span style='padding:0 4px'>0.75</span></span> = 0.40 mol/kg.",
+   "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.30</span><span style='padding:0 4px'>0.75</span></span> = 0.40."
   },
   {
    "t": "qa",
@@ -24138,8 +24138,8 @@ const LESSONS = {
    "a": "B",
    "steps": [],
    "ansText": "B · 2% w/v",
-   "ex": "% w/v = (3 ÷ 150) × 100 = 2%.",
-   "exAr": "وزن/حجم = (3 ÷ 150) × 100 = 2٪."
+   "ex": "% w/v = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>150</span></span>) × 100 = 2%.",
+   "exAr": "وزن/حجم = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>150</span></span>) × 100 = 2٪."
   },
   {
    "t": "qa",
@@ -24171,8 +24171,8 @@ const LESSONS = {
    "a": "A",
    "steps": [],
    "ansText": "A · 0.30",
-   "ex": "Mole fraction = 3 ÷ (3 + 7) = 0.30.",
-   "exAr": "الكسر المولي = 3 ÷ (3 + 7) = 0.30."
+   "ex": "Mole fraction = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>(3 + 7)</span></span> = 0.30.",
+   "exAr": "الكسر المولي = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>(3 + 7)</span></span> = 0.30."
   },
   {
    "t": "qa",
@@ -24193,7 +24193,7 @@ const LESSONS = {
     [
      "C",
      "C1/C2 = V1V2",
-     "C1 ÷ C2 = V1V2"
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>C1</span><span style='padding:0 4px'>C2</span></span> = V1V2"
     ],
     [
      "D",
@@ -24237,8 +24237,8 @@ const LESSONS = {
    "a": "C",
    "steps": [],
    "ansText": "C · 10 mL",
-   "ex": "V1 = (0.10 × 100) ÷ 1.0 = 10 mL, then make up to 100 mL with water.",
-   "exAr": "الحجم = (0.10 × 100) ÷ 1.0 = ١٠ مل، وبعدين نكمّل بالماء لـ١٠٠ مل."
+   "ex": "V1 = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.10 × 100)</span><span style='padding:0 4px'>1.0</span></span> = 10 mL, then make up to 100 mL with water.",
+   "exAr": "الحجم = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(0.10 × 100)</span><span style='padding:0 4px'>1.0</span></span> = ١٠ مل، وبعدين نكمّل بالماء لـ١٠٠ مل."
   },
   {
    "t": "qa",
@@ -24282,12 +24282,12 @@ const LESSONS = {
     [
      "A",
      "M = molar mass / concentration",
-     "M = الكتلة المولية ÷ التركيز"
+     "M = الكتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المولية</span><span style='padding:0 4px'>التركيز</span></span>"
     ],
     [
      "B",
      "M = concentration (g/L) / molar mass (g/mol)",
-     "M = التركيز (جم/لتر) ÷ الكتلة المولية"
+     "M = التركيز <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(جم/لتر)</span><span style='padding:0 4px'>الكتلة</span></span> المولية"
     ],
     [
      "C",
@@ -24297,7 +24297,7 @@ const LESSONS = {
     [
      "D",
      "M = density / molar mass",
-     "M = الكثافة ÷ الكتلة المولية"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الكثافة</span><span style='padding:0 4px'>الكتلة</span></span> المولية"
     ]
    ],
    "a": "B",
@@ -24336,8 +24336,8 @@ const LESSONS = {
    "a": "B",
    "steps": [],
    "ansText": "B · 0.100 M",
-   "ex": "M = 5.85 ÷ 58.44 ≈ 0.100 M.",
-   "exAr": "المولارية = 5.85 ÷ 58.44 ≈ 0.100."
+   "ex": "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5.85</span><span style='padding:0 4px'>58.44</span></span> ≈ 0.100 M.",
+   "exAr": "المولارية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5.85</span><span style='padding:0 4px'>58.44</span></span> ≈ 0.100."
   },
   {
    "t": "h",
@@ -24407,8 +24407,8 @@ const LESSONS = {
    "a": "B",
    "steps": [],
    "ansText": "B · Kilograms",
-   "ex": "Molality = moles ÷ kg of solvent, so a volume will not do.",
-   "exAr": "المولالية = مول ÷ كجم مذيب، فالحجم مش مناسب."
+   "ex": "Molality = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>moles</span><span style='padding:0 4px'>kg</span></span> of solvent, so a volume will not do.",
+   "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مول</span><span style='padding:0 4px'>كجم</span></span> مذيب، فالحجم مش مناسب."
   },
   {
    "t": "qa",
@@ -24520,14 +24520,14 @@ const LESSONS = {
     [
      "Molarity",
      "المولارية",
-     "M = n ÷ V in litres · mol/L",
-     "مول ÷ لتر محلول"
+     "M = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>V</span></span> in litres · mol/L",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مول</span><span style='padding:0 4px'>لتر</span></span> محلول"
     ],
     [
      "Molality",
      "المولالية",
-     "m = n ÷ kg of solvent · mol/kg",
-     "مول ÷ كجم مذيب"
+     "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>n</span><span style='padding:0 4px'>kg</span></span> of solvent · mol/kg",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مول</span><span style='padding:0 4px'>كجم</span></span> مذيب"
     ],
     [
      "Normality",
@@ -24538,7 +24538,7 @@ const LESSONS = {
     [
      "Percentages",
      "النسب",
-     "% w/w = g ÷ 100 g solution · % w/v = g ÷ 100 mL · % v/v = mL ÷ 100 mL",
+     "% w/w = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>g</span><span style='padding:0 4px'>100</span></span> g solution · % w/v = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>g</span><span style='padding:0 4px'>100</span></span> mL · % v/v = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mL</span><span style='padding:0 4px'>100</span></span> mL",
      "الوزنية على كتلة المحلول، والحجمية والوزنية الحجمية على الحجم النهائي"
     ],
     [
@@ -24550,8 +24550,8 @@ const LESSONS = {
     [
      "Mole fraction",
      "الكسر المولي",
-     "moles of a component ÷ total moles · the fractions add up to 1",
-     "مولات المكوّن ÷ مجموع المولات، والمجموع = ١"
+     "moles of a <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>component</span><span style='padding:0 4px'>total</span></span> moles · the fractions add up to 1",
+     "مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المكوّن</span><span style='padding:0 4px'>مجموع</span></span> المولات، والمجموع = ١"
     ],
     [
      "Dilution",
@@ -24723,8 +24723,8 @@ const LESSONS = {
     "2.0"
    ],
    "a": 1,
-   "ex": "0.25 ÷ 0.5 = 0.50 M.",
-   "exAr": "0.25 ÷ 0.5 = 0.50."
+   "ex": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.25</span><span style='padding:0 4px'>0.5</span></span> = 0.50 M.",
+   "exAr": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>0.25</span><span style='padding:0 4px'>0.5</span></span> = 0.50."
   },
   {
    "q": "To make 100 mL of 0.10 M from a 1.0 M stock you take",
@@ -24799,7 +24799,7 @@ const LESSONS = {
      "<bdi dir=\"rtl\">فين وامتى</bdi>",
      "",
      "",
-     "<bdi dir=\"rtl\">جامعة شرق بورسعيد الأهلية · العام الدراسي 2025/2026</bdi>"
+     "<bdi dir=\"rtl\">جامعة شرق بورسعيد الأهلية · العام الدراسي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2025</span><span style='padding:0 4px'>2026</span></span></bdi>"
     ],
     [
      "<bdi dir=\"rtl\">شكل الحلقة</bdi>",

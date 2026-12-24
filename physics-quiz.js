@@ -51,16 +51,16 @@
     "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
     "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
     "opts": [
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
-     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>metal</sub></span><span style='padding:0 4px'>m<sub>water</sub></span></span>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+     "c<sub>metal</sub> = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>T<sub>mixture</sub></span><span style='padding:0 4px'>T<sub>water</sub></span></span>)",
      "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)"
     ],
     "optAr": [
-     "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)",
-     "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط",
-     "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)",
-     "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (ارتفاع حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>انخفاض</span></span> حرارة المعدن)",
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المعدن</span><span style='padding:0 4px'>كتلة</span></span> المية) × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>حرارة</span></span> الخليط",
+     "c المعدن = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الخليط</span><span style='padding:0 4px'>حرارة</span></span> المية)",
+     "c المعدن = c المية × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>(حرارة الخليط − حرارة المية)</span></span>"
     ],
     "a": 0,
     "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
@@ -212,7 +212,7 @@
      "الشغل = 2 باي × نصف القطر × عدد اللفات × فرق القوتين",
      "الشغل = الكتلة × الجاذبية × الارتفاع × اللفات",
      "الشغل = نص الكتلة × مربع السرعة",
-     "الشغل = 2 باي × نصف القطر × مجموع القوتين ÷ اللفات"
+     "الشغل = 2 باي × نصف القطر × مجموع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>القوتين</span><span style='padding:0 4px'>اللفات</span></span>"
     ],
     "a": 0,
     "ex": "One turn sweeps the rim path 2πr; multiply by n turns and by the net force F2 − F1.",
@@ -310,8 +310,8 @@
      "الشغل والحرارة الاتنين يقلوا للنص"
     ],
     "a": 0,
-    "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m), so it doubles too: 50 → 100 turns gave 332 → 664 J.",
-    "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
+    "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span>, so it doubles too: 50 → 100 turns gave 332 → 664 J.",
+    "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>(c × الكتلة)</span></span> فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
    },
    {
     "q": "Which SI unit measures mechanical work (W) when radius r is in meters and force F is in Newtons?",
@@ -361,10 +361,10 @@
      "R = a² · h / 2"
     ],
     "optAr": [
-     "R = (a² ÷ 2h) + (h ÷ 2)",
-     "R = (a ÷ 2h) + h²",
-     "R = (2a² ÷ h) − (h ÷ 2)",
-     "R = a² × h ÷ 2"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)",
+     "R = a² × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>"
     ],
     "a": 0,
     "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
@@ -372,7 +372,7 @@
    },
    {
     "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
-    "qAr": "في قانون R = (a² ÷ 2h) + (h ÷ 2)، المعامل (a) بيمثل إيه هندسيًا؟",
+    "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
     "opts": [
      "Horizontal distance from the central probe to each of the three outer tripod feet",
      "Overall lens diameter measured with a ruler",
@@ -462,8 +462,8 @@
      "1.0 مم"
     ],
     "a": 0,
-    "ex": "Least count = pitch ÷ number of divisions = 1 mm ÷ 100 = 0.01 mm.",
-    "exAr": "أقل قراية = خطوة السلك ÷ عدد الأقسام = 1 مم ÷ 100 = 0.01 مم."
+    "ex": "Least count = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>pitch</span><span style='padding:0 4px'>number</span></span> of divisions = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm.",
+    "exAr": "أقل قراية = خطوة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السلك</span><span style='padding:0 4px'>عدد</span></span> الأقسام = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم."
    },
    {
     "q": "For a fixed leg distance (a), how does increasing surface curvature (larger height or depth h) affect the curvature radius (R)?",
@@ -804,16 +804,16 @@
     "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
     "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
     "opts": [
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
-     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
-     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>metal</sub></span><span style='padding:0 4px'>m<sub>water</sub></span></span>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+     "c<sub>metal</sub> = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>T<sub>mixture</sub></span><span style='padding:0 4px'>T<sub>water</sub></span></span>)",
      "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)"
     ],
     "optAr": [
-     "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)",
-     "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط",
-     "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)",
-     "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (ارتفاع حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>انخفاض</span></span> حرارة المعدن)",
+     "c المعدن = c المية × (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المعدن</span><span style='padding:0 4px'>كتلة</span></span> المية) × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>حرارة</span></span> الخليط",
+     "c المعدن = (كتلة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>المية</span><span style='padding:0 4px'>كتلة</span></span> المعدن) × (حرارة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الخليط</span><span style='padding:0 4px'>حرارة</span></span> المية)",
+     "c المعدن = c المية × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>(حرارة المعدن − حرارة المية)</span><span style='padding:0 4px'>(حرارة الخليط − حرارة المية)</span></span>"
     ],
     "a": 0,
     "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
@@ -965,7 +965,7 @@
      "الشغل = 2 باي × نصف القطر × عدد اللفات × فرق القوتين",
      "الشغل = الكتلة × الجاذبية × الارتفاع × اللفات",
      "الشغل = نص الكتلة × مربع السرعة",
-     "الشغل = 2 باي × نصف القطر × مجموع القوتين ÷ اللفات"
+     "الشغل = 2 باي × نصف القطر × مجموع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>القوتين</span><span style='padding:0 4px'>اللفات</span></span>"
     ],
     "a": 0,
     "ex": "One turn sweeps the rim path 2πr; multiply by n turns and by the net force F2 − F1.",
@@ -1063,8 +1063,8 @@
      "الشغل والحرارة الاتنين يقلوا للنص"
     ],
     "a": 0,
-    "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = W ÷ (c·m), so it doubles too: 50 → 100 turns gave 332 → 664 J.",
-    "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = الشغل ÷ (c × الكتلة) فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
+    "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>(c·m)</span></span>, so it doubles too: 50 → 100 turns gave 332 → 664 J.",
+    "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الشغل</span><span style='padding:0 4px'>(c × الكتلة)</span></span> فبتتضاعف كمان: من 50 لـ 100 لفة طلع 332 ثم 664 جول."
    },
    {
     "q": "Which SI unit measures mechanical work (W) when radius r is in meters and force F is in Newtons?",
@@ -1114,10 +1114,10 @@
      "R = a² · h / 2"
     ],
     "optAr": [
-     "R = (a² ÷ 2h) + (h ÷ 2)",
-     "R = (a ÷ 2h) + h²",
-     "R = (2a² ÷ h) − (h ÷ 2)",
-     "R = a² × h ÷ 2"
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)",
+     "R = a² × <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>"
     ],
     "a": 0,
     "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
@@ -1125,7 +1125,7 @@
    },
    {
     "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
-    "qAr": "في قانون R = (a² ÷ 2h) + (h ÷ 2)، المعامل (a) بيمثل إيه هندسيًا؟",
+    "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
     "opts": [
      "Horizontal distance from the central probe to each of the three outer tripod feet",
      "Overall lens diameter measured with a ruler",
@@ -1215,8 +1215,8 @@
      "1.0 مم"
     ],
     "a": 0,
-    "ex": "Least count = pitch ÷ number of divisions = 1 mm ÷ 100 = 0.01 mm.",
-    "exAr": "أقل قراية = خطوة السلك ÷ عدد الأقسام = 1 مم ÷ 100 = 0.01 مم."
+    "ex": "Least count = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>pitch</span><span style='padding:0 4px'>number</span></span> of divisions = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>mm</span><span style='padding:0 4px'>100</span></span> = 0.01 mm.",
+    "exAr": "أقل قراية = خطوة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>السلك</span><span style='padding:0 4px'>عدد</span></span> الأقسام = 1 <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>مم</span><span style='padding:0 4px'>100</span></span> = 0.01 مم."
    },
    {
     "q": "For a fixed leg distance (a), how does increasing surface curvature (larger height or depth h) affect the curvature radius (R)?",
