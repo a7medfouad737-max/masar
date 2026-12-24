@@ -198,7 +198,7 @@
     return db.collection('users').doc(u.uid).get().then(function (snap) {
       var d = snap.exists ? snap.data() : null;
       if (d) {
-        var merged = { uid: u.uid, name: d.name || u.name, username: d.username || u.username, gender: d.gender || u.gender, role: d.role || 'student' };
+        var merged = { uid: u.uid, email: u.email || (cached && cached.email) || '', name: d.name || u.name, username: d.username || u.username, gender: d.gender || u.gender, role: d.role || 'student' };
         saveSession(merged);
         pull(d.progress);
         G = merged.gender;
@@ -309,7 +309,7 @@
               var old = getRaw(k);
               if (old && !getRaw(k + '@' + u.uid)) setRaw(k + '@' + u.uid, old);
             });
-            return afterLogin({ uid: u.uid, name: disp, username: user.toLowerCase(), gender: gender });
+            return afterLogin({ uid: u.uid, email: u.email || '', name: disp, username: user.toLowerCase(), gender: gender });
           }).then(function () {
             db.collection('users').doc(u.uid).set({ progress: pack() }, { merge: true }).catch(function () { });
             location.reload();
@@ -322,7 +322,7 @@
           var u = cred.user;
           return db.collection('users').doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
-            return afterLogin({ uid: u.uid, name: d.name || u.displayName || user, username: d.username || user.toLowerCase(), gender: d.gender || 'm', role: d.role || 'student' });
+            return afterLogin({ uid: u.uid, email: u.email || '', name: d.name || u.displayName || user, username: d.username || user.toLowerCase(), gender: d.gender || 'm', role: d.role || 'student' });
           }).then(function () { location.reload(); });
         }).catch(function (e) { err.textContent = ERR[e.code] || 'الاسم أو الباسورد غلط.'; go.disabled = false; go.textContent = 'دخول'; });
       }
@@ -389,7 +389,7 @@
       onWrite = schedulePush;
       auth.onAuthStateChanged(function (u) {
         if (!u) { delRaw(A_KEY); location.reload(); return; }
-        afterLogin({ uid: u.uid, name: cached.name, username: cached.username, gender: cached.gender, role: cached.role })
+        afterLogin({ uid: u.uid, email: u.email || cached.email || '', name: cached.name, username: cached.username, gender: cached.gender, role: cached.role })
           .then(function () { schedulePush(); });
       });
     }).catch(function () { });

@@ -108,7 +108,9 @@
   function adminItemHTML() {
     try {
       const s = JSON.parse(localStorage.getItem('masar.session') || 'null');
-      if (s && String(s.username || '').toLowerCase() === 'ahmedfouad') {
+      const admin = !!s && (String(s.email || '').toLowerCase() === 'ahmedfouad@masar-students.web.app'
+        || (!s.email && String(s.username || '').toLowerCase() === 'ahmedfouad'));
+      if (admin) {
         return '<a class="ditem" id="ditemAdmin" href="who2.html"><span class="di">\u2605</span><span>\u0645\u064a\u0646 \u0633\u062c\u0644</span></a>';
       }
     } catch (e) { }

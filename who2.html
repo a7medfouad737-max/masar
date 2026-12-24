@@ -57,7 +57,7 @@
 <script>
 (function () {
   'use strict';
-  var ADMIN = 'ahmedfouad';
+  var ADMIN_EMAIL = 'ahmedfouad@masar-students.web.app';
   var CFG = {
     apiKey: 'AIzaSyDl9S6WN0K9mMwwtMwseUErXQyrmh4IE30',
     authDomain: 'masar-app-73223.firebaseapp.com',
@@ -139,10 +139,10 @@
       say('<div class="w2-empty">سجّل دخول من <a href="index.html">الرئيسية</a> الأول، وبعدين افتح الصفحة دي تاني.</div>');
       return;
     }
-    db.collection('users').doc(u.uid).get().then(function (snap) {
-      var me = snap.exists ? (snap.data() || {}) : {};
-      var uname = String(me.username || (u.email || '').split('@')[0] || '').toLowerCase();
-      if (uname !== ADMIN) {
+    (function () {
+      /* الأدمن بيتعرف من إيميل الحساب اللي فايربيز بيملكه، مش من حقل المستخدم بيقدر يغيره */
+      var mail = String(u.email || '').toLowerCase();
+      if (mail !== ADMIN_EMAIL) {
         settled = true;
         say('<div class="w2-empty">الصفحة دي لحساب أحمد بس.</div>');
         return null;
@@ -168,7 +168,7 @@
         countEl.style.display = 'block';
         countEl.innerHTML = '<span class="w2-chip">' + qs.size + ' حساب</span>';
       });
-    }).catch(function (e) {
+    })().catch(function (e) {
       settled = true;
       say('<div class="w2-empty">مش عارف أجيب القائمة دلوقتي — اتأكد من النت وجرب تحديث.</div>');
       fail((e && e.message) || String(e), (e && e.code) || '');
