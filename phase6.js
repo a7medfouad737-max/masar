@@ -63,7 +63,7 @@
       if (inp.dataset.s6mic) return;
       inp.dataset.s6mic = '1';
       const btn = document.createElement('button');
-      btn.type = 'button'; btn.className = 's6-mic'; btn.title = 'بحث بالصوت'; btn.textContent = '🎤';
+      btn.type = 'button'; btn.className = 's6-mic'; btn.title = 'بحث بالصوت'; btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg>';
       inp.insertAdjacentElement('afterend', btn);
       btn.onclick = () => {
         if (!SR) { toast('المتصفح ده مش بيدعم البحث بالصوت.'); return; }
@@ -110,7 +110,7 @@
   function printPdf() {
     if (page !== 'lesson') return;
     const b = document.getElementById('printBtn');
-    if (b) b.textContent = '🖨 اطبع أو حمّل PDF';
+    if (b) b.textContent = 'اطبع أو حمّل PDF';
   }
 
   /* ---------- ٢٠ + ١٢) الفهرس الكامل ---------- */
@@ -140,7 +140,7 @@
           <span class="s5-li-s" style="--c:${subj(f.subject).color}">${esc(subj(f.subject).name)}</span>
           <span class="s5-li-q">${esc(f.title)}</span>
           <span class="s5-li-d">${ar(f.slides || 0)} سلايد · ${ar(((L.quiz) || []).length)} سؤال · ${st}</span></a>`;
-      }).join('')}</div>`).join('') : `<div class="s5-empty">${missing ? 'مفيش حاجة ناقصة — فتحت كل الدروس 👌' : 'مفيش ملفات هنا.'}</div>`;
+      }).join('')}</div>`).join('') : `<div class="s5-empty">${missing ? 'مفيش حاجة ناقصة — فتحت كل الدروس' : 'مفيش ملفات هنا.'}</div>`;
     $('#csub').onchange = e => { location.href = `catalog.html?${missing ? 'missing=1&' : ''}subject=${e.target.value}`; };
     $('#cmiss').onclick = () => { location.href = missing ? `catalog.html?subject=${sid}` : `catalog.html?missing=1&subject=${sid}`; };
   }
@@ -339,12 +339,12 @@
     el.id = 's6tools';
     el.innerHTML = `<div class="section-head"><h2>أدوات</h2><span>جديد</span></div>
       <div class="s6-grid">
-        <a class="s6-t" href="study.html"><b>🧰 أدوات مذاكرة</b><span>١٠ أدوات على بياناتك</span></a>
-        <a class="s6-t" href="week.html"><b>🗓 خطة الأسبوع</b><span>تذاكر إيه كل يوم</span></a>
+        <a class="s6-t" href="study.html"><b>أدوات مذاكرة</b><span>١٠ أدوات على بياناتك</span></a>
+        <a class="s6-t" href="week.html"><b>خطة الأسبوع</b><span>تذاكر إيه كل يوم</span></a>
         <a class="s6-t" href="catalog.html"><b>الفهرس الكامل</b><span>كل الملفات وحالتها</span></a>
-        <a class="s6-t" href="catalog.html?missing=1"><b>🕳 إيه اللي ناقصني</b><span>${miss ? ar(miss) + ' درس لسه مفتحتهوش' : 'فتحت كل حاجة'}</span></a>
-        <a class="s6-t" href="progress.html"><b>🏅 تقدّمك وشاراتك</b><span>صورة تشاركها</span></a>
-        <a class="s6-t" href="sync.html"><b>🔄 مزامنة بكود</b><span>موبايل ↔ لابتوب</span></a>
+        <a class="s6-t" href="catalog.html?missing=1"><b>إيه اللي ناقصني</b><span>${miss ? ar(miss) + ' درس لسه مفتحتهوش' : 'فتحت كل حاجة'}</span></a>
+        <a class="s6-t" href="progress.html"><b>تقدّمك وشاراتك</b><span>صورة تشاركها</span></a>
+        <a class="s6-t" href="sync.html"><b>مزامنة بكود</b><span>موبايل ↔ لابتوب</span></a>
       </div>`;
     foot.parentNode.insertBefore(el, foot);
   }

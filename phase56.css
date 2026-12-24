@@ -185,3 +185,6 @@ body.s6-acc .btn{background:var(--acc);color:#fff}
   .wrap{max-width:none;padding:0}
   a{color:#000;text-decoration:none}
 }
+
+.s6-mic{display:inline-flex;align-items:center;justify-content:center}
+.s6-mic svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
