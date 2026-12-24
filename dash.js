@@ -15,10 +15,11 @@
   var startOfToday = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
   var from = startOfToday - 6 * DAY;
 
+  var WD = ['أحد', 'اثن', 'ثلا', 'أرب', 'خمي', 'جمع', 'سبت'];
   var days = [];
-  for (var i = 0; i < 7; i++) {
+  for (var i = 6; i >= 0; i--) {
     var d = new Date(from + i * DAY);
-    days.push({ t: from + i * DAY, label: num(d.getDate()), today: i === 6, n: 0, q: 0, ok: 0 });
+    days.push({ t: from + i * DAY, label: num(d.getDate()), wd: WD[d.getDay()], today: i === 6, n: 0, q: 0, ok: 0 });
   }
   var win = sessions.filter(function (s) { return s.ts >= from; });
   win.forEach(function (s) {
@@ -66,17 +67,18 @@
 
   var bars = days.map(function (d) {
     var h = Math.round(d.q / maxQ * 100);
-    return '<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">' +
-      '<div style="height:96px;width:100%;display:flex;align-items:flex-end"><i style="display:block;width:100%;height:' + h + '%;min-height:4px;border-radius:8px 8px 3px 3px;background:' + (d.q ? '#C77D2E' : 'rgba(35,35,91,.10)') + '"></i></div>' +
-      '<b style="font-size:12px;color:var(--ink)">' + (d.q ? num(d.q) : '—') + '</b>' +
-      '<span style="font-size:11px;font-weight:700;color:' + (d.today ? 'var(--terra)' : 'var(--ink-soft)') + '">' + d.label + '</span></div>';
+    return '<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:5px">' +
+      '<b style="font-size:12px;font-weight:800;color:' + (d.q ? 'var(--ink)' : 'var(--ink-soft)') + '">' + num(d.q) + '</b>' +
+      '<div style="height:90px;width:100%;display:flex;align-items:flex-end"><i style="display:block;width:100%;height:' + Math.max(3, h) + '%;border-radius:8px 8px 3px 3px;background:' + (d.q ? '#C77D2E' : 'rgba(35,35,91,.12)') + '"></i></div>' +
+      '<span style="font-size:11px;font-weight:700;color:' + (d.today ? 'var(--terra)' : 'var(--ink-soft)') + '">' + d.label + '</span>' +
+      '<span style="font-size:9px;color:var(--ink-soft)">' + (d.today ? 'النهاردة' : d.wd) + '</span></div>';
   }).join('');
 
   var rows = subRows.map(function (r) {
     return '<div style="display:flex;align-items:center;gap:9px;margin:8px 0;font-size:13px">' +
       '<span style="flex:0 0 38%;font-weight:700;color:var(--ink)">' + r.name + '</span>' +
       '<span style="flex:1;height:9px;border-radius:9px;background:rgba(35,35,91,.09);overflow:hidden"><i style="display:block;height:100%;width:' + r.pct + '%;background:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '"></i></span>' +
-      '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + num(r.ok) + ' من ' + num(r.n) + '</span></div>';
+      '<span style="flex:0 0 auto;font-weight:800;color:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '">' + num(r.pct) + '٪</span></div>';
   }).join('');
 
   var weak = subRows.length ? subRows[0] : null;
@@ -89,7 +91,7 @@
     '<div class="qcard" style="margin:0 0 16px">' +
       '<div style="font-size:13px;font-weight:800;color:var(--terra);margin-bottom:6px">الدقة لكل مادة</div>' +
       (rows || '<div style="font-size:13px;color:var(--ink-soft)">لسه مفيش كويزات في آخر ٧ أيام.</div>') +
-      (weak && weak.n ? '<div style="margin-top:12px;font-size:13px;color:var(--ink-soft)">أضعف مادة: <b style="color:var(--terra)">' + weak.name + '</b> — <a href="lastday.html?subject=' + weak.id + '" style="color:var(--terra);font-weight:800;text-decoration:none">راجع آخر يوم</a></div>' : '') +
+      (weak && weak.n ? '<div style="margin-top:12px;font-size:13px;color:var(--ink-soft)">أضعف مادة: <b style="color:var(--terra)">' + weak.name + ' (' + num(weak.pct) + '٪)</b> — <a href="lastday.html?subject=' + weak.id + '" style="color:var(--terra);font-weight:800;text-decoration:none">راجع آخر يوم</a></div>' : '') +
     '</div>' +
     '<div class="qcard" style="display:flex;gap:10px;text-align:center">' +
       '<div style="flex:1"><b style="display:block;font-size:26px;color:var(--ink)">' + num(totOk) + '</b><span style="font-size:11px;color:var(--ink-soft)">إجابة صح</span></div>' +
