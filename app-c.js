@@ -1023,7 +1023,11 @@
         const k = +b.dataset.k, ok = k === q.a;
         if (ok) score++;
         host.querySelectorAll('.qk-opt').forEach((x, j) => { x.disabled = true; if (j === q.a) x.classList.add('correct'); else if (j === k) x.classList.add('wrong'); });
-        setTimeout(() => { answered = false; i++; paint(); }, 700);
+        const nxq = document.createElement('button');
+        nxq.className = 'btn'; nxq.style.cssText = 'width:100%;margin-top:10px';
+        nxq.textContent = (i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة');
+        nxq.onclick = () => { answered = false; i++; paint(); };
+        host.appendChild(nxq);
       });
     }
     paint();
@@ -1488,8 +1492,10 @@
       save();
       host.querySelectorAll('.opt').forEach((b, j) => { b.disabled = true; if (j === q.a) b.classList.add('correct'); else if (j === k) b.classList.add('wrong'); });
       const fb = host.querySelector('#fb');
-      if (fb) fb.innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}"><b>${ok ? 'صح' : 'الصح: ' + LETTERS(it.id)[q.a]}</b><div class="ar"><bdi dir="rtl">${q.exAr || q.ex || ''}</bdi></div></div>`;
-      setTimeout(() => { i++; paint(); }, 650);
+      if (fb) fb.innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}"><b>${ok ? 'صح' : 'الصح: ' + LETTERS(it.id)[q.a]}</b><div class="ar"><bdi dir="rtl">${q.exAr || q.ex || ''}</bdi></div></div>` +
+        `<button class="btn terra" id="nxQ" style="width:100%;margin-top:10px">${i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
+      const nx = host.querySelector('#nxQ');
+      if (nx) nx.onclick = () => { i++; paint(); };
     }
     function finish() {
       stopTimer();
