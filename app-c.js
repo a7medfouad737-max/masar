@@ -104,6 +104,8 @@
 
 
   /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
+  /* أرقام عربية-هندية (زي باقي الموقع في العناوين) */
+  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   /* عدد الأسئلة المعروض على الكارت: عدد الملف نفسه لو متسجّل، وإلا عدد أسئلة الكويز في الموقع */
   function qCount(f) {
     if (f && f.questions != null) return f.questions;
@@ -486,9 +488,11 @@
         </div>
       </div>
       <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
-        ${S.done[f.id] ? '✓ خلصت المحاضرة دي' : 'علّم إنك خلصت المحاضرة'}
+        ${S.done[f.id] ? (f.part === 'questions' ? '✓ خلصت الأسئلة دي' : '✓ خلصت المحاضرة دي') : (f.part === 'questions' ? 'علّم إنك خلصت الأسئلة دي' : 'علّم إنك خلصت المحاضرة')}
       </button>
-      <button class="prt-btn" id="printBtn">🖨 اطبع / PDF</button>`;
+      ${L
+        ? `<button class="prt-btn" id="printBtn">🖨 اطبع / PDF</button>`
+        : `<a class="prt-btn" id="dlBtn" href="${f.url}" target="_blank" rel="noopener">⬇ حمل العرض (PowerPoint)</a>`}`;
     document.body.dataset.lid = f.id;
     const pbtn = $('#printBtn');
     if (pbtn) pbtn.onclick = () => window.print();
@@ -556,7 +560,7 @@
           <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
           <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
           <p class="ar">${f.part === 'questions'
-            ? `الأسئلة كلها جوه الملف نفسه (${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}) — حمّله من تحت.`
+            ? `الأسئلة كلها جوه الملف نفسه (${arNum(f.slides)} سلايد${qCount(f) ? ' · ' + arNum(qCount(f)) + ' سؤال' : ''}) — حمّله من تحت.`
             : `الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.`}</p>
         </div>
         <div class="section-head"><h2>الملف الأصلي</h2></div>
