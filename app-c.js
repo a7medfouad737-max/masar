@@ -2315,7 +2315,7 @@ document.addEventListener('click', function (e) {
   var PROXY = {
     url: 'https://script.google.com/macros/s/AKfycbxtZSJJxowTtJ25uBcHwn-OFAFOShdoNFh8WbLK3KQ8CgxUVrE1Q9dPRKiuDBmndmLQZA/exec',
     token: 'masar_tEGTxplfg3dw',
-    timeout: 13000
+    timeout: 26000
   };
   function deviceId() {
     try {
