@@ -15,6 +15,7 @@
     s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null; s.fs = s.fs || 1;
     s.sessions = s.sessions || []; s.pre = s.pre || {};
     s.rev = s.rev || {}; s.mist = s.mist || {}; s.got = s.got || {}; s.opened = s.opened || {};
+    s.notes = s.notes || {}; s.hl = s.hl || {};
     if (!s.visits.includes(today())) { s.visits.push(today()); }
     return s;
   }
@@ -116,6 +117,9 @@
         <a class="ditem" href="exam.html"><span class="di">⏳</span><span>امتحان محاكاة</span></a>
         <a class="ditem" href="review.html"><span class="di">⏱</span><span>مراجعة النهاردة</span></a>
         <a class="ditem" href="mistakes.html"><span class="di">✗</span><span>دفتر الأخطاء</span></a>
+        <a class="ditem" href="notes.html"><span class="di">✎</span><span>ملاحظاتي</span></a>
+        <a class="ditem" href="search.html"><span class="di">⌕</span><span>دوّر جوه المحتوى</span></a>
+        <a class="ditem" href="examsoon.html"><span class="di">⚑</span><span>الامتحان قرّب</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
       </nav>
       <div class="dsep">المواد</div>
@@ -360,6 +364,10 @@
         : `<div class="empty-state">لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.</div>`;
     }
     paint();
+    const _on = tabs.querySelector('.on');
+    if (_on && tabs.scrollWidth > tabs.clientWidth + 4) {
+      tabs.scrollLeft = _on.offsetLeft - (tabs.clientWidth - _on.offsetWidth) / 2;
+    }
     $('#sfoot').innerHTML = footerHTML();
   }
 
@@ -418,7 +426,11 @@
       </div>
       <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
         ${S.done[f.id] ? '✓ خلصت المحاضرة دي' : 'علّم إنك خلصت المحاضرة'}
-      </button>`;
+      </button>
+      <button class="prt-btn" id="printBtn">🖨 اطبع / PDF</button>`;
+    document.body.dataset.lid = f.id;
+    const pbtn = $('#printBtn');
+    if (pbtn) pbtn.onclick = () => window.print();
 
     const btn = $('#doneBtn');
     btn.onclick = () => {
@@ -496,9 +508,63 @@
     const nav = $('#lnav');
     nav.innerHTML = `${prev ? `<a class="btn ghost" href="lesson.html?subject=${f.subject}&id=${prev.id}">→ السابق</a>` : '<span></span>'}
       ${next ? `<a class="btn" href="lesson.html?subject=${f.subject}&id=${next.id}">التالي ←</a>` : '<span></span>'}`;
+    decorateReading(f);
     $('#lfoot').innerHTML = footerHTML();
   }
 
+
+  function decorateReading(f) {
+    const host = document.querySelector('.reading.lv');
+    if (!host) return;
+    const lid = f.id;
+    Array.from(host.children).forEach((el, i) => {
+      const key = lid + ':' + i;
+      el.classList.add('blk');
+      el.dataset.bi = i;
+      if (S.hl[key]) el.classList.add('hl');
+      const t = document.createElement('div');
+      t.className = 'btools';
+      t.innerHTML = `<button class="bt${S.notes[key] ? ' has' : ''}" data-note="${i}" title="ملاحظة على الجزء ده">✎ ملاحظة</button>`
+        + `<button class="bt${S.hl[key] ? ' on' : ''}" data-hl="${i}" title="علّم الجزء ده">🖍 علّم</button>`;
+      el.prepend(t);
+      if (S.notes[key]) {
+        const n = document.createElement('div');
+        n.className = 'note-slot show';
+        n.innerHTML = `<div class="note-body">${esc(S.notes[key])}</div>`;
+        el.appendChild(n);
+      }
+    });
+  }
+
+  function esc(t) { return String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
+  function openNoteEditor(blk, i) {
+    const lid = document.body.dataset.lid;
+    const key = lid + ':' + i;
+    let slot = blk.querySelector('.note-slot');
+    if (!slot) { slot = document.createElement('div'); slot.className = 'note-slot'; blk.appendChild(slot); }
+    slot.classList.add('show');
+    slot.innerHTML = `<textarea class="nta" rows="3" placeholder="اكتب ملاحظتك على الجزء ده…"></textarea>
+      <div class="nrow"><button class="nb save">حفظ</button><button class="nb del">مسح</button><button class="nb cancel">إلغاء</button></div>`;
+    const ta = slot.querySelector('textarea');
+    ta.value = S.notes[key] || '';
+    ta.focus();
+    const done = v => {
+      if (v) S.notes[key] = v; else delete S.notes[key];
+      save();
+      slot.innerHTML = v ? `<div class="note-body">${esc(v)}</div>` : '';
+      if (!v) { slot.classList.remove('show'); slot.remove(); }
+      const bt = blk.querySelector('.bt[data-note]');
+      if (bt) bt.classList.toggle('has', !!v);
+    };
+    slot.querySelector('.save').onclick = () => done(ta.value.trim());
+    slot.querySelector('.del').onclick = () => done('');
+    slot.querySelector('.cancel').onclick = () => {
+      const v = S.notes[key];
+      if (v) { slot.innerHTML = `<div class="note-body">${esc(v)}</div>`; }
+      else { slot.classList.remove('show'); slot.remove(); }
+    };
+  }
 
   function buildSideIndex(f) {
     const old = document.getElementById('lside');
@@ -1294,6 +1360,121 @@
       }).join('')}</div>`;
   }
 
+
+  /* ---------------- notes page ---------------- */
+  function renderNotesPage() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    const keys = Object.keys(S.notes);
+    head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
+      <div class="lhead"><div class="kicker">ملاحظاتي</div><h1>ملاحظاتي على المحتوى</h1>
+      <div class="meta"><span class="chip">${ar(keys.length)} ملاحظة</span></div></div>`;
+    if (!keys.length) {
+      body.innerHTML = `<div class="empty-state">لسه مفيش ملاحظات.<br>افتح أي محاضرة واضغط «✎ ملاحظة» على الجزء اللي عايز تعلّق عليه، وهتلاقيها هنا كلها.</div>`;
+    } else {
+      const byL = {};
+      keys.forEach(k => { const [lid, bi] = k.split(':'); (byL[lid] = byL[lid] || []).push([+bi, S.notes[k], k]); });
+      body.innerHTML = Object.keys(byL).map(lid => {
+        const f = fileById(lid); if (!f) return '';
+        const sb = subj(f.subject);
+        return `<div class="section-head v2"><h2>${f.title}</h2><span>${sb.name}</span></div>
+          <div class="notelist">${byL[lid].sort((a, b) => a[0] - b[0]).map(([bi, txt, k]) => `
+            <div class="noteitem">
+              <div class="ni-h"><span class="ni-n">جزء ${ar(bi + 1)}</span>
+                <a class="ni-go" href="lesson.html?subject=${f.subject}&id=${f.id}">افتح الدرس</a>
+                <button class="ni-x" data-delnote="${k}">✕</button></div>
+              <div class="ni-b">${esc(txt)}</div>
+            </div>`).join('')}</div>`;
+      }).join('');
+      $$('[data-delnote]').forEach(b => b.onclick = () => {
+        delete S.notes[b.dataset.delnote]; save(); renderNotesPage();
+      });
+    }
+    foot.innerHTML = footerHTML();
+  }
+
+  /* ---------------- content search ---------------- */
+  function collectStrings(v, out) {
+    if (typeof v === 'string') out.push(v);
+    else if (Array.isArray(v)) v.forEach(x => collectStrings(x, out));
+    else if (v && typeof v === 'object') Object.values(v).forEach(x => collectStrings(x, out));
+  }
+  function plain(t) { return String(t).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); }
+
+  function renderSearchPage() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
+      <div class="lhead"><div class="kicker">بحث</div><h1>دوّر جوه المحتوى كله</h1>
+      <div class="meta"><span class="chip">${ar(FILES.length)} ملف</span><span class="chip">شرح · بطاقات · أسئلة</span></div></div>
+      <div class="sbox"><input id="sq" class="sinput" type="search" placeholder="اكتب كلمة… مثال: nephron" autocomplete="off"></div>`;
+    const run = q => {
+      const query = (q || '').trim().toLowerCase();
+      if (query.length < 2) { body.innerHTML = `<div class="empty-state">اكتب حرفين على الأقل.</div>`; return; }
+      const hits = [];
+      FILES.forEach(f => {
+        const L = LESSONS[f.id]; if (!L) return;
+        const parts = [];
+        if (L.blocks) L.blocks.forEach((b, i) => { const a = []; collectStrings(b, a); parts.push(['شرح', plain(a.join(' ')), 'b' + i]); });
+        (L.flash || []).forEach((c, i) => { const a = []; collectStrings(c, a); parts.push(['بطاقة', plain(a.join(' ')), 'f' + i]); });
+        (L.quiz || []).forEach((qq, i) => { const a = []; collectStrings(qq, a); parts.push(['سؤال', plain(a.join(' ')), 'q' + i]); });
+        parts.forEach(([kind, txt, anchor]) => {
+          const at = txt.toLowerCase().indexOf(query);
+          if (at < 0) return;
+          const from = Math.max(0, at - 45);
+          hits.push({ f, kind, snip: (from ? '…' : '') + txt.slice(from, at + query.length + 65) + '…', anchor });
+        });
+      });
+      if (!hits.length) { body.innerHTML = `<div class="empty-state">مفيش نتيجة لـ«${esc(q)}».<br>جرّب كلمة تانية أو بالإنجليزي.</div>`; return; }
+      const byF = {};
+      hits.forEach(h => { (byF[h.f.id] = byF[h.f.id] || []).push(h); });
+      body.innerHTML = `<div class="section-head v2"><h2>النتايج</h2><span>${ar(hits.length)} نتيجة في ${ar(Object.keys(byF).length)} ملف</span></div>`
+        + Object.keys(byF).map(fid => {
+          const f = fileById(fid), sb = subj(f.subject);
+          return `<div class="sres"><div class="sr-h"><a href="lesson.html?subject=${f.subject}&id=${f.id}">${f.title}</a><span>${sb.name}</span></div>`
+            + byF[fid].slice(0, 6).map(h => `<a class="sr-r" href="lesson.html?subject=${f.subject}&id=${f.id}"><span class="sr-k">${h.kind}</span><span class="sr-t">${esc(h.snip)}</span></a>`).join('')
+            + `</div>`;
+        }).join('');
+    };
+    const inp = $('#sq');
+    const q0 = qs('q') || '';
+    inp.value = q0;
+    if (q0) run(q0);
+    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٢ ملف — الشرح والبطاقات والأسئلة.</div>`;
+    let tmr = null;
+    inp.oninput = () => { clearTimeout(tmr); tmr = setTimeout(() => run(inp.value), 220); };
+    foot.innerHTML = footerHTML();
+  }
+
+  /* ---------------- exam soon ---------------- */
+  function renderSoonPage() {
+    const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
+    head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
+      <div class="lhead"><div class="kicker">مراجعة الامتحان</div><h1>الامتحان قرّب</h1>
+      <div class="meta"><span class="chip">أهم المصطلحات</span><span class="chip">أكتر الأخطاء</span></div></div>`;
+    const cards = SUBJECTS.filter(s => filesOf(s.id).length).map(s => {
+      const fs = filesOf(s.id);
+      const terms = [], warns = [];
+      fs.forEach(f => {
+        const L = LESSONS[f.id]; if (!L) return;
+        (L.blocks || []).forEach(b => {
+          if (b.t === 'defs') (b.items || []).forEach(d => { if (d[0]) terms.push([d[0], d[1] || '', f.id]); });
+        });
+        (L.mistakes || []).forEach(m => warns.push([m[0], m[1], f.id]));
+      });
+      const seen = new Set();
+      const uniqT = terms.filter(t => { const k = t[0].toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+      return `<div class="soon" style="--c:${s.color}">
+        <div class="soon-h"><span class="so-n">${s.name}</span><span class="so-c">${ar(fs.length)} ملف</span></div>
+        <div class="so-sec">أهم المصطلحات</div>
+        <div class="so-t">${uniqT.slice(0, 12).map(t => `<a class="term" href="lesson.html?subject=${s.id}&id=${t[2]}"><b><bdi dir="ltr">${t[0]}</bdi></b>${t[1] ? `<i><bdi dir="rtl">${t[1]}</bdi></i>` : ''}</a>`).join('') || '<span class="so-none">—</span>'}</div>
+        <div class="so-sec">أكتر الأخطاء</div>
+        <div class="so-w">${warns.slice(0, 6).map(w => `<a class="warn-r" href="lesson.html?subject=${s.id}&id=${w[2]}"><b><bdi dir="ltr">${w[0]}</bdi></b> <span><bdi dir="ltr">${w[1]}</bdi></span></a>`).join('') || '<span class="so-none">—</span>'}</div>
+        <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل ملفات ${s.name}</a>
+      </div>`;
+    }).join('');
+    body.innerHTML = `<div class="soonwrap">${cards}</div>`;
+    foot.innerHTML = footerHTML();
+  }
+
   /* ---------------- boot ---------------- */
   const page = document.body.dataset.page;
   buildChrome();
@@ -1307,11 +1488,30 @@
   if (page === 'mist') renderMistakesPage();
   if (page === 'daily') renderDaily();
   if (page === 'exam') renderExam();
+  if (page === 'notes') renderNotesPage();
+  if (page === 'search') renderSearchPage();
+  if (page === 'soon') renderSoonPage();
   if (page === 'about') { const el = $('#afoot'); if (el) el.innerHTML = footerHTML(); }
   wireReveal();
   wirePageTransition();
   if (page === 'lesson') wireReadingProgress();
 })();
+
+/* block tools: note + mark */
+document.addEventListener('click', function (e) {
+  const t = e.target && e.target.closest ? e.target : null;
+  if (!t) return;
+  const nb = t.closest('.bt[data-note]');
+  if (nb) { const blk = nb.closest('.blk'); if (blk) openNoteEditor(blk, nb.dataset.note); return; }
+  const hb = t.closest('.bt[data-hl]');
+  if (hb) {
+    const blk = hb.closest('.blk'); if (!blk) return;
+    const key = (document.body.dataset.lid || '') + ':' + hb.dataset.hl;
+    if (S.hl[key]) { delete S.hl[key]; blk.classList.remove('hl'); hb.classList.remove('on'); }
+    else { S.hl[key] = 1; blk.classList.add('hl'); hb.classList.add('on'); }
+    save();
+  }
+});
 
 /* tap to reveal the answer inside a solved-question block */
 document.addEventListener('click', function (e) {
