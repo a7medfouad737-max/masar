@@ -1,0 +1,348 @@
+/* مسار — المرحلة ٦: عشر حاجات على الموقع */
+(function () {
+  'use strict';
+  const KEY = 'masar.v1', P5K = 'masar.p5', P6K = 'masar.p6';
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+  const ar = n => String(n);
+  const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const page = document.body.dataset.page;
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } };
+  const save = o => localStorage.setItem(KEY, JSON.stringify(o));
+  const loadP5 = () => { try { return JSON.parse(localStorage.getItem(P5K) || '{}'); } catch (e) { return {}; } };
+  const saveP5 = o => localStorage.setItem(P5K, JSON.stringify(o));
+  const loadP6 = () => { try { return JSON.parse(localStorage.getItem(P6K) || '{}'); } catch (e) { return {}; } };
+  const saveP6 = o => localStorage.setItem(P6K, JSON.stringify(o));
+  const DAY = 86400000;
+  const todayISO = () => new Date().toISOString().slice(0, 10);
+  const subj = id => (window.SUBJECTS || []).find(s => s.id === id) || { name: id, color: '#23235B' };
+  const filesOf = id => (window.FILES || []).filter(f => f.subject === id);
+  const fileById = id => (window.FILES || []).find(f => f.id === id);
+  const pctv = (a, b) => b ? Math.round(a / b * 100) : 0;
+  const AR_DAYS = ['الأحد', 'الاتنين', 'التلاتا', 'الأربعا', 'الخميس', 'الجمعة', 'السبت'];
+
+  function toast(msg) {
+    const d = document.createElement('div');
+    d.className = 's6-toast'; d.textContent = msg;
+    document.documentElement.appendChild(d);
+    setTimeout(() => d.classList.add('out'), 4000);
+    setTimeout(() => d.remove(), 5000);
+  }
+
+  /* ---------- ١٤) لون المادة في كل الصفحات ---------- */
+  function accent() {
+    const q = new URLSearchParams(location.search);
+    let sid = q.get('subject');
+    const id = q.get('id');
+    if (!sid && id) { const f = fileById(id); if (f) sid = f.subject; }
+    if (!sid) return;
+    const s = (window.SUBJECTS || []).find(x => x.id === sid);
+    if (!s) return;
+    document.documentElement.style.setProperty('--acc', s.color);
+    document.body.classList.add('s6-acc');
+  }
+
+  /* ---------- ١١) بحث صوتي ---------- */
+  function voiceSearch() {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    $$('input[type=search]').forEach(inp => {
+      if (inp.dataset.s6mic) return;
+      inp.dataset.s6mic = '1';
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 's6-mic'; btn.title = 'بحث بالصوت'; btn.textContent = '🎤';
+      inp.insertAdjacentElement('afterend', btn);
+      btn.onclick = () => {
+        if (!SR) { toast('المتصفح ده مش بيدعم البحث بالصوت.'); return; }
+        try {
+          const r = new SR(); r.lang = 'ar-EG'; r.interimResults = false; r.maxAlternatives = 1;
+          btn.classList.add('on');
+          r.onresult = e => { const t = e.results[0][0].transcript; inp.value = t; inp.dispatchEvent(new Event('input', { bubbles: true })); inp.focus(); };
+          r.onerror = () => { btn.classList.remove('on'); };
+          r.onend = () => { btn.classList.remove('on'); };
+          r.start();
+        } catch (e) { btn.classList.remove('on'); }
+      };
+    });
+  }
+
+  /* ---------- ١٨) إشعار لما ينزل درس جديد ---------- */
+  function newLessonNotice() {
+    const ids = (window.FILES || []).map(f => f.id).sort().join(',');
+    let h = 0; for (let i = 0; i < ids.length; i++) h = (h * 31 + ids.charCodeAt(i)) | 0;
+    const P = loadP6();
+    if (P.seenHash === undefined) { P.seenHash = h; saveP6(P); return; }
+    if (P.seenHash !== h) {
+      P.seenHash = h; saveP6(P);
+      if ('Notification' in window && Notification.permission === 'granted') {
+        try { new Notification('مسار', { body: 'نزل درس جديد على الموقع', icon: 'icon-192.png' }); } catch (e) { }
+      }
+      toast('نزل درس جديد على الموقع');
+    }
+  }
+  function askNotify(host) {
+    const st = ('Notification' in window) ? Notification.permission : 'unsupported';
+    const label = st === 'granted' ? 'الإشعارات مفعّلة ✓' : st === 'denied' ? 'الإشعارات مرفوضة من المتصفح' : st === 'unsupported' ? 'المتصفح مش بيدعم الإشعارات' : 'فعّل إشعار الدروس الجديدة';
+    const b = document.createElement('button');
+    b.className = 'btn ghost'; b.textContent = label;
+    if (st === 'default') b.onclick = async () => {
+      const p = await Notification.requestPermission();
+      b.textContent = p === 'granted' ? 'الإشعارات مفعّلة ✓' : 'الإشعارات مرفوضة من المتصفح';
+    };
+    if (st !== 'default') b.disabled = true;
+    host.appendChild(b);
+  }
+
+  /* ---------- ١٧) اطبع / حمّل PDF ---------- */
+  function printPdf() {
+    if (page !== 'lesson') return;
+    const b = document.getElementById('printBtn');
+    if (b) b.textContent = '🖨 اطبع أو حمّل PDF';
+  }
+
+  /* ---------- ٢٠ + ١٢) الفهرس الكامل ---------- */
+  function catalog() {
+    const host = $('#cbody'); if (!host) return;
+    const q = new URLSearchParams(location.search);
+    const sid = q.get('subject') || '';
+    const missing = q.get('missing') === '1';
+    const S = load();
+    const parts = { lectures: 'محاضرات', sections: 'سكاشن', questions: 'أسئلة' };
+    const rows = (window.FILES || []).filter(f => (!sid || f.subject === sid) && (!missing || !(S.opened && S.opened[f.id])));
+    $('#chead').innerHTML = `<div class="s5-head">
+      <a class="s5-back" href="index.html">→ كل المواد</a>
+      <div class="s5-kicker">فهرس كامل</div>
+      <h1>${missing ? 'إيه اللي ناقصني' : 'كل اللي على الموقع'}</h1>
+      <p class="s5-sub">${missing ? 'الدروس اللي لسه مفتحتهاش ولا مرة.' : 'كل مادة وكل ملف — بالحالة وعدد السلايدات والأسئلة.'}</p></div>
+      <div class="s5-form"><label>المادة <select id="csub"><option value="">كل المواد</option>${(window.SUBJECTS || []).filter(s => filesOf(s.id).length).map(s => `<option value="${s.id}"${s.id === sid ? ' selected' : ''}>${esc(s.name)}</option>`).join('')}</select></label>
+      <button class="btn ghost" id="cmiss">${missing ? 'اعرض الكل' : 'الناقصني بس'}</button></div>`;
+    const byPart = {};
+    rows.forEach(f => { (byPart[f.part] = byPart[f.part] || []).push(f); });
+    host.innerHTML = rows.length ? Object.keys(parts).filter(p => byPart[p]).map(p => `
+      <h3 class="s5-h3">${parts[p]} <span class="s5-chip">${ar(byPart[p].length)}</span></h3>
+      <div class="s5-list">${byPart[p].map(f => {
+        const L = (window.LESSONS || {})[f.id] || {};
+        const st = (S.done && S.done[f.id]) ? 'خلصتها' : (S.opened && S.opened[f.id]) ? 'فتحتها' : 'لسه';
+        return `<a class="s5-li s5-link" href="lesson.html?subject=${f.subject}&id=${f.id}">
+          <span class="s5-li-s" style="--c:${subj(f.subject).color}">${esc(subj(f.subject).name)}</span>
+          <span class="s5-li-q">${esc(f.title)}</span>
+          <span class="s5-li-d">${ar(f.slides || 0)} سلايد · ${ar(((L.quiz) || []).length)} سؤال · ${st}</span></a>`;
+      }).join('')}</div>`).join('') : `<div class="s5-empty">${missing ? 'مفيش حاجة ناقصة — فتحت كل الدروس 👌' : 'مفيش ملفات هنا.'}</div>`;
+    $('#csub').onchange = e => { location.href = `catalog.html?${missing ? 'missing=1&' : ''}subject=${e.target.value}`; };
+    $('#cmiss').onclick = () => { location.href = missing ? `catalog.html?subject=${sid}` : `catalog.html?missing=1&subject=${sid}`; };
+  }
+
+  /* ---------- ١٣ + ١٥) صورة التقدم والشارات ---------- */
+  function badgeList(S) {
+    const done = Object.keys(S.done || {}).length;
+    const anySubj = (window.SUBJECTS || []).some(s => { const fs = filesOf(s.id); return fs.length && fs.every(f => S.done && S.done[f.id]); });
+    const perfect = Object.keys(S.quiz || {}).some(k => (S.quiz[k].best || 0) >= 100);
+    const visits = (S.visits || []).slice().sort();
+    let run = 0; const d = new Date(todayISO());
+    for (; ;) { const k = d.toISOString().slice(0, 10); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
+    const mist = Object.keys(S.mist || {}).length;
+    const notes = Object.keys(S.notes || {}).length;
+    return [
+      { icon: '🌱', name: 'أول درس خلصته', got: done >= 1, now: done, need: 1 },
+      { icon: '🔟', name: '١٠ دروس خلصتها', got: done >= 10, now: done, need: 10 },
+      { icon: '🏆', name: 'مادة كاملة خلصتها', got: anySubj, now: 0, need: 0 },
+      { icon: '🎯', name: 'جبت ١٠٠٪ في كويز', got: perfect, now: 0, need: 0 },
+      { icon: '🔥', name: '٧ أيام متتالية', got: run >= 7, now: run, need: 7 },
+      { icon: '📓', name: 'أول ملاحظة كتبتها', got: notes >= 1, now: notes, need: 1 },
+      { icon: '🧹', name: 'دفتر أخطاء فاضي', got: mist === 0 && done > 0, now: mist, need: 0 },
+      { icon: '💡', name: 'علّمت ٥ حاجات «مش فاهم»', got: Object.keys(S.unsure || {}).length >= 5, now: Object.keys(S.unsure || {}).length, need: 5 },
+      { icon: '🗂', name: 'فتحت ٢٠ درس', got: Object.keys(S.opened || {}).length >= 20, now: Object.keys(S.opened || {}).length, need: 20 },
+      { icon: '📚', name: 'كل دروس الترم', got: done >= (window.FILES || []).length && (window.FILES || []).length > 0, now: done, need: (window.FILES || []).length }
+    ];
+  }
+
+  function drawCard(cv, S) {
+    const W = 1080, H = 1350, c = cv.getContext('2d');
+    cv.width = W; cv.height = H;
+    const g = c.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, '#FFF6E9'); g.addColorStop(.55, '#FFE9C7'); g.addColorStop(1, '#FFD9D2');
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.direction = 'rtl'; c.textAlign = 'center';
+    c.fillStyle = '#151515';
+    c.font = '900 74px Tajawal, Cairo, sans-serif';
+    c.fillText('مسار', W / 2, 130);
+    c.font = '500 34px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
+    c.fillText('تقدّم أحمد فؤاد', W / 2, 190);
+    const done = Object.keys(S.done || {}).length, total = (window.FILES || []).length || 0;
+    const p = pctv(done, total);
+    c.fillStyle = '#151515'; c.font = '900 190px Tajawal, sans-serif';
+    c.fillText(p + '%', W / 2, 400);
+    c.font = '500 40px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
+    c.fillText(`${ar(done)} من ${ar(total)} ملف خلصتهم`, W / 2, 460);
+    let y = 560;
+    (window.SUBJECTS || []).filter(s => filesOf(s.id).length).forEach(s => {
+      const fs = filesOf(s.id), d2 = fs.filter(f => S.done && S.done[f.id]).length;
+      const pc = pctv(d2, fs.length);
+      c.textAlign = 'right'; c.fillStyle = '#151515'; c.font = '700 36px Tajawal, sans-serif';
+      c.fillText(s.name, W - 110, y);
+      c.textAlign = 'left'; c.fillStyle = '#4A453F'; c.font = '500 32px Tajawal, sans-serif';
+      c.fillText(`${d2}/${fs.length}`, 110, y);
+      c.fillStyle = 'rgba(21,21,21,.12)'; c.fillRect(110, y + 18, W - 220, 18);
+      c.fillStyle = s.color; c.fillRect(W - 110 - (W - 220) * pc / 100, y + 18, (W - 220) * pc / 100, 18);
+      y += 78;
+    });
+    const visits = (S.visits || []).slice().sort();
+    let run = 0; const d = new Date(todayISO());
+    for (; ;) { const k = d.toISOString().slice(0, 10); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
+    c.textAlign = 'center'; c.fillStyle = '#151515'; c.font = '800 44px Tajawal, sans-serif';
+    c.fillText(run ? `🔥 ${ar(run)} يوم ورا بعض` : 'ابدأ سلسلتك النهاردة', W / 2, H - 150);
+    c.font = '500 30px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
+    c.fillText('a7medfouad737-max.github.io/masar', W / 2, H - 90);
+  }
+
+  function progress() {
+    const host = $('#pbody'); if (!host) return;
+    const S = load();
+    const done = Object.keys(S.done || {}).length, total = (window.FILES || []).length;
+    const badges = badgeList(S);
+    const got = badges.filter(b => b.got).length;
+    $('#phead').innerHTML = `<div class="s5-head"><a class="s5-back" href="index.html">→ كل المواد</a>
+      <div class="s5-kicker">تقدّمك</div><h1>صورة تقدّمك وشاراتك</h1>
+      <p class="s5-sub">الصورة بتتولد من بياناتك الحقيقية على الجهاز ده.</p></div>`;
+    host.innerHTML = `<div class="s5-row"><span class="s5-chip">${ar(done)} من ${ar(total)} ملف</span><span class="s5-chip">${ar(got)} شارة من ${ar(badges.length)}</span></div>
+      <div class="s5-share"><canvas id="pcard" width="1080" height="1350"></canvas></div>
+      <div class="s5-row"><button class="btn" id="pdl">حمّل الصورة</button><button class="btn ghost" id="pshare">شاركها</button><span id="pnotify"></span></div>
+      <h3 class="s5-h3">الشارات</h3>
+      <div class="s5-badges">${badges.map(b => `<div class="s5-badge${b.got ? ' got' : ''}">
+        <span class="s5-bi">${b.icon}</span><span class="s5-bn">${esc(b.name)}</span>
+        <span class="s5-bs">${b.got ? 'واخدها ✓' : (b.need ? `${ar(b.now)} / ${ar(b.need)}` : 'لسه')}</span></div>`).join('')}</div>`;
+    const cv = $('#pcard'); drawCard(cv, S);
+    const name = 'masar-progress.png';
+    $('#pdl').onclick = () => {
+      cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }, 'image/png');
+    };
+    $('#pshare').onclick = () => {
+      cv.toBlob(async b => {
+        const file = new File([b], name, { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          try { await navigator.share({ files: [file], title: 'تقدّمي على مسار' }); return; } catch (e) { }
+        }
+        cv.toBlob(b2 => { const a = document.createElement('a'); a.href = URL.createObjectURL(b2); a.download = name; a.click(); }, 'image/png');
+        toast('المشاركة المباشرة مش متاحة — نزّلنا الصورة');
+      }, 'image/png');
+    };
+    askNotify($('#pnotify'));
+  }
+
+  /* ---------- ١٦) خطة الأسبوع ---------- */
+  function week() {
+    const host = $('#wbody'); if (!host) return;
+    $('#whead').innerHTML = `<div class="s5-head"><a class="s5-back" href="index.html">→ كل المواد</a>
+      <div class="s5-kicker">خطة الأسبوع</div><h1>تذاكر إيه كل يوم</h1>
+      <p class="s5-sub">٧ أيام، بتوزيع على اللي فاضل والمواد الأضعف.</p></div>`;
+    const draw = () => {
+      const P2 = loadP6();
+      if (!P2.week) { host.innerHTML = `<div class="s5-form"><button class="btn" id="wgen">اعمل خطة الأسبوع</button></div>`; $('#wgen').onclick = gen; return; }
+      const today = todayISO();
+      host.innerHTML = `<div class="s5-row"><span class="s5-chip">${ar(P2.week.total)} درس فاضل</span><button class="btn ghost" id="wgen">جدّد الخطة</button></div>
+        ${P2.week.days.map(d => `<div class="s5-day${d.iso === today ? ' now' : ''}">
+          <div class="s5-dh"><b>${d.label}</b><span>${d.date}</span></div>
+          ${d.items.length ? d.items.map(it => `<a class="s5-di" href="lesson.html?subject=${it.subject}&id=${it.id}">
+            <span class="s5-di-t">${esc(it.title)}</span><span class="s5-di-s" style="--c:${subj(it.subject).color}">${esc(subj(it.subject).name)}</span></a>`).join('') : '<div class="s5-rest">يوم راحة</div>'}
+        </div>`).join('')}`;
+      $('#wgen').onclick = gen;
+    };
+    const gen = () => {
+      const S2 = load(), P2 = loadP6();
+      const rem = (window.FILES || []).filter(f => !(S2.done && S2.done[f.id]))
+        .map(f => ({ id: f.id, subject: f.subject, title: f.title, w: 100 - pctv(filesOf(f.subject).filter(x => S2.done && S2.done[x.id]).length, filesOf(f.subject).length) }))
+        .sort((a, b) => b.w - a.w);
+      const days = [];
+      for (let i = 0; i < 7; i++) {
+        const dt = new Date(Date.now() + i * DAY);
+        days.push({ iso: dt.toISOString().slice(0, 10), label: AR_DAYS[dt.getDay()] + (i === 0 ? ' (النهاردة)' : ''), date: `${dt.getDate()}/${dt.getMonth() + 1}`, items: [] });
+      }
+      rem.forEach((it, i) => days[i % 7].items.push(it));
+      P2.week = { made: todayISO(), days, total: rem.length };
+      saveP6(P2); draw();
+    };
+    draw();
+  }
+
+  /* ---------- ١٩) مزامنة بكود ---------- */
+  function sync() {
+    const host = $('#ybody'); if (!host) return;
+    $('#yhead').innerHTML = `<div class="s5-head"><a class="s5-back" href="index.html">→ كل المواد</a>
+      <div class="s5-kicker">مزامنة</div><h1>انقل تقدّمك بكود</h1>
+      <p class="s5-sub">الموقع مفيهوش سيرفر، فالمزامنة بكود بتنسخه من جهاز وتحطه في التاني — تقدّمك نفسه، من غير حساب.</p></div>`;
+    host.innerHTML = `<div class="s5-sync">
+      <h3 class="s5-h3">١) على الجهاز اللي فيه تقدّمك</h3>
+      <button class="btn" id="ygen">اعمل كود</button>
+      <textarea id="ycode" readonly rows="4" placeholder="الكود هيظهر هنا"></textarea>
+      <button class="btn ghost" id="ycopy">انسخ الكود</button>
+      <h3 class="s5-h3">٢) على الجهاز التاني</h3>
+      <textarea id="yin" rows="4" placeholder="الصق الكود هنا"></textarea>
+      <button class="btn" id="yapply">طبّق الكود</button>
+      <div id="yout" class="s5-hint"></div></div>`;
+    const pack = () => {
+      const S = load();
+      const slim = { v: 1, done: S.done || {}, quiz: S.quiz || {}, visits: S.visits || [], opened: S.opened || {}, mist: S.mist || {}, notes: S.notes || {}, unsure: S.unsure || {}, cards: S.cards || {}, got: S.got || {} };
+      return btoa(unescape(encodeURIComponent(JSON.stringify(slim))));
+    };
+    $('#ygen').onclick = () => {
+      const code = pack();
+      $('#ycode').value = code;
+      $('#yout').textContent = `الكود جاهز — ${ar(code.length)} حرف. انسخه وابعته لنفسك (واتساب/ملاحظة) والصقه على الجهاز التاني.`;
+    };
+    $('#ycopy').onclick = () => { const t = $('#ycode'); if (!t.value) return; t.select(); try { document.execCommand('copy'); $('#ycopy').textContent = 'اتنسخ ✓'; } catch (e) { } };
+    $('#yapply').onclick = () => {
+      const raw = $('#yin').value.trim();
+      if (!raw) return;
+      let inc;
+      try { inc = JSON.parse(decodeURIComponent(escape(atob(raw)))); } catch (e) { $('#yout').textContent = 'الكود مش صالح — اتأكد إنك نسخته كامل.'; return; }
+      if (!inc || inc.v !== 1) { $('#yout').textContent = 'الكود من إصدار تاني.'; return; }
+      const S = load();
+      const mergeObj = (a, b, pick) => { const o = Object.assign({}, a || {}); Object.keys(b || {}).forEach(k => { o[k] = pick ? pick(o[k], b[k]) : (o[k] || b[k]); }); return o; };
+      const before = Object.keys(S.done || {}).length;
+      S.done = mergeObj(S.done, inc.done);
+      S.opened = mergeObj(S.opened, inc.opened, (x, y) => Math.max(x || 0, y || 0));
+      S.mist = mergeObj(S.mist, inc.mist, (x, y) => (!x || (y && y.ts > x.ts)) ? y : x);
+      S.notes = mergeObj(S.notes, inc.notes);
+      S.unsure = mergeObj(S.unsure, inc.unsure);
+      S.cards = mergeObj(S.cards, inc.cards);
+      S.got = mergeObj(S.got, inc.got);
+      S.quiz = mergeObj(S.quiz, inc.quiz, (x, y) => (!x ? y : { best: Math.max(x.best || 0, (y || {}).best || 0), last: (y || {}).last || x.last, n: Math.max(x.n || 0, (y || {}).n || 0) }));
+      S.visits = Array.from(new Set([].concat(S.visits || [], inc.visits || []))).sort();
+      save(S);
+      const after = Object.keys(S.done || {}).length;
+      $('#yout').textContent = `تم. الدروس المكتملة: ${ar(before)} → ${ar(after)}. افتح الصفحة الرئيسية تشوف الأرقام اتحدّثت.`;
+    };
+  }
+
+  /* ---------- روابط الأدوات على الرئيسية ---------- */
+  function homeTools() {
+    if (page !== 'home') return;
+    const wrap = document.querySelector('.wrap');
+    const foot = wrap ? wrap.querySelector('footer') : null;
+    if (!wrap || !foot || document.getElementById('s6tools')) return;
+    const S = load();
+    const miss = (window.FILES || []).filter(f => !(S.opened && S.opened[f.id])).length;
+    const el = document.createElement('div');
+    el.id = 's6tools';
+    el.innerHTML = `<div class="section-head"><h2>أدوات</h2><span>جديد</span></div>
+      <div class="s6-grid">
+        <a class="s6-t" href="study.html"><b>🧰 أدوات مذاكرة</b><span>١٠ أدوات على بياناتك</span></a>
+        <a class="s6-t" href="week.html"><b>🗓 خطة الأسبوع</b><span>تذاكر إيه كل يوم</span></a>
+        <a class="s6-t" href="catalog.html"><b>📚 الفهرس الكامل</b><span>كل الملفات وحالتها</span></a>
+        <a class="s6-t" href="catalog.html?missing=1"><b>🕳 إيه اللي ناقصني</b><span>${miss ? ar(miss) + ' درس لسه مفتحتهوش' : 'فتحت كل حاجة'}</span></a>
+        <a class="s6-t" href="progress.html"><b>🏅 تقدّمك وشاراتك</b><span>صورة تشاركها</span></a>
+        <a class="s6-t" href="sync.html"><b>🔄 مزامنة بكود</b><span>موبايل ↔ لابتوب</span></a>
+      </div>`;
+    foot.parentNode.insertBefore(el, foot);
+  }
+
+  /* ---------- تشغيل ---------- */
+  accent();
+  voiceSearch();
+  newLessonNotice();
+  printPdf();
+  homeTools();
+  if (page === 'catalog') catalog();
+  if (page === 'progress') progress();
+  if (page === 'week') week();
+  if (page === 'sync') sync();
+})();
