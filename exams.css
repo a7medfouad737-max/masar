@@ -39,3 +39,11 @@
 
 /* تاريخ الامتحان على كارت المادة */
 .chip-sub .cp-ex{background:var(--ink);color:#fff;border-radius:8px;padding:1px 6px;font-size:10.5px;font-weight:800;white-space:nowrap}
+
+/* قائمة مواد الرئيسية: عمود واحد بترتيب الامتحانات — عشان الترتيب يبان بالعين
+   من فوق لتحت مهما كان اتجاه القراءة، والتاريخ جنب كل مادة. */
+#strip.strip{display:flex;flex-direction:column;gap:8px;overflow:visible}
+#strip .chip-sub{display:flex;flex-direction:row;align-items:center;gap:10px;width:100%;padding:10px 12px}
+#strip .chip-sub .ci{width:32px;height:32px;flex:0 0 auto}
+#strip .chip-sub .cn{flex:1;min-width:0;font-size:13px}
+#strip .chip-sub .cp,#strip .chip-sub .cp-ex{flex:0 0 auto;font-size:11px}
