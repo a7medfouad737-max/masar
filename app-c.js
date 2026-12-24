@@ -2306,65 +2306,70 @@ document.addEventListener('click', function (e) {
     if (CACHE_KEYS.length > 40) delete CACHE[CACHE_KEYS.shift()];
     return out;
   }
-
   function ard(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function esc2(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function cut(t, n) { t = String(t || ''); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
 
-  /* ---------- الشرح المبسّط (اختياري: لو الوسيط متاح) ---------- */
-  var PROXY = {
-    url: 'https://script.google.com/macros/s/AKfycbxtZSJJxowTtJ25uBcHwn-OFAFOShdoNFh8WbLK3KQ8CgxUVrE1Q9dPRKiuDBmndmLQZA/exec',
-    token: 'masar_tEGTxplfg3dw',
-    timeout: 26000
+  /* ---------- الشرح المبسّط (نداء مباشر لـ Gemini من المتصفح) ---------- */
+  var GEM = {
+    key: '', /* بيتحدد وقت النشر — الكارت ما بيظهرش لو فاضي */
+    model: 'gemini-3.5-flash-lite',
+    timeout: 14000
   };
-  function deviceId() {
-    try {
-      var v = localStorage.getItem('masar_dev');
-      if (!v) { v = 'd' + Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem('masar_dev', v); }
-      return v;
-    } catch (e) { return 'anon'; }
-  }
+  var SYS = 'أنت «مسار»، مساعد مذاكرة لطالب في كلية تكنولوجيا صحية. مهمتك الوحيدة: تبسّط وتشرح المحتوى الموجود في المقاطع المرفقة.\n'
+    + 'قواعد صارمة:\n'
+    + '1) استخدم المعلومات الموجودة في المقاطع فقط. ممنوع منعًا تامًا إضافة أي معلومة من معرفتك العامة أو من الإنترنت.\n'
+    + '2) لو المقاطع مش كافية للإجابة، اكتب: «الشرح الموجود على مسار مش كافي للإجابة عن الجزء ده» وبس.\n'
+    + '3) أي حاجة مش في المقاطع وممكن تضيفها للفهم، اكتبها في سطر منفصل في الآخر يبدأ بـ «إضافي:» — ولو مفيش، متكتبش السطر ده خالص.\n'
+    + '4) اشرح بالعربي المصري المبسط جدًا، جمل قصيرة، وخطوات مرقّمة لو الشرح خطوات. سيب المصطلح الإنجليزي بين قوسين لو موجود في المقطع.\n'
+    + '5) متكتبش أي كلام عن نفسك ولا تعتذر ولا تسأل أسئلة.\n'
+    + '6) الطول الأقصى 120 كلمة.';
+
   function simplify(q, res, mount) {
-    if (!PROXY.url || !res || !res.length) return;
+    if (!GEM.key || !res || !res.length) return;
     var box = document.createElement('div');
     box.className = 'ask-sim';
     box.innerHTML = '<div class="ask-sim-h"><b>شرح مبسّط</b><span>من نفس المحتوى</span></div>'
       + '<div class="ask-sim-b"><span class="ask-dots">بجهّزلك شرح مبسّط…</span></div>';
     mount.appendChild(box);
-    var passages = res.map(function (r) {
-      return { t: r.e.title, s: r.e.sname, ty: r.e.tlabel, en: cut(r.e.en, 900), ar: cut(r.e.ar, 900) };
-    });
+
+    var src = res.map(function (r, i) {
+      return '[' + (i + 1) + '] المادة: ' + r.e.sname + ' | المحاضرة: ' + r.e.title + ' | نوع البلوك: ' + r.e.tlabel
+        + '\nEN: ' + cut(r.e.en, 900) + '\nAR: ' + cut(r.e.ar, 900);
+    }).join('\n\n');
+    var body = {
+      systemInstruction: { parts: [{ text: SYS }] },
+      contents: [{ role: 'user', parts: [{ text: 'سؤال الطالب: ' + q + '\n\nالمقاطع من الشرح:\n' + src }] }],
+      generationConfig: { temperature: 0.25, maxOutputTokens: 700, topP: 0.9 }
+    };
     var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    var to = setTimeout(function () { if (ctl) ctl.abort(); }, PROXY.timeout);
-    fetch(PROXY.url, {
+    var to = setTimeout(function () { if (ctl) ctl.abort(); }, GEM.timeout);
+    fetch('https://generativelanguage.googleapis.com/v1beta/models/' + GEM.model + ':generateContent?key=' + encodeURIComponent(GEM.key), {
       method: 'POST',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ token: PROXY.token, device: deviceId(), q: q, passages: passages }),
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
       signal: ctl ? ctl.signal : undefined
     }).then(function (r) { return r.json(); })
       .then(function (d) {
         clearTimeout(to);
-        if (!d || !d.ok) { fail(d && d.error); return; }
-        render(d.answer);
-      })['catch'](function () { clearTimeout(to); fail('net'); });
+        var cand = (d && d.candidates && d.candidates[0]) || null;
+        var parts = (cand && cand.content && cand.content.parts) ? cand.content.parts : [];
+        var txt = parts.map(function (x) { return x.text || ''; }).join('').trim();
+        if (!txt) { drop(); return; }
+        render(txt);
+      })['catch'](function () { clearTimeout(to); drop(); });
 
-    function fail(code) {
-      var b = box.querySelector('.ask-sim-b'); if (!b) return;
-      box.className = 'ask-sim muted';
-      b.textContent = (code === 'device_cap' || code === 'daily_cap')
-        ? 'الشرح المبسّط وصل لحد الاستخدام النهارده. المقاطع اللي فوق هي الشرح نفسه وشغالة عادي.'
-        : 'الشرح المبسّط مش متاح دلوقتي — المقاطع اللي فوق هي الشرح نفسه.';
-    }
+    function drop() { if (box.parentNode) box.parentNode.removeChild(box); }
     function render(txt) {
       var b = box.querySelector('.ask-sim-b'); if (!b) return;
       var main = [], extra = [];
-      String(txt || '').split('\n').forEach(function (l) {
+      txt.split('\n').forEach(function (l) {
         if (/^\s*(إضافي|اضافي)\s*:/.test(l)) extra.push(l.replace(/^\s*(إضافي|اضافي)\s*:\s*/, ''));
         else main.push(l);
       });
-      var body = main.join('\n').replace(/\n{3,}/g, '\n\n').trim();
-      if (!body && !extra.length) { fail('empty'); return; }
-      b.textContent = body;
+      var text = main.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+      if (!text && !extra.length) { drop(); return; }
+      b.textContent = text;
       if (extra.length) {
         var ex = document.createElement('div');
         ex.className = 'ask-extra';
@@ -2373,6 +2378,7 @@ document.addEventListener('click', function (e) {
       }
     }
   }
+
   var CSS = '.ask-fab{position:fixed;inset-inline-start:14px;bottom:86px;z-index:60;display:flex;align-items:center;gap:7px;'
     + 'background:#23235B;color:#fff;border:3px solid #151515;border-radius:99px;padding:9px 15px;font:800 13px Tajawal,sans-serif;'
     + 'box-shadow:4px 4px 0 #151515;cursor:pointer}'
@@ -2472,6 +2478,7 @@ document.addEventListener('click', function (e) {
         }
         body.innerHTML = '<div class="ask-none" style="background:#DFF6EE">لقيت ' + ard(res.length) + (res.length === 1 ? ' مقطع' : ' مقاطع') + ' في الشرح:</div>'
           + res.map(cardHTML).join('');
+        simplify(q, res, body);
         simplify(q, res, body);
       };
       wrap.querySelector('#askGo').onclick = function () {
