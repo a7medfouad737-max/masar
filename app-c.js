@@ -748,7 +748,7 @@
       S.review[f.id] = { ok: okCount, n: idx.length, ts: Date.now() };
       save();
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big">${ar(okCount)} / ${ar(idx.length)}</div>
+        <div class="big" dir="ltr">${ar(okCount)} / ${ar(idx.length)}</div>
         <div class="lbl">ده تقييمك لنفسك — راجع المسائل اللي قلت إنك غلطت فيها قبل الامتحان.</div>
         <div style="display:flex;gap:10px;margin-top:18px">
           <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع الملف</a>
@@ -880,7 +880,7 @@
       const fullLine = rec.best ? `<div class="lbl">أعلى نتيجة في الاختبار الكامل: ${ar(rec.best)}%</div>` : '';
       const tenLine = rec.best10 ? `<div class="lbl">أعلى نتيجة في العشرة أسئلة: ${ar(rec.best10)}%</div>` : '';
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big">${ar(score)} / ${ar(total)}</div>
+        <div class="big" dir="ltr">${ar(score)} / ${ar(total)}</div>
         <div class="lbl">${byTime ? 'خلص الوقت — دي درجتك لحد هنا' : p >= 80 ? 'ممتاز، المراجعة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع الأسئلة وبعدها أعِد الاختبار'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
         ${fullLine}${tenLine}
@@ -1455,7 +1455,7 @@
 
   function quizRunner(host, items, opts) {
     let i = 0, score = 0, answered = false, tick = null, left = opts.timer || 0;
-    const Q = items;
+    const Q = items, res = [];
     function stopTimer() { if (tick) { clearInterval(tick); tick = null; } }
     function paint() {
       if (i >= Q.length) return finish();
@@ -1476,6 +1476,7 @@
     function pick(k) {
       if (answered) return; answered = true;
       const it = Q[i], q = it.q, ok = k === q.a;
+      res.push({ id: it.id, ok: ok });
       if (ok) score++;
       const mk = it.id + '#' + it.qi;
       if (!ok) {
@@ -1492,10 +1493,35 @@
       stopTimer();
       const pctv = Q.length ? Math.round(score / Q.length * 100) : 0;
       if (opts.onDone) opts.onDone(score, Q.length);
+      let analysis = '';
+      if (opts.analysis && res.length) {
+        const bySub = {}, byFile = {};
+        res.forEach(r => {
+          const f = fileById(r.id) || {};
+          const sid = f.subject || 'other';
+          bySub[sid] = bySub[sid] || { ok: 0, n: 0 }; bySub[sid].n++; if (r.ok) bySub[sid].ok++;
+          byFile[r.id] = byFile[r.id] || { ok: 0, n: 0 }; byFile[r.id].n++; if (r.ok) byFile[r.id].ok++;
+        });
+        const rows = Object.keys(bySub).map(sid => ({ sid: sid, ok: bySub[sid].ok, n: bySub[sid].n, pct: Math.round(bySub[sid].ok / bySub[sid].n * 100) })).sort((a, b) => a.pct - b.pct);
+        const weak = rows[0];
+        const weakFiles = Object.keys(byFile).filter(id => (fileById(id) || {}).subject === weak.sid)
+          .map(id => ({ id: id, pct: Math.round(byFile[id].ok / byFile[id].n * 100) }))
+          .sort((a, b) => a.pct - b.pct).slice(0, 2);
+        analysis = '<div style="margin-top:22px;text-align:start">' +
+          '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 12px;border-top:1px dashed var(--line);padding-top:14px"><b style="font-size:15px;color:var(--ink)">تحليل نتيجتك</b><span style="font-size:12px;font-weight:700;color:var(--ink-soft)">أضعف نقطة: ' + subj(weak.sid).name + ' ' + ar(weak.pct) + '%</span></div>' +
+          rows.map(r => '<div style="display:flex;align-items:center;gap:9px;margin:7px 0;font-size:13px">' +
+            '<span style="flex:0 0 34%;font-weight:700;color:var(--ink)">' + subj(r.sid).name + '</span>' +
+            '<span style="flex:1;height:9px;border-radius:9px;background:rgba(35,35,91,.09);overflow:hidden"><i style="display:block;height:100%;width:' + r.pct + '%;background:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '"></i></span>' +
+            '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + '/' + ar(r.n) + '</span></div>').join('') +
+          (weakFiles.length ? '<div style="margin-top:12px;font-size:13px;line-height:1.9;color:var(--ink-soft)">ارجع لـ: ' +
+            weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (' + ar(w.pct) + '%)</a>').join(' · ') + '</div>' : '') +
+          '</div>';
+      }
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big">${ar(score)} / ${ar(Q.length)}</div>
+        <div class="big" dir="ltr">${ar(score)} / ${ar(Q.length)}</div>
         <div class="lbl">${pctv >= 80 ? 'تمام، مستواك حلو' : pctv >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${pctv}%"></i></div>
+        ${analysis}
         <a class="btn ghost" style="width:100%;margin-top:14px" href="mistakes.html">افتح دفتر الأخطاء</a>
       </div>`;
     }
@@ -1538,8 +1564,9 @@
     const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
     document.title = 'امتحان محاكاة · مسار';
     const subs = SUBJECTS.filter(sb => filesOf(sb.id).some(f => LESSONS[f.id] && LESSONS[f.id].quiz));
-    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">امتحان محاكاة</div><h1>امتحان محاكاة</h1>
-      <div class="meta"><span class="chip">٢٠ سؤال</span><span class="chip">٢٠ دقيقة</span></div></div>`;
+    if (head) head.innerHTML = `<div class="lhead"><div class="kicker">امتحان محاكاة</div><h1>امتحان محاكاة للفاينل</h1>
+      <div class="meta"><span class="chip">٢٠ سؤال</span><span class="chip">٢٠ دقيقة</span><span class="chip">تحليل في الآخر</span></div>
+      <p class="ar" style="margin:6px 0 0;color:var(--ink-soft);font-size:13px">اختار مادة أو امتحن مختلط من كل المواد. الأسئلة عشوائية كل مرة، والمؤقت بيقف لوحده، وفي الآخر تشوف أضعف نقطة عندك.</p></div>`;
     if (!body) return;
     body.innerHTML = `<div class="ex-pick">
       <button class="ex-b" data-s="all">كل المواد</button>
@@ -1552,7 +1579,7 @@
       body.querySelector('.ex-pick').style.display = 'none';
       const host = document.getElementById('exHost');
       if (!qs.length) { host.innerHTML = `<div class="empty-state">مفيش أسئلة في القسم ده.</div>`; return; }
-      quizRunner(host, qs, { timer: 20 * 60, onDone: (sc, n) => logSession('exam', sid, n, sc) });
+      quizRunner(host, qs, { timer: 20 * 60, analysis: true, onDone: (sc, n) => logSession('exam', sid, n, sc) });
     });
     if (foot) foot.innerHTML = footerHTML();
   }
