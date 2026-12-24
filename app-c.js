@@ -169,6 +169,7 @@
         <a class="ditem" href="daily.html"><span class="di">▶</span><span>مراجعة يومية</span></a>
         <a class="ditem" href="exam.html"><span class="di">⏳</span><span>امتحان محاكاة</span></a>
         <a class="ditem" href="lastday.html"><span class="di">⚡</span><span>مراجعة آخر يوم</span></a>
+        <a class="ditem" href="dash.html"><span class="di">▦</span><span>تقدّمك الأسبوعي</span></a>
         <a class="ditem" href="review.html"><span class="di">⏱</span><span>مراجعة النهاردة</span></a>
         <a class="ditem" href="mistakes.html"><span class="di">✗</span><span>دفتر الأخطاء</span></a>
         <a class="ditem" href="notes.html"><span class="di">✎</span><span>ملاحظاتي</span></a>
@@ -1589,21 +1590,34 @@
 
     // per-subject rows: fixed columns (name right, bar middle, count left)
     let y = 790;
-    const NAME_X = W - 120, BAR_X = 400, BAR_W = 320, CNT_X = 330;
+    const NAME_X = W - 110, BAR_X = 430, BAR_W = 300, CNT_X = 330;
     (rows || []).slice(0, 5).forEach(r => {
       x.textAlign = 'right'; x.direction = 'rtl';
-      x.fillStyle = '#23235B'; x.font = '700 40px Tajawal, sans-serif';
-      let nm = r.name;
-      while (x.measureText(nm).width > 290 && nm.length > 8) nm = nm.slice(0, -1);
-      if (nm !== r.name) nm = nm.trim() + '…';
-      x.fillText(nm, NAME_X, y + 28);
-      x.fillStyle = 'rgba(35,35,91,.10)'; rr(BAR_X, y + 4, BAR_W, 24, 12); x.fill();
+      x.fillStyle = '#23235B'; x.font = '700 36px Tajawal, sans-serif';
+      // الاسم يبان كامل: ينزل سطرين لو طويل بدل ما يتقص
+      const MAXW = 300;
+      let lines = [r.name];
+      if (x.measureText(r.name).width > MAXW) {
+        const w = r.name.split(' ');
+        let l1 = '', l2 = '';
+        w.forEach(t => {
+          if (!l1) { l1 = t; return; }
+          if (x.measureText(l1 + ' ' + t).width <= MAXW) l1 += ' ' + t;
+          else l2 += (l2 ? ' ' : '') + t;
+        });
+        lines = l2 ? [l1, l2] : [l1];
+      }
+      const two = lines.length > 1;
+      const nameY = two ? y + 18 : y + 26;
+      lines.forEach((ln, li) => x.fillText(ln, NAME_X, nameY + li * 40));
+      const barY = two ? y + 14 : y + 6;
+      x.fillStyle = 'rgba(35,35,91,.10)'; rr(BAR_X, barY, BAR_W, 24, 12); x.fill();
       if (r.pct > 0) {
         x.fillStyle = r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A';
-        rr(BAR_X, y + 4, Math.max(24, BAR_W * r.pct / 100), 24, 12); x.fill();
+        rr(BAR_X, barY, Math.max(24, BAR_W * r.pct / 100), 24, 12); x.fill();
       }
-      tokens([ar(r.ok), ' من ', ar(r.n)], 120, y + 30, '800 40px Tajawal, sans-serif', '#23235B');
-      y += 74;
+      tokens([ar(r.ok), ' من ', ar(r.n)], 110, two ? y + 40 : y + 32, '800 38px Tajawal, sans-serif', '#23235B');
+      y += two ? 96 : 74;
     });
 
     // weakest point (same numbers, same format as the row)
