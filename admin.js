@@ -49,8 +49,12 @@
           '<span class="s5-li-q"><b>' + esc(u.name || d.id) + '</b><br><small>@' + esc(u.username || '') + ' · سجل ' + f(cr) + ' · آخر دخول ' + f(ls) + '</small></span>' +
           '<span class="s5-li-d">' + (done ? pct + '%' : '—') + '</span></div>');
       });
-      if (!rows.length) { shell('<div class="s5-empty">مفيش حسابات لسه.</div>'); return; }
+      if (!rows.length) { shell('<div class="s5-empty">مفيش حسابات مسجلة لسه.</div>'); return; }
       shell('<div class="s5-row"><span class="s5-chip">' + qs.size + ' حساب</span></div><div class="s5-list">' + rows.join('') + '</div>');
     })
-    .catch(function () { shell('<div class="s5-empty">مش عارف أجيب القائمة دلوقتي — اتأكد من النت.</div>'); });
+    .catch(function (e) {
+      var why = (e && (e.code || e.message)) || '';
+      shell('<div class="s5-empty">مش عارف أجيب القائمة دلوقتي — اتأكد من النت.' +
+        (why ? '<br><small style="opacity:.7">' + esc(why) + '</small>' : '') + '</div>');
+    });
 })();

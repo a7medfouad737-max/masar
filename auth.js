@@ -332,6 +332,8 @@
   /* ---------- شريط الحساب ---------- */
   function accountBar() {
     if (document.querySelector('.acc-bar')) return;
+    /* صفحة الإدارة من غير شريط الحساب */
+    if (document.body && document.body.getAttribute('data-page') === 'admin') return;
     var bar = document.createElement('div');
     bar.className = 'acc-bar';
     bar.innerHTML = '<button type="button" class="acc-n" id="accName" title="عدّل اسمك">' + esc(cached.name || '') + '</button>' +
