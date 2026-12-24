@@ -490,7 +490,7 @@
       <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
         ${S.done[f.id] ? (f.part === 'questions' ? '✓ خلصت الأسئلة دي' : '✓ خلصت المحاضرة دي') : (f.part === 'questions' ? 'علّم إنك خلصت الأسئلة دي' : 'علّم إنك خلصت المحاضرة')}
       </button>
-      ${L
+      ${L && (L.blocks || L.stops)
         ? `<button class="prt-btn" id="printBtn">🖨 اطبع / PDF</button>`
         : `<a class="prt-btn" id="dlBtn" href="${f.url}" target="_blank" rel="noopener">⬇ حمل العرض (PowerPoint)</a>`}`;
     document.body.dataset.lid = f.id;
@@ -504,7 +504,7 @@
     };
 
     const body = $('#lbody');
-    if (L) {
+    if (L && (L.blocks || L.stops)) {
       body.innerHTML = `
         ${L.blocks ? renderBlocks(L) : `<div class="reading">
           ${L.stops.map((st, i) => `
@@ -563,6 +563,9 @@
             ? `الأسئلة كلها جوه الملف نفسه (${arNum(f.slides)} سلايد${qCount(f) ? ' · ' + arNum(qCount(f)) + ' سؤال' : ''}) — حمّله من تحت.`
             : `الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.`}</p>
         </div>
+        ${L && L.quiz && L.quiz.length ? `<div class="section-head"><h2>اختبر نفسك</h2><span>${ar(L.quiz.length)} سؤال</span></div>
+        <a class="btn terra" style="width:100%;margin-bottom:6px" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الاختبار · ${ar(L.quiz.length)} سؤال</a>
+        <p class="ar" style="text-align:center">تصحيح فوري بعد كل سؤال، ودرجتك في الآخر، وأعلى نتيجة بتتحفظ.</p>` : ''}
         <div class="section-head"><h2>الملف الأصلي</h2></div>
         <a class="lec" href="${f.url}" target="_blank" rel="noopener">
           <span class="idx">${ICON.dl}</span>
