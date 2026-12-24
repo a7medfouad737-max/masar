@@ -8,12 +8,8 @@
   var body = document.getElementById('adbody');
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); };
 
-  function shell(inner) {
-    head.innerHTML = '<div class="s5-head"><a class="s5-back" href="index.html">→ الرئيسية</a>' +
-      '<div class="s5-kicker">الإدارة</div><h1>مين سجل</h1>' +
-      '<p class="s5-sub">قائمة الحسابات اللي اتعملت على الموقع.</p></div>';
-    body.innerHTML = inner;
-  }
+  /* العنوان ثابت في HTML نفسه، هنا بنكتب حالة القائمة بس */
+  function shell(inner) { if (body) body.innerHTML = inner; }
 
   if (!CFG.configured) { shell('<div class="s5-empty">الحسابات لسه مش متفعلة على الموقع.</div>'); return; }
 
