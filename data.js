@@ -337,6 +337,17 @@ const FILES = [
   "file": "HumanRights_Lecture8_App.pptx"
  },
  {
+  "id": "rights-final-review",
+  "subject": "rights",
+  "part": "questions",
+  "title": "مراجعة الفاينل — حقوق الإنسان (٥٠ سؤال)",
+  "detail": "Rights Museum: 64 slides, 50 final-review questions, the answer shows on a click",
+  "slides": 64,
+  "questions": 50,
+  "url": "https://a7medfouad737-max.github.io/ahmedfouad-library/1-HumanRights_FinalReview_RightsMuseum.pptx",
+  "file": "1-HumanRights_FinalReview_RightsMuseum.pptx"
+ },
+ {
   "id": "infection-l1",
   "subject": "infection",
   "part": "lectures",

@@ -104,6 +104,11 @@
 
 
   /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
+  /* عدد الأسئلة المعروض على الكارت: عدد الملف نفسه لو متسجّل، وإلا عدد أسئلة الكويز في الموقع */
+  function qCount(f) {
+    if (f && f.questions != null) return f.questions;
+    return (((LESSONS[f.id] || {}).quiz) || []).length;
+  }
   /* ترتيب المواد على حسب أقرب امتحان: اللي امتحانه أقرب يجي الأول،
      والمواد اللي ملهاش امتحان في الجدول تيجي في الآخر. */
   function examOfSubject(id) {
@@ -227,7 +232,7 @@
         ${thumbHTML(f, i)}
         <span class="body">
           <span class="t">${f.title}</span>
-          <span class="s">${ar(f.slides)} سلايد · ${ar(((LESSONS[f.id] || {}).quiz || []).length)} سؤال</span>
+          <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}</span>
         </span>
       </a>`;
     }).join('');
@@ -413,7 +418,7 @@
           ${thumbHTML(f, i)}
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
             <span class="t">${f.title}</span>
-            <span class="s">${ar(f.slides)} سلايد · ${ar(((LESSONS[f.id] || {}).quiz || []).length)} سؤال${S.done[f.id] ? ' · خلصتها' : ''}</span>
+            <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
         </div>`).join('')
@@ -550,7 +555,9 @@
         <div class="reading">
           <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
           <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
-          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.</p>
+          <p class="ar">${f.part === 'questions'
+            ? `الأسئلة كلها جوه الملف نفسه (${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}) — حمّله من تحت.`
+            : `الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.`}</p>
         </div>
         <div class="section-head"><h2>الملف الأصلي</h2></div>
         <a class="lec" href="${f.url}" target="_blank" rel="noopener">
@@ -1512,7 +1519,7 @@
     const q0 = qs('q') || '';
     inp.value = q0;
     if (q0) run(q0);
-    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٢ ملف — الشرح والبطاقات والأسئلة.</div>`;
+    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٣ ملف — الشرح والبطاقات والأسئلة.</div>`;
     let tmr = null;
     inp.oninput = () => { clearTimeout(tmr); tmr = setTimeout(() => run(inp.value), 220); };
     foot.innerHTML = footerHTML();
