@@ -42,9 +42,13 @@
   function reg() {
     if (!('serviceWorker' in navigator)) return Promise.resolve(null);
     return navigator.serviceWorker.getRegistration().then(function (r) {
-      if (r) return r;
-      if (location.protocol !== 'https:' && location.hostname !== 'localhost') return null;
-      return navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function () { return null; });
+      if (r && r.active) return r;
+      if (location.protocol !== 'https:' && location.hostname !== 'localhost') return r || null;
+      /* لو الـSW لسه بيتثبت، نستنى يبقى جاهز — من غير كده الإشعار بيضيع */
+      return navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+        .then(function () { return navigator.serviceWorker.ready; })
+        .then(function (rr) { return rr || r || null; })
+        .catch(function () { return r || null; });
     }).catch(function () { return null; });
   }
 
@@ -60,10 +64,14 @@
       lang: 'ar',
       data: { url: url || 'index.html' }
     };
+    if (!supported() || Notification.permission !== 'granted') return Promise.resolve(false);
     return reg().then(function (r) {
-      if (r && r.showNotification) return r.showNotification(title, opts);
-      if (supported() && Notification.permission === 'granted') { new Notification(title, opts); return true; }
-      return false;
+      if (r && r.showNotification) {
+        return r.showNotification(title, opts).then(function () { return true; }).catch(function () {
+          try { new Notification(title, opts); return true; } catch (e) { return false; }
+        });
+      }
+      try { new Notification(title, opts); return true; } catch (e) { return false; }
     }).catch(function () { return false; });
   }
 
@@ -98,11 +106,13 @@
   }
 
   function title(e, kind) {
-    return (kind === 'day' ? 'بكرة امتحان: ' : 'فاضل ساعة على: ') + e.name;
+    var st = new Date(e.start).getTime(), left = st - Date.now();
+    if (kind === 'hour') return 'فاضل ساعة على: ' + e.name;
+    return (left > 12 * 3600 * 1000 ? 'بكرة امتحان: ' : 'امتحان قرب: ') + e.name;
   }
   function bodyText(e, kind, now) {
-    var st = new Date(e.start).getTime();
-    return e.code + ' · ' + (kind === 'day' ? 'باقي ' + fmtLeft(st - now) : 'الامتحان الساعة ' + e.start.slice(11, 16) + ' بتوقيت مصر');
+    var st = new Date(e.start).getTime(), left = st - now;
+    return e.code + ' · الامتحان الساعة ' + e.start.slice(11, 16) + ' بتوقيت مصر' + (left > 0 ? ' · باقي ' + fmtLeft(left) : '');
   }
 
   /* يشوف التذكيرات المستحقة (فات وقتها أو جاء وقتها) ويطلعها مرة واحدة */
@@ -112,11 +122,13 @@
     examReminders(now).forEach(function (r) {
       if (now < r.at) return;                       /* لسه بدري */
       if (sent[r.key]) return;                      /* اتبعت قبل كده */
-      sent[r.key] = now;
-      show(title(r.exam, r.kind), bodyText(r.exam, r.kind, now), 'masar-' + r.key, 'exams.html');
       n++;
+      /* بنسجّل إنه اتبعت بس لما يطلع فعلًا — عشان ما يضيعش لو الـSW لسه مش جاهز */
+      show(title(r.exam, r.kind), bodyText(r.exam, r.kind, now), 'masar-' + r.key, 'exams.html').then(function (ok) {
+        if (!ok) return;
+        var s2 = read(SENT, {}); s2[r.key] = Date.now(); write(SENT, s2);
+      });
     });
-    write(SENT, sent);
     return n;
   }
 
@@ -134,8 +146,10 @@
       timers.push(setTimeout(function () {
         var s2 = read(SENT, {});
         if (s2[r.key]) return;
-        s2[r.key] = Date.now(); write(SENT, s2);
-        show(title(r.exam, r.kind), bodyText(r.exam, r.kind, Date.now()), 'masar-' + r.key, 'exams.html');
+        show(title(r.exam, r.kind), bodyText(r.exam, r.kind, Date.now()), 'masar-' + r.key, 'exams.html').then(function (ok) {
+          if (!ok) return;
+          var s3 = read(SENT, {}); s3[r.key] = Date.now(); write(SENT, s3);
+        });
       }, wait));
     });
   }

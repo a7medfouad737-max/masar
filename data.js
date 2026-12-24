@@ -19,7 +19,7 @@ const SUBJECTS = [
  {
   "id": "quality",
   "name": "مقدمة إلى علم الجودة",
-  "code": "EPNU 106",
+  "code": "EPU 106",
   "color": "#C77D2E",
   "num": "03",
   "count": 8
@@ -59,7 +59,7 @@ const SUBJECTS = [
  {
   "id": "rights",
   "name": "حقوق الإنسان",
-  "code": "EPNU 107",
+  "code": "EPU 107",
   "color": "#3F7D4E",
   "num": "08",
   "count": 7
