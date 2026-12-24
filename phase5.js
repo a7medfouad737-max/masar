@@ -131,7 +131,7 @@
       stop = true;
       const p = items.length ? Math.round(score / items.length * 100) : 0;
       host.innerHTML = `<div class="s5-q s5-done">
-        <div class="s5-big">${ar(score)} / ${ar(items.length)}</div>
+        <div class="s5-big"><bdi dir="ltr">${ar(score)} / ${ar(items.length)}</bdi></div>
         <div class="s5-pct">${ar(p)}%</div>
         <div class="s5-note">${p >= 80 ? 'تمام، الأخطاء دي خلصت' : p >= 50 ? 'كويس — اللي غلطته رجع لدفتر الأخطاء' : 'راجع الدروس دي تاني وبعدها أعِد'}</div>
         <a class="btn ghost" href="mistakes.html" style="margin-top:14px">افتح دفتر الأخطاء</a>

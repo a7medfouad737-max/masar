@@ -15,7 +15,7 @@
   const saveP6 = o => localStorage.setItem(P6K, JSON.stringify(o));
   const DAY = 86400000;
   const todayISO = () => new Date().toISOString().slice(0, 10);
-  const subj = id => (window.SUBJECTS || []).find(s => s.id === id) || { name: id, color: '#23235B' };
+  const subj = id => (window.SUBJECTS || []).find(s => s.id === id) || { name: '—', color: '#23235B' };
   const filesOf = id => (window.FILES || []).filter(f => f.subject === id);
   const fileById = id => (window.FILES || []).find(f => f.id === id);
   const IC = {
@@ -223,7 +223,7 @@
       <h3 class="s5-h3">الشارات</h3>
       <div class="s5-badges">${badges.map(b => `<div class="s5-badge${b.got ? ' got' : ''}">
         <span class="s5-bi">${b.icon}</span><span class="s5-bn">${esc(b.name)}</span>
-        <span class="s5-bs">${b.got ? 'واخدها ✓' : (b.need ? `${ar(b.now)} / ${ar(b.need)}` : 'لسه')}</span></div>`).join('')}</div>`;
+        <span class="s5-bs">${b.got ? 'واخدها ✓' : (b.need ? `<bdi dir="ltr">${ar(b.now)} / ${ar(b.need)}</bdi>` : 'لسه')}</span></div>`).join('')}</div>`;
     const cv = $('#pcard'); drawCard(cv, S);
     const name = 'masar-progress.png';
     $('#pdl').onclick = () => {

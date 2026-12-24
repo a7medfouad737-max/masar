@@ -1,5 +1,5 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v6-1';
+const VER = 'masar-v6-2';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
