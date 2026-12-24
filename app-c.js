@@ -684,6 +684,7 @@
     const f = fileById(id) || fileById('anatomy-l7');
     const L = LESSONS[f.id];
     const LET = LETTERS(f.id);
+    const LST = LET === 'ABCD' ? '' : ' style="font-size:14px"';
     const s = subj(f.subject);
     document.title = 'كويز · ' + f.title;
     $('#qhead').innerHTML = `<a class="back" href="lesson.html?subject=${f.subject}&id=${f.id}">→ ${f.title}</a>`;
@@ -694,20 +695,62 @@
       $('#qfoot').innerHTML = footerHTML(); return;
     }
     const Q = L.quiz;
-    let i = 0, score = 0, answered = false;
+    const N = Q.length;
+    let idx = [], i = 0, score = 0, answered = false, tick = null, left = 0, mode = 'all';
+
+    function clearTick() { if (tick) { clearInterval(tick); tick = null; } }
+    function fmtT(sec) { const m = Math.floor(sec / 60), r = sec % 60; return ar(m) + ':' + (r < 10 ? '0' + ar(r) : ar(r)); }
+    function shuffled(a) { for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); const t = a[k]; a[k] = a[j]; a[j] = t; } return a; }
+
+    /* شاشة البداية: اختبار كامل، أو ١٠ أسئلة عشوائية، وبمؤقت أو من غيره */
+    function startScreen() {
+      clearTick();
+      const ten = Math.min(10, N);
+      host.innerHTML = `<div class="qcard">
+        <div class="qnum">${s.name}</div>
+        <h2>${f.title}</h2>
+        <p class="qar" style="margin:8px 0 18px">${ar(N)} سؤال في الملف ده — اختار طريقة الاختبار</p>
+        <button class="btn terra" style="width:100%;margin-bottom:10px" data-m="all">الاختبار الكامل · ${ar(N)} سؤال</button>
+        ${N > 10
+          ? `<button class="btn" style="width:100%;margin-bottom:10px" data-m="ten">${ar(ten)} أسئلة عشوائية · ١٠ دقايق</button>
+             <button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="tenfree">${ar(ten)} أسئلة عشوائية · من غير وقت</button>`
+          : `<button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="alltimed">الاختبار الكامل · ${ar(N)} دقيقة</button>`}
+        <p class="qar" style="text-align:center;margin:10px 0 0">تصحيح فوري بعد كل سؤال، ودرجتك في الآخر، وأعلى نتيجة بتتحفظ.</p>
+      </div>`;
+      $$('[data-m]').forEach(b => b.onclick = () => start(b.getAttribute('data-m')));
+    }
+
+    function start(m) {
+      mode = m;
+      clearTick();
+      const all = Q.map((q, k) => k);
+      idx = (m === 'ten' || m === 'tenfree') ? shuffled(all).slice(0, Math.min(10, N)) : all;
+      i = 0; score = 0; left = 0;
+      if (m === 'ten') left = 10 * 60;
+      if (m === 'alltimed') left = N * 60;
+      if (left) {
+        tick = setInterval(() => {
+          left--;
+          const el = document.getElementById('rqT');
+          if (el) el.textContent = fmtT(Math.max(0, left));
+          if (left <= 0) { clearTick(); finish(true); }
+        }, 1000);
+      }
+      paint();
+    }
 
     function paint() {
-      if (i >= Q.length) return finish();
-      const q = Q[i];
+      if (i >= idx.length) return finish(false);
+      const q = Q[idx[i]];
       host.innerHTML = `
-        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
-        <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(idx.length)}</bdi></span><span>النتيجة ${ar(score)}</span>${tick ? `<span class="rq-t" id="rqT">${fmtT(left)}</span>` : ''}</div>
+        <div class="qbar"><i style="width:${(i / idx.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
           <h2><bdi dir="ltr">${q.q}</bdi></h2>
-          <p class="qar"><bdi dir="rtl">${q.qAr}</bdi></p>
+          <p class="qar"><bdi dir="rtl">${q.qAr || ''}</bdi></p>
           <div id="opts">${q.opts.map((o, k) =>
-            `<button class="opt" data-k="${k}"><span class="l">${LET[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
+            `<button class="opt" data-k="${k}"><span class="l"${LST}>${LET[k]}</span><span class="ot"><bdi dir="ltr">${o}</bdi>${q.optAr && q.optAr[k] ? `<i><bdi dir="rtl">${q.optAr[k]}</bdi></i>` : ''}</span></button>`).join('')}</div>
           <div id="fb"></div>
           <div class="qfoot"><span>الإجابة تظهر أول ما تختار</span><span id="nxt"></span></div>
         </div>`;
@@ -718,47 +761,54 @@
     function pick(k) {
       if (answered) return;
       answered = true;
-      const q = Q[i];
+      const qi = idx[i], q = Q[qi];
       const ok = k === q.a;
       if (ok) score++;
-      const mk = f.id + '#' + i;
+      const mk = f.id + '#' + qi;
       if (!ok) {
-        S.mist[mk] = { k: mk, id: f.id, qi: i, ts: Date.now(),
+        S.mist[mk] = { k: mk, id: f.id, qi: qi, ts: Date.now(),
           q: q.qAr || q.q,
           chose: (q.optAr && q.optAr[k]) || q.opts[k],
           correct: (q.optAr && q.optAr[q.a]) || q.opts[q.a] };
       } else if (S.mist[mk]) { delete S.mist[mk]; }
       save();
-      $$('#opts .opt').forEach((b, idx) => {
+      $$('#opts .opt').forEach((b, kk) => {
         b.disabled = true;
-        if (idx === q.a) b.classList.add('correct');
-        else if (idx === k) b.classList.add('wrong');
+        if (kk === q.a) b.classList.add('correct');
+        else if (kk === k) b.classList.add('wrong');
       });
       $('#fb').innerHTML = `<div class="explain ${ok ? 'ok' : 'bad'}">
         <b>${ok ? 'إجابة صحيحة' : 'الإجابة الصح: ' + LET[q.a]}</b>
-        <div class="exen"><bdi dir="ltr">${q.ex}</bdi></div><div class="ar"><bdi dir="rtl">${q.exAr}</bdi></div></div>`;
-      $('#nxt').innerHTML = `<button class="btn" id="nextBtn">${i + 1 < Q.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
+        <div class="exen"><bdi dir="ltr">${q.ex || ''}</bdi></div><div class="ar"><bdi dir="rtl">${q.exAr || ''}</bdi></div></div>`;
+      $('#nxt').innerHTML = `<button class="btn" id="nextBtn">${i + 1 < idx.length ? 'السؤال اللي بعده' : 'شوف النتيجة'}</button>`;
       $('#nextBtn').onclick = () => { i++; paint(); };
     }
 
-    function finish() {
-      const p = Math.round(score / Q.length * 100);
+    function finish(byTime) {
+      clearTick();
+      const total = idx.length;
+      const p = total ? Math.round(score / total * 100) : 0;
       const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
-      rec.best = Math.max(rec.best || 0, p); rec.last = p; rec.n = (rec.n || 0) + 1;
+      if (mode === 'all') rec.best = Math.max(rec.best || 0, p);
+      else rec.best10 = Math.max(rec.best10 || 0, p);
+      rec.last = p; rec.n = (rec.n || 0) + 1;
       S.quiz[f.id] = rec; save();
+      const fullLine = rec.best ? `<div class="lbl">أعلى نتيجة في الاختبار الكامل: ${ar(rec.best)}%</div>` : '';
+      const tenLine = rec.best10 ? `<div class="lbl">أعلى نتيجة في العشرة أسئلة: ${ar(rec.best10)}%</div>` : '';
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big">${ar(score)} / ${ar(Q.length)}</div>
-        <div class="lbl">${p >= 80 ? 'ممتاز، المحاضرة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع المحاضرة وبعدها أعِد الكويز'}</div>
+        <div class="big">${ar(score)} / ${ar(total)}</div>
+        <div class="lbl">${byTime ? 'خلص الوقت — دي درجتك لحد هنا' : p >= 80 ? 'ممتاز، المراجعة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع الأسئلة وبعدها أعِد الاختبار'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
-        <div class="lbl">أعلى نتيجة ليك: ${ar(rec.best)}%</div>
+        ${fullLine}${tenLine}
         <div style="display:flex;gap:10px;margin-top:18px">
-          <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع المحاضرة</a>
-          <button class="btn" style="flex:1" id="again">أعِد الكويز</button>
+          <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع الملف</a>
+          <button class="btn" style="flex:1" id="again">اختبار تاني</button>
         </div>
       </div>`;
-      $('#again').onclick = () => { i = 0; score = 0; paint(); };
+      $('#again').onclick = () => startScreen();
     }
-    paint();
+
+    startScreen();
     $('#qfoot').innerHTML = footerHTML();
   }
 
@@ -860,6 +910,7 @@
   }
   function wireQuickQuiz(f, L) {
     const LET = LETTERS(f.id);
+    const LST = LET === 'ABCD' ? '' : ' style="font-size:14px"';
     const host = document.getElementById('qkBody');
     if (!host) return;
     const pick = JSON.parse(host.dataset.q);
@@ -879,7 +930,7 @@
       const q = Q[i];
       host.innerHTML = `<div class="qk-q"><span class="qk-n">${ar(i + 1)}/${ar(Q.length)}</span>
         <b><bdi dir="ltr">${q.q}</bdi></b><i><bdi dir="rtl">${q.qAr || ''}</bdi></i></div>
-        <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l">${LET[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
+        <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l"${LST}>${LET[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
       host.querySelectorAll('.qk-opt').forEach(b => b.onclick = () => {
         if (answered) return; answered = true;
         const k = +b.dataset.k, ok = k === q.a;
