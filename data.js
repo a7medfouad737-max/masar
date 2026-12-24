@@ -6,7 +6,7 @@ const SUBJECTS = [
   "code": "AHST 102",
   "color": "#5B6ABF",
   "num": "01",
-  "count": 0
+  "count": 1
  },
  {
   "id": "infection",
@@ -66,6 +66,16 @@ const SUBJECTS = [
  }
 ];
 const FILES = [
+ {
+  "id": "math-l1",
+  "subject": "math",
+  "part": "lectures",
+  "title": "المحاضرة ١ — الرياضيات (الخط المستقيم)",
+  "detail": "The Straight Line: equation forms, slope, parallel and perpendicular lines, distance between a point and a line, worked examples",
+  "slides": 71,
+  "url": "https://a7medfouad737-max.github.io/ahmedfouad-library/1-Math_Lecture1_StraightLine.pptx",
+  "file": "1-Math_Lecture1_StraightLine.pptx"
+ },
  {
   "id": "anatomy-l1",
   "subject": "anatomy",

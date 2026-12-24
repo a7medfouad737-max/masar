@@ -1828,7 +1828,7 @@
     const q0 = qs('q') || '';
     inp.value = q0;
     if (q0) run(q0);
-    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٣ ملف — الشرح والبطاقات والأسئلة.</div>`;
+    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٤ ملف — الشرح والبطاقات والأسئلة.</div>`;
     let tmr = null;
     inp.oninput = () => { clearTimeout(tmr); tmr = setTimeout(() => run(inp.value), 220); };
     foot.innerHTML = footerHTML();
