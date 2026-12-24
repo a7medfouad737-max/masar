@@ -1,0 +1,967 @@
+{
+ "generated": "2026-12-24",
+ "source": "مسار — بنك أسئلة الموقع (من بيانات الموقع المتحقق منها)",
+ "count": 60,
+ "questions": [
+  {
+   "id": "q01",
+   "subject": "anatomy",
+   "source": "anatomy-q1#0",
+   "q": "Which blood vessels carry blood away from the heart?",
+   "qAr": "أنهي أوعية بتنقل الدم بعيدًا عن القلب؟",
+   "opts": [
+    "Veins",
+    "Arteries",
+    "Capillaries",
+    "Venules"
+   ],
+   "a": 1,
+   "ex": "Arteries carry blood away from the heart to the whole body.",
+   "exAr": "الشرايين (Arteries) بتنقل الدم من القلب للجسم كله."
+  },
+  {
+   "id": "q02",
+   "subject": "anatomy",
+   "source": "anatomy-q1#6",
+   "q": "The aortic arch supplies blood to:",
+   "qAr": "قوس الأورطي بيغذّي:",
+   "opts": [
+    "Abdomen",
+    "Head, neck &amp; upper limbs",
+    "Kidneys",
+    "Heart"
+   ],
+   "a": 1,
+   "ex": "The arch gives branches to the head, neck and arms: brachiocephalic, common carotid and subclavian.",
+   "exAr": "قوس الأورطي بيدّي فروع للرأس والرقبة والذراعين (brachiocephalic و common carotid و subclavian)."
+  },
+  {
+   "id": "q03",
+   "subject": "anatomy",
+   "source": "anatomy-q1#14",
+   "q": "The vein on the lateral (thumb) side of the arm is:",
+   "qAr": "الوريد اللي على الناحية الوحشية (ناحية الإبهام) في الذراع:",
+   "opts": [
+    "Basilic vein",
+    "Cephalic vein",
+    "Median cubital vein",
+    "Radial vein"
+   ],
+   "a": 1,
+   "ex": "Cephalic is on the lateral side, the thumb side.",
+   "exAr": "Cephalic على الناحية الوحشية lateral = ناحية الإبهام."
+  },
+  {
+   "id": "q04",
+   "subject": "anatomy",
+   "source": "anatomy-q1#21",
+   "q": "The eyepiece is also known as the:",
+   "qAr": "العينية (eyepiece) اسمها كمان:",
+   "opts": [
+    "Condenser lens",
+    "Ocular lens",
+    "Objective lens",
+    "Iris"
+   ],
+   "a": 1,
+   "ex": "The eyepiece is the ocular lens; it magnifies the image coming up from the objective.",
+   "exAr": "Eyepiece = ocular lens، وهي اللي بتكبّر الصورة اللي جاية من objective."
+  },
+  {
+   "id": "q05",
+   "subject": "anatomy",
+   "source": "anatomy-q1#27",
+   "q": "Which part is used to change the objective lens?",
+   "qAr": "أنهي جزء بيستخدم لتغيير العدسة الشيئية؟",
+   "opts": [
+    "Head",
+    "Revolving nosepiece",
+    "Stage",
+    "Arm"
+   ],
+   "a": 1,
+   "ex": "The revolving nosepiece turns the objectives so you can select another one.",
+   "exAr": "الـ revolving nosepiece بيلف بالعدسات عشان تختار objective تانية."
+  },
+  {
+   "id": "q06",
+   "subject": "anatomy",
+   "source": "anatomy-q1#34",
+   "q": "Which part of the aorta supplies blood to the heart?",
+   "qAr": "أنهي جزء من الأورطي بيغذّي القلب؟",
+   "opts": [
+    "Abdominal aorta",
+    "Thoracic aorta",
+    "Ascending aorta",
+    "Aortic arch"
+   ],
+   "a": 2,
+   "ex": "The ascending aorta gives off the coronary arteries to the heart.",
+   "exAr": "الأورطي الصاعد هو اللي بيطلّع coronary arteries للقلب."
+  },
+  {
+   "id": "q07",
+   "subject": "anatomy",
+   "source": "anatomy-q1#40",
+   "q": "Which artery supplies the right upper limb?",
+   "qAr": "أنهي شريان بيغذّي الطرف العلوي اليمين؟",
+   "opts": [
+    "Right common carotid artery",
+    "Brachiocephalic trunk → Right subclavian artery",
+    "Left coronary artery",
+    "Thoracic aorta"
+   ],
+   "a": 1,
+   "ex": "The brachiocephalic gives the right subclavian, and the subclavian is what goes to the right upper limb.",
+   "exAr": "الـ brachiocephalic بيدّي right subclavian، والـ subclavian هو اللي بيروح للطرف العلوي اليمين."
+  },
+  {
+   "id": "q08",
+   "subject": "anatomy",
+   "source": "anatomy-q1#47",
+   "q": "The median cubital vein is preferred because it is:",
+   "qAr": "الوريد المتوسط المرفقي مفضّل لأنه:",
+   "opts": [
+    "Small and mobile",
+    "Near major nerves",
+    "Large, stable, and away from major nerves and arteries",
+    "Deep and hard to access"
+   ],
+   "a": 2,
+   "ex": "It is large, fixed and away from nerves and big arteries, so the draw is easier and safer.",
+   "exAr": "كبير وثابت وبعيد عن الأعصاب والشرايين الكبيرة، فالسحب أسهل وأأمن."
+  },
+  {
+   "id": "q09",
+   "subject": "anatomy",
+   "source": "anatomy-q2#1",
+   "q": "Which part of the stomach is the entry point for food from the esophagus?",
+   "qAr": "أي جزء من المعدة هو مدخل الطعام من المرئ؟",
+   "opts": [
+    "Fundus",
+    "Body",
+    "Cardia",
+    "Antrum"
+   ],
+   "a": 2,
+   "ex": "Cardia",
+   "exAr": "القلب (Cardia) — مدخل الطعام من المرئ"
+  },
+  {
+   "id": "q10",
+   "subject": "anatomy",
+   "source": "anatomy-q2#8",
+   "q": "What is the role of intrinsic factor produced by parietal cells?",
+   "qAr": "إيه دور العامل الداخلي اللي بتفرزه الخلايا الجدارية؟",
+   "opts": [
+    "Activates pepsinogen",
+    "Essential for vitamin B12 absorption in the ileum",
+    "Breaks down fats",
+    "Regulates water balance"
+   ],
+   "a": 1,
+   "ex": "Essential for vitamin B12 absorption in the ileum",
+   "exAr": "ضروري لامتصاص فيتامين B12 في اللفائفي (ileum)"
+  },
+  {
+   "id": "q11",
+   "subject": "anatomy",
+   "source": "anatomy-q2#14",
+   "q": "What structure in the small intestine increases surface area for nutrient absorption?",
+   "qAr": "إيه التركيب اللي بيزود مساحة سطح الأمعاء الدقيقة لامتصاص الغذاء؟",
+   "opts": [
+    "Villi and microvilli",
+    "Renal pyramids",
+    "Islets of Langerhans",
+    "Calyces"
+   ],
+   "a": 0,
+   "ex": "Villi and microvilli",
+   "exAr": "الخملات والخملات الدقيقة (villi and microvilli)"
+  },
+  {
+   "id": "q12",
+   "subject": "anatomy",
+   "source": "anatomy-q2#20",
+   "q": "What is the primary role of the submucosa in the stomach wall?",
+   "qAr": "إيه الدور الأساسي للطبقة تحت المخاطية (submucosa) في جدار المعدة؟",
+   "opts": [
+    "Secretes mucus and enzymes",
+    "Contains blood vessels and nerves",
+    "Mixes food mechanically",
+    "Provides outer protection"
+   ],
+   "a": 1,
+   "ex": "Contains blood vessels and nerves",
+   "exAr": "بتحتوي على الأوعية الدموية والأعصاب"
+  },
+  {
+   "id": "q13",
+   "subject": "anatomy",
+   "source": "anatomy-q2#27",
+   "q": "Which layer of the small intestine wall contains villi and microvilli?",
+   "qAr": "أي طبقة في جدار الأمعاء الدقيقة بتحتوي على الخملات والخملات الدقيقة؟",
+   "opts": [
+    "Submucosa",
+    "Mucosa",
+    "Muscular layer",
+    "Serosa"
+   ],
+   "a": 1,
+   "ex": "Mucosa",
+   "exAr": "الطبقة المخاطية (Mucosa)"
+  },
+  {
+   "id": "q14",
+   "subject": "anatomy",
+   "source": "anatomy-q2#52",
+   "q": "What is the functional unit of the kidney?",
+   "qAr": "إيه الوحدة الوظيفية للكلية؟",
+   "opts": [
+    "Nephron",
+    "Glomerulus",
+    "Bowman's capsule",
+    "Loop of Henle"
+   ],
+   "a": 0,
+   "ex": "Nephron",
+   "exAr": "النيفرون (Nephron)"
+  },
+  {
+   "id": "q15",
+   "subject": "anatomy",
+   "source": "anatomy-q2#59",
+   "q": "In the nephron, what surrounds the glomerulus to collect filtrate?",
+   "qAr": "إيه اللي بيحيط بالكبيبة في النيفرون ويجمع الرشيح؟",
+   "opts": [
+    "Loop of Henle",
+    "Bowman's capsule",
+    "Distal convoluted tubule",
+    "Collecting duct"
+   ],
+   "a": 1,
+   "ex": "Bowman's capsule",
+   "exAr": "محفظة بومان (Bowman's capsule)"
+  },
+  {
+   "id": "q16",
+   "subject": "anatomy",
+   "source": "anatomy-q2#65",
+   "q": "Erythropoietin from the kidneys stimulates production of:",
+   "qAr": "الإريثروبويتين اللي بتفرزه الكلى بيحفز إنتاج:",
+   "opts": [
+    "White blood cells",
+    "Red blood cells in bone marrow",
+    "Platelets",
+    "Hormones"
+   ],
+   "a": 1,
+   "ex": "Red blood cells in bone marrow",
+   "exAr": "كرات الدم الحمراء في نخاع العظم"
+  },
+  {
+   "id": "q17",
+   "subject": "anatomy",
+   "source": "anatomy-q2#90",
+   "q": "Which cells in the Islets of Langerhans produce glucagon?",
+   "qAr": "أي خلايا في جزر لانجرهانز بتنتج الجلوكاجون؟",
+   "opts": [
+    "Beta (B) cells",
+    "Alpha (A) cells",
+    "Delta (D) cells",
+    "PP cells"
+   ],
+   "a": 1,
+   "ex": "Alpha (A) cells",
+   "exAr": "خلايا ألفا"
+  },
+  {
+   "id": "q18",
+   "subject": "anatomy",
+   "source": "anatomy-q2#96",
+   "q": "The pancreas has roles in both:",
+   "qAr": "البنكرياس له دور في جهازين:",
+   "opts": [
+    "Nervous and skeletal systems",
+    "Endocrine and digestive systems",
+    "Skeletal and muscular systems",
+    "Nervous and endocrine systems"
+   ],
+   "a": 1,
+   "ex": "Endocrine and digestive systems",
+   "exAr": "الجهاز الصمّاوي والجهاز الهضمي"
+  },
+  {
+   "id": "q19",
+   "subject": "anatomy",
+   "source": "anatomy-q2#113",
+   "q": "Damage to the temporal lobe might cause problems with:",
+   "qAr": "تلف الفص الصدغي (temporal lobe) ممكن يسبب مشاكل في:",
+   "opts": [
+    "Decision making",
+    "Touch sensation",
+    "Understanding spoken language",
+    "Visual perception"
+   ],
+   "a": 2,
+   "ex": "Understanding spoken language",
+   "exAr": "فهم الكلام المسموع"
+  },
+  {
+   "id": "q20",
+   "subject": "anatomy",
+   "source": "anatomy-q2#126",
+   "q": "Which part of the vertebral column consists of 5 fused vertebrae in adults?",
+   "qAr": "أي جزء من العمود الفقري بيتكون من 5 فقرات ملتحمة في البالغين؟",
+   "opts": [
+    "Cervical vertebrae",
+    "Lumbar vertebrae",
+    "Sacrum",
+    "Coccyx"
+   ],
+   "a": 2,
+   "ex": "Sacrum",
+   "exAr": "العجز (Sacrum)"
+  },
+  {
+   "id": "q21",
+   "subject": "chem",
+   "source": "chem-q2#0",
+   "q": "A solution is best defined as:",
+   "qAr": "أفضل تعريف للمحلول:",
+   "opts": [
+    "A heterogeneous mixture",
+    "A homogeneous mixture of solute and solvent",
+    "A pure substance",
+    "A suspension"
+   ],
+   "a": 1,
+   "ex": "A solution is homogeneous: its parts are evenly mixed and cannot be separated by filtration.",
+   "exAr": "المحلول خليط متجانس لأن مكوناته موزعة بانتظام، ومش بنقدر نفصلها بالترشيح."
+  },
+  {
+   "id": "q22",
+   "subject": "chem",
+   "source": "chem-q2#3",
+   "q": "In an aqueous solution, the solvent is:",
+   "qAr": "في المحلول المائي يكون المذيب:",
+   "opts": [
+    "Ethanol",
+    "Water",
+    "Oil",
+    "Kerosene"
+   ],
+   "a": 1,
+   "ex": "Aqueous means water, so water is the solvent.",
+   "exAr": "كلمة aqueous معناها مائي، يعني الماء هو المذيب."
+  },
+  {
+   "id": "q23",
+   "subject": "chem",
+   "source": "chem-q2#6",
+   "q": "The principle 'like dissolves like' means that:",
+   "qAr": "مبدأ «الشبيه يذيب الشبيه» معناه:",
+   "opts": [
+    "Polar substances tend to dissolve in polar solvents",
+    "All substances dissolve in water",
+    "Nonpolar substances dissolve only in water",
+    "Solubility is independent of polarity"
+   ],
+   "a": 0,
+   "ex": "Polar dissolves in polar, nonpolar in nonpolar.",
+   "exAr": "القطبي يذوب في القطبي، وغير القطبي يذوب في غير القطبي."
+  },
+  {
+   "id": "q24",
+   "subject": "chem",
+   "source": "chem-q2#10",
+   "q": "After NaCl dissolves in water, the particles shown in the lecture are:",
+   "qAr": "بعد ذوبان NaCl في الماء، الجزيئات المذكورة هي:",
+   "opts": [
+    "NaCl molecules only",
+    "Na+ and Cl- ions",
+    "Electrons only",
+    "Neutral sodium atoms"
+   ],
+   "a": 1,
+   "ex": "Dissociation gives separate Na+ and Cl- ions.",
+   "exAr": "التفكك بيدّينا أيونات Na+ و Cl- منفصلة."
+  },
+  {
+   "id": "q25",
+   "subject": "chem",
+   "source": "chem-q2#13",
+   "q": "A nonelectrolyte:",
+   "qAr": "غير الإلكتروليت:",
+   "opts": [
+    "Forms many ions",
+    "Conducts electricity strongly",
+    "Does not form ions in solution",
+    "Must be an ionic solid"
+   ],
+   "a": 2,
+   "ex": "No ions means no conduction.",
+   "exAr": "من غير أيونات مفيش توصيل كهربي."
+  },
+  {
+   "id": "q26",
+   "subject": "chem",
+   "source": "chem-q2#16",
+   "q": "The stated solubility of NaCl at 20 °C is:",
+   "qAr": "ذوبانية NaCl عند ٢٠°م المذكورة هي:",
+   "opts": [
+    "18 g per 100 g water",
+    "28 g per 100 g water",
+    "36 g per 100 g water",
+    "50 g per 100 g water"
+   ],
+   "a": 2,
+   "ex": "36 g of NaCl per 100 g of water at 20 °C.",
+   "exAr": "٣٦ جم NaCl لكل ١٠٠ جم ماء عند ٢٠°م."
+  },
+  {
+   "id": "q27",
+   "subject": "chem",
+   "source": "chem-q2#20",
+   "q": "At equilibrium in a saturated solution, the rate of dissolving is:",
+   "qAr": "عند الاتزان في محلول مشبع، سرعة الذوبان:",
+   "opts": [
+    "Greater than the crystallization rate",
+    "Less than the crystallization rate",
+    "Equal to the rate of crystallization",
+    "Always zero"
+   ],
+   "a": 2,
+   "ex": "Equilibrium means dissolving rate = crystallization rate.",
+   "exAr": "الاتزان معناه معدل الذوبان = معدل التبلور."
+  },
+  {
+   "id": "q28",
+   "subject": "chem",
+   "source": "chem-q2#23",
+   "q": "The solubility of most solids in water generally:",
+   "qAr": "ذوبانية معظم المواد الصلبة في الماء عمومًا:",
+   "opts": [
+    "Decreases as temperature increases",
+    "Increases as temperature increases",
+    "Is always unchanged by temperature",
+    "Becomes zero at high temperature"
+   ],
+   "a": 1,
+   "ex": "Most solid salts dissolve more as the temperature rises.",
+   "exAr": "أغلب الأملاح الصلبة ذوبانيتها بتزيد بالحرارة."
+  },
+  {
+   "id": "q29",
+   "subject": "chem",
+   "source": "chem-q2#26",
+   "q": "Henry's law in the lecture is expressed as:",
+   "qAr": "قانون هنري في المحاضرة مكتوب كالتالي:",
+   "opts": [
+    "S = KH / P",
+    "S = KH × P",
+    "S = P / KH",
+    "S = KH + P"
+   ],
+   "a": 1,
+   "ex": "Solubility is directly proportional to the partial pressure of the gas.",
+   "exAr": "الذوبانية تتناسب طرديًا مع الضغط الجزئي للغاز."
+  },
+  {
+   "id": "q30",
+   "subject": "chem",
+   "source": "chem-q2#30",
+   "q": "The terms concentrated and dilute are described as:",
+   "qAr": "مصطلحَي «مركّز» و«مخفف»:",
+   "opts": [
+    "Absolute terms",
+    "Relative qualitative terms",
+    "Units of molarity",
+    "Measures of density"
+   ],
+   "a": 1,
+   "ex": "They carry no number; they compare two solutions qualitatively.",
+   "exAr": "مفيش رقم محدد؛ نسبة وصفية للمقارنة بين محلولين."
+  },
+  {
+   "id": "q31",
+   "subject": "chem",
+   "source": "chem-q2#33",
+   "q": "Mass/volume percentage (% w/v) is based on:",
+   "qAr": "النسبة الوزنية/الحجمية (% w/v) مبنية على:",
+   "opts": [
+    "Grams of solute per 100 mL final solution",
+    "mL of solute per 100 g solvent",
+    "Moles per kg solvent",
+    "Grams of solvent per litre"
+   ],
+   "a": 0,
+   "ex": "% w/v = grams of solute in 100 mL of the final solution.",
+   "exAr": "وزن/حجم = جرامات المذاب في ١٠٠ مل من المحلول النهائي."
+  },
+  {
+   "id": "q32",
+   "subject": "chem",
+   "source": "chem-q2#36",
+   "q": "Molality is the number of moles of solute per:",
+   "qAr": "المولالية هي عدد مولات المذاب لكل:",
+   "opts": [
+    "Litre of solution",
+    "Kilogram of solvent",
+    "100 mL of solution",
+    "Kilogram of solution"
+   ],
+   "a": 1,
+   "ex": "Molality divides by the mass of solvent in kilograms, not the solution volume.",
+   "exAr": "المولالية بتقسم على كتلة المذيب بالكيلوجرام، مش على حجم المحلول."
+  },
+  {
+   "id": "q33",
+   "subject": "chem",
+   "source": "chem-q2#40",
+   "q": "The n-factor may represent the number of reactive H+ or OH- units, or:",
+   "qAr": "معامل n ممكن يمثل عدد وحدات H+ أو OH- التفاعلية، أو:",
+   "opts": [
+    "The number of solvent molecules",
+    "The number of electrons transferred per formula unit in redox",
+    "The solution density",
+    "The molar mass"
+   ],
+   "a": 1,
+   "ex": "In redox reactions n is the number of electrons exchanged.",
+   "exAr": "في تفاعلات الأكسدة والاختزال n = عدد الإلكترونات المتبادلة."
+  },
+  {
+   "id": "q34",
+   "subject": "chem",
+   "source": "chem-q2#43",
+   "q": "Mole fraction of component i is:",
+   "qAr": "الكسر المولي للمكوّن i هو:",
+   "opts": [
+    "n<sub>i</sub> divided by total moles",
+    "Mass of solute divided by volume",
+    "Moles per litre",
+    "Equivalents per litre"
+   ],
+   "a": 0,
+   "ex": "Mole fraction = moles of the component over the total moles.",
+   "exAr": "الكسر المولي = مولات <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+  },
+  {
+   "id": "q35",
+   "subject": "chem",
+   "source": "chem-q2#46",
+   "q": "The mass-basis expression for ppb is:",
+   "qAr": "صيغة ppb على أساس الكتلة هي:",
+   "opts": [
+    "(mass solute / mass mixture) × 10<sup>6</sup>",
+    "(mass solute / mass mixture) × 10<sup>9</sup>",
+    "moles / volume",
+    "mass / 100 g"
+   ],
+   "a": 1,
+   "ex": "Parts per billion multiplies the mass ratio by 10<sup>9</sup>.",
+   "exAr": "جزء في البليون = النسبة × ١٠⁹."
+  },
+  {
+   "id": "q36",
+   "subject": "chem",
+   "source": "chem-q2#50",
+   "q": "Formality is useful particularly for:",
+   "qAr": "الفورماليتي مفيدة بشكل خاص مع:",
+   "opts": [
+    "Nonpolar gases only",
+    "Ionic compounds that dissociate in solution",
+    "Pure solvents",
+    "Suspensions"
+   ],
+   "a": 1,
+   "ex": "The particle count changes after dissociation, so we count the formula added.",
+   "exAr": "عدد الجزيئات بيختلف بعد التفكك، فبنحسب على الصيغة المضافة."
+  },
+  {
+   "id": "q37",
+   "subject": "chem",
+   "source": "chem-q2#53",
+   "q": "A solution contains 0.30 mol solute in 0.75 kg solvent. Its molality is:",
+   "qAr": "محلول فيه 0.30 مول في 0.75 كجم مذيب. المولالية:",
+   "opts": [
+    "0.225 m",
+    "0.40 m",
+    "0.75 m",
+    "2.50 m"
+   ],
+   "a": 1,
+   "ex": "m = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…",
+   "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+  },
+  {
+   "id": "q38",
+   "subject": "chem",
+   "source": "chem-q2#56",
+   "q": "A mixture contains 3 mol A and 7 mol B. The mole fraction of A is:",
+   "qAr": "خليط فيه ٣ مول A و٧ مول B. الكسر المولي لـ A:",
+   "opts": [
+    "0.30",
+    "0.43",
+    "0.70",
+    "3.0"
+   ],
+   "a": 0,
+   "ex": "Mole fraction = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…",
+   "exAr": "الكسر المولي = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+  },
+  {
+   "id": "q39",
+   "subject": "chem",
+   "source": "chem-q2#60",
+   "q": "Molarity can be calculated from mass concentration using:",
+   "qAr": "المولارية تتحسب من التركيز الكتلي بـ:",
+   "opts": [
+    "M = molar mass / concentration",
+    "M = concentration (g/L) / molar mass (g/mol)",
+    "M = concentration × molar mass",
+    "M = density / molar mass"
+   ],
+   "a": 1,
+   "ex": "Divide the mass concentration by the molar mass.",
+   "exAr": "اقسم التركيز الكتلي على الكتلة المولية تطلع المولارية."
+  },
+  {
+   "id": "q40",
+   "subject": "chem",
+   "source": "chem-q2#63",
+   "q": "For molality calculations, the mass of solvent should be in:",
+   "qAr": "في حساب المولالية، كتلة المذيب لازم تكون بـ:",
+   "opts": [
+    "Grams only",
+    "Kilograms",
+    "Milligrams",
+    "Litres"
+   ],
+   "a": 1,
+   "ex": "Molality = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…",
+   "exAr": "المولالية = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span…"
+  },
+  {
+   "id": "q41",
+   "subject": "physics",
+   "source": "physics-q1#0",
+   "q": "When a hot metal body is immersed in cold water inside an insulated calorimeter, what is the fundamental theoretical condition for thermal equilibrium?",
+   "qAr": "لما جسم معدن سخن يتغطس في مية باردة جوه مسعر معزول، إيه الشرط النظري الأساسي للاتزان الحراري؟",
+   "opts": [
+    "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed",
+    "Heat released equals the mechanical work done on the container",
+    "Water temperature drops until it reaches freezing point",
+    "Thermal energy is completely converted into chemical potential energy"
+   ],
+   "a": 0,
+   "ex": "Heat flows from the hotter metal to the colder water until both share one mixture temperature, and heat released = heat absorbed.",
+   "exAr": "الحرارة بتمشي من المعدن الأسخن للمية الأبرد لحد حرارة خليط واحدة، واللي المعدن بيدّيه = اللي المية بتاخده."
+  },
+  {
+   "id": "q42",
+   "subject": "physics",
+   "source": "physics-q1#3",
+   "q": "How is specific heat capacity defined, and what is its standard unit?",
+   "qAr": "إزاي بتتعرف السعة الحرارية النوعية، وإيه وحدتها القياسية؟",
+   "opts": [
+    "Heat energy required to raise the temperature of 1 unit mass of a substance by 1 °C, measured in J/(g·°C) or J/(kg·K)",
+    "Temperature at which a solid melts, measured in Kelvin (K)",
+    "Mechanical work produced by thermal expansion, measured in Newtons (N)",
+    "Rate of thermal conduction per unit area, measured in Watts (W)"
+   ],
+   "a": 0,
+   "ex": "Heat needed to change 1 g by 1 °C: that is the deck's flashcard, in J/(g·°C) or J/(kg·K).",
+   "exAr": "الحرارة اللازمة لتغيير حرارة 1 جم درجة واحدة، ووحدتها J/(g·°C) أو J/(kg·K)."
+  },
+  {
+   "id": "q43",
+   "subject": "physics",
+   "source": "physics-q1#6",
+   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T<sub>mixture</sub> − T<sub>water</sub>)?",
+   "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
+   "opts": [
+    "Directly proportional; higher heat capacity metal stores more energy and causes a larger water temperature rise",
+    "Inversely proportional; higher heat capacity metal causes a smaller temperature rise",
+    "No relationship exists between specific heat capacity and water temperature rise",
+    "Temperature rise depends strictly on the color of the metal block"
+   ],
+   "a": 0,
+   "ex": "Higher c gives more heat out for the same temperature fall, so the water rises more: aluminum gives the biggest rise, brass the smallest.",
+   "exAr": "المعدن اللي سعته الحرارية أعلى بيطلّع حرارة أكتر لنفس انخفاض الحرارة، فالمية ترتفع أكتر: الألومنيوم أكبر ارتفاع والنحاس الأصفر أقل ارتفاع."
+  },
+  {
+   "id": "q44",
+   "subject": "physics",
+   "source": "physics-q1#9",
+   "q": "What fundamental physical principle underlies the mechanical equivalent of heat experiment?",
+   "qAr": "إيه المبدأ الفيزيائي الأساسي اللي قايمة عليه تجربة المكافئ الميكانيكي للحرارة؟",
+   "opts": [
+    "Complete conversion of mechanical work (W) done against friction into thermal energy (Q)",
+    "Direct conversion of thermal energy into electrical energy",
+    "Generation of mechanical work from thermal contraction",
+    "Conversion of gravitational potential energy into light energy"
+   ],
+   "a": 0,
+   "ex": "Friction between the band and the rotating cylinder turns the work at the crank into heat: work in = heat out.",
+   "exAr": "الاحتكاك بين الشريط والأسطوانة اللي بتلف بيحوّل الشغل اللي دخل بالذراع لحرارة: الشغل الداخل = الحرارة الخارجة."
+  },
+  {
+   "id": "q45",
+   "subject": "physics",
+   "source": "physics-q1#12",
+   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (W/Q)?",
+   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (W/Q) تساوي كام؟",
+   "opts": [
+    "Exactly 1.00",
+    "4.184",
+    "0.24",
+    "9.81"
+   ],
+   "a": 0,
+   "ex": "Both sides are joules, so the ratio is exactly 1.00; the deck's four runs all gave 1.00.",
+   "exAr": "الناحيتين بالجول، فالنسبة = 1.00 بالظبط، ولفات العرض الأربعة طلعت 1.00 كلها."
+  },
+  {
+   "id": "q46",
+   "subject": "physics",
+   "source": "physics-q1#16",
+   "q": "Which SI unit measures mechanical work (W) when radius r is in meters and force F is in Newtons?",
+   "qAr": "أنهي وحدة دولية بتقيس الشغل الميكانيكي (W) لما نصف القطر بالمتر والقوة بالنيوتن؟",
+   "opts": [
+    "Joule (J = N·m)",
+    "Calorie",
+    "Watt",
+    "Pascal"
+   ],
+   "a": 0,
+   "ex": "Work in SI is the joule, J = N·m; heat in this experiment is measured in the same joule.",
+   "exAr": "الشغل في الوحدات الدولية بالجول، و1 جول = نيوتن·متر، والحرارة في التجربة بتتقاس بنفس الجول."
+  },
+  {
+   "id": "q47",
+   "subject": "physics",
+   "source": "physics-q1#19",
+   "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
+   "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
+   "opts": [
+    "Horizontal distance from the central probe to each of the three outer tripod feet",
+    "Overall lens diameter measured with a ruler",
+    "Edge thickness of the glass lens",
+    "Radius of the dial gauge face"
+   ],
+   "a": 0,
+   "ex": "a is the base-circle radius, centre to one leg; the leg-to-leg side is a different length (l = a·√3).",
+   "exAr": "الرمز a هو نصف قطر دايرة الرجلين: من المسمار المركزي لرجل واحدة، والمسافة بين رجلين حاجة تانية."
+  },
+  {
+   "id": "q48",
+   "subject": "physics",
+   "source": "physics-q1#22",
+   "q": "Geometrically, where is the center of a concave spherical lens located relative to the plane of the three tripod feet?",
+   "qAr": "هندسيًا، مركز العدسة الكرية المقعرة فين بالنسبة لمستوى الرجلين التلاتة؟",
+   "opts": [
+    "Below the plane of the three outer feet (dips downward)",
+    "Above the plane of the three outer feet",
+    "Exactly coplanar with the three feet",
+    "Shifted toward one tripod leg"
+   ],
+   "a": 0,
+   "ex": "On a concave surface the middle dips below the feet plane; the screw goes down and h is read as a depth.",
+   "exAr": "في السطح المقعر النص بيغوص تحت مستوى الرجلين، فالمسمار بينزل وh بتتقري كعمق."
+  },
+  {
+   "id": "q49",
+   "subject": "physics",
+   "source": "physics-q2#0",
+   "q": "Five resistors form a bridge between terminals A and B, and one central resistor joins the upper and lower nodes. Find the equivalent resistance Req between A and B.",
+   "qAr": "خمس مقاومات متوصلة على شكل قنطرة بين الطرفين A و B، ومقاومة في النص بتوصل النقطة العلوية بالنقطة السفلية. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    "4.0 Ω",
+    "6.0 Ω",
+    "9.0 Ω",
+    "12.0 Ω"
+   ],
+   "a": 1,
+   "ex": "A balanced bridge lets you delete the middle resistor: the two sides then reduce to one parallel pair.",
+   "exAr": "القنطرة المتزنة بتخليك تشيل المقاومة اللي في النص، وبعدها الجانبين بيبقوا توازي بسيط."
+  },
+  {
+   "id": "q50",
+   "subject": "physics",
+   "source": "physics-q2#3",
+   "q": "A two-stage ladder network has series top rails and parallel shunt cross-arms. Find the equivalent resistance Req between A and B.",
+   "qAr": "شبكة سلم من مرحلتين: مقاومات متوالية في الخط العلوي وفروع متوازية نازلة. احسب المقاومة المكافئة بين A و B.",
+   "opts": [
+    "12.0 Ω",
+    "15.0 Ω",
+    "18.0 Ω",
+    "24.0 Ω"
+   ],
+   "a": 2,
+   "ex": "In a ladder you fold from the shunts inward: shunts add, then go parallel with the rail above them.",
+   "exAr": "في السلم بتبدأ من الفروع النازلة: بتجمعهم وبعدين تحسبهم توازي مع الخط اللي فوقهم."
+  },
+  {
+   "id": "q51",
+   "subject": "physics",
+   "source": "physics-q2#7",
+   "q": "Three identical induction coils are in parallel, and that group is in series with a fourth inductor. Find the total Leq.",
+   "qAr": "تلات ملفات حث متطابقة متوازية، والمجموعة دي متوالية مع ملف رابع. احسب المحاثة الكلية Leq.",
+   "opts": [
+    "20.0 mH",
+    "25.33 mH",
+    "32.0 mH",
+    "52.0 mH"
+   ],
+   "a": 1,
+   "ex": "Equal inductors in parallel divide by their number, exactly like equal resistors.",
+   "exAr": "الملفات المتساوية في التوازي بتتقسم على عددها، زي المقاومات المتساوية بالظبط."
+  },
+  {
+   "id": "q52",
+   "subject": "physics",
+   "source": "physics-q2#10",
+   "q": "An inductive ladder has series top inductors L1, L2, L5 and parallel cross-inductors L3, L4. Find the total Leq.",
+   "qAr": "سلم حثي فيه ملفات متوالية في الأعلى L1 و L2 و L5 وملفات نازلة L3 و L4. احسب Leq الكلية.",
+   "opts": [
+    "28.50 mH",
+    "34.20 mH",
+    "39.29 mH",
+    "45.00 mH"
+   ],
+   "a": 2,
+   "ex": "Ladder first folds the shunts, then adds the rails. Do not add a rail before its shunt is folded.",
+   "exAr": "السلم بيطبق الفروع النازلة الأول وبعدين يجمع الخطوط. متجمعش خط قبل ما تحسب الفرع اللي تحته."
+  },
+  {
+   "id": "q53",
+   "subject": "physics",
+   "source": "physics-q2#13",
+   "q": "A two-stage capacitive ladder has top rail capacitors C1, C2, C5 and shunt capacitors C3, C4. Find the total Ceq between A and B.",
+   "qAr": "سلم مكثفات من مرحلتين: مكثفات في الخط العلوي C1 و C2 و C5، وفروع نازلة C3 و C4. احسب Ceq الكلية بين A و B.",
+   "opts": [
+    "1.85 μF",
+    "2.44 μF",
+    "3.20 μF",
+    "4.10 μF"
+   ],
+   "a": 1,
+   "ex": "Capacitor ladder: shunts add in series with each other, then sit parallel to the rail above them.",
+   "exAr": "سلم المكثفات: الفروع النازلة بتتجمع توالي مع بعضها، وبعدين تبقى توازي مع الخط اللي فوقها."
+  },
+  {
+   "id": "q54",
+   "subject": "physics",
+   "source": "physics-q3#2",
+   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
+   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
+   "opts": [
+    "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+    "c<sub>metal</sub> = c<sub>water</sub> × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>metal</sub></span><span style='padding:0 4px'>m<sub>water</sub></span></span>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+    "c<sub>metal</sub> = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>m<sub>water</sub></span><span style='padding:0 4px'>m<sub>metal</sub></span></span>) × (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>T<sub>mixture</sub></span><span style='padding:0 4px'>T<sub>water</sub></span></span>)",
+    "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)"
+   ],
+   "a": 0,
+   "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
+   "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية."
+  },
+  {
+   "id": "q55",
+   "subject": "physics",
+   "source": "physics-q3#5",
+   "q": "When equal masses of Aluminum, Iron, and Brass are heated to the same high temperature, which metal has the highest theoretical specific heat capacity?",
+   "qAr": "لما كتل متساوية من الألومنيوم والحديد والنحاس الأصفر تتسخن لنفس الحرارة العالية، أنهي معدن ليه أعلى سعة حرارية نوعية؟",
+   "opts": [
+    "Aluminum (Al)",
+    "Iron (Fe)",
+    "Brass (Cu-Zn)",
+    "All three metals have identical specific heat capacities"
+   ],
+   "a": 0,
+   "ex": "Aluminum 0.89–0.90 is the highest, iron 0.45–0.46 in the middle, brass 0.38–0.39 the lowest.",
+   "exAr": "الألومنيوم 0.89–0.90 الأعلى، الحديد 0.45–0.46 في النص، والنحاس الأصفر 0.38–0.39 الأقل."
+  },
+  {
+   "id": "q56",
+   "subject": "physics",
+   "source": "physics-q3#9",
+   "q": "What fundamental physical principle underlies the mechanical equivalent of heat experiment?",
+   "qAr": "إيه المبدأ الفيزيائي الأساسي اللي قايمة عليه تجربة المكافئ الميكانيكي للحرارة؟",
+   "opts": [
+    "Complete conversion of mechanical work (W) done against friction into thermal energy (Q)",
+    "Direct conversion of thermal energy into electrical energy",
+    "Generation of mechanical work from thermal contraction",
+    "Conversion of gravitational potential energy into light energy"
+   ],
+   "a": 0,
+   "ex": "Friction between the band and the rotating cylinder turns the work at the crank into heat: work in = heat out.",
+   "exAr": "الاحتكاك بين الشريط والأسطوانة اللي بتلف بيحوّل الشغل اللي دخل بالذراع لحرارة: الشغل الداخل = الحرارة الخارجة."
+  },
+  {
+   "id": "q57",
+   "subject": "physics",
+   "source": "physics-q3#12",
+   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (W/Q)?",
+   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (W/Q) تساوي كام؟",
+   "opts": [
+    "Exactly 1.00",
+    "4.184",
+    "0.24",
+    "9.81"
+   ],
+   "a": 0,
+   "ex": "Both sides are joules, so the ratio is exactly 1.00; the deck's four runs all gave 1.00.",
+   "exAr": "الناحيتين بالجول، فالنسبة = 1.00 بالظبط، ولفات العرض الأربعة طلعت 1.00 كلها."
+  },
+  {
+   "id": "q58",
+   "subject": "physics",
+   "source": "physics-q3#15",
+   "q": "Theoretically, how do work (W) and temperature rise (ΔT) change if crank rotations (n) are doubled under constant friction load?",
+   "qAr": "نظريًا، الشغل (W) وارتفاع الحرارة (ΔT) بيتغيروا إزاي لو ضاعفنا عدد اللفات (n) بنفس حمل الاحتكاك؟",
+   "opts": [
+    "Both work done and temperature rise double proportionally",
+    "Work increases 4-fold while temperature rise decreases",
+    "Work remains constant and heat doubles",
+    "Both work and heat are reduced by half"
+   ],
+   "a": 0,
+   "ex": "W = 2πrn(F2−F1) doubles with n, and ΔT = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin…",
+   "exAr": "الشغل بيتضاعف مع اللفات، والحرارة = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0…"
+  },
+  {
+   "id": "q59",
+   "subject": "physics",
+   "source": "physics-q3#18",
+   "q": "Which geometric formula relates radius of curvature (R), leg spacing distance (a), and sagitta (h)?",
+   "qAr": "أنهي قانون هندسي بيربط نصف قطر التقوس (R) والمسافة (a) والسهم (h)؟",
+   "opts": [
+    "R = (a² / 2h) + (h / 2)",
+    "R = (a / 2h) + h²",
+    "R = (2a² / h) − (h / 2)",
+    "R = a² · h / 2"
+   ],
+   "a": 0,
+   "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
+   "exAr": "من a × a = h (2R − h) بيطلع R = a²/(2h) + h/2، وa هي المسافة من المركز للرجل."
+  },
+  {
+   "id": "q60",
+   "subject": "physics",
+   "source": "physics-q3#21",
+   "q": "Geometrically, where is the apex of a convex spherical lens located relative to the plane of the three tripod feet?",
+   "qAr": "هندسيًا، قمة العدسة الكرية المحدبة فين بالنسبة لمستوى الرجلين التلاتة؟",
+   "opts": [
+    "Above the plane of the three outer feet (rises upward)",
+    "Below the plane of the three outer feet (dips downward)",
+    "Exactly coplanar with the three feet",
+    "Horizontally shifted to the side"
+   ],
+   "a": 0,
+   "ex": "On a convex surface the middle of the lens rises above the feet plane, so the central screw goes up.",
+   "exAr": "في السطح المحدب نص العدسة بيطلع فوق مستوى الرجلين، فالمسمار المركزي بيطلع لفوق."
+  }
+ ]
+}
