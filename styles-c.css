@@ -614,7 +614,12 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
 .term b{display:block;font-size:12px;font-weight:900;line-height:1.35}
 .term i{display:block;font-style:normal;font-size:11px;font-weight:700;opacity:.75;margin-top:2px}
 .so-w{display:grid;gap:6px}
-.warn-r{display:block;text-decoration:none;color:inherit;font-size:12px;font-weight:700;line-height:1.5;background:#FFF3F0;border:2px solid var(--line);border-radius:12px;padding:6px 8px}
+.warn-r{display:block;text-decoration:none;color:inherit;font-size:12px;font-weight:700;line-height:1.5;background:#FFF3F0;border:2px solid var(--line);border-radius:12px;padding:7px 9px}
+.warn-r .wr-k{display:inline-block;font-size:10.5px;font-weight:900;background:#23235B;color:#FFF6EA;border-radius:99px;padding:2px 9px;margin-bottom:5px}
+.warn-r .wr-s{display:block;font-size:12px;font-weight:700;line-height:1.55}
+.warn-r .wr-a{display:block;font-size:11.5px;font-weight:700;opacity:.78;margin-top:3px;line-height:1.6}
+.warn-r .wr-x{display:block;font-size:11.5px;font-weight:800;color:#B23A2E;line-height:1.6}
+.warn-r .wr-c{display:block;font-size:12px;font-weight:800;color:#1B7A54;margin-top:3px;line-height:1.6}
 .so-none{font-size:12px;opacity:.6}
 .so-btn{margin-top:12px;display:block;text-align:center}
 

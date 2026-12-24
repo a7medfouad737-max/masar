@@ -566,6 +566,22 @@
     };
   }
 
+  /* block tools: note + mark (inside the closure so it can use S/save/openNoteEditor) */
+  document.addEventListener('click', function (e) {
+    const t = e.target;
+    if (!t || !t.closest) return;
+    const nb = t.closest('.bt[data-note]');
+    if (nb) { const blk = nb.closest('.blk'); if (blk) openNoteEditor(blk, nb.dataset.note); return; }
+    const hb = t.closest('.bt[data-hl]');
+    if (hb) {
+      const blk = hb.closest('.blk'); if (!blk) return;
+      const key = (document.body.dataset.lid || '') + ':' + hb.dataset.hl;
+      if (S.hl[key]) { delete S.hl[key]; blk.classList.remove('hl'); hb.classList.remove('on'); }
+      else { S.hl[key] = 1; blk.classList.add('hl'); hb.classList.add('on'); }
+      save();
+    }
+  });
+
   function buildSideIndex(f) {
     const old = document.getElementById('lside');
     if (old) old.remove();
@@ -1393,10 +1409,11 @@
   }
 
   /* ---------------- content search ---------------- */
-  function collectStrings(v, out) {
+  const SKIP_KEYS = { src: 1, img: 1, t: 1, url: 1, eager: 1 };
+  function collectStrings(v, out, skip) {
     if (typeof v === 'string') out.push(v);
-    else if (Array.isArray(v)) v.forEach(x => collectStrings(x, out));
-    else if (v && typeof v === 'object') Object.values(v).forEach(x => collectStrings(x, out));
+    else if (Array.isArray(v)) v.forEach(x => collectStrings(x, out, skip));
+    else if (v && typeof v === 'object') Object.keys(v).forEach(k => { if (!(skip && SKIP_KEYS[k])) collectStrings(v[k], out, skip); });
   }
   function plain(t) { return String(t).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); }
 
@@ -1413,7 +1430,7 @@
       FILES.forEach(f => {
         const L = LESSONS[f.id]; if (!L) return;
         const parts = [];
-        if (L.blocks) L.blocks.forEach((b, i) => { const a = []; collectStrings(b, a); parts.push(['شرح', plain(a.join(' ')), 'b' + i]); });
+        if (L.blocks) L.blocks.forEach((b, i) => { const a = []; collectStrings(b, a, 1); parts.push(['شرح', plain(a.join(' ')), 'b' + i]); });
         (L.flash || []).forEach((c, i) => { const a = []; collectStrings(c, a); parts.push(['بطاقة', plain(a.join(' ')), 'f' + i]); });
         (L.quiz || []).forEach((qq, i) => { const a = []; collectStrings(qq, a); parts.push(['سؤال', plain(a.join(' ')), 'q' + i]); });
         parts.forEach(([kind, txt, anchor]) => {
@@ -1467,12 +1484,27 @@
         <div class="so-sec">أهم المصطلحات</div>
         <div class="so-t">${uniqT.slice(0, 12).map(t => `<a class="term" href="lesson.html?subject=${s.id}&id=${t[2]}"><b><bdi dir="ltr">${t[0]}</bdi></b>${t[1] ? `<i><bdi dir="rtl">${t[1]}</bdi></i>` : ''}</a>`).join('') || '<span class="so-none">—</span>'}</div>
         <div class="so-sec">أكتر الأخطاء</div>
-        <div class="so-w">${warns.slice(0, 6).map(w => `<a class="warn-r" href="lesson.html?subject=${s.id}&id=${w[2]}"><b><bdi dir="ltr">${w[0]}</bdi></b> <span><bdi dir="ltr">${w[1]}</bdi></span></a>`).join('') || '<span class="so-none">—</span>'}</div>
+        <div class="so-w">${warns.slice(0, 6).map(w => mistRow(w)).join('') || '<span class="so-none">—</span>'}</div>
         <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل ملفات ${s.name}</a>
       </div>`;
     }).join('');
     body.innerHTML = `<div class="soonwrap">${cards}</div>`;
     foot.innerHTML = footerHTML();
+  }
+
+
+  function mistRow(w) {
+    const a = (w[0] || '').trim(), b = (w[1] || '').trim(), c = (w[2] || '').trim();
+    const href = `lesson.html?subject=${w[3]}&id=${w[4]}`;
+    if (b) {
+      return `<a class="warn-r" href="${href}">
+        <span class="wr-k">${a}</span>
+        <span class="wr-s"><bdi dir="ltr">${b}</bdi></span>
+        ${c ? `<span class="wr-a"><bdi dir="rtl">${c}</bdi></span>` : ''}</a>`;
+    }
+    return `<a class="warn-r" href="${href}">
+      <span class="wr-x">${a}</span>
+      ${c ? `<span class="wr-c">${c}</span>` : ''}</a>`;
   }
 
   /* ---------------- boot ---------------- */
@@ -1496,22 +1528,6 @@
   wirePageTransition();
   if (page === 'lesson') wireReadingProgress();
 })();
-
-/* block tools: note + mark */
-document.addEventListener('click', function (e) {
-  const t = e.target && e.target.closest ? e.target : null;
-  if (!t) return;
-  const nb = t.closest('.bt[data-note]');
-  if (nb) { const blk = nb.closest('.blk'); if (blk) openNoteEditor(blk, nb.dataset.note); return; }
-  const hb = t.closest('.bt[data-hl]');
-  if (hb) {
-    const blk = hb.closest('.blk'); if (!blk) return;
-    const key = (document.body.dataset.lid || '') + ':' + hb.dataset.hl;
-    if (S.hl[key]) { delete S.hl[key]; blk.classList.remove('hl'); hb.classList.remove('on'); }
-    else { S.hl[key] = 1; blk.classList.add('hl'); hb.classList.add('on'); }
-    save();
-  }
-});
 
 /* tap to reveal the answer inside a solved-question block */
 document.addEventListener('click', function (e) {
