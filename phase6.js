@@ -184,7 +184,7 @@
     const done = Object.keys(S.done || {}).length, total = (window.FILES || []).length || 0;
     const p = pctv(done, total);
     c.fillStyle = '#151515'; c.font = '900 190px Tajawal, sans-serif';
-    c.fillText(p + '%', W / 2, 400);
+    c.fillText(ar(p) + '%', W / 2, 400);
     c.font = '500 40px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
     c.fillText(`${ar(done)} من ${ar(total)} ملف خلصتهم`, W / 2, 460);
     let y = 560;
@@ -194,7 +194,7 @@
       c.textAlign = 'right'; c.fillStyle = '#151515'; c.font = '700 36px Tajawal, sans-serif';
       c.fillText(s.name, W - 110, y);
       c.textAlign = 'left'; c.fillStyle = '#4A453F'; c.font = '500 32px Tajawal, sans-serif';
-      c.fillText(`${d2}/${fs.length}`, 110, y);
+      c.fillText(ar(d2) + '/' + ar(fs.length), 110, y);
       c.fillStyle = 'rgba(21,21,21,.12)'; c.fillRect(110, y + 18, W - 220, 18);
       c.fillStyle = s.color; c.fillRect(W - 110 - (W - 220) * pc / 100, y + 18, (W - 220) * pc / 100, 18);
       y += 78;
