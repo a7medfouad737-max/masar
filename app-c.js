@@ -1533,7 +1533,7 @@
           res.forEach(r => { const f = fileById(r.id) || {}; const sid = f.subject || 'other'; bySub[sid] = bySub[sid] || { ok: 0, n: 0 }; bySub[sid].n++; if (r.ok) bySub[sid].ok++; });
           return Object.keys(bySub).map(sid => ({ name: subj(sid).name, ok: bySub[sid].ok, n: bySub[sid].n, pct: Math.round(bySub[sid].ok / bySub[sid].n * 100) })).sort((a, b) => a.pct - b.pct);
         })() : [];
-        const weakName = rows2.length ? (rows2[0].name + ' (' + ar(rows2[0].ok) + '/' + ar(rows2[0].n) + ')') : '';
+        const weakName = rows2.length ? { name: rows2[0].name, ok: rows2[0].ok, n: rows2[0].n } : null;
         openShare(host, score, Q.length, rows2, weakName);
       };
     }
@@ -1555,6 +1555,14 @@
     const x = c.getContext('2d');
     const rr = (a, b, w, h, r) => { x.beginPath(); x.moveTo(a + r, b); x.arcTo(a + w, b, a + w, b + h, r); x.arcTo(a + w, b + h, a, b + h, r); x.arcTo(a, b + h, a, b, r); x.arcTo(a, b, a + w, b, r); x.closePath(); };
     x.textBaseline = 'alphabetic';
+    // draws tokens strictly left-to-right so Arabic-Indic numbers never reorder
+    const tokens = (parts, leftX, y, font, color) => {
+      x.font = font; x.fillStyle = color; x.direction = 'ltr'; x.textAlign = 'left';
+      let px = leftX;
+      parts.forEach(p => { x.fillText(p, px, y); px += x.measureText(p).width; });
+      return px;
+    };
+    const tokensW = (parts, font) => { x.font = font; x.direction = 'ltr'; return parts.reduce((a, p) => a + x.measureText(p).width, 0); };
     x.fillStyle = '#FFF6EA'; x.fillRect(0, 0, W, H);
 
     // header
@@ -1572,36 +1580,38 @@
     x.fillStyle = '#6B6B8A'; x.font = '700 52px Tajawal, sans-serif';
     x.fillText('من ' + ar(total) + ' سؤال', W / 2, 615);
     x.font = '700 36px Tajawal, sans-serif'; x.fillStyle = '#23235B';
-    x.fillText(pct >= 80 ? 'تمام، مستواك حلو' : pct >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد', W / 2, 680);
+    x.fillText(pct >= 80 ? 'تمام، مستواك حلو' : pct >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد', W / 2, 668);
 
     // overall bar
-    x.fillStyle = 'rgba(35,35,91,.10)'; rr(120, 720, W - 240, 26, 13); x.fill();
+    x.fillStyle = 'rgba(35,35,91,.10)'; rr(120, 742, W - 240, 26, 13); x.fill();
     x.fillStyle = pct >= 70 ? '#3E8E5A' : pct >= 40 ? '#C77D2E' : '#C8533A';
-    rr(120, 720, Math.max(26, (W - 240) * pct / 100), 26, 13); x.fill();
+    rr(120, 742, Math.max(26, (W - 240) * pct / 100), 26, 13); x.fill();
 
     // per-subject rows: fixed columns (name right, bar middle, count left)
     let y = 790;
-    const NAME_X = W - 120, BAR_X = 380, BAR_W = 380, CNT_X = 330;
+    const NAME_X = W - 120, BAR_X = 400, BAR_W = 320, CNT_X = 330;
     (rows || []).slice(0, 5).forEach(r => {
       x.textAlign = 'right'; x.direction = 'rtl';
       x.fillStyle = '#23235B'; x.font = '700 40px Tajawal, sans-serif';
-      x.fillText(r.name, NAME_X, y + 28);
+      let nm = r.name;
+      while (x.measureText(nm).width > 290 && nm.length > 8) nm = nm.slice(0, -1);
+      if (nm !== r.name) nm = nm.trim() + '…';
+      x.fillText(nm, NAME_X, y + 28);
       x.fillStyle = 'rgba(35,35,91,.10)'; rr(BAR_X, y + 4, BAR_W, 24, 12); x.fill();
       if (r.pct > 0) {
         x.fillStyle = r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A';
         rr(BAR_X, y + 4, Math.max(24, BAR_W * r.pct / 100), 24, 12); x.fill();
       }
-      x.direction = 'ltr'; x.textAlign = 'right';
-      x.fillStyle = '#23235B'; x.font = '800 40px Tajawal, sans-serif';
-      x.fillText(ar(r.ok) + '/' + ar(r.n), CNT_X, y + 30);
+      tokens([ar(r.ok), ' من ', ar(r.n)], 120, y + 30, '800 40px Tajawal, sans-serif', '#23235B');
       y += 74;
     });
 
     // weakest point (same numbers, same format as the row)
     x.direction = 'rtl'; x.textAlign = 'center';
     if (weak) {
-      x.fillStyle = '#C8533A'; x.font = '800 38px Tajawal, sans-serif';
-      x.fillText('أضعف نقطة: ' + weak, W / 2, y + 44);
+      const parts = ['أضعف نقطة: ' + weak.name + '  ', ar(weak.ok), ' من ', ar(weak.n)];
+      const fnt = '800 38px Tajawal, sans-serif';
+      tokens(parts, (W - tokensW(parts, fnt)) / 2, y + 44, fnt, '#C8533A');
     }
 
     // footer
@@ -1620,8 +1630,8 @@
     const old = document.getElementById('shOv'); if (old) old.remove();
     const ov = document.createElement('div');
     ov.id = 'shOv';
-    ov.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,20,40,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:10px;overflow:auto';
-    ov.innerHTML = '<img src="' + url + '" style="width:100%;max-width:420px;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.4)">' +
+    ov.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(20,20,40,.92);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:64px 14px 22px;gap:10px;overflow:auto;-webkit-overflow-scrolling:touch';
+    ov.innerHTML = '<img src="' + url + '" style="width:100%;max-width:380px;max-height:50vh;object-fit:contain;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.4)">' +
       '<div style="display:flex;gap:8px;width:100%;max-width:420px">' +
       '<button class="btn terra" id="shGo" style="flex:1">شارك</button>' +
       '<a class="btn ghost" id="shSave" download="masar-score.png" href="' + url + '" style="flex:1;text-align:center">احفظ الصورة</a>' +
