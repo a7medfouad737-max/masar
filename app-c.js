@@ -736,8 +736,8 @@
       rev.innerHTML = `${(q.steps || []).length ? `<ol class="qst">${q.steps.map((st, k) => `<li><span class="sn">${ar(k + 1)}</span><div><b><bdi dir="ltr">${st[0]}</bdi></b><i><bdi dir="rtl">${st[1] || ''}</bdi></i></div></li>`).join('')}</ol>` : ''}
         <div class="qan"><span class="tk">✓</span><div><span class="ansb">الإجابة النهائية</span>${q.ans ? `<p class="en"><bdi dir="ltr">${q.ans}</bdi></p>` : ''}${q.ex ? `<p class="en"><bdi dir="ltr">${q.ex}</bdi></p>` : ''}${q.exAr ? `<p class="ar"><bdi dir="rtl">${q.exAr}</bdi></p>` : ''}</div></div>
         <div style="display:flex;gap:10px;margin-top:14px">
-          <button class="btn" style="flex:1" id="okBtn">حليتها صح ✓</button>
-          <button class="btn ghost" style="flex:1" id="noBtn">حليتها غلط ✗</button>
+          <button class="btn" style="flex:1;background:#2F7D4F;border-color:#2F7D4F;color:#fff" id="okBtn">حليتها صح ✓</button>
+          <button class="btn" style="flex:1;background:#fff;border:2px solid #C8533A;color:#B23F27" id="noBtn">حليتها غلط ✗</button>
         </div>`;
       document.getElementById('okBtn').onclick = () => { okCount++; i++; paint(); };
       document.getElementById('noBtn').onclick = () => { i++; paint(); };
