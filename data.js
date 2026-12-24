@@ -3538,7 +3538,7 @@ const LESSONS = {
    {
     "t": "defs",
     "items": [
-     ["Specific heat", "الحرارة النوعية", "The heat needed to raise the temperature of unit mass of a substance by one degree: c = Q / (mΔT).", "الحرارة اللازمة لرفع درجة حرارة وحدة كتلة من مادة درجة واحدة: c = Q / (mΔT)."],
+     ["Specific heat", "الحرارة النوعية", "The heat needed to raise the temperature of unit mass of a substance by one degree: c = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>Q</span><span style='padding:0 4px'>(mΔT)</span></span>.", "الحرارة اللازمة لرفع درجة حرارة وحدة كتلة من مادة درجة واحدة: c = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>Q</span><span style='padding:0 4px'>(mΔT)</span></span>."],
      ["Heat capacity", "السعة الحرارية", "The heat needed to raise the temperature of a whole body by one degree: C = mc.", "الحرارة اللازمة لرفع درجة حرارة الجسم كله درجة واحدة: C = mc."],
      ["Calorimetry", "المسعر", "The measurement of heat exchange, usually by mixing bodies in an insulated container and equating the heat lost to the heat gained.", "قياس تبادل الحرارة، عادةً بخلط أجسام في وعاء معزول ومساواة الحرارة المفقودة بالمكتسبة."]
     ]
@@ -3812,8 +3812,8 @@ const LESSONS = {
    },
    {
     "t": "text",
-    "en": "The equation that relates the object distance, the image distance and the focal length is 1/f = 1/do + 1/di, the same equation used for spherical mirrors.",
-    "ar": "المعادلة اللي بتربط بعد الجسم وبعد الصورة والبعد البؤري هي 1/f = 1/do + 1/di، وهي نفس معادلة المرايا الكروية."
+    "en": "The equation that relates the object distance, the image distance and the focal length is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>, the same equation used for spherical mirrors.",
+    "ar": "المعادلة اللي بتربط بعد الجسم وبعد الصورة والبعد البؤري هي <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>، وهي نفس معادلة المرايا الكروية."
    },
    {
     "t": "defs",
@@ -3830,8 +3830,8 @@ const LESSONS = {
    },
    {
     "t": "text",
-    "en": "Lateral magnification is M = hi/ho = -di/do, found the same way as for mirrors. A minus sign means the image is inverted.",
-    "ar": "التكبير الجانبي M = hi/ho = -di/do، وبيتحسب بنفس طريقة المرايا. الإشارة السالبة معناها إن الصورة مقلوبة."
+    "en": "Lateral magnification is M = hi/ho = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span>, found the same way as for mirrors. A minus sign means the image is inverted.",
+    "ar": "التكبير الجانبي M = hi/ho = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span>، وبيتحسب بنفس طريقة المرايا. الإشارة السالبة معناها إن الصورة مقلوبة."
    },
    {
     "t": "defs",
@@ -3849,11 +3849,11 @@ const LESSONS = {
    {
     "t": "steps",
     "items": [
-     ["An object 4 cm tall is 30 cm from a thin lens with f = 10 cm. Write the equation: 1/f = 1/do + 1/di.", "جسم ارتفاعه 4 سم على بعد 30 سم من عدسة رقيقة بعدها البؤري 10 سم. اكتب المعادلة: 1/f = 1/do + 1/di."],
+     ["An object 4 cm tall is 30 cm from a thin lens with f = 10 cm. Write the equation: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>.", "جسم ارتفاعه 4 سم على بعد 30 سم من عدسة رقيقة بعدها البؤري 10 سم. اكتب المعادلة: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>."],
      ["Put in the numbers: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + 1/di.", "عوّض بالأرقام: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + 1/di."],
      ["Move <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> across: 1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30.", "انقل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> للناحية التانية: 1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30."],
      ["Flip it: di = 15 cm, so the image is real and on the other side.", "اقلب الكسر: di = 15 سم، يعني الصورة حقيقية وعلى الناحية التانية."],
-     ["Magnification: M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5, so the image is inverted and half size.", "التكبير: M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5، يعني الصورة مقلوبة ونص الحجم."]
+     ["Magnification: M = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span> = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5, so the image is inverted and half size.", "التكبير: M = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span> = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5، يعني الصورة مقلوبة ونص الحجم."]
     ]
    },
    {
@@ -3948,8 +3948,8 @@ const LESSONS = {
    ["Focal point?", "Where parallel rays converge after passing through the lens", "البؤرة؟", "النقطة اللي الأشعة المتوازية بتتقابل فيها بعد مرورها من العدسة"],
    ["Focal length?", "Distance from the centre of the lens to the focal point", "البعد البؤري؟", "المسافة من مركز العدسة للبؤرة"],
    ["Optical axis?", "The line of symmetry of the lens", "المحور البصري؟", "خط تماثل العدسة"],
-   ["Thin lens equation?", "1/f = 1/do + 1/di", "معادلة العدسة الرقيقة؟", "1/f = 1/do + 1/di"],
-   ["Magnification?", "M = hi/ho = -di/do, and a minus sign means inverted", "التكبير؟", "M = hi/ho = -di/do، والإشارة السالبة معناها مقلوبة"],
+   ["Thin lens equation?", "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>", "معادلة العدسة الرقيقة؟", "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>"],
+   ["Magnification?", "M = hi/ho = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span>, and a minus sign means inverted", "التكبير؟", "M = hi/ho = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span>، والإشارة السالبة معناها مقلوبة"],
    ["What does an oscilloscope draw?", "A graph of an electrical signal", "الأوسيلوسكوب بيرسم إيه؟", "رسم بياني لإشارة كهربية"],
    ["Vertical system blocks?", "Attenuator, amplifier, filter, then the ADC", "بلوكات النظام الرأسي؟", "المخفّض والمكبّر والفلتر وبعدهم محوّل تناظري رقمي"],
    ["ECG, EMG, EEG?", "Heart, muscle, brain", "ECG وEMG وEEG؟", "القلب والعضلة والمخ"]
@@ -3988,8 +3988,8 @@ const LESSONS = {
     "opts": ["+0.5", "-0.5", "-2", "+2"],
     "optAr": ["+0.5", "-0.5", "-2", "+2"],
     "a": 1,
-    "ex": "M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5: inverted and half size.",
-    "exAr": "M = -di/do = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5: مقلوبة ونص الحجم."
+    "ex": "M = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span> = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5: inverted and half size.",
+    "exAr": "M = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span> = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5: مقلوبة ونص الحجم."
    },
    {
     "q": "For an object beyond 2F of a convex lens, the image is...",
@@ -4609,8 +4609,8 @@ const LESSONS = {
      "السكشن 2، س11 لحد 13: الشغل والحرارة والنسبة 1.00."
     ],
     [
-     "★★★★ Spherometer law R = a²/2h + h/2",
-     "قانون السبيروميتر R = a²/2h + h/2",
+     "★★★★ Spherometer law R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2",
+     "قانون السبيروميتر R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2",
      "Part 3, Q19: the sagitta h gives the radius of curvature.",
      "الجزء 3، س19: السهم h بيدي نصف قطر التقوس."
     ],
@@ -4981,7 +4981,7 @@ const LESSONS = {
     ],
     [
      "D",
-     "W = 2 · π · r · (F2 + F1) / n",
+     "W = 2 · π · r · <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>F2 + F1</span><span style='padding:0 4px'>n</span></span>",
      "الشغل = 2 باي × نصف القطر × مجموع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>القوتين</span><span style='padding:0 4px'>اللفات</span></span>"
     ]
    ],
@@ -5182,8 +5182,8 @@ const LESSONS = {
   },
   {
    "t": "text",
-   "en": "Eight questions on the spherometer: what it measures, the sagitta h, the least count, and the radius law R = a²/2h + h/2.",
-   "ar": "تمانية أسئلة عن السبيروميتر: بيقيس إيه، والسهم h، وأقل قراية، وقانون نصف القطر R = a²/2h + h/2."
+   "en": "Eight questions on the spherometer: what it measures, the sagitta h, the least count, and the radius law R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2.",
+   "ar": "تمانية أسئلة عن السبيروميتر: بيقيس إيه، والسهم h، وأقل قراية، وقانون نصف القطر R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2."
   },
   {
    "t": "qa",
@@ -5224,7 +5224,7 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "R = (a² / 2h) + (h / 2)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (h / 2)",
      "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
@@ -5244,13 +5244,13 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
-   "exAr": "من a × a = h (2R − h) بيطلع R = a²/(2h) + h/2، وa هي المسافة من المركز للرجل."
+   "ex": "From a·a = h(2R − h) you get R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2, where a is the centre-to-leg distance.",
+   "exAr": "من a × a = h (2R − h) بيطلع R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2، وa هي المسافة من المركز للرجل."
   },
   {
    "t": "qa",
    "n": 20,
-   "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
+   "q": "In the formula R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (h / 2), what does parameter (a) represent geometrically?",
    "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
    "opts": [
     [
@@ -5430,8 +5430,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "R = a²/(2h) + h/2: with a fixed, a bigger h makes the first term smaller, so R gets smaller.",
-   "exAr": "من قانون R = a²/(2h) + h/2: لو a ثابتة، زيادة h بتصغّر الحد الأول، فـ R يقل."
+   "ex": "R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: with a fixed, a bigger h makes the first term smaller, so R gets smaller.",
+   "exAr": "من قانون R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: لو a ثابتة، زيادة h بتصغّر الحد الأول، فـ R يقل."
   },
   {
    "t": "h",
@@ -5480,7 +5480,7 @@ const LESSONS = {
      "المكافئ الميكانيكي"
     ],
     [
-     "R = (a² / 2h) + (h / 2)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (h / 2)",
      "Radius of curvature",
      "نصف قطر التقوس",
      "قانون السبيروميتر"
@@ -5609,7 +5609,7 @@ const LESSONS = {
   ],
   [
    "What does the spherometer measure?",
-   "The sagitta h, which gives the radius of curvature R = a²/(2h) + h/2.",
+   "The sagitta h, which gives the radius of curvature R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2.",
    "السبيروميتر بيقيس إيه؟",
    "السهم h، ومنه بيطلع نصف قطر التقوس."
   ],
@@ -5757,8 +5757,8 @@ const LESSONS = {
     "نصف قطر تقوس R أصغر"
    ],
    "a": 3,
-   "ex": "R = a²/(2h) + h/2: a steeper curve belongs to a smaller sphere.",
-   "exAr": "من قانون R = a²/(2h) + h/2: الانحناء الأشد بيبقى لدايرة أصغر."
+   "ex": "R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: a steeper curve belongs to a smaller sphere.",
+   "exAr": "من قانون R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: الانحناء الأشد بيبقى لدايرة أصغر."
   },
   {
    "q": "Spherometer: 1 mm per revolution, 100 divisions. The least count is…",
@@ -5845,7 +5845,7 @@ const LESSONS = {
      "التوازي بيقلب: مقلوب المكافئة = مجموع المقلوبات، واتنين توازي = حاصل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الضرب</span><span style='padding:0 4px'>المجموع</span></span>"
     ],
     [
-     "Bridge balance test: if R1/R3 = R2/R4 the middle resistor carries no current, so drop it",
+     "Bridge balance test: if <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R1</span><span style='padding:0 4px'>R3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R2</span><span style='padding:0 4px'>R4</span></span> the middle resistor carries no current, so drop it",
      "اختبار القنطرة: لو النسبة متساوية المقاومة الوسطى مابيمرهاش تيار فتشيلها"
     ],
     [
@@ -5900,7 +5900,7 @@ const LESSONS = {
     ],
     [
      "Balanced bridge",
-     "R1/R3 = R2/R4, so the middle element is dropped",
+     "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R1</span><span style='padding:0 4px'>R3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R2</span><span style='padding:0 4px'>R4</span></span>, so the middle element is dropped",
      "قنطرة متزنة",
      "نشيل العنصر اللي في النص"
     ]
@@ -6654,8 +6654,8 @@ const LESSONS = {
   ],
   [
    "Balancing the bridge with the wrong ratio",
-   "The balance test is R1/R3 = R2/R4; check it before dropping the middle element.",
-   "اختبار الاتزان R1/R3 = R2/R4، اتأكد منه قبل ما تشيل العنصر الوسطي."
+   "The balance test is <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R1</span><span style='padding:0 4px'>R3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R2</span><span style='padding:0 4px'>R4</span></span>; check it before dropping the middle element.",
+   "اختبار الاتزان <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R1</span><span style='padding:0 4px'>R3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R2</span><span style='padding:0 4px'>R4</span></span>، اتأكد منه قبل ما تشيل العنصر الوسطي."
   ],
   [
    "Ignoring the ideal wire",
@@ -6689,7 +6689,7 @@ const LESSONS = {
   ],
   [
    "When is a bridge balanced?",
-   "When R1/R3 = R2/R4, and then the middle element is dropped.",
+   "When <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R1</span><span style='padding:0 4px'>R3</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>R2</span><span style='padding:0 4px'>R4</span></span>, and then the middle element is dropped.",
    "امتى القنطرة متزنة؟",
    "لما النسبة متساوية، وساعتها بنشيل العنصر الوسطي."
   ],
@@ -6928,9 +6928,9 @@ const LESSONS = {
     ],
     [
      "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>5</span></span>",
-     "The spherometer law R = a²/2h + h/2 · Part 3, Q19",
+     "The spherometer law R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2 · Part 3, Q19",
      "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>4</span><span style='padding:0 4px'>5</span></span>",
-     "قانون السبيروميتر R = a²/2h + h/2 · الجزء 3، س19"
+     "قانون السبيروميتر R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2 · الجزء 3، س19"
     ],
     [
      "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>3</span><span style='padding:0 4px'>5</span></span>",
@@ -7642,7 +7642,7 @@ const LESSONS = {
     ],
     [
      "D",
-     "W = 2 · π · r · (F2 + F1) / n",
+     "W = 2 · π · r · <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>F2 + F1</span><span style='padding:0 4px'>n</span></span>",
      "الشغل = 2 باي × نصف القطر × مجموع <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>القوتين</span><span style='padding:0 4px'>اللفات</span></span>"
     ]
    ],
@@ -7979,8 +7979,8 @@ const LESSONS = {
     [
      "The law",
      "القانون",
-     "R = a²/2h + h/2",
-     "R = a²/2h + h/2"
+     "R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2",
+     "R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2"
     ],
     [
      "Least count",
@@ -8061,7 +8061,7 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "R = (a² / 2h) + (h / 2)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (h / 2)",
      "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
@@ -8081,8 +8081,8 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "From a·a = h(2R − h) you get R = a²/(2h) + h/2, where a is the centre-to-leg distance.",
-   "exAr": "من a × a = h (2R − h) بيطلع R = a²/(2h) + h/2، وa هي المسافة من المركز للرجل.",
+   "ex": "From a·a = h(2R − h) you get R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2, where a is the centre-to-leg distance.",
+   "exAr": "من a × a = h (2R − h) بيطلع R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2، وa هي المسافة من المركز للرجل.",
    "given": "a",
    "steps": [
     [
@@ -8090,20 +8090,20 @@ const LESSONS = {
      "علاقة الوتر على الكرة: a² = h(2R − h)."
     ],
     [
-     "Rearrange: 2R = a²/h + h.",
-     "رتّبها: 2R = a²/h + h."
+     "Rearrange: 2R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>h</span></span> + h.",
+     "رتّبها: 2R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>h</span></span> + h."
     ],
     [
-     "Divide by 2: R = a²/2h + h/2.",
-     "اقسم على 2: R = a²/2h + h/2."
+     "Divide by 2: R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2.",
+     "اقسم على 2: R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2."
     ]
    ],
-   "ansText": "R = (a² / 2h) + (h / 2)"
+   "ansText": "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (h / 2)"
   },
   {
    "t": "qa",
    "n": 20,
-   "q": "In the formula R = (a² / 2h) + (h / 2), what does parameter (a) represent geometrically?",
+   "q": "In the formula R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (h / 2), what does parameter (a) represent geometrically?",
    "qAr": "في قانون R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span>) + (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)، المعامل (a) بيمثل إيه هندسيًا؟",
    "opts": [
     [
@@ -8363,13 +8363,13 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "R = a²/(2h) + h/2: with a fixed, a bigger h makes the first term smaller, so R gets smaller.",
-   "exAr": "من قانون R = a²/(2h) + h/2: لو a ثابتة، زيادة h بتصغّر الحد الأول، فـ R يقل.",
+   "ex": "R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: with a fixed, a bigger h makes the first term smaller, so R gets smaller.",
+   "exAr": "من قانون R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: لو a ثابتة، زيادة h بتصغّر الحد الأول، فـ R يقل.",
    "given": "a fixed",
    "steps": [
     [
-     "Keep a fixed and look at R = a²/2h + h/2.",
-     "ثبّت a وبص على R = a²/2h + h/2."
+     "Keep a fixed and look at R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2.",
+     "ثبّت a وبص على R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2."
     ],
     [
      "A bigger h makes the first term smaller.",
@@ -8529,9 +8529,9 @@ const LESSONS = {
   ],
   [
    "What does a spherometer measure?",
-   "The tiny sagitta h, which gives the radius of curvature R = a²/2h + h/2.",
+   "The tiny sagitta h, which gives the radius of curvature R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2.",
    "السبيروميتر بيقيس إيه؟",
-   "السهم الصغير h، ومنه بيطلع نصف القطر R = a²/2h + h/2."
+   "السهم الصغير h، ومنه بيطلع نصف القطر R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2."
   ]
  ],
  "quiz": [
@@ -8665,8 +8665,8 @@ const LESSONS = {
     "R يبقى صفر"
    ],
    "a": 1,
-   "ex": "R = a²/(2h) + h/2: a steeper curve belongs to a smaller sphere.",
-   "exAr": "من قانون R = a²/(2h) + h/2: الانحناء الأشد بيبقى لدايرة أصغر."
+   "ex": "R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: a steeper curve belongs to a smaller sphere.",
+   "exAr": "من قانون R = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a²</span><span style='padding:0 4px'>2h</span></span> + h/2: الانحناء الأشد بيبقى لدايرة أصغر."
   },
   {
    "q": "Spherometer: 1 mm per revolution, 100 divisions. The least count is…",
