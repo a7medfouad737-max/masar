@@ -3693,7 +3693,7 @@ const LESSONS = {
    {
     "q": "A metal rod of length L is heated by ΔT. Its change in length is...",
     "qAr": "قضيب معدني طوله L اتسخّن بمقدار ΔT. التغير في طوله...",
-    "opts": ["α L ΔT", "α L / ΔT", "α ΔT / L", "mcΔT"],
+    "opts": ["α L ΔT", "α <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>L</span><span style='padding:0 4px'>ΔT</span></span>", "α <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>ΔT</span><span style='padding:0 4px'>L</span></span>", "mcΔT"],
     "optAr": ["α L ΔT", "α <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>L</span><span style='padding:0 4px'>ΔT</span></span>", "α <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>ΔT</span><span style='padding:0 4px'>L</span></span>", "mcΔT"],
     "a": 0,
     "ex": "Linear expansion is ΔL = α L ΔT.",
@@ -3850,8 +3850,8 @@ const LESSONS = {
     "t": "steps",
     "items": [
      ["An object 4 cm tall is 30 cm from a thin lens with f = 10 cm. Write the equation: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>.", "جسم ارتفاعه 4 سم على بعد 30 سم من عدسة رقيقة بعدها البؤري 10 سم. اكتب المعادلة: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>f</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>do</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>."],
-     ["Put in the numbers: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + 1/di.", "عوّض بالأرقام: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + 1/di."],
-     ["Move <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> across: 1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30.", "انقل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> للناحية التانية: 1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30."],
+     ["Put in the numbers: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>.", "عوّض بالأرقام: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>."],
+     ["Move <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> across: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30.", "انقل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> للناحية التانية: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = 2/30."],
      ["Flip it: di = 15 cm, so the image is real and on the other side.", "اقلب الكسر: di = 15 سم، يعني الصورة حقيقية وعلى الناحية التانية."],
      ["Magnification: M = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span> = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5, so the image is inverted and half size.", "التكبير: M = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>di</span><span style='padding:0 4px'>do</span></span> = -<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>15</span><span style='padding:0 4px'>30</span></span> = -0.5، يعني الصورة مقلوبة ونص الحجم."]
     ]
@@ -3936,7 +3936,7 @@ const LESSONS = {
   "mistakes": [
    ["Convex and concave are not the same", "Convex converges the rays; concave diverges them.", "المحدبة بتجمّع الأشعة، والمقعرة بتفرّقها."],
    ["Swapping do and di", "do is the distance to the object and di is the distance to the image.", "do بعد الجسم و di بعد الصورة."],
-   ["Stopping at 1/di", "You have to flip the fraction at the end to get di itself.", "لازم تقلب الكسر في الآخر عشان تطلع di نفسها."],
+   ["Stopping at <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span>", "You have to flip the fraction at the end to get di itself.", "لازم تقلب الكسر في الآخر عشان تطلع di نفسها."],
    ["Dropping the minus in M", "A negative magnification means the image is inverted.", "التكبير السالب معناه إن الصورة مقلوبة."],
    ["A scope does not measure light", "It draws a graph of an electrical signal, not light.", "الأوسيلوسكوب بيرسم إشارة كهربية مش ضوء."],
    ["Mixing ECG, EMG and EEG", "Heart, muscle, brain: C, M, and the double E.", "قلب وعضلة ومخ: C و M و E المكررة."]
@@ -3979,8 +3979,8 @@ const LESSONS = {
     "opts": ["10 cm", "15 cm", "20 cm", "40 cm"],
     "optAr": ["10 سم", "15 سم", "20 سم", "40 سم"],
     "a": 1,
-    "ex": "1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>30</span></span>, so di = 15 cm.",
-    "exAr": "1/di = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>30</span></span>، يعني di = 15 سم."
+    "ex": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>30</span></span>, so di = 15 cm.",
+    "exAr": "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>di</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>10</span></span> - <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>30</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2</span><span style='padding:0 4px'>30</span></span>، يعني di = 15 سم."
    },
    {
     "q": "With do = 30 cm and di = 15 cm, the magnification M is...",
@@ -4603,8 +4603,8 @@ const LESSONS = {
      "السكشن 1، س2 و3: الحرارة المنطلقة = الممتصة، وبعدها تفضل c المعدن لوحدها."
     ],
     [
-     "★★★★★ Work, heat and the ratio W/Q = 1",
-     "الشغل والحرارة ونسبة W/Q = 1",
+     "★★★★★ Work, heat and the ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> = 1",
+     "الشغل والحرارة ونسبة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> = 1",
      "Section 2, Q11 to Q13: W = 2πr·n·(F2 − F1), Q = c·m·(T2 − T1), ratio 1.00.",
      "السكشن 2، س11 لحد 13: الشغل والحرارة والنسبة 1.00."
     ],
@@ -5023,8 +5023,8 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 13,
-   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (W/Q)?",
-   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (W/Q) تساوي كام؟",
+   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>)?",
+   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>) تساوي كام؟",
    "opts": [
     [
      "A",
@@ -5229,12 +5229,12 @@ const LESSONS = {
     ],
     [
      "B",
-     "R = (a / 2h) + h²",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²",
      "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²"
     ],
     [
      "C",
-     "R = (2a² / h) − (h / 2)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)",
      "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
@@ -5550,7 +5550,7 @@ const LESSONS = {
     [
      "Mechanical equivalent of heat",
      "المكافئ الميكانيكي للحرارة",
-     "The ratio W/Q; in SI units it equals exactly 1.",
+     "The ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>; in SI units it equals exactly 1.",
      "نسبة الشغل للحرارة، وفي الوحدات الدولية بتساوي 1 بالظبط."
     ],
     [
@@ -5603,9 +5603,9 @@ const LESSONS = {
   ],
   [
    "What is the mechanical equivalent of heat?",
-   "The ratio W/Q; in SI units it comes out exactly 1.00.",
+   "The ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>; in SI units it comes out exactly 1.00.",
    "إيه المكافئ الميكانيكي للحرارة؟",
-   "نسبة W/Q، وفي الوحدات الدولية بتطلع 1.00 بالظبط."
+   "نسبة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>، وفي الوحدات الدولية بتطلع 1.00 بالظبط."
   ],
   [
    "What does the spherometer measure?",
@@ -5685,8 +5685,8 @@ const LESSONS = {
    "exAr": "الشريط بيشد 50 نيوتن والميزان بيعاكس 3 نيوتن، فاللي بيحتك فعلاً 47 نيوتن."
   },
   {
-   "q": "In SI units, the ratio W/Q equals…",
-   "qAr": "في الوحدات الدولية النسبة W/Q بتساوي…",
+   "q": "In SI units, the ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> equals…",
+   "qAr": "في الوحدات الدولية النسبة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> بتساوي…",
    "opts": [
     "It depends on n",
     "0.24",
@@ -5700,7 +5700,7 @@ const LESSONS = {
     "4.2"
    ],
    "a": 2,
-   "ex": "Both work and heat are joules, so W/Q = 1.00; that is the whole point of the experiment.",
+   "ex": "Both work and heat are joules, so <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> = 1.00; that is the whole point of the experiment.",
    "exAr": "الشغل والحرارة الاتنين بالجول، فالنسبة = 1.00، وده هدف التجربة كلها."
   },
   {
@@ -5841,7 +5841,7 @@ const LESSONS = {
      "التوالي بيجمع: المقاومات بتتجمع"
     ],
     [
-     "Parallel adds inverses: 1/R = 1/R1 + 1/R2, and two in parallel = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a·b</span><span style='padding:0 4px'>(a + b)</span></span>",
+     "Parallel adds inverses: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>R</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>R1</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>R2</span></span>, and two in parallel = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a·b</span><span style='padding:0 4px'>(a + b)</span></span>",
      "التوازي بيقلب: مقلوب المكافئة = مجموع المقلوبات، واتنين توازي = حاصل <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>الضرب</span><span style='padding:0 4px'>المجموع</span></span>"
     ],
     [
@@ -5876,19 +5876,19 @@ const LESSONS = {
    "rows": [
     [
      "Resistors R",
-     "series: R = R1 + R2 · parallel: 1/R = 1/R1 + 1/R2",
+     "series: R = R1 + R2 · parallel: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>R</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>R1</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>R2</span></span>",
      "المقاومات",
      "توالي: بتتجمع · توازي: بتتقلب"
     ],
     [
      "Inductors L",
-     "series: L = L1 + L2 · parallel: 1/L = 1/L1 + 1/L2",
+     "series: L = L1 + L2 · parallel: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>L</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>L1</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>L2</span></span>",
      "الملفات",
      "زي المقاومات بالظبط"
     ],
     [
      "Capacitors C",
-     "parallel: C = C1 + C2 · series: 1/C = 1/C1 + 1/C2",
+     "parallel: C = C1 + C2 · series: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>C</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>C1</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>C2</span></span>",
      "المكثفات",
      "العكس: التوازي بيجمع والتوالي بيقلب"
     ],
@@ -6190,7 +6190,7 @@ const LESSONS = {
    "img": "q2c-p6.jpg",
    "steps": [
     [
-     "Symmetry: 10 / 10 = 10 / 10, so the bridge is balanced.",
+     "Symmetry: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>10</span></span>, so the bridge is balanced.",
      "التماثل: <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>10</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>10</span><span style='padding:0 4px'>10،</span></span> يبقى القنطرة متزنة."
     ],
     [
@@ -6683,7 +6683,7 @@ const LESSONS = {
   ],
   [
    "Capacitors in series?",
-   "1/C = 1/C1 + 1/C2: series inverts for capacitors.",
+   "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>C</span></span> = <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>C1</span></span> + <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>1</span><span style='padding:0 4px'>C2</span></span>: series inverts for capacitors.",
    "مكثفات على التوالي؟",
    "بتتقلب، عكس المقاومات."
   ],
@@ -6922,7 +6922,7 @@ const LESSONS = {
     ],
     [
      "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>5</span></span>",
-     "Work law, heat law, and the ratio W/Q = 1 · Section 2, Q10–Q13",
+     "Work law, heat law, and the ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> = 1 · Section 2, Q10–Q13",
      "<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>5</span><span style='padding:0 4px'>5</span></span>",
      "قانون الشغل وقانون الحرارة والنسبة = 1 · السكشن 2، س10–س13"
     ],
@@ -7569,8 +7569,8 @@ const LESSONS = {
   },
   {
    "t": "text",
-   "en": "Eight questions on the principle behind the experiment, the reason 2πr appears, the two laws, the ratio W/Q, and what doubling the turns or the load does to the numbers.",
-   "ar": "تمانية أسئلة على المبدأ اللي قايمة عليه التجربة، وليه 2πr موجودة، والقانونين، والنسبة W/Q، ومضاعفة اللفات أو الحمل بتعمل إيه في الأرقام."
+   "en": "Eight questions on the principle behind the experiment, the reason 2πr appears, the two laws, the ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>, and what doubling the turns or the load does to the numbers.",
+   "ar": "تمانية أسئلة على المبدأ اللي قايمة عليه التجربة، وليه 2πr موجودة، والقانونين، والنسبة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>، ومضاعفة اللفات أو الحمل بتعمل إيه في الأرقام."
   },
   {
    "t": "qa",
@@ -7712,8 +7712,8 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 13,
-   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (W/Q)?",
-   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (W/Q) تساوي كام؟",
+   "q": "In SI units where both work and heat are measured in Joules (1 J = 1 N·m), what is the theoretical mechanical equivalent of heat ratio (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>)?",
+   "qAr": "في الوحدات الدولية اللي الشغل والحرارة الاتنين بيتقاسوا فيها بالجول (1 جول = 1 نيوتن·متر)، النسبة النظرية (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span>) تساوي كام؟",
    "opts": [
     [
      "A",
@@ -8066,12 +8066,12 @@ const LESSONS = {
     ],
     [
      "B",
-     "R = (a / 2h) + h²",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²",
      "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>a</span><span style='padding:0 4px'>2h</span></span>) + h²"
     ],
     [
      "C",
-     "R = (2a² / h) − (h / 2)",
+     "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)",
      "R = (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>2a²</span><span style='padding:0 4px'>h</span></span>) − (<span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:1.4px solid currentColor;padding:0 4px'>h</span><span style='padding:0 4px'>2</span></span>)"
     ],
     [
@@ -8406,7 +8406,7 @@ const LESSONS = {
     ],
     [
      "Section 2",
-     "m 0.64 kg · r 0.0225 m · F2 50 N, F1 3 N, net 47 N · W 332 to 1329 J · W/Q = 1.00",
+     "m 0.64 kg · r 0.0225 m · F2 50 N, F1 3 N, net 47 N · W 332 to 1329 J · <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> = 1.00",
      "السكشن 2",
      "الكتلة 0.64 كجم · نصف القطر 0.0225 م · القوتين 50 و3 والصافي 47 · الشغل 332 لـ1329 جول · النسبة 1.00"
     ],
@@ -8593,8 +8593,8 @@ const LESSONS = {
    "exAr": "الشريط بيشد 50 نيوتن والميزان بيعاكس 3 نيوتن، فاللي بيحتك فعلاً 47 نيوتن."
   },
   {
-   "q": "In SI units, the ratio W/Q equals…",
-   "qAr": "في الوحدات الدولية النسبة W/Q بتساوي…",
+   "q": "In SI units, the ratio <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> equals…",
+   "qAr": "في الوحدات الدولية النسبة <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> بتساوي…",
    "opts": [
     "It depends on n",
     "Exactly 1",
@@ -8608,7 +8608,7 @@ const LESSONS = {
     "0.24"
    ],
    "a": 1,
-   "ex": "Both work and heat are joules, so W/Q = 1.00; that is the whole point of the experiment.",
+   "ex": "Both work and heat are joules, so <span class='fr' style='display:inline-flex;flex-direction:column;vertical-align:-0.5em;text-align:center;line-height:1.15;margin:0 2px'><span style='border-bottom:2px solid currentColor;padding:0 4px'>W</span><span style='padding:0 4px'>Q</span></span> = 1.00; that is the whole point of the experiment.",
    "exAr": "الشغل والحرارة الاتنين بالجول، فالنسبة = 1.00، وده هدف التجربة كلها."
   },
   {
