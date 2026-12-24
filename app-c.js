@@ -111,8 +111,10 @@
   function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   /* عدد الأسئلة المعروض على الكارت: عدد الملف نفسه لو متسجّل، وإلا عدد أسئلة الكويز في الموقع */
   function qCount(f) {
+    const L = (LESSONS[f.id] || {});
+    if (L.review) return L.review.length;
     if (f && f.questions != null) return f.questions;
-    return (((LESSONS[f.id] || {}).quiz) || []).length;
+    return ((L.quiz) || []).length;
   }
   /* ترتيب المواد على حسب أقرب امتحان: اللي امتحانه أقرب يجي الأول،
      والمواد اللي ملهاش امتحان في الجدول تيجي في الآخر. */
@@ -487,7 +489,7 @@
         <div class="meta">
           <span class="chip">${s.name}</span>
           <span class="chip">${ar(f.slides)} سلايد</span>
-          ${L ? `<span class="chip">${ar((L.quiz || []).length)} سؤال</span>` : ''}
+          ${L ? `<span class="chip">${ar(qCount(f))} ${L.review ? 'مسألة' : 'سؤال'}</span>` : ''}
         </div>
       </div>
       <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
@@ -541,8 +543,12 @@
             <p class="ar"><bdi dir="rtl">${m[2]}</bdi></p></div>`).join('')}
         </div>
 
-        <div class="section-head reveal"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
-        <a class="btn terra reveal" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الكويز</a>
+        ${L.review
+          ? `<div class="section-head reveal"><h2>راجع حلك</h2><span>${ar(L.review.length)} مسألة</span></div>
+             <a class="btn terra reveal" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ المراجعة · ${ar(L.review.length)} مسألة</a>
+             <p class="ar reveal" style="text-align:center">المسألة بصورتها ومعطياتها، وبضغطة تشوف الحل كامل خطوة بخطوة.</p>`
+          : `<div class="section-head reveal"><h2>اختبر نفسك</h2><span>${ar((L.quiz || []).length)} أسئلة</span></div>
+             <a class="btn terra reveal" style="width:100%" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الكويز</a>`}
 
         <div class="section-head reveal"><h2>الملف الأصلي</h2></div>
         <a class="lec reveal" href="${f.url}" target="_blank" rel="noopener">
@@ -678,6 +684,83 @@
     });
   }
 
+  /* ---------------- review mode (راجع حلك): مسائل بحلول، من غير اختيارات ولا درجة ---------------- */
+  function renderSelfCheck(f, L, host, s) {
+    const R = L.review;
+    const N = R.length;
+    let idx = [], i = 0, okCount = 0;
+
+    function shuffled(a) { for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); const t = a[k]; a[k] = a[j]; a[j] = t; } return a; }
+
+    function startScreen() {
+      host.innerHTML = `<div class="qcard">
+        <div class="qnum">${s.name}</div>
+        <h2>${f.title}</h2>
+        <p class="qar" style="margin:8px 0 18px">${ar(N)} مسألة — اقرأ المسألة ومعطياتها، جرّب تحلها بنفسك، وبعدين اضغط تشوف الحل كامل وتقول حليتها صح ولا غلط.</p>
+        <button class="btn terra" style="width:100%;margin-bottom:10px" data-m="all">كل المسائل · ${ar(N)}</button>
+        ${N > 10 ? `<button class="btn" style="width:100%;margin-bottom:10px" data-m="ten">${ar(10)} مسائل عشوائية</button>` : ''}
+        <p class="qar" style="text-align:center;margin:10px 0 0">مفيش درجة هنا — ده وضع مراجعة، والحكم فيه لنفسك.</p>
+      </div>`;
+      $$('[data-m]').forEach(b => b.onclick = () => start(b.getAttribute('data-m')));
+    }
+
+    function start(m) {
+      const all = R.map((q, k) => k);
+      idx = m === 'ten' ? shuffled(all).slice(0, Math.min(10, N)) : all;
+      i = 0; okCount = 0; paint();
+    }
+
+    function paint() {
+      if (i >= idx.length) return finish();
+      const q = R[idx[i]];
+      host.innerHTML = `
+        <div class="qtop"><span>مسألة <bdi dir="ltr">${ar(i + 1)}/${ar(idx.length)}</bdi></span><span>حليتها صح ${ar(okCount)}</span></div>
+        <div class="qbar"><i style="width:${(i / idx.length) * 100}%"></i></div>
+        <div class="qcard">
+          <div class="qnum">${s.name}</div>
+          <h2><bdi dir="ltr">${q.q}</bdi></h2>
+          <p class="qar"><bdi dir="rtl">${q.qAr || ''}</bdi></p>
+          ${q.given ? `<div class="qgv"><bdi dir="ltr">${q.given}</bdi></div>` : ''}
+          ${q.img ? `<figure class="qfig"><img src="${q.img}" alt="" loading="lazy" decoding="async"></figure>` : ''}
+          <button class="btn terra" id="revealBtn" style="width:100%;margin-top:8px">شوف الحل</button>
+          <div id="rev"></div>
+        </div>`;
+      document.getElementById('revealBtn').onclick = () => reveal(q);
+    }
+
+    function reveal(q) {
+      const btn = document.getElementById('revealBtn');
+      if (btn) btn.remove();
+      const rev = document.getElementById('rev');
+      if (!rev) return;
+      rev.innerHTML = `${(q.steps || []).length ? `<ol class="qst">${q.steps.map((st, k) => `<li><span class="sn">${ar(k + 1)}</span><div><b><bdi dir="ltr">${st[0]}</bdi></b><i><bdi dir="rtl">${st[1] || ''}</bdi></i></div></li>`).join('')}</ol>` : ''}
+        <div class="qan"><span class="tk">✓</span><div><span class="ansb">الإجابة النهائية</span>${q.ans ? `<p class="en"><bdi dir="ltr">${q.ans}</bdi></p>` : ''}${q.ex ? `<p class="en"><bdi dir="ltr">${q.ex}</bdi></p>` : ''}${q.exAr ? `<p class="ar"><bdi dir="rtl">${q.exAr}</bdi></p>` : ''}</div></div>
+        <div style="display:flex;gap:10px;margin-top:14px">
+          <button class="btn" style="flex:1" id="okBtn">حليتها صح ✓</button>
+          <button class="btn ghost" style="flex:1" id="noBtn">حليتها غلط ✗</button>
+        </div>`;
+      document.getElementById('okBtn').onclick = () => { okCount++; i++; paint(); };
+      document.getElementById('noBtn').onclick = () => { i++; paint(); };
+    }
+
+    function finish() {
+      S.review = S.review || {};
+      S.review[f.id] = { ok: okCount, n: idx.length, ts: Date.now() };
+      save();
+      host.innerHTML = `<div class="qcard scorecard">
+        <div class="big">${ar(okCount)} / ${ar(idx.length)}</div>
+        <div class="lbl">ده تقييمك لنفسك — راجع المسائل اللي قلت إنك غلطت فيها قبل الامتحان.</div>
+        <div style="display:flex;gap:10px;margin-top:18px">
+          <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع الملف</a>
+          <button class="btn" style="flex:1" id="again">مراجعة تانية</button>
+        </div>
+      </div>`;
+      document.getElementById('again').onclick = () => startScreen();
+    }
+
+    startScreen();
+  }
+
   /* ---------------- quiz ---------------- */
   function renderQuiz() {
     const id = qs('id');
@@ -690,6 +773,7 @@
     $('#qhead').innerHTML = `<a class="back" href="lesson.html?subject=${f.subject}&id=${f.id}">→ ${f.title}</a>`;
 
     const host = $('#qbody');
+    if (L && L.review) { renderSelfCheck(f, L, host, s); $('#qfoot').innerHTML = footerHTML(); return; }
     if (!L || !L.quiz) {
       host.innerHTML = `<div class="empty-state">الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.</div>`;
       $('#qfoot').innerHTML = footerHTML(); return;
@@ -896,6 +980,7 @@
 
   /* كويز سريع في آخر الدرس */
   function quickQuizHTML(f, L) {
+    if (L.review) return '';            /* الميكانيكا وضع مراجعة بالحل، مفيش اختيارات */
     const Q = L.quiz || [];
     if (Q.length < 2) return '';
     const n = Q.length;
