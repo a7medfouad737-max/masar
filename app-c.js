@@ -1403,10 +1403,10 @@
       return `<div class="pb-row">
         <a class="pb-t" href="lesson.html?subject=${f.subject}&id=${f.id}">${f.title}</a>
         <div class="pb-cells">
-          <span class="pb-c"><b>${g.n ? ar(pct) + '%' : '—'}</b><i>فهمت</i></span>
-          <span class="pb-c"><b>${c.n ? ar(c.n) + '/' + ar(c.total) : '—'}</b><i>بطاقات</i></span>
-          <span class="pb-c"><b>${m ? ar(m) : '—'}</b><i>أخطاء</i></span>
-          <span class="pb-c"><b>${S.opened[f.id] ? agoText(S.opened[f.id]) : '—'}</b><i>آخر فتح</i></span>
+          <span class="pb-c"><b><bdi dir="ltr">${ar(pct)}%</bdi></b><i>فهمت</i></span>
+          <span class="pb-c"><b><bdi dir="ltr">${ar(c.n)}/${ar(c.total)}</bdi></b><i>بطاقات</i></span>
+          <span class="pb-c"><b>${ar(m)}</b><i>أخطاء</i></span>
+          <span class="pb-c"><b>${S.opened[f.id] ? agoText(S.opened[f.id]) : 'لسه'}</b><i>آخر فتح</i></span>
         </div>
         <div class="pb-bar"><i style="width:${pct}%"></i></div>
       </div>`;
@@ -1417,9 +1417,9 @@
     const openedN = fs.filter(f => S.opened[f.id]).length;
     return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} ملف</span></div>
       <div class="pb-total">
-        <div><b>${totBlocks ? ar(Math.round(totGot / totBlocks * 100)) + '%' : '—'}</b><span>بلوكات فهمتها</span></div>
+        <div><b><bdi dir="ltr">${ar(totBlocks ? Math.round(totGot / totBlocks * 100) : 0)}%</bdi></b><span>بلوكات فهمتها</span></div>
         <div><b><bdi dir="ltr">${ar(openedN)}/${ar(fs.length)}</bdi></b><span>ملفات فتحتها</span></div>
-        <div><b>${totMist ? ar(totMist) : '—'}</b><span>أخطاء في الدفتر</span></div>
+        <div><b>${ar(totMist)}</b><span>أخطاء في الدفتر</span></div>
       </div>
       <div class="pb">${rows}</div>`;
   }
@@ -1828,7 +1828,7 @@
     const q0 = qs('q') || '';
     inp.value = q0;
     if (q0) run(q0);
-    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٤ ملف — الشرح والبطاقات والأسئلة.</div>`;
+    else body.innerHTML = `<div class="empty-state">دوّر على أي كلمة في الـ٦٣ ملف — الشرح والبطاقات والأسئلة.</div>`;
     let tmr = null;
     inp.oninput = () => { clearTimeout(tmr); tmr = setTimeout(() => run(inp.value), 220); };
     foot.innerHTML = footerHTML();
