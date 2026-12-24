@@ -372,7 +372,7 @@
     }).catch(function () { });
   }
 
-  function guard() { try { document.documentElement.setAttribute('data-g1', cached? 'cached':'nul'); start(); } catch (e) { document.documentElement.setAttribute('data-g1', 'ERR ' + (e && e.message) + ' @' + String((e && e.stack)||'').split('\n')[1]); } }
+  function guard() { try { start(); } catch (e) { if (window.console) console.warn('auth:', e); } }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', guard);
   else guard();
 })();
