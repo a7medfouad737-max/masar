@@ -1,6 +1,6 @@
 /* مسار — منطق الموقع */
 (function () {
-  const ar = n => String(n);
+  const ar = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
   const qs = k => new URLSearchParams(location.search).get(k);
@@ -748,7 +748,7 @@
       S.review[f.id] = { ok: okCount, n: idx.length, ts: Date.now() };
       save();
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big" dir="ltr">${ar(okCount)} / ${ar(idx.length)}</div>
+        <div class="big">${ar(okCount)} من ${ar(idx.length)}</div>
         <div class="lbl">ده تقييمك لنفسك — راجع المسائل اللي قلت إنك غلطت فيها قبل الامتحان.</div>
         <div style="display:flex;gap:10px;margin-top:18px">
           <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع الملف</a>
@@ -880,7 +880,7 @@
       const fullLine = rec.best ? `<div class="lbl">أعلى نتيجة في الاختبار الكامل: ${ar(rec.best)}%</div>` : '';
       const tenLine = rec.best10 ? `<div class="lbl">أعلى نتيجة في العشرة أسئلة: ${ar(rec.best10)}%</div>` : '';
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big" dir="ltr">${ar(score)} / ${ar(total)}</div>
+        <div class="big">${ar(score)} من ${ar(total)}</div>
         <div class="lbl">${byTime ? 'خلص الوقت — دي درجتك لحد هنا' : p >= 80 ? 'ممتاز، المراجعة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع الأسئلة وبعدها أعِد الاختبار'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
         ${fullLine}${tenLine}
@@ -1508,17 +1508,17 @@
           .map(id => ({ id: id, pct: Math.round(byFile[id].ok / byFile[id].n * 100) }))
           .sort((a, b) => a.pct - b.pct).slice(0, 2);
         analysis = '<div style="margin-top:22px;text-align:start">' +
-          '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 12px;border-top:1px dashed var(--line);padding-top:14px"><b style="font-size:15px;color:var(--ink)">تحليل نتيجتك</b><span style="font-size:12px;font-weight:700;color:var(--ink-soft)">أضعف نقطة: ' + subj(weak.sid).name + ' ' + ar(weak.pct) + '%</span></div>' +
+          '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 12px;border-top:1px dashed var(--line);padding-top:14px"><b style="font-size:15px;color:var(--ink)">تحليل نتيجتك</b><span style="font-size:12px;font-weight:700;color:var(--ink-soft)">أضعف نقطة: ' + subj(weak.sid).name + ' — ' + ar(weak.ok) + ' من ' + ar(weak.n) + '</span></div>' +
           rows.map(r => '<div style="display:flex;align-items:center;gap:9px;margin:7px 0;font-size:13px">' +
             '<span style="flex:0 0 34%;font-weight:700;color:var(--ink)">' + subj(r.sid).name + '</span>' +
             '<span style="flex:1;height:9px;border-radius:9px;background:rgba(35,35,91,.09);overflow:hidden"><i style="display:block;height:100%;width:' + r.pct + '%;background:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '"></i></span>' +
             '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + '/' + ar(r.n) + '</span></div>').join('') +
           (weakFiles.length ? '<div style="margin-top:12px;font-size:13px;line-height:1.9;color:var(--ink-soft)">ارجع لـ: ' +
-            weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (' + ar(w.pct) + '%)</a>').join(' · ') + '</div>' : '') +
+            weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (' + ar(byFile[w.id].ok) + ' من ' + ar(byFile[w.id].n) + ')</a>').join(' · ') + '</div>' : '') +
           '</div>';
       }
       host.innerHTML = `<div class="qcard scorecard">
-        <div class="big" dir="ltr">${ar(score)} / ${ar(Q.length)}</div>
+        <div class="big">${ar(score)} من ${ar(Q.length)}</div>
         <div class="lbl">${pctv >= 80 ? 'تمام، مستواك حلو' : pctv >= 50 ? 'كويس، راجع الأخطاء' : 'راجع الدروس وبعدها أعِد'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${pctv}%"></i></div>
         ${analysis}
@@ -1535,7 +1535,7 @@
       }, 1000);
     }
   }
-  function fmtTime(s) { const m = Math.floor(s / 60), r = s % 60; return ar(m) + ':' + String(r).padStart(2, '0'); }
+  function fmtTime(s) { const m = Math.floor(s / 60), r = s % 60; return ar(m) + ':' + ar(String(r).padStart(2, '0')); }
 
   function buildDaily() {
     const last = S.last && LESSONS[S.last] ? S.last : null;
