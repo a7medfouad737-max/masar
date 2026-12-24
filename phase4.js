@@ -16,7 +16,8 @@
   function pwa() {
     if (!('serviceWorker' in navigator)) return;
     if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
-    navigator.serviceWorker.register('sw.js').then(reg => {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+      try { reg.update(); } catch (e) { }
       reg.addEventListener('updatefound', () => {
         const nw = reg.installing;
         if (!nw) return;

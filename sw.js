@@ -1,11 +1,11 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v7-8';
+const VER = 'masar-v7-9';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
   './notes.html', './search.html', './examsoon.html', './explain.html', './sleep.html', './share.html',
   './study.html', './catalog.html', './progress.html', './week.html', './sync.html',
-  './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './admin.js', './admin.html', './data.js',
+  './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './admin.js', './data.js',
   './manifest.json', './icon-192.png', './icon-512.png'
 ];
 
