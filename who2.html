@@ -20,6 +20,7 @@
          background:#FDECEA;color:#7B241C;font-size:12.5px;font-weight:700;line-height:1.7;word-break:break-word}
   #w2msg{background:#fff;border:1px solid #F0DFCB;border-radius:16px;padding:16px;font-size:14px;
          color:#4A3B2E;font-weight:700}
+  #w2count{margin:0 0 12px;padding:0 2px}
   #w2msg a{color:#E2582A;font-weight:800;text-decoration:none;border-bottom:2px solid #F7C6AE}
   .w2-chip{display:inline-block;background:#FFF0E3;color:#B4571F;border:1px solid #F6D3BC;
            border-radius:999px;padding:3px 11px;font-size:12px;font-weight:800;margin:0 0 12px}
@@ -44,6 +45,7 @@
   <div id="w2err"></div>
   <div id="w2body">
     <div id="w2msg">بجيب القائمة…</div>
+    <div id="w2count" style="display:none"></div>
     <div id="w2list" style="display:none"></div>
   </div>
 </div>
@@ -68,6 +70,7 @@
   var errBox = document.getElementById('w2err');
   var msgEl = document.getElementById('w2msg');
   var listEl = document.getElementById('w2list');
+  var countEl = document.getElementById('w2count');
   var settled = false;
 
   function esc(t) {
@@ -82,6 +85,8 @@
       (code ? '<div style="opacity:.75;font-weight:600;margin-top:4px">' + esc(code) + '</div>' : '');
   }
   function say(html) {
+    if (errBox) errBox.style.display = 'none';   /* نتيجة حقيقية وصلت — نشيل أي رسالة مؤقتة */
+    if (countEl) countEl.style.display = 'none';
     listEl.style.display = 'none';
     msgEl.style.display = 'block';
     msgEl.innerHTML = html;
@@ -144,6 +149,7 @@
       }
       return db.collection('users').orderBy('createdAt', 'desc').limit(200).get().then(function (qs) {
         settled = true;
+        if (errBox) errBox.style.display = 'none';
         if (!qs.size) { say('<div class="w2-empty">مفيش حسابات مسجلة لسه.</div>'); return; }
         var rows = [];
         qs.forEach(function (d) {
@@ -158,8 +164,9 @@
         });
         listEl.innerHTML = rows.join('');
         listEl.style.display = 'block';
-        msgEl.style.display = 'block';
-        msgEl.innerHTML = '<span class="w2-chip">' + qs.size + ' حساب</span>';
+        msgEl.style.display = 'none';
+        countEl.style.display = 'block';
+        countEl.innerHTML = '<span class="w2-chip">' + qs.size + ' حساب</span>';
       });
     }).catch(function (e) {
       settled = true;
