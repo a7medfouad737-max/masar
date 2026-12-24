@@ -256,7 +256,7 @@
         <div class="hc-top">
           <div class="hc-hi">
             <p class="kicker">أهلًا أحمد</p>
-            <div class="hc-date">${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</div>
+            <div class="hc-date">${new Date().toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' })}</div>
           </div>
           ${ringHTML(term, 84)}
         </div>
@@ -1879,6 +1879,31 @@
       <span class="wr-x">${a}</span>
       ${c ? `<span class="wr-c">${c}</span>` : ''}</a>`;
   }
+
+  /* الشرح لازم يبان دايمًا حتى لو أنيميشن الظهور متوقف (شاشات بتوقف الأنيميشن) */
+  try {
+    const st = document.createElement('style');
+    st.textContent = '.explain{animation:none!important;opacity:1!important}'+'.fr{vertical-align:middle!important}'+'.eqline{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.3em;vertical-align:middle;max-width:100%}'+'.eqline>*{vertical-align:middle}';
+    document.head.appendChild(st);
+  } catch (e) { }
+
+  /* ---------------- الكسور: سطر المعادلة متوسّط ---------------- */
+  function fixFormulas(root) {
+    try {
+      (root || document).querySelectorAll('.fr').forEach(fr => {
+        const p = fr.parentElement;
+        if (!p || p.dataset.feq) return;
+        if (p.textContent.trim().length > 90) return;
+        const w = document.createElement('span'); w.className = 'eqline';
+        while (p.firstChild) w.appendChild(p.firstChild);
+        p.appendChild(w); p.dataset.feq = '1';
+      });
+    } catch (e) { }
+  }
+  window.MASAR_FIXFR = fixFormulas;
+  [300, 900, 2000, 3500].forEach(t => setTimeout(() => fixFormulas(document), t));
+  document.addEventListener('hashchange', () => setTimeout(() => fixFormulas(document), 600));
+  window.addEventListener('load', () => setTimeout(() => fixFormulas(document), 400));
 
   /* ---------------- boot ---------------- */
   window.FILES = FILES; window.LESSONS = LESSONS; window.SUBJECTS = SUBJECTS;
