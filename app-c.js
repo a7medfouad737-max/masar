@@ -2341,7 +2341,7 @@ document.addEventListener('click', function (e) {
     fetch(PROXY.url, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ token: PROXY.token, device: deviceId(), q: q, passages: passages }),
+      body: JSON.stringify({ token: PROXY.token, device: deviceId(), q: q, lang: (/^(rights|quality)$/.test(res[0].e.subj) ? 'ar' : 'en'), passages: passages }),
       signal: ctl ? ctl.signal : undefined
     }).then(function (r) { return r.json(); })
       .then(function (d) {
