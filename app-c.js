@@ -1934,3 +1934,261 @@ document.addEventListener('click', function (e) {
   var q = e.target && e.target.closest ? e.target.closest('.qa') : null;
   if (q && !q.classList.contains('revealed')) q.classList.add('revealed');
 });
+
+/* ================= مساعد مسار — إجابات من الشرح الموجود بس ================= */
+(function () {
+  if (window.MASAR_ASK) return;
+  var DIAC = /[\u064B-\u0652\u0670\u0640]/g;
+  function norm(s) {
+    return String(s == null ? '' : s).toLowerCase().replace(DIAC, '')
+      .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه')
+      .replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+      .replace(/[^\u0621-\u064A0-9a-z ]+/g, ' ')
+      .replace(/\s+/g, ' ').trim();
+  }
+  var SYN = {
+    'ضغط': 'pressure', 'كليه': 'kidney', 'كلي': 'kidney', 'قلب': 'heart', 'دم': 'blood',
+    'تنفس': 'respiration breathing', 'جهاز': 'system', 'خليه': 'cell', 'خلايا': 'cell',
+    'ميل': 'slope', 'خط': 'line', 'مسافه': 'distance', 'ازاحه': 'displacement',
+    'سرعه': 'speed velocity', 'تعجيل': 'acceleration', 'عجله': 'acceleration', 'قوه': 'force',
+    'طاقه': 'energy', 'شغل': 'work', 'كتله': 'mass', 'كثافه': 'density', 'حجم': 'volume',
+    'حراره': 'heat temperature', 'كهربا': 'electric', 'تيار': 'current', 'جهد': 'voltage',
+    'مقاومه': 'resistance', 'ذره': 'atom', 'جزيء': 'molecule', 'تفاعل': 'reaction',
+    'حمض': 'acid', 'قاعده': 'base', 'محلول': 'solution', 'مول': 'mole', 'تركيز': 'concentration',
+    'جوده': 'quality', 'شوهارت': 'shewhart', 'ديمنج': 'deming', 'باريتو': 'pareto',
+    'حقوق': 'rights', 'انسان': 'human', 'قانون': 'law', 'معاهده': 'treaty', 'امم': 'nations',
+    'عدوي': 'infection', 'ميكروب': 'microbe bacteria', 'مناعه': 'immunity', 'تعقيم': 'sterilization',
+    'عظم': 'bone', 'عضله': 'muscle', 'عصب': 'nerve', 'هضم': 'digestion', 'كبد': 'liver',
+    'فرق': 'difference', 'تعريف': 'definition', 'مثال': 'example', 'سبب': 'cause', 'نتيجه': 'result',
+    'قانون نيوتن': 'newton', 'تسارع': 'acceleration', 'معدل': 'rate', 'نسبه': 'ratio',
+    'كسر': 'fraction', 'معادله': 'equation', 'مساحه': 'area', 'محيط': 'perimeter',
+    'داله': 'function', 'مشتقه': 'derivative', 'تكامل': 'integral', 'زاويه': 'angle',
+    'مثلث': 'triangle', 'دائره': 'circle', 'متجه': 'vector', 'محور': 'axis'
+  };
+  var TYPE = {
+    lead: 'مقدمة', h: 'عنوان', text: 'شرح', defs: 'تعريفات', steps: 'خطوات',
+    cmp: 'مقارنة', warn: 'تحذير مهم', qa: 'سؤال محلول', fig: 'شكل'
+  };
+  var INDEX = null;
+
+  function collect(v, en, ar) {
+    if (v == null) return;
+    if (typeof v === 'string') { en.push(v); return; }
+    if (Array.isArray(v)) { v.forEach(function (x) { collect(x, en, ar); }); return; }
+    if (typeof v === 'object') {
+      Object.keys(v).forEach(function (k) {
+        if (k === 'src' || k === 't' || k === 'eager') return;
+        var isAr = /^(ar|capAr|qAr|exAr|headAr)$/.test(k) || k === 'ansTextAr';
+        if (isAr) collect(v[k], ar, ar); else collect(v[k], en, en);
+      });
+    }
+  }
+  function stripHtml(t) { return String(t).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(); }
+
+  function build() {
+    if (INDEX) return INDEX;
+    INDEX = [];
+    var F = (typeof FILES !== 'undefined' && FILES) || [];
+    var L = (typeof LESSONS !== 'undefined' && LESSONS) || {};
+    var S = (typeof SUBJECTS !== 'undefined' && SUBJECTS) || [];
+    var subjName = {};
+    S.forEach(function (s) { subjName[s.id] = s.name; });
+    F.forEach(function (f) {
+      var les = L[f.id]; if (!les) return;
+      (les.blocks || []).forEach(function (b, i) {
+        var en = [], ar = [];
+        collect(b, en, ar);
+        var enT = stripHtml(en.join(' ')), arT = stripHtml(ar.join(' '));
+        var text = norm(enT + ' ' + arT);
+        if (text.length < 12) return;
+        INDEX.push({
+          fid: f.id, subj: f.subject, sname: subjName[f.subject] || f.subject,
+          title: f.title, type: b.t || 'text', tlabel: TYPE[b.t] || 'شرح',
+          en: enT, ar: arT, text: text, i: i
+        });
+      });
+      (les.quiz || []).forEach(function (q, i) {
+        var en = [], ar = []; collect(q, en, ar);
+        var enT = stripHtml(en.join(' ')), arT = stripHtml(ar.join(' '));
+        INDEX.push({
+          fid: f.id, subj: f.subject, sname: subjName[f.subject] || f.subject,
+          title: f.title, type: 'quiz', tlabel: 'سؤال في الكويز',
+          en: enT, ar: arT, text: norm(enT + ' ' + arT), i: 'q' + i
+        });
+      });
+    });
+    return INDEX;
+  }
+
+  var STOP = { 'ايه':1,'اي':1,'هو':1,'هي':1,'هم':1,'ال':1,'في':1,'من':1,'علي':1,'على':1,'عن':1,'ما':1,'ماذا':1,'يعني':1,
+    'ازاي':1,'ليه':1,'لماذا':1,'اشرح':1,'اشرحلي':1,'قولي':1,'عايز':1,'اعرف':1,'اذكر':1,'وضح':1,'كده':1,'ده':1,'دي':1,
+    'بين':1,'الفرق':1,'فرق':1,'ممكن':1,'لو':1,'سمحت':1,'يا':1,'مع':1,'او':1,'و':1,'ثم':1,'كل':1,'بس':1,'دا':1,
+    'the':1,'a':1,'an':1,'is':1,'are':1,'what':1,'how':1,'why':1,'of':1,'to':1,'in':1,'on':1,'and':1,'for':1,'it':1,'that':1,'this':1,'difference':1,'between':1 };
+  function terms(q) {
+    var n = norm(q), out = {}, raw = n.split(' ').filter(function (w) { return w.length > 1 && !STOP[w]; });
+    if (!raw.length) raw = n.split(' ').filter(function (w) { return w.length > 1; });
+    raw.forEach(function (w) {
+      out[w] = 1;
+      var noAl = w.replace(/^ال/, '');
+      if (noAl.length > 1) out[noAl] = 1;
+      if (SYN[w]) SYN[w].split(' ').forEach(function (e) { out[e] = 1; });
+      if (SYN[noAl]) SYN[noAl].split(' ').forEach(function (e) { out[e] = 1; });
+      Object.keys(SYN).forEach(function (k) { if (SYN[k].split(' ').indexOf(w) >= 0) out[k] = 1; });
+    });
+    return Object.keys(out);
+  }
+
+  function search(q, limit) {
+    var idx = build(), ts = terms(q);
+    if (!ts.length) return [];
+    var scored = [];
+    idx.forEach(function (e) {
+      var sc = 0, hit = 0;
+      for (var i = 0; i < ts.length; i++) {
+        var t = ts[i];
+        if (e.text.indexOf(t) < 0) continue;
+        hit++;
+        sc += 1;
+        if (e.type === 'h') sc += 2.5;
+        if (e.type === 'defs' || e.type === 'qa') sc += 0.8;
+        var cnt = e.text.split(t).length - 1;
+        sc += Math.min(cnt, 4) * 0.25;
+      }
+      if (!hit) return;
+      var need = ts.length >= 2 ? Math.min(2, ts.length) : 1;
+      if (hit < need) return;
+      sc *= (1 + 0.6 * (hit / ts.length));
+      var phrase = ts.join(' ');
+      if (ts.length > 1 && e.text.indexOf(phrase) >= 0) sc *= 1.9;
+      if (e.text.length > 900) sc *= 0.9;
+      if (sc / ts.length < 3.5) return;
+      scored.push({ e: e, sc: sc, hit: hit });
+    });
+    scored.sort(function (a, b) { return b.sc - a.sc; });
+    return scored.slice(0, limit || 3);
+  }
+
+  function ard(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function esc2(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+  function cut(t, n) { t = String(t || ''); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
+
+  var CSS = '.ask-fab{position:fixed;inset-inline-start:14px;bottom:86px;z-index:60;display:flex;align-items:center;gap:7px;'
+    + 'background:#23235B;color:#fff;border:3px solid #151515;border-radius:99px;padding:9px 15px;font:800 13px Tajawal,sans-serif;'
+    + 'box-shadow:4px 4px 0 #151515;cursor:pointer}'
+    + '.ask-fab b{font-size:15px;line-height:1}'
+    + '.ask-sheet{position:fixed;inset:0;z-index:300;display:none;background:rgba(21,21,21,.45)}'
+    + '.ask-sheet.on{display:block}'
+    + '.ask-panel{position:absolute;inset-inline:0;bottom:0;max-height:86vh;padding-bottom:78px;box-sizing:border-box;background:#FFFDF8;border-top:4px solid #151515;'
+    + 'border-radius:20px 20px 0 0;display:flex;flex-direction:column;font-family:Tajawal,sans-serif}'
+    + '.ask-h{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:2px dashed #E4DCCB}'
+    + '.ask-h h3{margin:0;font:900 17px Tajawal,sans-serif;color:#151515}'
+    + '.ask-h span{font-size:11.5px;color:#6B6558}'
+    + '.ask-x{margin-inline-start:auto;border:2px solid #151515;background:#fff;border-radius:10px;width:30px;height:30px;font-weight:900;cursor:pointer}'
+    + '.ask-b{overflow:auto;padding:12px 14px 18px;display:flex;flex-direction:column;gap:10px}'
+    + '.ask-in{display:flex;gap:8px;padding:10px 12px;border-top:2px solid #E4DCCB;background:#FFF6E9}'
+    + '.ask-in input{flex:1;border:2.5px solid #151515;border-radius:12px;padding:10px 12px;font:600 14px Tajawal,sans-serif;background:#fff}'
+    + '.ask-in button{border:2.5px solid #151515;border-radius:12px;background:#D9553A;color:#fff;font:800 13px Tajawal,sans-serif;padding:0 14px;cursor:pointer;box-shadow:3px 3px 0 #151515}'
+    + '.ask-card{background:#fff;border:2.5px solid #151515;border-radius:14px;padding:10px 12px;box-shadow:3px 3px 0 #151515}'
+    + '.ask-src{display:flex;gap:6px;align-items:center;font:800 11.5px Tajawal,sans-serif;color:#6B6558;margin-bottom:6px;flex-wrap:wrap}'
+    + '.ask-src i{font-style:normal;background:#FFF8D8;border:2px solid #151515;border-radius:8px;padding:1px 7px;color:#151515}'
+    + '.ask-card p{margin:0 0 6px;font-size:14px;line-height:1.75;color:#151515}'
+    + '.ask-card p.ar{color:#3A3730}'
+    + '.ask-card a{display:inline-block;margin-top:2px;font:800 12.5px Tajawal,sans-serif;color:#23235B;text-decoration:underline}'
+    + '.ask-q{font:800 14px Tajawal,sans-serif;color:#151515;margin:2px 0 4px}'
+    + '.ask-none{background:#FFF8D8;border:2.5px dashed #151515;border-radius:14px;padding:12px;font:700 13.5px Tajawal,sans-serif;color:#151515}'
+    + '.ask-chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 4px}'
+    + '.ask-chip{border:2px solid #151515;background:#fff;border-radius:99px;padding:4px 10px;font:700 12px Tajawal,sans-serif;cursor:pointer}';
+
+  function inject() {
+    if (document.getElementById('askCss')) return;
+    var st = document.createElement('style'); st.id = 'askCss'; st.textContent = CSS;
+    document.head.appendChild(st);
+  }
+
+  function nextOf(e) {
+    if (typeof e.i !== 'number' || !INDEX) return null;
+    for (var k = 0; k < INDEX.length; k++) {
+      var x = INDEX[k];
+      if (x.fid === e.fid && x.i === e.i + 1) return x;
+    }
+    return null;
+  }
+
+  function cardHTML(r) {
+    var e = r.e;
+    var en = cut(e.en, 420), ar = cut(e.ar, 420);
+    var extra = '';
+    if (e.type === 'h') {
+      var nx = nextOf(e);
+      if (nx) extra = (nx.en ? '<p dir="ltr">' + esc2(cut(nx.en, 340)) + '</p>' : '')
+        + (nx.ar ? '<p class="ar" dir="rtl">' + esc2(cut(nx.ar, 340)) + '</p>' : '');
+    }
+    var q = e.type === 'quiz' ? '<div class="ask-q">' + esc2(cut(e.en.split(' ?')[0], 140)) + '</div>' : '';
+    return '<div class="ask-card">'
+      + '<div class="ask-src"><i>' + esc2(e.tlabel) + '</i><b>' + esc2(e.sname) + '</b> · ' + esc2(e.title) + '</div>'
+      + q
+      + (en ? '<p dir="ltr">' + esc2(en) + '</p>' : '')
+      + (ar ? '<p class="ar" dir="rtl">' + esc2(ar) + '</p>' : '')
+      + extra
+      + '<a href="lesson.html?subject=' + encodeURIComponent(e.subj) + '&id=' + encodeURIComponent(e.fid) + '">افتح الدرس كامل ←</a>'
+      + '</div>';
+  }
+
+  function open() {
+    inject();
+    if (!document.querySelector('.ask-sheet')) {
+      var wrap = document.createElement('div');
+      wrap.className = 'ask-sheet';
+      wrap.innerHTML = '<div class="ask-panel">'
+        + '<div class="ask-h"><h3>اسأل مسار</h3><span>إجابات من الشرح الموجود بس</span>'
+        + '<button class="ask-x" aria-label="اقفل">✕</button></div>'
+        + '<div class="ask-b" id="askBody">'
+        + '<div class="ask-none">اكتب سؤالك بالعربي أو بالإنجليزي، وأنا أجبلك المقطع من الشرح نفسه مع اسم المادة والمحاضرة.</div>'
+        + '<div class="ask-chips">'
+        + '<button class="ask-chip">الفرق بين المسافة والإزاحة</button>'
+        + '<button class="ask-chip">ايه هو ال nephron</button>'
+        + '<button class="ask-chip">ميل الخط المستقيم</button>'
+        + '<button class="ask-chip">شوهارت وديمنج</button>'
+        + '</div></div>'
+        + '<div class="ask-in"><input id="askInput" placeholder="اكتب سؤالك…" autocomplete="off"><button id="askGo">اسأل</button></div>'
+        + '</div>';
+      document.body.appendChild(wrap);
+      wrap.querySelector('.ask-x').onclick = function () { wrap.classList.remove('on'); };
+      wrap.onclick = function (ev) { if (ev.target === wrap) wrap.classList.remove('on'); };
+      var go = function (q) {
+        var body = document.getElementById('askBody');
+        var res = search(q, 3);
+        if (!res.length) {
+          body.innerHTML = '<div class="ask-none">مفيش في الشرح المكتوب على مسار حاجة عن «' + esc2(q) + '».<br>جرّب كلمة تانية أو صيغة إنجليزي.</div>';
+          return;
+        }
+        body.innerHTML = '<div class="ask-none" style="background:#DFF6EE">لقيت ' + ard(res.length) + (res.length === 1 ? ' مقطع' : ' مقاطع') + ' في الشرح:</div>'
+          + res.map(cardHTML).join('');
+      };
+      wrap.querySelector('#askGo').onclick = function () {
+        var v = wrap.querySelector('#askInput').value.trim();
+        if (v) go(v);
+      };
+      wrap.querySelector('#askInput').onkeydown = function (ev) { if (ev.key === 'Enter') wrap.querySelector('#askGo').click(); };
+      wrap.querySelectorAll('.ask-chip').forEach(function (c) {
+        c.onclick = function () { wrap.querySelector('#askInput').value = c.textContent; go(c.textContent); };
+      });
+    }
+    document.querySelector('.ask-sheet').classList.add('on');
+    setTimeout(function () { var i = document.getElementById('askInput'); if (i) i.focus(); }, 60);
+  }
+
+  function mount() {
+    if (document.querySelector('.ask-fab')) return;
+    inject();
+    var b = document.createElement('button');
+    b.className = 'ask-fab'; b.type = 'button';
+    b.innerHTML = '<b>💬</b> اسأل مسار';
+    b.onclick = open;
+    document.body.appendChild(b);
+  }
+
+  window.MASAR_ASK = { search: search, open: open, build: build };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
+  else setTimeout(mount, 400);
+})();
