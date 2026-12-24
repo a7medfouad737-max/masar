@@ -88,7 +88,7 @@
     if (!root) return;
     if (root.nodeType === 3) { doText(root); return; }
     if (root.nodeType !== 1) return;
-    if (SKIP.test(root.tagName) || (root.classList && root.classList.contains('auth-gate'))) return;
+    if (SKIP.test(root.tagName) || (root.classList && (root.classList.contains('auth-gate') || root.classList.contains('acc-bar')))) return;
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
     while ((n = w.nextNode())) doText(n);
   }
@@ -216,8 +216,8 @@
     });
   };
   var ERR = {
-    'auth/email-already-in-use': 'الاسم ده محجوز، اختار اسم تاني.',
-    'auth/invalid-email': 'الاسم فيه حروف مش مسموحة.',
+    'auth/email-already-in-use': 'اسم الدخول ده محجوز، اختار اسم تاني.',
+    'auth/invalid-email': 'اسم الدخول فيه حروف مش مسموحة.',
     'auth/weak-password': 'الباسورد ضعيف — ٦ حروف على الأقل.',
     'auth/wrong-password': 'الاسم أو الباسورد غلط.',
     'auth/user-not-found': 'الاسم أو الباسورد غلط.',
@@ -235,9 +235,10 @@
       '<div class="auth-card">' +
         '<div class="auth-mark">م</div>' +
         '<h1 class="auth-title">مسار</h1>' +
-        '<p class="auth-lead" id="auLead">اعمل حسابك — اسمك وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.</p>' +
+        '<p class="auth-lead" id="auLead">اعمل حسابك — اسم دخول وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.</p>' +
         '<form id="authForm" novalidate>' +
-          '<label class="auth-f"><span>الاسم</span><input id="auName" type="text" autocomplete="username" placeholder="اسمك على الموقع" autocapitalize="off"></label>' +
+          '<label class="auth-f" id="auUserw"><span>اسم الدخول</span><input id="auUser" type="text" autocomplete="username" placeholder="من غير مسافات — مثال: ahmed" autocapitalize="off"></label>' +
+          '<label class="auth-f" id="auDispw"><span>اسمك اللي بيظهر</span><input id="auDisplay" type="text" placeholder="زي ما تحب — مثال: أحمد فؤاد"></label>' +
           '<label class="auth-f"><span>الباسورد</span><input id="auPass" type="password" autocomplete="new-password" placeholder="••••••"></label>' +
           '<label class="auth-f" id="auPass2w"><span>الباسورد تاني</span><input id="auPass2" type="password" autocomplete="new-password" placeholder="••••••"></label>' +
           '<div class="auth-g" id="auGw"><span>النوع</span>' +
@@ -265,9 +266,10 @@
       mode = m;
       var signup = mode === 'signup';
       el.querySelector('#auLead').textContent = signup
-        ? 'اعمل حسابك — اسمك وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.'
-        : 'أهلاً تاني — اكتب اسمك والباسورد.';
+        ? 'اعمل حسابك — اسم دخول وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.'
+        : 'أهلاً تاني — اكتب اسم الدخول والباسورد.';
       el.querySelector('#auPass2w').style.display = signup ? '' : 'none';
+      el.querySelector('#auDispw').style.display = signup ? '' : 'none';
       el.querySelector('#auGw').style.display = signup ? '' : 'none';
       el.querySelector('#auGo').textContent = signup ? 'اعمل الحساب' : 'دخول';
       el.querySelector('#auSwitch').textContent = signup ? 'عندك حساب؟ ادخل' : 'معندكش حساب؟ اعمل واحد';
@@ -282,19 +284,21 @@
     el.querySelector('#authForm').addEventListener('submit', function (ev) {
       ev.preventDefault();
       var err = el.querySelector('#auErr'), go = el.querySelector('#auGo');
-      var name = el.querySelector('#auName').value.trim();
+      var user = el.querySelector('#auUser').value.trim();
+      var disp = (el.querySelector('#auDisplay').value || '').trim() || user;
       var pw = el.querySelector('#auPass').value;
       err.textContent = '';
       if (mode === 'signup') {
-        if (!/^[\u0621-\u064Aa-zA-Z0-9._-]{2,20}$/.test(name)) { err.textContent = 'الاسم من ٢ لـ ٢٠ حرف، من غير مسافات أو رموز غريبة.'; return; }
+        if (!/^[\u0621-\u064Aa-zA-Z0-9._-]{2,20}$/.test(user)) { err.textContent = 'اسم الدخول من ٢ لـ ٢٠ حرف، من غير مسافات أو رموز غريبة.'; return; }
+        if (disp.length < 1 || disp.length > 40) { err.textContent = 'اكتب اسمك اللي هيظهر على الموقع (لحد ٤٠ حرف).'; return; }
         if (pw.length < 6) { err.textContent = 'الباسورد ٦ حروف على الأقل.'; return; }
         if (pw !== el.querySelector('#auPass2').value) { err.textContent = 'الباسوردين مش زي بعض.'; return; }
         go.disabled = true; go.textContent = '...';
-        auth.createUserWithEmailAndPassword(email(name), pw).then(function (cred) {
+        auth.createUserWithEmailAndPassword(email(user), pw).then(function (cred) {
           var u = cred.user;
-          return u.updateProfile({ displayName: name }).then(function () {
+          return u.updateProfile({ displayName: disp }).then(function () {
             return db.collection('users').doc(u.uid).set({
-              name: name, username: name.toLowerCase(), gender: gender, role: 'student',
+              name: disp, username: user.toLowerCase(), gender: gender, role: 'student',
               createdAt: firebase.firestore.FieldValue.serverTimestamp(),
               lastSeen: firebase.firestore.FieldValue.serverTimestamp(),
               progress: {}
@@ -305,20 +309,20 @@
               var old = getRaw(k);
               if (old && !getRaw(k + '@' + u.uid)) setRaw(k + '@' + u.uid, old);
             });
-            return afterLogin({ uid: u.uid, name: name, username: name.toLowerCase(), gender: gender });
+            return afterLogin({ uid: u.uid, name: disp, username: user.toLowerCase(), gender: gender });
           }).then(function () {
             db.collection('users').doc(u.uid).set({ progress: pack() }, { merge: true }).catch(function () { });
             location.reload();
           });
         }).catch(function (e) { err.textContent = ERR[e.code] || 'حصلت مشكلة، جرب تاني.'; go.disabled = false; go.textContent = 'اعمل الحساب'; });
       } else {
-        if (!name || !pw) { err.textContent = 'اكتب الاسم والباسورد.'; return; }
+        if (!user || !pw) { err.textContent = 'اكتب اسم الدخول والباسورد.'; return; }
         go.disabled = true; go.textContent = '...';
-        auth.signInWithEmailAndPassword(email(name), pw).then(function (cred) {
+        auth.signInWithEmailAndPassword(email(user), pw).then(function (cred) {
           var u = cred.user;
           return db.collection('users').doc(u.uid).get().then(function (snap) {
             var d = snap.exists ? snap.data() : {};
-            return afterLogin({ uid: u.uid, name: d.name || u.displayName || name, username: d.username || name.toLowerCase(), gender: d.gender || 'm', role: d.role || 'student' });
+            return afterLogin({ uid: u.uid, name: d.name || u.displayName || user, username: d.username || user.toLowerCase(), gender: d.gender || 'm', role: d.role || 'student' });
           }).then(function () { location.reload(); });
         }).catch(function (e) { err.textContent = ERR[e.code] || 'الاسم أو الباسورد غلط.'; go.disabled = false; go.textContent = 'دخول'; });
       }
@@ -330,7 +334,7 @@
     if (document.querySelector('.acc-bar')) return;
     var bar = document.createElement('div');
     bar.className = 'acc-bar';
-    bar.innerHTML = '<span class="acc-n">' + esc(cached.name || '') + '</span>' +
+    bar.innerHTML = '<button type="button" class="acc-n" id="accName" title="عدّل اسمك">' + esc(cached.name || '') + '</button>' +
       '<button type="button" class="acc-g" id="accGender">' + (G === 'f' ? 'أنثى' : 'ذكر') + '</button>' +
       '<button type="button" class="acc-o" id="accOut">خروج</button>';
     document.body.appendChild(bar);
@@ -338,6 +342,23 @@
       try { auth && auth.signOut(); } catch (e) { }
       delRaw(A_KEY);
       location.reload();
+    });
+    bar.querySelector('#accName').addEventListener('click', function () {
+      var cur = cached.name || '';
+      bar.innerHTML = '<input class="acc-in" id="accIn" type="text" maxlength="40" value="' + esc(cur) + '">' +
+        '<button type="button" class="acc-g" id="accSave">حفظ</button>' +
+        '<button type="button" class="acc-o" id="accCancel">إلغاء</button>';
+      var inp = bar.querySelector('#accIn');
+      inp.focus(); try { inp.select(); } catch (e) { }
+      bar.querySelector('#accCancel').addEventListener('click', function () { location.reload(); });
+      bar.querySelector('#accSave').addEventListener('click', function () {
+        var v = inp.value.trim();
+        if (v.length < 1) { inp.value = cur; return; }
+        cached.name = v;
+        setRaw(A_KEY, JSON.stringify(cached));
+        if (db && uid) db.collection('users').doc(uid).set({ name: v }, { merge: true }).catch(function () { });
+        location.reload();
+      });
     });
     bar.querySelector('#accGender').addEventListener('click', function () {
       var g = G === 'f' ? 'm' : 'f';
