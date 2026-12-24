@@ -4228,7 +4228,7 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "Both materials reach a common final mixture temperature (T_mixture) where Heat Released = Heat Absorbed",
+     "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed",
      "الاتنين يوصلوا لدرجة حرارة نهائية واحدة (حرارة الخليط) والحرارة المنطلقة = الحرارة الممتصة"
     ],
     [
@@ -4259,58 +4259,58 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "m_metal × c_metal × (T_metal − T_mixture) = m_water × c_water × (T_mixture − T_water)",
+     "m<sub>metal</sub> × c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mixture</sub>) = m<sub>water</sub> × c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>water</sub>)",
      "حرارة المعدن = حرارة المية: كتلة × c × فرق الحرارة في كل ناحية"
     ],
     [
      "B",
-     "m_metal × c_metal × T_metal = m_water × c_water × T_water",
+     "m<sub>metal</sub> × c<sub>metal</sub> × T<sub>metal</sub> = m<sub>water</sub> × c<sub>water</sub> × T<sub>water</sub>",
      "كتلة المعدن × c × حرارته = كتلة المية × c × حرارتها"
     ],
     [
      "C",
-     "c_metal × (T_metal − T_water) = c_water × (T_mixture − T_metal)",
+     "c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>water</sub>) = c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>metal</sub>)",
      "c المعدن × (حرارة المعدن − حرارة المية) = c المية × (حرارة الخليط − حرارة المعدن)"
     ],
     [
      "D",
-     "m_metal × m_water = c_metal × c_water × T_mixture",
+     "m<sub>metal</sub> × m<sub>water</sub> = c<sub>metal</sub> × c<sub>water</sub> × T<sub>mixture</sub>",
      "كتلة المعدن × كتلة المية = c المعدن × c المية × حرارة الخليط"
     ]
    ],
    "a": "A",
-   "ex": "Metal side is m·c·(T_metal − T_mix) and water side is m·c·(T_mix − T_water): give equals take.",
+   "ex": "Metal side is m·c·(T<sub>metal</sub> − T<sub>mix</sub>) and water side is m·c·(T<sub>mix</sub> − T<sub>water</sub>): give equals take.",
    "exAr": "ناحية المعدن: كتلة × c × (حرارة المعدن − حرارة الخليط)، وناحية المية: كتلة × c × (حرارة الخليط − حرارة المية)."
   },
   {
    "t": "qa",
    "n": 3,
-   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c_metal)?",
-   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c_metal) صح؟",
+   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
+   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
    "opts": [
     [
      "A",
-     "c_metal = c_water × (m_water / m_metal) × [(T_mixture − T_water) / (T_metal − T_mixture)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
      "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)"
     ],
     [
      "B",
-     "c_metal = c_water × (m_metal / m_water) × [(T_metal − T_water) / T_mixture]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
      "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط"
     ],
     [
      "C",
-     "c_metal = (m_water / m_metal) × (T_mixture / T_water)",
+     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
      "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)"
     ],
     [
      "D",
-     "c_metal = c_water × (T_metal − T_water) / (T_mixture − T_water)",
+     "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)",
      "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
     ]
    ],
    "a": "A",
-   "ex": "Divide the heat balance by m_metal × (T_metal − T_mix): the metal's own c is alone on the left.",
+   "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
    "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية."
   },
   {
@@ -4347,8 +4347,8 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 5,
-   "q": "What is the standard theoretical specific heat capacity of liquid water (c_water)?",
-   "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c_water)؟",
+   "q": "What is the standard theoretical specific heat capacity of liquid water (c<sub>water</sub>)?",
+   "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c<sub>water</sub>)؟",
    "opts": [
     [
      "A",
@@ -4372,7 +4372,7 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
+   "ex": "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
    "exAr": "السعة الحرارية للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن). و0.385 دي بتاعة النحاس و9.81 دي عجلة الجاذبية."
   },
   {
@@ -4409,7 +4409,7 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 7,
-   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T_mixture − T_water)?",
+   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T<sub>mixture</sub> − T<sub>water</sub>)?",
    "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
    "opts": [
     [
@@ -4471,7 +4471,7 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 9,
-   "q": "If water mass (m_water) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T_mixture − T_water) will:",
+   "q": "If water mass (m<sub>water</sub>) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T<sub>mixture</sub> − T<sub>water</sub>) will:",
    "qAr": "لو ضاعفنا كتلة المية في المسعر مع تثبيت كتلة المعدن ودرجات الحرارة الأولية، ارتفاع حرارة المية هيبقى:",
    "opts": [
     [
@@ -4496,7 +4496,7 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m_water × c_water × rise).",
+   "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m<sub>water</sub> × c<sub>water</sub> × rise).",
    "exAr": "نفس الحرارة بتسخّن ضعف كمية المية، فالارتفاع يبقى النص، لأن الممتص = كتلة المية × c × الارتفاع."
   },
   {
@@ -5032,13 +5032,13 @@ const LESSONS = {
    ],
    "rows": [
     [
-     "m·c·(T_metal − T_mix) = m·c·(T_mix − T_water)",
+     "m·c·(T<sub>metal</sub> − T<sub>mix</sub>) = m·c·(T<sub>mix</sub> − T<sub>water</sub>)",
      "Heat balance in the calorimeter",
      "اتزان الحرارة في المسعر",
      "حرارة المعدن = حرارة المية"
     ],
     [
-     "c_metal = c_water × (m_water / m_metal) × [(T_mix − T_water) / (T_metal − T_mix)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mix</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mix</sub>)]",
      "Solve for the metal",
      "حل المعادلة للمعدن",
      "c المعدن لوحدها في ناحية"
@@ -5225,7 +5225,7 @@ const LESSONS = {
     "0.45"
    ],
    "a": 2,
-   "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K).",
+   "ex": "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K).",
    "exAr": "c للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن)."
   },
   {
@@ -5377,7 +5377,7 @@ const LESSONS = {
     "المية 250 جم والمعدن 60 جم"
    ],
    "a": 2,
-   "ex": "150 g of water in the calorimeter, 60 g for each metal block, and c_water = 4.2.",
+   "ex": "150 g of water in the calorimeter, 60 g for each metal block, and c<sub>water</sub> = 4.2.",
    "exAr": "150 جم مية في المسعر و60 جم لكل قطعة معدن، وc للمية 4.2."
   },
   {
@@ -6543,11 +6543,11 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Metal side: m_metal × c_metal × (T_metal − T_mix)",
+     "Metal side: m<sub>metal</sub> × c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>)",
      "ناحية المعدن: الكتلة × c × (حرارة المعدن − حرارة الخليط)"
     ],
     [
-     "Water side: m_water × c_water × (T_mix − T_water)",
+     "Water side: m<sub>water</sub> × c<sub>water</sub> × (T<sub>mix</sub> − T<sub>water</sub>)",
      "ناحية المية: الكتلة × c × (حرارة الخليط − حرارة المية)"
     ],
     [
@@ -6555,7 +6555,7 @@ const LESSONS = {
      "مفيش حرارة تهرب، فالناحيتين متساويتين"
     ],
     [
-     "Divide by the metal mass and its drop and c_metal is alone",
+     "Divide by the metal mass and its drop and c<sub>metal</sub> is alone",
      "اقسم على كتلة المعدن وانخفاض حرارته تفضل c المعدن لوحدها"
     ]
    ]
@@ -6570,7 +6570,7 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "c_water",
+     "c<sub>water</sub>",
      "سعة المية",
      "4.2 J/(g·°C), the reference value",
      "4.2 جول/(جم·°C)، القيمة المرجعية"
@@ -6584,13 +6584,13 @@ const LESSONS = {
     [
      "The temperatures",
      "درجات الحرارة",
-     "T_metal ≈ 100 °C, T_water is the room, T_mix is the peak",
+     "T<sub>metal</sub> ≈ 100 °C, T<sub>water</sub> is the room, T<sub>mix</sub> is the peak",
      "حرارة المعدن حوالي 100، والمية حرارة الأوضة، والخليط هي القمة"
     ],
     [
      "The working form",
      "الصيغة العملية",
-     "c_metal = 10.5 × (water rise ÷ metal drop)",
+     "c<sub>metal</sub> = 10.5 × (water rise ÷ metal drop)",
      "c المعدن = 10.5 × (ارتفاع المية ÷ انخفاض المعدن)"
     ],
     [
@@ -6613,7 +6613,7 @@ const LESSONS = {
      "صبّ 150 جم مية بحرارة الأوضة واقفل المسعر"
     ],
     [
-     "Record T_water until it stays flat for 100 seconds",
+     "Record T<sub>water</sub> until it stays flat for 100 seconds",
      "سجّل حرارة المية لحد ما تثبت 100 ثانية"
     ],
     [
@@ -6621,7 +6621,7 @@ const LESSONS = {
      "غطّس القطعة السخنة، اقفل الغطا، وقلّب بهدوء"
     ],
     [
-     "Record T_mix at the peak, then repeat with fresh water",
+     "Record T<sub>mix</sub> at the peak, then repeat with fresh water",
      "سجّل حرارة الخليط عند القمة، وكرر بمية جديدة"
     ]
    ]
@@ -6644,7 +6644,7 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "Both materials reach a common final mixture temperature (T_mixture) where Heat Released = Heat Absorbed",
+     "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed",
      "الاتنين يوصلوا لدرجة حرارة نهائية واحدة (حرارة الخليط) والحرارة المنطلقة = الحرارة الممتصة"
     ],
     [
@@ -6681,7 +6681,7 @@ const LESSONS = {
      "ده الشرط: الحرارة المنطلقة = الحرارة الممتصة."
     ]
    ],
-   "ansText": "Both materials reach a common final mixture temperature (T_mixture) where Heat Released = Heat Absorbed"
+   "ansText": "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed"
   },
   {
    "t": "qa",
@@ -6691,36 +6691,36 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "m_metal × c_metal × (T_metal − T_mixture) = m_water × c_water × (T_mixture − T_water)",
+     "m<sub>metal</sub> × c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mixture</sub>) = m<sub>water</sub> × c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>water</sub>)",
      "حرارة المعدن = حرارة المية: كتلة × c × فرق الحرارة في كل ناحية"
     ],
     [
      "B",
-     "m_metal × c_metal × T_metal = m_water × c_water × T_water",
+     "m<sub>metal</sub> × c<sub>metal</sub> × T<sub>metal</sub> = m<sub>water</sub> × c<sub>water</sub> × T<sub>water</sub>",
      "كتلة المعدن × c × حرارته = كتلة المية × c × حرارتها"
     ],
     [
      "C",
-     "c_metal × (T_metal − T_water) = c_water × (T_mixture − T_metal)",
+     "c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>water</sub>) = c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>metal</sub>)",
      "c المعدن × (حرارة المعدن − حرارة المية) = c المية × (حرارة الخليط − حرارة المعدن)"
     ],
     [
      "D",
-     "m_metal × m_water = c_metal × c_water × T_mixture",
+     "m<sub>metal</sub> × m<sub>water</sub> = c<sub>metal</sub> × c<sub>water</sub> × T<sub>mixture</sub>",
      "كتلة المعدن × كتلة المية = c المعدن × c المية × حرارة الخليط"
     ]
    ],
    "a": "A",
-   "ex": "Metal side is m·c·(T_metal − T_mix) and water side is m·c·(T_mix − T_water): give equals take.",
+   "ex": "Metal side is m·c·(T<sub>metal</sub> − T<sub>mix</sub>) and water side is m·c·(T<sub>mix</sub> − T<sub>water</sub>): give equals take.",
    "exAr": "ناحية المعدن: كتلة × c × (حرارة المعدن − حرارة الخليط)، وناحية المية: كتلة × c × (حرارة الخليط − حرارة المية).",
    "given": "no heat loss",
    "steps": [
     [
-     "Metal side: mass × c × (T_metal − T_mix).",
+     "Metal side: mass × c × (T<sub>metal</sub> − T<sub>mix</sub>).",
      "ناحية المعدن: الكتلة × c × (حرارة المعدن − حرارة الخليط)."
     ],
     [
-     "Water side: mass × c × (T_mix − T_water).",
+     "Water side: mass × c × (T<sub>mix</sub> − T<sub>water</sub>).",
      "ناحية المية: الكتلة × c × (حرارة الخليط − حرارة المية)."
     ],
     [
@@ -6728,37 +6728,37 @@ const LESSONS = {
      "مفيش فقد للمحيط، فالناحيتين متساويتين."
     ]
    ],
-   "ansText": "m_metal × c_metal × (T_metal − T_mixture) = m_water × c_water × (T_mixture − T_water)"
+   "ansText": "m<sub>metal</sub> × c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mixture</sub>) = m<sub>water</sub> × c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>water</sub>)"
   },
   {
    "t": "qa",
    "n": 3,
-   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c_metal)?",
-   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c_metal) صح؟",
+   "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
+   "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
    "opts": [
     [
      "A",
-     "c_metal = c_water × (m_water / m_metal) × [(T_mixture − T_water) / (T_metal − T_mixture)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
      "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)"
     ],
     [
      "B",
-     "c_metal = c_water × (m_metal / m_water) × [(T_metal − T_water) / T_mixture]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
      "c المعدن = c المية × (كتلة المعدن ÷ كتلة المية) × (حرارة المعدن − حرارة المية) ÷ حرارة الخليط"
     ],
     [
      "C",
-     "c_metal = (m_water / m_metal) × (T_mixture / T_water)",
+     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
      "c المعدن = (كتلة المية ÷ كتلة المعدن) × (حرارة الخليط ÷ حرارة المية)"
     ],
     [
      "D",
-     "c_metal = c_water × (T_metal − T_water) / (T_mixture − T_water)",
+     "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)",
      "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
     ]
    ],
    "a": "A",
-   "ex": "Divide the heat balance by m_metal × (T_metal − T_mix): the metal's own c is alone on the left.",
+   "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
    "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية.",
    "given": "m, c, T for metal and water",
    "steps": [
@@ -6771,11 +6771,11 @@ const LESSONS = {
      "اقسم على كتلة المعدن وعلى انخفاض حرارته."
     ],
     [
-     "c_metal is left alone on one side.",
+     "c<sub>metal</sub> is left alone on one side.",
      "تفضل c المعدن لوحدها في ناحية."
     ]
    ],
-   "ansText": "c_metal = c_water × (m_water / m_metal) × [(T_mixture − T_water) / (T_metal − T_mixture)]"
+   "ansText": "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]"
   },
   {
    "t": "qa",
@@ -6823,8 +6823,8 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 5,
-   "q": "What is the standard theoretical specific heat capacity of liquid water (c_water)?",
-   "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c_water)؟",
+   "q": "What is the standard theoretical specific heat capacity of liquid water (c<sub>water</sub>)?",
+   "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c<sub>water</sub>)؟",
    "opts": [
     [
      "A",
@@ -6848,7 +6848,7 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
+   "ex": "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
    "exAr": "السعة الحرارية للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن). و0.385 دي بتاعة النحاس و9.81 دي عجلة الجاذبية.",
    "given": "water",
    "steps": [
@@ -6857,7 +6857,7 @@ const LESSONS = {
      "المية هي المادة المرجعية في التجربة دي."
     ],
     [
-     "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K).",
+     "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K).",
      "c للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن)."
     ],
     [
@@ -6913,7 +6913,7 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 7,
-   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T_mixture − T_water)?",
+   "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T<sub>mixture</sub> − T<sub>water</sub>)?",
    "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
    "opts": [
     [
@@ -7003,7 +7003,7 @@ const LESSONS = {
   {
    "t": "qa",
    "n": 9,
-   "q": "If water mass (m_water) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T_mixture − T_water) will:",
+   "q": "If water mass (m<sub>water</sub>) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T<sub>mixture</sub> − T<sub>water</sub>) will:",
    "qAr": "لو ضاعفنا كتلة المية في المسعر مع تثبيت كتلة المعدن ودرجات الحرارة الأولية، ارتفاع حرارة المية هيبقى:",
    "opts": [
     [
@@ -7028,16 +7028,16 @@ const LESSONS = {
     ]
    ],
    "a": "A",
-   "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m_water × c_water × rise).",
+   "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m<sub>water</sub> × c<sub>water</sub> × rise).",
    "exAr": "نفس الحرارة بتسخّن ضعف كمية المية، فالارتفاع يبقى النص، لأن الممتص = كتلة المية × c × الارتفاع.",
-   "given": "m_water × 2",
+   "given": "m<sub>water</sub> × 2",
    "steps": [
     [
      "The metal gives the same heat either way.",
      "المعدن بيدّي نفس الحرارة في الحالتين."
     ],
     [
-     "Q = m_water × c_water × rise, so the rise is Q divided by m_water.",
+     "Q = m<sub>water</sub> × c<sub>water</sub> × rise, so the rise is Q divided by m<sub>water</sub>.",
      "الحرارة = كتلة المية × c × الارتفاع، فالارتفاع = الحرارة مقسومة على كتلة المية."
     ],
     [
@@ -7982,7 +7982,7 @@ const LESSONS = {
    "rows": [
     [
      "Section 1",
-     "c_water 4.2 · water 150 g · metal 60 g · T_metal ≈ 100 °C · Al 0.90, Fe 0.45, brass 0.385",
+     "c<sub>water</sub> 4.2 · water 150 g · metal 60 g · T<sub>metal</sub> ≈ 100 °C · Al 0.90, Fe 0.45, brass 0.385",
      "السكشن 1",
      "سعة المية 4.2 · مية 150 جم · معدن 60 جم · المعدن 100 درجة · ألومنيوم 0.90 وحديد 0.45 ونحاس 0.385"
     ],
@@ -8009,13 +8009,13 @@ const LESSONS = {
    "t": "defs",
    "items": [
     [
-     "m_metal",
+     "m<sub>metal</sub>",
      "كتلة المعدن",
      "mass of the metal block · g (60 g)",
      "كتلة قطعة المعدن · بالجرام (60 جم)"
     ],
     [
-     "m_water",
+     "m<sub>water</sub>",
      "كتلة المية",
      "mass of the water in the calorimeter · g (150 g)",
      "كتلة المية في المسعر · بالجرام (150 جم)"
@@ -8027,7 +8027,7 @@ const LESSONS = {
      "السعة الحرارية النوعية · جول/(جم·°C) أو جول/(كجم·كلفن)"
     ],
     [
-     "T_metal, T_water, T_mix",
+     "T<sub>metal</sub>, T<sub>water</sub>, T<sub>mix</sub>",
      "درجات الحرارة",
      "heated metal, initial water, final mixture · °C",
      "المعدن السخن، والمية الأولية، والخليط النهائي · بالدرجة"
@@ -8067,12 +8067,12 @@ const LESSONS = {
  "mistakes": [
   [
    "Adding the temperatures instead of the changes",
-   "The balance uses the metal's drop (T_metal − T_mix) against the water's rise (T_mix − T_water), never the raw temperatures.",
+   "The balance uses the metal's drop (T<sub>metal</sub> − T<sub>mix</sub>) against the water's rise (T<sub>mix</sub> − T<sub>water</sub>), never the raw temperatures.",
    "الاتزان بيستخدم انخفاض المعدن مقابل ارتفاع المية، مش درجات الحرارة نفسها."
   ],
   [
    "Forgetting the factor 2.5",
-   "150 ÷ 60 = 2.5, so c_metal = 4.2 × 2.5 × (water rise ÷ metal drop).",
+   "150 ÷ 60 = 2.5, so c<sub>metal</sub> = 4.2 × 2.5 × (water rise ÷ metal drop).",
    "150 ÷ 60 = 2.5، يبقى c المعدن = 4.2 × 2.5 × (ارتفاع المية ÷ انخفاض المعدن)."
   ],
   [
@@ -8133,7 +8133,7 @@ const LESSONS = {
     "0.45"
    ],
    "a": 2,
-   "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K).",
+   "ex": "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K).",
    "exAr": "c للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن)."
   },
   {
@@ -8285,7 +8285,7 @@ const LESSONS = {
     "المية 60 جم والمعدن 150 جم"
    ],
    "a": 2,
-   "ex": "150 g of water in the calorimeter, 60 g for each metal block, and c_water = 4.2.",
+   "ex": "150 g of water in the calorimeter, 60 g for each metal block, and c<sub>water</sub> = 4.2.",
    "exAr": "150 جم مية في المسعر و60 جم لكل قطعة معدن، وc للمية 4.2."
   },
   {
@@ -20219,7 +20219,7 @@ const LESSONS = {
     [
      "The law with masses",
      "القانون بالكتلتين",
-     "PPM = (mass of solute ÷ mass of solution) × 10^6 · both masses in the same unit",
+     "PPM = (mass of solute ÷ mass of solution) × 10<sup>6</sup> · both masses in the same unit",
      "جزء في المليون = (كتلة المذاب ÷ كتلة المحلول) × مليون · والكتلتين بنفس الوحدة"
     ],
     [
@@ -20255,7 +20255,7 @@ const LESSONS = {
    "rows": [
     [
      "Mass of solute and mass of solution",
-     "PPM = (solute ÷ solution) × 10^6",
+     "PPM = (solute ÷ solution) × 10<sup>6</sup>",
      "كتلة المذاب وكتلة المحلول",
      "اقسم الكتلتين واضرب في مليون"
     ],
@@ -20277,11 +20277,11 @@ const LESSONS = {
    "t": "steps",
    "items": [
     [
-     "Example 1 · 2 mg of salt in 1 kg of solution: 1 kg = 10^6 mg",
+     "Example 1 · 2 mg of salt in 1 kg of solution: 1 kg = 10<sup>6</sup> mg",
      "مثال 1 · 2 مللي جرام ملح في 1 كيلوجرام محلول: الكيلو = مليون مللي جرام"
     ],
     [
-     "PPM = (2 ÷ 10^6) × 10^6 = 2 PPM",
+     "PPM = (2 ÷ 10<sup>6</sup>) × 10<sup>6</sup> = 2 PPM",
      "جزء في المليون = (2 ÷ مليون) × مليون = 2"
     ],
     [
@@ -20421,7 +20421,7 @@ const LESSONS = {
     [
      "PPM",
      "جزء في المليون",
-     "(mass of solute ÷ mass of solution) × 10^6 · or M × molecular weight × 1000 · or N × Eq.Wt × 1000",
+     "(mass of solute ÷ mass of solution) × 10<sup>6</sup> · or M × molecular weight × 1000 · or N × Eq.Wt × 1000",
      "الكتلتين × مليون · أو المولارية × الوزن الجزيئي × 1000 · أو النورمالية × الوزن المكافئ × 1000"
     ],
     [
@@ -23715,7 +23715,7 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "n_i divided by total moles",
+     "n<sub>i</sub> divided by total moles",
      "مولات المكوّن ÷ مجموع المولات"
     ],
     [
@@ -23736,7 +23736,7 @@ const LESSONS = {
    ],
    "a": "A",
    "steps": [],
-   "ansText": "A · n_i divided by total moles",
+   "ansText": "A · n<sub>i</sub> divided by total moles",
    "ex": "Mole fraction = moles of the component over the total moles.",
    "exAr": "الكسر المولي = مولات المكوّن ÷ مجموع مولات كل المكونات."
   },
@@ -23781,17 +23781,17 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "(mass solute / mass mixture) × 10^3",
+     "(mass solute / mass mixture) × 10<sup>3</sup>",
      "النسبة × ١٠³"
     ],
     [
      "B",
-     "(mass solute / mass mixture) × 10^6",
+     "(mass solute / mass mixture) × 10<sup>6</sup>",
      "النسبة × ١٠⁶"
     ],
     [
      "C",
-     "(mass solute / mass mixture) × 10^9",
+     "(mass solute / mass mixture) × 10<sup>9</sup>",
      "النسبة × ١٠⁹"
     ],
     [
@@ -23802,8 +23802,8 @@ const LESSONS = {
    ],
    "a": "B",
    "steps": [],
-   "ansText": "B · (mass solute / mass mixture) × 10^6",
-   "ex": "Parts per million multiplies the mass ratio by 10^6.",
+   "ansText": "B · (mass solute / mass mixture) × 10<sup>6</sup>",
+   "ex": "Parts per million multiplies the mass ratio by 10<sup>6</sup>.",
    "exAr": "جزء في المليون = النسبة × ١٠⁶."
   },
   {
@@ -23814,12 +23814,12 @@ const LESSONS = {
    "opts": [
     [
      "A",
-     "(mass solute / mass mixture) × 10^6",
+     "(mass solute / mass mixture) × 10<sup>6</sup>",
      "النسبة × ١٠⁶"
     ],
     [
      "B",
-     "(mass solute / mass mixture) × 10^9",
+     "(mass solute / mass mixture) × 10<sup>9</sup>",
      "النسبة × ١٠⁹"
     ],
     [
@@ -23835,8 +23835,8 @@ const LESSONS = {
    ],
    "a": "B",
    "steps": [],
-   "ansText": "B · (mass solute / mass mixture) × 10^9",
-   "ex": "Parts per billion multiplies the mass ratio by 10^9.",
+   "ansText": "B · (mass solute / mass mixture) × 10<sup>9</sup>",
+   "ex": "Parts per billion multiplies the mass ratio by 10<sup>9</sup>.",
    "exAr": "جزء في البليون = النسبة × ١٠⁹."
   },
   {
@@ -24602,7 +24602,7 @@ const LESSONS = {
   ],
   [
    "Mixing ppm with ppb",
-   "ppm is 10^6 and ppb is 10^9, so 1 ppm ≈ 1000 ppb.",
+   "ppm is 10<sup>6</sup> and ppb is 10<sup>9</sup>, so 1 ppm ≈ 1000 ppb.",
    "المليوني ١٠⁶ والبليوني ١٠⁹، فـ١ ppm ≈ ١٠٠٠ ppb."
   ],
   [

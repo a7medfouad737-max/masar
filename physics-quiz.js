@@ -13,7 +13,7 @@
     "q": "When a hot metal body is immersed in cold water inside an insulated calorimeter, what is the fundamental theoretical condition for thermal equilibrium?",
     "qAr": "لما جسم معدن سخن يتغطس في مية باردة جوه مسعر معزول، إيه الشرط النظري الأساسي للاتزان الحراري؟",
     "opts": [
-     "Both materials reach a common final mixture temperature (T_mixture) where Heat Released = Heat Absorbed",
+     "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed",
      "Heat released equals the mechanical work done on the container",
      "Water temperature drops until it reaches freezing point",
      "Thermal energy is completely converted into chemical potential energy"
@@ -32,10 +32,10 @@
     "q": "Assuming zero heat loss to the environment or calorimeter body, which mathematical expression represents thermal equilibrium?",
     "qAr": "بافتراض مفيش حرارة بتضيع للمحيط ولا لجسم المسعر، أنهي تعبير رياضي يمثل الاتزان الحراري؟",
     "opts": [
-     "m_metal × c_metal × (T_metal − T_mixture) = m_water × c_water × (T_mixture − T_water)",
-     "m_metal × c_metal × T_metal = m_water × c_water × T_water",
-     "c_metal × (T_metal − T_water) = c_water × (T_mixture − T_metal)",
-     "m_metal × m_water = c_metal × c_water × T_mixture"
+     "m<sub>metal</sub> × c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mixture</sub>) = m<sub>water</sub> × c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>water</sub>)",
+     "m<sub>metal</sub> × c<sub>metal</sub> × T<sub>metal</sub> = m<sub>water</sub> × c<sub>water</sub> × T<sub>water</sub>",
+     "c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>water</sub>) = c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>metal</sub>)",
+     "m<sub>metal</sub> × m<sub>water</sub> = c<sub>metal</sub> × c<sub>water</sub> × T<sub>mixture</sub>"
     ],
     "optAr": [
      "حرارة المعدن = حرارة المية: كتلة × c × فرق الحرارة في كل ناحية",
@@ -44,17 +44,17 @@
      "كتلة المعدن × كتلة المية = c المعدن × c المية × حرارة الخليط"
     ],
     "a": 0,
-    "ex": "Metal side is m·c·(T_metal − T_mix) and water side is m·c·(T_mix − T_water): give equals take.",
+    "ex": "Metal side is m·c·(T<sub>metal</sub> − T<sub>mix</sub>) and water side is m·c·(T<sub>mix</sub> − T<sub>water</sub>): give equals take.",
     "exAr": "ناحية المعدن: كتلة × c × (حرارة المعدن − حرارة الخليط)، وناحية المية: كتلة × c × (حرارة الخليط − حرارة المية)."
    },
    {
-    "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c_metal)?",
-    "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c_metal) صح؟",
+    "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
+    "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
     "opts": [
-     "c_metal = c_water × (m_water / m_metal) × [(T_mixture − T_water) / (T_metal − T_mixture)]",
-     "c_metal = c_water × (m_metal / m_water) × [(T_metal − T_water) / T_mixture]",
-     "c_metal = (m_water / m_metal) × (T_mixture / T_water)",
-     "c_metal = c_water × (T_metal − T_water) / (T_mixture − T_water)"
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
+     "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)"
     ],
     "optAr": [
      "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)",
@@ -63,7 +63,7 @@
      "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
     ],
     "a": 0,
-    "ex": "Divide the heat balance by m_metal × (T_metal − T_mix): the metal's own c is alone on the left.",
+    "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
     "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية."
    },
    {
@@ -86,8 +86,8 @@
     "exAr": "الحرارة اللازمة لتغيير حرارة 1 جم درجة واحدة، ووحدتها J/(g·°C) أو J/(kg·K)."
    },
    {
-    "q": "What is the standard theoretical specific heat capacity of liquid water (c_water)?",
-    "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c_water)؟",
+    "q": "What is the standard theoretical specific heat capacity of liquid water (c<sub>water</sub>)?",
+    "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c<sub>water</sub>)؟",
     "opts": [
      "4.2 J/(g·°C)",
      "1.0 J/(g·°C)",
@@ -101,7 +101,7 @@
      "9.81 جول لكل (جم·°C)"
     ],
     "a": 0,
-    "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
+    "ex": "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
     "exAr": "السعة الحرارية للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن). و0.385 دي بتاعة النحاس و9.81 دي عجلة الجاذبية."
    },
    {
@@ -124,7 +124,7 @@
     "exAr": "الألومنيوم 0.89–0.90 الأعلى، الحديد 0.45–0.46 في النص، والنحاس الأصفر 0.38–0.39 الأقل."
    },
    {
-    "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T_mixture − T_water)?",
+    "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T<sub>mixture</sub> − T<sub>water</sub>)?",
     "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
     "opts": [
      "Directly proportional; higher heat capacity metal stores more energy and causes a larger water temperature rise",
@@ -162,7 +162,7 @@
     "exAr": "0.90 ألومنيوم، 0.45 حديد، 0.38 نحاس أصفر: نفس ترتيب ارتفاع حرارة المية من الأكبر للأصغر."
    },
    {
-    "q": "If water mass (m_water) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T_mixture − T_water) will:",
+    "q": "If water mass (m<sub>water</sub>) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T<sub>mixture</sub> − T<sub>water</sub>) will:",
     "qAr": "لو ضاعفنا كتلة المية في المسعر مع تثبيت كتلة المعدن ودرجات الحرارة الأولية، ارتفاع حرارة المية هيبقى:",
     "opts": [
      "Decrease to approximately half its original value",
@@ -177,7 +177,7 @@
      "يزيد أربع مرات"
     ],
     "a": 0,
-    "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m_water × c_water × rise).",
+    "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m<sub>water</sub> × c<sub>water</sub> × rise).",
     "exAr": "نفس الحرارة بتسخّن ضعف كمية المية، فالارتفاع يبقى النص، لأن الممتص = كتلة المية × c × الارتفاع."
    },
    {
@@ -488,7 +488,7 @@
  },
  "physics-q2": {
   "titleAr": "Circuit Sheet 4 — أسئلة الفيزياء",
-  "detail": "اختبار تفاعلي على شيت الدوائر (١٤ سؤال اختيار من متعدد) — تصحيح فوري ودرجة.",
+  "detail": "اختبار تفاعلي على أسئلة Circuit Sheet 4 (١٤ سؤال اختيار من متعدد) — تصحيح فوري ودرجة.",
   "quiz": [
    {
     "q": "Five resistors form a bridge between terminals A and B, and one central resistor joins the upper and lower nodes. Find the equivalent resistance Req between A and B.",
@@ -766,7 +766,7 @@
     "q": "When a hot metal body is immersed in cold water inside an insulated calorimeter, what is the fundamental theoretical condition for thermal equilibrium?",
     "qAr": "لما جسم معدن سخن يتغطس في مية باردة جوه مسعر معزول، إيه الشرط النظري الأساسي للاتزان الحراري؟",
     "opts": [
-     "Both materials reach a common final mixture temperature (T_mixture) where Heat Released = Heat Absorbed",
+     "Both materials reach a common final mixture temperature (T<sub>mixture</sub>) where Heat Released = Heat Absorbed",
      "Heat released equals the mechanical work done on the container",
      "Water temperature drops until it reaches freezing point",
      "Thermal energy is completely converted into chemical potential energy"
@@ -785,10 +785,10 @@
     "q": "Assuming zero heat loss to the environment or calorimeter body, which mathematical expression represents thermal equilibrium?",
     "qAr": "بافتراض مفيش حرارة بتضيع للمحيط ولا لجسم المسعر، أنهي تعبير رياضي يمثل الاتزان الحراري؟",
     "opts": [
-     "m_metal × c_metal × (T_metal − T_mixture) = m_water × c_water × (T_mixture − T_water)",
-     "m_metal × c_metal × T_metal = m_water × c_water × T_water",
-     "c_metal × (T_metal − T_water) = c_water × (T_mixture − T_metal)",
-     "m_metal × m_water = c_metal × c_water × T_mixture"
+     "m<sub>metal</sub> × c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mixture</sub>) = m<sub>water</sub> × c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>water</sub>)",
+     "m<sub>metal</sub> × c<sub>metal</sub> × T<sub>metal</sub> = m<sub>water</sub> × c<sub>water</sub> × T<sub>water</sub>",
+     "c<sub>metal</sub> × (T<sub>metal</sub> − T<sub>water</sub>) = c<sub>water</sub> × (T<sub>mixture</sub> − T<sub>metal</sub>)",
+     "m<sub>metal</sub> × m<sub>water</sub> = c<sub>metal</sub> × c<sub>water</sub> × T<sub>mixture</sub>"
     ],
     "optAr": [
      "حرارة المعدن = حرارة المية: كتلة × c × فرق الحرارة في كل ناحية",
@@ -797,17 +797,17 @@
      "كتلة المعدن × كتلة المية = c المعدن × c المية × حرارة الخليط"
     ],
     "a": 0,
-    "ex": "Metal side is m·c·(T_metal − T_mix) and water side is m·c·(T_mix − T_water): give equals take.",
+    "ex": "Metal side is m·c·(T<sub>metal</sub> − T<sub>mix</sub>) and water side is m·c·(T<sub>mix</sub> − T<sub>water</sub>): give equals take.",
     "exAr": "ناحية المعدن: كتلة × c × (حرارة المعدن − حرارة الخليط)، وناحية المية: كتلة × c × (حرارة الخليط − حرارة المية)."
    },
    {
-    "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c_metal)?",
-    "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c_metal) صح؟",
+    "q": "Which derived formula correctly calculates the specific heat capacity of the metal (c<sub>metal</sub>)?",
+    "qAr": "أنهي قانون مشتق بيحسب السعة الحرارية النوعية للمعدن (c<sub>metal</sub>) صح؟",
     "opts": [
-     "c_metal = c_water × (m_water / m_metal) × [(T_mixture − T_water) / (T_metal − T_mixture)]",
-     "c_metal = c_water × (m_metal / m_water) × [(T_metal − T_water) / T_mixture]",
-     "c_metal = (m_water / m_metal) × (T_mixture / T_water)",
-     "c_metal = c_water × (T_metal − T_water) / (T_mixture − T_water)"
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>water</sub> / m<sub>metal</sub>) × [(T<sub>mixture</sub> − T<sub>water</sub>) / (T<sub>metal</sub> − T<sub>mixture</sub>)]",
+     "c<sub>metal</sub> = c<sub>water</sub> × (m<sub>metal</sub> / m<sub>water</sub>) × [(T<sub>metal</sub> − T<sub>water</sub>) / T<sub>mixture</sub>]",
+     "c<sub>metal</sub> = (m<sub>water</sub> / m<sub>metal</sub>) × (T<sub>mixture</sub> / T<sub>water</sub>)",
+     "c<sub>metal</sub> = c<sub>water</sub> × (T<sub>metal</sub> − T<sub>water</sub>) / (T<sub>mixture</sub> − T<sub>water</sub>)"
     ],
     "optAr": [
      "c المعدن = c المية × (كتلة المية ÷ كتلة المعدن) × (ارتفاع حرارة المية ÷ انخفاض حرارة المعدن)",
@@ -816,7 +816,7 @@
      "c المعدن = c المية × (حرارة المعدن − حرارة المية) ÷ (حرارة الخليط − حرارة المية)"
     ],
     "a": 0,
-    "ex": "Divide the heat balance by m_metal × (T_metal − T_mix): the metal's own c is alone on the left.",
+    "ex": "Divide the heat balance by m<sub>metal</sub> × (T<sub>metal</sub> − T<sub>mix</sub>): the metal's own c is alone on the left.",
     "exAr": "اقسم معادلة الاتزان على كتلة المعدن × انخفاض حرارته، تفضل c المعدن لوحدها في ناحية."
    },
    {
@@ -839,8 +839,8 @@
     "exAr": "الحرارة اللازمة لتغيير حرارة 1 جم درجة واحدة، ووحدتها J/(g·°C) أو J/(kg·K)."
    },
    {
-    "q": "What is the standard theoretical specific heat capacity of liquid water (c_water)?",
-    "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c_water)؟",
+    "q": "What is the standard theoretical specific heat capacity of liquid water (c<sub>water</sub>)?",
+    "qAr": "إيه القيمة النظرية القياسية للسعة الحرارية النوعية للمية (c<sub>water</sub>)؟",
     "opts": [
      "4.2 J/(g·°C)",
      "1.0 J/(g·°C)",
@@ -854,7 +854,7 @@
      "9.81 جول لكل (جم·°C)"
     ],
     "a": 0,
-    "ex": "c_water = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
+    "ex": "c<sub>water</sub> = 4.2 J/(g·°C) = 4184 J/(kg·K); 0.385 is brass and 9.81 is g.",
     "exAr": "السعة الحرارية للمية = 4.2 جول/(جم·°C) يعني 4184 جول/(كجم·كلفن). و0.385 دي بتاعة النحاس و9.81 دي عجلة الجاذبية."
    },
    {
@@ -877,7 +877,7 @@
     "exAr": "الألومنيوم 0.89–0.90 الأعلى، الحديد 0.45–0.46 في النص، والنحاس الأصفر 0.38–0.39 الأقل."
    },
    {
-    "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T_mixture − T_water)?",
+    "q": "What is the theoretical relationship between a metal's specific heat capacity and the resulting temperature rise in water (T<sub>mixture</sub> − T<sub>water</sub>)?",
     "qAr": "إيه العلاقة النظرية بين السعة الحرارية للمعدن وارتفاع حرارة المية الناتج (حرارة الخليط − حرارة المية)؟",
     "opts": [
      "Directly proportional; higher heat capacity metal stores more energy and causes a larger water temperature rise",
@@ -915,7 +915,7 @@
     "exAr": "0.90 ألومنيوم، 0.45 حديد، 0.38 نحاس أصفر: نفس ترتيب ارتفاع حرارة المية من الأكبر للأصغر."
    },
    {
-    "q": "If water mass (m_water) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T_mixture − T_water) will:",
+    "q": "If water mass (m<sub>water</sub>) inside the calorimeter is doubled while keeping metal mass and initial temperatures constant, the water temperature rise (T<sub>mixture</sub> − T<sub>water</sub>) will:",
     "qAr": "لو ضاعفنا كتلة المية في المسعر مع تثبيت كتلة المعدن ودرجات الحرارة الأولية، ارتفاع حرارة المية هيبقى:",
     "opts": [
      "Decrease to approximately half its original value",
@@ -930,7 +930,7 @@
      "يزيد أربع مرات"
     ],
     "a": 0,
-    "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m_water × c_water × rise).",
+    "ex": "The same heat now warms twice the water, so the rise halves (heat absorbed = m<sub>water</sub> × c<sub>water</sub> × rise).",
     "exAr": "نفس الحرارة بتسخّن ضعف كمية المية، فالارتفاع يبقى النص، لأن الممتص = كتلة المية × c × الارتفاع."
    },
    {

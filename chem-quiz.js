@@ -1414,7 +1414,7 @@
     "q": "Mole fraction of component i is:",
     "qAr": "الكسر المولي للمكوّن i هو:",
     "opts": [
-     "n_i divided by total moles",
+     "n<sub>i</sub> divided by total moles",
      "Mass of solute divided by volume",
      "Moles per litre",
      "Equivalents per litre"
@@ -1452,9 +1452,9 @@
     "q": "The mass-basis expression for ppm is:",
     "qAr": "صيغة ppm على أساس الكتلة هي:",
     "opts": [
-     "(mass solute / mass mixture) × 10^3",
-     "(mass solute / mass mixture) × 10^6",
-     "(mass solute / mass mixture) × 10^9",
+     "(mass solute / mass mixture) × 10<sup>3</sup>",
+     "(mass solute / mass mixture) × 10<sup>6</sup>",
+     "(mass solute / mass mixture) × 10<sup>9</sup>",
      "mass solute × volume"
     ],
     "optAr": [
@@ -1464,15 +1464,15 @@
      "كتلة المذاب × الحجم"
     ],
     "a": 1,
-    "ex": "Parts per million multiplies the mass ratio by 10^6.",
+    "ex": "Parts per million multiplies the mass ratio by 10<sup>6</sup>.",
     "exAr": "جزء في المليون = النسبة × ١٠⁶."
    },
    {
     "q": "The mass-basis expression for ppb is:",
     "qAr": "صيغة ppb على أساس الكتلة هي:",
     "opts": [
-     "(mass solute / mass mixture) × 10^6",
-     "(mass solute / mass mixture) × 10^9",
+     "(mass solute / mass mixture) × 10<sup>6</sup>",
+     "(mass solute / mass mixture) × 10<sup>9</sup>",
      "moles / volume",
      "mass / 100 g"
     ],
@@ -1483,7 +1483,7 @@
      "كتلة ÷ ١٠٠ جم"
     ],
     "a": 1,
-    "ex": "Parts per billion multiplies the mass ratio by 10^9.",
+    "ex": "Parts per billion multiplies the mass ratio by 10<sup>9</sup>.",
     "exAr": "جزء في البليون = النسبة × ١٠⁹."
    },
    {
