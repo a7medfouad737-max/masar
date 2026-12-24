@@ -446,7 +446,10 @@
   var AR_ONLY = { rights: 1, quality: 1 };
   function renderBlocks(L) {
     let n = 0;
-    try { document.body.classList.toggle('arabic-only', !!AR_ONLY[(L && L.subject) || (fileById(L && L.id) || {}).subject]); } catch (e) {}
+    try {
+      var _sid = (L && (L.subject || L.subj)) || new URLSearchParams(location.search).get('subject') || '';
+      document.body.classList.toggle('arabic-only', !!AR_ONLY[_sid]);
+    } catch (e) {}
     return `<div class="reading lv">${L.blocks.map(b => {
       if (b.t === 'lead') return `<div class="lead a1 reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
       if (b.t === 'h') { n++; return `<div class="bh a${(n % 5) + 1} reveal"><span class="bn">${ar(n)}</span><h3><bdi dir="ltr">${b.en}</bdi><small><bdi dir="rtl">${b.ar || ''}</bdi></small></h3></div>`; }
