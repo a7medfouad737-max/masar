@@ -121,69 +121,69 @@ window.MASAR_SUMM = {
       'أسباب الاهتمام بالجودة: تعليمية، واقتصادية، وخارجية، وبشرية.'
     ],
     'infection-l1': [
-      "مكافحة العدوى (IPC) هي النهج المنظم لمنع وتقليل انتقال الميكروبات المعدية.",
-      "العدوى بتحصل لما ميكروب يدخل الجسم ويتكاثر؛ والمداخل: الأنف والفم والعين والجلد والدم والجهاز التناسلي.",
-      "الهدف من الإجراءات: تقليل المرض والوفيات، ومنع الفاشيات، وتقليل التكاليف، وحماية العاملين.",
-      "الإجراءات الأساسية: نظافة اليدين، ومعدات الوقاية الشخصية، والتنظيف والتطهير والتعقيم، والتعامل الآمن مع الأدوات الحادة.",
-      "سلسلة العدوى ست حلقات، ومش لازم تكسرها كلها: حلقة واحدة مقفولة كفاية، وعشان كده نظافة اليدين لوحدها بتوقف كتير.",
-      "القابلية للعدوى بتتأثر بالعمر والمناعة والأمراض المزمنة والتغذية وحالة التطعيم."
+      {"en": "Infection prevention and control (IPC) is the organised approach to preventing and reducing the transmission of infectious microorganisms.", "ar": "مكافحة العدوى (IPC) هي النهج المنظم لمنع وتقليل انتقال الميكروبات المعدية."},
+      {"en": "Infection happens when a microorganism enters the body and multiplies; entry sites include the nose, mouth, eyes, skin, blood and genital tract.", "ar": "العدوى بتحصل لما ميكروب يدخل الجسم ويتكاثر؛ والمداخل: الأنف والفم والعين والجلد والدم والجهاز التناسلي."},
+      {"en": "IPC measures reduce illness and mortality, prevent outbreaks, lower costs and protect healthcare workers.", "ar": "الإجراءات بتقلل المرض والوفيات، وبتمنع الفاشيات، وبتقلل التكاليف، وبتحمي العاملين."},
+      {"en": "Basic measures: hand hygiene, personal protective equipment, cleaning, disinfection and sterilisation, and safe handling of sharps.", "ar": "الإجراءات الأساسية: نظافة اليدين، ومعدات الوقاية الشخصية، والتنظيف والتطهير والتعقيم، والتعامل الآمن مع الأدوات الحادة."},
+      {"en": "The chain of infection has six links; you do not need to break every link, because one locked gate stops the chain, which is why hand hygiene alone prevents so much.", "ar": "سلسلة العدوى ست حلقات؛ مش لازم تكسرها كلها، لأن حلقة واحدة مقفولة كفاية، وعشان كده نظافة اليدين لوحدها بتوقف كتير."},
+      {"en": "Susceptibility is affected by age, immunity, chronic disease, nutrition and vaccination status.", "ar": "القابلية للعدوى بتتأثر بالعمر والمناعة والأمراض المزمنة والتغذية وحالة التطعيم."}
     ],
     'infection-l2': [
-      "الاحتياطات القياسية بتتطبق على كل مريض، سواء العدوى معروفة أو مشتبه فيها أو لا.",
-      "الأربع ركائز: نظافة اليدين، ومعدات الوقاية، والتعامل الآمن مع الأدوات، ونظافة البيئة.",
-      "فرك اليدين بالكحول أفضل لما الإيد مش متسخة بوضوح؛ والصابون والمية لما تكون متسخة.",
-      "معدات الوقاية: قفازات وكمامة وحماية للعين والوجه، ومعطف أو مريلة، وغطاء رأس، وحذاء أو أغطية حذاء.",
-      "نظافة التنفس: غطّ الفم والأنف بمنديل أو بثنية الكوع، وارمِ المنديل في السلة، وبعدها نظّف يديك.",
-      "الحقن الآمن: سرنجة وإبرة معقمة جديدة لكل حقنة، وممنوع إعادة استخدام السرنجات أو الإبر.",
-      "الفرق بينهم: التنظيف بيشيل الأوساخ، والتطهير بيقتل معظم الميكروبات الممرضة، والتعقيم بيدمّر كل أشكال الحياة الميكروبية بما فيها الجراثيم المتبوغة.",
-      "قاعدة الدم وسوائل الجسم: تعامل معاها كأنها معدية محتملة، وارتدِ معداتك قبل التعامل."
+      {"en": "Standard precautions apply to every patient, whether the infection is known, suspected or neither.", "ar": "الاحتياطات القياسية بتتطبق على كل مريض، سواء العدوى معروفة أو مشتبه فيها أو لا."},
+      {"en": "The four pillars: hand hygiene, PPE, safe handling of equipment, and environmental cleanliness.", "ar": "الأربع ركائز: نظافة اليدين، ومعدات الوقاية، والتعامل الآمن مع الأدوات، ونظافة البيئة."},
+      {"en": "Alcohol-based hand rub is preferred when hands are not visibly soiled; soap and water when they are.", "ar": "فرك اليدين بالكحول أفضل لما الإيد مش متسخة بوضوح، والصابون والمية لما تكون متسخة."},
+      {"en": "PPE: gloves, mask, eye and face protection, gown or apron, head cover, and shoes or shoe covers.", "ar": "معدات الوقاية: قفازات وكمامة وحماية للعين والوجه، ومعطف أو مريلة، وغطاء رأس، وحذاء أو أغطية حذاء."},
+      {"en": "Respiratory hygiene: cover the mouth and nose with a tissue or the elbow, discard the tissue, then clean your hands.", "ar": "نظافة التنفس: غطّ الفم والأنف بمنديل أو بثنية الكوع، وارمِ المنديل، وبعدها نظّف يديك."},
+      {"en": "Safe injection: a sterile needle and syringe for every injection, and never reuse them.", "ar": "الحقن الآمن: سرنجة وإبرة معقمة جديدة لكل حقنة، وممنوع إعادة الاستخدام."},
+      {"en": "Cleaning removes soil and organic matter, disinfection kills most pathogens, and sterilisation destroys all microbial life including spores.", "ar": "التنظيف بيشيل الأوساخ، والتطهير بيقتل معظم الميكروبات الممرضة، والتعقيم بيدمّر كل أشكال الحياة الميكروبية بما فيها الجراثيم المتبوغة."},
+      {"en": "Rule: treat blood and body fluids as potentially infectious, and put on your PPE before handling them.", "ar": "القاعدة: تعامل مع الدم وسوائل الجسم كأنها معدية محتملة، وارتدِ معداتك قبل التعامل."}
     ],
     'infection-l3': [
-      "الاحتياطات القائمة على الانتقال بتتضاف فوق الاحتياطات القياسية لمريض معروف أو مشتبه في إصابته بميكروب معين.",
-      "الأنواع التلاتة: تلامس، ورذاذ، وهواء.",
-      "التلامس: معطف وقفازات مع نظافة يدين قبل وبعد الملامسة؛ ومثالها الجرب.",
-      "الرذاذ: كمامة جراحية وحماية للعين، ومسافة ستة أقدام، وكمامة للمريض، وغرفة خاصة عند الحاجة؛ ومثالها الإنفلونزا.",
-      "الهواء: كمامة N95 مختبرة المقاس الأول، والباب يفضل مقفول، ونظافة اليدين الأول؛ وأمثلتها الدرن والحصبة.",
-      "الاحتياطات دي مش بديل للقياسية: بتنضاف عليها، ونظافة اليدين لسه الأول في كل حالة."
+      {"en": "Transmission-based precautions are extra precautions added on top of standard precautions for patients known or suspected to carry specific organisms.", "ar": "احتياطات الانتقال بتتضاف فوق القياسية لمريض معروف أو مشتبه فيه بميكروب معين."},
+      {"en": "Three types: contact, droplet and airborne.", "ar": "ثلاثة أنواع: تلامس، ورذاذ، وهواء."},
+      {"en": "Contact precautions: gown and gloves with hand hygiene before and after contact; example: scabies.", "ar": "التلامس: معطف وقفازات مع نظافة يدين قبل وبعد؛ ومثالها الجرب."},
+      {"en": "Droplet precautions: surgical mask plus eye protection, six feet distance, a mask on the patient, and a private room when needed; example: influenza.", "ar": "الرذاذ: كمامة جراحية وحماية للعين، ومسافة ستة أقدام، وكمامة للمريض، وغرفة خاصة عند الحاجة؛ ومثالها الإنفلونزا."},
+      {"en": "Airborne precautions: fit-tested N95 first, the door stays closed, and hand hygiene comes first; examples: TB and measles.", "ar": "الهواء: كمامة N95 مختبرة المقاس الأول، والباب مقفول، ونظافة اليدين الأول؛ وأمثلتها الدرن والحصبة."},
+      {"en": "They never replace standard precautions: they are added on top, and hand hygiene still comes first.", "ar": "مش بديل للقياسية: بتنضاف عليها، ونظافة اليدين لسه الأول."}
     ],
     'infection-l5': [
-      "العدوى المكتسبة من الرعاية الصحية (HAI) بيكتسبها المريض أثناء الرعاية أو بسببها.",
-      "الأربعة الشائعة: عدوى القسطرة البولية، والخط المركزي، والجرح الجراحي، والالتهاب الرئوي.",
-      "عدوى القسطرة البولية: حمى أو قشعريرة وألم أسفل البطن أو الحوض أو الخاصرة، وبول عكر أو كريه أو دموي.",
-      "الوقاية من عدوى القسطرة: متحطهاش غير للضرورة، وتقنية معقمة، وتصريف مغلق، والكيس تحت المثانة، وإزالة مبكرة.",
-      "عدوى الخط المركزي خطيرة في مجرى الدم؛ أماكنه: الوداجي الداخلي، وتحت الترقوة، وPICC، والفخذي؛ والعلاج: مضادات وسحب القسطرة فوراً وده إلزامي.",
-      "عدوى الجرح الجراحي: سطحية في الجلد وتحت الجلد، أو عميقة في اللفافة والعضل، أو في عضو أو فراغ زي التهاب الصفاق بعد جراحة القولون.",
-      "الالتهاب الرئوي المكتسب من المستشفى بيظهر بعد ٤٨ ساعة أو أكتر، والمرتبط بالتنفس الصناعي نوع شائع جداً منه.",
-      "أهم عادتين في الوقاية: متحطش جهاز إلا للضرورة، وشيله بأسرع ما يمكن."
+      {"en": "A healthcare-associated infection (HAI) is acquired by patients during or as a result of healthcare.", "ar": "العدوى المكتسبة من الرعاية الصحية بيكتسبها المريض أثناء الرعاية أو بسببها."},
+      {"en": "The four common HAIs: catheter-associated urinary tract infection, central line-associated bloodstream infection, surgical site infection and pneumonia.", "ar": "الأربعة الشائعة: عدوى القسطرة البولية، والخط المركزي، والجرح الجراحي، والالتهاب الرئوي."},
+      {"en": "CAUTI: fever or chills, pain in the lower abdomen, pelvis or flank, and cloudy, foul-smelling or bloody urine.", "ar": "عدوى القسطرة: حمى أو قشعريرة، وألم أسفل البطن أو الحوض أو الخاصرة، وبول عكر أو كريه أو دموي."},
+      {"en": "CAUTI prevention: insert only when necessary, aseptic technique, closed drainage, bag below the bladder, and early removal.", "ar": "الوقاية: القسطرة للضرورة بس، وتقنية معقمة، وتصريف مغلق، والكيس تحت المثانة، وإزالة مبكرة."},
+      {"en": "CLABSI: organisms enter through a central line (internal jugular, subclavian, PICC, femoral); treatment is antimicrobials plus mandatory prompt removal of the line.", "ar": "الخط المركزي: ميكروبات تدخل من الخط (وداجي داخلي، وتحت الترقوة، وPICC، وفخذي)؛ والعلاج مضادات مع سحب القسطرة فوراً وده إلزامي."},
+      {"en": "Surgical site infection: superficial incisional, deep incisional, or organ/space, such as peritonitis after colon surgery.", "ar": "عدوى الجرح الجراحي: سطحية، أو عميقة، أو في عضو أو فراغ، زي التهاب الصفاق بعد جراحة القولون."},
+      {"en": "Hospital-acquired pneumonia appears 48 hours or more after admission, and ventilator-associated pneumonia is a very common subtype.", "ar": "الالتهاب الرئوي المكتسب من المستشفى بيظهر بعد ٤٨ ساعة أو أكتر، والمرتبط بالتنفس الصناعي نوع شائع جداً منه."},
+      {"en": "Two habits carry most of the prevention: insert a device only when necessary, and remove it as early as possible.", "ar": "أهم عادتين: متحطش جهاز إلا للضرورة، وشيله بأسرع ما يمكن."}
     ],
     'infection-l6': [
-      "السلامة الحيوية هي الممارسات اللي بتحمي العاملين بالمعمل والبيئة والمجتمع من المخاطر البيولوجية.",
-      "العوامل الخمسة: بكتيريا، وفيروسات، وفطريات، وطفيليات، وبريونات.",
-      "البريون بروتين مطوي خطأ بيعمل كعامل معدٍ من غير مادة وراثية (لا DNA ولا RNA)، وبيخلي البروتين الطبيعي ياخد الشكل الخطير ويتجمع.",
-      "طرق التعرض: استنشاق الهباء المعدي، وهضم طعام أو ماء ملوث، وملامسة الجلد، ووخز الإبر والأدوات الحادة، ورذاذ على الأغشية المخاطية.",
-      "قواعد المعمل: بالطو مقفول جوه المعمل بس، وقفازات تتخلع وتتخلص قبل الخروج، وحماية للعين والوجه عند احتمال الرذاذ، وحذاء مقفول.",
-      "ممنوع في المعمل: أكل وشرب وتدخين ومستحضرات تجميل وعدسات لاصقة وسحب أي مادة بالفم، ولا تخزين طعام أو أغراض.",
-      "نظف الأسطح بمطهر بعد كل تجربة وبعد أي انسكاب، وحط الزجاج المكسور في حاوية حادة، وبلّغ المشرف فوراً عن أي حادث.",
-      "أنواع المخاطر البيولوجية عشرة، منها الدم وسوائل الجسم، والمخلفات الميكروبية والمرَضية، والأدوات الحادة، والعفن والخمائر، والحشرات اللاسعة."
+      {"en": "Laboratory biosafety is the practices and procedures that protect laboratory workers, the environment and the community from biological hazards.", "ar": "السلامة الحيوية هي الممارسات اللي بتحمي العاملين بالمعمل والبيئة والمجتمع من المخاطر البيولوجية."},
+      {"en": "Five agents: bacteria, viruses, fungi, parasites and prions.", "ar": "خمسة عوامل: بكتيريا وفيروسات وفطريات وطفيليات وبريونات."},
+      {"en": "A prion is a misfolded protein that acts as an infectious agent with no DNA or RNA, making normal protein fold wrongly and accumulate.", "ar": "البريون بروتين مطوي خطأ بيعمل كعامل معدٍ من غير DNA أو RNA، وبيخلي البروتين الطبيعي ياخد الشكل الخطير ويتجمع."},
+      {"en": "Routes of exposure: inhalation, ingestion, skin contact, needlestick and sharps, and splash on mucous membranes.", "ar": "طرق التعرض: استنشاق، وهضم، وملامسة جلد، ووخز إبر وأدوات حادة، ورذاذ على الأغشية المخاطية."},
+      {"en": "Lab rules: a fastened lab coat inside the lab only, gloves removed before leaving, eye and face protection when splashes are likely, and closed-toe shoes.", "ar": "قواعد المعمل: بالطو مقفول جوه المعمل بس، وقفازات تتخلع قبل الخروج، وحماية للعين والوجه عند الرذاذ، وحذاء مقفول."},
+      {"en": "Never in the lab: eating, drinking, smoking, cosmetics, contact lenses, mouth pipetting, or storing food and belongings.", "ar": "ممنوع في المعمل: أكل وشرب وتدخين ومستحضرات تجميل وعدسات لاصقة وسحب مواد بالفم، ولا تخزين طعام أو أغراض."},
+      {"en": "Clean surfaces with disinfectant after every experiment and spill, put broken glass in a sharps container, and report any incident immediately.", "ar": "نظف الأسطح بمطهر بعد كل تجربة وبعد أي انسكاب، وحط الزجاج المكسور في حاوية حادة، وبلّغ المشرف فوراً."},
+      {"en": "There are ten types of biological hazards, including blood and body fluids, microbiological and pathological waste, sharps, moulds and yeasts, and stinging insects.", "ar": "أنواع المخاطر البيولوجية عشرة، منها الدم وسوائل الجسم، والمخلفات الميكروبية والمرَضية، والأدوات الحادة، والعفن والخمائر، والحشرات اللاسعة."}
     ],
     'infection-l7': [
-      "مقاومة المضادات (AMR): الميكروبات بتكتسب القدرة على مقاومة الأدوية المصممة لقتلها، فبتنجو وتتكاثر وتنتشر، والعدوى تصعب معالجتها.",
-      "الخطوات: مستعمرة بكتيريا ضارة، فطفرة بتصنع خلية مقاومة، فالضغط الانتخابي بيقتل غير المقاومة، فالمقاومة تنجو وتتكاثر.",
-      "مقاومة البيتا لاكتام: طفرة في الجين المشفر لبروتين الارتباط بالبنسلين، فالمضاد مبيقدرش يرتبط، والجدار الخلوي بيتكون عادي.",
-      "أسباب المقاومة: وصف مفرط، ومرضى ميكملوش الكورس، واستخدام بدون استشارة، وإفراط في الزراعة والإنتاج الحيواني، وضعف مكافحة العدوى، وتشخيص خاطئ للعدوى الفيروسية.",
-      "القواعد: خد المضاد زي ما اتوصف، وكمّل الكورس، وماتشاركش المضاد مع حد، وماتعالجش نفسك.",
-      "سلسلة الغذاء: مضادات للحيوانات، فبكتيريا مقاومة، فبيئة وطعام، فإنسان؛ ونهج الصحة الواحدة بيرشّد الاستخدام في الإنسان والحيوان.",
-      "البيئة مستودع للمقاومة: صرف المستشفيات وصناعة الأدوية؛ والمعالجة (امتزاز، وتحفيز ضوئي، وترشيح، وأكسدة) بتقلل الخطر.",
-      "البيتا لاكتام بتقتل البكتيريا بمنع تكوين الجدار الخلوي، ومنها البنسلينات والسيفالوسبورينات؛ ومكافحة العدوى بتمنع انتشار المقاومة وبتخلي المضادات تفضل شغالة."
+      {"en": "Antimicrobial resistance (AMR): microorganisms gain the ability to resist drugs designed to kill them, so they survive, multiply and spread, and the infection becomes harder to treat.", "ar": "مقاومة المضادات: الميكروبات بتكتسب القدرة على مقاومة الأدوية المصممة لقتلها، فبتنجو وتتكاثر وتنتشر، والعدوى تصعب معالجتها."},
+      {"en": "Steps: a harmful colony grows, a mutation creates one resistant cell, selective pressure kills the non-resistant cells, and the resistant ones survive and spread.", "ar": "الخطوات: مستعمرة بكتيريا ضارة، فطفرة بتصنع خلية مقاومة، فالضغط الانتخابي بيقتل غير المقاومة، فالمقاومة تنجو وتنتشر."},
+      {"en": "Beta-lactam resistance: a resistance gene mutates the penicillin-binding protein, so the beta-lactam cannot bind and the cell wall is built normally.", "ar": "مقاومة البيتا لاكتام: طفرة في بروتين الارتباط بالبنسلين، فالمضاد مبيقدرش يرتبط، والجدار الخلوي بيتكون عادي."},
+      {"en": "Causes: overuse and misuse, use without medical advice, incomplete courses, overuse in farming and animal production, weak infection control, and wrong diagnosis of viral infections.", "ar": "الأسباب: وصف مفرط، ومرضى ميكملوش الكورس، واستخدام بدون استشارة، وإفراط في الزراعة والإنتاج الحيواني، وضعف مكافحة العدوى، وتشخيص خاطئ للعدوى الفيروسية."},
+      {"en": "Rules: take antibiotics exactly as prescribed, finish the course, never share them, and never self-medicate.", "ar": "القواعد: خد المضاد زي ما اتوصف، وكمّل الكورس، وماتشاركش المضاد، وماتعالجش نفسك."},
+      {"en": "Food chain: antibiotics given to food animals create resistant bacteria that spread to the environment and food and reach people; One Health guides prudent use in humans and animals.", "ar": "سلسلة الغذاء: مضادات للحيوانات، فبكتيريا مقاومة، فبيئة وطعام، فإنسان؛ ونهج الصحة الواحدة بيرشّد الاستخدام في الإنسان والحيوان."},
+      {"en": "The environment is a reservoir: hospital and pharmaceutical wastewater carry antibiotics and resistant bacteria, and treatment includes adsorption, photocatalysis, filtration and oxidation.", "ar": "البيئة مستودع للمقاومة: صرف المستشفيات وصناعة الأدوية؛ والمعالجة (امتزاز، وتحفيز ضوئي، وترشيح، وأكسدة) بتقلل الخطر."},
+      {"en": "Beta-lactams kill bacteria by blocking cell wall synthesis (penicillins and cephalosporins), while infection control prevents spread, reduces HAIs and keeps antibiotics working.", "ar": "البيتا لاكتام بتقتل البكتيريا بمنع تكوين الجدار الخلوي، ومكافحة العدوى بتمنع الانتشار وبتقلل العدوى المكتسبة وبتخلي المضادات تفضل شغالة."}
     ],
     'infection-l8': [
-      "الصحة المهنية بتحمي العاملين الصحيين من الإصابات والعدوى والمخاطر المرتبطة بالشغل.",
-      "خمس مجموعات مخاطر: بيولوجية، وكيميائية، وفيزيائية، وبيئية-هندسية، ونفسية-اجتماعية.",
-      "البيولوجية: مسببات أمراض الدم زي HIV وB وC، والعدوى الهوائية والرذاذية زي السل والإنفلونزا، وإصابات الإبر.",
-      "الكيميائية: المطهرات ومواد التنظيف، وأدوية الأورام، وغازات التخدير، وحساسية اللاتكس.",
-      "الفيزيائية: إشعاع، وضجيج، وحرارة، وانزلاق وسقوط، وإضاءة ضعيفة؛ والهندسية: التعامل مع المرضى والمهام المتكررة وإصابات الظهر والرقبة.",
-      "النفسية-اجتماعية: عنف المرضى والزوار، والتنمر، والضيق الأخلاقي، والاحتراق الوظيفي.",
-      "التطعيم بيحمي العاملين والجمهور ويقلل الغياب والتكاليف؛ والبرنامج: تقييم المخاطر، ومراجعة سجل التطعيم، وتحديد اللقاحات، وإعطاؤها، وتوثيق، ومتابعة الآثار الجانبية، وجرعات منشطة.",
-      "اللقاحات الموصى بها للعاملين: التهاب الكبد B، والتيتانوس، والإنفلونزا، وكوفيد حسب التوصيات الوطنية."
+      {"en": "Occupational health protects healthcare workers from work-related injuries, infections and health hazards.", "ar": "الصحة المهنية بتحمي العاملين الصحيين من الإصابات والعدوى والمخاطر المرتبطة بالشغل."},
+      {"en": "Five hazard groups: biological, chemical, physical, ergonomic and psychosocial.", "ar": "خمس مجموعات: بيولوجية، وكيميائية، وفيزيائية، وهندسية، ونفسية-اجتماعية."},
+      {"en": "Biological: bloodborne pathogens (HIV, hepatitis B and C), airborne and droplet infections (TB, influenza), and needlestick injuries.", "ar": "البيولوجية: مسببات أمراض الدم زي HIV وB وC، والعدوى الهوائية والرذاذية زي السل والإنفلونزا، وإصابات الإبر."},
+      {"en": "Chemical: disinfectants and cleaning agents, cytotoxic drugs, anaesthetic gases and latex allergy.", "ar": "الكيميائية: المطهرات ومواد التنظيف، وأدوية الأورام، وغازات التخدير، وحساسية اللاتكس."},
+      {"en": "Physical: radiation, noise, heat, slips and falls, poor lighting; ergonomic: patient handling, repetitive tasks and back, neck and shoulder injuries.", "ar": "الفيزيائية: إشعاع وضجيج وحرارة وانزلاق وسقوط وإضاءة ضعيفة؛ والهندسية: التعامل مع المرضى والمهام المتكررة وإصابات الظهر والرقبة."},
+      {"en": "Psychosocial: workplace violence from patients and visitors, bullying, moral distress and burnout.", "ar": "النفسية-اجتماعية: عنف المرضى والزوار، والتنمر، والضيق الأخلاقي، والاحتراق الوظيفي."},
+      {"en": "Vaccination prevents work-acquired infection, reduces transmission, protects workers and the public and cuts absenteeism; the programme runs from risk assessment to records, side-effect monitoring and boosters.", "ar": "التطعيم بيمنع العدوى المكتسبة من العمل، وبيقلل الانتقال، وبيحمي العاملين والجمهور، وبيقلل الغياب؛ والبرنامج من تقييم المخاطر للسجلات ومتابعة الآثار والجرعات المنشطة."},
+      {"en": "Recommended vaccines for healthcare workers: hepatitis B, tetanus, influenza and COVID-19 per national guidance.", "ar": "اللقاحات الموصى بها للعاملين: التهاب الكبد B، والتيتانوس، والإنفلونزا، وكوفيد حسب التوصيات الوطنية."}
     ],
 };
