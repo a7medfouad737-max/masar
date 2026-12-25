@@ -1,0 +1,139 @@
+مسار — Lecture 3: Heat
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Heat is energy in transit, and it only moves when there is a temperature difference. This lecture follows it through three modes of transfer, into the internal energy of a system, through the equation Q = mcΔT, and across the temperature scales, thermal expansion and phase changes.
+الحرارة طاقة في حالة انتقال، ومش بتتحرك إلا لما يكون فيه فرق في درجة الحرارة. المحاضرة دي بتتبعها في التلات أنماط للانتقال، وجوه الطاقة الداخلية للنظام، وعبر معادلة Q = mcΔT، وبين مقاييس الحرارة والتمدد الحراري وتغيرات الطور.
+١
+What heat is
+إيه هي الحرارة
+Heat
+- الحرارة: The interaction between a system and its surroundings, arising solely from a temperature difference between them. Heat is energy in transit.
+التفاعل بين النظام والبيئة المحيطة، والناتج فقط عن فرق في درجة الحرارة بينهم. الحرارة طاقة في حالة انتقال.
+Temperature
+- درجة الحرارة: The quantity that decides the direction of heat flow: heat always passes from the higher temperature to the lower.
+الكمية اللي بتحدد اتجاه انتقال الحرارة: الحرارة دايمًا بتنتقل من الأعلى للأقل.
+Heat flows from the hot end to the cold end until the temperatures are equal.
+الحرارة بتنتقل من الطرف الساخن للطرف البارد لحد ما درجتي الحرارة يتساووا.
+٢
+The three modes of heat transfer
+الأنماط الثلاثة لانتقال الحرارة
+Conduction
+- التوصيل: The transfer of heat between two bodies in direct contact.
+انتقال الحرارة بين جسمين متلامسين مباشرةً.
+Convection
+- الحمل الحراري: The transfer of heat between a wall and a fluid system in motion.
+انتقال الحرارة بين جدار ونظام مائع متحرك.
+Radiation
+- الإشعاع: The transfer of heat between two bodies separated by empty space or gases, through electromagnetic waves.
+انتقال الحرارة بين جسمين يفصل بينهما فراغ أو غازات، عن طريق موجات كهرومغناطيسية.
+The same fireplace shows all three: conduction through the wall, convection in the rising air, radiation to the sofa.
+نفس المدفأة بتوضّح التلاتة: توصيل في الجدار، وحمل في الهوا الصاعد، وإشعاع للكنبة.
+٣
+Internal energy
+الطاقة الداخلية
+Internal energy
+- الطاقة الداخلية: Also called thermal energy: the sum of the mechanical energies of all the molecules of the system.
+وتُسمى أيضًا الطاقة الحرارية: مجموع الطاقات الميكانيكية لكل جزيئات النظام.
+Thermal system
+- النظام الحراري: Any system whose behaviour is described by its internal energy and its temperature.
+أي نظام بيوصفه سلوكه من خلال طاقته الداخلية ودرجة حرارته.
+The internal energy of a system is the total of the mechanical energies of its molecules.
+الطاقة الداخلية للنظام هي مجموع الطاقات الميكانيكية لجزيئاته.
+٤
+The mechanical equivalent of heat
+المكافئ الميكانيكي للحرارة
+Mechanical equivalent of heat
+- المكافئ الميكانيكي للحرارة: The fixed relation between mechanical work and the heat it produces: 1 cal = 4.186 J, so heat and work are two forms of the same energy.
+العلاقة الثابتة بين الشغل الميكانيكي والحرارة الناتجة عنه: 1 كالوري = 4.186 جول، يعني الحرارة والشغل صورتين لنفس الطاقة.
+Work done by the falling weight turns into heat in the water, and the two are measured against each other.
+الشغل اللي بيعمله الثقل الساقط بيتحول لحرارة في المية، والاتنين بيتقاسوا بالنسبة لبعض.
+٥
+Specific heat and Q = mcΔT
+الحرارة النوعية و Q = mcΔT
+Specific heat
+الحرارة النوعية
+Q
+(mΔT)
+Q
+(mΔT)
+Heat capacity
+- السعة الحرارية: The heat needed to raise the temperature of a whole body by one degree: C = mc.
+الحرارة اللازمة لرفع درجة حرارة الجسم كله درجة واحدة: C = mc.
+Calorimetry
+- المسعر: The measurement of heat exchange, usually by mixing bodies in an insulated container and equating the heat lost to the heat gained.
+قياس تبادل الحرارة، عادةً بخلط أجسام في وعاء معزول ومساواة الحرارة المفقودة بالمكتسبة.
+The heat added or removed is Q = mcΔT: it grows with the mass, with the specific heat of the material, and with the temperature change.
+الحرارة المضافة أو المطروحة هي Q = mcΔT: بتزيد مع الكتلة، ومع الحرارة النوعية للمادة، ومع مقدار التغير في درجة الحرارة.
+Doubling the mass doubles Q; doubling the temperature change doubles it again.
+لو ضاعفت الكتلة، Q بتتضاعف، ولو ضاعفت التغير في الحرارة بتتضاعف تاني.
+٦
+Temperature scales
+مقاييس درجة الحرارة
+Celsius
+- المئوية: Water freezes at 0 °C and boils at 100 °C at normal pressure.
+المية بتتجمد عند 0 درجة وبتغلي عند 100 درجة عند الضغط العادي.
+Kelvin
+- الكلفن: The absolute scale: T(K) = T(°C) + 273.15, and 0 K is absolute zero.
+المقياس المطلق: T(K) = T(°C) + 273.15، والصفر المطلق هو 0 كلفن.
+Fahrenheit
+الفهرنهايت
+T(°F) = 1.8 T(°C) + 32.
+T(°F) = 1.8 × T(°C) + 32.
+The same temperature written on three scales.
+نفس درجة الحرارة مكتوبة على تلات مقاييس.
+٧
+Thermal expansion
+التمدد الحراري
+Linear expansion
+- التمدد الطولي: A rod lengthens by ΔL = α L ΔT, where α is the coefficient of linear expansion of the material.
+القضيب بيطول بمقدار ΔL = α L ΔT، حيث α معامل التمدد الطولي للمادة.
+Volume expansion
+- التمدد الحجمي: A solid or liquid expands in volume by ΔV = β V ΔT, with β about 3α for a solid.
+الجسم الصلب أو السائل بيتمدد حجميًا بمقدار ΔV = β V ΔT، و β تقريبًا 3α للصلب.
+Bimetallic strip
+- الشريط الثنائي المعدن: Two metals with different α bonded together bend when heated, because one side expands more than the other.
+معدنين مختلفين في α ملتحمين مع بعض بيتقوسوا لما يسخنوا، لأن ناحية بتتمدد أكتر من التانية.
+Different expansion on the two sides bends the strip, which is how a simple thermostat switches.
+التمدد المختلف على الناحيتين بيقوّس الشريط، وبكده بيشتغل الثرموستات البسيط.
+٨
+Phase changes
+تغيرات الطور
+Melting (fusion)
+- الانصهار: A solid turns into a liquid; the opposite process is freezing.
+الصلب بيتحول لسائل، والعملية العكسية هي التجمد.
+Evaporation
+- التبخر: A liquid turns into a gas; the opposite process is condensation.
+السائل بيتحول لغاز، والعملية العكسية هي التكاثف.
+Latent heat
+- الحرارة الكامنة: The heat absorbed or released during a phase change at constant temperature: Q = mL, where L is the latent heat of fusion or of vaporisation.
+الحرارة الممتصة أو المنبعثة أثناء تغير الطور عند درجة حرارة ثابتة: Q = mL، حيث L الحرارة الكامنة للانصهار أو للتبخر.
+During a phase change the temperature stays flat: the heat goes into breaking the bonds, not into raising the reading.
+أثناء تغير الطور درجة الحرارة بتفضل ثابتة: الحرارة بتتستهلك في كسر الروابط، مش في رفع القراءة.
+Melting and boiling both need heat without any change in temperature, which is why a graph of temperature against heat added has flat steps at the melting and boiling points.
+الانصهار والغليان كلاهما محتاج حرارة من غير أي تغير في درجة الحرارة، وعشان كده الرسم البياني للحرارة مع كمية الحرارة المضافة فيه خطوات أفقية عند نقطة الانصهار ونقطة الغليان.
+٩
+
+### ملخص المحاضرة
+- ١: Heat is energy in transit between a system and its surroundings caused only by a temperature difference; temperature decides the direction, always from hotter to colder.
+الحرارة طاقة في حالة انتقال بين النظام ومحيطه بسبب فرق الحرارة، ودايمًا بتنتقل من الأعلى للأقل.
+- ٢: Three modes of heat transfer: conduction between bodies in contact, convection between a wall and a moving fluid, and radiation by electromagnetic waves through a vacuum or gases.
+تلات طرق لانتقال الحرارة: التوصيل بين جسمين متلامسين، والحمل بين جدار ومائع متحرك، والإشعاع بموجات كهرومغناطيسية عبر الفراغ.
+- ٣: Internal energy, also called thermal energy, is the sum of the mechanical energies of all the molecules of the system.
+الطاقة الداخلية هي مجموع الطاقات الميكانيكية لكل جزيئات النظام.
+- ٤: The mechanical equivalent of heat links work and heat: 1 cal = 4.186 J, so heat and work are two forms of the same energy.
+المكافئ الميكانيكي للحرارة: ١ كالوري = ٤.١٨٦ جول، يعني الحرارة والشغل صورتين لنفس الطاقة.
+- ٥: Specific heat c = Q/(m ΔT) is the heat per unit mass per degree, heat capacity C = m c belongs to the whole body, and Q = m c ΔT gives the heat exchanged.
+c = Q/(m ΔT)
+C = m c
+Q = m c ΔT
+- ٦: Temperature scales: T(K) = T(°C) + 273.15 and T(°F) = 1.8 T(°C) + 32.
+T(K) = T(°C) + 273.15
+T(°F) = 1.8 T(°C) + 32.
+- ٧: Thermal expansion: ΔL = α L ΔT for a rod and ΔV = β V ΔT for volume, with β ≈ 3α for solids; a bimetallic strip bends because the two metals expand differently.
+ΔL = α L ΔT
+ΔV = β V ΔT
+β
+α
+- ٨: Phase changes happen at constant temperature with latent heat Q = mL: melting and freezing, evaporation and condensation.
+Q = mL

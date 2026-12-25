@@ -1,0 +1,240 @@
+مسار — Lecture 4: Lenses and the Oscilloscope
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+A lens is a piece of transparent material shaped so that light rays bend in a specific way: either they converge to one point or they diverge as if they came from one point. This lecture takes the two types of lens, the four key terms, the thin lens equation and the magnification, then moves to the oscilloscope and the three medical traces it draws: ECG, EMG and EEG.
+العدسة قطعة من مادة شفافة متشكّلة بشكل يخلّي أشعة الضوء تنحني بطريقة معينة: إما تتجمّع في نقطة واحدة، أو تتباعد كأنها جاية من نقطة واحدة. المحاضرة دي بتاخد نوعين العدسات، والمصطلحات الأربعة، ومعادلة العدسة الرقيقة والتكبير، وبعدها تنتقل للأوسيلوسكوب والتلات رسومات الطبية اللي بيرسمها: ECG وEMG وEEG.
+١
+What a lens is
+إيه هي العدسة
+Lens
+- العدسة: A piece of transparent material shaped so as to cause light rays to bend in a specific way as they pass through it, either making them converge to a point or diverge as if from a point.
+قطعة من مادة شفافة متشكّلة بحيث تجعل أشعة الضوء تنحني بطريقة معينة أثناء مرورها منها، إما بتجمّعها في نقطة أو بتباعدها كأنها من نقطة.
+Convex (converging) lens
+- العدسة المحدبة (المجمّعة): Thicker in the middle: rays parallel to the optical axis converge after passing through it and meet at a single point.
+أتخن في النص: الأشعة الموازية للمحور البصري بتتجمّع بعد ما تعدي منها وبتتقابل في نقطة واحدة.
+Concave (diverging) lens
+- العدسة المقعرة (المفرّقة): Thinner in the middle: rays parallel to the optical axis diverge after passing through it, as if they came from a point on the same side.
+أرفع في النص: الأشعة الموازية للمحور البصري بتتباعد بعد ما تعدي منها، كأنها جاية من نقطة في نفس الناحية.
+٢
+Types of lenses
+- أنواع العدسات: The biconvex and plano-convex lenses converge light; the biconcave lens diverges it.
+العدسة المحدبة الوجهين والمحدبة المستوية بيجمّعوا الضوء، والمقعرة الوجهين بتفرّقه.
+٣
+Convex lens: parallel rays converge
+العدسة المحدبة: الأشعة المتوازية بتتجمّع
+Parallel rays leave the convex lens and meet at the focal point F, a distance f from the centre.
+الأشعة المتوازية بتخرج من العدسة المحدبة وبتتقابل عند البؤرة F، على بعد f من مركز العدسة.
+Every ray that enters parallel to the optical axis leaves the convex lens through the same point, the focal point, so the lens is also called converging.
+كل شعاع بيدخل موازي للمحور البصري بيخرج من العدسة المحدبة من نفس النقطة، وهي البؤرة، وعشان كده العدسة بتتسمى كمان مُجمّعة.
+٤
+Concave lens: parallel rays diverge
+العدسة المقعرة: الأشعة المتوازية بتتباعد
+Parallel rays spread out after the concave lens; extended backwards they meet at the focal point on the same side.
+الأشعة المتوازية بتتباعد بعد العدسة المقعرة، ولو مدّيناها لورا بتتقابل عند البؤرة في نفس الناحية.
+The concave lens is called diverging because the rays never actually meet: their backward extensions meet at the focal point, so the image it makes is always virtual.
+العدسة المقعرة بتتسمى مُفرّقة لأن الأشعة مش بتتقابل فعليًا: امتدادها لورا هو اللي بيتقابل عند البؤرة، وعشان كده الصورة اللي بتعملها دايمًا تقديرية.
+٥
+The four key terms
+المصطلحات الأربعة
+Focal point
+- البؤرة: The point where parallel rays converge after passing through the lens.
+النقطة اللي الأشعة المتوازية بتتقابل فيها بعد مرورها من العدسة.
+Focal length
+- البعد البؤري: The distance from the centre of the lens to the focal point; it defines the bending power of the lens.
+المسافة من مركز العدسة للبؤرة، وهي اللي بتحدد قوة انحناء العدسة.
+Optical axis
+المحور البصري
+The line of symmetry of the lens.
+خط تماثل العدسة.
+Light ray
+- شعاع الضوء: An approximation of the path of light, drawn as a straight line to represent the motion of light waves or photons.
+تقريب لمسار الضوء، بيترسم خط مستقيم لتمثيل حركة موجات الضوء أو الفوتونات.
+٦
+Forming an image
+- تكوين الصورة: Object beyond 2F: the ray parallel to the axis passes through F, the ray through the centre goes straight, and they cross between F and 2F.
+الجسم أبعد من 2F: الشعاع الموازي للمحور بيعدي من البؤرة F، والشعاع اللي بيعدي من المركز بيمشي مستقيم، والاتنين بيتقاطعوا بين F و 2F.
+With the object beyond 2F the image is real, inverted and smaller than the object, and it forms between F and 2F on the other side of the lens.
+لما الجسم يكون أبعد من 2F، الصورة بتكون حقيقية ومقلوبة وأصغر من الجسم، وبتتكوّن بين F و 2F على الناحية التانية من العدسة.
+٧
+The thin lens equation
+معادلة العدسة الرقيقة
+1
+f
+1
+do
+1
+di
+1
+f
+1
+do
+1
+di
+do
+- do: Object distance: from the lens to the object.
+بعد الجسم: من العدسة للجسم.
+di
+- di: Image distance: from the lens to the image.
+بعد الصورة: من العدسة للصورة.
+f
+f
+Focal length of the lens.
+البعد البؤري للعدسة.
+٨
+Lateral magnification
+التكبير الجانبي
+di
+do
+di
+do
+ho
+ho
+Object height.
+ارتفاع الجسم.
+hi
+hi
+Image height.
+ارتفاع الصورة.
+M
+- M: Lateral magnification: minus means an inverted image.
+التكبير الجانبي: الإشارة السالبة معناها صورة مقلوبة.
+٩
+Worked example
+مثال محلول
+١
+1
+f
+1
+do
+1
+di
+1
+f
+1
+do
+1
+di
+٢
+1
+10
+1
+30
+1
+di
+1
+10
+1
+30
+1
+di
+٣
+1
+30
+1
+di
+1
+10
+1
+30
+1
+30
+1
+di
+1
+10
+1
+30
+- ٤: Flip it: di = 15 cm, so the image is real and on the other side.
+اقلب الكسر: di = 15 سم، يعني الصورة حقيقية وعلى الناحية التانية.
+٥
+di
+do
+15
+30
+di
+do
+15
+30
+١٠
+What an oscilloscope is
+إيه هو الأوسيلوسكوب
+Oscilloscope
+- الأوسيلوسكوب: A diagnostic instrument that draws a graph of an electrical signal on a screen. Informally called a scope or O-scope.
+أداة تشخيصية بترسم رسم بياني لإشارة كهربية على شاشة. وبتتسمى بشكل غير رسمي scope أو O-scope.
+The screen plots the signal: the height is the voltage and the width is the time.
+الشاشة بترسم الإشارة: الارتفاع هو الجهد والعرض هو الزمن.
+١١
+The vertical system
+- النظام الرأسي: The vertical system shapes the signal before it reaches the screen.
+النظام الرأسي بيظبط الإشارة قبل ما توصل للشاشة.
+Attenuator
+المُخفِّض
+Makes a big signal smaller.
+بيصغّر الإشارة الكبيرة.
+Amplifier
+المُكبِّر
+Makes a small signal bigger.
+بيكبّر الإشارة الصغيرة.
+Filter
+- الفلتر: Removes the unwanted parts of the signal.
+بيشيل الأجزاء غير المطلوبة من الإشارة.
+ADC
+- محوّل تناظري رقمي: Converts the analog signal into digital numbers the display can draw.
+بيحوّل الإشارة التناظرية لأرقام رقمية الشاشة تقدر ترسمها.
+Trigger system
+- نظام الزناد: Starts the drawing at the same point of the signal every time, so the trace stands still on the screen.
+بيبدأ الرسم من نفس نقطة الإشارة كل مرة، فالخط بيفضل ثابت على الشاشة.
+١٢
+Uses of the oscilloscope
+استخدامات الأوسيلوسكوب
+- ١: It converts electrical signals into visible graphs displayed on the screen.
+بيحوّل الإشارات الكهربية لرسومات بيانية ظاهرة على الشاشة.
+- ٢: Engineers use it to test and fix problems in electronic devices.
+المهندسين بيستخدموه لاختبار وإصلاح أعطال الأجهزة الإلكترونية.
+- ٣: It is used in the medical field to record the body's electrical activity.
+بيتستخدم في المجال الطبي لتسجيل النشاط الكهربي للجسم.
+- ٤: It is a primary instrument in physics labs and student experiments.
+وهو أداة أساسية في معامل الفيزياء وتجارب الطلبة.
+١٣
+ECG, EMG and EEG
+- ECG وEMG وEEG: Three different traces: the heart, the muscles and the brain.
+تلات رسومات مختلفة: القلب والعضلات والمخ.
+ECG
+- تخطيط القلب: Records the electrical activity of the heart: C for cardio.
+بيسجّل النشاط الكهربي للقلب: حرف C من كارديو.
+EMG
+- تخطيط العضلات: Records the electrical activity of muscles: M for muscle.
+بيسجّل النشاط الكهربي للعضلات: حرف M من muscle.
+EEG
+- تخطيط المخ: Records the electrical activity of the brain: the two E look like two eyes thinking.
+بيسجّل النشاط الكهربي للمخ: حرفين E زي عينين بتفكر.
+The three names differ by one letter, and that letter names the organ: C for the heart, M for the muscles, and the double E for the brain.
+التلات أسماء بيختلفوا في حرف واحد، والحرف ده هو اسم العضو: C للقلب، وM للعضلات، والـ E المكررة للمخ.
+١٤
+
+### ملخص المحاضرة
+- ١: A lens is a piece of transparent material shaped so light bends: a convex lens is thicker in the middle and converges parallel rays to a focal point, while a concave lens is thinner in the middle and diverges them.
+العدسة مادة شفافة بتخلي الضوء ينحني: المحدبة أتخن في النص وبتجمّع الأشعة المتوازية في بؤرة، والمقعرة أرفع في النص وبتفرّقها.
+- ٢: Key terms: focal point, focal length from the lens centre to the focus, optical axis and light ray.
+المصطلحات: البؤرة، والبعد البؤري من مركز العدسة للبؤرة، والمحور البصري، وشعاع الضوء.
+٣
+o
+i
+o
+i
+f =
+do +
+di.
+٤
+i
+o
+i
+o
+M = hi/ho = −di/do
+- ٥: An oscilloscope draws a graph of an electrical signal on a screen; its vertical system has an attenuator, an amplifier, a filter, an ADC and a trigger system.
+الأوسيلوسكوب بيرسم إشارة كهربية على الشاشة؛ ونظامه الرأسي فيه مخفف ومكبّر وفلتر ومحوّل رقمي ونظام بدء.
+- ٦: The trigger starts the trace at the same point every time, so the waveform stays still on the screen.
+نظام البدء بيبدأ الرسم من نفس النقطة كل مرة، فالموجة بتفضل ثابتة على الشاشة.
+- ٧: Uses include reading signals and medical recordings such as ECG, EMG and EEG.
+الاستخدامات: قراءة الإشارات والتسجيلات الطبية زي رسم القلب والعضلات والمخ.

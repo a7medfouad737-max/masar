@@ -1,0 +1,189 @@
+مسار — Lecture 6: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Lab lockdown: five rooms, five keys. Laboratory biosafety and the biological hazards behind the locked door, prions that carry no genetic material, the routes of exposure and the six entry points, the prevention list and the safe lab rules, aerosol control step by step, and the ten types of biological hazards with an example of each.
+قفل المعمل: خمس غرف وخمس مفاتيح. السلامة الحيوية بالمعمل والمخاطر البيولوجية وراء الباب المقفول، والبريونات اللي ملهاش مادة وراثية، وطرق التعرض ونقاط الدخول الستة، وقايمة الوقاية وقواعد المعمل الآمن، والتحكم في الهباء خطوة بخطوة، والأنواع العشرة للمخاطر البيولوجية بمثال لكل نوع.
+١
+Room 1: biosafety and biohazards
+الغرفة 1: السلامة الحيوية والمخاطر
+Laboratory biosafety
+- السلامة الحيوية بالمعمل: The practices and procedures used to protect laboratory workers, the environment and the community from exposure to biological hazards
+الممارسات والإجراءات اللي بتحمي العاملين بالمعمل والبيئة والمجتمع من التعرض للمخاطر البيولوجية
+Biological hazards
+- المخاطر البيولوجية: Biological agents that can cause infection, disease, allergic reactions or other health effects in humans
+عوامل بيولوجية قد تسبب العدوى أو المرض أو الحساسية أو تأثيرات صحية أخرى للإنسان
+The five agents
+- العوامل الخمسة: Bacteria, viruses, fungi, parasites and prions
+بكتيريا وفيروسات وفطريات وطفيليات وبريونات
+٢
+Prions: an infectious agent with no DNA
+- البريونات: عامل معدٍ بلا DNA: How a prion works: the normal prion protein misfolds into PrP-Sc, then converts other proteins by templated conversion, then aggregates. The damage shows as spongiform change and protein deposits in the brain.
+إزاي البريون بيشتغل: البروتين الطبيعي بيتشكّل غلط ويبقى PrP-Sc، وبعدين بيحوّل بروتينات تانية بنفس الطريقة، وبعدين بيتجمّع. والضرر بيبان في المخ كتغيّر إسفنجي وترسّبات بروتينية.
+What a prion is
+- إيه هو البريون: A misfolded protein that acts as an infectious agent, with no genetic material, no DNA and no RNA
+بروتين مطوي خطأ بيعمل كعامل معدٍ، ومفيهوش مادة وراثية، لا DNA ولا RNA
+How it works
+- إزاي بيشتغل: A disease-causing prion touches a normal cellular prion protein, especially in the nervous system, and makes it misfold into the dangerous shape, then the misfolded proteins aggregate
+بريون مسبب للمرض يلامس بروتين بريون طبيعي خاصة في الجهاز العصبي ويخليه يلتف خطأ للشكل الخطير، وبعدها البروتينات المطوية خطأ تتجمع
+Where they are found
+- فين بتوجد: Blood and other body fluids, and contaminated tissues and laboratory specimens
+الدم وسوائل الجسم الأخرى، والأنسجة الملوثة وعينات المعمل
+٣
+Room 2: routes of exposure
+- الغرفة 2: طرق التعرض: The six routes of exposure: the respiratory tract, the alimentary tract, the genitourinary tract, broken skin, the parenteral route (needles and bites), and the conjunctiva.
+مسارات التعرض الستة: الجهاز التنفسي، والجهاز الهضمي، والجهاز البولي التناسلي، والجلد المجروح، والطريق الحقني (إبر وعضّات)، والملتحمة.
+Inhalation
+الاستنشاق
+Breathing in infectious aerosols
+استنشاق الهباء المعدي
+Digestion
+- الهضم: Eating or drinking contaminated food or water
+هضم طعام أو ماء ملوث
+Skin contact
+- ملامسة الجلد: Touching infectious materials with the skin
+ملامسة الجلد للمواد المعدية
+Needlestick and sharps
+- وخز الإبر والأدوات الحادة: Injuries from needles or sharp instruments
+إصابات من الإبر أو الأدوات الحادة
+Mucous membranes
+الأغشية المخاطية
+Splashes to the eyes, nose or mouth
+الرذاذ على العين أو الأنف أو الفم
+1. Respiratory tract
+- 1. الجهاز التنفسي: Entry through the nose, mouth or airways by inhaled droplets or aerosols
+دخول من الأنف أو الفم أو المجاري الهوائية بالرذاذ أو الهباء المستنشق
+2. Alimentary tract
+- 2. الجهاز الهضمي: Entry through the mouth and digestive tract with contaminated food or water
+دخول من الفم والجهاز الهضمي بطعام أو ماء ملوث
+3. Genitourinary tract
+- 3. الجهاز البولي التناسلي: Entry through the urinary and genital tracts
+دخول من المسالك البولية والتناسلية
+4. Broken skin
+- 4. الجلد المجروح: Entry through breaches in the skin such as cuts, wounds or abrasions
+دخول من فتحات في الجلد زي القطوع أو الجروح أو الخدوش
+5. Parenteral route
+- 5. الطريق الحقني: Entry by direct inoculation through needles, bites or injuries
+دخول بحقن مباشر بالإبر أو العضات أو الإصابات
+6. Conjunctiva
+6. الملتحمة
+Entry through the eye's mucous membrane
+دخول من الغشاء المخاطي للعين
+٤
+Room 3: prevention and safe lab rules
+الغرفة 3: الوقاية وقواعد المعمل
+Prevention and control
+- الوقاية والسيطرة: Proper hand hygiene · appropriate PPE · standard precautions · safe sharps handling and sharps containers · clean, disinfect and sterilise equipment · follow biosafety procedures · manage biological waste · report any exposure or accident immediately
+نظافة يدين صحيحة · معدات وقاية مناسبة · احتياطات قياسية · تعامل آمن مع الحادة وحاوياتها · تنظيف وتطهير وتعقيم المعدات · اتباع إجراءات السلامة الحيوية · إدارة النفايات البيولوجية · الإبلاغ الفوري عن أي تعرض أو حادث
+Lab coat
+- معطف المعمل: Worn and fastened until all experiments are completed, and never worn outside the laboratory
+يُرتدى ويُغلق حتى تنتهي كل التجارب، ولا يُلبس خارج المعمل أبداً
+Gloves
+- القفازات: Worn when handling infectious material, removed and properly disposed of before leaving the laboratory
+تُلبس عند التعامل مع مواد معدية، وتُخلع وتُتخلص منها قبل مغادرة المعمل
+Eyes, face and feet
+- العين والوجه والقدم: Eye and face protection when there is a risk of splashes or flying objects, and closed-toe, closed-heel shoes inside the lab
+حماية للعين والوجه عند احتمال الرذاذ أو الأجسام المتطايرة، وحذاء مغلق الأصابع والكعب داخل المعمل
+Never in the lab
+- ممنوع في المعمل: No cosmetics, no smoking, no contact lenses put in or taken out, no eating or drinking, no storing food, drinks or belongings, and never mouth pipetting
+لا مستحضرات تجميل، ولا تدخين، ولا وضع أو خلع عدسات لاصقة، ولا أكل أو شرب، ولا تخزين طعام أو مشروبات أو أغراض، ولا سحب أي مادة بالفم
+Hygienic practices
+- الممارسات الصحية: No jewellery, cover open wounds with waterproof dressings, and tie back long hair
+لا مجوهرات، وتغطية الجروح المفتوحة بضمادات مقاومة للماء، وربط الشعر الطويل
+Hand washing
+- غسل اليدين: The most important practice: wash after removing gloves, for as long as it takes to sing the happy birthday song to yourself twice
+أهم ممارسة: اغسل بعد خلع القفازات، بقدر ما يستغرقه غناء أغنية عيد الميلاد مرتين
+Cleanup and disposal
+- التنظيف والتخلص: Clean work surfaces with disinfectant at the end of every experiment and after any spill, decontaminate glassware, instruments and equipment, put broken glass in a puncture-resistant sharps container, and report any incident to the supervisor at once
+نظف الأسطح بمطهر في نهاية كل تجربة وبعد أي انسكاب، وطهّر الزجاجيات والأدوات والمعدات، وضع الزجاج المكسور في حاوية حادة مقاومة للثقب، وبلغ المشرف فوراً عن أي حادث
+٥
+Room 4: aerosols
+الغرفة 4: الهباء
+Opening tubes and loops
+- فتح الأنابيب والعروات: Work inside a biological safety cabinet: unscrew the cap slightly and wait a few seconds before removing it, and use a micro-incinerator or a disposable loop instead of a Bunsen burner
+اشتغل داخل خزانة السلامة الحيوية: فك الغطاء شوية واستنى ثواني قبل ما تشيله، واستخدم محرقة صغيرة أو عروة للاستخدام الواحد بدل موقد بنزن
+Pipetting
+- استخدام الممصات: Use to-deliver pipettes calibrated to retain the last drop, use pipettes with plugs, and discharge close to the fluid level so the contents run down the wall
+استخدم ممصات توصيل معايرة تحتفظ بآخر قطرة، وبسدادات، وفرّغ قريب من سطح السائل عشان المحتوى ينزل على جدار الإناء
+Syringes and pouring
+- الحقن والصب: Withdraw needles through a disinfectant-soaked pad wrapped around the bottle cap, and use locking syringes
+اسحب الإبرة عبر وسادة ماصة مبللة بالمطهر ملفوفة حول غطاء الزجاجة، واستخدم محاقن قافلة
+Centrifugation
+- الطرد المركزي: Run infectious material in closed containers inside sealed safety cups or rotors, open the cups in a biological safety cabinet, and wait 5 minutes after the run before opening
+اطرد المادة المعدية في حاويات مغلقة داخل أكواب أو rotors محكمة، وافتح الأكواب داخل خزانة السلامة الحيوية، واستنى 5 دقايق بعد الدورة قبل الفتح
+Breakage and mixing
+- الكسر والخلط: Prefer plastic tubes, flasks and bottles with screw caps over glass and snap caps, and avoid vigorous mixing that throws droplets into the air
+فضّل الأنابيب والقوارير والزجاجات البلاستيك بأغطية لولبية على الزجاج والأغطية المقلوظة، وابتعد عن الخلط العنيف اللي بيرمي رزاز في الهوا
+- ٦: Room 5: the ten types of biological hazards
+الغرفة 5: الأنواع العشرة للمخاطر
+1. Human blood and blood products
+- 1. الدم البشري ومنتجاته: Fluids and tissues carrying blood, serum, plasma or other blood components
+سوائل وأنسجة تحمل الدم أو المصل أو البلازما أو مكونات الدم — أمثلة: HIV والتهاب الكبد B وC
+2. Animal waste
+- 2. نفايات الحيوانات: Any animal body part, or the bedding of infected animals
+أي جزء من جسم حيوان أو فرش الحيوانات المصابة — أمثلة: الجمرة الخبيثة وهانتا والسعار
+3. Human bodily matter
+- 3. المواد الجسدية البشرية: Direct contact with blood, saliva, urine and mucus in the workplace
+ملامسة مباشرة للدم واللعاب والبول والمخاط في مكان العمل — أمثلة: السل والإنفلونزا ونزلة البرد
+4. Microbiological waste
+- 4. النفايات الميكروبيولوجية: Concentrated infectious products, specimen cultures and viruses, usually in laboratories
+منتجات معدية مركزة ومزارع عينات وفيروسات، غالباً في المعامل — أمثلة: إيبولا وسارس وميرس
+5. Pathological waste
+- 5. النفايات الباثولوجية: Any human body part, tissue or organ taken out during surgical procedures
+أي جزء أو نسيج أو عضو بشري أُزيل في العمليات الجراحية — أمثلة: السرطان وأمراض البريون وجنون البقر
+6. Sharp waste
+- 6. النفايات الحادة: Syringes, sharp tools and broken glass that can pierce the skin and cross-contaminate
+محاقن وأدوات حادة وزجاج مكسور قد يثقب الجلد ويسبب تلوثاً متبادلاً — أمثلة: وخز الإبر وHIV والتهاب الكبد B
+7. Molds and yeasts
+- 7. العفن والخمائر: Found in nature breaking down plant debris, entering a building directly or carried by air, and spores can cause serious problems when inhaled
+موجودة في الطبيعة لتحلل بقايا النباتات، وتدخل المبنى مباشرة أو بالهواء، والجراثيم قد تسبب مشاكل خطيرة عند استنشاقها — أمثلة: الربو والحساسية والعدوى الفطرية
+8. Organic material
+- 8. المواد العضوية: Rubbish, waste water and sewerage, plant materials and organic dust
+القمامة ومياه الصرف والنباتات والغبار العضوي — أمثلة: الإشريكية القولونية والسالمونيلا والليجيونيلا
+9. Airborne pathogens
+9. مسببات المرض المحمولة بالهواء
+Microorganisms transmitted by droplets or aerosols that cause respiratory infections
+كائنات دقيقة تنتقل بالرذاذ أو الهباء وتسبب عدوى تنفسية — أمثلة: الإنفلونزا والسل والحصبة
+10. Stinging insects
+- 10. الحشرات اللاسعة: Insects that inject venom or cause allergic reactions with a sting or bite
+حشرات تحقن السم أو تسبب حساسية باللسع أو العض — أمثلة: النحل والدبابير والبعوض
+Hazard
+الخطر
+Where it shows up
+فين بيظهر
+Prion
+بريون
+Misfolded protein, no DNA or RNA
+بروتين مطوي خطأ بلا DNA أو RNA
+Aerosol
+هباء
+Tubes, pipettes, centrifuges, spills
+أنابيب وممصات وطرد مركزي وانسكابات
+Sharps
+أدوات حادة
+Needlesticks, broken glass
+وخز الإبر والزجاج المكسور
+Waste
+نفايات
+Microbiological, pathological, animal
+ميكروبيولوجية وباثولوجية وحيوانية
+٧
+
+### ملخص المحاضرة
+- ١: Laboratory biosafety is the practices and procedures that protect laboratory workers, the environment and the community from biological hazards.
+السلامة الحيوية هي الممارسات اللي بتحمي العاملين بالمعمل والبيئة والمجتمع من المخاطر البيولوجية.
+- ٢: Five agents: bacteria, viruses, fungi, parasites and prions.
+خمسة عوامل: بكتيريا وفيروسات وفطريات وطفيليات وبريونات.
+- ٣: A prion is a misfolded protein that acts as an infectious agent with no DNA or RNA, making normal protein fold wrongly and accumulate.
+DNA
+RNA
+- ٤: Routes of exposure: inhalation, ingestion, skin contact, needlestick and sharps, and splash on mucous membranes.
+طرق التعرض: استنشاق، وهضم، وملامسة جلد، ووخز إبر وأدوات حادة، ورذاذ على الأغشية المخاطية.
+- ٥: Lab rules: a fastened lab coat inside the lab only, gloves removed before leaving, eye and face protection when splashes are likely, and closed-toe shoes.
+قواعد المعمل: بالطو مقفول جوه المعمل بس، وقفازات تتخلع قبل الخروج، وحماية للعين والوجه عند الرذاذ، وحذاء مقفول.
+- ٦: Never in the lab: eating, drinking, smoking, cosmetics, contact lenses, mouth pipetting, or storing food and belongings.
+ممنوع في المعمل: أكل وشرب وتدخين ومستحضرات تجميل وعدسات لاصقة وسحب مواد بالفم، ولا تخزين طعام أو أغراض.
+- ٧: Clean surfaces with disinfectant after every experiment and spill, put broken glass in a sharps container, and report any incident immediately.
+نظف الأسطح بمطهر بعد كل تجربة وبعد أي انسكاب، وحط الزجاج المكسور في حاوية حادة، وبلّغ المشرف فوراً.
+- ٨: There are ten types of biological hazards, including blood and body fluids, microbiological and pathological waste, sharps, moulds and yeasts, and stinging insects.
+أنواع المخاطر البيولوجية عشرة، منها الدم وسوائل الجسم، والمخلفات الميكروبية والمرَضية، والأدوات الحادة، والعفن والخمائر، والحشرات اللاسعة.

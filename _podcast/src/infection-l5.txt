@@ -1,0 +1,108 @@
+مسار — Lecture 5: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Summit climb: four peaks of healthcare-associated infections. What an HAI is, then CAUTI with its symptoms and prevention, CLABSI with its four insertion sites, evaluation and the rule that the line comes out, the three layers of surgical site infection, and hospital-acquired pneumonia with its ventilator subtype.
+صعود القمة: أربع قمم للعدوى المكتسبة من الرعاية الصحية. يعني إيه HAI، وبعدها عدوى القسطرة البولية بأعراضها ووقايتها، وعدوى الخط المركزي بمواضعه الأربعة وتقييمها وقاعدة سحب الخط، وطبقات عدوى الجرح الجراحي التلاتة، والالتهاب الرئوي المكتسب بنوعه المرتبط بالتنفس الصناعي.
+١
+Base camp: what an HAI is
+- المعسكر: يعني إيه عدوى مكتسبة: The common healthcare-associated infections: CAUTI, surgical site infection, CLABSI, ventilator-associated pneumonia, Clostridioides difficile, and hospital-acquired pneumonia.
+أشهر العدوى المرتبطة بالرعاية الصحية: عدوى المسالك البولية بالقسطرة (CAUTI)، وعدوى مكان الجراحة، وعدوى الدم بالقسطرة الوريدية (CLABSI)، والالتهاب الرئوي المرتبط بالتنفس الصناعي، وعدوى الكلوستريديوم ديفيسيل، والالتهاب الرئوي المكتسب في المستشفى.
+HAI
+العدوى المكتسبة من الرعاية الصحية
+An infection that patients acquire during or as a result of healthcare
+عدوى بيكتسبها المرضى أثناء الرعاية الصحية أو نتيجة لها
+The four common ones
+الأربعة الشائعة
+- CAUTI, CLABSI, SSI and HAP: عدوى القسطرة البولية، والخط المركزي، والجرح الجراحي، والالتهاب الرئوي
+The others on the chart
+- الباقي على الجدول: Ventilator-associated pneumonia and C. difficile
+الالتهاب الرئوي المرتبط بالتنفس الصناعي، والمطثية العسيرة
+٢
+Peak 1: CAUTI
+- القمة 1: عدوى القسطرة البولية: CAUTI prevention in five steps: insert the catheter only when necessary, use aseptic technique, keep a closed drainage system, keep the bag below the level of the bladder, and remove the catheter as soon as possible.
+منع عدوى القسطرة في خمس خطوات: تحط القسطرة لما يكون فيه داعي طبي بس، وتستخدم تقنية معقّمة، وتحافظ على نظام تصريف مغلق، وتخلي الكيس تحت مستوى المثانة، وتشيل القسطرة بأسرع ما يمكن.
+What it is
+- إيه هي: A urinary tract infection in a patient who has, or recently had, an indwelling urinary catheter
+عدوى في المسالك البولية لمريض عنده قسطرة بولية دائمة أو كان عنده حديثاً
+Symptoms
+- الأعراض: Fever or chills · lower abdominal, pelvic or flank pain · cloudy, foul-smelling or bloody urine
+حمى أو قشعريرة · ألم أسفل البطن أو الحوض أو الخاصرة · بول عكر أو كريه الرائحة أو دموي
+Prevention
+- الوقاية: Insert only when necessary · aseptic technique · closed drainage · bag below the bladder · remove early
+لا تدخلها إلا للضرورة · تقنية معقمة · نظام تصريف مغلق · الكيس تحت المثانة · إزالة مبكرة
+٣
+Peak 2: CLABSI
+- القمة 2: عدوى الخط المركزي: Central line sites: the internal jugular, the subclavian, a PICC in the arm, and the femoral vein.
+أماكن القسطرة الوريدية المركزية: الوداجي الداخلي، وتحت الترقوة، وPICC في الذراع، والوريد الفخذي.
+What it is
+- إيه هي: A serious bloodstream infection that occurs when microorganisms enter through a central line
+عدوى خطيرة في مجرى الدم بتحصل لما الميكروبات تدخل من الخط المركزي
+The four sites
+- المواضع الأربعة: Internal jugular in the neck · subclavian · PICC from the arm for weeks or months · femoral
+الوداجي الداخلي في الرقبة · تحت الترقوة · PICC من الذراع لأسابيع أو شهور · الفخذي
+Symptoms
+- الأعراض: Local: redness, swelling and warmth, pain, drainage · systemic: fever and chills, low blood pressure
+موضعية: احمرار وتورم ودفء وألم وإفرازات · عامة: حمى وقشعريرة وانخفاض ضغط
+Evaluation
+- التقييم: Examine the insertion site for local signs, and take blood cultures from the catheter and from a peripheral vein
+فحص موضع الإدخال للعلامات الموضعية، ومزارع دم من القسطرة ومن وريد طرفي
+Treatment
+- العلاج: Antibiotics or antifungals, and removing the catheter immediately, which is mandatory
+مضادات حيوية أو مضادات فطرية، وسحب القسطرة فوراً، وده إلزامي
+٤
+Peak 3: surgical site infection
+القمة 3: عدوى الجرح الجراحي
+Superficial incisional
+- سطحية في الجرح: Only the skin and subcutaneous tissue of the incision: local redness, warmth, pain or drainage
+الجلد والنسيج تحت الجلد في موضع الشق فقط: احمرار ودفء وألم أو إفرازات
+Deep incisional
+- عميقة في الجرح: Beneath the incision in the deep soft tissues such as the fascia and muscle layers
+تحت الشق في الأنسجة الرخوة العميقة زي اللفافة وطبقات العضل
+Organ or space
+- العضو أو التجويف: Any part other than the incision, opened or manipulated during the operation: peritonitis after colon surgery, or septic arthritis
+أي جزء غير الشق، اتفتح أو اتلامس في العملية: التهاب الصفاق بعد جراحة القولون، أو التهاب المفصل الإنتاني
+Prevention
+- الوقاية: Hand hygiene before surgery, aseptic surgical technique, and cleaning and disinfecting the surgical site
+نظافة اليدين قبل الجراحة، وتقنية جراحية معقمة، وتنظيف وتطهير موضع الجراحة
+٥
+Peak 4: hospital-acquired pneumonia
+القمة 4: الالتهاب الرئوي المكتسب
+HAP
+- الالتهاب الرئوي المكتسب: A lung infection that develops 48 hours or more after admission to hospital
+عدوى رئوية بتظهر بعد 48 ساعة أو أكتر من الدخول للمستشفى
+VAP
+- المرتبط بالتنفس الصناعي: A very common subtype that occurs in patients on mechanical ventilation
+نوع فرعي شائع جداً بيحصل في المرضى على التنفس الصناعي
+Prevention
+- الوقاية: Hand hygiene before and after patient contact, and appropriate PPE
+نظافة اليدين قبل وبعد ملامسة المريض، ومعدات الوقاية المناسبة
+Device-related
+مرتبطة بجهاز
+Procedure-related
+- مرتبطة بإجراء: CAUTI: catheter closed, bag below the bladder, remove early
+القسطرة: نظام مغلق وكيس تحت المثانة وإزالة مبكرة
+SSI: aseptic technique, site cleaned and disinfected
+الجرح: تقنية معقمة وتطهير الموضع
+CLABSI: remove the line immediately
+- الخط المركزي: سحب الخط فوراً: HAP and VAP: hand hygiene and appropriate PPE
+الرئة: نظافة اليدين ومعدات الوقاية
+٦
+
+### ملخص المحاضرة
+- ١: A healthcare-associated infection (HAI) is acquired by patients during or as a result of healthcare.
+العدوى المكتسبة من الرعاية الصحية بيكتسبها المريض أثناء الرعاية أو بسببها.
+- ٢: The four common HAIs: catheter-associated urinary tract infection, central line-associated bloodstream infection, surgical site infection and pneumonia.
+الأربعة الشائعة: عدوى القسطرة البولية، والخط المركزي، والجرح الجراحي، والالتهاب الرئوي.
+- ٣: CAUTI: fever or chills, pain in the lower abdomen, pelvis or flank, and cloudy, foul-smelling or bloody urine.
+عدوى القسطرة: حمى أو قشعريرة، وألم أسفل البطن أو الحوض أو الخاصرة، وبول عكر أو كريه أو دموي.
+- ٤: CAUTI prevention: insert only when necessary, aseptic technique, closed drainage, bag below the bladder, and early removal.
+الوقاية: القسطرة للضرورة بس، وتقنية معقمة، وتصريف مغلق، والكيس تحت المثانة، وإزالة مبكرة.
+- ٥: CLABSI: organisms enter through a central line (internal jugular, subclavian, PICC, femoral); treatment is antimicrobials plus mandatory prompt removal of the line.
+PICC
+- ٦: Surgical site infection: superficial incisional, deep incisional, or organ/space, such as peritonitis after colon surgery.
+عدوى الجرح الجراحي: سطحية، أو عميقة، أو في عضو أو فراغ، زي التهاب الصفاق بعد جراحة القولون.
+- ٧: Hospital-acquired pneumonia appears 48 hours or more after admission, and ventilator-associated pneumonia is a very common subtype.
+الالتهاب الرئوي المكتسب من المستشفى بيظهر بعد ٤٨ ساعة أو أكتر، والمرتبط بالتنفس الصناعي نوع شائع جداً منه.
+- ٨: Two habits carry most of the prevention: insert a device only when necessary, and remove it as early as possible.
+أهم عادتين: متحطش جهاز إلا للضرورة، وشيله بأسرع ما يمكن.

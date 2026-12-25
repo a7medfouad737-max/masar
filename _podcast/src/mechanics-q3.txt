@@ -1,0 +1,467 @@
+مسار — Rotor Atlas: Mechanics Questions
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Rotor Atlas: twenty-two worked questions on circular motion and rotor mechanics, in four sections. Each question shows its figure and givens first, and the method with the answer stays hidden until you tap the card. The law summary and the symbol table sit at the end.
+أطلس الدوّار: 22 سؤال محلول في الحركة الدائرية وميكانيكا الدوّار، على أربع أقسام. كل سؤال بيعرض رسمه ومعطياته الأول، والحل والإجابة مخفيين لحد ما تضغط على الكارت. وملخص القوانين وجدول الرموز في الآخر.
+١
+How to use the bank
+إزاي تستخدم بنك الأسئلة
+- ١: Read the question, the figure and the givens first
+اقرأ السؤال والرسمة والمعطيات الأول
+- ٢: Tap once for the worked steps, one line each
+اضغط مرة تشوف خطوات الحل سطر سطر
+٣
+Check the answer band under the steps
+راجع الإجابة تحت الخطوات
+- ٤: Convert rpm to hertz before anything else
+حوّل لفة كل دقيقة لهرتز قبل أي حاجة
+٢
+The four sections
+الأقسام الأربعة
+Section
+القسم
+What it tests
+بيختبر إيه
+Geometry & kinematics — Q1 to Q4
+- الهندسة والحركة — س1 لس4: Naming the parts, the directions at the rim, and period against frequency
+تسمية الأجزاء، والاتجاهات عند الحافة، والزمن الدوري مقابل التردد
+Timing & speed — Q5 to Q11
+- الزمن والسرعة — س5 لس11: rpm to hertz, the path speed, the acceleration and the inward force
+التحويل لهرتز، وسرعة المسار، والعجلة، والقوة الداخلية
+Centripetal force — Q12 to Q14
+القوة الجاذبة للمركز — س12 لس14
+Acceleration from speed, a centrifuge case, and a mixer setting
+العجلة من السرعة، وحالة جهاز الطرد، وضبط الخلاط
+Proportional reasoning — Q15 to Q22
+- التناسب والاستنتاج — س15 لس22: What doubles, what quarters, and which arrow is the resultant
+إيه بيتضاعف وإيه بينزل للربع، وأنهي سهم هو المحصلة
+٣
+Section 1 · Geometry and kinematics
+القسم 1 · الهندسة والحركة
+- Q1: Name each marked feature A, B, C and D of the rotor.
+سمّي كل جزء معلّم A و B و C و D في الدوّار.
+Word bank: diameter · axis of rotation · radius · circular path
+اضغط لعرض الحل · tap to reveal the answer
+- ١: A crosses the centre from rim to rim: diameter
+A بيعدّي من المركز من طرف لطرف: القطر
+- ٢: B runs from the centre to the rim: radius
+B من المركز للطرف: نصف القطر
+- ٣: C is the line the centre turns about: axis
+C هو الخط اللي المركز بيلف حوله: المحور
+- ٤: D is the rim the sample follows: circular path
+D هي الحافة اللي العينة بتمشي عليها: المسار الدائري
+✓
+- Answer · الإجابة: A: diameter · B: radius · C: axis of rotation · D: circular path
+The diameter passes through the centre, the radius stops at it, and the axis is the point everything turns about.
+القطر بيعدّي من المركز، ونصف القطر بيقف عنده، والمحور هو النقطة اللي كل حاجة بتلف حولها.
+- Q2: The point moves counterclockwise. Name arrows A and B and the point C.
+النقطة بتتحرك عكس عقارب الساعة. سمّي السهمين A و B والنقطة C.
+Word bank: instantaneous velocity · centripetal acceleration · rotation axis
+اضغط لعرض الحل · tap to reveal the answer
+١
+A lies along the tangent: velocity
+A مماس للحافة: السرعة اللحظية
+- ٢: B points at the centre: centripetal acceleration
+B ناحية المركز: عجلة الجذب المركزي
+- ٣: C is the point it turns about: rotation axis
+C هي نقطة الدوران: المحور
+✓
+- Answer · الإجابة: A: instantaneous velocity · B: centripetal acceleration · C: rotation axis
+The velocity is always tangent, and the acceleration is always perpendicular to it, pointing inward.
+السرعة دايمًا مماسية، والتسارع عمودي عليها وناحية الداخل.
+- Q3: Match each letter to a term, then write the equation that links the two straight lengths.
+وصّل كل حرف بمصطلحه، وبعدها اكتب المعادلة اللي تربط الطولين المستقيمين.
+Word bank: radius · diameter · circumference
+اضغط لعرض الحل · tap to reveal the answer
+١
+A passes through the centre: diameter
+A بيعدّي من المركز: القطر
+- ٢: B runs from the centre to the rim: radius
+B من المركز للطرف: نصف القطر
+٣
+C is the whole rim: circumference
+C هي الحافة كلها: المحيط
+٤
+Two radii make one diameter: D = 2r
+نصف قطر + نصف قطر = قطر: D = 2r
+✓
+- Answer · الإجابة: A: diameter · B: radius · C: circumference · D = 2r
+One turn of the sample covers the whole rim, so the path length is C = 2 pi r.
+اللفة الواحدة بتغطي الحافة كلها، فطول المسار = 2 ط r.
+- Q4: Label A and B, and give the SI unit of each quantity.
+سمّي A و B، واكتب وحدة القياس الدولية لكل كمية.
+A: time for one turn · B: turns in one second
+اضغط لعرض الحل · tap to reveal the answer
+- ١: A is the time of one turn: period, in seconds
+A زمن اللفة: الزمن الدوري، بالثانية
+- ٢: B counts the turns each second: frequency, in hertz
+B بيعد اللفات في الثانية: التردد، بالهرتز
+✓
+Answer · الإجابة
+A: period (s) · B: frequency (Hz)
+Period and frequency are inverses, so a longer turn means a lower frequency.
+الزمن الدوري والتردد معكوسين، فلفة أطول معناها تردد أقل.
+٤
+Section 2 · Timing and speed
+القسم 2 · الزمن والسرعة
+- Q5: Find the frequency in hertz and the time for one complete revolution.
+احسب التردد بالهرتز والزمن اللازم للفة كاملة.
+- 1,200 rpm: اضغط لعرض الحل · tap to reveal the answer
+١
+200
+60
+1200
+60
+٢
+1
+20
+1
+20
+✓
+Answer · الإجابة
+- f = 20 Hz · T = 0.050 s: Divide by 60 first: every later formula needs hertz, not revolutions per minute.
+اقسم على 60 الأول: كل القوانين بعد كده محتاجة هرتز مش لفة كل دقيقة.
+- Q6: Calculate the linear speed of the marked sample along its path.
+احسب السرعة الخطية للعينة المعلّمة على مسارها.
+- r = 0.10 m · f = 8.0 Hz: اضغط لعرض الحل · tap to reveal the answer
+١
+v = 2 pi r f = 2 pi (0.10)(8.0)
+السرعة = 2 ط × 0.10 × 8.0
+٢
+One circumference is covered every turn
+محيط واحد بيتغطى في كل لفة
+٣
+v = 5.03 m/s
+السرعة = 5.03 متر لكل ثانية
+✓
+Answer · الإجابة
+- v = 5.03 m/s: The speed along the path is a distance divided by time: 2 pi r each turn.
+سرعة المسار مسافة على زمن: 2 ط r في كل لفة.
+- Q7: Find the size of the centripetal acceleration and its direction.
+احسب مقدار عجلة الجذب المركزي واتجاهها.
+- r = 0.12 m · f = 10 Hz: اضغط لعرض الحل · tap to reveal the answer
+- ١: a = 4 pi squared r f squared = 4 pi squared (0.12)(100)
+العجلة = 4 ط تربيع × 0.12 × 100
+٢
+a = 474 m/s²
+العجلة = 474 متر لكل ثانية تربيع
+٣
+The arrow points inward, toward the axis
+السهم ناحية الداخل ناحية المحور
+✓
+- Answer · الإجابة: a = 474 m/s², directed inward toward the axis
+The frequency is squared in this formula, so doubling it multiplies the acceleration by four.
+التردد مربع في القانون، فمضاعفته بتضرب العجلة في أربعة.
+- Q8: Calculate the inward resultant force on the sample and mark its direction.
+احسب القوة المحصلة الداخلية على العينة وحدّد اتجاهها.
+m = 0.020 kg · v = 5.0 m/s · r = 0.10 m
+اضغط لعرض الحل · tap to reveal the answer
+١
+squared
+r
+(25)
+0.10
+25
+0.10
+٢
+F = 5.0 N
+القوة = 5.0 نيوتن
+٣
+Direction: inward, toward the axis
+الاتجاه: ناحية الداخل ناحية المحور
+✓
+Answer · الإجابة
+F = 5.0 N, inward toward the axis
+The speed is squared before multiplying by the mass.
+السرعة بتتربع قبل ما تتضرب في الكتلة.
+- Q9: Work out the frequency, path speed, acceleration and inward force.
+احسب التردد وسرعة المسار والعجلة والقوة الداخلية.
+m = 0.025 kg · r = 0.10 m · 1,800 rpm
+اضغط لعرض الحل · tap to reveal the answer
+١
+800
+60
+التردد = 30 هرتز
+٢
+v = 2 pi r f = 18.85 m/s
+السرعة = 18.85 متر لكل ثانية
+- ٣: a = 4 pi squared r f squared = 3,553 m/s²
+العجلة = 3,553 متر لكل ثانية تربيع
+٤
+F = m a = 88.8 N
+القوة = 88.8 نيوتن
+✓
+- Answer · الإجابة: f = 30 Hz · v = 18.85 m/s · a = 3,553 m/s² · F = 88.8 N
+One chain of four steps, each feeding the next; round only at the end.
+سلسلة من أربع خطوات كل واحدة بتغذي اللي بعدها، وقرّب في الآخر بس.
+- Q10: Find the number of revolutions each second and the period in milliseconds.
+احسب عدد اللفات في الثانية والزمن الدوري بالمللي ثانية.
+- 900 rpm: اضغط لعرض الحل · tap to reveal the answer
+١
+900
+60
+التردد = 15 هرتز
+٢
+1
+15
+الزمن الدوري = 0.0667 ثانية
+٣
+T = 66.7 ms
+الزمن الدوري = 66.7 مللي ثانية
+✓
+Answer · الإجابة
+- f = 15 Hz · T = 66.7 ms: One second is 1,000 ms, so a period in seconds is multiplied by 1,000.
+الثانية = 1000 مللي ثانية، فالزمن بالثواني بيتضرب في 1000.
+- Q11: Find the distance covered in one turn, then use it to get the speed.
+احسب المسافة المقطوعة في لفة واحدة، وبعدها استخدمها لحساب السرعة.
+- r = 0.080 m · f = 25 Hz: اضغط لعرض الحل · tap to reveal the answer
+١
+C = 2 pi r = 2 pi (0.080) = 0.503 m
+المحيط = 0.503 متر
+٢
+v = C f = 0.503 × 25 = 12.6 m/s
+السرعة = 0.503 × 25 = 12.6 متر لكل ثانية
+✓
+Answer · الإجابة
+- C = 0.503 m · v = 12.6 m/s: Distance per turn times turns per second gives the speed, the same as v = 2 pi r f.
+المسافة في اللفة × عدد اللفات في الثانية = السرعة، ونفس نتيجة القانون.
+٥
+Section 3 · Centripetal force
+القسم 3 · القوة الجاذبة للمركز
+- Q12: Calculate the centripetal acceleration and draw its vector at the marked position.
+احسب عجلة الجذب المركزي وارسم متجهها عند الموضع المعلّم.
+- v = 6.0 m/s · r = 0.30 m: اضغط لعرض الحل · tap to reveal the answer
+١
+squared
+r
+36
+0.30
+36
+0.30
+٢
+a = 120 m/s²
+العجلة = 120 متر لكل ثانية تربيع
+٣
+Direction: inward, toward the centre
+الاتجاه: ناحية الداخل ناحية المركز
+✓
+Answer · الإجابة
+a = 120 m/s², inward toward the centre
+When the speed is given, no frequency is needed: use v squared over r directly.
+لو السرعة معطاة مفيش داعي للتردد: استخدم مربع السرعة على نصف القطر على طول.
+- Q13: Find the frequency, path speed, acceleration and inward force. Name the interaction that turns the tube and one limit from the manual.
+احسب التردد وسرعة المسار والعجلة والقوة. سمّي التفاعل اللي بيلف الأنبوبة وحد واحد من الدليل.
+m = 0.020 kg · r = 0.12 m · 1,500 rpm
+اضغط لعرض الحل · tap to reveal the answer
+١
+500
+60
+التردد = 25 هرتز والسرعة = 18.85
+- ٢: a = 4 pi squared r f squared = 2,961 m/s²
+العجلة = 2,961
+٣
+F = m a = 59.2 N
+القوة = 59.2 نيوتن
+- ٤: The holder's contact force turns the tube; the manual caps the rpm
+قوة التلامس من الحامل بيلف الأنبوبة، والدليل بيحدد أقصى لفات
+✓
+- Answer · الإجابة: f = 25 Hz · v = 18.85 m/s · a = 2,961 m/s² · F = 59.2 N · contact force from the holder, and the manual caps the rpm
+The centripetal force is always provided by a real interaction, and a calculation never sets a safe speed.
+القوة الجاذبة دايمًا بيديها تفاعل حقيقي، والحساب مش بيحدد سرعة آمنة.
+- Q14: With the radius fixed, does the inward acceleration rise or fall? Give the ratio of B to A.
+بنصف قطر ثابت، العجلة بتزيد ولا بتقل؟ واكتب النسبة بين B و A.
+- A: 10 Hz · B: 15 Hz: اضغط لعرض الحل · tap to reveal the answer
+- ١: a goes with f squared, so the ratio is the square of the frequency ratio
+العجلة بتتناسب مع مربع التردد، فالنسبة هي مربع نسبة الترددين
+٢
+15
+10
+15
+10
+✓
+Answer · الإجابة
+aB
+- aA: A ratio of 2.25 means the value grew by 1.25, which is 125%.
+نسبة 2.25 معناها إن القيمة زادت 1.25 يعني 125%.
+٦
+Section 4 · Proportional reasoning
+القسم 4 · التناسب والاستنتاج
+- Q15: Mass and radius fixed: find the change in acceleration and in force as a ratio of B to A.
+الكتلة ونصف القطر ثابتين: احسب التغير في العجلة والقوة كنسبة B لـ A.
+- A: v · B: 2v: اضغط لعرض الحل · tap to reveal the answer
+- ١: a goes with v squared, so doubling v gives four times
+العجلة بتتناسب مع مربع السرعة، فمضاعفة السرعة بتدي 4
+- ٢: F = m a, so the force takes the same ratio
+القوة = الكتلة × العجلة، فبتاخد نفس النسبة
+✓
+Answer · الإجابة
+- Both ratios are 4: Square the factor on the speed before applying it to the acceleration or the force.
+ربّع معامل السرعة قبل ما تطبقه على العجلة أو القوة.
+- Q16: Both panels have the same linear speed. How does the inward acceleration change, and why?
+اللوحتين بنفس السرعة الخطية. العجلة بتتغير إزاي، وليه؟
+- A: r · B: 2r: اضغط لعرض الحل · tap to reveal the answer
+١
+squared
+r
+السرعة
+نصف
+٢
+Doubling r halves the acceleration
+مضاعفة نصف القطر بتنصّف العجلة
+✓
+Answer · الإجابة
+aB
+aA
+1
+- 2: The radius sits under the line, so a bigger radius means a gentler turn.
+نصف القطر في المقام، فنصف قطر أكبر يعني لفة أهدى.
+- Q17: Both panels turn at the same frequency. Compare the path speed and the inward acceleration.
+اللوحتين بيدوروا بنفس التردد. قارن سرعة المسار والعجلة.
+- A: r · B: 2r: اضغط لعرض الحل · tap to reveal the answer
+- ١: v = 2 pi r f and a = 4 pi squared r f squared
+السرعة والعجلة قوانينهم فيها نصف القطر
+٢
+- Both go with r, so both double: الاتنين بيتناسبوا مع نصف القطر، فالاتنين بيتضاعفوا
+✓
+Answer · الإجابة
+vB
+vA
+aB
+- aA: At a fixed frequency the radius is the only thing changing, and both formulas carry it once.
+عند تردد ثابت نصف القطر هو المتغير الوحيد، والقانونين فيهم نصف القطر مرة واحدة.
+- Q18: Radius and frequency fixed. What happens to path speed, acceleration and the required force?
+نصف القطر والتردد ثابتين. بيحصل إيه في سرعة المسار والعجلة والقوة؟
+- A: m · B: 2m: اضغط لعرض الحل · tap to reveal the answer
+١
+- v and a depend on r and f only: السرعة والعجلة بيعتمدوا على نصف القطر والتردد بس
+٢
+F = m a, so the force doubles
+القوة = الكتلة × العجلة، فبتتضاعف
+✓
+- Answer · الإجابة: Speed and acceleration stay the same; the inward force doubles
+Mass never changes the kinematics; it only changes the force needed.
+الكتلة مبتغيرش الحركة، بتغير القوة المطلوبة بس.
+- Q19: At the same radius one turn now takes twice as long. How do frequency, speed and acceleration change?
+بنفس نصف القطر اللفة بقت بتاخد ضعف الزمن. التردد والسرعة والعجلة بيتغيروا إزاي؟
+- A: T · B: 2T: اضغط لعرض الحل · tap to reveal the answer
+١
+1
+T
+1
+الزمن،
+٢
+Speed halves with it
+السرعة بتقل للنص معاها
+- ٣: Acceleration goes with f squared, so it falls to a quarter
+العجلة بتتناسب مع مربع التردد، فبتنزل للربع
+✓
+- Answer · الإجابة: Frequency and speed each halve; the acceleration falls to one quarter
+Doubling the period halves f, and the square of one half is one quarter.
+مضاعفة الزمن بتنصّف التردد، ومربع النص = الربع.
+- Q20: Radius and mass fixed: find the ratio of the inward forces.
+نصف القطر والكتلة ثابتين: احسب نسبة القوتين الداخليتين.
+- A: v · B: 3v: اضغط لعرض الحل · tap to reveal the answer
+١
+squared
+r
+السرعة
+نصف
+٢
+v triples, so F goes up nine times
+السرعة بتتلات، فالقوة بتزيد تسع مرات
+✓
+Answer · الإجابة
+FB
+- FA: The force follows the square of the speed, so three times the speed is nine times the force.
+القوة بتتبع مربع السرعة، فتلات أضعاف السرعة = تسع أضعاف القوة.
+- Q21: At a fixed radius, how do the period and the inward acceleration change? Give the ratio of B to A for each.
+بنصف قطر ثابت، الزمن الدوري والعجلة بيتغيروا إزاي؟ واكتب النسبة لكل واحدة.
+- A: 1,800 rpm · B: 900 rpm: اضغط لعرض الحل · tap to reveal the answer
+١
+Half the speed means half the frequency
+نص السرعة يعني نص التردد
+- ٢: Half the frequency doubles the period and quarters the acceleration
+نص التردد بيضاعف الزمن ويربّع العجلة للربع
+✓
+- Answer · الإجابة: The period doubles; the acceleration falls to one quarter
+Halving rpm halves f, so T doubles and a drops by two squared.
+نص اللفات بينصّف التردد، فالزمن بيتضاعف والعجلة بتنزل بمربع 2.
+- Q22: At the marked position a tube moves counterclockwise. Which arrow is the inward resultant, and why is a second inward arrow wrong?
+عند الموضع المعلّم الأنبوبة بتتحرك عكس عقارب الساعة. أنهي سهم هو المحصلة الداخلية، وليه سهم تاني للداخل غلط؟
+Counterclockwise motion · arrows A, B and the point C
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Only B points from the sample toward the axis
+بس B اللي جاي من العينة ناحية المحور
+- ٢: The contact force is already the resultant
+قوة التلامس لوحدها هي المحصلة
+- ٣: A second inward arrow counts the same force twice
+سهم تاني للداخل بيحسب نفس القوة مرتين
+✓
+- Answer · الإجابة: B points inward; a second inward arrow double counts the same force
+Name the interaction that supplies the inward force instead of drawing a new arrow.
+سمّي التفاعل اللي بيدي القوة للداخل بدل ما ترسم سهم جديد.
+٧
+Reference: the law summary
+المرجع: ملخص القوانين
+Formula
+القانون
+What it gives
+بيدي إيه
+rpm
+60
+- التردد من لفة كل دقيقة: Frequency in hertz from revolutions per minute
+التردد بالهرتز
+1
+f
+الزمن الدوري
+The time of one full turn
+زمن اللفة الكاملة
+C = 2 pi r
+مسافة الحافة
+The rim distance covered in one turn
+المسافة في لفة واحدة
+v = 2 pi r f
+سرعة المسار
+The speed along the rim
+السرعة على الحافة
+squared
+r
+العجلة المركزية
+The centripetal acceleration
+التسارع ناحية المركز
+squared
+r
+القوة الداخلية
+The inward resultant force
+المحصلة ناحية المركز
+f
+التردد
+Frequency in hertz · turns each second
+التردد بالهرتز · لفات في الثانية
+T
+الزمن الدوري
+One full turn in seconds
+لفة كاملة بالثواني
+rpm
+- لفة كل دقيقة: Turns every minute, the rotor's own display unit
+عدد اللفات في الدقيقة، وحدة شاشة الدوّار
+r
+- نصف القطر: Radius of the path in metres, measured from the axis
+نصف قطر المسار بالمتر من المحور
+v
+السرعة
+Speed along the rim in m/s
+السرعة على الحافة بالمتر لكل ثانية
+a
+العجلة المركزية
+Centripetal acceleration in m/s²
+العجلة ناحية المركز بالمتر لكل ثانية تربيع
+F
+القوة الداخلية
+Inward resultant force in newtons
+المحصلة ناحية المركز بالنيوتن
+m
+الكتلة
+Mass in kilograms
+الكتلة بالكيلوجرام

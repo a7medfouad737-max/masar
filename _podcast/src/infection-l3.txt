@@ -1,0 +1,101 @@
+مسار — Lecture 3: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Isolation Airport: three gates, each with its own gear. Transmission-based precautions are the extra measures for patients known or suspected to carry specific microorganisms, added on top of standard precautions: contact for touch, droplet for coughs and sneezes, and airborne for what floats.
+مطار العزل: ثلاث بوابات ولكل واحدة معداتها. احتياطات الانتقال هي إجراءات إضافية للمرضى المعروف أو المشتبه في إصابتهم بميكروبات معينة، وتتضاف فوق الاحتياطات القياسية: تلامس للمس، ورذاذ للكحة والعطس، وهواء لللي بيفضل معلق.
+١
+Boarding: the basics
+الصعود: الأساسيات
+Transmission-based precautions
+- احتياطات الانتقال: Extra measures for patients known or suspected to be infected with specific microorganisms, used in addition to standard precautions
+إجراءات إضافية للمرضى المعروف أو المشتبه في إصابتهم بميكروبات معينة، وتُستخدم بالإضافة للاحتياطات القياسية
+The three types
+الأنواع التلاتة
+Contact, droplet and airborne
+تلامس، ورذاذ، وهواء
+٢
+Gate 1: contact precautions
+البوابة 1: احتياطات التلامس
+What it stops
+بتمنع إيه
+Germs that travel by touch
+الجراثيم اللي بتنتقل باللمس
+The gear
+- المعدات: Gown and gloves, with hand hygiene before and after contact
+معطف وقفازات، مع نظافة اليدين قبل وبعد الملامسة
+Example
+مثال
+Scabies
+الجرب
+٣
+Gate 2: droplet precautions
+- البوابة 2: احتياطات الرذاذ: Droplet precautions: surgical mask and eye protection, keep a distance of about 6 feet, put a mask on the patient, and use a private room.
+احتياطات الرذاذ: كمامة جراحية وحماية للعين، ومسافة حوالي 6 أقدام، وكمامة على المريض، وغرفة منفصلة.
+What it stops
+- بتمنع إيه: The droplets produced by coughing and sneezing
+الرذاذ الناتج عن الكحة والعطس
+The gear
+- المعدات: A surgical mask plus eye protection, then gown and gloves if needed
+كمامة جراحية مع حماية للعين، ثم معطف وقفازات عند الحاجة
+The four steps on the poster
+- الخطوات الأربع على الملصق: Wear a mask and eye protection · keep a distance of six feet · give the patient a mask · use a private room
+ارتدِ كمامة وحماية عين · حافظ على مسافة ستة أقدام · ادي المريض كمامة · استخدم غرفة خاصة
+Example
+مثال
+Influenza
+الإنفلونزا
+٤
+Gate 3: airborne precautions
+- البوابة 3: احتياطات الهواء: Airborne precautions: hand hygiene, an FFP2 or FFP3 (N95) respirator, eye protection, gloves when needed, and a closed door.
+احتياطات الهواء: نظافة الإيدين، وماسك FFP2 أو FFP3 (N95)، وحماية للعين، وجوانتي لو محتاج، والباب مقفول.
+What it stops
+- بتمنع إيه: Microorganisms that can stay suspended in the air
+الميكروبات اللي ممكن تفضل معلقة في الهوا
+The gear
+- المعدات: A fit-tested N95 respirator first, then eye protection, gown and gloves as needed
+كمامة N95 مختبرة المقاس الأول، ثم حماية العين ومعطف وقفازات حسب الحاجة
+The room
+- الغرفة: The door stays closed, and hand hygiene always comes first
+الباب يفضل مقفول، ونظافة اليدين دايمًا الأول
+Examples
+أمثلة
+Tuberculosis and measles
+الدرن والحصبة
+٥
+Compare the three gates
+- قارن بين البوابات التلاتة: Compare the three gates: contact needs a gown and gloves; droplet adds a surgical mask and eye protection; airborne needs a fit-tested N95 respirator plus eye protection, gown and gloves.
+قارن بين البوابات التلاتة: التلامس محتاج جاون وجوانتي؛ والرذاذ بيزوّد كمامة جراحية وحماية للعين؛ والهواء محتاج ماسك N95 متظبط المقاس مع حماية للعين وجاون وجوانتي.
+Contact and droplet
+التلامس والرذاذ
+Airborne
+- الهواء: Gown and gloves · surgical mask with eye protection
+معطف وقفازات · كمامة جراحية مع حماية عين
+Fit-tested N95 respirator, door closed
+كمامة N95 مختبرة، وباب مقفول
+Scabies · influenza
+الجرب · الإنفلونزا
+Tuberculosis · measles
+الدرن · الحصبة
+١
+Contact: gown and gloves
+التلامس: معطف وقفازات
+- ٢: Droplet: mask and eye protection, plus the contact gear
+الرذاذ: كمامة وحماية عين، مع معدات التلامس
+- ٣: Airborne: N95 first, then eye protection, gown and gloves
+الهواء: N95 أولاً، ثم حماية العين والمعطف والقفازات
+٦
+
+### ملخص المحاضرة
+- ١: Transmission-based precautions are extra precautions added on top of standard precautions for patients known or suspected to carry specific organisms.
+احتياطات الانتقال بتتضاف فوق القياسية لمريض معروف أو مشتبه فيه بميكروب معين.
+- ٢: Three types: contact, droplet and airborne.
+ثلاثة أنواع: تلامس، ورذاذ، وهواء.
+- ٣: Contact precautions: gown and gloves with hand hygiene before and after contact; example: scabies.
+التلامس: معطف وقفازات مع نظافة يدين قبل وبعد؛ ومثالها الجرب.
+- ٤: Droplet precautions: surgical mask plus eye protection, six feet distance, a mask on the patient, and a private room when needed; example: influenza.
+الرذاذ: كمامة جراحية وحماية للعين، ومسافة ستة أقدام، وكمامة للمريض، وغرفة خاصة عند الحاجة؛ ومثالها الإنفلونزا.
+- ٥: Airborne precautions: fit-tested N95 first, the door stays closed, and hand hygiene comes first; examples: TB and measles.
+N95
+- ٦: They never replace standard precautions: they are added on top, and hand hygiene still comes first.
+مش بديل للقياسية: بتنضاف عليها، ونظافة اليدين لسه الأول.

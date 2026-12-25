@@ -1,0 +1,214 @@
+مسار — Section 3: Analytical Chemistry
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Analytical chemistry at the Solution Café: what the branch does, the two kinds of analysis, the solution with its solute and solvent, then the three concentration units the section explains — molarity, molality and the percentage trio — each with its formula and a worked example.
+الكيمياء التحليلية في مقهى المحاليل: الفرع بيعمل إيه، ونوعين التحليل، والمحلول بمذابه ومذيبه، وبعدها وحدات التركيز التلاتة اللي السكشن بيشرحها — المولارية والمولالية والتركيز المئوي — كل واحدة بقانونها ومثال محلول.
+١
+What analytical chemistry is
+يعني إيه كيمياء تحليلية
+Analytical chemistry
+- الكيمياء التحليلية: The branch of chemistry concerned with identifying and determining the chemical composition of substances
+فرع من الكيمياء بيهتم بتعرّف وتحديد التركيب الكيميائي للمواد
+Identification
+- التعرّف: Finding out what is present in the sample
+معرفة إيه الموجود في العينة
+Determination
+- التحديد: Measuring how much, or the concentration, of a substance
+قياس قد إيه، أو تركيز مادة معينة
+Qualitative analysis
+- التحليل النوعي: Identifies the substances present · the question is what is there? · e.g. detecting Cl- or identifying glucose
+بيعرف المواد الموجودة · والسؤال إيه الموجود؟ · زي الكشف عن الكلوريد أو الجلوكوز
+Quantitative analysis
+- التحليل الكمي: Determines the amount or concentration of a substance · the question is how much?
+بيحدد الكمية أو التركيز · والسؤال قد إيه؟
+Type
+النوع
+Its question
+سؤاله
+Qualitative
+- النوعي: What is present? Detection of Cl-, identification of glucose
+إيه الموجود؟ الكشف عن الكلوريد أو الجلوكوز
+Quantitative
+- الكمي: How much is there? The concentration of a substance in a sample
+قد إيه؟ تركيز مادة في العينة
+٢
+The solution, solute and solvent
+المحلول والمذاب والمذيب
+Solution
+- المحلول: A homogeneous mixture of two or more substances, made of a solute and a solvent
+خليط متجانس من مادتين أو أكتر، مكوّن من مذاب ومذيب
+Solute
+- المذاب: The substance that is dissolved in the solvent
+المادة اللي بتدوب في المذيب
+Solvent
+المذيب
+The substance that dissolves the solute
+المادة اللي بتذيّب المذاب
+Concentration
+- التركيز: The amount of solute dissolved in a specific amount of solution
+كمية المذاب الدايبة في كمية معينة من المحلول
+Table salt crystals: the solute of the file's own examples.
+بلورات ملح الطعام: المذاب في أمثلة الملف نفسه.
+Five ways express concentration in the file: molarity, molality, percentage, ppm and normality. This section explains the first three and only names the last two.
+الملف بيذكر خمس طرق للتعبير عن التركيز: المولارية والمولالية والنسبة المئوية والمليوني والنورمالية. السكشن بيشرح التلاتة الأولى وبيذكر الأخيرتين بالاسم بس.
+٣
+Molarity
+المولارية
+Molarity M
+- المولارية: The number of moles of solute in one liter of solution · unit mol/L
+عدد مولات المذاب في لتر واحد من المحلول · والوحدة مول لكل لتر
+The symbols
+- الرموز: M is molarity, n is moles of solute, V is the volume of the SOLUTION in liters, and MW is the molar mass
+M المولارية، وn المولات، وV حجم المحلول باللتر، وMW الكتلة المولية
+Moles from weight
+المولات من الوزن
+W
+MW
+بالجرام
+الكتلة
+The combined formula
+القانون المجمع
+W
+(MW × V in liters)
+الوزن
+(الكتلة المولية × الحجم باللتر)
+١
+mL
+1000
+الملليلتر
+1000
+٢
+W
+MW
+W
+MW
+٣
+n
+V
+n
+الحجم
+٤
+Write the unit with the answer: mol/L
+اكتب الوحدة مع الإجابة: مول لكل لتر
+- ٥: Example: 5.85 g NaCl in 500 mL with MW 58.5 gives 0.1 mol in 0.5 L = 0.2 M
+مثال: 5.85 جرام ملح في 500 مل بكتلة مولية 58.5 تعطي 0.1 مول في 0.5 لتر = 0.2 مولار
+٤
+Molality
+المولالية
+Molality m
+- المولالية: The number of moles of solute in one kilogram of SOLVENT · unit mol/kg
+عدد مولات المذاب في كيلوجرام واحد من المذيب · والوحدة مول لكل كيلوجرام
+The symbols
+- الرموز: m is molality, n is moles, s is the mass of solvent in kg, W the solute weight and MW its molar mass
+m المولالية، وn المولات، وs كتلة المذيب بالكيلوجرام، وW وزن المذاب وMW كتلته المولية
+The combined formula
+القانون المجمع
+W
+(MW × s in kg)
+- الوزن: (الكتلة المولية × كتلة المذيب بالكيلوجرام)
+١
+18 g glucose with MW 180 gives 0.1 mol
+18 جرام جلوكوز بكتلة مولية 180 تعطي 0.1 مول
+٢
+200
+1000
+200 جرام ماء = 0.2 كيلوجرام مذيب
+٣
+0.1
+0.2
+0.1
+0.2
+Molarity M
+المولارية
+Molality m
+المولالية
+n
+V
+n
+الحجم
+n
+s
+n
+- كتلة: Divides by the volume of the whole solution
+القسمة على حجم المحلول كله
+Divides by the mass of the solvent alone
+القسمة على كتلة المذيب لوحده
+Unit mol/L
+الوحدة مول لكل لتر
+Unit mol/kg
+الوحدة مول لكل كيلوجرام
+٥
+Percentage concentration
+التركيز المئوي
+Type
+النوع
+What makes 100
+اللي بيساوي 100
+% w/v
+- وزن/حجم: Grams of solute per 100 mL of solution · 10 g NaCl in 100 mL gives 10%
+جرام مذاب لكل 100 مل محلول · 10 جرام في 100 مل تعطي 10%
+% v/v
+- حجم/حجم: mL of solute per 100 mL of solution · 30 mL ethanol with 70 mL water gives 30%
+مل مذاب لكل 100 مل محلول · 30 مل إيثانول مع 70 مل ماء تعطي 30%
+% w/w
+- وزن/وزن: Grams of solute per 100 g of solution · 5 g NaCl in 100 g gives 5%
+جرام مذاب لكل 100 جرام محلول · 5 جرام في 100 جرام تعطي 5%
+Beakers of known volume: the volume in every formula is measured, not guessed.
+بيشرات بحجوم معروفة: الحجم في كل قانون بيتقاس مش بيتخمّن.
+٦
+Formula bank
+بنك القوانين
+Moles from weight
+المولات من الوزن
+W
+MW
+الوزن
+الكتلة
+Molarity
+المولارية
+n
+V
+W
+(MW × V)
+n
+الحجم
+Molality
+المولالية
+n
+s
+W
+(MW × s)
+n
+كتلة
+% w/v
+وزن/حجم
+solute
+mL
+المذاب
+مل
+% v/v
+حجم/حجم
+solute
+mL
+المذاب
+مل
+% w/w
+وزن/وزن
+solute
+grams
+المذاب
+جرام
+٧
+
+### ملخص المحاضرة
+- ١: Analytical chemistry answers two questions: what is in the sample (qualitative) and how much of it (quantitative).
+الكيمياء التحليلية بتجاوب على سؤالين: إيه اللي في العينة (نوعي) وقد إيه منه (كمي).
+- ٢: A solution is solute plus solvent; the solvent is the larger component and the one that does the dissolving.
+المحلول = مذاب + مذيب؛ والمذيب هو المكوّن الأكبر وهو اللي بيذيب.
+- ٣: Molarity M = moles of solute / litres of solution, and its unit is mol/L.
+M =
+- ٤: Molality m = moles of solute / kilograms of solvent, and it does not change with temperature because it uses mass, not volume.
+m =
+- ٥: The percentage trio: mass/mass %, mass/volume % and volume/volume %, each with the same pattern of part over whole times one hundred.
+ثلاثية النسبة المئوية: كتلة/كتلة %، وكتلة/حجم %، وحجم/حجم %، وكلها نفس النمط: الجزء ÷ الكل × ١٠٠.

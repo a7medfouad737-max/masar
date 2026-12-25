@@ -1,0 +1,276 @@
+مسار — Lecture 2: Mechanics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Lecture 2 in five stations: what a force is, the four common forces, splitting a tilted force into components, the free-body diagram, and the two worked problems — a box on a flat surface and a box on a 30° slope. Every station has its law, a solved example and the mistake that costs marks.
+المحاضرة التانية في خمس محطات: إيه هي القوة، والقوى الأربعة الشائعة، وتحليل القوة المائلة لمركبتين، ومخطط الجسم الحر، والمسألتين المحلولتين — صندوق على سطح مستوي وصندوق على منحدر 30 درجة. كل محطة فيها القانون، ومثال محلول، والخطأ اللي بيضيع درجات.
+١
+The route: five stations
+خريطة المحاضرة: خمس محطات
+١
+Station 1 — what is a force
+المحطة 1 — إيه هي القوة
+٢
+Station 2 — the four common forces
+المحطة 2 — القوى الأربعة الشائعة
+٣
+Station 3 — resolving a force
+المحطة 3 — تحليل القوة
+٤
+Station 4 — the free-body diagram
+المحطة 4 — مخطط الجسم الحر
+٥
+Station 5 — the worked problems
+المحطة 5 — المسائل المحلولة
+٦
+Banks and the final exam
+البنوك والامتحان النهائي
+٢
+What the exam asks first
+الأهم للامتحان
+Weight
+الوزن
+The point it tests
+النقطة اللي بيختبرها
+★★★
+★★★
+What a force is, and its unit
+إيه هي القوة، ووحدتها
+★★★
+★★★
+Newton's second law, ΣF = m × a
+قانون نيوتن التاني، القوة المحصلة = الكتلة × العجلة
+★★★
+★★★
+- The four forces: W, N, f, T: القوى الأربعة: الوزن والعمودية والاحتكاك والشد
+★★★
+★★★
+Resolving a force into Fx and Fy
+تحليل القوة لمركبتين
+★★
+★★
+The free-body diagram steps
+خطوات مخطط الجسم الحر
+★★★
+★★★
+Flat surface and slope problems
+مسائل السطح المستوي والمنحدر
+٣
+Station 1: what is a force
+المحطة 1: إيه هي القوة
+Force F
+- القوة: A push or a pull that can change the motion or the shape of an object · a vector: magnitude and direction · unit: the newton (N)
+دفع أو سحب بيقدر يغير حركة الجسم أو شكله · كمية متجهة: مقدار واتجاه · الوحدة: النيوتن (N)
+The net force ΣF
+- القوة المحصلة: The sum of every force acting on the object, and the only thing that changes its motion
+مجموع كل القوى المؤثرة على الجسم، وهي الحاجة الوحيدة اللي بتغير حركته
+١
+Newton's second law: ΣF = m × a
+قانون نيوتن التاني: القوة المحصلة = الكتلة × العجلة
+٢
+ΣF
+m
+المحصلة
+الكتلة
+٣
+ΣF in newtons, m in kilograms, a in m/s²
+المحصلة بالنيوتن، والكتلة بالكيلوجرام، والعجلة بالمتر/ثانية تربيع
+- ٤: Bigger net force means bigger acceleration for the same mass
+قوة محصلة أكبر معناها عجلة أكبر لنفس الكتلة
+٤
+Station 2: the four common forces
+المحطة 2: القوى الأربعة الشائعة
+One object, four arrows: the normal force up, the weight down, tension forward and friction backward.
+جسم واحد وأربع أسهم: العمودية لفوق، والوزن لتحت، والشد لقدام، والاحتكاك لورا.
+Weight W
+- الوزن: The pull of the Earth on the object, always downward · W = m·g with g ≈ 9.8 m/s²
+شد الأرض للجسم، دايمًا لتحت · الوزن = الكتلة × g و g حوالي 9.8 متر/ثانية تربيع
+Normal force N
+- القوة العمودية: The surface pushing back on the object, perpendicular to the surface · on a flat surface it balances the weight
+السطح بيرد على الجسم بقوة عمودية عليه · وعلى سطح مستوي بتوازن الوزن
+Friction f
+- الاحتكاك: Opposes the motion between two surfaces, acting along them against the motion
+بيقاوم الحركة بين سطحين، وبيأثر على السطحين عكس الحركة
+Tension T
+- الشد: A pull along a rope or a cable, towards the rope itself
+سحب على طول حبل أو سلك، ناحية الحبل نفسه
+Force
+القوة
+Direction and law
+الاتجاه والقانون
+Weight W
+الوزن
+downward · W = m·g
+لتحت · الوزن = الكتلة × g
+Normal N
+- العمودية: perpendicular to the surface · no formula of its own
+عمودية على السطح · من غير قانون خاص
+Friction f
+- الاحتكاك: against the motion · between two surfaces
+عكس الحركة · بين سطحين
+Tension T
+الشد
+along the rope or cable · a pull
+على طول الحبل أو السلك · سحب
+٥
+Station 3: resolving a force
+- المحطة 3: تحليل القوة لمركبتين: A 100 N force at 30° above the horizontal splits into 86.6 N across and 50 N up.
+قوة 100 نيوتن بزاوية 30 درجة فوق الأفقي بتتقسم لـ86.6 نيوتن أفقي و50 نيوتن رأسي.
+Horizontal component Fx
+- المركبة الأفقية: Fx = F cos θ, where θ is measured from the horizontal
+المركبة الأفقية = القوة × جيب تمام الزاوية، والزاوية من الأفقي
+Vertical component Fy
+- المركبة الرأسية: Fy = F sin θ, the part of the force along the vertical
+المركبة الرأسية = القوة × جيب الزاوية، الجزء الرأسي من القوة
+The two together
+- المركبتين مع بعض: They do the same job as the one tilted force, at right angles to each other
+بيعملوا نفس شغل القوة المائلة، ومتعامدتين على بعض
+- ١: Given F = 100 N at θ = 30° above the horizontal
+المعطى: قوة 100 نيوتن بزاوية 30 درجة فوق الأفقي
+- ٢: Fx = 100 × cos 30° = 100 × 0.866 = 86.6 N
+المركبة الأفقية = 100 × 0.866 = 86.6 نيوتن
+٣
+Fy = 100 × sin 30° = 100 × 0.5 = 50 N
+المركبة الرأسية = 100 × 0.5 = 50 نيوتن
+- ٤: The two are at right angles and rebuild the same force
+المركبتين متعامدتين وبيرجعوا نفس القوة الأصلية
+٦
+Station 4: the free-body diagram
+المحطة 4: مخطط الجسم الحر
+١
+Draw the object as a simple box
+ارسم الجسم على شكل مربع بسيط
+- ٢: Draw every force acting on it as an arrow
+ارسم كل قوة مؤثرة عليه على شكل سهم
+- ٣: Choose the x and y axes, then resolve any tilted force
+اختار محورين، وحلل أي قوة مائلة
+- ٤: Apply ΣFx = m·ax and ΣFy = m·ay, one equation per axis
+- طبق معادلة كل محور على حدة: Draw all the forces first and calculate after. If you start calculating before the arrows are on the page, a force goes missing and the answer goes with it.
+ارسم كل القوى الأول والحساب بعد كده. لو بدأت تحسب قبل ما الأسهم تترسم، قوة بتغيب والإجابة بتغيب معاها.
+٧
+Station 5: the two worked problems
+- المحطة 5: المسألتين المحلولتين: On a 30° slope the weight splits into 49 N along the slope and 84.9 N into it, and the normal force equals the second part.
+على منحدر 30 درجة الوزن بيتقسم لـ49 نيوتن على المنحدر و84.9 نيوتن عمودي عليه، والعمودية بتساوي الجزء التاني.
+- ١: Flat: m = 10 kg, push 30 N, friction 10 N
+المستوي: الكتلة 10 كجم، دفع 30 نيوتن، احتكاك 10 نيوتن
+- ٢: N = W = 10 × 9.8 = 98 N, and the vertical forces cancel
+العمودية = الوزن = 98 نيوتن، والقوى الرأسية بيلغي بعضها
+٣
+20
+10
+20
+10
+- ٤: Slope: on a smooth 30° slope, W sin 30° = 98 × 0.5 = 49 N pulls it down
+المنحدر: على منحدر أملس 30 درجة، مركبة الوزن على السطح = 98 × 0.5 = 49 نيوتن بتشده لتحت
+٥
+49
+10
+49
+10
+Aspect
+النقطة
+Flat surface vs 30° slope
+السطح المستوي مقابل منحدر 30 درجة
+Normal force
+- القوة العمودية: flat: N = W = 98 N · slope: N = W cos θ = 84.9 N
+مستوي: العمودية = الوزن = 98 · منحدر: العمودية = 84.9
+Force along the motion
+- القوة في اتجاه الحركة: flat: 30 − 10 = 20 N · slope: W sin θ = 49 N
+مستوي: 20 نيوتن · منحدر: 49 نيوتن
+Acceleration
+العجلة
+flat: 2 m/s² · slope: 4.9 m/s²
+مستوي: 2 · منحدر: 4.9
+What drives it
+- اللي بيحركه: flat: the push minus the friction · slope: the weight part alone
+مستوي: الدفع ناقص الاحتكاك · منحدر: مركبة الوزن بس
+٨
+The practice problems, solved
+مسائل التدريب محلولة
+١
+16
+- 4: كتلة 4 كجم، دفع 20 نيوتن، احتكاك 4 نيوتن: المحصلة 16، فالعجلة = 4 متر/ثانية تربيع
+- ٢: F = 80 N at 30°: Fx = 80 × 0.866 = 69.3 N, Fy = 80 × 0.5 = 40.0 N
+قوة 80 نيوتن بزاوية 30: الأفقية 69.3 نيوتن، والرأسية 40.0 نيوتن
+٣
+49
+5
+49
+5
+٩
+Definitions bank
+بنك التعريفات
+Force
+- القوة: A push or a pull that can change the motion or the shape of an object
+دفع أو سحب بيقدر يغير حركة الجسم أو شكله
+Weight
+- الوزن: The pull of the Earth on the object, always downward, W = m·g
+شد الأرض للجسم، دايمًا لتحت، والوزن = الكتلة × g
+Normal force
+- القوة العمودية: The surface pushing back, perpendicular to the surface
+رد السطح على الجسم، عمودي على السطح
+Friction
+الاحتكاك
+Opposes the motion between two surfaces
+بيقاوم الحركة بين سطحين
+Tension
+الشد
+A pull along a rope or a cable
+سحب على طول حبل أو سلك
+Component
+- المركبة: The part of a force along one axis, Fx or Fy
+جزء القوة على أحد المحورين
+١٠
+Formulas bank
+بنك القوانين
+Law
+القانون
+What it gives
+بيدي إيه
+ΣF = m × a
+القوة المحصلة = الكتلة × العجلة
+the net force on the object
+القوة المحصلة على الجسم
+W = m·g
+الوزن = الكتلة × g
+the weight, with g ≈ 9.8 m/s²
+الوزن، و g حوالي 9.8
+Fx = F cos θ
+المركبة الأفقية
+the horizontal part
+الجزء الأفقي
+Fy = F sin θ
+المركبة الرأسية
+the vertical part
+الجزء الرأسي
+N = W = m·g
+على سطح مستوي
+the normal force on a flat surface
+العمودية = الوزن
+N = W cos θ
+على منحدر
+the normal force on a slope
+العمودية = مركبة الوزن العمودية
+W sin θ
+على المنحدر
+the part of the weight along a slope
+مركبة الوزن على السطح
+ΣFx = m·ax , ΣFy = m·ay
+معادلة لكل محور
+one equation for each axis
+معادلة لكل محور على حدة
+١١
+
+### ملخص المحاضرة
+- ١: Lecture 2 is about forces: what a force is, the four common forces, resolving a force into components, the free-body diagram, then two solved problems.
+المحاضرة ٢ عن القوى: إيه هي القوة، والقوى الأربعة الشائعة، وتحليل القوة لمركبتين، ومخطط الجسم الحر، وبعدين مسألتين محلولتين.
+- ٢: A force is a push or a pull that changes or tries to change the state of rest or motion of a body; it is a vector, so it has magnitude, direction and a unit (the newton).
+القوة دفع أو سحب بيغيّر أو بيحاول يغيّر حالة السكون أو الحركة؛ وهي متجهة، فليها مقدار واتجاه ووحدة (النيوتن).
+- ٣: The four common forces: weight (downwards, W = m g), the normal reaction (perpendicular to the surface), tension in a string, and friction along the surface opposing motion.
+W = m g)
+- ٤: Resolving a force: the horizontal component is F cos θ and the vertical is F sin θ, where θ is measured from the horizontal.
+F cos θ
+F sin θ
+θ
+- ٥: The free-body diagram is the heart of the solution: draw the body alone, then every force acting on it, then resolve along two perpendicular axes and apply F = m a.
+F = m a.

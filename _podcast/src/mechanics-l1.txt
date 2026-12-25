@@ -1,0 +1,370 @@
+مسار — Lecture 1: Mechanics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Mechanics 1 in five gates: distance and displacement, speed and velocity, acceleration, force, then units and conversion. Every gate has its law, a solved example and the mistake the exam waits for, and the lecture ends with four solved problems and a ten-question exam.
+ميكانيكا 1 في خمس بوابات: المسافة والإزاحة، السرعة والسرعة المتجهة، العجلة، القوة، وبعدين الوحدات والتحويل. كل بوابة فيها القانون، ومثال محلول، والخطأ اللي الامتحان بيستناه، والمحاضرة بتخلص بأربع مسائل محلولة وامتحان عشرة أسئلة.
+١
+The route: five gates
+خريطة المحاضرة: خمس بوابات
+١
+Gate 1 — distance and displacement
+البوابة 1 — المسافة والإزاحة
+٢
+Gate 2 — speed and velocity
+البوابة 2 — السرعة والسرعة المتجهة
+٣
+Gate 3 — acceleration
+البوابة 3 — العجلة
+٤
+Gate 4 — force and Newton's second law
+البوابة 4 — القوة وقانون نيوتن التاني
+٥
+Gate 5 — units and conversion
+البوابة 5 — الوحدات والتحويل
+٦
+Four problems, then the final exam
+أربع مسائل، وبعدين الامتحان النهائي
+٢
+What the exam asks first
+الأهم للامتحان
+Weight
+الوزن
+The point it tests
+النقطة اللي بيختبرها
+★★★
+- ★★★: Distance vs displacement: which is the scalar and which is the vector
+المسافة والإزاحة: مين القياسية ومين المتجهة
+★★★
+- ★★★: Speed and velocity: both divide by time, only one needs a direction
+السرعة والسرعة المتجهة: الاتنين قسمة على الزمن، وواحد بس محتاج اتجاه
+★★★
+- ★★★: Acceleration: the change in velocity over time
+العجلة: التغير في السرعة على الزمن
+★★
+★★
+Force: Newton's second law, F = m a
+القوة: قانون نيوتن التاني، القوة = الكتلة × العجلة
+★★
+- ★★: Units, and the newton written in base units
+الوحدات، والنيوتن مكتوب في الوحدات الأساسية
+★★★
+★★★
+km/h to m/s: divide by 3.6
+من كم/ساعة لمتر/ثانية: نقسم على 3.6
+٣
+Gate 1: distance and displacement
+- البوابة 1: المسافة والإزاحة: The dashed path is the distance; the straight arrow from start to end is the displacement.
+المسار المتقطّع هو المسافة، والسهم المستقيم من البداية للنهاية هو الإزاحة.
+Distance d
+- المسافة: Total path length travelled · scalar: magnitude only, no direction · SI unit: the meter (m)
+طول المسار الكامل اللي الجسم مشياه · كمية قياسية: مقدار بس من غير اتجاه · وحدة القياس: المتر (m)
+Displacement s
+- الإزاحة: Shortest straight line from the start to the end point · vector: magnitude and direction · SI unit: the meter (m)
+أقصر مسافة على خط مستقيم من البداية للنهاية · كمية متجهة: مقدار واتجاه · وحدة القياس: المتر (m)
+Aspect
+النقطة
+Distance vs displacement
+المسافة مقابل الإزاحة
+Quantity
+- الكمية: distance = scalar · displacement = vector
+المسافة قياسية · الإزاحة متجهة
+Depends on
+- بتعتمد على: distance = the path taken · displacement = start and end only
+المسافة = المسار اللي مشيته · الإزاحة = البداية والنهاية بس
+Can it be zero?
+تساوي صفر؟
+distance = only if there is no motion · displacement = yes, when start = end
+المسافة = لو مفيش حركة · الإزاحة = أيوه، لو رجعت لنفس النقطة
+Does it add up?
+بتتجمع؟
+distance always adds · displacement does not, direction matters
+المسافة بتتجمع على طول · الإزاحة لأ، الاتجاه بيفرق
+Unit
+الوحدة
+both in the meter (m)
+الاتنين بالمتر (m)
+١
+Given: walk 3 m forward, then 3 m back
+المعطى: مشي 3 متر للأمام، وبعدين 3 متر للخلف
+- ٢: Distance adds the whole path: 3 + 3 = 6 m
+المسافة بتجمع المسار كله: 3 + 3 = 6 متر
+- ٣: Displacement is start to end: 3 − 3 = 0 m
+الإزاحة من البداية للنهاية: 3 − 3 = صفر
+- ٤: Same start and end point, so the displacement is zero
+نفس نقطة البداية والنهاية، فالإزاحة صفر
+٤
+Gate 2: speed and velocity
+البوابة 2: السرعة والسرعة المتجهة
+Speed v
+- السرعة: How fast something moves, with no direction · scalar · unit: meter per second (m/s)
+بتقيس إزاي الحاجة بتتحرك بسرعة، من غير اتجاه · قياسية · الوحدة: متر/ثانية (m/s)
+Velocity v
+- السرعة المتجهة: How fast and in which direction · vector · unit: meter per second (m/s)
+إزاي بسرعة وفي أنهي اتجاه · متجهة · الوحدة: متر/ثانية (m/s)
+distance
+time
+المسافة
+الزمن
+The numerator is the whole path
+البسط هو المسار كله
+displacement
+time
+الإزاحة
+- الزمن: The numerator is the straight line, so the direction comes with it
+البسط هو الخط المستقيم، فالاتجاه بييجي معاه
+Aspect
+النقطة
+Speed vs velocity
+السرعة مقابل السرعة المتجهة
+Quantity
+الكمية
+speed = scalar · velocity = vector
+السرعة قياسية · السرعة المتجهة متجهة
+Built from
+- مبنية على: speed uses distance · velocity uses displacement
+السرعة بتستخدم المسافة · المتجهة بتستخدم الإزاحة
+Direction?
+اتجاه؟
+speed = no · velocity = yes, always
+السرعة لأ · المتجهة أيوه، دايمًا
+Unit
+الوحدة
+both in m/s
+الاتنين بمتر/ثانية
+١
+Given: a car travels 150 m in 10 s
+المعطى: عربية قطعت 150 متر في 10 ثواني
+٢
+distance
+time
+المسافة
+الزمن
+٣
+m
+10
+متر
+10
+- ٤: Distance in meters and time in seconds, so the answer lands in m/s
+المسافة بالمتر والزمن بالثواني، فالناتج بالمتر على الثانية
+٥
+Gate 3: acceleration
+- البوابة 3: العجلة: On the takeoff roll the velocity goes from 0 to 20 m/s, so the plane has an acceleration.
+في مشوار الإقلاع السرعة بتزيد من صفر لـ20 متر/ثانية، فالمدرج فيه عجلة.
+Acceleration a
+- العجلة: The rate of change of velocity with time · vector · unit: m/s²
+معدل تغير السرعة بالنسبة للزمن · متجهة · الوحدة: متر/ثانية تربيع
+(v − u)
+t
+(v − u)
+t
+Subtract first, then divide by the time
+نطرح الأول، وبعدين نقسم على الزمن
+The symbols
+- الرموز: u = initial velocity · v = final velocity · t = time · a = acceleration
+u = السرعة الابتدائية · v = السرعة النهائية · t = الزمن · a = العجلة
+١
+(20 − 0)
+5
+(20 − 0)
+5
+٢
+(10 − 2)
+4
+(10 − 2)
+4
+- ٣: "From rest" means u = 0, so the first substitution starts from zero
+"من السكون" معناها إن السرعة الابتدائية = صفر، فالتعويض الأول بيبدأ من صفر
+The sign of a
+إشارة العجلة
+What it means
+معناها إيه
+a > 0
+a أكبر من صفر
+speeding up: the velocity grows
+بيتسرع: السرعة بتزيد
+a < 0
+a أصغر من صفر
+slowing down, that is deceleration
+بيبطأ، وده اسمه تباطؤ
+The sign
+- الإشارة: it says faster or slower, not big or small
+بتقول أسرع ولا أبطأ، مش كبير ولا صغير
+٦
+Gate 4: force and Newton's second law
+البوابة 4: القوة وقانون نيوتن التاني
+Four forces act on the plane: normal force up, weight down, applied force forward, friction backward.
+أربع قوى بتأثر على الطيارة: قوة السطح لفوق، والوزن لتحت، والقوة المؤثرة لقدام، والاحتكاك لورا.
+Force F
+- القوة: A push or pull that can change an object's state of motion · vector · unit: the newton (N)
+دفع أو سحب يقدر يغير حالة حركة الجسم · متجهة · الوحدة: النيوتن (N)
+F = m a
+القوة = الكتلة × العجلة
+F in newtons, m in kilograms, a in m/s²
+القوة بالنيوتن، والكتلة بالكيلوجرام، والعجلة بالمتر/ثانية تربيع
+1 N = 1 kg·m/s²
+- 1 نيوتن = 1 كجم·م/ث²: The newton is a derived unit, built from mass, length and time
+النيوتن وحدة مشتقة، مبنية من الكتلة والطول والزمن
+Type of force
+نوع القوة
+What it is
+هي إيه
+Weight W = m g
+الوزن
+the pull of gravity on the mass
+قوة الجذب لتحت
+Friction
+الاحتكاك
+opposes motion
+بتقاوم الحركة
+Applied force
+القوة المؤثرة
+a push or a pull
+دفع أو سحب
+Normal force
+قوة السطح
+the support from a surface
+دعم السطح للجسم
+٧
+Gate 5: units and conversion
+البوابة 5: الوحدات والتحويل
+Quantity
+الكمية
+Unit and symbol
+الوحدة والرمز
+Length / distance
+الطول / المسافة
+meter · m
+المتر · m
+Mass
+الكتلة
+kilogram · kg
+الكيلوجرام · kg
+Time
+الزمن
+second · s
+الثانية · s
+Speed / velocity
+السرعة / السرعة المتجهة
+meter per second · m/s
+متر/ثانية · m/s
+Acceleration
+العجلة
+meter per second squared · m/s²
+متر/ثانية تربيع · m/s²
+Force
+القوة
+newton · N
+النيوتن · N
+Base units
+- الوحدات الأساسية: Length (m), mass (kg) and time (s): the three everything else is built from
+الطول (m) والكتلة (kg) والزمن (s): التلاتة اللي كل حاجة تانية مبنية عليهم
+Derived units
+- الوحدات المشتقة: m/s, m/s² and the newton are built from the base three
+م/ث و م/ث² والنيوتن كلهم مبنيين من التلاتة الأساسيين
+Conversion factors
+- معاملات التحويل: 1 km = 1000 m · 1 m = 100 cm · 1 hour = 3600 s · 1 kg = 1000 g
+1 كم = 1000 متر · 1 متر = 100 سم · 1 ساعة = 3600 ثانية · 1 كجم = 1000 جم
+- ١: km/h to m/s: multiply by 1000 and divide by 3600
+من كم/ساعة لمتر/ثانية: نضرب في 1000 ونقسم على 3600
+- ٢: That is the same as dividing by 3.6, so the trick is one division
+وده نفسه القسمة على 3.6، فالحيلة قسمة واحدة
+٣
+km/h
+3.6
+72
+3.6
+- ٤: Cancel the units like fractions: km goes with km and h with h, and m/s is what stays
+اختصر الوحدات زي الكسور: الكيلومتر يروح مع الكيلومتر والساعة مع الساعة، واللي يفضل هو م/ث
+٨
+The four practice problems, solved
+المسائل الأربعة محلولة
+- ١: Walk 8 m east, then 3 m west: distance = 8 + 3 = 11 m, displacement = 8 − 3 = 5 m east
+مشي 8 متر شرق وبعدين 3 متر غرب: المسافة = 8 + 3 = 11 متر، والإزاحة = 8 − 3 = 5 متر شرق
+٢
+150
+10
+150
+10
+٣
+(10 − 2)
+4
+(10 − 2)
+4
+٤
+90
+3.6
+90
+3.6
+٩
+Definitions bank
+بنك التعريفات
+Distance
+- المسافة: Total path length travelled — scalar, in meters
+طول المسار الكامل — قياسية، بالمتر
+Displacement
+- الإزاحة: Shortest straight line from start to end — vector, in meters
+أقصر خط مستقيم من البداية للنهاية — متجهة، بالمتر
+Speed
+- السرعة: How fast, with no direction — scalar, in m/s
+إزاي بسرعة، من غير اتجاه — قياسية، بمتر/ثانية
+Velocity
+- السرعة المتجهة: How fast and in which direction — vector, in m/s
+إزاي بسرعة وفي أنهي اتجاه — متجهة، بمتر/ثانية
+Acceleration
+- العجلة: Rate of change of velocity with time — vector, in m/s²
+معدل تغير السرعة بالنسبة للزمن — متجهة، بمتر/ثانية تربيع
+Force
+- القوة: A push or pull that changes motion — vector, in newtons
+دفع أو سحب بيغير الحركة — متجهة، بالنيوتن
+١٠
+Formulas bank
+بنك القوانين
+Quantity
+الكمية
+Law
+القانون
+Speed
+السرعة
+distance
+time
+المسافة
+الزمن
+Velocity
+السرعة المتجهة
+displacement
+time
+الإزاحة
+الزمن
+Acceleration
+العجلة
+(v − u)
+t
+(v − u)
+t
+Force
+القوة
+F = m a · newton
+القوة = الكتلة × العجلة · نيوتن
+Weight
+الوزن
+W = m g · newton
+الوزن = الكتلة × عجلة الجذب · نيوتن
+km/h to m/s
+من كم/ساعة لمتر/ثانية
+divide by 3.6
+نقسم على 3.6
+١١
+
+### ملخص المحاضرة
+- ١: Mechanics 1 runs through five gates: distance and displacement, speed and velocity, acceleration, force with Newton's second law, then units and conversion.
+ميكانيكا ١ ماشية في خمس بوابات: المسافة والإزاحة، والسرعة والسرعة المتجهة، والعجلة، والقوة وقانون نيوتن التاني، وبعدين الوحدات والتحويل.
+- ٢: Distance is how much ground you covered; displacement is the straight line from start to finish with its direction. They are equal only on a straight path in one direction.
+المسافة هي طول الطريق اللي مشيته؛ الإزاحة هي الخط المستقيم من البداية للنهاية واتجاهه. بيتساووا بس لو الطريق مستقيم وفي اتجاه واحد.
+- ٣: Speed is distance over time (scalar); velocity is displacement over time (vector). Acceleration is the change in velocity over time, and it is negative when the body slows down.
+speed) =
+velocity) =
+- ٤: Newton's second law: the resultant force equals mass times acceleration (F = m a), so the force is measured in newtons and the mass must be in kilograms.
+F = m a)
+- ٥: Units and conversion: convert every quantity to SI before substituting, and remember that 1 km = 1000 m and 1 hour = 3600 s.
+الوحدات والتحويل: حوّل كل كمية للنظام الدولي قبل ما تعوّض، وافتكر إن ١ كم = ١٠٠٠ م، والساعة = ٣٦٠٠ ثانية.

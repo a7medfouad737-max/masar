@@ -1,0 +1,261 @@
+مسار — Lecture 4: Mechanics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Lecture 4 in six stations: equilibrium and motion, the five common forces, free-body diagrams, resultants along one line, perpendicular forces, and an angled pull against an opposing force. Every station carries its law, a solved example and the mistake that loses the mark, and the lecture closes with three practice problems and a ten-question exam.
+المحاضرة الرابعة في ست محطات: الاتزان والحركة، والقوى الخمسة الشائعة، ومخطط الجسم الحر، والمحصلة على خط واحد، والقوى المتعامدة، وقوة مايلة ضد قوة معاكسة. كل محطة فيها القانون ومثال محلول والخطأ اللي بيضيع الدرجة، والمحاضرة بتقفل بتلات مسائل وامتحان عشرة أسئلة.
+١
+The route: six stations
+خريطة المحاضرة: ست محطات
+١
+Station 1 — equilibrium and motion
+المحطة 1 — الاتزان والحركة
+٢
+Station 2 — the five common forces
+المحطة 2 — القوى الخمسة الشائعة
+٣
+Station 3 — free-body diagrams
+المحطة 3 — مخطط الجسم الحر
+٤
+Station 4 — resultants along one line
+المحطة 4 — المحصلة على خط واحد
+٥
+Station 5 — perpendicular forces
+المحطة 5 — القوى المتعامدة
+- ٦: Station 6 — an angled pull against opposition
+المحطة 6 — قوة مايلة ضد قوة معاكسة
+- ٧: Practice problems, banks and the final exam
+المسائل والبنوك والامتحان النهائي
+٢
+What the exam asks first
+الأهم للامتحان
+Weight
+الوزن
+The point it tests
+النقطة اللي بيختبرها
+★★★
+★★★
+Zero acceleration: ΣFx = 0 and ΣFy = 0
+العجلة صفر: مجموع القوى الأفقي والرأسي = صفر
+★★★
+- ★★★: The five common forces and their directions
+القوى الخمسة الشائعة واتجاه كل واحدة
+★★★
+- ★★★: Free-body diagrams: one object, all its forces
+مخطط الجسم الحر: جسم واحد وكل قواه
+★★★
+★★★
+Resultants along one line, with signs
+المحصلة على خط واحد بالإشارات
+★★★
+★★★
+Perpendicular forces: R = √(Rx² + Ry²)
+قوى متعامدة: المحصلة من فيثاغورس
+★★
+★★
+An angled pull against an opposing force
+قوة مايلة ضد قوة معاكسة
+٣
+Station 1: equilibrium and motion
+- المحطة 1: الاتزان والحركة: Equilibrium is about the acceleration, not about standing still: at rest, and at constant velocity, a = 0.
+الاتزان عن العجلة مش عن الوقوف: ساكن أو بسرعة ثابتة، في الحالتين العجلة = صفر.
+Translational equilibrium
+- الاتزان الانتقالي: Zero acceleration: ΣFx = 0 and ΣFy = 0 on the object · it can be at rest, or moving at constant velocity
+عجلة صفر: مجموع القوى الأفقية والرأسية = صفر · ممكن يكون ساكن أو ماشي بسرعة ثابتة
+Constant velocity
+- سرعة ثابتة: The speed stays the same and the direction stays the same too · changing either one means an acceleration
+المقدار ثابت والاتجاه كمان ثابت · أي واحد فيهم يتغير يعني عجلة
+١
+ΣFx = 0
+مجموع القوى الأفقية = صفر
+٢
+ΣFy = 0
+مجموع القوى الرأسية = صفر
+- ٣: Two equations, so a problem can hide two unknowns
+معادلتين، فالمسألة ممكن تخبّي مجهولين
+- ٤: Both must hold at the same time — zero acceleration is the meaning of equilibrium
+الاتنين لازم يتحققوا مع بعض — عجلة صفر هي معنى الاتزان
+Scope of this lecture: the object is treated as a particle, and all the forces act at one point (concurrent forces). Rotation is a later chapter.
+نطاق المحاضرة: الجسم بيتعامل كنقطة، وكل القوى بتأثر في نقطة واحدة (قوى متلاقية). الدوران في فصل تالي.
+٤
+Station 2: the five common forces
+المحطة 2: القوى الخمسة الشائعة
+Weight W
+- الوزن: The gravitational pull on the object · always vertically downward · W = m·g, with g = 9.81 N/kg
+قوة جذب الأرض للجسم · دايمًا رأسيًا لتحت · الوزن = الكتلة × 9.81
+Normal contact N
+- قوة التلامس العمودية: The surface pushes back on the object · perpendicular to the surface, pushing away · not always equal to the weight
+السطح بيدفع الجسم · عمودية على السطح وبدفع بعيد · مش دايمًا بتساوي الوزن
+Tension T
+- الشد: Along a taut rope, pulling away from the object
+على طول حبل مشدود، وبتشد بعيد عن الجسم
+Applied force P or F
+قوة مؤثرة
+A push or a pull in the stated direction
+دفع أو شد في الاتجاه المذكور
+Friction f
+- الاحتكاك: Along the surface, opposing the sliding or its tendency
+على السطح، وبتقاوم الانزلاق أو محاولته
+Force and symbol
+القوة ورمزها
+Direction on the object
+الاتجاه على الجسم
+Weight W
+الوزن W
+Vertically downward
+رأسيًا لتحت
+Normal contact N
+التلامس العمودي N
+Perpendicular to the surface, away
+عمودية على السطح وبعيدة
+Tension T
+الشد T
+Along a taut rope, away
+على طول الحبل وبعيدة
+Applied P or F
+مؤثرة P أو F
+In the stated direction
+في الاتجاه المذكور
+Friction f
+الاحتكاك f
+Along the surface, opposing sliding
+- على السطح ومقاومة للانزلاق: Use one force unit throughout: 1 kN = 1000 N, so convert before you add anything.
+استخدم وحدة قوة واحدة في المسألة: 1 كيلونيوتن = 1000 نيوتن، فحوّل قبل ما تجمع.
+٥
+Station 3: free-body diagrams
+- المحطة 3: مخطط الجسم الحر: A book on a table: one object, two forces on it, W downward and N upward, and N − W = 0 at rest.
+كتاب على طاولة: جسم واحد وقوتين عليه، الوزن لتحت والعمودي لفوق، والعمودي − الوزن = صفر لأنه ساكن.
+- ١: Choose one object and forget everything else
+اختار جسم واحد وسيب الباقي
+- ٢: Draw the object alone, as a dot or a simple shape
+ارسم الجسم لوحده، نقطة أو شكل بسيط
+- ٣: Every force on this object, and nothing else
+كل قوة على الجسم ده، ومفيش حاجة تانية
+- ٤: Each arrow starts on the object and points the way the force acts
+كل سهم يبدأ من الجسم ويشاور في اتجاه القوة
+- ٥: Label each arrow W, N, T, f or F, with the value if you know it
+اكتب على كل سهم W أو N أو T أو f أو F، بالقيمة لو معروفة
+- ١: A 2.00 kg book on a table: W = 2.00 × 9.81 = 19.62 N downward
+كتاب 2.00 كجم على طاولة: الوزن = 19.62 نيوتن لتحت
+٢
+ΣFy = 0: N − W = 0, so N = 19.6 N upward
+مجموع القوى الرأسية = صفر: العمودي − الوزن = 0، فالعمودي = 19.6 نيوتن لفوق
+- ٣: A 3.00 kg bag hanging from one light rope: W = 29.43 N, so T = 29.4 N upward
+شنطة 3.00 كجم معلقة من حبل خفيف: الوزن = 29.43 نيوتن، فالشد = 29.4 نيوتن لفوق
+- ٤: Round the final answer to three significant figures
+قرّب الإجابة النهائية لتلات أرقام معنوية
+٦
+Station 4: resultants along one line
+- المحطة 4: المحصلة على خط واحد: One line, one positive direction: add with signs, and the equilibrant is equal and opposite to the resultant.
+خط واحد واتجاه موجب واحد: اجمع بالإشارات، والموازنة متساوية ومعاكسة للمحصلة.
+Resultant R
+- المحصلة: A single force with the same effect as all of them · found by adding with signs along the line
+قوة واحدة بنفس تأثيرهم كلهم · بتتوجد بالجمع بالإشارات على الخط
+Equilibrant E
+- الموازنة: The force that would balance the resultant · same size, opposite direction · R + E = 0
+القوة اللي بتوازن المحصلة · نفس المقدار واتجاه معاكس · المحصلة + الموازنة = صفر
+- ١: Forces on a ring: 17.0 N right, 8.00 N right, 12.0 N left
+قوى على حلقة: 17.0 يمين، و8.00 يمين، و12.0 يسار
+٢
+Choose right as positive
+خد اليمين موجب
+٣
+Rx = +17.0 + 8.00 − 12.0 = +13.0 N
+المحصلة الأفقية = +17.0 + 8.00 − 12.0 = +13.0 نيوتن
+- ٤: Resultant 13.0 N right, and the equilibrant is 13.0 N left
+المحصلة 13.0 نيوتن لليمين، والموازنة 13.0 نيوتن لليسار
+- ٥: Check: 17.0 + 8.00 = 12.0 + 13.0 = 25.0 N — if the two sides disagree, the arithmetic is wrong
+التشييك: 17.0 + 8.00 = 12.0 + 13.0 = 25.0 نيوتن — لو الطرفين مش متساويين فالحساب غلط
+٧
+Station 5: perpendicular forces
+- المحطة 5: القوى المتعامدة: 30.0 N east with 40.0 N north: a right triangle, R = 50.0 N at 53.1° north of east.
+30.0 نيوتن شرق مع 40.0 شمال: مثلث قايم، المحصلة 50.0 نيوتن بزاوية 53.1 شمال الشرق.
+١
+Rx = 30.0 N and Ry = 40.0 N
+المركبة الأفقية 30.0 والرأسية 40.0
+٢
+R = √(30.0² + 40.0²) = √2500 = 50.0 N
+المحصلة = الجذر التربيعي لمجموع المربعين = 50.0 نيوتن
+٣
+40.0
+- 30.0: الزاوية = 53.1 درجة، متقاسة من محور الشرق ناحية الشمال
+٤
+Direction: 50.0 N at 53.1° north of east
+الاتجاه: 50.0 نيوتن بزاوية 53.1 شمال الشرق
+- ٨: Station 6: an angled pull against opposition
+المحطة 6: قوة مايلة ضد قوة معاكسة
+60.0 N at 30° above the right against 40.0 N to the left: split the angled force first, then add the x parts and keep y.
+60.0 نيوتن بزاوية 30 فوق اليمين ضد 40.0 لليسار: حلّل القوة المايلة الأول، وبعدين اجمع الأفقي وسيب الرأسي.
+- ١: Split the angled force from the horizontal: Fx = F cos θ and Fy = F sin θ
+حلّل القوة المايلة من الأفقي: الأفقية = F cos θ والرأسية = F sin θ
+- ٢: Fx = 60.0 cos 30 = 51.96 N, Fy = 60.0 sin 30 = 30.0 N
+الأفقية = 51.96 نيوتن، والرأسية = 30.0 نيوتن
+- ٣: Add along x with signs: Rx = 51.96 − 40.0 = 11.96 N, and Ry = 30.0 N
+اجمع على المحور الأفقي بالإشارات: 11.96 نيوتن، والرأسي 30.0 نيوتن
+٤
+30.0
+- 11.96: المحصلة = 32.3 نيوتن بزاوية 68.3 فوق اليمين
+٩
+Practice problems, solved
+مسائل للتدريب محلولة
+- ١: 1) A 0.750 kg book rests on a table. W = 0.750 × 9.81 = 7.36 N downward, and N = 7.36 N upward
+١) كتاب 0.750 كجم ساكن على طاولة: الوزن = 7.36 نيوتن لتحت، والعمودي = 7.36 نيوتن لفوق
+- ٢: 2) 24.0 N east and 18.0 N north on a ring: R = √(24.0² + 18.0²) = 30.0 N at 36.9° north of east
+٢) 24.0 شرق و18.0 شمال على حلقة: المحصلة = 30.0 نيوتن بزاوية 36.9 شمال الشرق
+- ٣: 3) A 150 N load hangs from two equal ropes at 35° above the horizontal: 2T sin 35° = 150, so each rope carries T = 131 N
+٣) حمل 150 نيوتن معلق من حبلين متساويين بزاوية 35 فوق الأفقي: كل حبل بيشيل 131 نيوتن
+١٠
+Definitions bank
+بنك التعريفات
+Concurrent forces
+قوى متلاقية
+Forces that all act at one point
+قوى كلها بتأثر في نقطة واحدة
+Equilibrant
+- الموازنة: Equal and opposite to the resultant, so adding it gives equilibrium
+متساوية ومعاكسة للمحصلة، فبإضافتها يحصل الاتزان
+Normal contact force
+- قوة التلامس العمودية: Perpendicular to the surface, pushing away
+عمودية على السطح وبدفع بعيد
+Friction
+- الاحتكاك: Along the surface, opposing sliding or its tendency
+على السطح، وبيقاوم الانزلاق أو محاولته
+١١
+Formulas bank
+بنك القوانين
+١
+W = m·g, with g = 9.81 N/kg downward
+الوزن = الكتلة × 9.81، ولتحت
+- ٢: ΣFx = 0 and ΣFy = 0 — the equilibrium condition
+شرط الاتزان في المحورين
+- ٣: R = ΣF with signs — one line, one positive direction
+المحصلة بالجمع بالإشارات على خط واحد
+- ٤: E = −R — the equilibrant against the resultant
+الموازنة معاكسة للمحصلة
+- ٥: R = √(Rx² + Ry²) and θ = tan⁻¹(Ry / Rx) from +x
+المقدار من المركبتين، والزاوية من المحور الموجب
+- ٦: Fx = F cos θ and Fy = F sin θ, with θ from the horizontal
+المركبات من الزاوية الأفقية
+٧
+1 kN = 1000 N
+الكيلونيوتن = 1000 نيوتن
+١٢
+Flashcards
+بطاقات المراجعة
+١٣
+
+### ملخص المحاضرة
+- ١: Lecture 4 moves to equilibrium and resultants: equilibrium and motion, the five common forces, free-body diagrams, resultants on one line, perpendicular forces, then an angled pull against an opposing force.
+المحاضرة ٤ عن الاتزان والمحصلة: الاتزان والحركة، والقوى الخمسة الشائعة، ومخطط الجسم الحر، والمحصلة على خط واحد، والقوى المتعامدة، وبعدين قوة مايلة ضد قوة معاكسة.
+- ٢: A body is in equilibrium when the resultant force on it is zero, so it stays at rest or moves with constant velocity.
+الجسم في اتزان لما القوة المحصلة عليه = صفر، فإما يفضل ساكن أو يتحرك بسرعة ثابتة.
+- ٣: The five common forces: weight, normal reaction, tension, friction, and an applied (external) force.
+القوى الخمسة الشائعة: الوزن، ورد الفعل العمودي، والشد، والاحتكاك، والقوة المؤثرة الخارجية.
+- ٤: Forces on one line: add them if they point the same way and subtract them if they oppose, then the sign of the resultant tells you the direction of motion.
+قوى على خط واحد: اجمعها لو في نفس الاتجاه واطرحها لو متعاكسة، وإشارة المحصلة بتقولك اتجاه الحركة.
+- ٥: Perpendicular forces: the resultant is found by Pythagoras, R = √(F1² + F2²), and its angle by tan θ = F2 / F1.
+R =
+F1² + F2²)
+tan θ = F2 / F1.
+- ٦: An angled pull against an opposing force: resolve the pull first, subtract the opposition from the horizontal component, then divide the remainder by the mass to get the acceleration.
+قوة مايلة ضد قوة معاكسة: حلّل القوة المايلة الأول، واطرح القوة المعاكسة من المركبة الأفقية، وبعدين اقسم الباقي على الكتلة تجيب العجلة.

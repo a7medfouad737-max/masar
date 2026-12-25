@@ -1,0 +1,685 @@
+مسار — أسئلة العملي
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Harbor Lantern: thirty-five questions from your own file, covering all four chapters in one pass. Every question keeps its diagram and givens, and the worked method with the answer stays hidden until you tap the card.
+منارة الميناء: 35 سؤال من ملفك نفسه، بيغطوا الفصول الأربعة في مرور واحد. كل سؤال برسمه ومعطياته، والحل والإجابة مخفيين لحد ما تضغط على الكارت.
+١
+How the deck is arranged
+الديك متقسم إزاي
+Section
+القسم
+What it covers
+بيغطي إيه
+C1 · Q1–Q7 — motion and vectors
+القسم 1 · س1–س7 — الحركة والمتجهات
+Distance, displacement, speed, and the components of a tilted force
+المسافة والإزاحة والسرعة ومركبات القوة المايلة
+C2 · Q8–Q18 — forces and equilibrium
+القسم 2 · س8–س18 — القوى والاتزان
+Free bodies, resultants, normal force, ropes and ramps
+الجسم الحر والمحصلة وقوة السطح والحبال والمنحدرات
+C3 · Q19–Q24 — moments and couples
+القسم 3 · س19–س24 — العزوم والأزواج
+Moment arms, signs, couples and one force replacing two
+ذراع العزم والإشارات والأزواج وقوة واحدة بدل قوتين
+C4 · Q25–Q31 — friction and stability
+القسم 4 · س25–س31 — الاحتكاك والاتزان
+Static friction, its limit, and ramps
+الاحتكاك السكوني وحده والمنحدرات
+MIX · Q32–Q35 — final mixed set
+الميكس · س32–س35 — مراجعة شاملة
+One full question from each chapter in a single pass
+سؤال كامل من كل فصل في مرور واحد
+٢
+C1 · Motion and vectors
+القسم 1 · الحركة والمتجهات
+Q1
+Q1 · Distance and displacement
+المسافة والإزاحة
+d₁ = 8.00 m east · d₂ = 3.00 m west
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Distance adds both legs: 8.00 + 3.00 = 11.0 m
+المسافة بتجمع المشيتين: 8.00 + 3.00 = 11.0 متر
+- ٢: Displacement adds the signs: +8.00 − 3.00 = +5.00 m
+الإزاحة بالإشارات: +8.00 − 3.00 = +5.00 متر
+- ٣: The plus sign means the finish is east of the start
+الإشارة الموجبة معناها النهاية شرق البداية
+✓
+- Answer · الإجابة: Distance = 11.0 m · displacement = 5.00 m east
+Distance is a total length and never loses a metre; displacement keeps the direction as a sign.
+المسافة طول كلي ومبتضيعش متر، والإزاحة بتحفظ الاتجاه بإشارة.
+Q2
+Q2 · Two legs at a right angle
+مشيتان بزاوية قائمة
+- Δx = +4.00 m · Δy = +3.00 m: اضغط لعرض الحل · tap to reveal the answer
+١
+Distance = 4.00 + 3.00 = 7.00 m
+المسافة = 4.00 + 3.00 = 7.00 متر
+٢
+- d = √(4.00² + 3.00²) = 5.00 m: مقدار الإزاحة = √(4.00² + 3.00²) = 5.00 متر
+٣
+3.00
+4.00
+الزاوية = 36.9 درجة شمال الشرق
+✓
+- Answer · الإجابة: (a) 7.00 m · (b) 5.00 m at 36.9° north of east
+The distance is the two legs added; the displacement is the straight line between start and finish.
+المسافة مجموع المشيتين، والإزاحة الخط المستقيم بين البداية والنهاية.
+Q3
+Q3 · Average speed and average velocity
+السرعة المتوسطة والسرعة المتجهة المتوسطة
+3.00 m east then 3.00 m west · t = 8.00 s
+اضغط لعرض الحل · tap to reveal the answer
+١
+Distance = 3.00 + 3.00 = 6.00 m
+المسافة = 6.00 متر
+٢
+6.00
+8.00
+السرعة المتوسطة = 0.750 م/ث
+- ٣: Δx = +3.00 − 3.00 = 0, so average velocity = 0
+الإزاحة = 0، فالسرعة المتجهة المتوسطة = 0
+✓
+- Answer · الإجابة: Average speed = 0.750 m/s · average velocity = 0 m/s
+A closed trip can have a speed and a zero velocity at the same time.
+الرحلة المغلقة ممكن يكون ليها سرعة وسرعة متجهة صفر في نفس الوقت.
+Q4
+Q4 · Components of a rope pull
+مركبات شد حبل
+- F = 50.0 N at 30° above +x: اضغط لعرض الحل · tap to reveal the answer
+- ١: Horizontal is adjacent: Fx = 50.0 cos 30° = +43.3 N
+الأفقية مجاورة: +43.3 نيوتن
+- ٢: Vertical is opposite: Fy = 50.0 sin 30° = +25.0 N
+الرأسية مقابلة: +25.0 نيوتن
+✓
+Answer · الإجابة
+- Fx = +43.3 N · Fy = +25.0 N: With the angle from the horizontal, cos goes to x and sin goes to y.
+لو الزاوية من الأفق، الـcos للأفقي والـsin للرأسي.
+Q5
+Q5 · Force measured from the vertical
+- قوة مقاسة من الرأسي: F = 80.0 N · 30° from the upward vertical
+اضغط لعرض الحل · tap to reveal the answer
+- ١: The angle is from the vertical, so the roles swap
+الزاوية من الرأسي، فالمركبات بتتبدل
+٢
+Fx = 80.0 sin 30° = +40.0 N
+الأفقية = 80.0 sin 30 = +40.0 نيوتن
+٣
+Fy = 80.0 cos 30° = +69.3 N
+الرأسية = 80.0 cos 30 = +69.3 نيوتن
+✓
+Answer · الإجابة
+- Fx = +40.0 N · Fy = +69.3 N: Always check which axis the angle is measured from before choosing sin or cos.
+اتأكد الزاوية متقاسة من أي محور قبل ما تختار sin أو cos.
+- Q6: Q6 · Force given from the positive x-axis
+- قوة معطاة من المحور الموجب: F = 60.0 N · θ = 150° counterclockwise from +x
+اضغط لعرض الحل · tap to reveal the answer
+- ١: The force points left and up, so the reference angle is 180 − 150 = 30°
+القوة لليسار وفوق، فالزاوية المرجعية 30 درجة
+٢
+Fx = −60.0 cos 30° = −52.0 N
+الأفقية = −52.0 نيوتن
+٣
+Fy = +60.0 sin 30° = +30.0 N
+الرأسية = +30.0 نيوتن
+✓
+Answer · الإجابة
+- Fx = −52.0 N · Fy = +30.0 N: In the second quadrant the horizontal part is negative and the vertical part positive.
+في الربع التاني المركبة الأفقية سالبة والرأسية موجبة.
+Q7
+Q7 · Force back from its components
+القوة من مركباتها
+- Fx = −24.0 N · Fy = −18.0 N: اضغط لعرض الحل · tap to reveal the answer
+- ١: Both signs negative, so the force points down and left
+الإشارتين سالبتين فالقوة لتحت ويسار
+٢
+F = √(24.0² + 18.0²) = 30.0 N
+المقدار = 30.0 نيوتن
+٣
+18.0
+24.0
+الزاوية = 36.9 درجة تحت الأفق الأيسر
+✓
+- Answer · الإجابة: F = 30.0 N at 36.9° below the leftward horizontal
+The signs of the components tell you the quadrant before you touch the angle.
+إشارات المركبات بتقولك الربع قبل ما تحسب الزاوية.
+٣
+C2 · Forces and equilibrium
+القسم 2 · القوى والاتزان
+Q8
+Q8 · A book resting on a table
+كتاب ساكن على منضدة
+- m = 1.50 kg · g = 9.81 m/s²: اضغط لعرض الحل · tap to reveal the answer
+- ١: Isolate the book: weight down, normal force up
+اعزل الكتاب: الوزن لتحت وقوة السطح لفوق
+٢
+W = 1.50 × 9.81 = 14.7 N
+الوزن = 14.7 نيوتن
+٣
+ΣFy = N − 14.7 = 0, so N = 14.7 N upward
+N = 14.7 نيوتن لفوق
+✓
+Answer · الإجابة
+W = 14.7 N down · N = 14.7 N up
+A free-body diagram shows the object alone with only the forces acting on it.
+مخطط الجسم الحر بيوضح الجسم لوحده بالقوى المؤثرة عليه بس.
+Q9
+Q9 · Resultant and equilibrant on a ring
+المحصلة والموازنة على حلقة
+- 30.0 N → · 12.0 N ← · 6.00 N ←: اضغط لعرض الحل · tap to reveal the answer
+١
+Take right as positive
+خد اليمين موجب
+٢
+Rx = +30.0 − 12.0 − 6.00 = +12.0 N
+المحصلة = +12.0 نيوتن
+٣
+Equilibrant = −Rx = 12.0 N left
+الموازنة = 12.0 نيوتن يسار
+✓
+- Answer · الإجابة: Resultant 12.0 N right · equilibrant 12.0 N left
+The equilibrant is always the opposite of the resultant.
+الموازنة دايمًا عكس المحصلة.
+Q10
+Q10 · The force needed for equilibrium
+القوة اللازمة للاتزان
+- 2500 N → · 800 N ←: اضغط لعرض الحل · tap to reveal the answer
+١
+Right positive: +2500 and −800
+اليمين موجب: +2500 و−800
+٢
+ΣFx = 2500 − 800 + Fx = 0
+ΣFx = 2500 − 800 + Fx = 0
+٣
+Fx = −1700 N = 1.70 × 10³ N to the left
+Fx = −1700 نيوتن يعني 1.70 × 10³ لليسار
+✓
+Answer · الإجابة
+- 1.70 × 10³ N to the left: The extra force takes the opposite sign of the applied sum.
+القوة الإضافية بتاخد عكس إشارة مجموع القوى المؤثرة.
+Q11
+Q11 · Two perpendicular forces
+قوتان متعامدتان
+- 45.0 N east · 28.0 N north: اضغط لعرض الحل · tap to reveal the answer
+١
+R = √(45.0² + 28.0²) = 53.0 N
+المحصلة = 53.0 نيوتن
+٢
+28.0
+45.0
+الزاوية = 31.9 درجة شمال الشرق
+✓
+Answer · الإجابة
+- 53.0 N at 31.9° north of east: Perpendicular forces add by Pythagoras, with the angle from the larger axis.
+القوى المتعامدة بتتجمع بفيثاغورس، والزاوية من المحور الأكبر.
+- Q12: Q12 · An angled force and a leftward force
+قوة مايلة وقوة لليسار
+- 50.0 N at 60° ↗ · 15.0 N ←: اضغط لعرض الحل · tap to reveal the answer
+- ١: Fx = 50.0 cos 60° = +25.0 N, Fy = 50.0 sin 60° = +43.30 N
+المركبات +25.0 و+43.30 نيوتن
+- ٢: Rx = 25.0 − 15.0 = +10.0 N, Ry = +43.30 N
+المحصلة +10.0 و+43.30 نيوتن
+٣
+43.30
+10.0
+المحصلة 44.4 نيوتن والزاوية 77.0 درجة
+٤
+Equilibrant = (−10.0, −43.30) N
+الموازنة = (−10.0، −43.30) نيوتن
+✓
+- Answer · الإجابة: (a) (+10.0, +43.3) N · (b) 44.4 N at 77.0° above +x · (c) 44.4 N at 77.0° below the leftward horizontal
+A small horizontal part with a large vertical one gives a steep angle.
+مركبة أفقية صغيرة مع رأسية كبيرة بتدي زاوية شديدة الانحدار.
+Q13
+Q13 · A pull that cancels itself
+قوة بتلغي نفسها
+- 40.0 N at 60° ↗ · 20.0 N ←: اضغط لعرض الحل · tap to reveal the answer
+- ١: Components of the first force: +20.0 N and +34.64 N
+مركبات القوة الأولى +20.0 و+34.64 نيوتن
+٢
+Rx = 20.0 − 20.0 = 0
+المحصلة الأفقية = 0
+- ٣: Ry = +34.64 N, so the resultant is entirely upward
+الرأسية = +34.64 نيوتن فالمحصلة لفوق بالكامل
+✓
+- Answer · الإجابة: (Rx, Ry) = (0, +34.6) N · R = 34.6 N up · E = 34.6 N down
+A horizontal part can be cancelled exactly, leaving a pure vertical resultant.
+المركبة الأفقية ممكن تتلغي بالظبط وتسيب محصلة رأسية بالكامل.
+Q14
+Q14 · A rope lifting part of the weight
+حبل بيشيل جزء من الوزن
+- m = 12.0 kg · T = 45.0 N up: اضغط لعرض الحل · tap to reveal the answer
+١
+W = 12.0 × 9.81 = 117.72 N down
+الوزن = 117.72 نيوتن لتحت
+٢
+N + 45.0 − 117.72 = 0
+N + 45.0 − 117.72 = 0
+٣
+N = 72.72 N upward
+قوة السطح = 72.72 نيوتن لفوق
+✓
+Answer · الإجابة
+- N = 72.7 N upward: An upward rope carries part of the weight and the floor carries the rest.
+الحبل بيشيل جزء من الوزن والأرض بتشيل الباقي.
+Q15
+Q15 · Static friction on a crate
+الاحتكاك السكوني على صندوق
+m = 12.0 kg · P = 60.0 N → · at rest
+اضغط لعرض الحل · tap to reveal the answer
+- ١: 60.0 − fs = 0, so fs = 60.0 N to the left
+fs = 60.0 نيوتن يسار
+- ٢: W = 117.72 N, and N − 117.72 = 0 gives N = 117.72 N
+الوزن 117.72 نيوتن، وقوة السطح = 117.72 نيوتن
+✓
+Answer · الإجابة
+fs = 60.0 N left · N = 118 N up
+The actual friction matches the pull; only the limit is μN.
+الاحتكاك الفعلي بيساوي قوة السحب، والحد بس هو μN.
+Q16
+Q16 · A push directed into the floor
+- دفع داخل في الأرض: m = 10.0 kg · P = 40.0 N at 30° below horizontal
+اضغط لعرض الحل · tap to reveal the answer
+١
+Px = +34.64 N, Py = −20.0 N
+المركبات +34.64 و−20.0 نيوتن
+٢
+ΣFx = 0 gives fs = 34.64 N to the left
+fs = 34.64 نيوتن يسار
+- ٣: W = 98.1 N, and N − 20.0 − 98.1 = 0 gives N = 118.1 N
+قوة السطح = 118.1 نيوتن
+✓
+Answer · الإجابة
+fs = 34.6 N left · N = 118 N up
+A downward push adds to the floor force, so the normal force rises.
+الدفع لتحت بيزوّد قوة السطح.
+Q17
+Q17 · Box held on a smooth ramp
+صندوق متمسك على منحدر أملس
+m = 8.00 kg · θ = 25° · smooth ramp
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 78.48 N
+الوزن = 78.48 نيوتن
+٢
+Along the ramp: T = W sin 25° = 33.17 N
+الشد = 33.17 نيوتن
+٣
+Perpendicular: N = W cos 25° = 71.13 N
+قوة السطح = 71.13 نيوتن
+✓
+- Answer · الإجابة: T = 33.2 N uphill · N = 71.1 N away from the ramp
+On a ramp the sine part runs along the slope and the cosine part presses into it.
+على المنحدر جزء الـsin على امتداد السطح والـcos بيضغط عليه.
+Q18
+Q18 · When the box leaves the floor
+لما الصندوق يسيب الأرض
+- m = 7.00 kg · T = 85.0 N up: اضغط لعرض الحل · tap to reveal the answer
+١
+W = 68.67 N down
+الوزن = 68.67 نيوتن لتحت
+- ٢: Try contact: N + 85.0 − 68.67 = 0 gives N = −16.33 N
+بافتراض التلامس: N = −16.33 نيوتن
+- ٣: The floor can only push up, so contact fails and N = 0
+الأرض بتدفع لفوق بس، فالتلامس بيفشل
+- ٤: Net force = 85.0 − 68.67 = +16.33 N upward
+المحصلة = +16.33 نيوتن لفوق
+✓
+- Answer · الإجابة: The box lifts off, with a net force of 16.3 N upward
+A negative normal force is the signal that the body has left the surface.
+قوة سطح سالبة معناها إن الجسم ساب السطح.
+٤
+C3 · Moments and couples
+القسم 3 · العزوم والأزواج
+Q19
+Q19 · A moment about a pivot
+عزم حول نقطة ارتكاز
+F = 30.0 N up · d = 0.500 m right of O
+اضغط لعرض الحل · tap to reveal the answer
+- ١: The force is perpendicular to the handle, so d⊥ = 0.500 m
+القوة عمودية على المقبض فذراع العزم 0.500 متر
+- ٢: Up on the right turns counterclockwise, so the sign is positive
+لأعلى على اليمين لفة عكس عقارب الساعة، فالإشارة موجبة
+٣
+M = +(30.0)(0.500) = +15.0 N·m
+العزم = +15.0 نيوتن·متر
+✓
+Answer · الإجابة
+M = +15.0 N·m, counterclockwise
+Up on the right and down on the left both turn counterclockwise.
+لأعلى على اليمين ولتحت على الشمال الاتنين بيلفوا عكس عقارب الساعة.
+Q20
+Q20 · A wrench on a bolt
+مفتاح على مسمار
+- d⊥ = 0.250 m · F = 80.0 N down: اضغط لعرض الحل · tap to reveal the answer
+- ١: Down on the right is clockwise, so the moment is negative
+لتحت على اليمين مع عقارب الساعة، فالعزم سالب
+٢
+(a) M = −(80.0)(0.250) = −20.0 N·m
+(أ) العزم = −20.0 نيوتن·متر
+٣
+30.0
+0.250
+(ب) القوة = 120 نيوتن لتحت
+✓
+- Answer · الإجابة: (a) −20.0 N·m, clockwise · (b) 120 N downward
+To get a stated moment from a fixed arm, divide the moment by the arm.
+لتحصل على عزم معلوم من ذراع ثابت، اقسم العزم على الذراع.
+Q21
+Q21 · A force at 30° on a handle
+قوة بزاوية 30 درجة على مقبض
+handle 0.500 m · F = 80.0 N at 30°
+اضغط لعرض الحل · tap to reveal the answer
+١
+d⊥ = 0.500 sin 30° = 0.250 m
+ذراع العزم = 0.500 sin 30 = 0.250 متر
+- ٢: Perpendicular part: 80.0 sin 30° = 40.0 N upward
+المركبة العمودية = 40.0 نيوتن لأعلى
+- ٣: M = +(80.0)(0.250) = +20.0 N·m, and (40.0)(0.500) agrees
+العزم = +20.0 نيوتن·متر، والتحقق بيدي نفس الناتج
+✓
+- Answer · الإجابة: (a) 0.250 m · (b) 40.0 N upward · (c) +20.0 N·m, counterclockwise
+The moment arm is perpendicular to the line of action, not the handle length.
+ذراع العزم عمودي على خط العمل، مش طول المقبض.
+Q22
+Q22 · Three forces on a pivoted bar
+- تلات قوى على ساق مرتكزة: 30.0 N ↓ at 2.00 m left · 20.0 N ↓ at 1.00 m right · 10.0 N ↑ at 3.00 m right
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Measure every arm from O: the third force is 1.00 + 2.00 = 3.00 m right
+كل الأبعاد من O: التالتة على 3.00 متر يمين
+- ٢: M₁ = +(30.0)(2.00) = +60.0, M₂ = −(20.0)(1.00) = −20.0
+العزمين +60.0 و−20.0
+٣
+M₃ = +(10.0)(3.00) = +30.0
+العزم التالت = +30.0
+٤
+ΣM = 60.0 − 20.0 + 30.0 = +70.0 N·m
+المجموع = +70.0 نيوتن·متر
+✓
+- Answer · الإجابة: +60.0, −20.0 and +30.0 N·m · total +70.0 N·m, counterclockwise
+Down on the left is positive and down on the right is negative.
+لتحت على الشمال موجب ولتحت على اليمين سالب.
+Q23
+Q23 · A couple on a bar
+زوجان على ساق
+F = 40.0 N each · lines 0.300 m apart
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Equal and opposite forces give a zero resultant
+قوتين متساويتين ومتعاكستين محصلتهم صفر
+- ٢: Moments about the left line: M = −(40.0)(0.300) = −12.0 N·m
+العزم = −12.0 نيوتن·متر
+- ٣: Equilibrium needs zero force and zero moment, and the couple gives −12.0
+الاتزان محتاج قوة صفر وعزم صفر، والزوجين بيدّوا −12.0
+✓
+- Answer · الإجابة: Resultant 0 N · couple 12.0 N·m clockwise · not in equilibrium
+A couple spins without moving, so it breaks equilibrium on its own.
+الزوجان بيلفّوا من غير ما يحركوا، فبيكسروا الاتزان لوحدهم.
+Q24
+Q24 · One force replacing two
+- قوة واحدة بدل قوتين: 100 N at 0.500 m · 200 N at 2.00 m from A
+اضغط لعرض الحل · tap to reveal the answer
+١
+R = 100 + 200 = 300 N down
+المحصلة = 300 نيوتن لتحت
+- ٢: Moment about A = (100)(0.500) + (200)(2.00) = 450 N·m
+العزم حول A = 450 نيوتن·متر
+٣
+300d = 450 gives d = 1.50 m
+300d = 450 إذن d = 1.50 متر
+✓
+- Answer · الإجابة: One 300 N downward force at 1.50 m to the right of A
+Match both the resultant and the moment to replace several forces with one.
+ساوي المحصلة والعزم عشان تستبدل كذا قوة بقوة واحدة.
+٥
+C4 · Friction and stability
+القسم 4 · الاحتكاك والاتزان
+Q25
+Q25 · A rough table with no push
+منضدة خشنة بدون دفع
+- m = 2.00 kg · no applied force: اضغط لعرض الحل · tap to reveal the answer
+١
+W = 19.62 N down
+الوزن = 19.62 نيوتن لتحت
+٢
+N − 19.62 = 0 gives N = 19.62 N up
+قوة السطح = 19.62 نيوتن لفوق
+- ٣: ΣFx = fs = 0, so the rough table exerts no friction
+الاحتكاك = 0، فالمنضدة مش بتعمل احتكاك
+✓
+- Answer · الإجابة: W = 19.6 N down · N = 19.6 N up · f = 0 N
+Friction is a response: with nothing pushing, it is zero even on a rough surface.
+الاحتكاك رد فعل: من غير دفع بيبقى صفر حتى على سطح خشن.
+Q26
+Q26 · Below the friction limit
+- تحت حد الاحتكاك: m = 20.0 kg · μs = 0.350 · pushes of 20.0 N and 40.0 N
+اضغط لعرض الحل · tap to reveal the answer
+١
+N = 196.2 N
+قوة السطح = 196.2 نيوتن
+٢
+Limit fs,max = (0.350)(196.2) = 68.67 N
+الحد الأقصى = 68.67 نيوتن
+- ٣: With 20.0 N the friction is 20.0 N, with 40.0 N it is 40.0 N
+مع 20.0 الاحتكاك 20.0، ومع 40.0 الاحتكاك 40.0
+- ٤: Sliding starts when the push reaches 68.67 N
+الانزلاق يبدأ عند دفع 68.67 نيوتن
+✓
+- Answer · الإجابة: (a) 20.0 N left · (b) 40.0 N left · (c) a 68.7 N push
+The friction tracks the push until the limit, then stops growing.
+الاحتكاك بيمشي مع الدفع لحد الحد وبعدها بيقف.
+Q27
+Q27 · Two pushes and a rough floor
+- دفعتين وأرض خشنة: m = 40.0 kg · 90.0 N → · 140 N ← · μs = 0.150
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Applied sum = 90.0 − 140 = −50.0 N, so the tendency is leftward
+المجموع = −50.0 نيوتن، فالميل لليسار
+- ٢: Friction must act right: 90.0 + fs − 140 = 0 gives fs = 50.0 N
+الاحتكاك لليمين = 50.0 نيوتن
+٣
+N = 392.4 N and the limit is 58.86 N
+قوة السطح = 392.4 والحد = 58.86 نيوتن
+- ٤: 50.0 N is below the limit, so the box stays at rest
+50.0 أقل من الحد فالصندوق بيفضل ساكن
+✓
+- Answer · الإجابة: fs = 50.0 N right · the box stays at rest
+Compare the friction needed with the limit, not with the biggest force.
+قارن الاحتكاك المطلوب بالحد، مش بأكبر قوة.
+- Q28: Q28 · An angled pull at the friction limit
+- شد مايل عند حد الاحتكاك: m = 15.0 kg · μs = 0.350 · pull at 25° above horizontal
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 147.15 N and N = 147.15 − P sin 25°
+الوزن = 147.15 وقوة السطح = 147.15 − P sin 25
+- ٢: At the limit: P cos 25° = 0.350(147.15 − P sin 25°)
+عند الحد: P cos 25 = 0.350 × قوة السطح
+٣
+P = 48.85 N
+الشد = 48.85 نيوتن
+- ٤: N = 126.50 N and fs = 44.28 N, and N is positive so contact holds
+قوة السطح = 126.50 والاحتكاك = 44.28، وقوة السطح موجبة فالتلامس مستمر
+✓
+- Answer · الإجابة: P = 48.9 N · N = 127 N up · fs = 44.3 N left · contact holds
+An angled pull lowers the normal force, which lowers the friction limit too.
+الشد المايل بيقلل قوة السطح، وده بيقلل حد الاحتكاك كمان.
+Q29
+Q29 · A box on a 20° ramp
+صندوق على منحدر 20 درجة
+m = 15.0 kg · θ = 20.0° · μs = 0.400
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 147.15 N
+الوزن = 147.15 نيوتن
+٢
+N = W cos 20° = 138.28 N
+قوة السطح = 138.28 نيوتن
+- ٣: Needed friction = W sin 20° = 50.33 N uphill
+الاحتكاك المطلوب = 50.33 نيوتن لأعلى
+- ٤: Limit = (0.400)(138.28) = 55.31 N, above 50.33 N, so it stays
+الحد = 55.31 أكبر من 50.33 فبيفضل ساكن
+✓
+- Answer · الإجابة: N = 138 N · fs = 50.3 N uphill · limit 55.3 N · stays at rest
+On a ramp the friction needed is W sin θ and the limit is μ W cos θ.
+على المنحدر الاحتكاك المطلوب = W sin θ والحد = μ W cos θ.
+Q30
+Q30 · When a ramp is too steep
+لما المنحدر يبقى شديد
+m = 8.00 kg · θ = 30.0° · μs = 0.500
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 78.48 N
+الوزن = 78.48 نيوتن
+٢
+N = W cos 30° = 67.97 N
+قوة السطح = 67.97 نيوتن
+٣
+Rest needs W sin 30° = 39.24 N uphill
+الاتزان محتاج 39.24 نيوتن لأعلى
+- ٤: Limit = (0.500)(67.97) = 33.98 N, below 39.24 N, so it slips downhill
+الحد = 33.98 أقل من 39.24 فالبلوكة بتنزلق لتحت
+✓
+- Answer · الإجابة: N = 68.0 N · need 39.2 N uphill · limit 34.0 N · slips downhill
+When the needed friction is above the limit, the block slides down the slope.
+لما الاحتكاك المطلوب يزيد عن الحد، البلوكة بتنزلق لتحت.
+- Q31: Q31 · The actual friction (multiple choice)
+الاحتكاك الفعلي (اختيار من متعدد)
+fs,max = 42.0 N · push = 25.0 N right
+اضغط لعرض الحل · tap to reveal the answer
+- ١: The push tends to move the block right, so friction points left
+الدفع ناحية اليمين فالاحتكاك لليسار
+٢
+25.0 − fs = 0 gives fs = 25.0 N
+fs = 25.0 نيوتن
+- ٣: Below the 42.0 N limit, so the answer is B
+أقل من الحد 42.0 فالإجابة (ب)
+✓
+Answer · الإجابة
+- B: 25.0 N to the left: The maximum friction is only a ceiling, never the answer by default.
+أقصى احتكاك سقف بس، ومش الإجابة الافتراضية.
+٦
+MIX · Final mixed set
+الميكس · مراجعة شاملة
+Q32
+Q32 · A whole trip in one question
+رحلة كاملة في سؤال واحد
+12.0 m east · 5.00 m west · t = 14.0 s
+اضغط لعرض الحل · tap to reveal the answer
+١
+Distance = 12.0 + 5.00 = 17.0 m
+المسافة = 17.0 متر
+٢
+Δx = +12.0 − 5.00 = +7.00 m east
+الإزاحة = +7.00 متر شرقًا
+٣
+17.0
+14.0
+السرعة المتوسطة = 1.21 م/ث
+٤
+7.00
+14.0
+السرعة المتجهة = 0.500 م/ث شرقًا
+✓
+- Answer · الإجابة: (a) 17.0 m and 7.00 m east · (b) 1.21 m/s and 0.500 m/s east
+Both averages divide by the same time, but only the velocity uses the displacement.
+الاتنين بيقسموا على نفس الزمن، لكن السرعة المتجهة بتستخدم الإزاحة.
+Q33
+Q33 · Resolve, add, then find the angle
+حلّل واجمع وبعدين هات الزاوية
+- 70.0 N at 30° ↗ · 25.0 N ←: اضغط لعرض الحل · tap to reveal the answer
+- ١: Fx = 70.0 cos 30° = +60.62 N, Fy = +35.0 N
+المركبات +60.62 و+35.0 نيوتن
+- ٢: Rx = 60.62 − 25.0 = +35.62 N, Ry = +35.0 N
+المحصلة +35.62 و+35.0 نيوتن
+٣
+R = √(35.62² + 35.0²) = 49.9 N
+المحصلة = 49.9 نيوتن
+٤
+35.0
+35.62
+الزاوية = 44.5 درجة
+✓
+- Answer · الإجابة: (a) (+60.6, +35.0) N · (b) (+35.6, +35.0) N · (c) 49.9 N at 44.5°
+Near-equal components give an angle near 45°, which is a useful sanity check.
+مركبات متقاربة بتدي زاوية قريبة من 45، وده اختبار سريع للمعقولية.
+Q34
+Q34 · Moments at three points of a bar
+- عزوم عند تلات نقط على ساق: A: 24.0 N ↓ at 1.50 m left · B: 18.0 N ↓ at 0.800 m right · C: 12.0 N ↑ at 2.40 m right
+اضغط لعرض الحل · tap to reveal the answer
+١
+At A: +(24.0)(1.50) = +36.0 N·m
+عند A: +36.0 نيوتن·متر
+٢
+At B: −(18.0)(0.800) = −14.4 N·m
+عند B: −14.4 نيوتن·متر
+٣
+At C: +(12.0)(2.40) = +28.8 N·m
+عند C: +28.8 نيوتن·متر
+٤
+Total: +36.0 − 14.4 + 28.8 = +50.4 N·m
+المجموع = +50.4 نيوتن·متر
+✓
+- Answer · الإجابة: +36.0, −14.4 and +28.8 N·m · total +50.4 N·m, counterclockwise
+Fix the sign rule once, then every force follows the same rule.
+حدد قاعدة الإشارة مرة، وبعدها كل قوة بتمشي على نفس القاعدة.
+Q35
+Q35 · Does the box move?
+الصندوق هيتحرك ولا لأ؟
+m = 18.0 kg · μs = 0.250 · P = 35.0 N →
+اضغط لعرض الحل · tap to reveal the answer
+١
+N = 18.0 × 9.81 = 176.58 N
+قوة السطح = 176.58 نيوتن
+٢
+fs,max = (0.250)(176.58) = 44.145 N
+أقصى احتكاك = 44.145 نيوتن
+- ٣: Assume rest: 35.0 − fs = 0 gives fs = 35.0 N left
+بافتراض السكون: fs = 35.0 نيوتن يسار
+- ٤: 35.0 N is below 44.145 N, so it stays at rest
+35.0 أقل من 44.145 فبيفضل ساكن
+✓
+- Answer · الإجابة: (a) N = 177 N up, fs,max = 44.1 N · (b) fs = 35.0 N left, stays at rest
+The test is always: required friction against the limit.
+الاختبار دايمًا: الاحتكاك المطلوب مقابل الحد.
+٧
+Formula bank
+بنك القوانين
+Formula
+القانون
+When it applies
+- امتى ينفع: Distance = sum of legs, displacement = Σ signed legs
+المسافة والإزاحة
+Any trip along a line
+أي رحلة على خط
+distance
+t
+displacement
+t
+السرعتين المتوسطتين
+Two averages from one trip
+متوسطين من رحلة واحدة
+Fx = F cos θ, Fy = F sin θ
+المركبات
+θ measured from the horizontal
+الزاوية من الأفق
+Ry
+Rx
+المحصلة
+Two perpendicular parts
+مركبتين متعامدتين
+N = W − T sin θ or N = W + P sin θ
+قوة السطح
+Rope pull up, push down
+شد لفوق أو دفع لتحت
+M = ±F d⊥
+- العزم: Moments, with the sign from the turning direction
+الإشارة حسب اتجاه اللف
+Couple = F × distance between the lines
+الزوجان
+Equal and opposite pair
+- قوتين متساويتين ومتعاكستين: fs,max = μs N, and the actual fs ≤ fs,max
+الاحتكاك
+Friction: needed against limit
+المطلوب مقابل الحد
+اختبرني
+- ١٠ أسئلة سريعة: ١٠ أسئلة من المحاضرة. الإجابة مش هتظهر غير لما تختار، وبعدها بتشوف التفسير وتضغط «السؤال اللي بعده».
+ابدأ الـ١٠ أسئلة

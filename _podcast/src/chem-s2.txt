@@ -1,0 +1,212 @@
+مسار — Section 2: General Chemistry
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+The identity gate: every unknown walks through five gates and collects a stamp. Physical properties first, then the sodium carbonate test, the ammonium and oxalate tests, nitroprusside and iodoform, and each gate narrows the name until only one compound is left.
+بوابة الهوية: كل مجهول بيعدي على خمس بوابات وياخد ختم. الخواص الفيزيائية الأول، وبعدها اختبار كربونات الصوديوم، واختبارات الأمونيوم والأوكسالات، والنيتروبروسيد والأيودوفورم، وكل بوابة بتضيّق الاسم لحد ما يفضل مركب واحد.
+١
+How the gate works
+البوابة بتشتغل إزاي
+- ١: Physical exam: state, colour, odour, solubility, litmus
+الفحص الأولي: الحالة واللون والرائحة والذوبان وعباد الشمس
+- ٢: The main test proves the group: carbonate, nitroprusside, iodoform
+الاختبار الأساسي يثبت المجموعة: كربونات أو نيتروبروسيد أو أيودوفورم
+- ٣: The sub-tests separate the members inside the group
+الاختبارات الفرعية تفرّق بين أفراد نفس المجموعة
+- ٤: The final route gives the compound's name
+المسار النهائي يوصلك لاسم المركب
+Gate
+البوابة
+Positive stamp
+الختم الموجب
+1 · Carboxylic acids
+1 · أحماض كربوكسيلية
+Effervescence with sodium carbonate
+فوران مع كربونات الصوديوم
+2 · Salts
+- 2 · أملاح: Ammonia with NaOH, or white ppt with CaCl2 in the cold
+أمونيا مع الصوديوم، أو راسب أبيض بالكالسيوم على البارد
+3 · Aldehydes
+- 3 · ألدهيدات: Crimson-red with the formaldehyde test, or white crystals on standing
+قرمزي أحمر مع اختبار الفورمالدهيد، أو بلورات بيضاء بالتخزين
+4 · Ketones
+- 4 · كيتونات: Red with sodium nitroprusside and yellow iodoform
+أحمر مع النيتروبروسيد وأيودوفورم أصفر
+5 · Alcohols
+5 · كحولات
+Iodoform separates methanol from ethanol
+الأيودوفورم بيفرّق الميثانول من الإيثانول
+٢
+Gate 0: the physical exam
+البوابة 0: الفحص الأولي
+State and shape
+- الحالة والشكل: Solid: powder, crystals or pieces · liquid: mobile, oily or viscous
+صلب: بودرة أو بلورات أو قطع · سائل: خفيف أو زيتي أو لزج
+Colour
+- اللون: White, colourless or pale yellow · colour alone never identifies the compound
+أبيض أو عديم اللون أو أصفر باهت · واللون لوحده مش بيعرّف المركب
+Odour
+الرائحة
+Odourless, vinegar, alcoholic or fruity
+بلا رائحة أو خل أو كحولي أو فاكهي
+Solubility and miscibility
+- الذوبان والامتزاج: 2 mL of liquid or 0.1 g of solid plus 2 mL water: clear solution, solid settles, or two phases
+2 مل سائل أو 0.1 جرام صلب مع 2 مل ماء: محلول رائق أو صلب مش ذايب أو طبقتين
+Litmus
+- عباد الشمس: Acidic turns blue litmus red · alkaline turns red litmus blue · neutral changes nothing
+الحمضي بيحوّل الأزرق أحمر · والقلوي بيحوّل الأحمر أزرق · والمتعادل مبيغيرش حاجة
+Litmus paper read in both colours: red and blue strips show which way the sample moved.
+ورق عباد الشمس باللونين: الأحمر والأزرق بيوضحوا العينة مشت في أي اتجاه.
+Fill the unknown's data page before touching any reagent: state, colour, odour, solubility, litmus. These five lines decide which gate you walk to first.
+املا صفحة بيانات المجهول قبل ما تلمس أي كاشف: الحالة واللون والرائحة والذوبان وعباد الشمس. الخمس سطور دول بيحددوا هتدخل أنهي بوابة الأول.
+٣
+Gate 1: carboxylic acids
+البوابة 1: الأحماض الكربوكسيلية
+- ١: 1 mL of the unknown liquid, or the solid unknown
+1 مل من السائل المجهول أو الصلب المجهول
+٢
+Add 2 mL of water
+ضيف 2 مل ماء
+٣
+Add sodium carbonate gradually
+ضيف كربونات الصوديوم بالتدريج
+- ٤: Effervescence means a carboxylic acid; no effervescence means it is not
+الفوران يعني حمض كربوكسيلي، ومفيش فوران يعني مش حمض
+Liquid acids
+- الأحماض السائلة: Formic HCOOH and acetic CH3COOH · both miscible with water · carbonate positive for both
+فورميك وأسيتيك · الاتنين قابلين للامتزاج · والكربونات إيجابية للاتنين
+Solid acids
+- الأحماض الصلبة: Oxalic HOOC-COOH is soluble · salicylic is poorly soluble in cold water
+أوكساليك بيذوب · وساليسيليك ذوبانه ضعيف على البارد
+Alkaline permanganate
+- البرمنجنات القلوية: 1 mL unknown + 3 mL sodium carbonate, wait for the effervescence to finish, then 2 to 3 drops of KMnO4
+1 مل مجهول + 3 مل كربونات، استنى الفوران يخلص، وبعدها 2 لـ3 نقط برمنجنات
+Calcium chloride
+- كلوريد الكالسيوم: A 3 mL solution plus CaCl2 in the cold: white precipitate means oxalic acid
+3 مل محلول مع كلوريد كالسيوم على البارد: راسب أبيض يعني أوكساليك
+Ferric chloride
+- كلوريد الحديديك: A few drops give a violet colour with salicylic acid · colour only, no precipitate
+شوية نقط بتدي لون بنفسجي مع الساليسيليك · لون بس بدون راسب
+Formaldehyde test
+- اختبار الفورمالدهيد: 1 g salicylic acid + 1 mL formaldehyde reagent + 2 drops conc. H2SO4 on the wall: crimson-red confirms salicylic
+1 جرام ساليسيليك + 1 مل فورمالدهيد + نقطتين حمض كبريتيك: القرمزي بيأكد الساليسيليك
+Result
+النتيجة
+Which acid
+- أنهي حمض: KMnO4 purple fades with a brown precipitate
+البنفسجي يبهت مع راسب بني
+Formic acid
+- حمض الفورميك: KMnO4 purple persists, no brown precipitate
+البنفسجي يفضل زي ما هو
+Acetic acid
+حمض الأسيتيك
+CaCl2 white precipitate in the cold
+راسب أبيض بالكالسيوم على البارد
+Oxalic acid
+- أوكساليك: FeCl3 violet, then crimson-red with formaldehyde
+بنفسجي بالحديديك ثم قرمزي بالفورمالدهيد
+Salicylic acid
+ساليسيليك
+٤
+Gate 2: salts of the acids
+البوابة 2: أملاح الأحماض
+- ١: The salt is a cation plus an anion, and each half has its own test
+الملح كاتيون + أنيون، وكل نصف له اختباره
+- ٢: Ammonium: warm with sodium hydroxide, and liberated ammonia is positive
+الأمونيوم: سخّن مع هيدروكسيد صوديوم، والأمونيا المتصاعدة إيجابية
+- ٣: Oxalate: calcium chloride in the cold gives a white precipitate
+الأوكسالات: كلوريد الكالسيوم على البارد بيدي راسب أبيض
+٤
+Both positive means ammonium oxalate
+الاتنين موجبين يعني أوكسالات أمونيوم
+Ammonium ion
+- أيون الأمونيوم: Warming with NaOH releases ammonia, which is the positive stamp
+التسخين مع الصوديوم بيحرر أمونيا، وهي الختم الموجب
+Oxalate anion
+- أنيون الأوكسالات: CaCl2 in the cold gives a white precipitate
+كلوريد الكالسيوم على البارد بيدي راسب أبيض
+Ammonium oxalate
+- أوكسالات أمونيوم: NH4+ plus C2O4 2-: both tests are positive, and that pair is the proof
+كاتيون أمونيوم مع أنيون أوكسالات: الاختبارين موجبين والزوج ده هو الدليل
+٥
+Gate 3: aldehydes
+البوابة 3: الألدهيدات
+Formaldehyde
+- فورمالدهيد: An aqueous liquid · sodium nitroprusside is negative · the formaldehyde test gives crimson-red, and that is its identifying test
+سائل مائي · النيتروبروسيد سالب · واختبار الفورمالدهيد بيدي قرمزي أحمر وهو اختباره المميز
+Benzaldehyde
+- بنزالدهيد: An oily liquid in a separate phase · left in air it autoxidises to benzoic acid, white crystals
+سائل زيتي في طور منفصل · لو سيبته في الهوا بيتأكسد لحمض البنزويك، بلورات بيضاء
+Autoxidation
+- الأوتوأكسدة: 2 C6H5CHO + O2 gives 2 C6H5COOH · white crystals are the stamp
+2 بنزالدهيد + أكسجين يعطي 2 حمض بنزويك · والبلورات البيضاء هي الختم
+White crystals of benzoic acid: what benzaldehyde leaves behind when it stands in air.
+بلورات بيضاء من حمض البنزويك: اللي البنزالدهيد بيسيبه لما يقف في الهوا.
+٦
+Gate 4: ketones
+البوابة 4: الكيتونات
+١
+Acetone is the ketone in this file
+الأسيتون هو الكيتون في الملف ده
+- ٢: Sodium nitroprusside: 1 mL of the reagent, and a red colour is positive for acetone
+نيتروبروسيد الصوديوم: 1 مل كاشف، واللون الأحمر موجب للأسيتون
+- ٣: Iodoform: iodine reagent plus 10% NaOH dropwise, warm gently, yellow turbidity is positive
+الأيودوفورم: كاشف يود مع هيدروكسيد 10% نقطة نقطة، سخّن برفق، والعكارة الصفراء موجبة
+- ٤: A red nitroprusside and a yellow iodoform together confirm acetone
+الأحمر مع النيتروبروسيد والأصفر مع الأيودوفورم مع بعض بيأكدوا الأسيتون
+٧
+Gate 5: alcohols
+البوابة 5: الكحولات
+- ١: Carbonate is negative, so it is not an acid
+الكربونات سالبة، يعني مش حمض
+- ٢: Nitroprusside is negative, so it is not acetone
+النيتروبروسيد سالب، يعني مش أسيتون
+- ٣: The formaldehyde test is negative, so it is not formaldehyde
+اختبار الفورمالدهيد سالب، يعني مش فورمالدهيد
+- ٤: Iodoform decides: no turbidity is methanol, yellow turbidity is ethanol
+الأيودوفورم بيحسم: مفيش عكارة ميثانول، وعكارة صفراء إيثانول
+- ٥: Ethanol oxidises to ethanal first, and ethanal is what gives the iodoform
+الإيثانول بيتأكسد لإيثانال الأول، والإيثانال هو اللي بيدي الأيودوفورم
+Test
+الاختبار
+Methanol / Ethanol
+ميثانول / إيثانول
+Sodium carbonate
+كربونات الصوديوم
+negative for both
+سالب للاتنين
+Sodium nitroprusside
+نيتروبروسيد
+negative for both
+سالب للاتنين
+Formaldehyde test
+اختبار الفورمالدهيد
+negative for both
+سالب للاتنين
+Iodoform
+- الأيودوفورم: no turbidity for methanol, yellow turbidity for ethanol
+مفيش عكارة للميثانول، وعكارة صفراء للإيثانول
+٨
+The whole tree on one line
+الشجرة كلها في سطر
+- ١: Effervescence with carbonate: carboxylic acid
+فوران مع الكربونات: حمض كربوكسيلي
+- ٢: Liquid acid: KMnO4 separates formic from acetic
+حمض سائل: البرمنجنات بيفرّق الفورميك من الأسيتيك
+- ٣: Solid acid: CaCl2 gives oxalic, FeCl3 and formaldehyde give salicylic
+حمض صلب: الكالسيوم للأوكساليك، والحديديك والفورمالدهيد للساليسيليك
+- ٤: No effervescence: salt, aldehyde, ketone or alcohol, and nitroprusside plus iodoform place it
+مفيش فوران: ملح أو ألدهيد أو كيتون أو كحول، والنيتروبروسيد والأيودوفورم بيحددوا
+٩
+
+### ملخص المحاضرة
+- ١: The identity gate: an unknown compound walks through five gates and collects a stamp at each one until only one name is left.
+بوابة التعرف: المركب المجهول بيعدي على خمس بوابات وبياخد ختم عند كل واحدة لحد ما يفضل اسم واحد.
+- ٢: Gate 0 is the physical exam: state, colour, smell, solubility and melting point narrow the family before any test tube is used.
+البوابة صفر هي الفحص الظاهري: الحالة واللون والرائحة والذوبانية ودرجة الانصهار بتضيّق العيلة قبل أي أنبوبة اختبار.
+- ٣: Carboxylic acids are identified by the sodium carbonate test (effervescence of CO2); their salts by the ammonium and oxalate tests.
+الأحماض الكربوكسيلية بتتعرف باختبار كربونات الصوديوم (فوران ثاني أكسيد الكربون)؛ وأملاحها باختبارات الأمونيوم والأوكسالات.
+- ٤: Aldehydes reduce the reagents (Fehling, Tollens) while ketones do not, and that single difference separates the two families.
+الألدهيدات بترجع الكواشف (فهلنج وتولنز) والكيتونات لأ، والفرق الوحيد ده بيفصل العيلتين.
+- ٥: Alcohols are confirmed by the iodoform test for the methyl group next to the hydroxyl, and by nitroprusside for the sulphide.
+الكحولات بتتأكد باختبار اليودوفورم لمجموعة الميثيل المجاورة للهيدروكسيل، وبالنتروبروسيد للكبريتيد.

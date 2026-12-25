@@ -1,0 +1,101 @@
+مسار — Section 3: Histology & The Light Microscope
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Histology and the light microscope: what histology actually examines, what a microscope does and what we study with it, the four reasons we use one, and the whole instrument split into its four groups of parts with the optical and mechanical sides kept apart.
+الهيستولوجيا والميكروسكوب الضوئي: الهيستولوجيا بتفحص إيه بالظبط، والميكروسكوب بيعمل إيه وبندرس بيه إيه، والأربع أسباب اللي بنستخدمه عشانها، والجهاز كله مقسم لأربع مجموعات أجزاء مع فصل الضوئية عن الميكانيكية.
+١
+What histology is
+الهيستولوجيا يعني إيه
+Histology
+- الهيستولوجيا: The science of examination of normal tissue
+علم فحص الأنسجة الطبيعية
+The word that matters
+- الكلمة المهمة: Normal: the definition is about normal tissue, not abnormal or diseased tissue
+طبيعية: التعريف عن الأنسجة الطبيعية مش المريضة أو غير الطبيعية
+What it looks at
+- بتفحص إيه: Tissue, seen up close on the histology slide
+الأنسجة، عن قرب على سلايد الهيستولوجيا
+٢
+What a microscope is
+الميكروسكوب يعني إيه
+The definition
+- التعريف: An instrument that makes small objects visible by magnifying them
+جهاز بيخلي الأجسام الصغيرة تتشاف عن طريق إنه يكبّرها
+What we study with it
+بندرس بيه إيه
+Cells, tissues and microorganisms
+الخلايا والأنسجة والكائنات الدقيقة
+1. Biology and histology
+- 1. الأحياء والهيستولوجيا: Observing cells, tissues and microorganisms
+ملاحظة الخلايا والأنسجة والكائنات الدقيقة
+2. Medical laboratory
+- 2. معمل التحاليل الطبية: Identifying bacteria, parasites and blood cells
+تحديد البكتيريا والطفيليات وخلايا الدم
+3. Education
+- 3. التعليم: Teaching students about cell structure and microscopic organisms
+تعليم الطلبة تركيب الخلية والكائنات الميكروسكوبية
+4. Clinical diagnosis
+- 4. التشخيص الإكلينيكي: Detecting abnormalities in blood smears, urine sediments and tissue samples
+كشف الاختلالات في مسحات الدم ورواسب البول وعينات الأنسجة
+٣
+The parts of the light microscope
+أجزاء الميكروسكوب الضوئي
+Group 1: optical
+- المجموعة 1: ضوئية: For viewing: the eyepiece or ocular lens, the objective lenses, the condenser lens and the diaphragm, also called the iris
+للرؤية: العدسة العينية، والعدسات الشيئية، وعدسة المكثف، والحاجز المعروف بالقزحية
+Group 2: illumination
+- المجموعة 2: الإضاءة: For light: the light source, which the lecture says can be a lamp or a mirror
+للضوء: مصدر الضوء، والمحاضرة قالت إنه ممكن يكون لامبة أو مراية
+Group 3: mechanical
+- المجموعة 3: ميكانيكية: For support and movement: the stage, the stage clips or holder, the coarse adjustment knob, the fine adjustment knob, the arm and the base
+للتثبيت والحركة: المسرح، ومشابك المسرح، ومقبض الضبط الخشن، ومقبض الضبط الدقيق، والذراع، والقاعدة
+Group 4: other helpful parts
+- المجموعة 4: أجزاء مساعدة: The revolving nosepiece that carries the lenses, and the head, the body of the microscope
+القطعة الدوارة حاملة العدسات، والرأس وهو جسم الميكروسكوب
+Optical, for viewing
+ضوئية، للرؤية
+Mechanical, for support
+ميكانيكية، للتثبيت
+Eyepiece (ocular lens)
+العدسة العينية
+Stage and stage clips
+المسرح ومشابكه
+Objective lenses
+العدسات الشيئية
+Coarse and fine adjustment knobs
+مقبض الضبط الخشن والدقيق
+Condenser lens
+عدسة المكثف
+Arm
+الذراع
+Diaphragm (iris)
+الحاجز (القزحية)
+Base
+القاعدة
+٤
+Memory tricks
+حيل الحفظ
+The four groups in order
+- المجموعات الأربعة بالترتيب: See, light, movement, extra: optical for viewing, illumination for light, mechanical for movement, and the other helpful parts
+شوف - نور - حركة - زيادة: ضوئية للرؤية، وإضاءة للضوء، وميكانيكية للحركة، وأجزاء مساعدة
+Eyepiece = ocular
+- العينية = ocular: The eyepiece is your eye, so it is also called the ocular lens
+العينية هي عينك، وعشان كده اسمها كمان العدسة العينية
+Iris = diaphragm
+القزحية = الحاجز
+Two names for the same part
+اسمين لنفس الجزء
+٥
+
+### ملخص المحاضرة
+- ١: Histology is the science of examining normal tissue, not diseased tissue.
+الهيستولوجيا هي علم فحص الأنسجة الطبيعية، مش المريضة.
+- ٢: The light microscope magnifies small objects so we can see them: cells, tissues and microorganisms.
+الميكروسكوب الضوئي بيكبّر الأجسام الصغيرة عشان نقدر نشوفها: الخلايا والأنسجة والكائنات الدقيقة.
+- ٣: Its uses are four: biology and histology, the medical laboratory, education, and clinical diagnosis.
+استخداماته أربعة: الأحياء والهيستولوجيا، والمعمل الطبي، والتعليم، والتشخيص الإكليني.
+- ٤: Its parts fall into four groups: 4 optical parts, 1 illumination part, 6 mechanical parts, and 2 other helpful parts.
+أجزاؤه بتتقسم لأربع مجموعات: 4 أجزاء بصرية، وجزء إضاءة واحد، و6 أجزاء ميكانيكية، وجزئين مساعدين.
+- ٥: The most repeated exam question is classifying a named part into the right group, so learn the four counts by heart.
+أكثر سؤال بيتكرر هو تصنيف جزء معيّن في مجموعته الصح، فاحفظ الأربع أرقام دي.

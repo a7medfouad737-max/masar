@@ -1,0 +1,187 @@
+مسار — Section 1: Specific Heat of Three Metals
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Three metal blocks, one calorimeter, one hot water bath. Heat each block, drop it in cold water, and read the final mixture temperature: from that single number you get the specific heat capacity of the metal. This is Experiment 1 of the Foundry: aim, theory, equipment, the six steps, then the results.
+تلات قطع معدن، ومسعر واحد، وحمام مية مغلية. سخّن كل قطعة، غطّسها في مية باردة، واقرا درجة حرارة الخليط النهائية: من الرقم الواحد ده بتطلع السعة الحرارية النوعية للمعدن. دي تجربة 1 في المسبك: الهدف والنظرية والأدوات والست خطوات وبعدين النتائج.
+١
+The aim of the experiment
+- هدف التجربة: To measure the specific heat capacity of three metals, aluminum, iron and brass, using a calorimeter and the Cobra SMARTsense temperature sensor.
+قياس السعة الحرارية النوعية لتلات معادن: الألومنيوم والحديد والنحاس الأصفر، باستخدام مسعر حراري ومجس حرارة كوبرا سمارت سنس.
+٢
+The principle: heat flow and equilibrium
+المبدأ: انتقال الحرارة والاتزان
+Thermal energy transfer
+- انتقال الطاقة الحرارية: Heat moves from the hotter body to the colder one on its own.
+الحرارة بتمشي من الجسم الأسخن للأبرد لوحدها.
+Thermal equilibrium
+- الاتزان الحراري: The state both bodies reach when they have one shared temperature and heat stops flowing.
+الحالة اللي الجسمين بيوصلوا لها لما تبقى درجة حرارتهم واحدة والحرارة تبطّل تمشي.
+Calorimeter
+- المسعر الحراري: An insulated container that keeps the heat exchange inside it, so almost nothing is lost to the room.
+إناء معزول بيحفظ تبادل الحرارة جواه، فتقريبًا مفيش حرارة بتضيع للأوضة.
+Mixture temperature
+- درجة حرارة الخليط: The final shared temperature of the metal and the water, written T mixture.
+درجة الحرارة النهائية المشتركة للمعدن والمية، وبتتكتب T mixture.
+٣
+The heat balance equation
+- معادلة اتزان الحرارة: Assuming no heat is lost to the room or to the calorimeter walls, the heat released by the hot metal equals the heat absorbed by the cold water: Q metal = Q water.
+بافتراض إن مفيش حرارة بتضيع للأوضة ولا لجسم المسعر، الحرارة اللي المعدن السخن بيطلّعها بتساوي الحرارة اللي المية الباردة بتاخدها: Q metal = Q water.
+- ١: Each side is mass × specific heat × temperature change: m × c × ΔT.
+كل ناحية هي الكتلة × السعة الحرارية × التغير في الحرارة: m × c × ΔT.
+- ٢: Metal side: it cools, so its change is T metal minus T mixture.
+ناحية المعدن: هو بيبرد، فالتغير بتاعه T metal ناقص T mixture.
+- ٣: Water side: it warms, so its change is T mixture minus T water.
+ناحية المية: هي بتسخن، فالتغير بتاعها T mixture ناقص T water.
+- ٤: So: m metal × C metal × (T metal − T mixture) = m water × C water × (T mixture − T water).
+يعني: m metal × C metal × (T metal − T mixture) = m water × C water × (T mixture − T water).
+٤
+Solving for C metal
+- حل المعادلة لإيجاد C metal: (m water × C water × (T mixture − T water))
+(m metal × (T metal − T mixture))
+(m water × C water × (T mixture − T water))
+(m metal × (T metal − T mixture))
+٥
+The parameters
+المعطيات
+C water
+- C water: Specific heat capacity of water = 4.2 J per (g·°C).
+السعة الحرارية النوعية للمية = 4.2 جول لكل (جم·°C).
+m water
+- m water: Mass of water inside the calorimeter = 150 g.
+كتلة المية جوه المسعر = 150 جم.
+m metal
+m metal
+Mass of each metal block = 60 g.
+كتلة كل قطعة معدن = 60 جم.
+T water
+- T water: Initial temperature of the water in the calorimeter.
+درجة حرارة المية الأولية في المسعر.
+T mixture
+- T mixture: The final peak mixture temperature at thermal equilibrium.
+أعلى درجة حرارة نهائية للخليط عند الاتزان الحراري.
+T metal
+- T metal: Initial temperature of the heated metal = the boiling water temperature, about 100 °C.
+درجة حرارة المعدن الأولية = درجة حرارة المية المغلية، حوالي 100 °C.
+٦
+Memory trick: give, take, fair
+حيلة للحفظ: بيدّي، بياخد، عدل
+- ١: GIVE: hot metal gives heat, and Q metal is what it gives.
+بيدّي: المعدن السخن بيدّي حرارة، وQ metal هي اللي بيدّيها.
+- ٢: TAKE: cold water takes heat, and Q water is what it takes.
+بياخد: المية الباردة بتاخد حرارة، وQ water هي اللي بتاخدها.
+- ٣: FAIR: give equals take, a fair swap, so Q metal = Q water.
+عدل: اللي اتدّى يساوي اللي اتاخد، تبادل عادل، فـ Q metal = Q water.
+٧
+Worked solution 1: iron
+حل خطوة بخطوة 1: الحديد
+- ١: Iron block: T water = 20.0 °C, T mixture = 23.3 °C, T metal = 100 °C. Write the formula for C metal.
+قطعة حديد: T water = 20.0 °C و T mixture = 23.3 °C و T metal = 100 °C. اكتب قانون C metal.
+- ٢: Put in the numbers: water warmed by 3.3 degrees, the metal cooled by 76.7 degrees.
+عوّض بالأرقام: المية سخنت 3.3 درجة، والمعدن برد 76.7 درجة.
+٣
+150 over 60 is 2.5, times 4.2 is 10.5.
+150 على 60 تساوي 2.5، وفي 4.2 تساوي 10.5.
+- ٤: 10.5 times 3.3 divided by 76.7 gives about 0.45 J per (g·°C). That is iron.
+10.5 في 3.3 على 76.7 بيدّي حوالي 0.45 جول لكل (جم·°C). ده الحديد.
+٨
+Worked solution 2: aluminum
+حل خطوة بخطوة 2: الألومنيوم
+- ١: Aluminum block: T water = 20.0 °C, T mixture = 26.3 °C, T metal = 100 °C.
+قطعة ألومنيوم: T water = 20.0 °C و T mixture = 26.3 °C و T metal = 100 °C.
+٢
+Water warms by 6.3 degrees.
+المية سخنت 6.3 درجة.
+- ٣: The metal cools by 73.7 degrees, and the factor 10.5 is the same as before.
+المعدن برد 73.7 درجة، ومعامل 10.5 هو نفسه زي المرة اللي فاتت.
+- ٤: 10.5 times 6.3 divided by 73.7 gives about 0.90 J per (g·°C). That is aluminum.
+10.5 في 6.3 على 73.7 بيدّي حوالي 0.90 جول لكل (جم·°C). ده الألومنيوم.
+٩
+The equipment
+- الأدوات: The calorimeter: lid, sensor, thermometer and the insulated body that keeps the heat in.
+المسعر: الغطا والمجس والترمومتر والجسم المعزول اللي بيحفظ الحرارة.
+The gas burner that keeps the water bath boiling.
+موقد الغاز اللي بيخلّي حمام المية مغلي.
+The graduated cylinder measures the 150 ml of water.
+المخبار المدرّج بيقيس الـ 150 مل مية.
+Temperature sensor & software
+- المجس والبرنامج: Cobra SMARTsense temperature sensor connected by Bluetooth and paired with the measureApp software.
+مجس حرارة كوبرا سمارت سنس متوصل بلوتوث ومتظبط مع برنامج measureApp.
+Calorimeter assembly
+- تجميعة المسعر: Two borosilicate glass beakers (250 ml inner, 400 ml outer), two felt sheets for insulation, a lid and an agitator rod.
+كوبايتين إزاز بوروسيليكات (250 مل جوه و400 مل بره)، ورقتي لباد للعزل، وغطا وقضيب تقليب.
+Metal bodies set
+- مجموعة الأجسام المعدنية: Brass, iron and aluminum blocks, 60 g each.
+قطع نحاس أصفر وحديد وألومنيوم، 60 جم لكل واحدة.
+Heating system
+- نظام التسخين: 250 ml Erlenmeyer flask, boiling beads, butane burner with stand, wire gauze with ceramic centre and a universal clamp.
+دورق إرلنماير 250 مل، وخرز غليان، وموقد بوتاجاز بقاعدة، وشبكة سلك بمنتصف سيراميك، ومشبك عام.
+Measuring tools
+- أدوات القياس: 100 ml graduated cylinder, pipette with rubber bulb, and fishing line to hang the metal blocks.
+مخبار مدرّج 100 مل، وماصة ببصلة مطاط، وخيط صنارة لتعليق قطع المعدن.
+١٠
+The six steps
+الست خطوات
+- ١: Water bath setup: tie fishing line to each block, hang them in the flask with 250 ml water and boiling beads, keep them off the bottom and walls, and heat to boiling.
+تجهيز حمام المية: اربط خيط صنارة في كل قطعة، علّقهم في الدورق مع 250 مل مية وخرز غليان، خلّيهم مش لامسين القاع ولا الجوانب، وسخّن لحد الغليان.
+- ٢: Calorimeter preparation: assemble the two beakers with the felt insulation, measure 150 ml (150 g) of room-temperature water, pour it in the inner beaker and seal the lid.
+تجهيز المسعر: ركّب الكوبايتين مع لباد العزل، قيس 150 مل (150 جم) مية بحرارة الأوضة، صبّها في الكوباية الجوانية واقفل الغطا.
+- ٣: Baseline temperature: put the sensor in the water, run measureApp at 1 Hz, and record until T water stays constant for at least 100 seconds.
+قياس الحرارة الأساسية: حط المجس في المية، شغّل measureApp على 1 هرتز، وسجّل لحد ما T water تثبت 100 ثانية على الأقل.
+- ٤: Thermal transfer: quickly move one hot block from the boiling bath into the calorimeter and close the lid immediately.
+نقل الحرارة: انقل بسرعة قطعة سخنة من حمام الغليان للمسعر واقفل الغطا فورًا.
+- ٥: Equilibrium recording: stir gently with the agitator rod and watch the temperature until it peaks at T mixture, then save the graph.
+تسجيل الاتزان: حرّك بهدوء بقضيب التقليب وراقب الحرارة لحد ما توصل لأعلى قيمة T mixture، وبعدين احفظ الرسم.
+- ٦: Repetition: repeat the same steps for the other two metals.
+التكرار: كرّر نفس الخطوات مع المعدنين التانيين.
+١١
+Expected results
+النتائج المتوقعة
+Aluminum
+ألومنيوم
+Iron
+حديد
+Expected c: 0.89 - 0.90
+Expected c: 0.38 - 0.39
+Expected c: 0.45 - 0.46
+المتوقعة: 0.89 لـ 0.90
+Highest heat capacity
+Lowest heat capacity
+Moderate heat capacity
+أعلى سعة حرارية
+Largest temperature rise in the water
+Smallest temperature rise
+Intermediate temperature rise
+- أكبر ارتفاع حرارة في المية: The order is easy to flip: aluminum has the highest specific heat, so it is the one that pushes the water temperature up the most, and brass has the lowest.
+الترتيب سهل تخلط فيه: الألومنيوم أعلى سعة حرارية، فهو اللي بيرفع حرارة المية أكتر، والنحاس الأصفر أقلهم.
+١٢
+
+### ملخص المحاضرة
+- ١: Aim: measure the specific heat capacity of three metals (aluminium, iron and brass) using a calorimeter and a Cobra SMARTsense temperature sensor.
+الهدف: قياس السعة الحرارية النوعية لتلات معادن (ألومنيوم وحديد ونحاس أصفر) باستخدام مسعر ومجس حرارة كوبرا سمارت سنس.
+- ٢: Heat flows by itself from the hotter body to the colder one, and thermal equilibrium is reached when both have the same temperature and heat stops flowing.
+الحرارة بتمشي لوحدها من الأسخن للأبرد، والاتزان الحراري بيحصل لما الحرارة تتساوى والحرارة تبطّل تمشي.
+- ٣: The calorimeter is an insulated vessel that keeps the heat exchange inside, so almost no heat is lost to the room.
+المسعر إناء معزول بيحفظ تبادل الحرارة جواه، فتقريبًا مفيش حرارة بتضيع للأوضة.
+- ٤: Heat balance: the heat released by the hot metal equals the heat absorbed by the cold water, Q metal = Q water.
+Q(metal) = Q(water).
+٥
+m
+w
+w
+mix
+w
+m
+m
+mix
+c(m) = [m(w) × 4.2 × (T(mix) − T(w))]
+m(m) × (T(m) − T(mix))].
+- ٦: Parameters: C water = 4.2 J/(g·°C), m water = 150 g, m metal = 60 g, T metal is about 100 °C, and T mixture is the highest equilibrium temperature of the mixture.
+c(water) = 4.2 J/(g·°C)
+m(water) = 150 g
+m(metal) = 60 g
+T(metal)
+C
+T(mix)
+- ٧: Aluminium has the highest specific heat, so it raises the water temperature the most, and brass has the lowest.
+الألومنيوم أعلى سعة حرارية نوعية فبيرفع حرارة المية أكتر، والنحاس الأصفر أقلهم.
