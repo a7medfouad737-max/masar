@@ -62,7 +62,7 @@
     function showScore() {
       run.innerHTML = '';
       var done = el('div', 'tm-done');
-      done.appendChild(el('div', 'tm-score', 'نتيجتك: ' + score + ' من ' + questions.length));
+      done.appendChild(el('div', 'tm-score', 'نتيجتك: ' + ar(score) + ' من ' + ar(questions.length)));
       var msg = score >= 8 ? 'ممتاز — المحاضرة مستقرة معاك.'
         : score >= 5 ? 'كويس، بس فيه نقط محتاجة مراجعة.'
         : 'محتاج ترجع للمحاضرة تاني، وبعدها جرّب من جديد.';
