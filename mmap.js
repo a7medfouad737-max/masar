@@ -7,6 +7,19 @@
   var COLORS = ['#D9553A', '#2E8B7A', '#4B5EA8', '#C08227', '#8A5A9E', '#B4571F'];
   var FONT = "'Tajawal','Noto Sans Arabic',system-ui,sans-serif";
 
+
+  var SUBJ = { quality:'الجودة', rights:'حقوق الإنسان', anatomy:'التشريح', infection:'مكافحة العدوى',
+    physics:'الفيزياء', mechanics:'الميكانيكا', chem:'الكيمياء', math:'الرياضيات' };
+  var NUM = { l1:'محاضرة ١', l2:'محاضرة ٢', l3:'محاضرة ٣', l4:'محاضرة ٤', l5:'محاضرة ٥', l6:'محاضرة ٦',
+    l7:'محاضرة ٧', l8:'محاضرة ٨', s1:'سكشن ١', s2:'سكشن ٢', s3:'سكشن ٣', s4:'سكشن ٤',
+    q1:'أسئلة ١', q2:'أسئلة ٢', 'l2-cf':'محاضرة ٢' };
+  function lessonLabel(key) {
+    var p = String(key).split('-');
+    var sub = SUBJ[p[0]] || '';
+    var tail = p.slice(1).join('-');
+    return sub + (NUM[tail] ? ' — ' + NUM[tail] : '');
+  }
+
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
 
   var meas = document.createElement('canvas').getContext('2d');
@@ -167,6 +180,7 @@
     var M = window.MASAR_MM || {};
     var key = id() || Object.keys(M)[0];
     var m = M[key];
+    if (m && /^محتوى المحاضرة|^المحاضرة$|^محاضرة$/.test(String(m.center || '').trim())) m.center = lessonLabel(key);
     if (!m) { host.innerHTML = '<p style="color:#4A4A72;font-weight:700">مفيش خريطة للمحاضرة دي لسه.</p>'; return; }
 
     var cv = draw(m, 2);
