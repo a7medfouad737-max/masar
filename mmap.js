@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var W = 900, PAD = 30;
+  var W = 560, PAD = 20;
   var INK = '#23235B', SOFT = '#4A4A72', CREAM = '#FFF7ED', PAPER = '#FFFDF9';
   var COLORS = ['#D9553A', '#2E8B7A', '#4B5EA8', '#C08227', '#8A5A9E', '#B4571F'];
   var FONT = "'Tajawal','Noto Sans Arabic',system-ui,sans-serif";
@@ -33,13 +33,13 @@
   }
 
   function layout(m) {
-    var titleFont = '700 30px ' + FONT;
-    var headFont = '700 22px ' + FONT;
-    var itemFont = '600 19px ' + FONT;
-    var innerW = W - PAD * 2 - 34;
+    var titleFont = '700 31px ' + FONT;
+    var headFont = '700 25px ' + FONT;
+    var itemFont = '600 22px ' + FONT;
+    var innerW = W - PAD * 2 - 40;
 
     var titleLines = wrap(m.center || '', titleFont, innerW - 30).slice(0, 3);
-    var titleH = 34 + titleLines.length * 40;
+    var titleH = 40 + titleLines.length * 42;
 
     var branches = (m.branches || []).map(function (b) {
       var items = [];
@@ -53,9 +53,9 @@
     var centerY = y; y += titleH + 26;
     branches.forEach(function (b) {
       b.y = y;
-      var h = 44; // header
-      b.items.forEach(function (ls) { h += ls.length * 28 + 8; });
-      b.h = h + 14;
+      var h = 50; // header
+      b.items.forEach(function (ls) { h += ls.length * 32 + 10; });
+      b.h = h + 16;
       y += b.h + 14;
     });
     return {
@@ -86,7 +86,7 @@
     ctx.fillStyle = '#FFF3E2'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.font = L.fonts.title;
     L.titleLines.forEach(function (ln, i) {
-      ctx.fillText(ln, W / 2, L.titleY + 34 + i * 40 + 6);
+      ctx.fillText(ln, W / 2, L.titleY + 40 + i * 42 + 4);
     });
 
     // connector spine
@@ -96,7 +96,7 @@
     if (lastB) {
       ctx.beginPath();
       ctx.moveTo(spineX, firstY);
-      ctx.lineTo(spineX, lastB.y + 22);
+      ctx.lineTo(spineX, lastB.y + 25);
       ctx.stroke();
     }
 
@@ -106,8 +106,8 @@
       // elbow
       ctx.strokeStyle = col; ctx.lineWidth = 3;
       ctx.beginPath();
-      ctx.moveTo(spineX, b.y + 22);
-      ctx.lineTo(W - PAD - 4, b.y + 22);
+      ctx.moveTo(spineX, b.y + 25);
+      ctx.lineTo(W - PAD - 4, b.y + 25);
       ctx.stroke();
 
       // card
@@ -117,27 +117,27 @@
 
       // header strip
       ctx.save();
-      roundRect(ctx, PAD, b.y, W - PAD * 2 - 18, 44, 22); ctx.clip();
-      ctx.fillStyle = col; ctx.globalAlpha = 0.13; ctx.fillRect(PAD, b.y, W - PAD * 2 - 18, 44);
+      roundRect(ctx, PAD, b.y, W - PAD * 2 - 18, 50, 22); ctx.clip();
+      ctx.fillStyle = col; ctx.globalAlpha = 0.13; ctx.fillRect(PAD, b.y, W - PAD * 2 - 18, 50);
       ctx.restore();
       ctx.fillStyle = col;
-      roundRect(ctx, W - PAD - 22 - 6, b.y + 12, 6, 20, 3); ctx.fill();
+      roundRect(ctx, W - PAD - 24, b.y + 15, 7, 22, 3); ctx.fill();
 
       ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
       ctx.fillStyle = INK; ctx.font = L.fonts.head;
-      ctx.fillText(b.title, W - PAD - 40, b.y + 23);
+      ctx.fillText(b.title, W - PAD - 40, b.y + 26);
 
       // items
-      var iy = b.y + 56;
+      var iy = b.y + 64;
       ctx.font = L.fonts.item;
       b.items.forEach(function (lines) {
         ctx.fillStyle = col;
-        ctx.beginPath(); ctx.arc(W - PAD - 40, iy + 8, 4.5, 0, 7); ctx.fill();
+        ctx.beginPath(); ctx.arc(W - PAD - 34, iy + 11, 5, 0, 7); ctx.fill();
         ctx.fillStyle = SOFT;
         lines.forEach(function (ln, k) {
-          ctx.fillText(ln, W - PAD - 56, iy + 9 + k * 28);
+          ctx.fillText(ln, W - PAD - 50, iy + 12 + k * 32);
         });
-        iy += lines.length * 28 + 8;
+        iy += lines.length * 32 + 10;
       });
     });
 
