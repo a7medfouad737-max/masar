@@ -24,7 +24,7 @@
     var s = (typeof SUBJECTS !== 'undefined' ? SUBJECTS.filter(function (x) { return x.id === f.subject; })[0] : null) || {};
     var pts = MASAR_SUMM[id] || [];
     var L = LESSONS[id] || {};
-    var title = (L.titleAr || f.title || '').replace(/^شرح /, '');
+    var title = (L.titleAr || f.title || '').replace(/^شرح /, '').replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
 
     var cv = document.createElement('canvas');
     var ctx = cv.getContext('2d');
