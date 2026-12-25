@@ -126,10 +126,10 @@
     apply();
   }
 
-  function mount(f) {
+  function mount(id) {
     var host = document.querySelector('.reading');
     if (!host || document.getElementById('mindmapCard')) return;
-    var m = model(f.id);
+    var m = model(id);
     if (!m) return;
     var sec = document.createElement('section');
     sec.id = 'mindmapCard';
@@ -142,8 +142,6 @@
 
   document.addEventListener('masar:lesson', function (e) {
     var id = e.detail && e.detail.id;
-    if (!id) return;
-    var f = (typeof fileById === 'function') ? fileById(id) : null;
-    if (f) mount(f);
+    if (id) mount(id);
   });
 })();
