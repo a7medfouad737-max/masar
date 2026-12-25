@@ -717,8 +717,8 @@ body.arabic-only .reading h3 small { font-size: 1em; font-weight: 800; color: #1
 body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; }
 
 /* ---- وضوح الشرح (٢٥ ديسمبر): وزن أتقل، حجم أكبر، لون أغمق، سطر أوسع ---- */
-.reading p.en{font-size:16.5px;font-weight:500;color:#111;line-height:1.85}
-.reading p.ar{font-size:16px;font-weight:500;color:#1A1A1A;line-height:1.9}
+.reading p.en{font-size:16.5px;font-weight:500;color:#0E0E0E;line-height:1.85}
+.reading p.ar{font-size:16.5px;font-weight:700;color:#0E0E0E;line-height:1.95}
 .reading .lead p,.reading .tx p{margin:7px 0}
 .defs .def,.dsteps li,.cmp .cmp-r,.cmp .cmp-h span,.qa .qah,.qa .qo,.stop-block p{font-weight:500;color:#141414;line-height:1.8}
 .defs .def i,.dsteps li i,.cmp .cmp-r i,.qa .qo i,.defs .def span{color:#2B2B2B;font-weight:500}
