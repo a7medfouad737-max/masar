@@ -67,8 +67,12 @@
   quiz = shuffle(quiz).slice(0, 5);
 
   var lead = document.getElementById('rv5Lead');
-  lead.textContent = 'خمس دقايق بس: أهم ' + ar(points.length) + ' نقطة من ' + ar(lessons.length) +
-    ' محاضرة، و' + ar(terms.length) + ' مصطلح، وأخطاء شائعة، و' + ar(quiz.length) + ' أسئلة سريعة.';
+  var bits = [];
+  if (points.length) bits.push('أهم ' + ar(points.length) + ' نقطة من ' + ar(lessons.length) + ' محاضرة');
+  if (terms.length) bits.push(ar(terms.length) + ' مصطلح');
+  if (warns.length) bits.push(ar(warns.length) + ' خطأ شائع');
+  if (quiz.length) bits.push(ar(quiz.length) + ' أسئلة سريعة');
+  lead.textContent = 'خمس دقايق بس: ' + bits.join('، و') + '.';
 
   /* ---------- المؤقت ---------- */
   var clock = document.getElementById('rv5Clock');
