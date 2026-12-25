@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الخريطة الذهنية · مسار</title>
+<meta name="theme-color" content="#FFF7E6">
+<link rel="stylesheet" href="styles.css?v=96">
+<link rel="stylesheet" href="styles-c.css?v=33">
+<style>
+  body { background: #FFFDF8; }
+  .mm-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; background: #fff; border-bottom: 2px solid #E6DFD2; }
+  .mm-top b { font-size: 16px; color: #151515; }
+  .mm-top .row { display: flex; gap: 6px; align-items: center; }
+  .mm-top a, .mm-top button { font-family: inherit; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 8px 14px; text-decoration: none; }
+  .mm-top a { background: #1F1F1F; color: #fff; }
+  .mm-top button { background: #fff; color: #1F1F1F; border: 2px solid #1F1F1F; width: 40px; height: 40px; padding: 0; font-size: 19px; }
+  .mm-scroll { overflow: auto; -webkit-overflow-scrolling: touch; padding: 12px; }
+  #mmHost svg { display: block; margin: 0 auto; background: #FFFDF8; }
+</style>
+</head>
+<body>
+<div class="mm-top">
+  <b id="mmTitle">الخريطة الذهنية</b>
+  <div class="row">
+    <button type="button" class="mm-z" data-d="-1" aria-label="تصغير">−</button>
+    <button type="button" class="mm-z" data-d="1" aria-label="تكبير">+</button>
+    <a id="mmBack" href="index.html">رجوع</a>
+  </div>
+</div>
+<div class="mm-scroll"><div id="mmHost"></div></div>
+<script src="data.js?v=96"></script>
+<script src="quality-quiz.js?v=1"></script>
+<script src="quality-detail.js?v=14"></script>
+<script src="mindmap.js?v=7"></script>
+<script>
+  (function () {
+    var q = location.search.match(/[?&]id=([^&]+)/);
+    var id = q ? decodeURIComponent(q[1]) : '';
+    var f = (typeof FILES !== 'undefined') ? FILES.filter(function (x) { return x.id === id; })[0] : null;
+    if (f) {
+      document.title = 'الخريطة الذهنية · ' + f.title;
+      document.getElementById('mmTitle').textContent = f.title;
+      document.getElementById('mmBack').href = 'lesson.html?subject=' + f.subject + '&id=' + f.id;
+    }
+  })();
+</script>
+</body>
+</html>
