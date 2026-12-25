@@ -425,6 +425,17 @@
         ${ringHTML(p, 74)}
       </div>`;
 
+    if (typeof MASAR_SUMM !== 'undefined') {
+      const sms = fs.filter(f => MASAR_SUMM[f.id] && MASAR_SUMM[f.id].length);
+      if (sms.length) {
+        const a = document.createElement('a');
+        a.className = 'summ-link';
+        a.href = 'summaries.html?subject=' + s.id;
+        a.innerHTML = '<b>ملخصات المادة</b><span>' + ar(sms.length) + ' محاضرة</span>';
+        head.appendChild(a);
+      }
+    }
+
     const tabs = $('#tabs');
     const list = $('#list');
     const pbHost = document.getElementById('pboard');
