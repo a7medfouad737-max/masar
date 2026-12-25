@@ -847,3 +847,38 @@ body[data-page="lesson"] #askSpacer { height: 104px !important; }
 .au-d { font-size: 12.5px; font-weight: 700; color: #1F6F4A; }
 .au-el { width: 100%; height: 44px; display: block; }
 .au-hint { margin: 9px 0 0; font-size: 13px; line-height: 1.7; color: #4A453D; }
+
+/* ===== سمّي الأجزاء ===== */
+.lm-card { margin: 22px 0 10px; background: #FFFDF8; border: 2px solid #E6DFD2; border-radius: 20px; padding: 14px 12px 16px; }
+.lm-headbar { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.lm-headbar b { font-size: 17px; color: #151515; }
+.lm-headbar span { font-size: 12.5px; color: #6B655C; }
+.lm-lead { font-size: 14px; line-height: 1.7; color: #3A362F; margin: 0 0 12px; }
+.lm-start { width: 100%; background: #2C4E8A; color: #fff; border: 0; border-radius: 999px; padding: 13px 16px; font-family: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+.lm-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.lm-fig { font-size: 12.5px; font-weight: 700; color: #6B655C; }
+.lm-n { font-size: 12.5px; font-weight: 700; color: #6B655C; }
+.lm-frame { position: relative; border: 2px solid #E6DFD2; border-radius: 14px; overflow: hidden; background: #fff; line-height: 0; }
+.lm-img { width: 100%; height: auto; display: block; }
+.lm-mk { position: absolute; transform: translate(-50%, -50%); width: 24px; height: 24px; border-radius: 50%; background: #2C4E8A; color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 2px #fff; line-height: 1; }
+.lm-mk.on { background: #C0392B; width: 30px; height: 30px; font-size: 15px; box-shadow: 0 0 0 3px #fff, 0 0 0 6px rgba(192,57,43,.25); }
+.lm-q { font-size: 16px; font-weight: 800; line-height: 1.7; color: #151515; margin: 12px 0 10px; }
+.lm-opts { display: flex; flex-direction: column; gap: 8px; }
+.lm-opt { display: flex; align-items: center; gap: 10px; width: 100%; text-align: right; background: #fff; border: 2px solid #E6DFD2; border-radius: 14px; padding: 10px 12px; font-family: inherit; cursor: pointer; }
+.lm-opt:disabled { cursor: default; opacity: 1; }
+.lm-opt.ok { border-color: #1F6F4A; background: #EAF5EF; }
+.lm-opt.bad { border-color: #B23A2A; background: #FBEDEA; }
+.lm-k { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 8px; background: #F4EEE1; color: #1B1B1B; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.lm-opt.ok .lm-k { background: #1F6F4A; color: #fff; }
+.lm-opt.bad .lm-k { background: #B23A2A; color: #fff; }
+.lm-t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.lm-t b { font-size: 14.5px; color: #151515; font-weight: 800; }
+.lm-t i { font-size: 13px; color: #5A554D; font-style: normal; }
+.lm-fb { margin-top: 12px; border-radius: 14px; padding: 11px 12px; font-size: 14px; line-height: 1.7; }
+.lm-fb.ok { background: #EAF5EF; color: #14432D; }
+.lm-fb.bad { background: #FBEDEA; color: #6E2318; }
+.lm-ex { margin: 6px 0 0; font-size: 13.5px; line-height: 1.7; color: #2A2A2A; }
+.lm-next { margin-top: 12px; width: 100%; background: #1F1F1F; color: #fff; border: 0; border-radius: 999px; padding: 13px 16px; font-family: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+.lm-done { text-align: center; padding: 8px 0 4px; }
+.lm-score { font-size: 22px; font-weight: 800; color: #1F6F4A; }
+.lm-msg { font-size: 14.5px; line-height: 1.7; color: #3A362F; margin: 8px 0 14px; }
