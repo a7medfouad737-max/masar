@@ -67,4 +67,4 @@ var MASAR_ADDED = {
   'rights-l7': '2026-12-23',
   'rights-l8': '2026-12-23'
 };
-var MASAR_NEW_DAYS = 7;
+var MASAR_NEW_DAYS = 3;
