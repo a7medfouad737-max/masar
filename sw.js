@@ -1,5 +1,5 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v11-26';
+const VER = 'masar-v12-27';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -8,6 +8,7 @@ const CORE = [
   './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './data.js', './rights-quiz.js', './anatomy-quiz.js', './chem-quiz.js', './physics-quiz.js', './mechanics-review.js', './exams.js', './exams.css', './notify.js', './exams.html', './alerts.html', './lastday.html', './lastday.js', './dash.html', './dash.js',
   './manifest.json', './icon-192.png', './icon-512.png',
   './summaries.html', './summaries.js', './summaries-data.js',
+  './glossary.html', './glossary.js', './glossary-data.js',
   './mindmap.html', './mindmap.js', './quality-detail.js', './quality-quiz.js',
   './recent.js', './daily-questions.json', './exams.js',
   './fonts.css',,
