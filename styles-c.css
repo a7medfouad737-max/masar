@@ -882,3 +882,6 @@ body[data-page="lesson"] #askSpacer { height: 104px !important; }
 .lm-done { text-align: center; padding: 8px 0 4px; }
 .lm-score { font-size: 22px; font-weight: 800; color: #1F6F4A; }
 .lm-msg { font-size: 14.5px; line-height: 1.7; color: #3A362F; margin: 8px 0 14px; }
+
+/* ===== مشاركة الملخص كصورة ===== */
+.sh-img { display: block; width: 100%; margin: 10px 0 4px; background: #23235B; color: #fff; border: 0; border-radius: 999px; padding: 12px 16px; font-family: inherit; font-size: 14.5px; font-weight: 800; cursor: pointer; }
