@@ -33,9 +33,9 @@
   }
 
   function layout(m) {
-    var titleFont = '700 31px ' + FONT;
-    var headFont = '700 25px ' + FONT;
-    var itemFont = '600 22px ' + FONT;
+    var titleFont = '700 33px ' + FONT;
+    var headFont = '700 28px ' + FONT;
+    var itemFont = '600 24px ' + FONT;
     var innerW = W - PAD * 2 - 40;
 
     var titleLines = wrap(m.center || '', titleFont, innerW - 30).slice(0, 3);
@@ -54,7 +54,7 @@
     branches.forEach(function (b) {
       b.y = y;
       var h = 50; // header
-      b.items.forEach(function (ls) { h += ls.length * 32 + 10; });
+      b.items.forEach(function (ls) { h += ls.length * 34 + 10; });
       b.h = h + 16;
       y += b.h + 14;
     });
@@ -135,9 +135,9 @@
         ctx.beginPath(); ctx.arc(W - PAD - 34, iy + 11, 5, 0, 7); ctx.fill();
         ctx.fillStyle = SOFT;
         lines.forEach(function (ln, k) {
-          ctx.fillText(ln, W - PAD - 50, iy + 12 + k * 32);
+          ctx.fillText(ln, W - PAD - 50, iy + 13 + k * 34);
         });
-        iy += lines.length * 32 + 10;
+        iy += lines.length * 34 + 10;
       });
     });
 
