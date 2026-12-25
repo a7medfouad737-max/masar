@@ -91,7 +91,7 @@
     document.body.appendChild(wrap);
     document.body.style.overflow = 'hidden';
     var holder = wrap.querySelector('.mm-holder');
-    holder.style.cssText = 'width:980px;max-width:none;will-change:transform;transform-origin:center center;';
+    holder.style.cssText = 'width:980px;max-width:none;flex:0 0 auto;will-change:transform;transform-origin:center center;';
     wrap.querySelector('.mm-pan').style.cssText = 'flex:1;overflow:hidden;touch-action:none;display:flex;align-items:center;justify-content:center;';
     var pan = wrap.querySelector('.mm-pan');
     var s = 1, tx = 0, ty = 0;
