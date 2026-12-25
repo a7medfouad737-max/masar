@@ -105,7 +105,13 @@
         var d = el('div', 'rv5-li');
         d.appendChild(el('span', 'k', shortTitle(p.f)));
         var t = el('span');
-        t.textContent = p.t;
+        if (p.t && typeof p.t === 'object') {
+          var be = el('b', 'rv5-en', p.t.en || ''); be.dir = 'ltr';
+          var ia = el('i', 'rv5-ar', p.t.ar || ''); ia.dir = 'rtl';
+          t.appendChild(be); t.appendChild(ia);
+        } else {
+          t.textContent = p.t;
+        }
         d.appendChild(t);
         s1.appendChild(d);
       });
