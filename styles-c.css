@@ -838,3 +838,12 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 /* مسافة تحت صفحات الدرس عشان زر «اسأل مسار» العائم ما يغطّيش آخر نص */
 body[data-page="lesson"] .wrap { padding-bottom: 96px; }
 body[data-page="lesson"] #askSpacer { height: 104px !important; }
+
+/* ===== الملخص الصوتي ===== */
+.au-card { margin: 14px 0 6px; background: #FFFDF8; border: 2px solid #E6DFD2; border-radius: 20px; padding: 13px 12px 12px; }
+.au-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; margin-bottom: 10px; }
+.au-t { font-size: 16px; color: #151515; }
+.au-s { font-size: 12.5px; color: #6B655C; }
+.au-d { font-size: 12.5px; font-weight: 700; color: #1F6F4A; }
+.au-el { width: 100%; height: 44px; display: block; }
+.au-hint { margin: 9px 0 0; font-size: 13px; line-height: 1.7; color: #4A453D; }
