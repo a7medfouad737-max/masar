@@ -36,9 +36,37 @@
     return { title: cut(L.titleAr || key, 42), branches: branches };
   }
 
+
+  /* نسخة الموبايل: شجرة رأسية — المحور فوق، والفروع تحته، وكل فرع تحته أوراقه */
+  function svgHTMLV(m) {
+    var W = 700, padX = 16, top = 12, gap = 12;
+    var y = top, parts = [];
+    var rootH = 64;
+    parts.push('<rect x="' + (W / 2 - 200) + '" y="' + y + '" width="400" height="' + rootH + '" rx="18" fill="#F5B301" stroke="#1F1F1F" stroke-width="3"/>');
+    parts.push('<text x="' + (W / 2) + '" y="' + (y + 40) + '" text-anchor="middle" font-size="26" font-weight="800" fill="#1F1F1F">' + esc(m.title) + '</text>');
+    y += rootH + gap;
+    m.branches.forEach(function (b) {
+      var bh = 46;
+      parts.push('<path d="M' + (W / 2) + ' ' + (y - gap) + ' L' + (W / 2) + ' ' + (y - 2) + '" stroke="#C9BFA9" stroke-width="3"/>');
+      parts.push('<rect x="' + padX + '" y="' + y + '" width="' + (W - padX * 2) + '" height="' + bh + '" rx="14" fill="#1F6F4A"/>');
+      parts.push('<text x="' + (W - padX - 14) + '" y="' + (y + 31) + '" text-anchor="end" font-size="24" font-weight="700" fill="#fff">' + esc(b.title) + '</text>');
+      y += bh + 10;
+      b.leaves.forEach(function (leaf) {
+        parts.push('<rect x="' + (padX + 14) + '" y="' + y + '" width="' + (W - padX * 2 - 28) + '" height="44" rx="12" fill="#F4EEE1" stroke="#D9CFBA"/>');
+        parts.push('<text x="' + (W - padX - 26) + '" y="' + (y + 29) + '" text-anchor="end" font-size="21" fill="#2A2A2A">' + esc(leaf) + '</text>');
+        y += 44 + 8;
+      });
+      y += gap;
+    });
+    var H = y + 8;
+    return '<svg class="mm-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(m.title) + '">' +
+      '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#FFFDF8"/>' + parts.join('') + '</svg>';
+  }
+
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function svgHTML(m) {
+    if (window.innerWidth < 620) return svgHTMLV(m);
     var W = 980, pad = 22, rowGap = 22;
     var rows = m.branches.map(function (b) { return 46 + b.leaves.length * 40; });
     var H = rows.reduce(function (a, b) { return a + b + rowGap; }, 0) + pad * 2;
