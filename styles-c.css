@@ -790,3 +790,14 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 .summ-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0 0; background: #F5B301; border: 2px solid #1F1F1F; border-radius: 16px; padding: 12px 14px; text-decoration: none; color: #1F1F1F; }
 .summ-link b { font-size: 15.5px; font-weight: 800; }
 .summ-link span { font-size: 12.5px; font-weight: 700; background: #fff; border-radius: 999px; padding: 5px 10px; }
+
+/* ===== قاموس المصطلحات ===== */
+.gl-card { background: #fff; border: 2px solid #E6DFD2; border-radius: 16px; padding: 12px 14px; margin: 0 0 10px; }
+.gl-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.gl-en { font-size: 15.5px; font-weight: 800; color: #1F6F4A; letter-spacing: .2px; }
+.gl-ar { font-size: 16px; font-weight: 700; color: #151515; }
+.gl-def { margin: 7px 0 0; font-size: 14.5px; line-height: 1.7; color: #3A362F; }
+.gl-src { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 700; color: #6B655C; text-decoration: none; border-bottom: 1px dashed #D9CFBA; }
+.gl-empty { font-size: 14.5px; color: #5A554D; padding: 16px 4px; }
+.gl-link { background: #1F6F4A; color: #fff; border-color: #1F6F4A; }
+.gl-link span { background: #fff; color: #1F6F4A; }
