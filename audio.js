@@ -6,7 +6,8 @@
   /* المحاضرات اللي ليها ملف صوتي */
   var AUDIO = {};
   ['quality-l1', 'quality-l2', 'quality-l3', 'quality-l4', 'quality-l5', 'quality-l6', 'quality-l7', 'quality-l8',
-    'rights-l1', 'rights-l2', 'rights-l3', 'rights-l4', 'rights-l6', 'rights-l7', 'rights-l8'
+    'rights-l1', 'rights-l2', 'rights-l3', 'rights-l4', 'rights-l6', 'rights-l7', 'rights-l8',
+    'infection-l1', 'infection-l2', 'infection-l3', 'infection-l5', 'infection-l6', 'infection-l7', 'infection-l8'
   ].forEach(function (k) { AUDIO[k] = 'audio/' + k + '.mp3'; });
 
   function el(tag, cls, txt) {
