@@ -28,7 +28,7 @@
 
     var cv = document.createElement('canvas');
     var ctx = cv.getContext('2d');
-    var bodyFont = '600 38px Tajawal, system-ui, sans-serif';
+    var bodyFont = '600 34px Tajawal, system-ui, sans-serif';
     var headFont = '800 52px Tajawal, system-ui, sans-serif';
     var smallFont = '500 28px Tajawal, system-ui, sans-serif';
 
@@ -36,11 +36,16 @@
     ctx.font = bodyFont;
     var lines = [];
     pts.forEach(function (p) {
-      var ls = wrap(ctx, p, W - PAD * 2 - 46);
-      lines.push({ ls: ls });
+      if (p && typeof p === 'object') {
+        lines.push({ en: wrap(ctx, p.en || '', W - PAD * 2 - 46), ar: wrap(ctx, p.ar || '', W - PAD * 2 - 46) });
+      } else {
+        lines.push({ ar: wrap(ctx, p, W - PAD * 2 - 46) });
+      }
     });
     var height = 300;
-    lines.forEach(function (o) { height += o.ls.length * 58 + 34; });
+    lines.forEach(function (o) {
+      height += ((o.en ? o.en.length : 0) + (o.ar ? o.ar.length : 0)) * 56 + 40;
+    });
     height += 190;
     cv.width = W; cv.height = height;
 
@@ -69,15 +74,27 @@
     y += 30;
 
     /* النقط */
-    ctx.font = bodyFont;
     lines.forEach(function (o, i) {
       ctx.fillStyle = '#1F6F4A';
       ctx.font = '800 34px Tajawal, system-ui, sans-serif';
+      ctx.textAlign = 'right';
+      ctx.direction = 'rtl';
       ctx.fillText(ar(i + 1) + '.', W - PAD, y);
       ctx.fillStyle = '#1B1B1B';
-      ctx.font = bodyFont;
-      o.ls.forEach(function (l) { ctx.fillText(l, W - PAD - 46, y); y += 58; });
-      y += 34;
+      if (o.en) {
+        ctx.direction = 'ltr';
+        ctx.textAlign = 'left';
+        ctx.font = '600 34px Tajawal, system-ui, sans-serif';
+        o.en.forEach(function (l) { ctx.fillText(l, PAD, y); y += 52; });
+      }
+      if (o.ar) {
+        ctx.direction = 'rtl';
+        ctx.textAlign = 'right';
+        ctx.font = '500 34px Tajawal, system-ui, sans-serif';
+        ctx.fillStyle = '#4A453D';
+        o.ar.forEach(function (l) { ctx.fillText(l, W - PAD - 46, y); y += 52; });
+      }
+      y += 40;
     });
 
     /* التذييل */
