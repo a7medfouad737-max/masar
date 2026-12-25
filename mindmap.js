@@ -27,7 +27,7 @@
       if (!items) return;
       items.forEach(function (it) {
         if (cur.leaves.length >= 5) return;
-        var txt = cut(it[0], 40);
+        var txt = cut(it[0], 34);
         if (txt && cur.leaves.indexOf(txt) < 0) cur.leaves.push(txt);
       });
     });
@@ -39,11 +39,11 @@
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
 
   function svgHTML(m) {
-    var W = 1040, pad = 24, rowGap = 26;
-    var rows = m.branches.map(function (b) { return 40 + b.leaves.length * 34; });
+    var W = 980, pad = 22, rowGap = 22;
+    var rows = m.branches.map(function (b) { return 46 + b.leaves.length * 40; });
     var H = rows.reduce(function (a, b) { return a + b + rowGap; }, 0) + pad * 2;
     var y = pad + 10;
-    var rootX = 760, rootW = 240, rootY = H / 2;
+    var rootX = 700, rootW = 230, rootY = H / 2;
     var out = ['<svg class="mm-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(m.title) + '">'];
     out.push('<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#FFFDF8"/>');
     var branchGeom = [];
@@ -61,21 +61,21 @@
     });
     // branches
     branchGeom.forEach(function (g, i) {
-      var bx = 560, bw = 190;
+      var bx = 470, bw = 210;
       out.push('<rect x="' + bx + '" y="' + (g.y - 22) + '" width="' + bw + '" height="44" rx="14" fill="#1F6F4A"/>');
-      out.push('<text x="' + (bx + bw - 12) + '" y="' + (g.y + 6) + '" text-anchor="end" font-size="17" font-weight="700" fill="#fff">' + esc(g.b.title) + '</text>');
-      var ly = g.y - ((g.b.leaves.length - 1) * 34) / 2;
+      out.push('<text x="' + (bx + bw - 12) + '" y="' + (g.y + 6) + '" text-anchor="end" font-size="21" font-weight="700" fill="#fff">' + esc(g.b.title) + '</text>');
+      var ly = g.y - ((g.b.leaves.length - 1) * 40) / 2;
       g.b.leaves.forEach(function (leaf) {
-        out.push('<path d="M' + (bx - 4) + ' ' + g.y + ' C' + (bx - 30) + ' ' + g.y + ' ' + (bx - 60) + ' ' + ly + ' ' + (bx - 96) + ' ' + ly + '" fill="none" stroke="#C9BFA9" stroke-width="2.5"/>');
-        out.push('<rect x="250" y="' + (ly - 15) + '" width="200" height="30" rx="15" fill="#F4EEE1" stroke="#D9CFBA"/>');
-        out.push('<text x="440" y="' + (ly + 5) + '" text-anchor="end" font-size="14" fill="#2A2A2A">' + esc(leaf) + '</text>');
-        ly += 34;
+        out.push('<path d="M' + (bx - 4) + ' ' + g.y + ' C' + (bx - 26) + ' ' + g.y + ' ' + (bx - 50) + ' ' + ly + ' ' + (bx - 78) + ' ' + ly + '" fill="none" stroke="#C9BFA9" stroke-width="2.5"/>');
+        out.push('<rect x="150" y="' + (ly - 18) + '" width="240" height="36" rx="18" fill="#F4EEE1" stroke="#D9CFBA"/>');
+        out.push('<text x="378" y="' + (ly + 6) + '" text-anchor="end" font-size="17" fill="#2A2A2A">' + esc(leaf) + '</text>');
+        ly += 40;
       });
     });
     // root
     out.push('<rect x="' + rootX + '" y="' + (rootY - 46) + '" width="' + rootW + '" height="92" rx="22" fill="#F5B301" stroke="#1F1F1F" stroke-width="3"/>');
-    out.push('<text x="' + (rootX + rootW - 16) + '" y="' + (rootY - 4) + '" text-anchor="end" font-size="19" font-weight="800" fill="#1F1F1F">' + esc(m.title) + '</text>');
-    out.push('<text x="' + (rootX + rootW - 16) + '" y="' + (rootY + 26) + '" text-anchor="end" font-size="14" fill="#4A453F">اضغط للتكبير</text>');
+    out.push('<text x="' + (rootX + rootW - 16) + '" y="' + (rootY - 4) + '" text-anchor="end" font-size="23" font-weight="800" fill="#1F1F1F">' + esc(m.title) + '</text>');
+    out.push('<text x="' + (rootX + rootW - 16) + '" y="' + (rootY + 26) + '" text-anchor="end" font-size="15" fill="#4A453F">اضغط للتكبير</text>');
     out.push('</svg>');
     return out.join('');
   }
