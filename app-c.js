@@ -435,6 +435,16 @@
         head.appendChild(a);
       }
     }
+    if (typeof MASAR_TERMS !== 'undefined') {
+      const terms = MASAR_TERMS.filter(t => t.s === s.id);
+      if (terms.length) {
+        const g = document.createElement('a');
+        g.className = 'summ-link gl-link';
+        g.href = 'glossary.html?subject=' + s.id;
+        g.innerHTML = '<b>قاموس المصطلحات</b><span>' + ar(terms.length) + ' مصطلح</span>';
+        head.appendChild(g);
+      }
+    }
 
     const tabs = $('#tabs');
     const list = $('#list');
