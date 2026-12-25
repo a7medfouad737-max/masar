@@ -29,7 +29,16 @@
     try {
       var S = window.MASAR_SUMM || {};
       var arr = S[id];
-      if (arr && arr.length) out = arr.join('\n');
+      if (arr && arr.length) {
+        out = arr.map(function (x) {
+          if (x == null) return '';
+          if (typeof x === 'string') return x;
+          if (typeof x === 'object') {
+            return [x.en, x.ar, x.t, x.a].filter(function (v) { return typeof v === 'string' && v; }).join('\n');
+          }
+          return String(x);
+        }).join('\n');
+      }
     } catch (e) {}
     var t = document.getElementById('ltitle') || document.querySelector('h1');
     if (t) out = t.textContent.trim() + '\n' + out;
