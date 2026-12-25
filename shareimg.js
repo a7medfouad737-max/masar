@@ -153,6 +153,9 @@
     })();
   }
 
+  /* للاختبار والمراجعة: يرسم الكارت ويرجّعه */
+  window.__masarShareImg = build;
+
   document.addEventListener('masar:lesson', function (e) {
     var id = e.detail && e.detail.id;
     if (id) mountRetry(id);
