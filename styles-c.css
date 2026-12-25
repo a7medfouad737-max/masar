@@ -777,3 +777,16 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 .mm2-lv li { position: relative; padding: 7px 14px 7px 0; font-size: 15px; line-height: 1.7; color: #2A2A2A; }
 .mm2-lv li::before { content: ""; position: absolute; right: 0; top: 15px; width: 7px; height: 7px; border-radius: 50%; background: var(--c); opacity: .8; }
 .mm-open { display: block; margin-top: 12px; text-align: center; font-size: 14px; font-weight: 700; color: #1F1F1F; background: #F4EEE1; border: 2px solid #E0D6C2; border-radius: 999px; padding: 10px 14px; text-decoration: none; }
+
+/* ===== صفحة ملخصات المادة ===== */
+.sm-card { background: #fff; border: 2px solid #E6DFD2; border-radius: 18px; padding: 14px 14px 12px; margin: 0 0 14px; }
+.sm-h { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.sm-n { flex: 0 0 auto; min-width: 28px; height: 28px; border-radius: 9px; background: #1F6F4A; color: #fff; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.sm-t { margin: 0; font-size: 16px; font-weight: 800; color: #151515; line-height: 1.5; }
+.sm-l { list-style: none; margin: 0; padding: 0; }
+.sm-l li { position: relative; padding: 6px 16px 6px 0; font-size: 15px; line-height: 1.75; color: #2A2A2A; }
+.sm-l li::before { content: ""; position: absolute; right: 0; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: #1F6F4A; opacity: .75; }
+.sm-go { display: block; margin-top: 10px; text-align: center; font-size: 13.5px; font-weight: 700; color: #1F1F1F; background: #F4EEE1; border: 2px solid #E0D6C2; border-radius: 999px; padding: 9px 12px; text-decoration: none; }
+.summ-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0 0; background: #F5B301; border: 2px solid #1F1F1F; border-radius: 16px; padding: 12px 14px; text-decoration: none; color: #1F1F1F; }
+.summ-link b { font-size: 15.5px; font-weight: 800; }
+.summ-link span { font-size: 12.5px; font-weight: 700; background: #fff; border-radius: 999px; padding: 5px 10px; }
