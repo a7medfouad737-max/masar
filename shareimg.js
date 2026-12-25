@@ -86,10 +86,11 @@
     ctx.fillStyle = '#FFFFFF';
     ctx.font = '700 34px Tajawal, system-ui, sans-serif';
     ctx.fillText('مسار — موقع أحمد فؤاد الدراسي', W - PAD, height - 46);
-    ctx.fillStyle = '#C9CBE8';
-    ctx.font = smallFont;
-    ctx.fillText('a7medfouad737-max.github.io/masar', PAD, height - 46);
+    ctx.direction = 'ltr';
     ctx.textAlign = 'left';
+    ctx.fillStyle = '#C9CBE8';
+    ctx.font = '500 26px Tajawal, system-ui, sans-serif';
+    ctx.fillText('a7medfouad737-max.github.io/masar', PAD, height - 46);
 
     return cv;
   }
