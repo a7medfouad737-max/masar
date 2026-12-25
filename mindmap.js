@@ -1,12 +1,15 @@
 /* مسار — الخريطة الذهنية لكل محاضرة
-   رسمة واحدة بتجمع المحاضرة كلها: المحور في النص، والفروع حواليه.
-   بتتولّد من بيانات الدرس نفسها (مفيش صور)، وبتتفتح بالضغط على الشاشة كلها. */
+   محور في النص، وتحته الفروع الكبيرة، وكل فرع بيتفتح ويورّي نقاطه.
+   مبنية HTML عادي (مش SVG) عشان تتقرا صح على شاشة ٣٦٠ والنص العربي يتلف لوحده. */
 (function () {
   'use strict';
   if (typeof LESSONS === 'undefined') return;
 
+  var COLORS = ['#1F6F4A', '#B07400', '#23235B', '#8A3B1F', '#2F6E7A', '#6B4E9E'];
+
   function plain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); }
   function cut(s, n) { s = plain(s); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
 
   function model(key) {
     var L = LESSONS[key];
@@ -15,7 +18,7 @@
     L.blocks.forEach(function (b) {
       if (!b) return;
       if (b.t === 'h') {
-        var t = cut(b.en || b.ar, 46);
+        var t = cut(b.en || b.ar, 110);
         if (!t) return;
         cur = { title: t, leaves: [] };
         branches.push(cur);
@@ -27,89 +30,80 @@
       if (!items) return;
       items.forEach(function (it) {
         if (cur.leaves.length >= 5) return;
-        var txt = cut(it[0], 34);
+        var txt = cut(it[0], 150);
         if (txt && cur.leaves.indexOf(txt) < 0) cur.leaves.push(txt);
       });
     });
-    branches = branches.filter(function (x) { return x.leaves.length; }).slice(0, 8);
+    branches = branches.filter(function (x) { return x.leaves.length; }).slice(0, 6);
     if (branches.length < 2) return null;
-    return { title: cut(L.titleAr || key, 42), branches: branches };
+    return { title: cut(L.titleAr || key, 90), branches: branches };
   }
 
+  /* يبني الخريطة كعناصر DOM حقيقية — النص بيتلف لوحده، مفيش قص ولا مقاسات ثابتة */
+  function build(m, openAll) {
+    var root = document.createElement('div');
+    root.className = 'mm2';
 
-  /* نسخة الموبايل: شجرة رأسية — المحور فوق، والفروع تحته، وكل فرع تحته أوراقه */
-  function svgHTMLV(m) {
-    var W = 700, padX = 16, top = 12, gap = 12;
-    var y = top, parts = [];
-    var rootH = 64;
-    parts.push('<rect x="' + (W / 2 - 200) + '" y="' + y + '" width="400" height="' + rootH + '" rx="18" fill="#F5B301" stroke="#1F1F1F" stroke-width="3"/>');
-    parts.push('<text x="' + (W / 2) + '" y="' + (y + 40) + '" text-anchor="middle" font-size="26" font-weight="800" fill="#1F1F1F">' + esc(m.title) + '</text>');
-    y += rootH + gap;
-    m.branches.forEach(function (b) {
-      var bh = 46;
-      parts.push('<path d="M' + (W / 2) + ' ' + (y - gap) + ' L' + (W / 2) + ' ' + (y - 2) + '" stroke="#C9BFA9" stroke-width="3"/>');
-      parts.push('<rect x="' + padX + '" y="' + y + '" width="' + (W - padX * 2) + '" height="' + bh + '" rx="14" fill="#1F6F4A"/>');
-      parts.push('<text x="' + (W - padX - 14) + '" y="' + (y + 31) + '" text-anchor="end" font-size="24" font-weight="700" fill="#fff">' + esc(b.title) + '</text>');
-      y += bh + 10;
-      b.leaves.forEach(function (leaf) {
-        parts.push('<rect x="' + (padX + 14) + '" y="' + y + '" width="' + (W - padX * 2 - 28) + '" height="44" rx="12" fill="#F4EEE1" stroke="#D9CFBA"/>');
-        parts.push('<text x="' + (W - padX - 26) + '" y="' + (y + 29) + '" text-anchor="end" font-size="21" fill="#2A2A2A">' + esc(leaf) + '</text>');
-        y += 44 + 8;
-      });
-      y += gap;
-    });
-    var H = y + 8;
-    return '<svg class="mm-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="xMidYMin meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(m.title) + '">' +
-      '<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#FFFDF8"/>' + parts.join('') + '</svg>';
-  }
+    var head = document.createElement('div');
+    head.className = 'mm2-root';
+    head.textContent = m.title;
+    root.appendChild(head);
 
-  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    var list = document.createElement('div');
+    list.className = 'mm2-list';
 
-  function svgHTML(m) {
-    if (window.innerWidth < 620) return svgHTMLV(m);
-    var W = 980, pad = 22, rowGap = 22;
-    var rows = m.branches.map(function (b) { return 46 + b.leaves.length * 40; });
-    var H = rows.reduce(function (a, b) { return a + b + rowGap; }, 0) + pad * 2;
-    var y = pad + 10;
-    var rootX = 700, rootW = 230, rootY = H / 2;
-    var out = ['<svg class="mm-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(m.title) + '">'];
-    out.push('<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#FFFDF8"/>');
-    var branchGeom = [];
     m.branches.forEach(function (b, i) {
-      var bh = rows[i];
-      var by = y + bh / 2;
-      branchGeom.push({ y: by, h: bh, b: b });
-      y += bh + rowGap;
-    });
-    // connectors from root to branches
-    branchGeom.forEach(function (g) {
-      var bx = rootX - 10;
-      var midX = bx - 40;
-      out.push('<path d="M' + bx + ' ' + rootY + ' C' + midX + ' ' + rootY + ' ' + (midX - 20) + ' ' + g.y + ' ' + (bx - 60) + ' ' + g.y + '" fill="none" stroke="#C9BFA9" stroke-width="3"/>');
-    });
-    // branches
-    branchGeom.forEach(function (g, i) {
-      var bx = 470, bw = 210;
-      out.push('<rect x="' + bx + '" y="' + (g.y - 22) + '" width="' + bw + '" height="44" rx="14" fill="#1F6F4A"/>');
-      out.push('<text x="' + (bx + bw - 12) + '" y="' + (g.y + 6) + '" text-anchor="end" font-size="21" font-weight="700" fill="#fff">' + esc(g.b.title) + '</text>');
-      var ly = g.y - ((g.b.leaves.length - 1) * 40) / 2;
-      g.b.leaves.forEach(function (leaf) {
-        out.push('<path d="M' + (bx - 4) + ' ' + g.y + ' C' + (bx - 26) + ' ' + g.y + ' ' + (bx - 50) + ' ' + ly + ' ' + (bx - 78) + ' ' + ly + '" fill="none" stroke="#C9BFA9" stroke-width="2.5"/>');
-        out.push('<rect x="150" y="' + (ly - 18) + '" width="240" height="36" rx="18" fill="#F4EEE1" stroke="#D9CFBA"/>');
-        out.push('<text x="378" y="' + (ly + 6) + '" text-anchor="end" font-size="17" fill="#2A2A2A">' + esc(leaf) + '</text>');
-        ly += 40;
+      var item = document.createElement('div');
+      item.className = 'mm2-b' + (openAll ? ' on' : '');
+      item.style.setProperty('--c', COLORS[i % COLORS.length]);
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mm2-t';
+      btn.setAttribute('aria-expanded', openAll ? 'true' : 'false');
+
+      var num = document.createElement('span');
+      num.className = 'mm2-n';
+      num.textContent = ar(i + 1);
+
+      var title = document.createElement('span');
+      title.className = 'mm2-x';
+      title.textContent = b.title;
+
+      var chev = document.createElement('span');
+      chev.className = 'mm2-ch';
+      chev.textContent = openAll ? '−' : '+';
+
+      btn.appendChild(num);
+      btn.appendChild(title);
+      btn.appendChild(chev);
+
+      var ul = document.createElement('ul');
+      ul.className = 'mm2-lv';
+      b.leaves.forEach(function (leaf) {
+        var li = document.createElement('li');
+        li.textContent = leaf;
+        ul.appendChild(li);
       });
+
+      btn.addEventListener('click', function () {
+        var open = item.classList.toggle('on');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        chev.textContent = open ? '−' : '+';
+      });
+
+      item.appendChild(btn);
+      item.appendChild(ul);
+      list.appendChild(item);
     });
-    // root
-    out.push('<rect x="' + rootX + '" y="' + (rootY - 46) + '" width="' + rootW + '" height="92" rx="22" fill="#F5B301" stroke="#1F1F1F" stroke-width="3"/>');
-    out.push('<text x="' + (rootX + rootW - 16) + '" y="' + (rootY - 4) + '" text-anchor="end" font-size="23" font-weight="800" fill="#1F1F1F">' + esc(m.title) + '</text>');
-    out.push('<text x="' + (rootX + rootW - 16) + '" y="' + (rootY + 26) + '" text-anchor="end" font-size="15" fill="#4A453F">اضغط للتكبير</text>');
-    out.push('</svg>');
-    return out.join('');
+
+    root.appendChild(list);
+    return root;
   }
 
   function pageURL(id) { return 'mindmap.html?id=' + encodeURIComponent(id); }
 
+  /* كارت جوّه صفحة الدرس */
   function mount(id) {
     var host = document.querySelector('.reading');
     if (!host || document.getElementById('mindmapCard')) return;
@@ -118,11 +112,20 @@
     var sec = document.createElement('section');
     sec.id = 'mindmapCard';
     sec.className = 'mm-card';
-    sec.innerHTML = '<div class="mm-head"><b>الخريطة الذهنية</b><span>اضغط على الرسمة تكبر</span></div>' +
-      '<a class="mm-thumb" href="' + pageURL(id) + '">' + svgHTML(m) + '</a>';
+    var h = document.createElement('div');
+    h.className = 'mm-head';
+    h.innerHTML = '<b>الخريطة الذهنية</b><span>اضغط على أي فرع يتفتح</span>';
+    sec.appendChild(h);
+    sec.appendChild(build(m, false));
+    var link = document.createElement('a');
+    link.className = 'mm-open';
+    link.href = pageURL(id);
+    link.textContent = 'افتح الخريطة في صفحة كاملة';
+    sec.appendChild(link);
     host.appendChild(sec);
   }
 
+  /* الصفحة الكاملة */
   function renderPage() {
     var box = document.getElementById('mmHost');
     if (!box) return;
@@ -130,17 +133,22 @@
     id = id ? decodeURIComponent(id) : '';
     var m = model(id);
     if (!m) { box.innerHTML = '<p style="padding:20px;font-size:15px">مفيش خريطة ذهنية للدرس ده.</p>'; return; }
-    box.innerHTML = svgHTML(m);
-    var svg = box.querySelector('svg');
-    var w = (window.innerWidth < 620) ? Math.max(320, window.innerWidth - 28) : 980;
-    svg.style.width = w + 'px';
-    svg.style.height = 'auto';
-    var btns = document.querySelectorAll('.mm-z');
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].onclick = function () {
-        w = Math.max(380, Math.min(2400, w + (this.getAttribute('data-d') === '1' ? 240 : -240)));
-        svg.style.width = w + 'px';
-      };
+    box.appendChild(build(m, false));
+    var all = document.getElementById('mmAll');
+    if (all) {
+      all.addEventListener('click', function () {
+        var items = box.querySelectorAll('.mm2-b');
+        var anyClosed = false;
+        for (var i = 0; i < items.length; i++) if (!items[i].classList.contains('on')) anyClosed = true;
+        for (var j = 0; j < items.length; j++) {
+          items[j].classList.toggle('on', anyClosed);
+          var b = items[j].querySelector('.mm2-t');
+          var c = items[j].querySelector('.mm2-ch');
+          if (b) b.setAttribute('aria-expanded', anyClosed ? 'true' : 'false');
+          if (c) c.textContent = anyClosed ? '−' : '+';
+        }
+        all.textContent = anyClosed ? 'اقفل الكل' : 'افتح الكل';
+      });
     }
   }
 
