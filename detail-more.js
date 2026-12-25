@@ -14,7 +14,10 @@
     L.blocks.push({ t: 'h', en: 'ملخص المحاضرة' });
     L.blocks.push({
       t: 'steps',
-      items: window.MASAR_SUMM[id].map(function (s, i) { return ['نقطة ' + (NUMS[i] || (i + 1)), s]; })
+      items: window.MASAR_SUMM[id].map(function (s, i) {
+        if (s && typeof s === 'object') return [s.en || '', s.ar || ''];
+        return ['نقطة ' + (NUMS[i] || (i + 1)), s];
+      })
     });
   });
 })();
