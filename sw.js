@@ -1,5 +1,5 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v13-28';
+const VER = 'masar-v13-29';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -9,7 +9,7 @@ const CORE = [
   './manifest.json', './icon-192.png', './icon-512.png',
   './summaries.html', './summaries.js', './summaries-data.js',
   './glossary.html', './glossary.js', './glossary-data.js',
-  './mindmap.html', './mindmap.js', './testme.js', './quality-detail.js', './quality-quiz.js',
+  './mindmap.html', './mindmap.js', './testme.js', './audio.js', './quality-detail.js', './quality-quiz.js',
   './recent.js', './daily-questions.json', './exams.js',
   './fonts.css',,
   './fonts/amiri-400-1.woff2',,
