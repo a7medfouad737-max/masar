@@ -5,7 +5,7 @@
   'use strict';
 
   /* لينك النشر بتاع Apps Script — بيتحط بعد النشر */
-  var PROXY = 'https://script.google.com/macros/s/AKfycbyqMCybq4iqbVaVsTL8Wipv03O7f4Bo7I2BoRs8Kc5-gQwgEH7DanevXAGfC0bctCu41g/exec';
+  var PROXY = 'https://script.google.com/macros/s/AKfycbyfh5Y7a9D1uzMEmXV-1K82huOH1vsb6jPShJnQ5MtlWat2kUn5pj9Y1tM5v7x36KEGbw/exec';
 
   var n = 0;
   function el(tag, cls, txt) {
