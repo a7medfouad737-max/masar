@@ -443,7 +443,7 @@
 
 
   /* ---------------- designed lesson blocks (v2) ---------------- */
-  var AR_ONLY = { rights: 1, quality: 1 };
+  var AR_ONLY = {};   /* اتشالت: شرح حقوق الإنسان والجودة محتواه عربي أصلاً جوه بلوكات en، والإخفاء كان بيفضّي الكروت ويخفي المصطلحات الإنجليزية */
   function renderBlocks(L) {
     let n = 0;
     try {
