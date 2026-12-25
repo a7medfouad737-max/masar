@@ -1,5 +1,5 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v9-21';
+const VER = 'masar-v9-22';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -51,7 +51,7 @@ self.addEventListener('fetch', e => {
     e.respondWith((async () => {
       const c = await caches.open(VER);
       const net = fetch(req).then(r => { if (r && r.ok) c.put(req, r.clone()); return r; }).catch(() => null);
-      if (req.destination === 'script') {
+      if (req.destination === 'script' || req.destination === 'style') {
         const r = await net;
         if (r) return r;
         const hitS = await c.match(req);
