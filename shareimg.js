@@ -127,12 +127,14 @@
     if (document.getElementById('shareImgBtn')) return;
     var host = document.querySelector('.reading');
     if (!host) return;
-    var heads = host.querySelectorAll('h2, h3, .en, b');
+    var all = host.querySelectorAll('*');
     var target = null;
-    for (var i = 0; i < heads.length; i++) {
-      if ((heads[i].textContent || '').indexOf('ملخص المحاضرة') >= 0) { target = heads[i]; break; }
+    for (var i = 0; i < all.length; i++) {
+      var e = all[i];
+      if (e.children.length) continue;
+      if ((e.textContent || '').indexOf('ملخص المحاضرة') >= 0) { target = e; break; }
     }
-    if (!target) return;
+    if (!target) return false;
     var b = document.createElement('button');
     b.id = 'shareImgBtn';
     b.className = 'sh-img';
@@ -140,10 +142,19 @@
     b.textContent = '📷 شارك الملخص كصورة';
     b.onclick = function () { share(id, b); };
     target.insertAdjacentElement('afterend', b);
+    return true;
+  }
+
+  function mountRetry(id) {
+    var tries = 0;
+    (function loop() {
+      if (mount(id)) return;
+      if (tries++ < 25) setTimeout(loop, 200);
+    })();
   }
 
   document.addEventListener('masar:lesson', function (e) {
     var id = e.detail && e.detail.id;
-    if (id) setTimeout(function () { mount(id); }, 60);
+    if (id) mountRetry(id);
   });
 })();
