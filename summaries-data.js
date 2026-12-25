@@ -220,4 +220,22 @@ window.MASAR_SUMM = {
       {"en": "The trigger starts the trace at the same point every time, so the waveform stays still on the screen.", "ar": "نظام البدء بيبدأ الرسم من نفس النقطة كل مرة، فالموجة بتفضل ثابتة على الشاشة."},
       {"en": "Uses include reading signals and medical recordings such as ECG, EMG and EEG.", "ar": "الاستخدامات: قراءة الإشارات والتسجيلات الطبية زي رسم القلب والعضلات والمخ."}
     ],
+    'physics-s1': [
+      {"en": "Aim: measure the specific heat capacity of three metals (aluminium, iron and brass) using a calorimeter and a Cobra SMARTsense temperature sensor.", "ar": "الهدف: قياس السعة الحرارية النوعية لتلات معادن (ألومنيوم وحديد ونحاس أصفر) باستخدام مسعر ومجس حرارة كوبرا سمارت سنس."},
+      {"en": "Heat flows by itself from the hotter body to the colder one, and thermal equilibrium is reached when both have the same temperature and heat stops flowing.", "ar": "الحرارة بتمشي لوحدها من الأسخن للأبرد، والاتزان الحراري بيحصل لما الحرارة تتساوى والحرارة تبطّل تمشي."},
+      {"en": "The calorimeter is an insulated vessel that keeps the heat exchange inside, so almost no heat is lost to the room.", "ar": "المسعر إناء معزول بيحفظ تبادل الحرارة جواه، فتقريبًا مفيش حرارة بتضيع للأوضة."},
+      {"en": "Heat balance: the heat released by the hot metal equals the heat absorbed by the cold water, Q metal = Q water.", "ar": "اتزان الحرارة: الحرارة اللي المعدن السخن بيطلّعها بتساوي اللي المية الباردة بتمتصها، Q معدن = Q مية."},
+      {"en": "Solving for the metal: C metal = (m water × C water × (T mixture − T water)) / (m metal × (T metal − T mixture)).", "ar": "حل المعادلة للمعدن: C معدن = (كتلة المية × ٤.٢ × (حرارة الخليط − حرارة المية)) على (كتلة المعدن × (حرارة المعدن − حرارة الخليط))."},
+      {"en": "Parameters: C water = 4.2 J/(g·°C), m water = 150 g, m metal = 60 g, T metal is about 100 °C, and T mixture is the highest equilibrium temperature of the mixture.", "ar": "البيانات: C المية = ٤.٢ جول لكل (جم·°C)، وكتلة المية ١٥٠ جم، وكتلة المعدن ٦٠ جم، وحرارة المعدن حوالي ١٠٠ °C، وحرارة الخليط هي أعلى درجة عند الاتزان."},
+      {"en": "Aluminium has the highest specific heat, so it raises the water temperature the most, and brass has the lowest.", "ar": "الألومنيوم أعلى سعة حرارية نوعية فبيرفع حرارة المية أكتر، والنحاس الأصفر أقلهم."}
+    ],
+    'physics-s2': [
+      {"en": "The mechanical equivalent of heat is the ratio of mechanical work done to the heat generated, W/Q, and in SI units it equals 1.", "ar": "المكافئ الميكانيكي للحرارة هو نسبة الشغل الميكانيكي للحرارة المتولدة، W/Q، وفي الوحدات الدولية بيساوي ١."},
+      {"en": "A metal cylinder rotates against a tensioned plastic friction band; friction converts the mechanical work into heat and raises the cylinder temperature from T1 to T2.", "ar": "أسطوانة معدنية بتلف ضد شريط بلاستيك مشدود؛ والاحتكاك بيحوّل الشغل لحرارة وبيرفع حرارة الأسطوانة من T1 لـ T2."},
+      {"en": "Mechanical work: W = 2πr·n·(F2 − F1), the band path around the cylinder times the number of turns times the net force.", "ar": "الشغل الميكانيكي: W = 2πr·n·(F2 − F1)، مسار الشريط حول الأسطوانة في عدد اللفات في القوة الصافية."},
+      {"en": "Heat generated: Q = c·m·(T2 − T1), the specific heat times the cylinder mass times the temperature rise.", "ar": "الحرارة المتولدة: Q = c·m·(T2 − T1)، الحرارة النوعية في كتلة الأسطوانة في فرق الحرارة."},
+      {"en": "Apparatus: a copper cylinder turned by an arm with a tensioned plastic band, a 5000 g load giving F2, and a spring balance reading F1, so the net force is F2 − F1.", "ar": "الجهاز: أسطوانة نحاس بيلفها ذراع مع شريط بلاستيك مشدود، وثقل ٥٠٠٠ جم بيدي F2، وميزان زنبركي بيقرا F1، فالقوة الصافية F2 − F1."},
+      {"en": "Run parameters: brass cylinder of 0.64 kg and radius 0.0225 m, c = 385 J/(kg·K), F2 = 50 N and F1 = 3 N, so each turn adds about 6.6 J.", "ar": "بيانات التجربة: أسطوانة نحاس ٠.٦٤ كجم ونصف قطر ٠.٠٢٢٥ م، و c = ٣٨٥ جول لكل (كجم·كلفن)، وF2 = ٥٠ نيوتن وF1 = ٣ نيوتن، فكل لفة بتزوّد حوالي ٦.٦ جول."},
+      {"en": "Results: work and heat come out equal in every run, so W/Q = 1.00, the theoretical value; doubling the turns doubles the work and the heat follows with ΔT = W/(c·m).", "ar": "النتايج: الشغل والحرارة بيطلعوا متساويين في كل تجربة، فـ W/Q = ١.٠٠ وهي القيمة النظرية؛ ومضاعفة اللفات بتضاعف الشغل والحرارة بتتبعها بـ ΔT = W/(c·m)."}
+    ],
 };
