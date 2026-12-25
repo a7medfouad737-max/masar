@@ -85,48 +85,28 @@
     if (old) old.remove();
     var wrap = document.createElement('div');
     wrap.id = 'mmZoom';
-    wrap.className = 'mm-zoom';
-    wrap.style.cssText = 'position:fixed;inset:0;z-index:90;background:#14120F;display:flex;flex-direction:column;';
-    wrap.innerHTML = '<div class="mm-zoom-bar"><span>الخريطة الذهنية</span><button class="mm-x" type="button">إغلاق ✕</button></div><div class="mm-pan"><div class="mm-holder">' + svgHTML(m) + '</div></div>';
+    wrap.setAttribute('style', 'position:fixed;inset:0;z-index:9999;background:#FFFDF8;display:flex;flex-direction:column;');
+    wrap.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-bottom:2px solid #E6DFD2;background:#fff">' +
+      '<b style="font-size:15px">الخريطة الذهنية</b>' +
+      '<span style="display:flex;gap:6px">' +
+      '<button type="button" class="mm-z" data-d="-1" style="width:38px;height:38px;border-radius:999px;border:2px solid #1F1F1F;background:#fff;font-size:20px;font-weight:700;font-family:inherit">−</button>' +
+      '<button type="button" class="mm-z" data-d="1" style="width:38px;height:38px;border-radius:999px;border:2px solid #1F1F1F;background:#fff;font-size:20px;font-weight:700;font-family:inherit">+</button>' +
+      '<button type="button" class="mm-x" style="border:0;border-radius:999px;background:#1F1F1F;color:#fff;padding:8px 14px;font-size:14px;font-weight:700;font-family:inherit">إغلاق ✕</button>' +
+      '</span></div>' +
+      '<div class="mm-pan" style="flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:10px;background:#FFFDF8"><div class="mm-holder" style="width:980px">' + svgHTML(m) + '</div></div>';
     document.body.appendChild(wrap);
     document.body.style.overflow = 'hidden';
     var holder = wrap.querySelector('.mm-holder');
-    holder.style.cssText = 'width:980px;max-width:none;flex:0 0 auto;will-change:transform;transform-origin:center center;';
-    wrap.querySelector('.mm-pan').style.cssText = 'flex:1;overflow:hidden;touch-action:none;display:flex;align-items:center;justify-content:center;';
-    var pan = wrap.querySelector('.mm-pan');
-    var s = 1, tx = 0, ty = 0;
-    function apply() { holder.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')'; }
+    var w = 980;
     function close() { wrap.remove(); document.body.style.overflow = ''; }
     wrap.querySelector('.mm-x').onclick = close;
-    wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
-    var pinch = null;
-    pan.addEventListener('touchstart', function (e) {
-      if (e.touches.length === 2) {
-        pinch = { d: Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY), s: s };
-      } else if (e.touches.length === 1) {
-        pinch = { x: e.touches[0].clientX, y: e.touches[0].clientY, tx: tx, ty: ty, pan: true };
-      }
-    }, { passive: true });
-    pan.addEventListener('touchmove', function (e) {
-      if (!pinch) return;
-      if (e.touches.length === 2 && pinch.d) {
-        var d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
-        s = Math.min(4, Math.max(1, pinch.s * d / pinch.d));
-        apply();
-      } else if (pinch.pan && e.touches.length === 1) {
-        tx = pinch.tx + (e.touches[0].clientX - pinch.x);
-        ty = pinch.ty + (e.touches[0].clientY - pinch.y);
-        apply();
-      }
-      e.preventDefault();
-    }, { passive: false });
-    pan.addEventListener('wheel', function (e) {
-      s = Math.min(4, Math.max(1, s + (e.deltaY < 0 ? 0.15 : -0.15)));
-      apply();
-      e.preventDefault();
-    }, { passive: false });
-    holder.style.transformOrigin = 'center center';
-    apply();
+    var zs = wrap.querySelectorAll('.mm-z');
+    for (var i = 0; i < zs.length; i++) {
+      zs[i].onclick = function () {
+        w = Math.max(420, Math.min(2200, w + (this.getAttribute('data-d') === '1' ? 240 : -240)));
+        holder.style.width = w + 'px';
+      };
+    }
   }
 
   function mount(id) {
