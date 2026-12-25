@@ -80,34 +80,7 @@
     return out.join('');
   }
 
-  function openZoom(m) {
-    var old = document.getElementById('mmZoom');
-    if (old) old.remove();
-    var wrap = document.createElement('div');
-    wrap.id = 'mmZoom';
-    wrap.setAttribute('style', 'position:fixed;inset:0;z-index:9999;background:#FFFDF8;display:flex;flex-direction:column;');
-    wrap.innerHTML = '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-bottom:2px solid #E6DFD2;background:#fff">' +
-      '<b style="font-size:15px">الخريطة الذهنية</b>' +
-      '<span style="display:flex;gap:6px">' +
-      '<button type="button" class="mm-z" data-d="-1" style="width:38px;height:38px;border-radius:999px;border:2px solid #1F1F1F;background:#fff;font-size:20px;font-weight:700;font-family:inherit">−</button>' +
-      '<button type="button" class="mm-z" data-d="1" style="width:38px;height:38px;border-radius:999px;border:2px solid #1F1F1F;background:#fff;font-size:20px;font-weight:700;font-family:inherit">+</button>' +
-      '<button type="button" class="mm-x" style="border:0;border-radius:999px;background:#1F1F1F;color:#fff;padding:8px 14px;font-size:14px;font-weight:700;font-family:inherit">إغلاق ✕</button>' +
-      '</span></div>' +
-      '<div class="mm-pan" style="flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:10px;background:#FFFDF8"><div class="mm-holder" style="width:980px">' + svgHTML(m) + '</div></div>';
-    document.body.appendChild(wrap);
-    document.body.style.overflow = 'hidden';
-    var holder = wrap.querySelector('.mm-holder');
-    var w = 980;
-    function close() { wrap.remove(); document.body.style.overflow = ''; }
-    wrap.querySelector('.mm-x').onclick = close;
-    var zs = wrap.querySelectorAll('.mm-z');
-    for (var i = 0; i < zs.length; i++) {
-      zs[i].onclick = function () {
-        w = Math.max(420, Math.min(2200, w + (this.getAttribute('data-d') === '1' ? 240 : -240)));
-        holder.style.width = w + 'px';
-      };
-    }
-  }
+  function pageURL(id) { return 'mindmap.html?id=' + encodeURIComponent(id); }
 
   function mount(id) {
     var host = document.querySelector('.reading');
@@ -118,12 +91,33 @@
     sec.id = 'mindmapCard';
     sec.className = 'mm-card';
     sec.innerHTML = '<div class="mm-head"><b>الخريطة الذهنية</b><span>اضغط على الرسمة تكبر</span></div>' +
-      '<button class="mm-thumb" type="button">' + svgHTML(m) + '</button>';
+      '<a class="mm-thumb" href="' + pageURL(id) + '">' + svgHTML(m) + '</a>';
     host.appendChild(sec);
-    sec.querySelector('.mm-thumb').onclick = function () { openZoom(m); };
   }
 
-  document.addEventListener('masar:lesson', function (e) {
+  function renderPage() {
+    var box = document.getElementById('mmHost');
+    if (!box) return;
+    var id = (location.search.match(/[?&]id=([^&]+)/) || [])[1];
+    id = id ? decodeURIComponent(id) : '';
+    var m = model(id);
+    if (!m) { box.innerHTML = '<p style="padding:20px;font-size:15px">مفيش خريطة ذهنية للدرس ده.</p>'; return; }
+    box.innerHTML = svgHTML(m);
+    var w = 980;
+    var svg = box.querySelector('svg');
+    svg.style.width = w + 'px';
+    svg.style.height = 'auto';
+    var btns = document.querySelectorAll('.mm-z');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].onclick = function () {
+        w = Math.max(380, Math.min(2400, w + (this.getAttribute('data-d') === '1' ? 240 : -240)));
+        svg.style.width = w + 'px';
+      };
+    }
+  }
+
+  if (document.getElementById('mmHost')) renderPage();
+  else document.addEventListener('masar:lesson', function (e) {
     var id = e.detail && e.detail.id;
     if (id) mount(id);
   });
