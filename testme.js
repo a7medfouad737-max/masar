@@ -23,7 +23,7 @@
     if (subj) {
       var others = [];
       FILES.forEach(function (f) {
-        if (f.id === id || f.subject !== subj.subject) return;
+        if (f.id === id || f.subject !== subj.subject || f.part !== 'lectures') return;
         var OL = LESSONS[f.id];
         if (!OL || !OL.quiz) return;
         OL.quiz.forEach(function (q) { others.push({ q: q, from: OL.titleAr || '', fid: f.id }); });
@@ -31,6 +31,10 @@
       shuffle(others).forEach(function (o) { if (out.length < SIZE) out.push(o); });
     }
     return shuffle(out).slice(0, SIZE);
+  }
+
+  function arDigits(str) {
+    return String(str == null ? '' : str).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
   }
 
   function el(tag, cls, txt) {
@@ -73,7 +77,7 @@
           var w = wrongBy[k];
           var row = el('a', 'tm-weak-row');
           row.href = 'lesson.html?subject=' + subjId(w.id) + '&id=' + w.id;
-          row.innerHTML = '<span class="tm-weak-t">' + (w.title || w.id) + '</span><span class="tm-weak-n">' + ar(w.n) + ' غلط</span>';
+          row.innerHTML = '<span class="tm-weak-t">' + arDigits(w.title || w.id) + '</span><span class="tm-weak-n">' + ar(w.n) + ' غلط</span>';
           box2.appendChild(row);
         });
         done.appendChild(box2);
