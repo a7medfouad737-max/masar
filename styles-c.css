@@ -758,5 +758,5 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 .mm-zoom-bar { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; color: #fff; font-size: 15px; font-weight: 700; }
 .mm-x { background: #fff; color: #151515; border: 0; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 700; font-family: inherit; }
 .mm-pan { flex: 1; overflow: hidden; touch-action: none; display: flex; align-items: center; justify-content: center; }
-.mm-holder { width: 100%; max-width: 1100px; will-change: transform; }
+.mm-holder { width: 980px; max-width: none; will-change: transform; }
 .mm-holder .mm-svg { width: 100%; height: auto; background: #FFFDF8; border-radius: 14px; }
