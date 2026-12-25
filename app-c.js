@@ -240,10 +240,40 @@
       return `<a class="lec${S.done[f.id] ? ' done' : ''}" style="--c:${s.color}" href="lesson.html?subject=${f.subject}&id=${f.id}">
         ${thumbHTML(f, i)}
         <span class="body">
-          <span class="t">${f.title}</span>
+          <span class="t">${f.title}${newBadge(f)}</span>
           <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}</span>
         </span>
       </a>`;
+    }).join('');
+  }
+
+
+  /* ---------------- آخر الإضافات ---------------- */
+  var NEW_DAYS = (typeof MASAR_NEW_DAYS !== 'undefined') ? MASAR_NEW_DAYS : 7;
+  function addedOf(f) { return (typeof MASAR_ADDED !== 'undefined' && MASAR_ADDED[f.id]) || null; }
+  function isNew(f) {
+    var d = addedOf(f); if (!d) return false;
+    var t = new Date(d + 'T00:00:00').getTime();
+    return (Date.now() - t) <= NEW_DAYS * 86400000;
+  }
+  function newBadge(f) { return isNew(f) ? '<span class="newbadge">جديد</span>' : ''; }
+  function arDate(d) {
+    return new Date(d + 'T00:00:00').toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' });
+  }
+  function kindOf(f) {
+    if (f.part === 'questions') return 'بنك أسئلة';
+    if (f.part === 'section') return 'سكشن';
+    return 'محاضرة';
+  }
+  function additionsHTML(n) {
+    var list = FILES.filter(addedOf).slice().sort(function (a, b) { return addedOf(b).localeCompare(addedOf(a)); }).slice(0, n);
+    if (!list.length) return '<div class="empty-state">لسه مفيش إضافات مسجلة.</div>';
+    return list.map(function (f) {
+      var s = subj(f.subject);
+      return '<a class="addrow' + (isNew(f) ? ' fresh' : '') + '" style="--c:' + s.color + '" href="lesson.html?subject=' + f.subject + '&id=' + f.id + '">' +
+        '<span class="ad"><b>' + arDate(addedOf(f)) + '</b><i>' + ar(kindOf(f)) + '</i></span>' +
+        '<span class="at"><b>' + f.title + '</b><i>' + s.name + '</i></span>' +
+        newBadge(f) + '</a>';
     }).join('');
   }
 
@@ -302,6 +332,14 @@
         <div class="latest">${latestHTML(3)}</div>`;
       const foot = host.querySelector('footer');
       host.insertBefore(sec, foot || null);
+    }
+    if (host && !document.getElementById('additions')) {
+      const add = document.createElement('section');
+      add.id = 'additions';
+      add.innerHTML = `<div class="section-head v3"><h2>آخر الإضافات</h2><span>آخر ١٠ إضافات على الموقع</span></div>
+        <div class="addlist">${additionsHTML(10)}</div>`;
+      const foot2 = host.querySelector('footer');
+      host.insertBefore(add, foot2 || null);
     }
     wireSearch();
     homeExtras();
@@ -426,7 +464,7 @@
         <div class="lec ${S.done[f.id] ? 'done' : ''}" style="--c:${s.color}">
           ${thumbHTML(f, i)}
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
-            <span class="t">${f.title}</span>
+            <span class="t">${f.title}${newBadge(f)}</span>
             <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
@@ -491,7 +529,7 @@
     $('#lhead').innerHTML = `
       <a class="back" href="subject.html?subject=${f.subject}">→ ${s.name}</a>
       <div class="lhead">
-        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} <bdi dir="ltr">${ar(pos + 1)}/${ar(siblings.length)}</bdi></div>
+        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} <bdi dir="ltr">${ar(pos + 1)}/${ar(siblings.length)}</bdi> ${newBadge(f)}</div>
         <h1>${f.title}</h1>
         <div class="meta">
           <span class="chip">${s.name}</span>
