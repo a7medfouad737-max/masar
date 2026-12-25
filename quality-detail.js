@@ -166,8 +166,9 @@
       L.blocks.splice(idx + 1, 0, fig);
     });
     if (SUMM[key]) {
-      L.blocks.push({ t: 'h', en: 'Lecture summary', ar: 'ملخص المحاضرة' });
-      L.blocks.push({ t: 'steps', items: SUMM[key].map(function (s, i) { return ['Summary point ' + (i + 1), s]; }) });
+      var NUMS = ['١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+      L.blocks.push({ t: 'h', en: 'ملخص المحاضرة' });
+      L.blocks.push({ t: 'steps', items: SUMM[key].map(function (s, i) { return ['نقطة ' + NUMS[i], s]; }) });
     }
     L.__figs = true;
   });
