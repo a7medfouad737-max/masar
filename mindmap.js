@@ -20,6 +20,7 @@
       if (b.t === 'h') {
         var t = cut(b.en || b.ar, 110);
         if (!t) return;
+        if (/^(ملخص|الملخص|الخلاصة|خلاصة|مراجعة)/.test(t)) { cur = null; return; }
         cur = { title: t, leaves: [] };
         branches.push(cur);
         return;
