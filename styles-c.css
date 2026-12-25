@@ -760,3 +760,20 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 .mm-pan { flex: 1; overflow: hidden; touch-action: none; display: flex; align-items: center; justify-content: center; }
 .mm-holder { width: 980px; max-width: none; will-change: transform; }
 .mm-holder .mm-svg { width: 100%; height: auto; background: #FFFDF8; border-radius: 14px; }
+
+/* ===== الخريطة الذهنية (قائمة قابلة للطي) ===== */
+.mm2 { --c: #1F6F4A; }
+.mm2-root { background: #F5B301; color: #1F1F1F; font-weight: 800; font-size: 16.5px; line-height: 1.55; border: 2px solid #1F1F1F; border-radius: 16px; padding: 12px 14px; text-align: center; }
+.mm2-list { position: relative; margin: 16px 0 4px; padding-right: 16px; }
+.mm2-list::before { content: ""; position: absolute; right: 7px; top: 8px; bottom: 14px; width: 3px; background: #E0D6C2; border-radius: 3px; }
+.mm2-b { position: relative; margin: 0 0 10px; }
+.mm2-b::before { content: ""; position: absolute; right: -13px; top: 21px; width: 11px; height: 11px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 3px #FFFDF8; }
+.mm2-t { width: 100%; display: flex; align-items: center; gap: 10px; background: #fff; border: 2px solid #E6DFD2; border-right: 5px solid var(--c); border-radius: 14px; padding: 11px 12px; font-family: inherit; font-size: 16px; font-weight: 700; color: #1B1B1B; text-align: right; line-height: 1.55; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.mm2-n { flex: 0 0 auto; min-width: 24px; height: 24px; border-radius: 8px; background: var(--c); color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.mm2-x { flex: 1 1 auto; min-width: 0; }
+.mm2-ch { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: #F4EEE1; color: #1B1B1B; font-size: 18px; font-weight: 800; display: flex; align-items: center; justify-content: center; line-height: 1; }
+.mm2-lv { list-style: none; margin: 0; padding: 0 20px 0 0; max-height: 0; overflow: hidden; transition: max-height .28s ease, padding .28s ease; }
+.mm2-b.on .mm2-lv { max-height: 1400px; padding-top: 8px; padding-bottom: 2px; }
+.mm2-lv li { position: relative; padding: 7px 14px 7px 0; font-size: 15px; line-height: 1.7; color: #2A2A2A; }
+.mm2-lv li::before { content: ""; position: absolute; right: 0; top: 15px; width: 7px; height: 7px; border-radius: 50%; background: var(--c); opacity: .8; }
+.mm-open { display: block; margin-top: 12px; text-align: center; font-size: 14px; font-weight: 700; color: #1F1F1F; background: #F4EEE1; border: 2px solid #E0D6C2; border-radius: 999px; padding: 10px 14px; text-decoration: none; }
