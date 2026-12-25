@@ -8,10 +8,12 @@
   ['quality-l1', 'quality-l2', 'quality-l3', 'quality-l4', 'quality-l5', 'quality-l6', 'quality-l7', 'quality-l8',
     'rights-l1', 'rights-l2', 'rights-l3', 'rights-l4', 'rights-l6', 'rights-l7', 'rights-l8',
     'infection-l1', 'infection-l2', 'infection-l3', 'infection-l5', 'infection-l6', 'infection-l7', 'infection-l8',
-    'physics-l1', 'physics-l2-cf', 'physics-l3', 'physics-l4',
+    'physics-l1', 'physics-l2-cf', 'physics-l3', 'physics-l4', 'physics-s1', 'physics-s2',
     'mechanics-l1', 'mechanics-l2', 'mechanics-l3', 'mechanics-l4', 'mechanics-l5', 'mechanics-l6', 'mechanics-l7',
-    'chem-l1', 'chem-l2', 'chem-l3', 'chem-s1', 'chem-s2', 'chem-s3', 'chem-s4', 'math-l1'
-  ].forEach(function (k) { AUDIO[k] = 'audio/' + k + '.mp3?v=2'; });
+    'chem-l1', 'chem-l2', 'chem-l3', 'chem-s1', 'chem-s2', 'chem-s3', 'chem-s4', 'math-l1',
+    'anatomy-l1', 'anatomy-l2', 'anatomy-l3', 'anatomy-l4', 'anatomy-l6', 'anatomy-l7',
+    'anatomy-s1', 'anatomy-s2', 'anatomy-s3', 'anatomy-s4', 'anatomy-q1', 'anatomy-q2'
+  ].forEach(function (k) { AUDIO[k] = 'audio/' + k + '.mp3?v=3'; });
 
   function el(tag, cls, txt) {
     var e = document.createElement(tag);
