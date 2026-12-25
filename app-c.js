@@ -801,11 +801,11 @@
         <div class="qnum">${s.name}</div>
         <h2>${f.title}</h2>
         <p class="qar" style="margin:8px 0 18px">${ar(N)} سؤال في الملف ده — اختار طريقة الاختبار</p>
-        <button class="btn terra" style="width:100%;margin-bottom:10px" data-m="all">الاختبار الكامل · ${ar(N)} سؤال</button>
+        <button class="btn terra" style="width:100%;margin-bottom:10px" data-m="all">اختبار ${ar(N)} أسئلة</button>
         ${N > 10
           ? `<button class="btn" style="width:100%;margin-bottom:10px" data-m="ten">${ar(ten)} أسئلة عشوائية · ١٠ دقايق</button>
              <button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="tenfree">${ar(ten)} أسئلة عشوائية · من غير وقت</button>`
-          : `<button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="alltimed">الاختبار الكامل · ${ar(N)} دقيقة</button>`}
+          : `<button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="alltimed">اختبار ${ar(N)} دقايق</button>`}
         <p class="qar" style="text-align:center;margin:10px 0 0">تصحيح فوري بعد كل سؤال، ودرجتك في الآخر، وأعلى نتيجة بتتحفظ.</p>
       </div>`;
       $$('[data-m]').forEach(b => b.onclick = () => start(b.getAttribute('data-m')));
@@ -2502,6 +2502,13 @@ document.addEventListener('click', function (e) {
     b.innerHTML = '<b>💬</b> اسأل مسار';
     b.onclick = open;
     document.documentElement.appendChild(b);
+    if (!document.getElementById('askSpacer')) {
+      var sp = document.createElement('div');
+      sp.id = 'askSpacer';
+      sp.setAttribute('aria-hidden', 'true');
+      sp.style.cssText = 'height:58px;width:100%;pointer-events:none';
+      (document.body || document.documentElement).appendChild(sp);
+    }
   }
 
   window.MASAR_ASK = { search: search, open: open, build: function () { return build().entries; } };
