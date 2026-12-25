@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>قاموس المصطلحات · مسار</title>
+<meta name="theme-color" content="#FFF7E6">
+<meta name="color-scheme" content="light only">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=36">
+<style>
+  body { background: #FFFDF8; }
+  .gl-top { position: sticky; top: 0; z-index: 6; background: #fff; border-bottom: 2px solid #E6DFD2; padding: 10px 12px; }
+  .gl-row1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .gl-row1 b { font-size: 15.5px; color: #151515; }
+  .gl-row1 a { background: #1F1F1F; color: #fff; font-size: 13.5px; font-weight: 700; border-radius: 999px; padding: 8px 14px; text-decoration: none; white-space: nowrap; }
+  .gl-search { display: flex; align-items: center; gap: 8px; margin-top: 9px; }
+  .gl-search input { flex: 1; min-width: 0; font-family: inherit; font-size: 15px; padding: 11px 14px; border: 2px solid #E0D6C2; border-radius: 14px; background: #FFFDF8; color: #151515; }
+  .gl-search input:focus { outline: none; border-color: #1F6F4A; }
+  .gl-wrap { padding: 12px 12px 40px; max-width: 640px; margin: 0 auto; }
+  .gl-count { font-size: 13px; color: #5A554D; margin: 0 0 10px; }
+</style>
+</head>
+<body data-page="glossary">
+<div class="gl-top">
+  <div class="gl-row1">
+    <b id="glTitle">قاموس المصطلحات</b>
+    <a id="glBack" href="index.html">رجوع</a>
+  </div>
+  <div class="gl-search">
+    <input id="glQ" type="search" placeholder="دوّر بالعربي أو الإنجليزي…" autocomplete="off">
+  </div>
+</div>
+<div class="gl-wrap">
+  <p class="gl-count" id="glCount"></p>
+  <div id="glList"></div>
+</div>
+<script src="data.js?v=96"></script>
+<script src="glossary-data.js?v=1"></script>
+<script src="glossary.js?v=1"></script>
+</body>
+</html>
