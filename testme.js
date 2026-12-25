@@ -18,7 +18,7 @@
     var L = LESSONS[id];
     if (!L) return [];
     var out = [];
-    (L.quiz || []).forEach(function (q) { out.push({ q: q, from: L.titleAr || '' }); });
+    (L.quiz || []).forEach(function (q) { out.push({ q: q, from: L.titleAr || '', fid: id }); });
     var subj = (typeof FILES !== 'undefined' ? FILES.filter(function (f) { return f.id === id; })[0] : null);
     if (subj) {
       var others = [];
@@ -26,7 +26,7 @@
         if (f.id === id || f.subject !== subj.subject) return;
         var OL = LESSONS[f.id];
         if (!OL || !OL.quiz) return;
-        OL.quiz.forEach(function (q) { others.push({ q: q, from: OL.titleAr || '' }); });
+        OL.quiz.forEach(function (q) { others.push({ q: q, from: OL.titleAr || '', fid: f.id }); });
       });
       shuffle(others).forEach(function (o) { if (out.length < SIZE) out.push(o); });
     }
@@ -53,7 +53,7 @@
     run.style.display = 'none';
     box.appendChild(run);
 
-    var questions = [], idx = 0, score = 0, answered = false;
+    var questions = [], idx = 0, score = 0, answered = false, wrongBy = {};
 
     function showScore() {
       run.innerHTML = '';
@@ -63,9 +63,26 @@
         : score >= 5 ? 'كويس، بس فيه نقط محتاجة مراجعة.'
         : 'محتاج ترجع للمحاضرة تاني، وبعدها جرّب من جديد.';
       done.appendChild(el('p', 'tm-msg', msg));
+
+      var keys = Object.keys(wrongBy);
+      if (keys.length) {
+        var box2 = el('div', 'tm-weak');
+        box2.appendChild(el('b', 'tm-weak-h', 'أضعف النقط عندك في الجلسة دي'));
+        keys.sort(function (a, b) { return wrongBy[b].n - wrongBy[a].n; });
+        keys.slice(0, 4).forEach(function (k) {
+          var w = wrongBy[k];
+          var row = el('a', 'tm-weak-row');
+          row.href = 'lesson.html?subject=' + subjId(w.id) + '&id=' + w.id;
+          row.innerHTML = '<span class="tm-weak-t">' + (w.title || w.id) + '</span><span class="tm-weak-n">' + ar(w.n) + ' غلط</span>';
+          box2.appendChild(row);
+        });
+        done.appendChild(box2);
+        try { saveWeak(wrongBy); } catch (err) {}
+      }
+
       var again = el('button', 'tm-start', 'أعد من الأول');
       again.type = 'button';
-      again.onclick = function () { questions = pool(id); idx = 0; score = 0; startRun(); };
+      again.onclick = function () { questions = pool(id); idx = 0; score = 0; wrongBy = {}; startRun(); };
       done.appendChild(again);
       run.appendChild(done);
     }
@@ -94,6 +111,11 @@
           answered = true;
           var right = (i === q.a);
           if (right) score++;
+          else {
+            var fk = item.fid || 'x';
+            if (!wrongBy[fk]) wrongBy[fk] = { n: 0, title: item.from, id: item.fid };
+            wrongBy[fk].n++;
+          }
           var all = opts.querySelectorAll('.tm-opt');
           for (var k = 0; k < all.length; k++) {
             all[k].disabled = true;
@@ -117,6 +139,24 @@
       run.appendChild(opts);
     }
 
+    function subjId(fid) {
+      if (typeof FILES === 'undefined') return '';
+      var f = FILES.filter(function (x) { return x.id === fid; })[0];
+      return f ? f.subject : '';
+    }
+
+    function saveWeak(wb) {
+      var key = 'masar:weak:v1';
+      var all = JSON.parse(localStorage.getItem(key) || '{}');
+      var now = Date.now();
+      Object.keys(wb).forEach(function (k) {
+        var cur = all[k] || { n: 0, title: wb[k].title, at: 0 };
+        cur.n += wb[k].n; cur.title = wb[k].title || cur.title; cur.at = now;
+        all[k] = cur;
+      });
+      localStorage.setItem(key, JSON.stringify(all));
+    }
+
     function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
 
     function startRun() {
@@ -127,6 +167,7 @@
 
     start.onclick = function () {
       questions = pool(id);
+      wrongBy = {};
       if (questions.length < 3) { start.textContent = 'الأسئلة لسه مش جاهزة للمحاضرة دي'; return; }
       idx = 0; score = 0;
       startRun();
