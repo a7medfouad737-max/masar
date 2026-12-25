@@ -1,5 +1,5 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v9-19';
+const VER = 'masar-v9-21';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -50,11 +50,17 @@ self.addEventListener('fetch', e => {
   if (same) {
     e.respondWith((async () => {
       const c = await caches.open(VER);
-      const hit = await c.match(req);
       const net = fetch(req).then(r => { if (r && r.ok) c.put(req, r.clone()); return r; }).catch(() => null);
+      if (req.destination === 'script') {
+        const r = await net;
+        if (r) return r;
+        const hitS = await c.match(req);
+        return hitS || new Response('', { status: 504 });
+      }
+      const hit = await c.match(req);
       if (hit) { net; return hit; }
-      const r = await net;
-      return r || new Response('', { status: 504 });
+      const r2 = await net;
+      return r2 || new Response('', { status: 504 });
     })());
   }
 });
