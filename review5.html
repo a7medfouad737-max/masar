@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<meta name="color-scheme" content="light only">
+<title>مراجعة ٥ دقايق · مسار</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts.css?v=1">
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=40">
+<style>
+  body { background: #FFFDF8; }
+  .rv5-top { position: sticky; top: 0; z-index: 6; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 12px; background: #fff; border-bottom: 2px solid #E6DFD2; }
+  .rv5-top b { font-size: 15px; color: #151515; }
+  .rv5-top .row { display: flex; align-items: center; gap: 6px; }
+  .rv5-top a { background: #1F1F1F; color: #fff; font-size: 13px; font-weight: 700; border-radius: 999px; padding: 7px 12px; text-decoration: none; white-space: nowrap; }
+  .rv5-clock { font-size: 14px; font-weight: 800; color: #1F6F4A; background: #EAF5EF; border-radius: 999px; padding: 6px 11px; font-variant-numeric: tabular-nums; }
+  .rv5-clock.warn { color: #8A3B1F; background: #FBEDEA; }
+  .rv5-wrap { padding: 12px 12px 40px; max-width: 640px; margin: 0 auto; }
+  .rv5-lead { font-size: 14px; line-height: 1.75; color: #3A362F; margin: 0 0 12px; }
+  .rv5-start { width: 100%; background: #1F6F4A; color: #fff; border: 0; border-radius: 999px; padding: 13px 16px; font-family: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+  .rv5-sec { margin: 16px 0 0; }
+  .rv5-sec > h2 { font-size: 16px; margin: 0 0 8px; color: #151515; }
+  .rv5-sec > h2 span { font-size: 12.5px; font-weight: 600; color: #6B655C; margin-inline-start: 6px; }
+  .rv5-li { background: #fff; border: 2px solid #E6DFD2; border-radius: 14px; padding: 10px 11px; margin-bottom: 7px; font-size: 14px; line-height: 1.75; color: #1B1B1B; }
+  .rv5-li .k { display: inline-block; font-size: 11.5px; font-weight: 800; color: #6B655C; background: #F4EEE1; border-radius: 999px; padding: 2px 7px; margin-inline-end: 6px; vertical-align: 2px; }
+  .rv5-term b { display: block; font-size: 14.5px; }
+  .rv5-term i { display: block; font-style: normal; font-size: 13px; color: #5A554D; }
+  .rv5-q { background: #fff; border: 2px solid #E6DFD2; border-radius: 16px; padding: 12px; margin-bottom: 9px; }
+  .rv5-q p { margin: 0 0 9px; font-size: 14.5px; font-weight: 700; line-height: 1.7; }
+  .rv5-opt { display: block; width: 100%; text-align: right; background: #FFFDF8; border: 2px solid #E6DFD2; border-radius: 12px; padding: 9px 11px; margin-bottom: 6px; font-family: inherit; font-size: 14px; line-height: 1.6; cursor: pointer; }
+  .rv5-opt.ok { border-color: #1F6F4A; background: #EAF5EF; }
+  .rv5-opt.bad { border-color: #B23A2A; background: #FBEDEA; }
+  .rv5-ex { margin: 6px 0 0; font-size: 13px; line-height: 1.7; color: #3A362F; }
+  .rv5-done { margin: 14px 0 0; text-align: center; font-size: 15px; font-weight: 800; color: #1F6F4A; }
+</style>
+</head>
+<body>
+<div class="rv5-top">
+  <b id="rv5Title">مراجعة ٥ دقايق</b>
+  <div class="row">
+    <span class="rv5-clock" id="rv5Clock">٥:٠٠</span>
+    <a id="rv5Back" href="index.html">رجوع</a>
+  </div>
+</div>
+<div class="rv5-wrap">
+  <p class="rv5-lead" id="rv5Lead"></p>
+  <button class="rv5-start" id="rv5Start" type="button">ابدأ مراجعة ٥ دقايق</button>
+  <div id="rv5Body"></div>
+</div>
+<script src="data.js?v=96"></script>
+<script src="summaries-data.js?v=1"></script>
+<script src="glossary-data.js?v=1"></script>
+<script src="review5.js?v=1"></script>
+</body>
+</html>
