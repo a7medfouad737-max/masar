@@ -186,4 +186,38 @@ window.MASAR_SUMM = {
       {"en": "Vaccination prevents work-acquired infection, reduces transmission, protects workers and the public and cuts absenteeism; the programme runs from risk assessment to records, side-effect monitoring and boosters.", "ar": "التطعيم بيمنع العدوى المكتسبة من العمل، وبيقلل الانتقال، وبيحمي العاملين والجمهور، وبيقلل الغياب؛ والبرنامج من تقييم المخاطر للسجلات ومتابعة الآثار والجرعات المنشطة."},
       {"en": "Recommended vaccines for healthcare workers: hepatitis B, tetanus, influenza and COVID-19 per national guidance.", "ar": "اللقاحات الموصى بها للعاملين: التهاب الكبد B، والتيتانوس، والإنفلونزا، وكوفيد حسب التوصيات الوطنية."}
     ],
+    'physics-l1': [
+      {"en": "Three fundamental dimensions: length L (metre), mass M (kilogram) and time T (second).", "ar": "الأبعاد الأساسية التلاتة: الطول L (المتر)، والكتلة M (الكيلوجرام)، والزمن T (الثانية)."},
+      {"en": "The SI base units also include the ampere (A) for electric current, the kelvin (K) for temperature, the mole (mol) for amount of substance and the candela (cd) for luminous intensity.", "ar": "وحدات النظام الدولي كمان: الأمبير للتيار، والكلفن للحرارة، والمول لكمية المادة، والكانديلا لشدة الإضاءة."},
+      {"en": "Dimensional analysis: area is L², volume L³, speed L/T and acceleration L/T².", "ar": "تحليل الأبعاد: المساحة L تربيع، والحجم L تكعيب، والسرعة طول على زمن، والعجلة طول على زمن تربيع."},
+      {"en": "Unit conversions: 1 in. = 2.54 cm exactly (the only exact conversion), 1 ft = 0.3048 m, 1 m = 39.37 in. = 3.281 ft, and 1 mi = 1609 m.", "ar": "التحويلات: البوصة ٢.٥٤ سم بالظبط (التحويلة المضبوطة الوحيدة)، والقدم ٠.٣٠٤٨ م، والمتر ٣٩.٣٧ بوصة، والميل ١٦٠٩ م."},
+      {"en": "Significant figures carry the precision of a measurement, and prefixes such as kilo, milli and micro scale a unit by powers of ten.", "ar": "الأرقام المعنوية بتحمل دقة القياس، والبادئات زي الكيلو والملي والميكرو بتغيّر الوحدة بقوى العشرة."}
+    ],
+    'physics-l2-cf': [
+      {"en": "A system is a region of energy and/or matter separated from its surroundings by a boundary, which may be real or imaginary, fixed or movable.", "ar": "النظام منطقة فيها طاقة أو مادة، مفصولة عن محيطها بحدود حقيقية أو وهمية، ثابتة أو متحركة."},
+      {"en": "Thermodynamics studies the laws governing the conversion of heat into other forms of energy, through heat engines such as gas and steam engines.", "ar": "الديناميكا الحرارية بتدرس القوانين اللي بتحكم تحويل الحرارة لأشكال تانية من الطاقة، من خلال المحركات الحرارية زي محركات الغاز والبخار."},
+      {"en": "The zeroth law: if two systems are each in thermal equilibrium with a third, all three are in equilibrium with each other.", "ar": "القانون الصفري: لو نظامين كل واحد في اتزان حراري مع نظام تالت، يبقى التلاتة في اتزان مع بعض."},
+      {"en": "The first law is conservation of energy; the second says entropy of an isolated non-equilibrium system increases; the third says entropy approaches a constant as temperature approaches zero.", "ar": "القانون الأول حفظ الطاقة، والتاني إن الإنتروبيا بتزيد في النظام المعزول، والتالت إن الإنتروبيا بتقرب من قيمة ثابتة عند الصفر المطلق."},
+      {"en": "Intensive properties (temperature, pressure, density) do not depend on mass, while extensive properties do.", "ar": "الخصائص المكثفة (الحرارة والضغط والكثافة) مش بتعتمد على الكتلة، والشاملة بتعتمد عليها."},
+      {"en": "Density is mass per unit volume, specific volume is its reciprocal, and specific gravity is the ratio of a substance's density to a standard, usually water at 4 °C.", "ar": "الكثافة كتلة على حجم، والحجم النوعي مقلوبها، والكثافة النسبية نسبة كثافة المادة لكثافة الماء عند ٤ درجات."}
+    ],
+    'physics-l3': [
+      {"en": "Heat is energy in transit between a system and its surroundings caused only by a temperature difference; temperature decides the direction, always from hotter to colder.", "ar": "الحرارة طاقة في حالة انتقال بين النظام ومحيطه بسبب فرق الحرارة، ودايمًا بتنتقل من الأعلى للأقل."},
+      {"en": "Three modes of heat transfer: conduction between bodies in contact, convection between a wall and a moving fluid, and radiation by electromagnetic waves through a vacuum or gases.", "ar": "تلات طرق لانتقال الحرارة: التوصيل بين جسمين متلامسين، والحمل بين جدار ومائع متحرك، والإشعاع بموجات كهرومغناطيسية عبر الفراغ."},
+      {"en": "Internal energy, also called thermal energy, is the sum of the mechanical energies of all the molecules of the system.", "ar": "الطاقة الداخلية هي مجموع الطاقات الميكانيكية لكل جزيئات النظام."},
+      {"en": "The mechanical equivalent of heat links work and heat: 1 cal = 4.186 J, so heat and work are two forms of the same energy.", "ar": "المكافئ الميكانيكي للحرارة: ١ كالوري = ٤.١٨٦ جول، يعني الحرارة والشغل صورتين لنفس الطاقة."},
+      {"en": "Specific heat c = Q/(mΔT) is the heat per unit mass per degree, heat capacity C = mc is for the whole body, and Q = mcΔT gives the heat exchanged.", "ar": "الحرارة النوعية c = Q/(mΔT)، والسعة الحرارية C = mc للجسم كله، وQ = mcΔT بتحسب الحرارة المتبادلة."},
+      {"en": "Temperature scales: T(K) = T(°C) + 273.15 and T(°F) = 1.8 T(°C) + 32.", "ar": "مقاييس الحرارة: كلفن = مئوية + ٢٧٣.١٥، وفهرنهايت = ١.٨ × مئوية + ٣٢."},
+      {"en": "Thermal expansion: ΔL = αLΔT for a rod and ΔV = βVΔT for volume with β about 3α for solids; a bimetallic strip bends because the two metals expand differently.", "ar": "التمدد الحراري: ΔL = αLΔT للقضيب وΔV = βVΔT للحجم، وβ تقريبًا ٣α للصلب؛ والشريط الثنائي بيتقوس لأن المعدنين بيتمددوا بمقادير مختلفة."},
+      {"en": "Phase changes happen at constant temperature with latent heat Q = mL: melting and freezing, evaporation and condensation.", "ar": "تغيّر الطور بيحصل عند درجة حرارة ثابتة بحرارة كامنة Q = mL: الانصهار والتجمد، والتبخر والتكاثف."}
+    ],
+    'physics-l4': [
+      {"en": "A lens is a piece of transparent material shaped so light bends: a convex lens is thicker in the middle and converges parallel rays to a focal point, while a concave lens is thinner in the middle and diverges them.", "ar": "العدسة مادة شفافة بتخلي الضوء ينحني: المحدبة أتخن في النص وبتجمّع الأشعة المتوازية في بؤرة، والمقعرة أرفع في النص وبتفرّقها."},
+      {"en": "Key terms: focal point, focal length from the lens centre to the focus, optical axis and light ray.", "ar": "المصطلحات: البؤرة، والبعد البؤري من مركز العدسة للبؤرة، والمحور البصري، وشعاع الضوء."},
+      {"en": "The thin lens equation relates object distance, image distance and focal length: 1/f = 1/do + 1/di.", "ar": "معادلة العدسة الرقيقة بتربط بعد الجسم وبعد الصورة والبعد البؤري: ١/f = ١/do + ١/di."},
+      {"en": "Lateral magnification M = hi/ho = −di/do, and a negative sign means an inverted image.", "ar": "التكبير الجانبي M = hi/ho = −di/do، والإشارة السالبة معناها صورة مقلوبة."},
+      {"en": "An oscilloscope draws a graph of an electrical signal on a screen; its vertical system has an attenuator, an amplifier, a filter, an ADC and a trigger system.", "ar": "الأوسيلوسكوب بيرسم إشارة كهربية على الشاشة؛ ونظامه الرأسي فيه مخفف ومكبّر وفلتر ومحوّل رقمي ونظام بدء."},
+      {"en": "The trigger starts the trace at the same point every time, so the waveform stays still on the screen.", "ar": "نظام البدء بيبدأ الرسم من نفس النقطة كل مرة، فالموجة بتفضل ثابتة على الشاشة."},
+      {"en": "Uses include reading signals and medical recordings such as ECG, EMG and EEG.", "ar": "الاستخدامات: قراءة الإشارات والتسجيلات الطبية زي رسم القلب والعضلات والمخ."}
+    ],
 };
