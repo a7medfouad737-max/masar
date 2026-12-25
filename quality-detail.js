@@ -6,6 +6,14 @@
   if (typeof LESSONS === 'undefined') return;
   var BASE = 'img/';
   var FIGS = {
+    'quality-l3': [
+      { anchor: 'فيجنبوم 1956', src: 'q3-pioneers.webp', cap: 'Four pioneers', capAr: 'الرواد الأربعة وتعريف كل واحد للجودة: فيجنبوم، وكروسبي، وجوران، وديمنج.' },
+      { anchor: 'المظهر (A', src: 'q3-dims2.webp', cap: 'Dimensions 5-7', capAr: 'أبعاد الجودة من ٥ لـ٧: المظهر، والمزايا، والسمعة.' },
+      { anchor: 'الأداء (P', src: 'q3-dims1.webp', cap: 'Dimensions 1-4', capAr: 'أبعاد الجودة من ١ لـ٤: الأداء، والصلاحية، والصمود، وخدمة المنتج.' },
+      { anchor: 'سياسة الجودة', src: 'q3-policy.webp', cap: 'Quality policy', capAr: 'سياسة الجودة: إعلان نوايا المؤسسة تجاه الجودة تعلنه الإدارة العليا رسمياً.' },
+      { anchor: 'إدارة الجودة الشاملة', src: 'q3-accreditation.webp', cap: 'Accreditation journey', capAr: 'رحلة الاعتماد: كل خطوة بتمهّد اللي بعدها لحد الاعتماد.' },
+      { at: 'end', src: 'q3-mindmap.webp', cap: 'Lecture mind map', capAr: 'خريطة المحاضرة: معنى الجودة، وأبعادها السبعة، ومبادئها، ومصطلحاتها.' }
+    ],
     'quality-l2': [
       { anchor: 'ليه ظهر ضمان الجودة', src: 'q2-timeline.webp', cap: 'Pioneers timeline', capAr: 'خط الزمن: متى عاش رواد الجودة — ديمنج، وجوران، وإيشيكاوا، وكروسبي، وشوهارت.' },
       { anchor: 'جهّز التغييرات والبيانات', src: 'q2-pdca.webp', cap: 'PDCA in detail', capAr: 'دائرة PDCA بتفصيلها: خطط، نفذ، افحص، اتخذ إجراءً.' },
@@ -23,6 +31,14 @@
     ]
   };
   var SUMM = {
+    'quality-l3': [
+      'الجودة = تلبية احتياجات العميل وتوقعاته المعقولة، والحكم من ناحية العميل مش من ناحية المصنع.',
+      'تعريفات الرواد: فيجنبوم ١٩٥٦ الرضا التام، كروسبي ١٩٧٩ المطابقة مع المتطلبات، جوران ١٩٨٩ دقة الاستخدام، ديمنج ١٩٨٦ تحقيق متطلبات العميل.',
+      'الأبعاد السبعة في كلمة PRDSAFQ: الأداء، والصلاحية، والصمود، وخدمة المنتج، والمظهر، والمزايا، والسمعة.',
+      'المبادئ الستة: عملية تراكمية، وعمل جماعي، وتشمل كل نواحي المؤسسة، والمستفيدون بيقرّروا الفاعلية، وتمكين العاملين، والإدارة الجماعية قاطرة الجودة.',
+      'سياسة الجودة: إعلان نوايا المؤسسة تجاه الجودة تعلنه الإدارة العليا رسمياً، وبيحدد إطار أهداف الجودة.',
+      'الالتزام بالمواصفات القياسية بيحقق متطلبات المستهلك قبل طرح المنتج، وإدارة الجودة الشاملة بتقلل التكاليف وتزيد الربحية.'
+    ],
     'quality-l2': [
       'ضمان الجودة: إجراءات منظمة في الإدارة والتقييم تضمن مستوى معين من الجودة أو الارتقاء به، واسمه التاني الفاعلية المؤسسية.',
       'السعر العالي مش دليل جودة: الجودة شيء والسعر شيء تاني، والمنافسة بترفع الجودة وتنزّل السعر — شعار القاعة: جودة عالية بأسعار منخفضة.',
@@ -42,19 +58,27 @@
       'أسباب الاهتمام بالجودة: تعليمية، واقتصادية، وخارجية، وبشرية.'
     ]
   };
+  function plain(s) {
+    return String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+  function blockText(b) {
+    var it = b.items ? b.items.map(function (x) { return x.join(' '); }).join(' ') : '';
+    return plain([b.en, b.ar, b.cap, b.q, it].join(' '));
+  }
   Object.keys(FIGS).forEach(function (key) {
     var L = LESSONS[key];
     if (!L || !L.blocks || L.__figs) return;
     FIGS[key].forEach(function (f) {
+      var fig = { t: 'fig', src: BASE + f.src, cap: f.cap, capAr: f.capAr };
+      if (f.at === 'end') { L.blocks.push(fig); return; }
       var idx = -1;
       for (var i = 0; i < L.blocks.length; i++) {
         var b = L.blocks[i];
-        var it = b.items ? b.items.map(function (x) { return x.join(' '); }).join(' ') : '';
-        var txt = [b.en, b.ar, b.cap, b.q, it].join(' ');
-        if (txt && txt.indexOf(f.anchor) >= 0) { idx = i; break; }
+        if (!b || b.t === 'lead' || b.t === 'fig') continue;
+        if (blockText(b).indexOf(f.anchor) >= 0) { idx = i; break; }
       }
       if (idx < 0) return;
-      L.blocks.splice(idx + 1, 0, { t: 'fig', src: BASE + f.src, cap: f.cap, capAr: f.capAr });
+      L.blocks.splice(idx + 1, 0, fig);
     });
     if (SUMM[key]) {
       L.blocks.push({ t: 'h', en: 'Lecture summary', ar: 'ملخص المحاضرة' });
