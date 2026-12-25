@@ -45,5 +45,29 @@
 <script src="phase4.js?v=2"></script>
 <script src="phase5.js?v=3"></script>
 <script src="phase6.js?v=3"></script>
+<script>
+  /* لينك «مراجعة ٥ دقايق» على صفحة المادة */
+  (function () {
+    var tries = 0;
+    function put() {
+      var head = document.getElementById('shead');
+      if (!head || !head.querySelector('.summ-link')) { if (tries++ < 40) return setTimeout(put, 150); }
+      if (!head || document.getElementById('rv5Link')) return;
+      var m = location.search.match(/[?&]subject=([^&]+)/);
+      var sub = m ? decodeURIComponent(m[1]) : '';
+      if (!sub) return;
+      var a = document.createElement('a');
+      a.id = 'rv5Link';
+      a.className = 'summ-link';
+      a.href = 'review5.html?subject=' + sub;
+      a.innerHTML = '<b>مراجعة ٥ دقايق</b><span>أهم النقط والمصطلحات وخمس أسئلة</span>';
+      var last = head.querySelectorAll('.summ-link');
+      var anchor = last.length ? last[last.length - 1] : head.lastElementChild;
+      if (anchor && anchor.parentNode) anchor.insertAdjacentElement('afterend', a);
+      else head.appendChild(a);
+    }
+    put();
+  })();
+</script>
 </body>
 </html>
