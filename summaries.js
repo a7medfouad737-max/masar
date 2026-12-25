@@ -54,7 +54,18 @@
     ul.className = 'sm-l';
     SUMM[f.id].forEach(function (p) {
       var li = document.createElement('li');
-      li.textContent = p;
+      if (p && typeof p === 'object') {
+        var b = document.createElement('b');
+        b.dir = 'ltr';
+        b.textContent = p.en || '';
+        var i2 = document.createElement('i');
+        i2.dir = 'rtl';
+        i2.textContent = p.ar || '';
+        li.appendChild(b);
+        li.appendChild(i2);
+      } else {
+        li.textContent = p;
+      }
       ul.appendChild(li);
     });
     art.appendChild(ul);
