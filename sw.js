@@ -1,18 +1,115 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v9-22';
+const VER = 'masar-v10-25';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
   './notes.html', './search.html', './examsoon.html', './explain.html', './sleep.html', './share.html',
   './study.html', './catalog.html', './progress.html', './week.html', './sync.html',
   './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './data.js', './rights-quiz.js', './anatomy-quiz.js', './chem-quiz.js', './physics-quiz.js', './mechanics-review.js', './exams.js', './exams.css', './notify.js', './exams.html', './alerts.html', './lastday.html', './lastday.js', './dash.html', './dash.js',
-  './manifest.json', './icon-192.png', './icon-512.png'
+  './manifest.json', './icon-192.png', './icon-512.png',
+  './summaries.html', './summaries.js', './summaries-data.js',
+  './mindmap.html', './mindmap.js', './quality-detail.js', './quality-quiz.js',
+  './recent.js', './daily-questions.json', './exams.js'
+];
+
+/* صور الشرح المفصّل — تتحمّل مرة واحدة عشان الدروس تشتغل أوفلاين */
+const IMGS = [
+  './img/anatomy-l1-excretory.jpg',
+  './img/anatomy-l1-histology.jpg',
+  './img/anatomy-l1-kidney.jpg',
+  './img/anatomy-l1-nephron.jpg',
+  './img/anatomy-l1-raas.jpg',
+  './img/anatomy-l2-glands.jpg',
+  './img/anatomy-l2-histology.jpg',
+  './img/anatomy-l2-parts.jpg',
+  './img/anatomy-l2-tract.jpg',
+  './img/q1-juran-trilogy.webp',
+  './img/q1-mindmap.webp',
+  './img/q1-pdca-flow.webp',
+  './img/q1-service-scale.webp',
+  './img/q1-shewhart-cycle.webp',
+  './img/q2-deming-cycle.webp',
+  './img/q2-fishbone.webp',
+  './img/q2-juran-trilogy.webp',
+  './img/q2-mindmap.webp',
+  './img/q2-pdca.webp',
+  './img/q2-timeline.webp',
+  './img/q3-accreditation.webp',
+  './img/q3-dims1.webp',
+  './img/q3-dims2.webp',
+  './img/q3-mindmap.webp',
+  './img/q3-pioneers.webp',
+  './img/q3-policy.webp',
+  './img/q4-gap.webp',
+  './img/q4-method.webp',
+  './img/q4-mindmap.webp',
+  './img/q4-pathway.webp',
+  './img/q4-swot.webp',
+  './img/q4-tools.webp',
+  './img/q5-capacity.webp',
+  './img/q5-goals.webp',
+  './img/q5-mindmap.webp',
+  './img/q5-path.webp',
+  './img/q5-swot.webp',
+  './img/q5-tools.webp',
+  './img/q6-capacity.webp',
+  './img/q6-effectiveness.webp',
+  './img/q6-evidence.webp',
+  './img/q6-mindmap.webp',
+  './img/q6-plans.webp',
+  './img/q6-priorities.webp',
+  './img/q6-pyramid.webp',
+  './img/q6-selfassess.webp',
+  './img/q7-chain.webp',
+  './img/q7-inputs.webp',
+  './img/q7-levels.webp',
+  './img/q7-mindmap.webp',
+  './img/q7-processes.webp',
+  './img/q7-system.webp',
+  './img/q8-cycle.webp',
+  './img/q8-elements.webp',
+  './img/q8-gap.webp',
+  './img/q8-internal.webp',
+  './img/q8-mindmap.webp',
+  './img/q8-pest.webp',
+  './img/r1-core.webp',
+  './img/r1-four.webp',
+  './img/r1-generations.webp',
+  './img/r1-mindmap.webp',
+  './img/r1-timeline.webp',
+  './img/r2-compare.webp',
+  './img/r2-mindmap.webp',
+  './img/r2-timeline.webp',
+  './img/r2-tower.webp',
+  './img/r3-dates.webp',
+  './img/r3-mindmap.webp',
+  './img/r3-progressive.webp',
+  './img/r3-treaties.webp',
+  './img/r4-connected.webp',
+  './img/r4-detainee.webp',
+  './img/r4-expression.webp',
+  './img/r4-trial.webp',
+  './img/r6-council.webp',
+  './img/r6-justice.webp',
+  './img/r6-mandates.webp',
+  './img/r6-treatybodies.webp',
+  './img/r7-international.webp',
+  './img/r7-types.webp',
+  './img/r7-why.webp',
+  './img/r8-ai.webp',
+  './img/r8-environment.webp',
+  './img/r8-refugees.webp',
+  './img/r8-security.webp',
 ];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(VER);
     for (const u of CORE) { try { await c.add(new Request(u, { cache: 'reload' })); } catch (err) {} }
+    /* الصور مش بتوقف التثبيت لو واحدة فشلت */
+    await Promise.all(IMGS.map(async u => {
+      try { if (!(await c.match(u))) await c.add(new Request(u, { cache: 'reload' })); } catch (err) {}
+    }));
     self.skipWaiting();
   })());
 });
@@ -40,7 +137,8 @@ self.addEventListener('fetch', e => {
         const c = await caches.open(VER); c.put(req, fresh.clone());
         return fresh;
       } catch (err) {
-        const hit = await caches.match(req) || await caches.match('./index.html');
+        const c2 = await caches.open(VER);
+        const hit = (await c2.match(req)) || (await caches.match(req)) || (await caches.match('./index.html'));
         return hit || new Response('offline', { status: 503 });
       }
     })());
