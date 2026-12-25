@@ -86,10 +86,13 @@
     var wrap = document.createElement('div');
     wrap.id = 'mmZoom';
     wrap.className = 'mm-zoom';
+    wrap.style.cssText = 'position:fixed;inset:0;z-index:90;background:#14120F;display:flex;flex-direction:column;';
     wrap.innerHTML = '<div class="mm-zoom-bar"><span>الخريطة الذهنية</span><button class="mm-x" type="button">إغلاق ✕</button></div><div class="mm-pan"><div class="mm-holder">' + svgHTML(m) + '</div></div>';
     document.body.appendChild(wrap);
     document.body.style.overflow = 'hidden';
     var holder = wrap.querySelector('.mm-holder');
+    holder.style.cssText = 'width:980px;max-width:none;will-change:transform;transform-origin:center center;';
+    wrap.querySelector('.mm-pan').style.cssText = 'flex:1;overflow:hidden;touch-action:none;display:flex;align-items:center;justify-content:center;';
     var pan = wrap.querySelector('.mm-pan');
     var s = 1, tx = 0, ty = 0;
     function apply() { holder.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + s + ')'; }
