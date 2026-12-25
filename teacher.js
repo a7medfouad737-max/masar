@@ -76,19 +76,24 @@
 
     var st = document.createElement('style');
     st.textContent =
-      '.tc-card{background:#0f1b2d;border:1px solid #1e3550;border-radius:16px;padding:14px;margin:16px 0;direction:rtl}' +
-      '.tc-h{display:flex;align-items:center;gap:8px;margin-bottom:4px}' +
-      '.tc-h b{color:#eaf2ff;font-size:15px}' +
-      '.tc-s{color:#8fa6c2;font-size:12px;margin-bottom:10px}' +
-      '.tc-in{width:100%;box-sizing:border-box;background:#0a1421;border:1px solid #23405e;border-radius:10px;' +
-      'color:#eaf2ff;padding:10px;font:inherit;font-size:14px;min-height:44px;resize:vertical}' +
-      '.tc-row{display:flex;gap:8px;margin-top:8px;align-items:center}' +
-      '.tc-b{background:#2f6df6;color:#fff;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:700;cursor:pointer}' +
+      '.tc-card{background:var(--paper,#FFFDF9);border:1px solid var(--line,rgba(35,35,91,.10));' +
+      'border-radius:20px;padding:15px;margin:16px 0;direction:rtl;box-shadow:0 12px 30px -18px rgba(35,35,91,.35)}' +
+      '.tc-h{display:flex;align-items:center;gap:8px;margin-bottom:3px}' +
+      '.tc-h b{color:var(--ink,#23235B);font-size:16px;font-weight:800}' +
+      '.tc-s{color:var(--ink-soft,#4A4A72);font-size:12px;font-weight:700;margin-bottom:10px}' +
+      '.tc-in{width:100%;box-sizing:border-box;background:var(--cream,#FFF7ED);' +
+      'border:1px solid var(--line,rgba(35,35,91,.10));border-radius:14px;' +
+      'color:var(--ink,#23235B);padding:11px 12px;font:inherit;font-size:14px;min-height:48px;resize:vertical}' +
+      '.tc-in::placeholder{color:#9A9AB4}' +
+      '.tc-row{display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap}' +
+      '.tc-b{background:var(--terra,#D9553A);color:#fff;border:0;border-radius:12px;padding:10px 18px;' +
+      'font:inherit;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 12px 24px -16px rgba(217,85,58,.9)}' +
       '.tc-b:disabled{opacity:.55}' +
-      '.tc-a{margin-top:12px;padding:12px;border-radius:12px;background:#0a1421;border:1px solid #23405e;' +
-      'color:#dbe8f7;font-size:14px;line-height:1.85;white-space:pre-wrap;display:none}' +
+      '.tc-a{margin-top:12px;padding:13px;border-radius:14px;background:var(--cream,#FFF7ED);' +
+      'border:1px solid var(--line,rgba(35,35,91,.10));color:var(--ink,#23235B);font-size:14px;' +
+      'line-height:1.9;white-space:pre-wrap;display:none;font-weight:600}' +
       '.tc-a.on{display:block}' +
-      '.tc-e{color:#ffb4a8}';
+      '.tc-e{color:var(--terra,#D9553A);font-weight:700}';
     document.head.appendChild(st);
 
     var card = el('div', 'tc-card');
