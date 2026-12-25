@@ -1,5 +1,5 @@
 /* مسار — service worker (offline) */
-const VER = 'masar-v10-25';
+const VER = 'masar-v11-26';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -9,7 +9,22 @@ const CORE = [
   './manifest.json', './icon-192.png', './icon-512.png',
   './summaries.html', './summaries.js', './summaries-data.js',
   './mindmap.html', './mindmap.js', './quality-detail.js', './quality-quiz.js',
-  './recent.js', './daily-questions.json', './exams.js'
+  './recent.js', './daily-questions.json', './exams.js',
+  './fonts.css',,
+  './fonts/amiri-400-1.woff2',,
+  './fonts/amiri-400-2.woff2',,
+  './fonts/amiri-400-3.woff2',,
+  './fonts/amiri-700-4.woff2',,
+  './fonts/amiri-700-5.woff2',,
+  './fonts/amiri-700-6.woff2',,
+  './fonts/tajawal-400-7.woff2',,
+  './fonts/tajawal-400-8.woff2',,
+  './fonts/tajawal-500-10.woff2',,
+  './fonts/tajawal-500-9.woff2',,
+  './fonts/tajawal-700-11.woff2',,
+  './fonts/tajawal-700-12.woff2',,
+  './fonts/tajawal-800-13.woff2',,
+  './fonts/tajawal-800-14.woff2',
 ];
 
 /* صور الشرح المفصّل — تتحمّل مرة واحدة عشان الدروس تشتغل أوفلاين */
