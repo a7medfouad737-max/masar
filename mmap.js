@@ -180,7 +180,7 @@
     var M = window.MASAR_MM || {};
     var key = id() || Object.keys(M)[0];
     var m = M[key];
-    if (m && /^محتوى المحاضرة|^المحاضرة$|^محاضرة$/.test(String(m.center || '').trim())) m.center = lessonLabel(key);
+    if (m) m.center = lessonLabel(key) || m.center;
     if (!m) { host.innerHTML = '<p style="color:#4A4A72;font-weight:700">مفيش خريطة للمحاضرة دي لسه.</p>'; return; }
 
     var cv = draw(m, 2);
