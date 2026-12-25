@@ -834,3 +834,7 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 .tm-weak-row:first-of-type { border-top: 0; }
 .tm-weak-t { flex: 1 1 auto; min-width: 0; font-weight: 700; }
 .tm-weak-n { flex: 0 0 auto; font-size: 12.5px; font-weight: 800; color: #8A3B1F; background: #fff; border-radius: 999px; padding: 4px 9px; }
+
+/* مسافة تحت صفحات الدرس عشان زر «اسأل مسار» العائم ما يغطّيش آخر نص */
+body[data-page="lesson"] .wrap { padding-bottom: 96px; }
+body[data-page="lesson"] #askSpacer { height: 104px !important; }
