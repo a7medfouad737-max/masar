@@ -520,7 +520,7 @@
       if (b.t === 'text') return `<div class="tx reveal"><p class="en"><bdi dir="ltr">${b.en}</bdi></p>${b.ar ? `<p class="ar"><bdi dir="rtl">${b.ar}</bdi></p>` : ''}</div>`;
       if (b.t === 'defs') return `<div class="defs a2 reveal">${b.items.map(d => `<div class="def"><span class="dh"><b><bdi dir="ltr">${d[0]}</bdi></b>${d[1] ? `<i><bdi dir="rtl">${d[1]}</bdi></i>` : ''}</span>${d[2] ? `<span class="en"><bdi dir="ltr">${d[2]}</bdi></span>` : ''}${d[3] ? `<span class="ar"><bdi dir="rtl">${d[3]}</bdi></span>` : ''}</div>`).join('')}</div>`;
       if (b.t === 'steps') { const sh = b.items.every(x => (x[0] || '').length <= 46 && (x[1] || '').length <= 46);
-        return `<ol class="dsteps${sh ? ' dsteps-short' : ''} a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`; }
+        return `<ol class="dsteps${sh ? ' dsteps-short' : ''} a4 reveal">${b.items.map((s, i) => `<li><span class="sn">${ar(i + 1)}</span><div><b><bdi dir="ltr">${s[0]}</bdi></b>${s[1] ? `<i style="display:block;margin-top:6px"><bdi dir="rtl">${s[1]}</bdi></i>` : ''}</div></li>`).join('')}</ol>`; }
       if (b.t === 'qa') return `<div class="qa a3 reveal">
         <div class="qah"><span class="qn">Q${b.n}</span><div><b><bdi dir="ltr">${b.q}</bdi></b>${b.qAr ? `<i><bdi dir="rtl">${b.qAr}</bdi></i>` : ''}</div></div>
         ${b.given ? `<div class="qgv"><bdi dir="ltr">${b.given}</bdi></div>` : ''}
@@ -591,7 +591,7 @@
               </figure>` : ''}
               <p class="en reveal">${st.en}</p>
               <p class="ar reveal">${st.ar}</p>
-              ${st.steps ? `<ol class="steps reveal">${st.steps.map(([e, a]) => `<li><b>${e}</b><span>${a}</span></li>`).join('')}</ol>` : ''}
+              ${st.steps ? `<ol class="steps reveal">${st.steps.map(([e, a]) => `<li><b>${e}</b><span style="display:block;margin-top:6px">${a}</span></li>`).join('')}</ol>` : ''}
               ${st.terms ? `<div class="terms reveal">${st.terms.map(t => `<span><b>${t[0]}</b> · ${t[1]}</span>`).join('')}</div>` : ''}
             </section>`).join('')}
         </div>`}
