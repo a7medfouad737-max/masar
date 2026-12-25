@@ -344,6 +344,90 @@ window.MASAR_SUMM = {
       {"en": "The parameter k: set the slope condition (parallel or perpendicular) as an equation in k and solve it, instead of guessing values.", "ar": "المعامل k: اكتب شرط الميل (توازي أو تعامد) كمعادلة في k وحلها، بدل ما تخمّن قيم."},
       {"en": "The distance between two points: d = √((x2 − x1)² + (y2 − y1)²), and the slope between them is (y2 − y1) / (x2 − x1).", "ar": "المسافة بين نقطتين: d = √((x2 − x1)² + (y2 − y1)²)، والميل بينهم = (y2 − y1) ÷ (x2 − x1)."}
     ],
+    'anatomy-l1': [
+      {"en": "The kidney is a bean-shaped organ; there are two, one on each side in the lumbar region behind the peritoneum. Its layers are the renal capsule, the cortex, and the medulla with the renal pyramids.", "ar": "الكلية عضو على شكل فاصوليا، وعددها اتنين على جنبين الجسم في المنطقة القطنية ورا البريتون. طبقاتها: الكبسولة، والقشرة (cortex)، واللب (medulla) وفيه الأهرامات الكلوية."},
+      {"en": "The path of urine: renal pyramids, then papillae, then the calyces, then the renal pelvis, then the ureter, then the bladder.", "ar": "طريق البول: الأهرامات، فالحلمات (papillae)، فالكأسات (calyces)، فحوض الكلية، فالحالب، فالمثانة."},
+      {"en": "The nephron is the basic filtering unit: the glomerulus filters the blood, the tubules reabsorb what the body needs, and the collecting duct is controlled by ADH.", "ar": "النيفرون هو وحدة الترشيح الأساسية: الجلوميرولس بيرشّح الدم، والأنابيب بتعيد امتصاص اللي الجسم محتاجه، والقناة الجامعة بيتحكم فيها هرمون ADH."},
+      {"en": "In the loop of Henle the descending limb is permeable to water, while the ascending limb is impermeable to water. Mixing the two up is the most common mistake.", "ar": "في حلقة هنلي: الجزء النازل بيسمح بمرور الماء، والجزء الصاعد لا يسمح بمرور الماء. الخلط بينهم هو أشهر غلط."},
+      {"en": "ADH acts on the collecting ducts: more water goes back to the blood and less urine is made. RAAS (renin, angiotensin II, aldosterone) raises blood pressure. The kidney also makes erythropoietin and activates vitamin D.", "ar": "هرمون ADH بيشتغل على القنوات الجامعة: ماء أكتر يرجع للدم وبول أقل. ونظام RAAS (رينين، أنجيوتنسين ٢، ألدوستيرون) بيرفع ضغط الدم. والكلية كمان بتصنع الإريثروبويتين وبتنشّط فيتامين D."},
+    ],
+    'anatomy-l2': [
+      {"en": "The stomach is a J-shaped muscular organ in the upper left abdomen, below the diaphragm, running from the esophagus to the duodenum.", "ar": "المعدة عضو عضلي على شكل حرف J في أعلى يسار البطن تحت الحجاب الحاجز، من المريء للاثنا عشر."},
+      {"en": "It has five parts: cardia, fundus, body, antrum, and pylorus. The pylorus controls emptying into the duodenum.", "ar": "ليها خمسة أجزاء: الفؤاد (cardia)، والقاع (fundus)، والجسم، والأنتروم، والبواب (pylorus). والبواب هو اللي بيتحكم في تفريغ المعدة للاثنا عشر."},
+      {"en": "The wall has four layers, from inside out: mucosa, submucosa, muscularis, and serosa.", "ar": "الجدار فيه أربع طبقات من الداخل للخارج: المخاطية، وتحت المخاطية، والعضلية، والمصلية."},
+      {"en": "Four cells: mucous cells make mucus, parietal cells make HCl and intrinsic factor (needed for vitamin B12 absorption), chief cells make pepsinogen which becomes pepsin, and G-cells make gastrin.", "ar": "أربع خلايا: المخاطية بتصنع المخاط، والجدارية بتصنع حمض الهيدروكلوريك والعامل الداخلي (اللازم لامتصاص فيتامين B12)، والرئيسية بتصنع بيبسينوجين اللي يتحول لبيبسين، وخلايا G بتصنع الجاسترين."},
+      {"en": "Its functions: storage, mechanical and chemical digestion of proteins, limited absorption, and protection of its own wall from the acid.", "ar": "وظايفها: التخزين، والهضم الميكانيكي والكيميائي للبروتينات، وامتصاص محدود، وحماية جدارها نفسه من الحمض."},
+    ],
+    'anatomy-l3': [
+      {"en": "The pancreas is a soft gland behind the stomach, and it belongs to both the digestive and the endocrine systems. Its parts are the head, neck, body and tail.", "ar": "البنكرياس غدة طرية ورا المعدة، وبتنتمي للجهاز الهضمي والجهاز الصماوي في نفس الوقت. أجزاؤها: الرأس والعنق والجسم والذيل."},
+      {"en": "About 98% is exocrine: the acinar cells make digestive enzymes that reach the duodenum through the main and accessory ducts. About 2% is endocrine: the islets of Langerhans.", "ar": "حوالي 98% منه جزء خارجي (exocrine): الخلايا العنبية بتصنع إنزيمات هاضمة بتوصل للاثنا عشر عن طريق القناة الرئيسية والإضافية. وحوالي 2% جزء صماوي: جزر لانجرهانس."},
+      {"en": "Insulin from the beta cells lowers blood glucose; glucagon from the alpha cells raises it. The normal range is about 70 to 110 mg/dL.", "ar": "الإنسولين من خلايا بيتا بيخفّض سكر الدم؛ والجلوكاجون من خلايا ألفا بيرفعه. والمعدل الطبيعي من 70 لـ 110 mg/dL تقريبًا."},
+      {"en": "After a meal insulin goes up and glucagon goes down; during fasting insulin goes down and glucagon goes up, and the liver breaks its glycogen down.", "ar": "بعد الأكل الإنسولين بيزيد والجلوكاجون بيقل؛ وفي الصيام الإنسولين بيقل والجلوكاجون بيزيد، والكبد بيكسّر الجليكوجين."},
+      {"en": "The islets also make somatostatin and pancreatic polypeptide, which slow down the other hormones and digestion.", "ar": "الجزر بتصنع كمان السوماتوستاتين والببتيد البنكرياسي (PP)، وبيعملوا تهدئة للهرمونات التانية وللهضم."},
+    ],
+    'anatomy-l4': [
+      {"en": "The liver is the largest internal organ (about 1.5 kg), in the right upper abdomen below the diaphragm.", "ar": "الكبد أكبر عضو داخلي (حوالي 1.5 كجم)، في أعلى يمين البطن تحت الحجاب الحاجز."},
+      {"en": "Its five jobs: metabolism, detoxification, storage of vitamins and minerals, bile production, and making plasma proteins.", "ar": "وظايفه الخمسة: الأيض، وإزالة السموم، وتخزين الفيتامينات والمعادن، وإنتاج الصفراء، وتصنيع بروتينات البلازما."},
+      {"en": "The small intestine is 6 to 7 meters: duodenum 25 cm, jejunum 2.5 m, ileum 3.5 m. The duodenum receives bile and pancreatic juice and is the main site of chemical digestion.", "ar": "الأمعاء الدقيقة من 6 لـ 7 أمتار: الاثنا عشر 25 سم، والصائم 2.5 م، واللفائفي 3.5 م. والاثنا عشر بيستقبل الصفراء وعصارة البنكرياس وهو الموقع الرئيسي للهضم الكيميائي."},
+      {"en": "The jejunum is full of villi that increase absorption, and the ileum is the part that absorbs vitamin B12.", "ar": "الصائم مليان زغابات (villi) بتزوّد الامتصاص، واللفائفي هو الجزء اللي بيمتص فيتامين B12."},
+      {"en": "The large intestine is 1.5 meters and has no villi: it absorbs water and electrolytes, forms feces, and makes vitamin K. Its colon parts are ascending, transverse, descending and sigmoid.", "ar": "الأمعاء الغليظة 1.5 متر وبدون زغابات: بتمتص الماء والأيونات، وبتكوّن البراز، وبتصنع فيتامين K. وأجزاء القولون: صاعد، ومستعرض، وهابط، وسيني."},
+    ],
+    'anatomy-l6': [
+      {"en": "The brain is the control center of the nervous system, protected by three things: the skull, the meninges, and the cerebrospinal fluid (CSF) which surrounds it and absorbs shocks.", "ar": "الدماغ هو مركز التحكم بتاع الجهاز العصبي، ومحمي بتلات حاجات: الجمجمة، والسحايا (meninges)، والسائل الدماغي الشوكي (CSF) اللي بيحيط بيه وبيمتص الصدمات."},
+      {"en": "Three main parts: the cerebrum (the largest, for thought, memory, emotion and voluntary movement), the cerebellum (coordination, balance and posture, under the cerebrum at the back), and the brainstem (breathing, heart rate and sleep, linking the brain to the spinal cord).", "ar": "تلات أجزاء رئيسية: المخ (أكبر جزء، للتفكير والذاكرة والمشاعر والحركة الإرادية)، والمخيخ (تنسيق وتوازن ووضعية الجسم، أسفل المخ وفي الخلف)، وجذع الدماغ (تنفس وضربات قلب ونوم، وبيربط الدماغ بالحبل الشوكي)."},
+      {"en": "The cerebrum is two hemispheres joined by the corpus callosum, and it has four lobes: frontal (decisions, planning, voluntary movement), parietal (touch, pain, temperature), occipital (vision), and temporal (hearing, memory, and Wernicke's area for language comprehension).", "ar": "المخ نصين مربوطين بالجسم الثفني (corpus callosum)، وفيه أربعة فصوص: الجبهي (قرار وتخطيط وحركة إرادية)، والجداري (لمس وألم ودرجة حرارة)، والقذالي (البصر)، والصدغي (السمع والذاكرة ومنطقة ويرنيك لفهم اللغة)."},
+      {"en": "The brainstem has three parts: the midbrain (motor control, vision, hearing), the pons (a bridge between brain parts, plus sleep and respiration), and the medulla oblongata (heart rate, breathing, blood pressure).", "ar": "جذع الدماغ فيه تلات أجزاء: الدماغ الأوسط (تحكم في الحركة، ورؤية، وسمع)، والجسر (كوبري بين أجزاء الدماغ، وله دور في النوم والتنفس)، والنخاع المستطيل (ضربات القلب والتنفس وضغط الدم)."},
+      {"en": "The medulla oblongata sits directly above the spinal cord but is not the spinal cord itself, and the cerebellum does not control voluntary movement; the cerebrum does.", "ar": "النخاع المستطيل فوق الحبل الشوكي مباشرة بس مش هو الحبل الشوكي، والمخيخ مش هو اللي بيتحكم في الحركة الإرادية؛ المخ هو اللي بيتحكم."},
+    ],
+    'anatomy-l7': [
+      {"en": "Ribs: 7 true ribs attached to the sternum by cartilages, 5 false ribs that are not attached, and the last 2 are the floating ribs (numbers 11 and 12).", "ar": "الضلوع: 7 أضلاع حقيقية متصلة بالقص بغضاريف، و5 كاذبة مش متصلة، وآخر 2 هما الضلوع العايمة (رقم 11 و12)."},
+      {"en": "Vertebrae: 7 cervical, 12 thoracic, 5 lumbar (separate), plus the sacrum (5 fused) and the coccyx (4 fused). The adult column is about 70 cm in the male and 65 cm in the female.", "ar": "الفقرات: 7 عنقية، و12 صدرية، و5 قطنية (منفصلة)، بالإضافة للعجز (5 مندمجة) والعصعص (4 مندمجة). وطول العمود الفقري للبالغ حوالي 70 سم للذكر و65 سم للأنثى."},
+      {"en": "The upper limb: the humerus is a single bone, then the radius and ulna, then the carpals, metacarpals and phalanges.", "ar": "الطرف العلوي: عظم العضد (humerus) عظم واحد، وبعده الكعبرة والزند، وبعدهم عظام الرسغ وراحة اليد والأصابع."},
+      {"en": "The pelvic girdle is three fused bones: ilium, ischium and pubis. The femur is the longest and strongest bone in the body, and the patella protects the knee joint.", "ar": "الحزام الحوضي تلات عظام مندمجة: الحرقفة (ilium) والإسك (ischium) والعانة (pubis). وعظم الفخذ (femur) أطول وأقوى عظم في الجسم، والرضفة (patella) بتحمي مفصل الركبة."},
+      {"en": "The lower limb: tibia and fibula, then the tarsals (ankle), metatarsals (mid-foot) and phalanges (toes).", "ar": "الطرف السفلي: الظنبوب والشظية، وبعدهم عظام الكاحل (tarsals) ومنتصف القدم (metatarsals) وأصابع القدم."},
+    ],
+    'anatomy-s1': [
+      {"en": "There are three types of blood vessel: artery, capillary and vein.", "ar": "فيه تلات أنواع من الأوعية الدموية: الشريان (artery)، والشعيرة (capillary)، والوريد (vein)."},
+      {"en": "The artery has the thickest wall and carries blood away from the heart (A = Away); the capillary has the thinnest wall and is where exchange happens; the vein has valves and a wide lumen and carries blood back to the heart.", "ar": "الشريان أتخن جدار وبيودّي الدم بعيد عن القلب (A = Away)؛ والشعيرة أرق جدار وهي مكان التبادل؛ والوريد فيه صمامات وتجويفه واسع وبي رجّع الدم للقلب."},
+      {"en": "Veins are classified into superficial, deep and perforating veins.", "ar": "الأوردة بتتصنف لسطحية، وعميقة، وثاقبة (perforating)."},
+      {"en": "The arm veins: the cephalic on the thumb side, the basilic on the little-finger side, and the median cubital in the middle, which is the one most used for venipuncture. The deeper ones are the radial, ulnar and brachial.", "ar": "أوردة الذراع: الكيفاليك (cephalic) ناحية الإبهام، والبازيليك (basilic) ناحية الخنصر، وال median cubital في النص وهو الأكثر استخدامًا في سحب الدم. والأوردة الأعمق: الراديال والأولنار والبراكيال."},
+      {"en": "The heart pumps the blood, the vessels carry it, and the whole system's job is transport: oxygen and nutrients out, waste back.", "ar": "القلب بيضخ الدم، والأوعية بتنقله، ووظيفة الدورة كلها النقل: أكسجين وغذاء للخارج، وفضلات راجعة."},
+    ],
+    'anatomy-s2': [
+      {"en": "Blood sampling (phlebotomy) needs eight tools: gloves, a syringe or vacutainer, a tourniquet, an alcohol swab, tubes, cotton, plaster, and a sharps container.", "ar": "سحب الدم (phlebotomy) محتاج تمن أدوات: جوانتي، وسرنجة أو vacutainer، ورباط (tourniquet)، وقطنة كحول، وأنابيب، وقطن، ولاصق، وحاوية الأدوات الحادة."},
+      {"en": "The ten steps: hand hygiene, then gloves, then identify the patient, then the tourniquet, then choose the vein, then disinfect, then collect the blood, then cotton, then plaster, then disposal.", "ar": "الخطوات العشرة: نظافة الإيد، فالجوانتي، فالتأكد من هوية المريض، فالرباط، فاختيار الوريد، فالتطهير، فسحب الدم، فالقطن، فاللاصق، فالتخلص من الأدوات."},
+      {"en": "The needle angle is 15 to 30 degrees from the skin: shallow, not steep.", "ar": "زاوية الإبرة من 15 لـ 30 درجة من سطح الجلد: سطحية مش حادة لتحت."},
+      {"en": "The veins: cephalic on the thumb side, basilic on the little-finger side, and the median cubital is the most used because it is big, fixed and easy to reach.", "ar": "الأوردة: الكيفاليك ناحية الإبهام، والبازيليك ناحية الخنصر، وال median cubital هو الأكثر استخدامًا لأنه كبير وثابت وسهل الوصول."},
+      {"en": "The rule of the whole procedure: hygiene first and disposal last, and never touch the puncture site with a used cotton before the plaster.", "ar": "قاعدة الإجراء كله: النظافة الأول والتخلص في الآخر، ومتلمسش مكان الوخز بقطنة مستعملة قبل اللاصق."},
+    ],
+    'anatomy-s3': [
+      {"en": "Histology is the science of examining normal tissue, not diseased tissue.", "ar": "الهيستولوجيا هي علم فحص الأنسجة الطبيعية، مش المريضة."},
+      {"en": "The light microscope magnifies small objects so we can see them: cells, tissues and microorganisms.", "ar": "الميكروسكوب الضوئي بيكبّر الأجسام الصغيرة عشان نقدر نشوفها: الخلايا والأنسجة والكائنات الدقيقة."},
+      {"en": "Its uses are four: biology and histology, the medical laboratory, education, and clinical diagnosis.", "ar": "استخداماته أربعة: الأحياء والهيستولوجيا، والمعمل الطبي، والتعليم، والتشخيص الإكليني."},
+      {"en": "Its parts fall into four groups: 4 optical parts, 1 illumination part, 6 mechanical parts, and 2 other helpful parts.", "ar": "أجزاؤه بتتقسم لأربع مجموعات: 4 أجزاء بصرية، وجزء إضاءة واحد، و6 أجزاء ميكانيكية، وجزئين مساعدين."},
+      {"en": "The most repeated exam question is classifying a named part into the right group, so learn the four counts by heart.", "ar": "أكثر سؤال بيتكرر هو تصنيف جزء معيّن في مجموعته الصح، فاحفظ الأربع أرقام دي."},
+    ],
+    'anatomy-s4': [
+      {"en": "The aorta is the largest artery in the body; it starts from the left ventricle and has four sections: ascending, arch, thoracic and abdominal.", "ar": "الأورطي أكبر شريان في الجسم؛ بيبدأ من البطين الأيسر وله أربعة أقسام: الصاعد، والقوس، والصدري، والبطنى."},
+      {"en": "The ascending aorta gives the left and right coronary arteries, which feed the heart muscle itself.", "ar": "الأورطي الصاعد بيطلّع الشريانين التاجيين الأيمن والأيسر، وهما اللي بيغذّوا عضلة القلب نفسها."},
+      {"en": "The arch gives the brachiocephalic trunk first, which splits into the right common carotid and the right subclavian, then the left common carotid and the left subclavian.", "ar": "القوس بيطلّع الجذع العضدي الرأسي (brachiocephalic) الأول، وهو بيتقسم للسباتي الأيمن المشترك والشريان تحت الترقوة الأيمن، وبعده السباتي الأيسر المشترك وتحت الترقوة الأيسر."},
+      {"en": "The thoracic aorta gives the intercostal arteries (9 pairs), the bronchial, the oesophageal and the pericardial arteries.", "ar": "الأورطي الصدري بيطلّع الشرايين بين الضلوع (9 أزواج)، والقصبية، والمريئية، والتامورية."},
+      {"en": "The abdominal aorta gives the coeliac trunk, the superior mesenteric, the renal arteries, the inferior mesenteric, and then splits into the two common iliac arteries.", "ar": "الأورطي البطني بيطلّع الجذع السيلياك، والشريان المساريقي العلوي (SMA)، والشرايين الكلوية، والمساريقي السفلي (IMA)، وبعدين بيتقسم للشريانين الحرقفيين المشتركين."},
+    ],
+    'anatomy-q1': [
+      {"en": "This is the practical revision: 52 solved questions on the vessels, the arm veins, histology, the aorta and venipuncture, plus one microscope label exercise and a one-slide cheat sheet.", "ar": "دي مراجعة العملي: 52 سؤال محلول في الأوعية وأوردة الذراع والهيستولوجيا والأورطي وسحب الدم، بالإضافة لتمرين تسمية أجزاء الميكروسكوب وملخص في شريحة واحدة."},
+      {"en": "The top priority in the exam is classifying the microscope parts into optical, illumination and mechanical.", "ar": "أعلى أولوية في الامتحان هي تصنيف أجزاء الميكروسكوب لبصري وإضاءة وميكانيكي."},
+      {"en": "The four sections of the aorta and what each one supplies carry a lot of questions (about 15), and in the arch the brachiocephalic trunk always comes first.", "ar": "أقسام الأورطي الأربعة وكل قسم بيغذّي إيه عليهم أسئلة كتير (حوالي 15)، وفي القوس الجذع العضدي الرأسي دايمًا الأول."},
+      {"en": "Know the difference between artery, vein and capillary in wall, direction and function, and the superficial, deep and perforating veins.", "ar": "اعرف الفرق بين الشريان والوريد والشعيرة في الجدار والاتجاه والوظيفة، وكمان الأوردة السطحية والعميقة والثاقبة."},
+      {"en": "Note that the question sheet jumps from 11 to 13, so there is no question 12, and a few questions repeat (4 = 33, 10 = 39, 48 = 51).", "ar": "خد بالك إن ورقة الأسئلة بتنط من 11 لـ 13، يعني مفيش سؤال 12، وفيه أسئلة مكررة (4 = 33، 10 = 39، 48 = 51)."},
+    ],
+    'anatomy-q2': [
+      {"en": "The final revision is 138 solved questions: 79 multiple choice and 59 true or false, plus 12 figures, four tables from your own file, and a ten-question mock exam.", "ar": "مراجعة الفاينال 138 سؤال محلول: 79 اختيار من متعدد و59 صح وغلط، بالإضافة لـ 12 شكل، وأربع جداول من ملفك، وامتحان تجريبي من 10 أسئلة."},
+      {"en": "The distribution: digestive 50, urinary 34, pancreas and endocrine 23, nervous 16, skeletal 15.", "ar": "التوزيع: الهضمي 50، والبولي 34، والبنكرياس والغدد الصماء 23، والعصبي 16، والهيكلي 15."},
+      {"en": "Each question opens on its own and one tap reveals the answer, so answer before you tap.", "ar": "كل سؤال بيفتح لوحده ودوسة واحدة بتظهر الإجابة، فجاوب قبل ما تدوس."},
+      {"en": "The appendix has four comparison tables and eleven figures with tap-to-reveal labels.", "ar": "الملحق فيه أربع جداول مقارنة وأحد عشر شكل بتسميات تظهر بالدوس."},
+      {"en": "Use it system by system: finish one system's questions, then take the ten-question mock exam at the end.", "ar": "استخدمه نظام بنظام: خلّص أسئلة نظام واحد، وفي الآخر اعمل الامتحان التجريبي بتاع العشر أسئلة."},
+    ],
 };
 
 /* --- تصحيح ترتيب ثلاثية جوران (تخطيط ← ضبط ← تحسين) في بيانات المحاضرات --- */
@@ -370,5 +454,106 @@ window.MASAR_SUMM = {
       }
     }
     if (typeof LESSONS !== 'undefined') walk(LESSONS);
+  } catch (e) { }
+})();
+
+/* --- صور من العروض الأصلية جوه شرح مكافحة العدوى --- */
+(function () {
+  try {
+    if (typeof LESSONS === 'undefined') return;
+    var FIGS = {
+      'infection-l1': [
+        { after: 'What IPC measures aim to do', src: 'img/infection-l1-ipc-aims.jpg',
+          cap: 'IPC includes measures designed to prevent infections before they occur, break the chain of infection, reduce the spread of infectious diseases, protect healthcare workers and patients, and prevent healthcare-associated infections.',
+          capAr: 'مكافحة العدوى فيها إجراءات هدفها: منع العدوى قبل ما تحصل، وكسر سلسلة العدوى، وتقليل انتشار الأمراض المعدية، وحماية الفريق الطبي والمرضى، ومنع العدوى المرتبطة بالرعاية الصحية.' },
+        { after: 'What IPC measures aim to do', src: 'img/infection-l1-ipc-why.jpg',
+          cap: 'Why IPC matters: it lowers death and complication rates, prevents outbreaks, cuts healthcare costs, protects staff, and controls antimicrobial-resistant organisms.',
+          capAr: 'ليه مكافحة العدوى مهمة: بتقلل الوفيات والمضاعفات، وبتمنع الأوبئة، وبتقلل تكلفة العلاج، وبتحمي الفريق، وبتتحكم في الميكروبات المقاومة للمضادات الحيوية.' },
+        { after: 'Gate 2: the six links', src: 'img/infection-l1-chain.jpg',
+          cap: 'The chain of infection has six links: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host. Breaking any one link prevents the infection.',
+          capAr: 'سلسلة العدوى ستة حلقات: الميكروب، والمخزن، ومخرج الميكروب، وطريقة الانتقال، ومدخل الميكروب، والشخص القابل للإصابة. وكسر أي حلقة منهم بيمنع العدوى.' },
+        { after: 'Transmission, direct and indirect', src: 'img/infection-l1-portals.jpg',
+          cap: 'Portals of entry include the respiratory tract, the mouth, broken skin, the eye, the urinary tract and the intestine.',
+          capAr: 'مداخل الميكروب بتشمل الجهاز التنفسي، والفم، والجلد المجروح، والعين، والجهاز البولي، والأمعاء.' }
+      ],
+      'infection-l2': [
+        { after: 'Stop 1: standard precautions', src: 'img/infection-l2-standard.jpg',
+          cap: 'Standard precautions: hand hygiene, personal protective equipment, safe handling of medical equipment and sharps, and environmental cleaning.',
+          capAr: 'الاحتياطات القياسية: نظافة الإيدين، ومهمات الوقاية الشخصية، والتعامل الآمن مع الأدوات والأدوات الحادة، وتنظيف البيئة.' }
+      ]
+    };
+    Object.keys(FIGS).forEach(function (k) {
+      var L = LESSONS[k];
+      if (!L || !L.blocks) return;
+      FIGS[k].slice().reverse().forEach(function (f) {
+        var idx = -1;
+        L.blocks.forEach(function (b, i) {
+          if (idx < 0 && b && b.t === 'h' && ((b.en || '') + (b.ar || '')).indexOf(f.after) >= 0) idx = i;
+        });
+        if (idx < 0) return;
+        L.blocks.splice(idx + 1, 0, { t: 'fig', src: f.src, cap: f.cap, capAr: f.capAr });
+      });
+    });
+  } catch (e) { }
+})();
+
+/* --- صور إضافية من عروض مكافحة العدوى (المحاضرات 3 و5 و6 و7 و8) --- */
+(function () {
+  try {
+    if (typeof LESSONS === 'undefined') return;
+    var FIGS = {
+      'infection-l3': [
+        { after: 'Compare the three gates', src: 'img/infection-l3-three-gates.jpg',
+          cap: 'Compare the three gates: contact needs a gown and gloves; droplet adds a surgical mask and eye protection; airborne needs a fit-tested N95 respirator plus eye protection, gown and gloves.',
+          capAr: 'قارن بين البوابات التلاتة: التلامس محتاج جاون وجوانتي؛ والرذاذ بيزوّد كمامة جراحية وحماية للعين؛ والهواء محتاج ماسك N95 متظبط المقاس مع حماية للعين وجاون وجوانتي.' },
+        { after: 'Gate 2: droplet precautions', src: 'img/infection-l3-droplet.jpg',
+          cap: 'Droplet precautions: surgical mask and eye protection, keep a distance of about 6 feet, put a mask on the patient, and use a private room.',
+          capAr: 'احتياطات الرذاذ: كمامة جراحية وحماية للعين، ومسافة حوالي 6 أقدام، وكمامة على المريض، وغرفة منفصلة.' },
+        { after: 'Gate 3: airborne precautions', src: 'img/infection-l3-airborne.jpg',
+          cap: 'Airborne precautions: hand hygiene, an FFP2 or FFP3 (N95) respirator, eye protection, gloves when needed, and a closed door.',
+          capAr: 'احتياطات الهواء: نظافة الإيدين، وماسك FFP2 أو FFP3 (N95)، وحماية للعين، وجوانتي لو محتاج، والباب مقفول.' }
+      ],
+      'infection-l5': [
+        { after: 'Base camp: what an HAI is', src: 'img/infection-l5-hai-types.jpg',
+          cap: 'The common healthcare-associated infections: CAUTI, surgical site infection, CLABSI, ventilator-associated pneumonia, Clostridioides difficile, and hospital-acquired pneumonia.',
+          capAr: 'أشهر العدوى المرتبطة بالرعاية الصحية: عدوى المسالك البولية بالقسطرة (CAUTI)، وعدوى مكان الجراحة، وعدوى الدم بالقسطرة الوريدية (CLABSI)، والالتهاب الرئوي المرتبط بالتنفس الصناعي، وعدوى الكلوستريديوم ديفيسيل، والالتهاب الرئوي المكتسب في المستشفى.' },
+        { after: 'Peak 1: CAUTI', src: 'img/infection-l5-cauti.jpg',
+          cap: 'CAUTI prevention in five steps: insert the catheter only when necessary, use aseptic technique, keep a closed drainage system, keep the bag below the level of the bladder, and remove the catheter as soon as possible.',
+          capAr: 'منع عدوى القسطرة في خمس خطوات: تحط القسطرة لما يكون فيه داعي طبي بس، وتستخدم تقنية معقّمة، وتحافظ على نظام تصريف مغلق، وتخلي الكيس تحت مستوى المثانة، وتشيل القسطرة بأسرع ما يمكن.' },
+        { after: 'Peak 2: CLABSI', src: 'img/infection-l5-lines.jpg',
+          cap: 'Central line sites: the internal jugular, the subclavian, a PICC in the arm, and the femoral vein.',
+          capAr: 'أماكن القسطرة الوريدية المركزية: الوداجي الداخلي، وتحت الترقوة، وPICC في الذراع، والوريد الفخذي.' }
+      ],
+      'infection-l6': [
+        { after: 'Prions: an infectious agent with no DNA', src: 'img/infection-l6-prion.jpg',
+          cap: 'How a prion works: the normal prion protein misfolds into PrP-Sc, then converts other proteins by templated conversion, then aggregates. The damage shows as spongiform change and protein deposits in the brain.',
+          capAr: 'إزاي البريون بيشتغل: البروتين الطبيعي بيتشكّل غلط ويبقى PrP-Sc، وبعدين بيحوّل بروتينات تانية بنفس الطريقة، وبعدين بيتجمّع. والضرر بيبان في المخ كتغيّر إسفنجي وترسّبات بروتينية.' },
+        { after: 'Room 2: routes of exposure', src: 'img/infection-l6-routes.jpg',
+          cap: 'The six routes of exposure: the respiratory tract, the alimentary tract, the genitourinary tract, broken skin, the parenteral route (needles and bites), and the conjunctiva.',
+          capAr: 'مسارات التعرض الستة: الجهاز التنفسي، والجهاز الهضمي، والجهاز البولي التناسلي، والجلد المجروح، والطريق الحقني (إبر وعضّات)، والملتحمة.' }
+      ],
+      'infection-l7': [
+        { after: 'Island 1: what AMR is', src: 'img/infection-l7-resistance.jpg',
+          cap: 'How resistance works: a mutation changes the penicillin-binding protein, the beta-lactam can no longer bind it, cell wall synthesis is not inhibited, and the bacterium survives the antibiotic.',
+          capAr: 'إزاي المقاومة بتحصل: طفرة بتغيّر بروتين ربط البنسلين، فالبكتيريا بقت مش بتتأثر بالبيتالاكتام، وتصنيع جدار الخلية مش بيتوقف، والبكتيريا بتعيش رغم المضاد الحيوي.' }
+      ],
+      'infection-l8': [
+        { after: 'Stage 1: occupational health and its hazards', src: 'img/infection-l8-safety.jpg',
+          cap: 'Occupational safety prevents accidents and injuries through PPE, guards and safe procedures, while occupational health protects against diseases and hazards; safety protects you today and health protects your future.',
+          capAr: 'السلامة المهنية بتمنع الحوادث والإصابات عن طريق مهمات الوقاية والحواجز والإجراءات الآمنة، أما الصحة المهنية فبتحمي من الأمراض والمخاطر؛ السلامة بتحميك النهاردة والصحة بتحمي مستقبلك.' }
+      ]
+    };
+    Object.keys(FIGS).forEach(function (k) {
+      var L = LESSONS[k];
+      if (!L || !L.blocks) return;
+      FIGS[k].slice().reverse().forEach(function (f) {
+        var idx = -1;
+        L.blocks.forEach(function (b, i) {
+          if (idx < 0 && b && b.t === 'h' && ((b.en || '') + (b.ar || '')).indexOf(f.after) >= 0) idx = i;
+        });
+        if (idx < 0) return;
+        L.blocks.splice(idx + 1, 0, { t: 'fig', src: f.src, cap: f.cap, capAr: f.capAr });
+      });
+    });
   } catch (e) { }
 })();
