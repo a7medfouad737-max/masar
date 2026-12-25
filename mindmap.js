@@ -131,8 +131,8 @@
     var m = model(id);
     if (!m) { box.innerHTML = '<p style="padding:20px;font-size:15px">مفيش خريطة ذهنية للدرس ده.</p>'; return; }
     box.innerHTML = svgHTML(m);
-    var w = 980;
     var svg = box.querySelector('svg');
+    var w = (window.innerWidth < 620) ? Math.max(320, window.innerWidth - 28) : 980;
     svg.style.width = w + 'px';
     svg.style.height = 'auto';
     var btns = document.querySelectorAll('.mm-z');
