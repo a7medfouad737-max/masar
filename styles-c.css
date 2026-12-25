@@ -801,3 +801,30 @@ body.arabic-only .reading h3 small bdi[dir="rtl"] { display: inline !important; 
 .gl-empty { font-size: 14.5px; color: #5A554D; padding: 16px 4px; }
 .gl-link { background: #1F6F4A; color: #fff; border-color: #1F6F4A; }
 .gl-link span { background: #fff; color: #1F6F4A; }
+
+/* ===== اختبرني ===== */
+.tm-card { margin: 22px 0 10px; background: #FFFDF8; border: 2px solid #E6DFD2; border-radius: 20px; padding: 14px 12px 16px; }
+.tm-headbar { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.tm-headbar b { font-size: 17px; color: #151515; }
+.tm-headbar span { font-size: 12.5px; color: #6B655C; }
+.tm-lead { font-size: 14px; line-height: 1.7; color: #3A362F; margin: 0 0 12px; }
+.tm-start { width: 100%; background: #1F6F4A; color: #fff; border: 0; border-radius: 999px; padding: 13px 16px; font-family: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+.tm-head { margin-bottom: 6px; }
+.tm-n { font-size: 12.5px; font-weight: 700; color: #6B655C; }
+.tm-q { font-size: 16px; font-weight: 700; line-height: 1.7; color: #151515; margin: 4px 0 12px; }
+.tm-opts { display: flex; flex-direction: column; gap: 8px; }
+.tm-opt { display: flex; align-items: center; gap: 10px; width: 100%; text-align: right; background: #fff; border: 2px solid #E6DFD2; border-radius: 14px; padding: 11px 12px; font-family: inherit; font-size: 15px; line-height: 1.6; color: #1B1B1B; cursor: pointer; }
+.tm-opt:disabled { cursor: default; opacity: 1; }
+.tm-opt.ok { border-color: #1F6F4A; background: #EAF5EF; }
+.tm-opt.bad { border-color: #B23A2A; background: #FBEDEA; }
+.tm-k { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 8px; background: #F4EEE1; color: #1B1B1B; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.tm-opt.ok .tm-k { background: #1F6F4A; color: #fff; }
+.tm-opt.bad .tm-k { background: #B23A2A; color: #fff; }
+.tm-fb { margin-top: 12px; border-radius: 14px; padding: 11px 12px; font-size: 14px; line-height: 1.7; }
+.tm-fb.ok { background: #EAF5EF; color: #14432D; }
+.tm-fb.bad { background: #FBEDEA; color: #6E2318; }
+.tm-ex { margin: 6px 0 0; font-size: 14px; line-height: 1.7; color: #2A2A2A; }
+.tm-next { margin-top: 12px; width: 100%; background: #1F1F1F; color: #fff; border: 0; border-radius: 999px; padding: 13px 16px; font-family: inherit; font-size: 15px; font-weight: 800; cursor: pointer; }
+.tm-done { text-align: center; padding: 8px 0 4px; }
+.tm-score { font-size: 22px; font-weight: 800; color: #1F6F4A; }
+.tm-msg { font-size: 14.5px; line-height: 1.7; color: #3A362F; margin: 8px 0 14px; }
