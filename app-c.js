@@ -339,7 +339,8 @@
       add.innerHTML = `<div class="section-head v3"><h2>آخر الإضافات</h2><span>آخر ١٠ إضافات على الموقع</span></div>
         <div class="addlist">${additionsHTML(10)}</div>`;
       const foot2 = host.querySelector('footer');
-      host.insertBefore(add, foot2 || null);
+      const latestSec = document.getElementById('latest');
+      host.insertBefore(add, latestSec || foot2 || null);
     }
     wireSearch();
     homeExtras();
