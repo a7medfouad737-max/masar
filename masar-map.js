@@ -113,9 +113,29 @@
     paint();
   }
 
+  var PREF = 'masar.mapmode';
+  function pref() { try { return localStorage.getItem(PREF); } catch (e) { return null; } }
+  function setPref(v) { try { localStorage.setItem(PREF, v); } catch (e) { } }
+  function mapBtn() { return document.querySelector('#tabs button[data-map]'); }
+  var autoDone = false;
+  function ensureDefault() {
+    if (autoDone) return;
+    var b = mapBtn();
+    if (!b) return;
+    autoDone = true;
+    if (pref() === 'list') return;
+    if (!b.classList.contains('on')) { b.click(); setPref('map'); }
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('#tabs button[data-map]') : null;
+    if (!b) return;
+    setPref(b.classList.contains('on') ? 'list' : 'map');
+  }, true);
+
   function start() {
     var list = document.getElementById('list');
     if (!list) return;
+    var n = 0, iv = setInterval(function () { ensureDefault(); if (autoDone || ++n > 40) clearInterval(iv); }, 120);
     mount();
     new MutationObserver(function () { requestAnimationFrame(mount); })
       .observe(list, { childList: true, attributes: true, attributeFilter: ['class'] });
