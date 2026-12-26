@@ -445,7 +445,7 @@
 
     if (p === 'denied') { renderCard('denied'); showDiag(); syncChip(); return; }
     if (p === 'granted') {
-      if (st.known && st.optedIn === false) { renderCard('off'); return; }
+      if (st.known && st.optedIn === false) { renderCard('off'); showDiag(); syncChip(); return; }
       autoOptIn();
       renderCard('pending');
       showDiag();
