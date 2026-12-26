@@ -8,6 +8,15 @@
   const LETTERS = id => ((typeof LESSONS !== 'undefined' && LESSONS[id] && LESSONS[id].letters) || 'ABCD');
   window.MASAR_LETTERS = LETTERS;
 
+  /* ---------- نسخة PDF من كل عرض ---------- */
+  /* كل ملف ليه نسخة PDF جنبه في pdf/<id>.pdf، والإجابة معلّمة على طول في ملفات الأسئلة */
+  const PDF_IDS = new Set(["rights-l1","rights-l2","rights-l3","rights-l4","rights-l6","rights-l7","rights-l8","rights-final-review","quality-l1","quality-l2","quality-l3","quality-l4","quality-l5","quality-l6","quality-l7","quality-l8","quality-final-review"]);
+  const hasPdf = f => !!(f && f.id && PDF_IDS.has(f.id));
+  const pdfHref = f => 'pdf/' + encodeURIComponent(f.id) + '.pdf';
+  const pdfBtnHTML = f => hasPdf(f)
+    ? `<a class="dl pdf" href="${pdfHref(f)}" target="_blank" rel="noopener" title="نسخة PDF" style="font-size:9.5px;font-weight:800;letter-spacing:.02em">PDF</a>`
+    : '';
+
   /* ---------------- store ---------------- */
   const KEY = 'masar.v1';
   const today = () => new Date().toISOString().slice(0, 10);
@@ -490,6 +499,7 @@
             <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
+          ${pdfBtnHTML(f)}
         </div>`).join('')
         : `<div class="empty-state">لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.</div>`;
     }
@@ -622,7 +632,12 @@
           <span class="idx">${ICON.dl}</span>
           <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
-        </a>`;
+        </a>
+        ${hasPdf(f) ? `<a class="lec reveal" href="${pdfHref(f)}" target="_blank" rel="noopener">
+          <span class="idx" style="font-size:9.5px;font-weight:800">PDF</span>
+          <span class="body"><span class="t">نسخة PDF${f.part === 'questions' ? ' — الإجابة معلّمة على طول' : ''}</span><span class="s">${ar(f.slides)} صفحة · نفس التصميم</span></span>
+          <span class="go">↧</span>
+        </a>` : ''}`;
       $$('#cards .card').forEach(c => c.onclick = () => {
         c.classList.toggle('flip');
         const i = c.dataset.i;
@@ -647,7 +662,12 @@
           <span class="idx">${ICON.dl}</span>
           <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
-        </a>`;
+        </a>
+        ${hasPdf(f) ? `<a class="lec" href="${pdfHref(f)}" target="_blank" rel="noopener">
+          <span class="idx" style="font-size:9.5px;font-weight:800">PDF</span>
+          <span class="body"><span class="t">نسخة PDF${f.part === 'questions' ? ' — الإجابة معلّمة على طول' : ''}</span><span class="s">${ar(f.slides)} صفحة · نفس التصميم</span></span>
+          <span class="go">↧</span>
+        </a>` : ''}`;
     }
 
     buildSideIndex(f);
