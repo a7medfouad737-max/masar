@@ -13,7 +13,7 @@
 
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
-  function mmss(s) { s = Math.max(0, s); return pad(Math.floor(s / 60)) + ':' + pad(s % 60); }
+  function mmss(s) { s = Math.max(0, s); return ar(pad(Math.floor(s / 60))) + ':' + ar(pad(s % 60)); }
   function isLatin(t) { return /[A-Za-z]/.test(String(t || '')); }
   function bdi(t, ltr) {
     var b = document.createElement('bdi');
