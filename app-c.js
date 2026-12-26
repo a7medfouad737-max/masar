@@ -11,8 +11,8 @@
   /* ---------- نسخة PDF من كل عرض ---------- */
   /* كل ملف ليه نسخة PDF جنبه في pdf/<id>.pdf، والإجابة معلّمة على طول في ملفات الأسئلة */
   const PDF_IDS = new Set(["rights-l1","rights-l2","rights-l3","rights-l4","rights-l6","rights-l7","rights-l8","rights-final-review","quality-l1","quality-l2","quality-l3","quality-l4","quality-l5","quality-l6","quality-l7","quality-l8","quality-final-review"]);
-  const PDF_PAGES = {"quality-l1": 17, "quality-l2": 21, "quality-l3": 24, "quality-l4": 15, "quality-l5": 16, "quality-l6": 16};
-  const PDF_NOTE = {"quality-l1": "شرح كامل ومخططات", "quality-l2": "شرح كامل ومخططات", "quality-l3": "شرح كامل ومخططات", "quality-l4": "شرح كامل ومخططات", "quality-l5": "شرح كامل ومخططات", "quality-l6": "شرح كامل ومخططات"};
+  const PDF_PAGES = {"quality-l1": 17, "quality-l2": 21, "quality-l3": 24, "quality-l4": 15, "quality-l5": 16, "quality-l6": 16, "quality-l7": 17};
+  const PDF_NOTE = {"quality-l1": "شرح كامل ومخططات", "quality-l2": "شرح كامل ومخططات", "quality-l3": "شرح كامل ومخططات", "quality-l4": "شرح كامل ومخططات", "quality-l5": "شرح كامل ومخططات", "quality-l6": "شرح كامل ومخططات", "quality-l7": "شرح كامل ومخططات"};
   const hasPdf = f => !!(f && f.id && PDF_IDS.has(f.id));
   const pdfHref = f => 'pdf/' + encodeURIComponent(f.id) + '.pdf';
   const pdfBtnHTML = f => hasPdf(f)
