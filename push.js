@@ -120,11 +120,27 @@
     'border-radius:16px;padding:11px 14px;margin:12px 0;font-size:12.5px;font-weight:800;color:#2E8B7A}' +
     '@media(max-width:420px){.push-card{flex-wrap:wrap}.push-card button{width:100%}}';
 
+  var CSS2 = '' +
+    '.push-modal{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;' +
+    'padding:18px;background:rgba(35,35,91,.45);overflow:auto;-webkit-overflow-scrolling:touch}' +
+    '.pm-card{width:100%;max-width:360px;background:var(--paper,#fff);border:1.5px solid var(--line,#E7DFD2);' +
+    'border-radius:22px;padding:22px 20px;text-align:center;box-shadow:0 18px 40px rgba(35,35,91,.22)}' +
+    '.pm-ico{width:52px;height:52px;border-radius:18px;background:#FFF1E3;color:var(--terra,#F2762E);' +
+    'display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 12px}' +
+    '.pm-card h3{margin:0 0 6px;font-size:17px;font-weight:800;color:var(--ink,#23235B)}' +
+    '.pm-card p{margin:0 0 16px;font-size:13px;font-weight:600;line-height:1.8;color:var(--ink-soft,#6B6B85)}' +
+    '.pm-card .pm-yes{display:block;width:100%;border:0;border-radius:16px;padding:15px;font-family:inherit;' +
+    'font-size:15.5px;font-weight:800;background:var(--terra,#F2762E);color:#fff;cursor:pointer}' +
+    '.pm-card .pm-yes[disabled]{opacity:.6}' +
+    '.pm-card .pm-no{display:block;width:100%;border:0;background:transparent;color:var(--ink-soft,#6B6B85);' +
+    'font-family:inherit;font-size:13px;font-weight:700;padding:12px 0 0;cursor:pointer}' +
+    '@media(max-width:380px){.pm-card{padding:18px 16px}.pm-card h3{font-size:16px}}';
+
   function style() {
     if (document.getElementById('push-css')) return;
     var st = document.createElement('style');
     st.id = 'push-css';
-    st.textContent = CSS;
+    st.textContent = CSS + CSS2;
     document.head.appendChild(st);
   }
 
@@ -151,6 +167,71 @@
     d.className = 'push-ok';
     d.innerHTML = '✓ إشعارات مسار مفعّلة على الجهاز ده — هتوصلك حتى لو الموقع مقفول.';
     h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', d);
+  }
+
+  /* ---------- تذكير الإشعارات: مودال بيظهر لوحده أول ما الموقع يفتح ---------- */
+  var SNOOZE_KEY = 'masar.push.snooze';
+  var SNOOZE_DAYS = 7;
+
+  function snoozed() {
+    try {
+      var t = parseInt(localStorage.getItem(SNOOZE_KEY) || '0', 10) || 0;
+      return (Date.now() - t) < SNOOZE_DAYS * 86400000;
+    } catch (e) { return false; }
+  }
+  function snooze() { try { localStorage.setItem(SNOOZE_KEY, String(Date.now())); } catch (e) { } }
+
+  function closeModal() {
+    var m = document.getElementById('pushModal');
+    if (m) m.remove();
+    document.documentElement.style.overflow = '';
+  }
+
+  function openModal() {
+    if (document.getElementById('pushModal')) return;
+    var page = document.body && document.body.dataset ? document.body.dataset.page : '';
+    if (page !== 'home') return;                 /* المودال في الرئيسية بس */
+    if (permission() !== 'default') return;      /* متسمح بيه خلاص أو مرفوض */
+    if (snoozed()) return;
+    style();
+
+    var iosHint = isIOS() && !isStandalone();
+    var m = document.createElement('div');
+    m.className = 'push-modal';
+    m.id = 'pushModal';
+    m.setAttribute('role', 'dialog');
+    m.setAttribute('aria-modal', 'true');
+    m.setAttribute('aria-labelledby', 'pmTitle');
+    m.innerHTML =
+      '<div class="pm-card">' +
+        '<div class="pm-ico">🔔</div>' +
+        '<h3 id="pmTitle">خلّي مسار يفتكرك</h3>' +
+        (iosHint
+          ? '<p>على آيفون لازم تضيف مسار للشاشة الرئيسية الأول: زرار المشاركة ← «إضافة إلى الشاشة الرئيسية»، وبعدين افتحه من هناك وفعّل الإشعارات.</p>' +
+            '<button type="button" class="pm-yes" id="pmYes">تمام، فهمت</button>'
+          : '<p>إشعار بيوصلك أول ما ينزل ملف أو محاضرة جديدة — حتى لو الموقع مقفول.</p>' +
+            '<button type="button" class="pm-yes" id="pmYes">فعّل الإشعارات</button>' +
+            '<button type="button" class="pm-no" id="pmNo">مش دلوقتي</button>') +
+      '</div>';
+    document.body.appendChild(m);
+
+    var yes = m.querySelector('#pmYes');
+    yes.addEventListener('click', function () {
+      if (iosHint) { snooze(); closeModal(); return; }
+      yes.disabled = true; yes.textContent = 'بنفعّل…';
+      enable().then(function (ok) {
+        closeModal();
+        if (!ok) { yes.disabled = false; yes.textContent = 'فعّل الإشعارات'; }
+        render();
+      });
+    });
+    var no = m.querySelector('#pmNo');
+    if (no) no.addEventListener('click', function () { snooze(); closeModal(); });
+    /* الضغط على الخلفية = مش دلوقتي */
+    m.addEventListener('click', function (e) { if (e.target === m) { snooze(); closeModal(); } });
+    document.addEventListener('keydown', function esc(ev) {
+      if (ev.key === 'Escape') { snooze(); closeModal(); document.removeEventListener('keydown', esc); }
+    });
   }
 
   function render() {
@@ -204,6 +285,7 @@
 
   function boot() {
     render();
+    setTimeout(function () { try { openModal(); } catch (e) { } }, 1500);
     /* لو المستخدم سمح من بره (إعدادات المتصفح) */
     document.addEventListener('visibilitychange', function () { if (!document.hidden) render(); });
   }
@@ -212,7 +294,8 @@
     enable: enable,
     permission: permission,
     state: function () { return { ready: ready, permission: permission() }; },
-    refresh: render
+    refresh: render,
+    openModal: openModal
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
