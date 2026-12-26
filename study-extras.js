@@ -29,10 +29,6 @@
       add(link('fcLink', 'flashcards.html?subject=' + sub, 'كروت مراجعة',
         ar(terms.length) + ' كارت · تكرار ١/٣/٧ يوم'));
     }
-    add(link('upLink', 'upload.html', 'ارفع ملف',
-      'PDF → ملخص وأسئلة وخريطة'));
-    add(link('cvLink', 'concepts.html?subject=' + sub, 'فيديو ٥ ثواني',
-      '١٢ مفهوم صعب · تشغيل بضغطة'));
     if (sub === 'quality') {
       add(link('rsLink', 'quality-review-a4.pdf', 'ورقة مراجعة (PDF)',
         '٩ صفحات A4 · تحميل'));
