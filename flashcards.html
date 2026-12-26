@@ -96,7 +96,10 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-ap
     }
     document.getElementById('bar').style.width=(answered/due.length*100)+'%';
   }
-  function next(){ answered++; flipped=false; if(answered>=due.length){ location.reload(); } else { idx++; paint(); } }
+  function next(){ answered++; flipped=false;
+    document.getElementById('s1').textContent='مستحق النهاردة: '+ar(Math.max(0,due.length-answered))+' من '+ar(TERMS.length);
+    document.getElementById('s2').textContent='خلصت '+ar(answered)+' كارت في الجلسة دي';
+    if(answered>=due.length){ location.reload(); } else { idx++; paint(); } }
   paint();
 })();
 </script>
