@@ -120,23 +120,41 @@ const IMGS = [
   './img/r8-security.webp',
 ];
 
+/* التثبيت بقى خفيف عن قصد: بنثبّت الهيكل الأساسي بس، والباقي بيتحمّل في الخلفية بعد التفعيل.
+   السبب: OneSignal بيستنى الـSW الجديد يتفعّل قبل ما يكمّل الاشتراك، ولما التثبيت كان بيستنى
+   تحميل ~١٥٠ ملف، التفعيل كان بيتأخر دقايق (أو للأبد لو ملف واحد علّق) فالاشتراك يقف عند «بنفعّل…». */
+const SHELL = ['./', './index.html', './styles.css', './styles-c.css', './app-c.js', './data.js'];
+
 self.addEventListener('install', e => {
+  /* نفعّل على طول — من غير ما نستنى تحميل الكاش */
+  self.skipWaiting();
   e.waitUntil((async () => {
-    const c = await caches.open(VER);
-    for (const u of CORE) { try { await c.add(new Request(u, { cache: 'reload' })); } catch (err) {} }
-    /* الصور مش بتوقف التثبيت لو واحدة فشلت */
-    await Promise.all(IMGS.map(async u => {
-      try { if (!(await c.match(u))) await c.add(new Request(u, { cache: 'reload' })); } catch (err) {}
-    }));
-    self.skipWaiting();
+    try {
+      const c = await caches.open(VER);
+      await Promise.all(SHELL.map(async u => { try { await c.add(new Request(u, { cache: 'reload' })); } catch (err) { } }));
+    } catch (err) { }
   })());
 });
+
+/* تحميل باقي الملفات في الخلفية بعد التفعيل (مش بيعطّل حاجة) */
+async function warm() {
+  try {
+    const c = await caches.open(VER);
+    await Promise.all(CORE.map(async u => {
+      try { if (!(await c.match(u))) await c.add(new Request(u, { cache: 'reload' })); } catch (err) { }
+    }));
+    await Promise.all(IMGS.map(async u => {
+      try { if (!(await c.match(u))) await c.add(new Request(u, { cache: 'reload' })); } catch (err) { }
+    }));
+  } catch (err) { }
+}
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(k => k !== VER).map(k => caches.delete(k)));
     await self.clients.claim();
+    warm();                     /* من غير await — بيشتغل في الخلفية */
   })());
 });
 
