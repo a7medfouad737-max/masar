@@ -11,9 +11,63 @@
 
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
 
+  /* ملفات الصوت المتولّدة مقدماً (mp3) — بتتحمّل مرة واحدة لكل مادة */
+  var bundle = null, bundleLoading = false, bundleWait = [];
+  function subjId() {
+    var m = location.search.match(/[?&]subject=([^&]+)/);
+    if (m) return decodeURIComponent(m[1]);
+    return '';
+  }
+  function withBundle(cb) {
+    if (bundle) { cb(bundle); return; }
+    bundleWait.push(cb);
+    if (bundleLoading) return;
+    bundleLoading = true;
+    var sub = subjId();
+    if (!sub) { bundle = {}; flush(); return; }
+    var sc = document.createElement('script');
+    sc.src = 'glossary-audio-' + sub + '.js?v=1';
+    sc.onload = function () { bundle = (window.MASAR_AUDIO && window.MASAR_AUDIO[sub]) || {}; flush(); };
+    sc.onerror = function () { bundle = {}; flush(); };
+    document.head.appendChild(sc);
+    function flush() { bundleLoading = false; var w = bundleWait; bundleWait = []; w.forEach(function (f) { f(bundle); }); }
+  }
+
+  /* صوت الجهاز — فوري ومن غير نت أو حصة */
+  function deviceVoice(term) {
+    try {
+      if (!window.speechSynthesis) return false;
+      var vs = window.speechSynthesis.getVoices() || [];
+      if (!vs.length) return false;
+      var u = new SpeechSynthesisUtterance(term);
+      u.lang = 'en-US'; u.rate = 0.9;
+      var v = vs.filter(function (x) { return /en[-_]/i.test(x.lang); })[0];
+      if (v) u.voice = v;
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(u);
+      return true;
+    } catch (e) { return false; }
+  }
+
   function say(term, btn) {
     if (cache[term]) { play(cache[term], btn); return; }
     if (pending[term]) return;
+    /* ١) ملف متولّد مقدماً  ٢) صوت الجهاز  ٣) Gemini */
+    withBundle(function (b) {
+      if (b[term]) { cache[term] = b[term]; play(cache[term], btn); return; }
+      if (deviceVoice(term)) { pulse(btn); return; }
+      gemini(term, btn);
+    });
+  }
+
+  function pulse(btn) {
+    btn.classList.add('playing');
+    btn.textContent = '❚❚';
+    var t = Math.max(1200, 400 + String(btn.dataset.term || '').length * 120);
+    setTimeout(function () { btn.classList.remove('playing'); btn.textContent = '▶'; }, t);
+  }
+
+  function gemini(term, btn) {
     pending[term] = true;
     btn.classList.add('busy');
     btn.textContent = '…';
