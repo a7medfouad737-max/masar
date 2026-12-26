@@ -81,7 +81,7 @@
     fix();
     fixDirect();
     try {
-      var mo = new MutationObserver(function () { fix(); });
+      var mo = new MutationObserver(function () { fix(); fixDirect(); });
       mo.observe(document.body, { childList: true, subtree: true });
     } catch (e) {}
     setTimeout(fix, 400); setTimeout(fix, 1200);
