@@ -1,9 +1,9 @@
 /* مسار — مراجعة الفاينل للجودة كملف أسئلة جوه قسم «الأسئلة» */
 (function () {
-  var FILES = window.FILES || (window.FILES = []);
+  var F = (typeof FILES !== 'undefined') ? FILES : (window.FILES || (window.FILES = []));
   var ID = 'quality-final-review';
-  for (var i = 0; i < FILES.length; i++) { if (FILES[i] && FILES[i].id === ID) return; }
-  FILES.push({
+  for (var i = 0; i < F.length; i++) { if (F[i] && F[i].id === ID) return; }
+  F.push({
     id: ID,
     subject: 'quality',
     part: 'questions',
@@ -14,7 +14,7 @@
     url: 'quality-final-review.pptx',
     file: 'quality-final-review.pptx'
   });
-  var L = window.LESSONS || (window.LESSONS = {});
+  var L = (typeof LESSONS !== 'undefined') ? LESSONS : (window.LESSONS || (window.LESSONS = {}));
   L[ID] = L[ID] || {};
   L[ID].titleAr = 'مراجعة الفاينل — الجودة (٨٤ سؤال)';
   L[ID].detail = '١٠٠ شريحة: ٦١ اختيار من متعدد + ٢٣ صح/خطأ + ملخص التعريفات والفروق والأرقام وأخطاء شائعة ومراجعة ٣٠ ثانية.';
