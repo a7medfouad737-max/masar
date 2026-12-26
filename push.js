@@ -5,6 +5,30 @@
 (function () {
   'use strict';
 
+  /* ---------- تشخيص (بيشتغل بس مع ?pushdebug=1) ---------- */
+  var DEBUG = /[?&]pushdebug=1/.test(location.search);
+  var lastErr = '';
+  window.__swCalls = window.__swCalls || [];
+  if (DEBUG) {
+    try {
+      var _reg = navigator.serviceWorker.register.bind(navigator.serviceWorker);
+      navigator.serviceWorker.register = function (u, o) {
+        window.__swCalls.push(String(u) + ' | scope=' + ((o && o.scope) || ''));
+        return _reg(u, o).then(function (r) { window.__swCalls.push('OK ' + String(u)); return r; },
+          function (e) { window.__swCalls.push('FAIL ' + String(u) + ' ' + (e && e.message)); throw e; });
+      };
+    } catch (e) { }
+    window.addEventListener('unhandledrejection', function (ev) {
+      var r = ev.reason || {};
+      if (/onesignal|push|subscription|service worker/i.test(String(r.message || r))) {
+        lastErr = String(r.message || r).slice(0, 160);
+      }
+    });
+    window.addEventListener('error', function (ev) {
+      if (/onesignal/i.test(String(ev.message || ''))) lastErr = String(ev.message).slice(0, 160);
+    });
+  }
+
   var APP_ID = 'db81d12d-614a-40b5-804f-8bbc91716f7c';
   var SAFARI_ID = 'web.onesignal.auto.424123c9-df63-4140-aac8-764c37d1fc19';
   var SDK_SRC = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
@@ -44,10 +68,11 @@
 
   window.OneSignalDeferred.push(async function (OneSignal) {
     try {
+      if (DEBUG) { try { OneSignal.Debug.setLogLevel('trace'); } catch (e) { } }
       await OneSignal.init({
         appId: APP_ID,
         safari_web_id: SAFARI_ID,
-        serviceWorkerPath: 'sw.js',
+        serviceWorkerPath: basePath() + 'sw.js',
         serviceWorkerParam: { scope: basePath() },
         notifyButton: { enable: false },
         allowLocalhostAsSecureOrigin: true,
@@ -114,12 +139,13 @@
       whenReady(async function (OneSignal) {
         try {
           await OneSignal.User.PushSubscription.optIn();
-        } catch (e) { }
+        } catch (e) { lastErr = String((e && e.message) || e).slice(0, 160); }
         /* الاشتراك مش فوري دايمًا — نستنى شوية ونتأكد من id */
         for (var k = 0; k < 6; k++) {
           if (sub().ok) break;
           await new Promise(function (r) { setTimeout(r, 700); });
         }
+        if (!sub().ok && !lastErr) lastErr = 'الاشتراك ما اتسجلش (id فاضي)';
         render();
         resolve(sub().ok);
       });
@@ -369,6 +395,26 @@
     try { if (sessionStorage.getItem('masar.push.hide') === '1' && page !== 'alerts') card.remove(); } catch (e) { }
   }
 
+  function showDiag() {
+    var page = document.body && document.body.dataset ? document.body.dataset.page : '';
+    if (page !== 'alerts') return;
+    var st = sub();
+    var txt = 'تشخيص: إذن ' + rawPermission() + ' · مشترك ' + (st.ok ? 'أيوه' : 'لأ') +
+      ' · optedIn ' + String(st.optedIn) + ' · id ' + (st.id ? st.id.slice(0, 8) : '—') +
+      (lastErr ? ' · آخر خطأ: ' + lastErr : '');
+    var el = document.getElementById('pushDiag');
+    if (!el) {
+      var h = host();
+      if (!h) return;
+      style();
+      el = document.createElement('div');
+      el.id = 'pushDiag';
+      el.style.cssText = 'font:600 10.5px/1.7 inherit;color:#8A8AA0;margin:6px 2px 0;direction:rtl;word-break:break-word';
+      h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', el);
+    }
+    el.textContent = txt;
+  }
+
   function render() {
     var p = rawPermission();
     var st = sub();
@@ -381,14 +427,16 @@
     if (p === 'granted' && st.ok) { if (card) card.remove(); showOK(); return; }
     if (okEl) okEl.remove();
 
-    if (p === 'denied') { renderCard('denied'); return; }
+    if (p === 'denied') { renderCard('denied'); showDiag(); return; }
     if (p === 'granted') {
       if (st.known && st.optedIn === false) { renderCard('off'); return; }
       autoOptIn();
       renderCard('pending');
+      showDiag();
       return;
     }
     renderCard('ask');
+    showDiag();
   }
 
   function boot() {
@@ -406,6 +454,10 @@
       return { ready: ready, permission: rawPermission(), subscribed: st.ok, optedIn: st.optedIn, id: st.id };
     },
     optIn: optInNow,
+    diag: function () {
+      var st = sub();
+      return { permission: rawPermission(), subscribed: st.ok, optedIn: st.optedIn, id: st.id, lastErr: lastErr, swCalls: window.__swCalls };
+    },
     refresh: render,
     openModal: openModal
   };
