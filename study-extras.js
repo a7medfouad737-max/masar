@@ -29,6 +29,8 @@
       add(link('fcLink', 'flashcards.html?subject=' + sub, 'كروت مراجعة',
         ar(terms.length) + ' كارت · تكرار ١/٣/٧ يوم'));
     }
+    add(link('upLink', 'upload.html', 'ارفع ملف',
+      'PDF → ملخص وأسئلة وخريطة'));
     /* ورقة المراجعة للطباعة اتنقلت لـ agent تاني — مش بنعملها لينك هنا */
   }
   put();
