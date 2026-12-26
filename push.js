@@ -58,8 +58,12 @@
     } catch (e) { }
     OS = OneSignal;
     ready = true;
+    try {
+      OneSignal.User.PushSubscription.addEventListener('change', function () { render(); });
+    } catch (e) { }
     waiters.splice(0).forEach(function (fn) { try { fn(OneSignal); } catch (e) { } });
     render();
+    autoOptIn();
   });
 
   function whenReady(fn) {
@@ -78,12 +82,62 @@
     return Notification.permission;
   }
 
+  /* ---------- الحالة الحقيقية للاشتراك (مش بس إذن المتصفح) ---------- */
+  function rawPermission() {
+    if (!supported()) return 'unsupported';
+    try { return Notification.permission; } catch (e) { return 'default'; }
+  }
+
+  /* optedIn + id من OneSignal: دول اللي بيقولوا إن الاشتراك متسجل فعلًا */
+  function sub() {
+    try {
+      var ps = OS && OS.User && OS.User.PushSubscription;
+      if (!ps) return { known: false, optedIn: null, id: null, ok: false };
+      var id = ps.id || null;
+      var optedIn = (typeof ps.optedIn === 'boolean') ? ps.optedIn : null;
+      return { known: true, optedIn: optedIn, id: id, ok: !!(optedIn && id) };
+    } catch (e) { return { known: false, optedIn: null, id: null, ok: false }; }
+  }
+
+  /* لو الإذن موجود والاشتراك مش متسجل: نكمّل التسجيل من غير أي ضغطة */
+  var autoTried = false;
+  function autoOptIn() {
+    if (autoTried) return;
+    autoTried = true;
+    if (rawPermission() !== 'granted') return;
+    if (sub().ok) return;
+    optInNow();
+  }
+
+  function optInNow() {
+    return new Promise(function (resolve) {
+      whenReady(async function (OneSignal) {
+        try {
+          await OneSignal.User.PushSubscription.optIn();
+        } catch (e) { }
+        /* الاشتراك مش فوري دايمًا — نستنى شوية ونتأكد من id */
+        for (var k = 0; k < 6; k++) {
+          if (sub().ok) break;
+          await new Promise(function (r) { setTimeout(r, 700); });
+        }
+        render();
+        resolve(sub().ok);
+      });
+    });
+  }
+
   /* ---------- طلب الإذن ---------- */
   function enable() {
     return new Promise(function (resolve) {
       whenReady(async function (OneSignal) {
         try {
           var ok = await OneSignal.Notifications.requestPermission();
+          if (ok) {
+            try { await OneSignal.User.PushSubscription.optIn(); } catch (e) { }
+            for (var k = 0; k < 6 && !sub().ok; k++) {
+              await new Promise(function (r) { setTimeout(r, 700); });
+            }
+          }
           if (!ok) {
             /* لو المتصفح رافض خالص، مفيش حاجة تتعمل غير إننا نقوله */
             if (Notification.permission === 'denied') { render(); }
@@ -168,7 +222,9 @@
     var d = document.createElement('div');
     d.id = 'pushOK';
     d.className = 'push-ok';
-    d.innerHTML = '✓ إشعارات مسار مفعّلة على الجهاز ده — هتوصلك حتى لو الموقع مقفول.';
+    var sid = sub().id || '';
+    d.innerHTML = '✓ إشعارات مسار مفعّلة على الجهاز ده — هتوصلك حتى لو الموقع مقفول.' +
+      (sid ? '<span style="font-weight:600;opacity:.65;margin-inline-start:6px">#' + sid.slice(0, 8) + '</span>' : '');
     h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', d);
   }
 
@@ -242,53 +298,97 @@
     });
   }
 
-  function render() {
-    var page = document.body && document.body.dataset ? document.body.dataset.page : '';
-    var p = permission();
-    var card = document.getElementById('pushCard');
-
-    if (p === 'granted') { if (card) card.remove(); showOK(); return; }
-    if (p === 'unsupported') { if (card) card.remove(); return; }
-
-    if (card) { if (p === 'denied') card.querySelector('.pc-body').innerHTML =
-      'الإشعارات مرفوضة للموقع ده. افتح إعدادات المتصفح ← إعدادات الموقع ← الإشعارات وسمح لمسار، وبعدين حدّث الصفحة.'; return; }
-
-    var h = host();
-    if (!h) return;
-    style();
-
-    var body = 'إشعار بيوصلك على تليفونك أول ما ينزل ملف أو محاضرة جديدة — حتى لو الموقع مقفول.';
-    if (isIOS() && !isStandalone()) {
-      body = 'على آيفون: ضيف مسار للشاشة الرئيسية الأول (مشاركة ← إضافة إلى الشاشة الرئيسية)، وبعدين فعّل الإشعارات من هنا.';
-    }
-
-    card = document.createElement('div');
-    card.className = 'push-card';
-    card.id = 'pushCard';
-    card.innerHTML =
-      '<div class="pc-ico">🔔</div>' +
-      '<div class="pc-txt"><b>خلّي مسار يفتكرك</b><div class="pc-body"><span>' + body + '</span></div></div>' +
-      '<button type="button" id="pushGo">اسمح بالإشعارات</button>' +
-      '<button type="button" class="pc-x" id="pushX" aria-label="إخفاء">×</button>';
-
-    h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', card);
-
-    card.querySelector('#pushGo').addEventListener('click', function () {
-      var b = this;
+  /* ---------- واجهة الحالة: بتعتمد على الاشتراك الفعلي مش على إذن المتصفح ---------- */
+  function wireGo(b, kind) {
+    b.addEventListener('click', function () {
+      var txt = b.textContent;
       b.disabled = true; b.textContent = 'بنفعّل…';
-      enable().then(function (ok) {
-        if (!ok) { b.disabled = false; b.textContent = 'اسمح بالإشعارات'; }
+      var p = kind === 'ask' ? enable() : optInNow();
+      p.then(function () {
+        if (!sub().ok) { b.disabled = false; b.textContent = txt; }
         render();
       });
     });
-    /* الإخفاء بيخفي الزرار في الزيارة دي بس — بيرجع لحد ما الإشعارات تتفعّل */
-    card.querySelector('#pushX').addEventListener('click', function () {
+  }
+
+  function wireX(card) {
+    var x = card.querySelector('#pushX');
+    if (!x) return;
+    x.addEventListener('click', function () {
       try { sessionStorage.setItem('masar.push.hide', '1'); } catch (e) { }
       card.remove();
     });
-    try { if (sessionStorage.getItem('masar.push.hide') === '1' && page !== 'alerts') card.remove(); } catch (e) { }
+  }
 
-    if (page !== 'alerts') { /* مفيش حاجة */ }
+  function renderCard(kind) {
+    var page = document.body && document.body.dataset ? document.body.dataset.page : '';
+    var card = document.getElementById('pushCard');
+    var title = 'خلّي مسار يفتكرك';
+    var body = 'إشعار بيوصلك على تليفونك أول ما ينزل ملف أو محاضرة جديدة — حتى لو الموقع مقفول.';
+    var btn = 'اسمح بالإشعارات';
+    var label = '';
+
+    if (kind === 'denied') {
+      title = 'الإشعارات مرفوضة';
+      body = 'الإشعارات مرفوضة للموقع ده. افتح إعدادات المتصفح ← إعدادات الموقع ← الإشعارات وسمح لمسار، وبعدين حدّث الصفحة.';
+      btn = '';
+    } else if (kind === 'pending') {
+      title = 'الإشعارات مسموحة — فاضل التسجيل';
+      body = 'المتصفح سامح بالإشعارات، بس الاشتراك نفسه لسه مش متسجل على الجهاز ده. بنكمّله دلوقتي من غير أي ضغطة.';
+      btn = 'كمّل التفعيل';
+      label = 'مش مفعّل';
+    } else if (kind === 'off') {
+      title = 'الإشعارات مش مفعّلة';
+      body = 'المتصفح سامح، بس اشتراك الإشعارات مقفول على الجهاز ده. اضغط عشان نرجّعه.';
+      btn = 'رجّعه';
+      label = 'مش مفعّل';
+    } else if (isIOS() && !isStandalone()) {
+      body = 'على آيفون: ضيف مسار للشاشة الرئيسية الأول (مشاركة ← إضافة إلى الشاشة الرئيسية)، وبعدين فعّل الإشعارات من هنا.';
+    }
+
+    var html =
+      '<div class="pc-ico">🔔</div>' +
+      '<div class="pc-txt"><b>' + title + (label ? ' · ' + label : '') + '</b>' +
+      '<div class="pc-body"><span>' + body + '</span></div></div>' +
+      (btn ? '<button type="button" id="pushGo">' + btn + '</button>' : '') +
+      '<button type="button" class="pc-x" id="pushX" aria-label="إخفاء">×</button>';
+
+    if (!card) {
+      var h = host();
+      if (!h) return;
+      style();
+      card = document.createElement('div');
+      card.className = 'push-card';
+      card.id = 'pushCard';
+      h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', card);
+    }
+    card.innerHTML = html;
+    var go = card.querySelector('#pushGo');
+    if (go) wireGo(go, kind);
+    wireX(card);
+    try { if (sessionStorage.getItem('masar.push.hide') === '1' && page !== 'alerts') card.remove(); } catch (e) { }
+  }
+
+  function render() {
+    var p = rawPermission();
+    var st = sub();
+    var card = document.getElementById('pushCard');
+    var okEl = document.getElementById('pushOK');
+
+    if (p === 'unsupported') { if (card) card.remove(); if (okEl) okEl.remove(); return; }
+
+    /* «مفعّل» بس لما الاشتراك متسجل فعلًا: optedIn + id */
+    if (p === 'granted' && st.ok) { if (card) card.remove(); showOK(); return; }
+    if (okEl) okEl.remove();
+
+    if (p === 'denied') { renderCard('denied'); return; }
+    if (p === 'granted') {
+      if (st.known && st.optedIn === false) { renderCard('off'); return; }
+      autoOptIn();
+      renderCard('pending');
+      return;
+    }
+    renderCard('ask');
   }
 
   function boot() {
@@ -301,7 +401,11 @@
   window.MASAR_PUSH = {
     enable: enable,
     permission: permission,
-    state: function () { return { ready: ready, permission: permission() }; },
+    state: function () {
+      var st = sub();
+      return { ready: ready, permission: rawPermission(), subscribed: st.ok, optedIn: st.optedIn, id: st.id };
+    },
+    optIn: optInNow,
     refresh: render,
     openModal: openModal
   };
