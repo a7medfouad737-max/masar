@@ -505,6 +505,36 @@
     el.appendChild(b);
   }
 
+  function showResync() {
+    var page = document.body && document.body.dataset ? document.body.dataset.page : '';
+    if (page !== 'alerts') return;
+    var st = sub();
+    var el = document.getElementById('pushResync');
+    var demo = DEBUG && /[?&]pushdemo=1/.test(location.search);
+    if (!st.ok && !demo) { if (el) el.remove(); return; }
+    if (el) return;
+    var h = host();
+    if (!h) return;
+    style();
+    el = document.createElement('div');
+    el.id = 'pushResync';
+    el.className = 'push-card';
+    el.innerHTML = '<div class="pc-ico">↻</div>' +
+      '<div class="pc-txt"><b>الإشعارات مفعّلة على الجهاز ده</b>' +
+      '<div class="pc-body"><span>لو الإشعارات مش واصلة، اضغط «إعادة التسجيل» عشان الجهاز يتسجل من جديد على السيرفر.</span></div></div>' +
+      '<button type="button" id="pushResyncGo">إعادة التسجيل</button>';
+    h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', el);
+    var b = el.querySelector('#pushResyncGo');
+    b.onclick = function () {
+      b.disabled = true; b.textContent = 'بنعيد التسجيل…';
+      resync().then(function (ok) {
+        b.disabled = false;
+        b.textContent = ok ? 'تم. جرّب دلوقتي' : 'إعادة التسجيل';
+        if (ok) { var t = el.querySelector('.pc-body span'); if (t) t.textContent = 'اتسجل من جديد. لو لسه مش واصلك إشعار، ابعت لأحمد سطر التشخيص.'; }
+      });
+    };
+  }
+
   function render() {
     readSW();
     probeSub();
@@ -516,7 +546,7 @@
     if (p === 'unsupported') { if (card) card.remove(); if (okEl) okEl.remove(); return; }
 
     /* «مفعّل» بس لما الاشتراك متسجل فعلًا: optedIn + id */
-    if (p === 'granted' && st.ok) { if (card) card.remove(); showOK(); return; }
+    if (p === 'granted' && st.ok) { if (card) card.remove(); showOK(); showResync(); return; }
     if (okEl) okEl.remove();
 
     if (p === 'denied') { renderCard('denied'); showDiag(); syncChip(); return; }
@@ -531,6 +561,7 @@
     renderCard('ask');
     showDiag();
     syncChip();
+    showResync();
   }
 
   function boot() {
