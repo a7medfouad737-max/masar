@@ -2546,6 +2546,8 @@ document.addEventListener('click', function (e) {
         if (v) go(v);
       };
       wrap.querySelector('#askInput').onkeydown = function (ev) { if (ev.key === 'Enter') wrap.querySelector('#askGo').click(); };
+      if (window.MASAR_ASKIMG) window.MASAR_ASKIMG(wrap);
+      else { var tries = 0; (function waitHook() { if (window.MASAR_ASKIMG) window.MASAR_ASKIMG(wrap); else if (tries++ < 40) setTimeout(waitHook, 150); })(); }
       wrap.querySelectorAll('.ask-chip').forEach(function (c) {
         c.onclick = function () { wrap.querySelector('#askInput').value = c.textContent; go(c.textContent); };
       });
@@ -2555,6 +2557,11 @@ document.addEventListener('click', function (e) {
   }
 
   function mount() {
+    if (!document.getElementById('askImgScript')) {
+      var ai = document.createElement('script');
+      ai.id = 'askImgScript'; ai.src = 'ask-image.js?v=1';
+      document.documentElement.appendChild(ai);
+    }
     if (document.querySelector('.ask-fab')) return;
     inject();
     var b = document.createElement('button');
