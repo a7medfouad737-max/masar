@@ -4,6 +4,7 @@
 
   var AR = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
   var LBL = { lectures: 'المحاضرات', section: 'السكاشن', questions: 'الأسئلة' };
+  var ARX = /[\u0600-\u06FF]/;
   var cur = 'lectures';
 
   function qs(k) { return new URLSearchParams(location.search).get(k); }
@@ -18,11 +19,23 @@
     var r = parseInt(h.slice(0, 2), 16) || 45, g = parseInt(h.slice(2, 4), 16) || 125, b = parseInt(h.slice(4, 6), 16) || 210;
     return 'rgba(' + r + ',' + g + ',' + b + ',' + a + ')';
   }
-  function isLatin(t) { return !/[\u0600-\u06FF]/.test(String(t || '')); }
   function subject() {
     var id = qs('subject'), ss = window.SUBJECTS || [];
     for (var i = 0; i < ss.length; i++) if (ss[i].id === id) return ss[i];
     return ss[0];
+  }
+  /* الاسم العربي: titleAr من محتوى المحاضرة، وإلا عنوان الملف لو عربي */
+  function arName(f) {
+    var L = (window.LESSONS || {})[f.id];
+    var t = L && L.titleAr ? String(L.titleAr).trim() : '';
+    if (!t || !ARX.test(t)) t = ARX.test(String(f.title || '')) ? String(f.title).trim() : '';
+    if (!t) t = 'المحاضرة ' + AR((window.FILES || []).indexOf(f) + 1);
+    return t;
+  }
+  /* الاسم الإنجليزي: عنوان الملف بدون «Lecture N:» */
+  function enName(f) {
+    var t = String(f.title || '').replace(/^\s*(lecture|section|sec|lec)\.?\s*\d+\s*[:\-–—]\s*/i, '').trim();
+    return ARX.test(t) ? '' : t;
   }
 
   function build() {
@@ -44,7 +57,7 @@
     var doneAll = all.filter(function (f) { return done[f.id]; }).length;
     var pct = all.length ? Math.round(doneAll / all.length * 100) : 0;
 
-    var H = 78, W = 46, ISLH = 62, PAD = 4;
+    var H = 116, W = 48, ISLH = 96, PAD = 4;
     var nowIdx = -1;
     for (i = 0; i < rows.length; i++) { if (!done[rows[i].id]) { nowIdx = i; break; } }
 
@@ -67,25 +80,30 @@
     var islands = rows.map(function (f, k) {
       var isDone = !!done[f.id], isNow = (k === nowIdx);
       var stat = isDone ? 'خلصتها' : (opened[f.id] ? 'بدأتها' : 'لسه');
+      var en = enName(f);
       return '<div class="im-row">' +
         '<a class="isle' + (isDone ? ' done' : '') + (isNow ? ' now' : '') + '"' +
         ' style="top:' + PAD + 'px;' + (k % 2 === 0 ? 'right:2%' : 'left:2%') +
         ';--c:' + s.color + ';--tint:' + tint(s.color, .12) + '"' +
         ' href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">' +
         '<span class="n">' + AR(all.indexOf(f) + 1) + '</span>' +
-        '<span class="tx"><span class="t' + (isLatin(f.title) ? ' ltr' : '') + '">' + esc(f.title) + '</span>' +
-        '<span class="s' + (isNow ? ' now' : '') + '">' + (isNow ? 'كمّل من هنا' : stat + ' · ' + AR(f.slides) + ' سلايد') + '</span></span>' +
+        '<span class="tx">' +
+          '<span class="t">' + esc(arName(f)) + '</span>' +
+          (en ? '<span class="te">' + esc(en) + '</span>' : '') +
+          '<span class="s' + (isNow ? ' now' : '') + '">' + (isNow ? 'كمّل من هنا' : stat + ' · ' + AR(f.slides) + ' سلايد') + '</span>' +
+        '</span>' +
         '</a></div>';
     }).join('');
 
     var chips = groups.length > 1 ? '<div class="im-chips">' + groups.map(function (x) {
-      var dn = x.rows.filter(function (f) { return done[f.id]; }).length;
       return '<button class="im-chip' + (x.k === cur ? ' on' : '') + '" data-g="' + x.k + '">' +
         x.label + ' ' + AR(x.rows.length) + '</button>';
     }).join('') + '</div>' : '';
 
     return '<div class="islemap" style="--c:' + s.color + '">' +
-      '<div class="im-head"><b>خريطة المادة</b><span>' + AR(doneAll) + ' من ' + AR(all.length) + ' خلصتها</span></div>' +
+      '<div class="im-head"><b>خريطة المادة</b>' +
+        '<div class="im-num"><span>خلصت</span><b>' + AR(doneAll) + '</b><span>من ' + AR(all.length) + '</span></div>' +
+      '</div>' +
       '<div class="im-bar"><i style="width:' + pct + '%"></i></div>' +
       chips +
       '<div class="im-canvas" style="height:' + (rows.length * H + 8) + 'px">' +
@@ -96,6 +114,26 @@
       '</div></div>';
   }
 
+  /* كروت المادة (ملخصات/قاموس/كروت/مراجعة) تنزل تحت الخريطة عشان الخريطة تبقى أول حاجة */
+  function moveCards(down) {
+    var shead = document.getElementById('shead'), list = document.getElementById('list');
+    if (!shead || !list) return;
+    var cards = [].slice.call(document.querySelectorAll('.summ-link'));
+    if (!cards.length) return;
+    var box = document.getElementById('summAfter');
+    if (down) {
+      if (!box) {
+        box = document.createElement('div');
+        box.id = 'summAfter';
+        list.insertAdjacentElement('afterend', box);
+      }
+      cards.forEach(function (c) { box.appendChild(c); });
+    } else if (box) {
+      cards.forEach(function (c) { shead.appendChild(c); });
+      box.parentNode.removeChild(box);
+    }
+  }
+
   function paint() {
     var list = document.getElementById('list');
     if (!list) return;
@@ -104,11 +142,13 @@
     Array.prototype.forEach.call(chips, function (b) {
       b.onclick = function () { cur = b.getAttribute('data-g'); paint(); };
     });
+    moveCards(true);
   }
 
   function mount() {
     var list = document.getElementById('list');
-    if (!list || !list.classList.contains('mapwrap')) return;
+    if (!list) return;
+    if (!list.classList.contains('mapwrap')) { moveCards(false); return; }
     if (list.querySelector('.islemap')) return;
     paint();
   }
@@ -132,9 +172,25 @@
     setPref(b.classList.contains('on') ? 'list' : 'map');
   }, true);
 
+  /* الشريط السفلي يختفي مع النزول ويرجع مع الطلوع */
+  function dockScroll() {
+    var dock = document.querySelector('.dock');
+    if (!dock) return;
+    var last = window.pageYOffset, down = 0;
+    window.addEventListener('scroll', function () {
+      var y = window.pageYOffset, d = y - last;
+      if (Math.abs(d) < 6) return;
+      if (d > 0 && y > 120) { down += d; if (down > 30) dock.classList.add('dock-hide'); }
+      else if (d < 0) { down = 0; dock.classList.remove('dock-hide'); }
+      last = y;
+    }, { passive: true });
+  }
+
   function start() {
     var list = document.getElementById('list');
     if (!list) return;
+    document.body.classList.add('s-map');
+    dockScroll();
     var n = 0, iv = setInterval(function () { ensureDefault(); if (autoDone || ++n > 40) clearInterval(iv); }, 120);
     mount();
     new MutationObserver(function () { requestAnimationFrame(mount); })
