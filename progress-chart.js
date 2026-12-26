@@ -12,8 +12,10 @@
     + '.pc-h{display:flex;align-items:baseline;gap:8px;justify-content:space-between;margin-bottom:10px}'
     + '.pc-h b{font:900 15.5px Tajawal,sans-serif;color:#151515}'
     + '.pc-h span{font:700 11.5px Tajawal,sans-serif;color:#6B6558}'
-    + '.pc-row{display:flex;align-items:center;gap:8px;margin:9px 0}'
-    + '.pc-nm{flex:0 0 84px;font:800 12.5px Tajawal,sans-serif;color:#23211D;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
+    + '.pc-row{margin:10px 0}'
+    + '.pc-barline{display:flex;align-items:center;gap:8px;margin-top:3px}'
+    + '.pc-name{font:800 12.5px Tajawal,sans-serif;color:#23211D}'
+    + '.pc-nm{font:800 12.5px Tajawal,sans-serif;color:#23211D;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
     + '.pc-bar{flex:1;height:16px;background:#F1EADC;border:2px solid #151515;border-radius:99px;overflow:hidden;position:relative}'
     + '.pc-bar i{display:block;height:100%;border-inline-end:2px solid #151515;transition:width .4s}'
     + '.pc-val{flex:0 0 62px;text-align:left;font:900 12px Tajawal,sans-serif;color:#151515}'
@@ -50,18 +52,27 @@
     var quizVals = Object.keys(quiz).map(function (k) { return quiz[k] && quiz[k].best || 0; }).filter(function (v) { return v > 0; });
     var quizAvg = quizVals.length ? Math.round(quizVals.reduce(function (a, b) { return a + b; }, 0) / quizVals.length) : 0;
 
+    function line(name, pct, color, val) {
+      return '<div class="pc-row"><div class="pc-name">' + esc(name) + '</div>'
+        + '<div class="pc-barline"><span class="pc-bar"><i style="width:' + pct + '%;background:' + color + '"></i></span>'
+        + '<span class="pc-val"><bdi dir="ltr">' + val + '</bdi></span></div></div>';
+    }
     var bars = rows.sort(function (a, b) { return b.pct - a.pct; }).map(function (r) {
-      return '<div class="pc-row"><span class="pc-nm">' + esc(r.s.name) + '</span>'
-        + '<span class="pc-bar"><i style="width:' + r.pct + '%;background:' + (r.s.color || '#C0532B') + '"></i></span>'
-        + '<span class="pc-val"><bdi dir="ltr">' + ar(r.pct) + '٪</bdi></span></div>';
+      return line(r.s.name, r.pct, r.s.color || '#C0532B', ar(r.pct) + '٪');
     }).join('');
 
+    function dkey(d) {
+      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    }
+    var vset = {};
+    visits.forEach(function (v) { vset[v] = 1; });
     var days = [];
     var names = ['أحد', 'اتنين', 'تلات', 'أربع', 'خميس', 'جمعة', 'سبت'];
     for (var i = 6; i >= 0; i--) {
-      var dt = new Date(Date.now() - i * 86400000);
-      var key = dt.toISOString().slice(0, 10);
-      days.push({ k: key, n: names[dt.getDay()], on: visits.indexOf(key) >= 0 });
+      var dt = new Date(); dt.setHours(12, 0, 0, 0); dt.setDate(dt.getDate() - i);
+      var key = dkey(dt);
+      var on = !!vset[key] || !!vset[dt.toISOString().slice(0, 10)];
+      days.push({ k: key, n: names[dt.getDay()], on: on });
     }
     var strip = days.map(function (d) {
       return '<div class="pc-day' + (d.on ? ' on' : '') + '"><i></i>' + esc(d.n) + '</div>';
@@ -71,9 +82,7 @@
 
     return '<div class="pc-card">'
       + '<div class="pc-h"><b>رسم التقدّم</b><span>من بياناتك على الجهاز ده</span></div>'
-      + '<div class="pc-row" style="margin-top:0"><span class="pc-nm">كل المواد</span>'
-      + '<span class="pc-bar"><i style="width:' + (totalAll ? Math.round(totalDone / totalAll * 100) : 0) + '%;background:#1F6F4A"></i></span>'
-      + '<span class="pc-val"><bdi dir="ltr">' + ar(totalDone) + '/' + ar(totalAll) + '</bdi></span></div>'
+      + line('كل المواد', totalAll ? Math.round(totalDone / totalAll * 100) : 0, '#1F6F4A', ar(totalDone) + '/' + ar(totalAll))
       + bars
       + '<div class="pc-legend"><span>متوسط الكويزات: <b><bdi dir="ltr">' + ar(quizAvg) + '٪</bdi></b></span>'
       + '<span>سلسلة الأيام: <b>' + (streak ? ar(streak) + ' يوم' : 'لسه') + '</b></span></div>'
