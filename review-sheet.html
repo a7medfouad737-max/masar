@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ورقة مراجعة · مسار</title>
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=36">
+<style>
+:root{--paper:#FBF7EF;--ink:#1F1F1F;--terra:#C0532B;--line:#E6DFD2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;padding:12px 12px 40px}
+.rs-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.rs-top b{font-size:17px}
+.rs-top a{font-size:12.5px;font-weight:800;color:var(--terra);text-decoration:none;border:2px solid var(--terra);border-radius:999px;padding:4px 10px}
+.rs-h{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.rs-h h1{margin:0 0 4px;font-size:20px}
+.rs-h .meta{font-size:12.5px;font-weight:700;color:#6B655C}
+.rs-btn{width:100%;margin-top:10px;background:var(--terra);color:#fff;border:0;border-radius:12px;padding:12px;font:inherit;font-weight:800;font-size:15px}
+.ls{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 13px;margin-bottom:10px;break-inside:avoid}
+.ls h2{font-size:15px;margin:0 0 8px;color:var(--terra)}
+.ls ul{margin:0;padding-inline-start:18px}
+.ls li{font-size:14px;line-height:1.85;margin-bottom:5px}
+.tm{width:100%;border-collapse:collapse;margin-top:6px}
+.tm td{border-top:1px solid var(--line);padding:7px 4px;font-size:13.5px;line-height:1.65;vertical-align:top}
+.tm td:first-child{font-weight:800;color:#1F6F4A;width:34%}
+.tm td:nth-child(2){width:24%;font-weight:700}
+.rs-foot{margin-top:14px;text-align:center;font-size:12px;font-weight:800;color:#8A8377}
+@media print{
+  body{background:#fff;padding:0;font-size:12px}
+  .rs-top,.rs-btn{display:none!important}
+  .rs-h,.ls{border:0;border-radius:0;padding:0;margin:0 0 10px;background:#fff}
+  .ls{border-bottom:1px solid #ddd;padding-bottom:8px}
+  .ls h2{color:#000}
+  a{color:#000;text-decoration:none}
+  @page{size:A4;margin:14mm}
+}
+</style>
+</head>
+<body>
+<div class="rs-top"><b>ورقة مراجعة</b><a href="index.html">كل المواد</a></div>
+<div class="rs-h">
+  <h1 id="tt">…</h1>
+  <div class="meta" id="mt"></div>
+  <button class="rs-btn" id="pdf">حفظ PDF / طباعة</button>
+</div>
+<div id="body"></div>
+<div class="rs-foot">مسار · ورقة مراجعة من ملخصات المحاضرات ومصطلحاتها</div>
+<script src="data.js?v=97"></script>
+<script src="summaries-data.js?v=9"></script>
+<script src="glossary-data.js?v=1"></script>
+<script>
+(function(){
+  var m=location.search.match(/[?&]subject=([^&]+)/);
+  var sub=m?decodeURIComponent(m[1]):'';
+  var SUBJ=(typeof SUBJECTS!=='undefined')?SUBJECTS:[];
+  var S=SUBJ.filter(function(x){return x.id===sub})[0];
+  var ALLF=(typeof FILES!=='undefined')?FILES:[];
+  var SUMM=window.MASAR_SUMM||{};
+  var TERMS=window.MASAR_TERMS||[];
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]})}
+  if(!S){document.getElementById('tt').textContent='مادة مش موجودة';return;}
+  document.title='ورقة مراجعة · '+S.name;
+  document.getElementById('tt').textContent=S.name;
+  var les=ALLF.filter(function(f){return f.subject===sub && f.part==='lectures'});
+  var host=document.getElementById('body');
+  var termsN=TERMS.filter(function(t){return t.s===sub}).length;
+  document.getElementById('mt').textContent=S.code+' · '+ar(les.length)+' محاضرة · '+ar(termsN)+' مصطلح';
+  les.forEach(function(f,i){
+    var d=document.createElement('div');d.className='ls';
+    var h=document.createElement('h2');h.textContent=ar(i+1)+'. '+f.title;d.appendChild(h);
+    var sum=SUMM[f.id]||[];
+    if(sum.length){var ul=document.createElement('ul');
+      sum.forEach(function(s){var li=document.createElement('li');li.textContent=s;ul.appendChild(li)});
+      d.appendChild(ul);}
+    var ts=TERMS.filter(function(t){return t.id===f.id});
+    if(ts.length){
+      var tb=document.createElement('table');tb.className='tm';
+      ts.slice(0,14).forEach(function(t){
+        var tr=document.createElement('tr');
+        var a=document.createElement('td');a.textContent=t.en;
+        var b=document.createElement('td');b.textContent=t.ar;
+        var c=document.createElement('td');c.textContent=t.def;
+        tr.appendChild(a);tr.appendChild(b);tr.appendChild(c);tb.appendChild(tr);
+      });
+      d.appendChild(tb);
+    }
+    host.appendChild(d);
+  });
+  document.getElementById('pdf').onclick=function(){window.print()};
+})();
+</script>
+</body>
+</html>
