@@ -18,11 +18,6 @@
     var sub = m ? decodeURIComponent(m[1]) : '';
     if (!sub) return;
     var terms = (window.MASAR_TERMS || []).filter(function (t) { return t.s === sub; });
-    var files = (typeof FILES !== 'undefined') ? FILES : (window.FILES || []);
-    var summ = window.MASAR_SUMM || {};
-    var hasSumm = files.some(function (f) {
-      return f && f.subject === sub && f.part === 'lectures' && summ[f.id] && summ[f.id].length;
-    });
     var anchor = document.getElementById('rv5Link') || head.lastElementChild;
 
     function add(a) {
@@ -34,10 +29,7 @@
       add(link('fcLink', 'flashcards.html?subject=' + sub, 'كروت مراجعة',
         ar(terms.length) + ' كارت · تكرار ١/٣/٧ يوم'));
     }
-    if (terms.length || hasSumm) {
-      add(link('rsLink', 'review-sheet.html?subject=' + sub, 'ورقة مراجعة',
-        'ملخص ومصطلحات · طباعة'));
-    }
+    /* ورقة المراجعة للطباعة اتنقلت لـ agent تاني — مش بنعملها لينك هنا */
   }
   put();
 })();
