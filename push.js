@@ -121,10 +121,13 @@
     '@media(max-width:420px){.push-card{flex-wrap:wrap}.push-card button{width:100%}}';
 
   var CSS2 = '' +
-    '.push-modal{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;' +
+    /* المودال بيفتح في الطبقة العليا (dialog) عشان يبان فوق أي حاجة مهما كان الـtransform */
+    '.push-modal{border:0;padding:0;background:transparent;max-width:calc(100vw - 32px);max-height:100vh;overflow:visible}' +
+    '.push-modal::backdrop{background:rgba(35,35,91,.45)}' +
+    '.push-fallback{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;' +
     'padding:18px;background:rgba(35,35,91,.45);overflow:auto;-webkit-overflow-scrolling:touch}' +
     '.pm-card{width:100%;max-width:360px;background:var(--paper,#fff);border:1.5px solid var(--line,#E7DFD2);' +
-    'border-radius:22px;padding:22px 20px;text-align:center;box-shadow:0 18px 40px rgba(35,35,91,.22)}' +
+    'border-radius:22px;padding:22px 20px;text-align:center;box-shadow:0 18px 40px rgba(35,35,91,.22);box-sizing:border-box}' +
     '.pm-ico{width:52px;height:52px;border-radius:18px;background:#FFF1E3;color:var(--terra,#F2762E);' +
     'display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 12px}' +
     '.pm-card h3{margin:0 0 6px;font-size:17px;font-weight:800;color:var(--ink,#23235B)}' +
@@ -183,8 +186,9 @@
 
   function closeModal() {
     var m = document.getElementById('pushModal');
-    if (m) m.remove();
-    document.documentElement.style.overflow = '';
+    if (!m) return;
+    try { if (m.close && m.open) m.close(); } catch (e) { }
+    m.remove();
   }
 
   function openModal() {
@@ -196,8 +200,9 @@
     style();
 
     var iosHint = isIOS() && !isStandalone();
-    var m = document.createElement('div');
-    m.className = 'push-modal';
+    var canDialog = (typeof HTMLDialogElement !== 'undefined') && !!document.createElement('dialog').showModal;
+    var m = document.createElement(canDialog ? 'dialog' : 'div');
+    m.className = canDialog ? 'push-modal' : 'push-modal push-fallback';
     m.id = 'pushModal';
     m.setAttribute('role', 'dialog');
     m.setAttribute('aria-modal', 'true');
@@ -213,7 +218,9 @@
             '<button type="button" class="pm-yes" id="pmYes">فعّل الإشعارات</button>' +
             '<button type="button" class="pm-no" id="pmNo">مش دلوقتي</button>') +
       '</div>';
-    document.body.appendChild(m);
+    /* بنحطه تحت <html> مباشرة: الـ<body> فيه transform فبيكسر position:fixed */
+    document.documentElement.appendChild(m);
+    if (canDialog) { try { m.showModal(); } catch (e) { } }
 
     var yes = m.querySelector('#pmYes');
     yes.addEventListener('click', function () {
@@ -229,6 +236,7 @@
     if (no) no.addEventListener('click', function () { snooze(); closeModal(); });
     /* الضغط على الخلفية = مش دلوقتي */
     m.addEventListener('click', function (e) { if (e.target === m) { snooze(); closeModal(); } });
+    m.addEventListener('cancel', function (ev) { ev.preventDefault(); snooze(); closeModal(); });
     document.addEventListener('keydown', function esc(ev) {
       if (ev.key === 'Escape') { snooze(); closeModal(); document.removeEventListener('keydown', esc); }
     });
