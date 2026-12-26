@@ -72,7 +72,13 @@
     var total = 0; for (var k in B) total += B[k].length;
     head.appendChild(el('b', null, '🎯 بنك أسئلة المحاضرات'));
     head.appendChild(el('span', null, ar(total) + ' سؤال · من ملخصات محاضراتك'));
+    var mx = document.createElement('a');
+    mx.href = 'mock-exam.html';
+    mx.textContent = '⏱ امتحان بالوقت — اختار عدد الأسئلة والمدة';
+    mx.style.cssText = 'display:block;text-align:center;text-decoration:none;background:#23235B;color:#FFF3E2;' +
+      'font-weight:800;font-size:14.5px;border-radius:16px;padding:13px;margin:0 0 12px';
     wrap.appendChild(head);
+    wrap.appendChild(mx);
 
     var tabs = el('div', 'mb-tabs');
     var les = el('div', 'mb-les');
