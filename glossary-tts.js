@@ -47,8 +47,12 @@
       currentBtn = btn;
       btn.classList.add('playing');
       btn.textContent = '❚❚';
-      player.onended = function () { btn.classList.remove('playing'); btn.textContent = '▶'; currentBtn = null; player = null; };
-      player.play();
+      var done = function () { btn.classList.remove('playing'); btn.textContent = '▶'; currentBtn = null; player = null; };
+      player.onended = done;
+      /* لو المتصفح منع التشغيل التلقائي أو الصوت مقفل، الزرار ميفضلش عالق */
+      setTimeout(function () { if (currentBtn === btn && player && (player.paused || player.ended)) done(); }, 4000);
+      var pr = player.play();
+      if (pr && pr['catch']) pr['catch'](function () { done(); });
     } catch (e) { fail(btn); }
   }
 
