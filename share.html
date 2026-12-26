@@ -2,34 +2,47 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#23235B">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>كويز مشترك · مسار</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="styles.css?v=87">
-<link rel="stylesheet" href="styles-c.css?v=25">
-<link rel="stylesheet" href="phase56.css?v=1">
-<link rel="stylesheet" href="exams.css?v=1">
-<link rel="stylesheet" href="auth.css?v=4">
+<meta name="theme-color" content="#FFF7E6">
+<meta name="color-scheme" content="light only">
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=36">
+<style>
+  body { background: #FFFDF8; }
+  .sq-top { position: sticky; top: 0; z-index: 6; background: #fff; border-bottom: 2px solid #E6DFD2; padding: 10px 12px; }
+  .sq-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .sq-row b { font-size: 15.5px; color: #151515; }
+  .sq-row a { background: #1F1F1F; color: #fff; font-size: 13px; font-weight: 700; border-radius: 999px; padding: 8px 13px; text-decoration: none; white-space: nowrap; }
+  .sq-wrap { padding: 12px 12px 60px; max-width: 620px; margin: 0 auto; }
+  .sq-meta { font: 700 12.5px Tajawal, sans-serif; color: #6B6558; margin: 0 2px 10px; }
+  .sq-q { background: #fff; border: 2.5px solid #E6DFD2; border-radius: 16px; padding: 14px; margin: 0 0 12px; }
+  .sq-n { display: inline-block; font: 800 11.5px Tajawal, sans-serif; background: #FFF3D6; border: 2px solid #151515; border-radius: 99px; padding: 2px 10px; margin-bottom: 8px; }
+  .sq-t { font: 800 16px/1.7 Tajawal, sans-serif; color: #151515; margin: 0 0 10px; }
+  .sq-o { display: flex; gap: 10px; align-items: flex-start; border: 2px solid #E6DFD2; border-radius: 12px; padding: 10px 12px; margin: 0 0 8px; cursor: pointer; background: #fff; }
+  .sq-o .b { flex: 0 0 26px; height: 26px; border-radius: 50%; background: #F1EADC; display: inline-flex; align-items: center; justify-content: center; font: 900 12.5px Tajawal, sans-serif; }
+  .sq-o span.t { font: 700 14px/1.6 Tajawal, sans-serif; color: #23211D; }
+  .sq-o.ok { border-color: #1F6F4A; background: #EAF7EF; }
+  .sq-o.ok .b { background: #1F6F4A; color: #fff; }
+  .sq-o.bad { border-color: #B23A48; background: #FDECEC; }
+  .sq-o.bad .b { background: #B23A48; color: #fff; }
+  .sq-done { background: #fff; border: 2.5px solid #151515; border-radius: 16px; padding: 16px; text-align: center; box-shadow: 4px 4px 0 #151515; }
+  .sq-done b { display: block; font: 900 20px Tajawal, sans-serif; }
+  .sq-done span { display: block; font: 700 13.5px Tajawal, sans-serif; color: #6B6558; margin-top: 6px; }
+  .sq-done button { margin-top: 12px; border: 2.5px solid #151515; border-radius: 12px; background: #F5B301; font: 800 13.5px Tajawal, sans-serif; padding: 10px 16px; cursor: pointer; box-shadow: 3px 3px 0 #151515; }
+</style>
 </head>
 <body data-page="share">
-<div class="wrap">
-  <section id="rhead"></section>
-  <section id="rbody"></section>
-  <div id="rfoot"></div>
+<div class="sq-top">
+  <div class="sq-row">
+    <b id="sqTitle">كويز مشترك</b>
+    <a id="sqBack" href="index.html">مسار</a>
+  </div>
 </div>
-<script src="exams.js?v=1"></script>
-<script src="data.js?v=97"></script>
-<script src="firebase-config.js"></script>
-<script src="auth.js?v=5"></script>
-<script src="app-c.js?v=60"></script>
-<script src="notify.js?v=2"></script>
-<script src="phase4.js?v=2"></script>
-<script src="phase5.js?v=2"></script>
-<script src="phase6.js?v=3"></script>
+<div class="sq-wrap">
+  <p class="sq-meta" id="sqMeta">بنجهّز الأسئلة…</p>
+  <div id="sqList"></div>
+</div>
+<script src="share.js?v=1"></script>
 </body>
 </html>
