@@ -33,6 +33,14 @@
       'PDF → ملخص وأسئلة وخريطة'));
     add(link('cvLink', 'concepts.html?subject=' + sub, 'فيديو ٥ ثواني',
       '١٢ مفهوم صعب · تشغيل بضغطة'));
+    if (sub === 'quality') {
+      add(link('rsLink', 'quality-review-a4.pdf', 'ورقة مراجعة (PDF)',
+        '٩ صفحات A4 · تحميل'));
+    }
+    if (sub === 'rights') {
+      add(link('rsLink', 'rights-review-a4.pdf', 'ورقة مراجعة (PDF)',
+        '٨ صفحات A4 · تحميل'));
+    }
     /* ورقة المراجعة للطباعة اتنقلت لـ agent تاني — مش بنعملها لينك هنا */
   }
   put();
