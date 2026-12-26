@@ -18,7 +18,7 @@
     st.textContent =
       '.fig-card{background:var(--paper,#FFFDF9);border:1px solid var(--line,rgba(35,35,91,.10));' +
       'border-radius:16px;padding:10px;margin:12px 0;box-shadow:0 12px 30px -18px rgba(35,35,91,.35)}' +
-      '.fig-card img{display:block;width:100%;height:auto;border-radius:11px}' +
+      '.fig-card img,.fig-card video{display:block;width:100%;height:auto;border-radius:11px}' +
       '.fig-cap{margin:9px 4px 2px;font-size:13px;line-height:1.55;color:var(--ink,#23235B);font-weight:700}' +
       '.fig-cap .ar{display:block;margin-top:5px;direction:rtl;text-align:right;color:var(--ink-soft,#4A4A72);font-weight:600}' +
       '.fig-tag{display:inline-block;font-size:11px;font-weight:800;color:#2E8B7A;margin:2px 4px 6px}';
@@ -26,9 +26,15 @@
     var d = document.createElement('div');
     d.id = 'figCard';
     d.className = 'fig-card';
+    if (f.vid) {
+      var vid = document.createElement('video');
+      vid.src = f.vid; vid.poster = f.src; vid.controls = true; vid.playsInline = true;
+      vid.muted = true; vid.loop = true; vid.preload = 'metadata';
+      d.appendChild(vid);
+    }
     var img = document.createElement('img');
     img.src = f.src; img.alt = f.en || 'concept figure'; img.loading = 'lazy';
-    d.appendChild(img);
+    if (!f.vid) d.appendChild(img);
     var tag = document.createElement('div');
     tag.className = 'fig-tag'; tag.textContent = '🖼 الصورة توضّح المفهوم';
     d.appendChild(tag);

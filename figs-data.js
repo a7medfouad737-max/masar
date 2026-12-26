@@ -18,6 +18,7 @@ window.MASAR_FIGS = {
   },
   'physics-l3': {
     src: 'physics-l3-heat.jpg',
+    vid: 'masar-heat-5s.mp4',
     en: 'Three ways heat travels: conduction along a solid, convection in a moving fluid, radiation across empty space.',
     ar: 'طرق انتقال الحرارة الثلاث: التوصيل في الصلب، الحمل في المائع المتحرك، والإشعاع في الفراغ.'
   }
