@@ -2559,7 +2559,7 @@ document.addEventListener('click', function (e) {
   function mount() {
     if (!document.getElementById('askImgScript')) {
       var ai = document.createElement('script');
-      ai.id = 'askImgScript'; ai.src = 'ask-image.js?v=1';
+      ai.id = 'askImgScript'; ai.src = 'ask-image.js?v=2';
       document.documentElement.appendChild(ai);
     }
     if (document.querySelector('.ask-fab')) return;
