@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>فيديو ٥ ثواني لكل مفهوم · مسار</title>
+<meta name="theme-color" content="#FFF7E6">
+<meta name="color-scheme" content="light only">
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=36">
+<style>
+  body { background: #FFFDF8; }
+  .cv-top { position: sticky; top: 0; z-index: 6; background: #fff; border-bottom: 2px solid #E6DFD2; padding: 10px 12px; }
+  .cv-row1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .cv-row1 b { font-size: 15.5px; color: #151515; }
+  .cv-row1 a { background: #1F1F1F; color: #fff; font-size: 13.5px; font-weight: 700; border-radius: 999px; padding: 8px 14px; text-decoration: none; white-space: nowrap; }
+  .cv-wrap { padding: 12px 12px 60px; max-width: 620px; margin: 0 auto; }
+  .cv-intro { font: 600 12.5px/1.7 Tajawal, sans-serif; color: #6B6558; margin: 0 2px 12px; }
+  .cv-card { position: relative; background: #fff; border: 2.5px solid #151515; border-radius: 18px; padding: 14px; margin: 0 0 14px; box-shadow: 4px 4px 0 #151515; overflow: hidden; }
+  .cv-en { display: block; direction: ltr; text-align: right; font: 900 15px Tajawal, sans-serif; color: #C0532B; }
+  .cv-ar { display: block; font: 900 17px Tajawal, sans-serif; color: #151515; margin: 2px 0 8px; }
+  .cv-def { margin: 0; font: 700 14px/1.8 Tajawal, sans-serif; color: #23211D; }
+  .cv-stage { position: relative; height: 44px; margin: 12px 0 8px; }
+  .cv-line { position: absolute; inset-inline: 0; bottom: 0; height: 4px; background: #EFE6D5; border-radius: 99px; }
+  .cv-fill { position: absolute; bottom: 0; height: 4px; width: 0; background: #C0532B; border-radius: 99px; }
+  .cv-stepbox { min-height: 44px; margin: 10px 0 6px; font: 800 13px/1.7 Tajawal, sans-serif; color: #23211D;
+    background: #FFF9EE; border: 2px dashed #E9DFC9; border-radius: 12px; padding: 8px 10px; }
+  .cv-play { position: absolute; inset-inline-start: 14px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%;
+    border: 2.5px solid #151515; background: #F5B301; font: 900 15px Tajawal, sans-serif; cursor: pointer; box-shadow: 3px 3px 0 #151515; }
+  .cv-play:active { transform: translate(1px,1px); }
+  .cv-badge { position: absolute; inset-inline-end: 14px; bottom: 16px; font: 800 11.5px Tajawal, sans-serif; color: #6B6558; }
+  .cv-card.play .cv-fill { animation: cvFill 5s linear forwards; }
+  @keyframes cvFill { from { width: 0 } to { width: 100% } }
+</style>
+</head>
+<body data-page="concepts">
+<div class="cv-top">
+  <div class="cv-row1">
+    <b>فيديو ٥ ثواني لكل مفهوم</b>
+    <a id="cvBack" href="index.html">رجوع</a>
+  </div>
+</div>
+<div class="cv-wrap">
+  <p class="cv-intro">كل كارت بيشتغل ٥ ثواني: المصطلح، معناه، وبعدين التعريف بيتبني على الشريط. دوس ▶ في أي كارت.</p>
+  <div id="cvList"></div>
+</div>
+<script src="data.js?v=97"></script>
+<script src="glossary-data.js?v=1"></script>
+<script src="concepts.js?v=2"></script>
+</body>
+</html>
