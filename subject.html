@@ -87,6 +87,12 @@
       a.setAttribute('download', '');
       a.innerHTML = '<b>مراجعة الفاينل</b><span>١٠٠ شريحة</span>';
       head.appendChild(a);
+      var b2 = document.createElement('a');
+      b2.id = 'qfinalLink';
+      b2.className = 'summ-link';
+      b2.href = 'quality-final.html';
+      b2.innerHTML = '<b>مراجعة تفاعلية · ٨٤ سؤال</b><span>٦١ اختيار + ٢٣ صح/خطأ</span>';
+      head.appendChild(b2);
     }
     put();
   })();
