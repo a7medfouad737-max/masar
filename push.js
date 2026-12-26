@@ -8,7 +8,7 @@
   /* ---------- تشخيص (بيشتغل بس مع ?pushdebug=1) ---------- */
   var DEBUG = /[?&]pushdebug=1/.test(location.search);
   var lastErr = '';
-  var T = { sdk: '—', cb: false, initStart: false, initEnd: false, swScope: '', swActive: null };
+  var T = { sdk: '—', cb: false, initStart: false, initEnd: false, swScope: '', swActive: null, subCheck: '—' };
   window.__swCalls = window.__swCalls || [];
   if (DEBUG) {
     try {
@@ -140,9 +140,39 @@
     optInNow();
   }
 
+  /* تأكد إن فيه service worker متسجل قبل الاشتراك (بيغطي حالة ما الإذن يتقبل في نفس الجلسة) */
+  function ensureSW() {
+    return new Promise(function (resolve) {
+      try {
+        if (!('serviceWorker' in navigator)) return resolve(false);
+        navigator.serviceWorker.getRegistration(basePath()).then(function (r) {
+          if (r && (r.active || r.installing || r.waiting)) return resolve(true);
+          navigator.serviceWorker.register(basePath() + 'sw.js?appId=' + APP_ID + '&sdkVersion=160902', { scope: basePath() })
+            .then(function () { resolve(true); })
+            .catch(function (e) { lastErr = 'تسجيل الـSW فشل: ' + String((e && e.message) || e).slice(0, 120); resolve(false); });
+        }).catch(function () { resolve(false); });
+      } catch (e) { resolve(false); }
+    });
+  }
+
+  /* إعادة تسجيل: بيفصل الاشتراك وبيرجع يوصله، عشان السيرفر يعرف الجهاز من جديد */
+  function resync() {
+    return new Promise(function (resolve) {
+      whenReady(async function (OneSignal) {
+        try { await OneSignal.User.PushSubscription.optOut(); } catch (e) { }
+        await new Promise(function (r) { setTimeout(r, 1500); });
+        try { await OneSignal.User.PushSubscription.optIn(); } catch (e) { }
+        for (var k = 0; k < 8 && !sub().ok; k++) { await new Promise(function (r) { setTimeout(r, 700); }); }
+        render();
+        resolve(sub().ok);
+      });
+    });
+  }
+
   function optInNow() {
     return new Promise(function (resolve) {
       whenReady(async function (OneSignal) {
+        await ensureSW();
         try {
           await OneSignal.User.PushSubscription.optIn();
         } catch (e) { lastErr = String((e && e.message) || e).slice(0, 160); }
@@ -165,6 +195,7 @@
         try {
           var ok = await OneSignal.Notifications.requestPermission();
           if (ok) {
+            await ensureSW();
             try { await OneSignal.User.PushSubscription.optIn(); } catch (e) { }
             for (var k = 0; k < 6 && !sub().ok; k++) {
               await new Promise(function (r) { setTimeout(r, 700); });
@@ -417,6 +448,21 @@
     chip.className = 'n-state ' + cls;
   }
 
+  /* هل المتصفح نفسه عنده PushSubscription؟ (بيبان في سطر التشخيص) */
+  function probeSub() {
+    try {
+      if (!('serviceWorker' in navigator) || !navigator.serviceWorker.getRegistration) return;
+      navigator.serviceWorker.getRegistration(basePath()).then(function (r) {
+        if (!r || !r.pushManager) { T.subCheck = 'مفيش SW'; return; }
+        r.pushManager.getSubscription().then(function (sub) {
+          T.subCheck = sub ? 'موجود' : 'مفيش';
+          var el = document.getElementById('pushDiag');
+          if (el) showDiag();
+        }).catch(function (e) { T.subCheck = 'خطأ: ' + String((e && e.message) || e).slice(0, 40); });
+      }).catch(function () { });
+    } catch (e) { }
+  }
+
   function readSW() {
     try {
       navigator.serviceWorker.getRegistration().then(function (r) {
@@ -438,6 +484,7 @@
       ' · SDK ' + T.sdk + ' · كولباك ' + (T.cb ? 'أيوه' : 'لأ') +
       ' · init ' + (T.initEnd ? 'خلص' : T.initStart ? 'بدأ' : 'ما بدأش') +
       ' · SW ' + (T.swScope ? T.swScope.replace(location.origin, '') + (T.swActive ? ' active' : ' مش active') : 'مفيش') +
+      ' · اشتراك المتصفح ' + T.subCheck +
       (lastErr ? ' · آخر خطأ: ' + lastErr : '');
     var el = document.getElementById('pushDiag');
     if (!el) {
@@ -449,11 +496,18 @@
       el.style.cssText = 'font:600 10.5px/1.7 inherit;color:#8A8AA0;margin:6px 2px 0;direction:rtl;word-break:break-word';
       h.el.insertAdjacentElement(h.pos === 'afterbegin' ? 'afterbegin' : 'beforebegin', el);
     }
-    el.textContent = txt;
+    el.innerHTML = '<span>' + txt + '</span>';
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = 'إعادة التسجيل';
+    b.style.cssText = 'margin-inline-start:8px;border:0;background:none;color:var(--terra,#F2762E);font:inherit;font-weight:800;text-decoration:underline;cursor:pointer;padding:0';
+    b.onclick = function () { b.disabled = true; b.textContent = 'بنعيد التسجيل…'; resync().then(function () { b.disabled = false; b.textContent = 'إعادة التسجيل'; }); };
+    el.appendChild(b);
   }
 
   function render() {
     readSW();
+    probeSub();
     var p = rawPermission();
     var st = sub();
     var card = document.getElementById('pushCard');
@@ -500,6 +554,7 @@
       return { ready: ready, permission: rawPermission(), subscribed: st.ok, optedIn: st.optedIn, id: st.id };
     },
     optIn: optInNow,
+    resync: resync,
     trace: function () { return T; },
     diag: function () {
       var st = sub();
