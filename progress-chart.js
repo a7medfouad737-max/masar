@@ -109,7 +109,9 @@
   (function wait() {
     var host = document.getElementById('pbody');
     if (host && host.children.length) { mount(); return; }
-    if (tries++ < 60) setTimeout(wait, 150);
+    if (tries++ < 20) { setTimeout(wait, 150); return; }
+    /* صفحة فاضية (أو المحتوى اتأخر) — بنحط الكارت برضه */
+    if (host) mount();
   })();
   window.MASAR_PC = mount;
 })();
