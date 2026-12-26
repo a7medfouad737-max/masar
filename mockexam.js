@@ -14,6 +14,13 @@
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function mmss(s) { s = Math.max(0, s); return pad(Math.floor(s / 60)) + ':' + pad(s % 60); }
+  function isLatin(t) { return /[A-Za-z]/.test(String(t || '')); }
+  function bdi(t, ltr) {
+    var b = document.createElement('bdi');
+    if (ltr) b.setAttribute('dir', 'ltr');
+    b.textContent = t == null ? '' : t;
+    return b;
+  }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function host() { return document.getElementById('mxHost'); }
@@ -137,17 +144,29 @@
     h.appendChild(head);
 
     var card = el('div', 'card');
-    var qt = el('div', 'q', q.q);
-    if (q.qAr && q.qAr !== q.q) { var sp = el('span', 'ar', q.qAr); qt.appendChild(sp); }
+    var qt = el('div', 'q');
+    var ltrQ = isLatin(q.q) && !isLatin(q.qAr);
+    qt.appendChild(bdi(q.q, ltrQ));
+    if (ltrQ && q.qAr && q.qAr !== q.q) {
+      var sp = el('span', 'ar');
+      sp.appendChild(bdi(q.qAr, false));
+      qt.appendChild(sp);
+    }
     card.appendChild(qt);
 
     var opts = el('div', 'opts');
     q.opts.forEach(function (o, j) {
       var b = el('button', 'opt' + (state.ans[state.i] === j ? ' on' : ''));
       b.appendChild(el('span', 'k', ['أ', 'ب', 'ج', 'د'][j] || ar(j + 1)));
-      var txt = el('span', null, o);
+      var ltrO = isLatin(o) && !isLatin((q.optAr || [])[j]);
+      var txt = el('span');
+      txt.appendChild(bdi(o, ltrO));
       var oa = (q.optAr || [])[j];
-      if (oa && oa !== o) txt.appendChild(el('span', 'ar', oa));
+      if (ltrO && oa && oa !== o) {
+        var oas = el('span', 'ar');
+        oas.appendChild(bdi(oa, false));
+        txt.appendChild(oas);
+      }
       b.appendChild(txt);
       b.onclick = function () { state.ans[state.i] = j; render(); };
       opts.appendChild(b);
@@ -213,10 +232,18 @@
       r.appendChild(el('div', 'lbl', 'راجع الغلط (' + ar(wrong.length) + ')'));
       wrong.forEach(function (w, n) {
         var box = el('div', 'rev');
-        box.appendChild(el('div', 'rq', ar(n + 1) + '. ' + w.q.q));
-        if (w.q.qAr && w.q.qAr !== w.q.q) box.appendChild(el('div', 'bad', w.q.qAr));
-        box.appendChild(el('div', 'bad', 'إجابتك: ' + (w.q.opts[w.a] || '—')));
-        box.appendChild(el('div', 'good', 'الصح: ' + w.q.opts[w.q.a]));
+        var rq = el('div', 'rq');
+        rq.appendChild(document.createTextNode(ar(n + 1) + '. '));
+        rq.appendChild(bdi(w.q.q, isLatin(w.q.q)));
+        box.appendChild(rq);
+        var mine = el('div', 'bad');
+        mine.appendChild(document.createTextNode('إجابتك: '));
+        mine.appendChild(bdi(w.q.opts[w.a] || '—', isLatin(w.q.opts[w.a])));
+        box.appendChild(mine);
+        var right = el('div', 'good');
+        right.appendChild(document.createTextNode('الصح: '));
+        right.appendChild(bdi(w.q.opts[w.q.a], isLatin(w.q.opts[w.q.a])));
+        box.appendChild(right);
         var link = el('a', 'hint', 'افتح المحاضرة: ' + w.q.lesson);
         link.href = 'lesson.html?id=' + encodeURIComponent(w.q.lesson);
         link.style.display = 'block'; link.style.textDecoration = 'underline';
