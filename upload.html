@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ارفع ملف → ملخص وأسئلة وخريطة · مسار</title>
+<meta name="theme-color" content="#FFF7E6">
+<meta name="color-scheme" content="light only">
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=36">
+<style>
+  body { background: #FFFDF8; }
+  .up-top { position: sticky; top: 0; z-index: 6; background: #fff; border-bottom: 2px solid #E6DFD2; padding: 10px 12px; }
+  .up-row1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .up-row1 b { font-size: 15.5px; color: #151515; }
+  .up-row1 a { background: #1F1F1F; color: #fff; font-size: 13.5px; font-weight: 700; border-radius: 999px; padding: 8px 14px; text-decoration: none; white-space: nowrap; }
+  .up-wrap { padding: 12px 12px 60px; max-width: 640px; margin: 0 auto; }
+  .up-drop { display: block; border: 3px dashed #D9C9A6; border-radius: 18px; background: #FFF9EE; padding: 22px 16px; text-align: center; cursor: pointer; }
+  .up-drop b { display: block; font: 900 16px Tajawal, sans-serif; color: #151515; margin-bottom: 6px; }
+  .up-drop span { font: 600 12.5px Tajawal, sans-serif; color: #6B6558; line-height: 1.6; }
+  .up-drop input { display: none; }
+  .up-status { margin: 12px 0 0; font: 700 13px Tajawal, sans-serif; color: #6B6558; }
+  .up-bar { height: 8px; border-radius: 99px; background: #EFE6D5; overflow: hidden; margin-top: 8px; }
+  .up-bar i { display: block; height: 100%; width: 0; background: #C0532B; transition: width .25s; }
+  .up-card { background: #fff; border: 2px solid #E6DFD2; border-radius: 16px; padding: 14px; margin: 14px 0 0; }
+  .up-card h3 { margin: 0 0 8px; font: 900 15px Tajawal, sans-serif; color: #C0532B; }
+  .up-card p, .up-card li { font: 600 14px/1.75 Tajawal, sans-serif; color: #23211D; }
+  .up-card ul { margin: 0; padding-inline-start: 20px; }
+  .up-q { border-top: 2px dashed #EFE6D5; padding-top: 10px; margin-top: 10px; }
+  .up-q b { display: block; font: 800 14px/1.6 Tajawal, sans-serif; }
+  .up-q ol { margin: 6px 0 0; padding-inline-start: 20px; }
+  .up-q .ok { color: #1F6F4A; font-weight: 800; }
+  .up-mm { font: 700 13.5px/1.8 Tajawal, sans-serif; }
+  .up-mm .b { background: #FFF3D6; border: 2px solid #151515; border-radius: 10px; padding: 4px 10px; display: inline-block; margin: 6px 0; font-weight: 900; }
+  .up-mm ul { margin: 2px 0 8px; padding-inline-start: 20px; }
+  .up-btns { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .up-btns button { border: 2.5px solid #151515; border-radius: 12px; background: #F5B301; color: #151515; font: 800 13px Tajawal, sans-serif; padding: 10px 14px; cursor: pointer; box-shadow: 3px 3px 0 #151515; }
+  .up-btns button.ghost { background: #fff; }
+  .up-err { background: #FDECEC; border-color: #B23A48; color: #B23A48; }
+</style>
+</head>
+<body data-page="upload">
+<div class="up-top">
+  <div class="up-row1">
+    <b>ارفع ملف → ملخص وأسئلة وخريطة</b>
+    <a href="index.html">رجوع</a>
+  </div>
+</div>
+<div class="up-wrap">
+  <label class="up-drop">
+    <b>اختار ملف PDF من جهازك</b>
+    <span>بنقرا النص اللي جوه الملف (مش الصور)، ونعملك منه: ملخص نقاط، ٨ أسئلة اختيار من متعدد، وخريطة ذهنية. الملف نفسه مبيطلعش من جهازك — النص بس هو اللي بيتبعت.</span>
+    <input id="upFile" type="file" accept="application/pdf">
+  </label>
+  <p class="up-status" id="upStatus">مستني الملف…</p>
+  <div class="up-bar"><i id="upBar"></i></div>
+  <div id="upOut"></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="upload.js?v=1"></script>
+</body>
+</html>
