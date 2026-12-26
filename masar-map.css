@@ -2,61 +2,77 @@
 
 /* ---------- خريطة الجزر ---------- */
 .islemap{
-  position:relative;margin:14px 0 6px;padding:12px 12px 6px;
-  border:3px solid var(--line,#151515);border-radius:22px;
+  position:relative;margin:14px 0 10px;padding:14px 12px 8px;
+  border:1.5px solid rgba(21,21,21,.5);border-radius:22px;
   background:
-    radial-gradient(circle at 12% 5%, rgba(255,209,102,.30), transparent 44%),
-    radial-gradient(circle at 88% 96%, rgba(46,196,182,.20), transparent 46%),
+    radial-gradient(circle at 12% 4%, rgba(255,209,102,.26), transparent 44%),
+    radial-gradient(circle at 88% 97%, rgba(46,196,182,.18), transparent 46%),
     #FFFDF5;
-  box-shadow:6px 6px 0 var(--line,#151515);
+  box-shadow:0 8px 22px rgba(21,21,21,.07);
   overflow:hidden;
 }
 .islemap:before{
   content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:radial-gradient(rgba(21,21,21,.07) 1.4px, transparent 1.5px);
+  background-image:radial-gradient(rgba(21,21,21,.06) 1.4px, transparent 1.5px);
   background-size:18px 18px;
 }
-.im-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.im-head b{font-family:'Cairo',sans-serif;font-weight:900;font-size:15px}
-.im-head span{font-size:10.5px;font-weight:800;color:var(--ink-soft,#5B554E)}
-.im-bar{position:relative;height:10px;border:2.5px solid var(--line,#151515);border-radius:99px;background:#fff;overflow:hidden;margin:7px 0 9px}
-.im-bar i{display:block;height:100%;background:var(--c,#2D7DD2)}
-.im-chips{position:relative;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
-.im-chip{
-  border:2.5px solid var(--line,#151515);background:#fff;border-radius:99px;padding:3px 9px;
-  font-size:10.5px;font-weight:900;font-family:'Cairo',sans-serif;color:var(--ink,#151515);
-  box-shadow:2px 2px 0 var(--line,#151515);
+.im-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.im-head b{font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;line-height:1.2}
+.im-num{display:flex;align-items:center;gap:6px;flex:none;white-space:nowrap}
+.im-num b{
+  flex:none;width:34px;height:34px;border-radius:50%;background:var(--c,#2D7DD2);color:#fff;
+  display:grid;place-items:center;font-family:'Cairo',sans-serif;font-weight:900;font-size:16px;line-height:1;
 }
-.im-chip.on{background:var(--c,#2D7DD2);color:#fff}
-.im-chip bdi{font-weight:900;opacity:.85;font-size:10px}
+.im-num span{font-size:9.5px;font-weight:800;color:var(--ink-soft,#5B554E);line-height:1.25}
+.im-bar{position:relative;height:14px;border:2px solid rgba(21,21,21,.5);border-radius:99px;background:#fff;overflow:hidden;margin:9px 0 10px}
+.im-bar i{display:block;height:100%;background:var(--c,#2D7DD2);border-radius:99px}
+.im-chips{position:relative;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
+.im-chip{
+  border:1.5px solid rgba(21,21,21,.5);background:#fff;border-radius:99px;padding:3px 10px;
+  font-size:10.5px;font-weight:900;font-family:'Cairo',sans-serif;color:var(--ink,#151515);
+}
+.im-chip.on{background:var(--c,#2D7DD2);color:#fff;border-color:transparent}
 .im-canvas{position:relative}
 .im-canvas > svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.im-row{position:relative;height:78px}
+.im-row{position:relative;height:116px}
 .isle{
-  position:absolute;width:46%;display:flex;align-items:center;gap:6px;padding:6px 8px;
-  background:#fff;border:3px solid var(--line,#151515);border-radius:20px;
-  box-shadow:4px 4px 0 var(--line,#151515);color:var(--ink,#151515);text-decoration:none;
+  position:absolute;width:48%;min-height:96px;display:flex;align-items:center;gap:7px;padding:7px 9px;
+  background:#fff;border:1.5px solid rgba(21,21,21,.5);border-radius:18px;
+  box-shadow:0 3px 10px rgba(21,21,21,.07);color:var(--ink,#151515);text-decoration:none;
 }
-.isle:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--line,#151515)}
+.isle:active{transform:translateY(1px);box-shadow:0 1px 4px rgba(21,21,21,.1)}
 .isle .n{
   order:1;flex:none;width:24px;height:24px;border-radius:50%;
-  border:2.5px solid var(--line,#151515);background:#FFF8D8;
+  border:1.5px solid rgba(21,21,21,.5);background:#FFF8D8;
   display:grid;place-items:center;font-family:'Cairo',sans-serif;font-weight:900;font-size:10.5px;
 }
 .isle .tx{order:2;flex:1;min-width:0;text-align:right}
 .isle .t{
-  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  font-size:11.5px;font-weight:900;font-family:'Cairo',sans-serif;line-height:1.22;
+  display:block;font-size:10.5px;font-weight:900;font-family:'Cairo',sans-serif;line-height:1.35;
+  max-height:4.05em;overflow:hidden;
 }
-.isle .t.ltr{direction:ltr;text-align:right}
-.isle .s{display:block;font-size:9px;font-weight:800;color:var(--ink-soft,#5B554E);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.isle .te{
+  display:block;direction:ltr;text-align:right;font-size:8px;font-weight:700;color:#7C756C;
+  line-height:1.35;max-height:2.7em;overflow:hidden;margin-top:1px;
+}
+.isle .s{display:block;font-size:9px;font-weight:800;color:var(--ink-soft,#5B554E);margin-top:3px;white-space:nowrap;overflow:hidden}
 .isle .s.now{color:var(--c,#2D7DD2);font-weight:900}
 .isle.done{background:var(--tint,rgba(45,125,210,.12))}
-.isle.done .n{background:var(--c,#2D7DD2);color:#fff}
-.isle.now{border-color:var(--c,#2D7DD2)}
-.isle .flag-unused{
-  position:absolute;top:-9px;right:12px;background:var(--c,#2D7DD2);color:#fff;
-  border:2px solid var(--line,#151515);border-radius:99px;font-size:8.5px;font-weight:900;
-  font-family:'Cairo',sans-serif;padding:1px 6px;
+.isle.done .n{background:var(--c,#2D7DD2);color:#fff;border-color:transparent}
+.isle.now{border-color:var(--c,#2D7DD2);border-width:2px}
+
+/* كروت المادة بعد الخريطة في وضع الخريطة */
+#summAfter{display:block}
+#summAfter .summ-link:first-child{margin-top:0}
+
+/* الشريط السفلي ميغطيش آخر كارت ويختفي مع النزول */
+body.s-map{padding-bottom:96px}
+body.s-map .dock{transition:transform .25s ease}
+body.s-map .dock.dock-hide{transform:translateY(180%)}
+
+@media(max-width:340px){
+  .isle{width:48%;min-height:92px;padding:6px 7px}
+  .isle .t{font-size:10px}
+  .isle .te{font-size:7.5px}
+  .im-num b{width:30px;height:30px;font-size:14px}
 }
-@media(max-width:340px){ .isle{width:47%} .isle .t{font-size:10.5px} }
