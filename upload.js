@@ -90,6 +90,7 @@
   }
 
   function run(file) {
+    var joined = '';
     $('upOut').innerHTML = '';
     status('بفتح الملف…'); bar(3);
     extract(file).then(function (r) {
@@ -113,7 +114,7 @@
         });
       });
       return chain.then(function () {
-        var joined = sums.join('\n');
+        joined = sums.join('\n');
         if (!joined) throw new Error('nosum');
         var ul = '<ul>' + joined.split('\n').filter(function (l) { return l.trim() && !/^\s*(\d+[.)]|[-*])\s*$/.test(l); })
           .slice(0, 14).map(function (l) { return '<li>' + esc(l.replace(/^\s*(\d+[.)]|[-*•])\s*/, '')) + '</li>'; }).join('') + '</ul>';
