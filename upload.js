@@ -65,13 +65,17 @@
     return parts;
   }
 
-  var SYS_SUM = 'انت مدرّس مساعد لطالب كلية. لخّص النص اللي جالك في نقاط قصيرة (٥ لـ٨ نقاط) بالعامية المصرية، ' +
-    'والمصطلحات العلمية سيبها بالإنجليزي جوه الكلام. متجيبش حاجة من برّه النص. من غير مقدمات.';
+  var SYS_SUM = 'انت مدرّس مساعد لطالب كلية. لخّص النص في ٦ لـ٨ نقاط. كل نقطة سطرين بالظبط: ' +
+    'سطر يبدأ بـ EN: وفيه المعنى بالإنجليزي في جملة قصيرة (١٢ كلمة كتير)، وسطر تحته يبدأ بـ AR: وفيه نفس المعنى ' +
+    'بالعامية المصرية. ممنوع أي كلمة إنجليزية جوه سطر الـAR، وممنوع تخلط اللغتين في نفس السطر. ' +
+    'متجيبش حاجة من برّه النص. من غير أي مقدمات ولا ترقيم.';
   var SYS_Q = 'انت مدرّس. من النص اللي جالك اعمل ٨ أسئلة اختيار من متعدد بالعامية المصرية، كل سؤال ٣ اختيارات، ' +
     'وحدد الإجابة الصح. رجّع JSON بس بالشكل ده: [{"q":"...","o":["..","..",".."],"a":0}] — من غير أي كلام تاني.';
-  var SYS_M = 'انت مدرّس. من النص اعمل خريطة ذهنية بالعامية: عنوان + ٣ لـ٥ فروع، كل فرع فيه ٢ لـ٤ نقاط قصيرة. ' +
-    'رجّع سطور بس بالشكل ده بالظبط: سطر للعنوان يبدأ بـ# ، وسطور الفروع تبدأ بـ- ، ونقاط كل فرع تبدأ بـ-- . ' +
-    'من غير أي كلام تاني ولا شرح.';
+  var SYS_M = 'انت مدرّس. من النص اعمل خريطة ذهنية. رجّع سطور بس بالشكل ده بالظبط: ' +
+    '"#EN: عنوان إنجليزي قصير" ثم "#AR: العنوان بالعربي" ثم لكل فرع "−EN: فرع إنجليزي" و"−AR: الفرع بالعربي" ' +
+    'ثم لكل نقطة "−−EN: نقطة إنجليزية قصيرة" و"−−AR: النقطة بالعربي". ' +
+    '٣ لـ٥ فروع، كل فرع ٢ لـ٤ نقاط. ممنوع أي كلمة إنجليزية جوه سطر AR، وممنوع خلط اللغتين في سطر واحد. ' +
+    'من غير أي كلام تاني.';
 
   function parseJSON(txt) {
     var s = String(txt || '');
@@ -82,32 +86,52 @@
     try { return JSON.parse(s.slice(start, end + 1)); } catch (e) { return null; }
   }
 
-  /* الخريطة بتيجي كسطور: # عنوان ، - فرع ، -- نقطة */
-  function outline(txt) {
-    var lines = String(txt || '').split('\n').map(function (l) { return l.replace(/\s+$/, ''); });
-    var title = '', out = [], branch = null;
-    lines.forEach(function (l) {
-      var t = l.replace(/^\s*[•*]\s*/, '').trim();
-      if (!t) return;
-      if (/^#{1,3}\s*/.test(t) || /^العنوان\s*[:：]/.test(t)) {
-        title = t.replace(/^#{1,3}\s*/, '').replace(/^العنوان\s*[:：]\s*/, '');
-      } else if (/^--\s*/.test(t) || /^\s{2,}[-*]\s+/.test(l)) {
-        if (branch) branch.items.push(t.replace(/^--\s*/, '').replace(/^[-*]\s*/, ''));
-      } else if (/^-\s*/.test(t) || /^\*\s+/.test(t)) {
-        branch = { t: t.replace(/^[-*]\s*/, ''), items: [] };
-        out.push(branch);
-      } else if (branch) {
-        branch.items.push(t);
-      } else if (!title) {
-        title = t;
+  /* سطور ثنائية اللغة: EN: ... ثم AR: ... */
+  function biPairs(txt) {
+    var out = [], en = null;
+    String(txt || '').split('\n').forEach(function (raw) {
+      var l = raw.replace(/^\s*[-*•\d.)]+\s*/, '').trim();
+      var m;
+      if ((m = l.match(/^EN\s*[:：]\s*(.+)$/i))) { en = m[1].trim(); }
+      else if ((m = l.match(/^AR\s*[:：]\s*(.+)$/i))) {
+        if (m[1].trim()) { out.push({ en: en || '', ar: m[1].trim() }); en = null; }
       }
     });
-    out = out.filter(function (b) { return b.items.length; });
-    if (!out.length) return null;
-    return '<div class="up-mm"><span class="b">' + esc(title || 'الخريطة') + '</span><ul>'
-      + out.map(function (b) {
-        return '<li><b>' + esc(b.t) + '</b><ul>'
-          + b.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('')
+    return out;
+  }
+  function biLi(en, ar) {
+    return '<li class="bi">' + (en ? '<bdi dir="ltr" class="bi-en">' + esc(en) + '</bdi>' : '') +
+      (ar ? '<span class="bi-ar">' + esc(ar) + '</span>' : '') + '</li>';
+  }
+
+  /* الخريطة: #EN/#AR للعنوان ، -EN/-AR للفرع ، --EN/--AR للنقطة */
+  function outline(txt) {
+    var title = { en: '', ar: '' }, branches = [], br = null, item = null;
+    String(txt || '').split('\n').forEach(function (raw) {
+      var l = raw.replace(/^\s+/, '').trim();
+      if (!l) return;
+      var m;
+      if ((m = l.match(/^#\s*(EN|AR)\s*[:：]\s*(.+)$/i))) {
+        title[m[1].toLowerCase()] = m[2].trim();
+      } else if ((m = l.match(/^--\s*(EN|AR)\s*[:：]\s*(.+)$/i))) {
+        if (!br) return;
+        if (m[1].toUpperCase() === 'EN') { item = { en: m[2].trim(), ar: '' }; br.items.push(item); }
+        else if (item) { item.ar = m[2].trim(); item = null; }
+      } else if ((m = l.match(/^-\s*(EN|AR)\s*[:：]\s*(.+)$/i))) {
+        if (m[1].toUpperCase() === 'EN') { br = { en: m[2].trim(), ar: '', items: [] }; branches.push(br); item = null; }
+        else if (br) { br.ar = m[2].trim(); }
+      }
+    });
+    branches = branches.filter(function (b) { return b.items.length; });
+    if (!branches.length) return null;
+    function head(en, ar, cls) {
+      return '<div class="' + cls + '">' + (en ? '<bdi dir="ltr">' + esc(en) + '</bdi>' : '') +
+        (ar ? '<span>' + esc(ar) + '</span>' : '') + '</div>';
+    }
+    return '<div class="up-mm">' + head(title.en, title.ar, 'b') + '<ul>'
+      + branches.map(function (b) {
+        return '<li>' + head(b.en, b.ar, 'br') + '<ul>'
+          + b.items.map(function (i) { return biLi(i.en, i.ar); }).join('')
           + '</ul></li>';
       }).join('') + '</ul></div>';
   }
@@ -147,8 +171,11 @@
       return chain.then(function () {
         joined = sums.join('\n');
         if (!joined) throw new Error('nosum');
-        var ul = '<ul>' + joined.split('\n').filter(function (l) { return l.trim() && !/^\s*(\d+[.)]|[-*])\s*$/.test(l); })
-          .slice(0, 14).map(function (l) { return '<li>' + esc(l.replace(/^\s*(\d+[.)]|[-*•])\s*/, '')) + '</li>'; }).join('') + '</ul>';
+        var pairs = biPairs(joined);
+        var ul = pairs.length
+          ? '<ul>' + pairs.slice(0, 12).map(function (p) { return biLi(p.en, p.ar); }).join('') + '</ul>'
+          : '<ul>' + joined.split('\n').filter(function (l) { return l.trim(); }).slice(0, 12)
+              .map(function (l) { return '<li>' + esc(l.replace(/^\s*(\d+[.)]|[-*•])\s*/, '')) + '</li>'; }).join('') + '</ul>';
         card('الملخص', ul);
         var copy = document.createElement('div');
         copy.className = 'up-btns';
