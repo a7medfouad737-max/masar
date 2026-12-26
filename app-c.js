@@ -11,6 +11,8 @@
   /* ---------- نسخة PDF من كل عرض ---------- */
   /* كل ملف ليه نسخة PDF جنبه في pdf/<id>.pdf، والإجابة معلّمة على طول في ملفات الأسئلة */
   const PDF_IDS = new Set(["rights-l1","rights-l2","rights-l3","rights-l4","rights-l6","rights-l7","rights-l8","rights-final-review","quality-l1","quality-l2","quality-l3","quality-l4","quality-l5","quality-l6","quality-l7","quality-l8","quality-final-review"]);
+  const PDF_PAGES = {"quality-l1": 17};
+  const PDF_NOTE = {"quality-l1": "شرح كامل ومخططات"};
   const hasPdf = f => !!(f && f.id && PDF_IDS.has(f.id));
   const pdfHref = f => 'pdf/' + encodeURIComponent(f.id) + '.pdf';
   const pdfBtnHTML = f => hasPdf(f)
@@ -638,7 +640,7 @@
         </a>
         ${hasPdf(f) ? `<a class="lec reveal" href="${pdfHref(f)}" target="_blank" rel="noopener">
           <span class="idx" style="font-size:9.5px;font-weight:800">PDF</span>
-          <span class="body"><span class="t">نسخة PDF${f.part === 'questions' ? ' — الإجابة معلّمة على طول' : ''}</span><span class="s">${ar(f.slides)} صفحة · نفس التصميم</span></span>
+          <span class="body"><span class="t">نسخة PDF${f.part === 'questions' ? ' — الإجابة معلّمة على طول' : ''}</span><span class="s">${ar(PDF_PAGES[f.id] || f.slides)} صفحة · ${PDF_NOTE[f.id] || 'نفس التصميم'}</span></span>
           <span class="go">↧</span>
         </a>` : ''}`;
       $$('#cards .card').forEach(c => c.onclick = () => {
@@ -668,7 +670,7 @@
         </a>
         ${hasPdf(f) ? `<a class="lec" href="${pdfHref(f)}" target="_blank" rel="noopener">
           <span class="idx" style="font-size:9.5px;font-weight:800">PDF</span>
-          <span class="body"><span class="t">نسخة PDF${f.part === 'questions' ? ' — الإجابة معلّمة على طول' : ''}</span><span class="s">${ar(f.slides)} صفحة · نفس التصميم</span></span>
+          <span class="body"><span class="t">نسخة PDF${f.part === 'questions' ? ' — الإجابة معلّمة على طول' : ''}</span><span class="s">${ar(PDF_PAGES[f.id] || f.slides)} صفحة · ${PDF_NOTE[f.id] || 'نفس التصميم'}</span></span>
           <span class="go">↧</span>
         </a>` : ''}`;
     }
