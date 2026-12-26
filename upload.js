@@ -69,8 +69,9 @@
     'والمصطلحات العلمية سيبها بالإنجليزي جوه الكلام. متجيبش حاجة من برّه النص. من غير مقدمات.';
   var SYS_Q = 'انت مدرّس. من النص اللي جالك اعمل ٨ أسئلة اختيار من متعدد بالعامية المصرية، كل سؤال ٣ اختيارات، ' +
     'وحدد الإجابة الصح. رجّع JSON بس بالشكل ده: [{"q":"...","o":["..","..",".."],"a":0}] — من غير أي كلام تاني.';
-  var SYS_M = 'انت مدرّس. من النص اعمل خريطة ذهنية: عنوان + ٣ لـ٥ فروع، كل فرع فيه ٢ لـ٤ نقاط قصيرة. ' +
-    'رجّع JSON بس بالشكل: {"t":"العنوان","b":[{"t":"الفرع","i":["نقطة","نقطة"]}]} — من غير أي كلام تاني.';
+  var SYS_M = 'انت مدرّس. من النص اعمل خريطة ذهنية بالعامية: عنوان + ٣ لـ٥ فروع، كل فرع فيه ٢ لـ٤ نقاط قصيرة. ' +
+    'رجّع سطور بس بالشكل ده بالظبط: سطر للعنوان يبدأ بـ# ، وسطور الفروع تبدأ بـ- ، ونقاط كل فرع تبدأ بـ-- . ' +
+    'من غير أي كلام تاني ولا شرح.';
 
   function parseJSON(txt) {
     var s = String(txt || '');
@@ -79,6 +80,36 @@
     var end = Math.max(s.lastIndexOf(']'), s.lastIndexOf('}'));
     if (start < 0 || end <= start) return null;
     try { return JSON.parse(s.slice(start, end + 1)); } catch (e) { return null; }
+  }
+
+  /* الخريطة بتيجي كسطور: # عنوان ، - فرع ، -- نقطة */
+  function outline(txt) {
+    var lines = String(txt || '').split('\n').map(function (l) { return l.replace(/\s+$/, ''); });
+    var title = '', out = [], branch = null;
+    lines.forEach(function (l) {
+      var t = l.replace(/^\s*[•*]\s*/, '').trim();
+      if (!t) return;
+      if (/^#{1,3}\s*/.test(t) || /^العنوان\s*[:：]/.test(t)) {
+        title = t.replace(/^#{1,3}\s*/, '').replace(/^العنوان\s*[:：]\s*/, '');
+      } else if (/^--\s*/.test(t) || /^\s{2,}[-*]\s+/.test(l)) {
+        if (branch) branch.items.push(t.replace(/^--\s*/, '').replace(/^[-*]\s*/, ''));
+      } else if (/^-\s*/.test(t) || /^\*\s+/.test(t)) {
+        branch = { t: t.replace(/^[-*]\s*/, ''), items: [] };
+        out.push(branch);
+      } else if (branch) {
+        branch.items.push(t);
+      } else if (!title) {
+        title = t;
+      }
+    });
+    out = out.filter(function (b) { return b.items.length; });
+    if (!out.length) return null;
+    return '<div class="up-mm"><span class="b">' + esc(title || 'الخريطة') + '</span><ul>'
+      + out.map(function (b) {
+        return '<li><b>' + esc(b.t) + '</b><ul>'
+          + b.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('')
+          + '</ul></li>';
+      }).join('') + '</ul></div>';
   }
 
   function card(title, inner, cls) {
@@ -148,15 +179,9 @@
         return ask('النص:\n\n' + joined.slice(0, 9000) + '\n\nاعمل الخريطة الذهنية.', SYS_M)
           .then(function (m) { return { m: m }; })['catch'](function () { return { m: null }; });
       }).then(function (res) {
-        var mm = parseJSON(res.m);
-        if (mm && mm.b) {
-          var html = '<div class="up-mm"><span class="b">' + esc(mm.t || 'الخريطة') + '</span><ul>'
-            + mm.b.map(function (br) {
-              return '<li><b>' + esc(br.t || '') + '</b><ul>'
-                + (br.i || []).map(function (it) { return '<li>' + esc(it) + '</li>'; }).join('')
-                + '</ul></li>';
-            }).join('') + '</ul></div>';
-          card('الخريطة الذهنية', html);
+        var mm = outline(res.m);
+        if (mm) {
+          card('الخريطة الذهنية', mm);
         } else {
           card('الخريطة الذهنية', '<p>مش عارف أطلع خريطة من الملف ده دلوقتي — جرّب تاني.</p>');
         }
