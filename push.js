@@ -395,6 +395,22 @@
     try { if (sessionStorage.getItem('masar.push.hide') === '1' && page !== 'alerts') card.remove(); } catch (e) { }
   }
 
+  /* ---------- شريحة الحالة في صفحة التنبيهات: من الاشتراك الحقيقي ---------- */
+  function syncChip() {
+    var page = document.body && document.body.dataset ? document.body.dataset.page : '';
+    if (page !== 'alerts') return;
+    var chip = document.querySelector('#nbody .n-state');
+    if (!chip) return;
+    var st = sub(), p = rawPermission(), txt, cls;
+    if (p === 'unsupported') { txt = 'مش مدعوم'; cls = 'n-no'; }
+    else if (p === 'denied') { txt = 'مرفوض'; cls = 'n-no'; }
+    else if (st.ok) { txt = 'مفعّل'; cls = 'n-ok'; }
+    else if (p === 'granted') { txt = 'مش مفعّل'; cls = 'n-no'; }
+    else { txt = 'مش متسأل'; cls = 'n-mid'; }
+    chip.textContent = txt;
+    chip.className = 'n-state ' + cls;
+  }
+
   function showDiag() {
     var page = document.body && document.body.dataset ? document.body.dataset.page : '';
     if (page !== 'alerts') return;
@@ -427,16 +443,18 @@
     if (p === 'granted' && st.ok) { if (card) card.remove(); showOK(); return; }
     if (okEl) okEl.remove();
 
-    if (p === 'denied') { renderCard('denied'); showDiag(); return; }
+    if (p === 'denied') { renderCard('denied'); showDiag(); syncChip(); return; }
     if (p === 'granted') {
       if (st.known && st.optedIn === false) { renderCard('off'); return; }
       autoOptIn();
       renderCard('pending');
       showDiag();
+      syncChip();
       return;
     }
     renderCard('ask');
     showDiag();
+    syncChip();
   }
 
   function boot() {
