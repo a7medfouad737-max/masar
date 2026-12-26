@@ -32,11 +32,11 @@
     }
     if (terms.length) {
       add(link('fcLink', 'flashcards.html?subject=' + sub, 'كروت مراجعة',
-        ar(terms.length) + ' كارت · تكرار بعد ١ و٣ و٧ يوم'));
+        ar(terms.length) + ' كارت · تكرار ١/٣/٧ يوم'));
     }
     if (terms.length || hasSumm) {
       add(link('rsLink', 'review-sheet.html?subject=' + sub, 'ورقة مراجعة',
-        'ملخص ومصطلحات · حفظ PDF أو طباعة'));
+        'ملخص ومصطلحات · طباعة'));
     }
   }
   put();
