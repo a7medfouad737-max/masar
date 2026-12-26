@@ -8,6 +8,7 @@
   /* ---------- تشخيص (بيشتغل بس مع ?pushdebug=1) ---------- */
   var DEBUG = /[?&]pushdebug=1/.test(location.search);
   var lastErr = '';
+  var T = { sdk: '—', cb: false, initStart: false, initEnd: false, swScope: '', swActive: null };
   window.__swCalls = window.__swCalls || [];
   if (DEBUG) {
     try {
@@ -59,6 +60,8 @@
     sc.src = SDK_SRC;
     sc.defer = true;
     sc.setAttribute('data-onesignal', '1');
+    sc.onload = function () { T.sdk = 'اتحمّل'; };
+    sc.onerror = function () { T.sdk = 'فشل'; lastErr = 'SDK ما اتحمّلش'; render(); };
     document.head.appendChild(sc);
   }
 
@@ -67,8 +70,10 @@
   var waiters = [];
 
   window.OneSignalDeferred.push(async function (OneSignal) {
+    T.cb = true;
     try {
       if (DEBUG) { try { OneSignal.Debug.setLogLevel('trace'); } catch (e) { } }
+      T.initStart = true;
       await OneSignal.init({
         appId: APP_ID,
         safari_web_id: SAFARI_ID,
@@ -81,6 +86,7 @@
       /* مفيش أي برومبت تلقائي — الإذن بيطلب من زرار المستخدم بس */
       try { OneSignal.Slidedown && OneSignal.Slidedown.close && OneSignal.Slidedown.close(); } catch (e) { }
     } catch (e) { }
+    T.initEnd = true;
     OS = OneSignal;
     ready = true;
     try {
@@ -411,12 +417,27 @@
     chip.className = 'n-state ' + cls;
   }
 
+  function readSW() {
+    try {
+      navigator.serviceWorker.getRegistration().then(function (r) {
+        if (!r) { T.swScope = ''; T.swActive = null; return; }
+        T.swScope = r.scope;
+        T.swActive = !!r.active;
+        var el = document.getElementById('pushDiag');
+        if (el) showDiag();
+      }).catch(function () { });
+    } catch (e) { }
+  }
+
   function showDiag() {
     var page = document.body && document.body.dataset ? document.body.dataset.page : '';
     if (page !== 'alerts') return;
     var st = sub();
     var txt = 'تشخيص: إذن ' + rawPermission() + ' · مشترك ' + (st.ok ? 'أيوه' : 'لأ') +
       ' · optedIn ' + String(st.optedIn) + ' · id ' + (st.id ? st.id.slice(0, 8) : '—') +
+      ' · SDK ' + T.sdk + ' · كولباك ' + (T.cb ? 'أيوه' : 'لأ') +
+      ' · init ' + (T.initEnd ? 'خلص' : T.initStart ? 'بدأ' : 'ما بدأش') +
+      ' · SW ' + (T.swScope ? T.swScope.replace(location.origin, '') + (T.swActive ? ' active' : ' مش active') : 'مفيش') +
       (lastErr ? ' · آخر خطأ: ' + lastErr : '');
     var el = document.getElementById('pushDiag');
     if (!el) {
@@ -432,6 +453,7 @@
   }
 
   function render() {
+    readSW();
     var p = rawPermission();
     var st = sub();
     var card = document.getElementById('pushCard');
@@ -459,6 +481,12 @@
 
   function boot() {
     render();
+    /* لو التهيئة علّقت، منسيبش الزرار بيلف للأبد */
+    setTimeout(function () {
+      if (ready) return;
+      lastErr = lastErr || 'init علّق' + (T.cb ? ' (الكولباك اشتغل)' : ' (الكولباك ما اشتغلش)');
+      render();
+    }, 15000);
     setTimeout(function () { try { openModal(); } catch (e) { } }, 1500);
     /* لو المستخدم سمح من بره (إعدادات المتصفح) */
     document.addEventListener('visibilitychange', function () { if (!document.hidden) render(); });
@@ -472,6 +500,7 @@
       return { ready: ready, permission: rawPermission(), subscribed: st.ok, optedIn: st.optedIn, id: st.id };
     },
     optIn: optInNow,
+    trace: function () { return T; },
     diag: function () {
       var st = sub();
       return { permission: rawPermission(), subscribed: st.ok, optedIn: st.optedIn, id: st.id, lastErr: lastErr, swCalls: window.__swCalls };
