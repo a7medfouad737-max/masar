@@ -40,6 +40,7 @@
 <script src="recent.js?v=2"></script>
 <script src="summaries-data.js?v=9"></script>
 <script src="glossary-data.js?v=1"></script>
+<script src="quality-final.js?v=1"></script>
 <script src="app-c.js?v=60"></script>
 <script src="notify.js?v=2"></script>
 <script src="phase4.js?v=2"></script>
@@ -69,33 +70,6 @@
     put();
   })();
 </script>
-<script>
-  /* لينك «مراجعة الفاينل» على صفحة مادة الجودة */
-  (function () {
-    var m = location.search.match(/[?&]subject=([^&]+)/);
-    var sub = m ? decodeURIComponent(m[1]) : '';
-    if (sub !== 'quality') return;
-    var tries = 0;
-    function put() {
-      var head = document.getElementById('shead');
-      if (!head || !head.querySelector('.summ-link')) { if (tries++ < 40) return setTimeout(put, 150); }
-      if (!head || document.getElementById('finrevLink')) return;
-      var a = document.createElement('a');
-      a.id = 'finrevLink';
-      a.className = 'summ-link';
-      a.href = 'quality-final-review.pptx';
-      a.setAttribute('download', '');
-      a.innerHTML = '<b>مراجعة الفاينل</b><span>١٠٠ شريحة</span>';
-      head.appendChild(a);
-      var b2 = document.createElement('a');
-      b2.id = 'qfinalLink';
-      b2.className = 'summ-link';
-      b2.href = 'quality-final.html';
-      b2.innerHTML = '<b>مراجعة تفاعلية · ٨٤ سؤال</b><span>٦١ اختيار + ٢٣ صح/خطأ</span>';
-      head.appendChild(b2);
-    }
-    put();
-  })();
-</script>
+
 </body>
 </html>
