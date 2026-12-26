@@ -32,13 +32,13 @@
 
   function build() {
     var S = load();
-    var SUBJECTS = window.SUBJECTS || [];
-    var FILES = window.FILES || [];
+    var SUBJ = (typeof SUBJECTS !== 'undefined' && SUBJECTS) ? SUBJECTS : (window.SUBJECTS || []);
+    var ALLF = (typeof FILES !== 'undefined' && FILES) ? FILES : (window.FILES || []);
     var done = S.done || {}, quiz = S.quiz || {}, visits = S.visits || [];
-    if (!SUBJECTS.length) return null;
+    if (!SUBJ.length) return null;
 
-    var rows = SUBJECTS.map(function (s) {
-      var fs = FILES.filter(function (f) { return f.subject === s.id; });
+    var rows = SUBJ.map(function (s) {
+      var fs = ALLF.filter(function (f) { return f.subject === s.id; });
       if (!fs.length) return null;
       var d = fs.filter(function (f) { return done[f.id]; }).length;
       var pct = Math.round(d / fs.length * 100);
