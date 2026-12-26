@@ -82,7 +82,7 @@
 
     return '<div class="pc-card">'
       + '<div class="pc-h"><b>رسم التقدّم</b><span>من بياناتك على الجهاز ده</span></div>'
-      + line('كل المواد', totalAll ? Math.round(totalDone / totalAll * 100) : 0, '#1F6F4A', ar(totalDone) + '/' + ar(totalAll))
+      + line('كل المواد', totalAll ? Math.round(totalDone / totalAll * 100) : 0, '#1F6F4A', ar(totalDone) + ' من ' + ar(totalAll))
       + bars
       + '<div class="pc-legend"><span>متوسط الكويزات: <b><bdi dir="ltr">' + ar(quizAvg) + '٪</bdi></b></span>'
       + '<span>سلسلة الأيام: <b>' + (streak ? ar(streak) + ' يوم' : 'لسه') + '</b></span></div>'
