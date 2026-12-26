@@ -69,5 +69,27 @@
     put();
   })();
 </script>
+<script>
+  /* لينك «مراجعة الفاينل» على صفحة مادة الجودة */
+  (function () {
+    var m = location.search.match(/[?&]subject=([^&]+)/);
+    var sub = m ? decodeURIComponent(m[1]) : '';
+    if (sub !== 'quality') return;
+    var tries = 0;
+    function put() {
+      var head = document.getElementById('shead');
+      if (!head || !head.querySelector('.summ-link')) { if (tries++ < 40) return setTimeout(put, 150); }
+      if (!head || document.getElementById('finrevLink')) return;
+      var a = document.createElement('a');
+      a.id = 'finrevLink';
+      a.className = 'summ-link';
+      a.href = 'quality-final-review.pptx';
+      a.setAttribute('download', '');
+      a.innerHTML = '<b>مراجعة الفاينل — ١٠٠ شريحة</b><span>تحميل الملف</span>';
+      head.appendChild(a);
+    }
+    put();
+  })();
+</script>
 </body>
 </html>
