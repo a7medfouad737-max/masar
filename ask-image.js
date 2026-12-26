@@ -32,8 +32,15 @@
           return String(x);
         }).join('\n');
       }
-      var t = document.getElementById('ltitle') || document.querySelector('h1');
-      if (t) out = t.textContent.trim() + '\n' + out;
+      if (!out) {
+        var T = (window.MASAR_TERMS || []).filter(function (t) { return id ? t.id === id : false; });
+        out = T.slice(0, 80).map(function (t) {
+          return (t.en || '') + (t.ar ? ' — ' + t.ar : '') + (t.def ? ': ' + t.def : '');
+        }).join('\n');
+      }
+      /* عنوان المحاضرة بس، ومش بنستخدم h1 لأن h1 في الصفحات التانية اسم الموقع «مسار» */
+      var t = document.getElementById('ltitle');
+      if (t && out) out = t.textContent.trim() + '\n' + out;
     } catch (e) {}
     return out.slice(0, 12000);
   }
