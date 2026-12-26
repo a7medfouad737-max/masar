@@ -4,45 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>الخريطة الذهنية · مسار</title>
-<meta name="theme-color" content="#FFF7E6">
-<link rel="stylesheet" href="styles.css?v=96">
-<link rel="stylesheet" href="styles-c.css?v=35">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="mind-map.html">
+<script>
+/* الصفحة القديمة — بتحوّل على الخريطة الذهنية الجديدة بنفس رقم المحاضرة */
+(function () {
+  var q = location.search || '';
+  var m = q.match(/[?&]id=([^&]+)/);
+  var id = m ? decodeURIComponent(m[1]) : '';
+  var to = 'mind-map.html' + (id ? '?id=' + encodeURIComponent(id) : '') + (location.hash || '');
+  location.replace(to);
+})();
+</script>
+<meta http-equiv="refresh" content="0;url=mind-map.html">
 <style>
-  body { background: #FFFDF8; }
-  .mm-top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 12px; background: #fff; border-bottom: 2px solid #E6DFD2; }
-  .mm-top b { font-size: 16px; color: #151515; }
-  .mm-top .row { display: flex; gap: 6px; align-items: center; }
-  .mm-top a, .mm-top button { font-family: inherit; font-size: 14px; font-weight: 700; border-radius: 999px; padding: 8px 14px; text-decoration: none; }
-  .mm-top a { background: #1F1F1F; color: #fff; }
-  .mm-top .mm-all { background: #fff; color: #1F1F1F; border: 2px solid #1F1F1F; font-size: 13.5px; font-weight: 700; padding: 8px 12px; white-space: nowrap; }
-  .mm-scroll { padding: 12px 12px 30px; }
-  #mmHost { max-width: 620px; margin: 0 auto; }
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:#FFFDF8;color:#23235B;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;text-align:center}
+  .box{padding:28px 20px}
+  a{display:inline-block;margin-top:14px;background:#C4562E;color:#fff;text-decoration:none;
+    font-weight:800;padding:12px 22px;border-radius:14px}
 </style>
 </head>
 <body>
-<div class="mm-top">
-  <b id="mmTitle">الخريطة الذهنية</b>
-  <div class="row">
-    <button type="button" id="mmAll" class="mm-all">افتح الكل</button>
-    <a id="mmBack" href="index.html">رجوع</a>
+  <div class="box">
+    <p style="font-size:17px;font-weight:800;margin:0">بننقلك على الخريطة الذهنية الجديدة…</p>
+    <a href="mind-map.html">افتح الخريطة الذهنية</a>
   </div>
-</div>
-<div class="mm-scroll"><div id="mmHost"></div></div>
-<script src="data.js?v=97"></script>
-<script src="quality-quiz.js?v=2"></script>
-<script src="quality-detail.js?v=15"></script>
-<script src="mindmap.js?v=12"></script>
-<script>
-  (function () {
-    var q = location.search.match(/[?&]id=([^&]+)/);
-    var id = q ? decodeURIComponent(q[1]) : '';
-    var f = (typeof FILES !== 'undefined') ? FILES.filter(function (x) { return x.id === id; })[0] : null;
-    if (f) {
-      document.title = 'الخريطة الذهنية · ' + f.title;
-      document.getElementById('mmTitle').textContent = f.title;
-      document.getElementById('mmBack').href = 'lesson.html?subject=' + f.subject + '&id=' + f.id;
-    }
-  })();
-</script>
 </body>
 </html>
