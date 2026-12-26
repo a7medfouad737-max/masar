@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<title>المزايا · مسار</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<style>
+  .ft-hero{margin:6px 0 16px}
+  .ft-hero h1{margin:0 0 6px;font-size:24px;color:var(--ink)}
+  .ft-hero p{margin:0;font-size:13.5px;font-weight:600;color:var(--ink-soft);line-height:1.8}
+  .ft-grid{display:grid;grid-template-columns:1fr;gap:10px}
+  @media(min-width:620px){.ft-grid{grid-template-columns:1fr 1fr}}
+  .ft-card{background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:14px}
+  .ft-top{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+  .ft-ico{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:flex;align-items:center;
+    justify-content:center;background:#FFF1E3;color:var(--terra);font-size:17px}
+  .ft-top b{font-size:14.5px;font-weight:800;color:var(--ink)}
+  .ft-card p{margin:0 0 6px;font-size:12.5px;font-weight:600;color:var(--ink-soft);line-height:1.85}
+  .ft-card p.how{color:var(--ink)}
+  .ft-card p.how span{color:var(--terra);font-weight:800}
+  .ft-card a{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:800;color:var(--terra);text-decoration:none}
+  .ft-note{margin:18px 0 0;font-size:11.5px;font-weight:600;color:var(--ink-soft);line-height:1.8}
+</style>
+</head>
+<body data-page="features">
+<div class="wrap">
+  <section id="fthead"></section>
+  <div id="ftbody"></div>
+</div>
+<script src="data.js?v=97"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=5"></script>
+<script src="app-c.js?v=62"></script>
+<script>
+(function () {
+  'use strict';
+  var F = [
+    { i: '▤', t: 'المواد والمحاضرات', w: '٨ مواد، ٤٣ محاضرة و١٠ سكشن و١١ بنك أسئلة، بنفس ترتيب الكلية.', h: 'افتح أي مادة من الرئيسية وشوف محاضراتها.', l: 'index.html', b: 'المواد' },
+    { i: '⇄', t: 'الشرح إنجليزي وجنبه عربي', w: 'كل سطر إنجليزي وتحته العربي، عشان تفهم وتذاكر بالمصطلح.', h: 'افتح أي محاضرة، الترجمة تحت كل سطر.', l: 'index.html', b: 'افتح محاضرة' },
+    { i: '!', t: 'غلط شائع', w: 'الأخطاء اللي الطلبة بيقعوا فيها في كل محاضرة، مجموعة في آخرها.', h: 'انزل لآخر المحاضرة، هتلاقي قسم غلط شائع.', l: 'index.html', b: 'شوف مثال' },
+    { i: '◧', t: 'الفلاش كاردز', w: 'بطاقات تتقلب بالضغط، للمراجعة السريعة قبل المحاضرة.', h: 'اختار المادة، والكارت بيتقلب لما تدوس.', l: 'flashcards.html', b: 'افتح الكروت' },
+    { i: '✓', t: 'كويز كل محاضرة', w: 'أسئلة على المحاضرة بتصحيح فوري ودرجة، وأعلى درجة بتتحفظ.', h: 'من صفحة المحاضرة اضغط «ابدأ الكويز».', l: 'quiz.html?subject=quality&id=quality-l1', b: 'جرّب كويز' },
+    { i: '∑', t: 'بنوك الأسئلة', w: 'الجودة ٥٠، الحقوق ٥٠، الأناتومي ١٩٠، الكيمياء ١٠١، الفيزياء ٦٤.', h: 'من صفحة المادة، تبويب «الأسئلة».', l: 'index.html', b: 'اختار مادة' },
+    { i: '★', t: 'مراجعة الفاينل', w: 'الجودة ٨٤ سؤال (٦١ اختيار + ٢٣ صح/خطأ)، والحقوق ٥٠ سؤال.', h: 'من تبويب «الأسئلة» في المادة.', l: 'quality-final.html', b: 'افتح المراجعة' },
+    { i: '⤓', t: 'ورق المراجعة PDF', w: 'ورقة الجودة ٩ صفحات، وورقة الحقوق ٨ صفحات، للتحميل والطباعة.', h: 'من صفحة المادة، كارت «ورقة مراجعة».', l: 'subject.html?subject=quality', b: 'نزّل الورقة' },
+    { i: '✗', t: 'دفتر الأخطاء', w: 'كل سؤال تغلط فيه بيتجمع لوحده، عشان تراجعه قبل الامتحان.', h: 'افتحه من المنيو، هتلاقي كل غلطة والإجابة الصح.', l: 'mistakes.html', b: 'افتح الدفتر' },
+    { i: '◈', t: 'الخريطة الذهنية', w: 'خريطة تفاعلية لكل مادة تربط المحاضرات ببعضها.', h: 'اختار المادة وشوف الفروع، واضغط أي فرع.', l: 'mind-map.html', b: 'افتح الخريطة' },
+    { i: '⌕', t: 'قاموس المصطلحات', w: 'المصطلح ومعناه، وتقدر تسمع نطقه بالصوت.', h: 'دوّر على المصطلح أو اختار المادة.', l: 'glossary.html', b: 'افتح القاموس' },
+    { i: '⏳', t: 'امتحان محاكاة', w: 'امتحان بالوقت على المادة كلها، بدرجة في الآخر.', h: 'اختار المادة وابدأ، الوقت بيعد لوحده.', l: 'exam.html', b: 'ابدأ امتحان' },
+    { i: '⚑', t: 'جدول الامتحانات', w: 'مواعيد امتحاناتك والتذكير اللي قبلها.', h: 'افتح الجدول وشوف اللي جاي.', l: 'exams.html', b: 'افتح الجدول' },
+    { i: '▦', t: 'خطة الأسبوع', w: 'توزيع المحاضرات على أيام الأسبوع.', h: 'افتح الخطة وامشي على اللي النهاردة.', l: 'week.html', b: 'افتح الخطة' },
+    { i: '▶', t: 'مراجعة النهاردة', w: 'اللي محتاج تراجعه النهاردة بالظبط، مش كل حاجة.', h: 'افتحها، هتلاقي قايمة قصيرة.', l: 'review.html', b: 'افتح' },
+    { i: '↻', t: 'مراجعة ٥ دقايق', w: 'مراجعة قصيرة لو عندك ٥ دقايق بس.', h: 'افتحها في أي وقت فاضي.', l: 'quickreview.html', b: 'افتح' },
+    { i: '☾', t: 'مراجعة قبل النوم', w: 'أهم النقاط قبل ما تنام، بتثبّت أكتر.', h: 'افتحها بالليل، ٥ دقايق.', l: 'sleep.html', b: 'افتح' },
+    { i: '⚡', t: 'مراجعة آخر يوم', w: 'اللي تراجعه في آخر يوم قبل الامتحان.', h: 'افتحها يوم الامتحان.', l: 'lastday.html', b: 'افتح' },
+    { i: '◉', t: 'تقدّمك وشاراتك', w: 'نسبة كل مادة، متوسط كويزاتك، والشارات اللي كسبتها.', h: 'افتح «تقدّمك» من المنيو.', l: 'progress.html', b: 'شوف تقدّمك' },
+    { i: '✎', t: 'ملاحظاتي', w: 'اكتب ملاحظاتك على أي محاضرة، وترجع تلاقيها.', h: 'من صفحة المحاضرة، أو من «ملاحظاتي».', l: 'notes.html', b: 'افتح الملاحظات' },
+    { i: '⌕', t: 'دوّر جوه المحتوى', w: 'دوّر على أي كلمة في كل المحاضرات، مش في مادة واحدة.', h: 'اكتب الكلمة، وشوف نتيجتها في أي محاضرة.', l: 'search.html', b: 'ابدأ البحث' },
+    { i: '🔗', t: 'كويز مشترك', w: 'اعمل كويز وابعت لينكه لحد يحله.', h: 'من صفحة الكويز، اضغط «شارك».', l: 'share.html', b: 'شوف مثال' },
+    { i: '☁', t: 'الحساب والمزامنة', w: 'تقدّمك محفوظ على جهازك، وبيتزامن بين أجهزتك بحساب.', h: 'اعمل حساب من الرئيسية، وسجّل دخول على أي جهاز تاني.', l: 'sync.html', b: 'المزامنة' },
+    { i: '⌂', t: 'ثبّت الموقع على الشاشة', w: 'يفتح زي أي تطبيق من غير متصفح، ويشتغل لو النت قطع.', h: 'من متصفح الموبايل: القائمة، وبعدين «إضافة إلى الشاشة الرئيسية».', l: 'index.html', b: 'من الرئيسية' },
+    { i: '🔔', t: 'الإشعارات', w: 'إشعار بيوصلك أول ما ينزل جديد، وحتى لو الموقع مقفول.', h: 'من «التنبيهات» في المنيو، اضغط «اسمح بالإشعارات».', l: 'alerts.html', b: 'فعّل الإشعارات' }
+  ];
+  var head = document.getElementById('fthead');
+  var body = document.getElementById('ftbody');
+  if (head) head.innerHTML = '<div class="ft-hero"><h1>المزايا</h1>' +
+    '<p>كل حاجة في مسار، وبتعمل إيه، وإزاي تستخدمها في خطوتين.</p></div>';
+  if (!body) return;
+  body.innerHTML = '<div class="ft-grid">' + F.map(function (f) {
+    return '<div class="ft-card">' +
+      '<div class="ft-top"><span class="ft-ico">' + f.i + '</span><b>' + f.t + '</b></div>' +
+      '<p>' + f.w + '</p>' +
+      '<p class="how"><span>إزاي:</span> ' + f.h + '</p>' +
+      '<a href="' + f.l + '">' + f.b + ' →</a></div>';
+  }).join('') + '</div>' +
+  '<p class="ft-note">لو حاجة مش شغالة عندك أو مش لاقيها، قول لأحمد وهيبتظبط.</p>';
+})();
+</script>
+</body>
+</html>

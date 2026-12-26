@@ -174,6 +174,9 @@
       <div class="dhead"><span class="dlogo">مسار</span><button class="dclose" id="dclose">✕</button></div>
       <nav class="dnav">
         <a class="ditem" href="index.html"><span class="di">⌂</span><span>الرئيسية</span></a>
+        <a class="ditem" href="new.html"><span class="di">✦</span><span>الجديد</span></a>
+        <a class="ditem" href="features.html"><span class="di">★</span><span>المزايا</span></a>
+        <a class="ditem" href="start.html"><span class="di">➜</span><span>ابدأ من هنا</span></a>
         <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
         <a class="ditem" href="daily.html"><span class="di">▶</span><span>مراجعة يومية</span></a>
         <a class="ditem" href="exam.html"><span class="di">⏳</span><span>امتحان محاكاة</span></a>
@@ -1994,6 +1997,13 @@
   window.FILES = FILES; window.LESSONS = LESSONS; window.SUBJECTS = SUBJECTS;
   window.footerHTML = footerHTML; window.ICON = ICON;
   const page = document.body.dataset.page;
+  /* أول دخول بعد إنشاء الحساب: ودّيه على «ابدأ من هنا» مرة واحدة */
+  try {
+    if (page === 'home') {
+      const _ss = JSON.parse(localStorage.getItem('masar.session') || 'null');
+      if (_ss && !localStorage.getItem('masar.start.seen')) location.replace('start.html');
+    }
+  } catch (e) { }
   buildChrome();
   buildDock();
   if (page === 'home') renderHome();
