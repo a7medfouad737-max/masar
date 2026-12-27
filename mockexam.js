@@ -76,12 +76,26 @@
     c1.appendChild(chips);
     h.appendChild(c1);
 
+    var total = pool(state.subj).length;
+    /* لو العدد المطلوب أكبر من المتاح في المادة، نقصّه للمتاح */
+    if (state.count > total) state.count = total;
+
     var c2 = el('div', 'card');
     c2.appendChild(el('div', 'lbl', 'عدد الأسئلة'));
     var ch2 = el('div', 'chips');
-    COUNTS.forEach(function (n) {
+    var list = COUNTS.slice();
+    if (total > 0 && total < COUNTS[0] && list.indexOf(total) < 0) list.unshift(total);
+    list.forEach(function (n) {
+      var off = n > total;
       var b = el('button', 'chip' + (state.count === n ? ' on' : ''), ar(n) + ' سؤال');
-      b.onclick = function () { state.count = n; setup(); };
+      if (off) {
+        b.disabled = true;
+        b.style.opacity = '.4';
+        b.style.cursor = 'not-allowed';
+        b.title = 'المتاح ' + ar(total) + ' سؤال';
+      } else {
+        b.onclick = function () { state.count = n; setup(); };
+      }
       ch2.appendChild(b);
     });
     c2.appendChild(ch2);
@@ -95,11 +109,17 @@
     c2.appendChild(ch3);
     h.appendChild(c2);
 
-    var total = pool(state.subj).length;
     var go = el('button', 'go', 'ابدأ الامتحان');
     go.onclick = function () { start(); };
     h.appendChild(go);
-    h.appendChild(el('div', 'hint', 'المتاح في الاختيار ده: ' + ar(total) + ' سؤال'));
+    if (!total) {
+      h.appendChild(el('div', 'hint', 'مفيش أسئلة في الاختيار ده — جرّب مادة تانية.'));
+      go.disabled = true; go.style.opacity = '.5';
+    } else if (total < COUNTS[0]) {
+      h.appendChild(el('div', 'hint', 'المتاح ' + ar(total) + ' سؤال في الاختيار ده — الاختبار هيبقى ' + ar(total) + ' سؤال.'));
+    } else {
+      h.appendChild(el('div', 'hint', 'المتاح في الاختيار ده: ' + ar(total) + ' سؤال'));
+    }
 
     var last = lastAttempt();
     if (last) {
@@ -112,6 +132,8 @@
 
   /* ---------- تشغيل الامتحان ---------- */
   function start() {
+    var avail = pool(state.subj).length;
+    if (state.count > avail) state.count = avail;
     var qs = build(state.subj, state.count);
     if (!qs.length) { alert('مفيش أسئلة في المادة دي'); return; }
     state.qs = qs; state.ans = new Array(qs.length).fill(-1);
