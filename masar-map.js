@@ -38,6 +38,45 @@
     return ARX.test(t) ? '' : t;
   }
 
+  /* أسماء المحاضرات اللي ملهاش اسم عربي في الداتا (مأخوذة من عنوان الـpptx وموضوعها) */
+  var NAME = {
+    'quality-l1': 'ستوديو الجودة: يعني إيه جودة',
+    'quality-l2': 'متحف الرواد',
+    'quality-l3': 'كوكب الجودة',
+    'quality-l4': 'عيادة الدراسة الذاتية',
+    'quality-l5': 'ورشة الدراسة الذاتية',
+    'quality-l6': 'نهائي كأس المعايير',
+    'quality-l7': 'مهمة التخطيط الاستراتيجي',
+    'quality-l8': 'ملف الحالة: الخطة والمؤشرات',
+    'rights-l1': 'جواز سفر الكرامة',
+    'rights-l2': 'برج الإعلان العالمي',
+    'rights-l3': 'حديقة الكرامة',
+    'rights-l4': 'كابتن الكرامة — العدد ٤',
+    'rights-l6': 'لعبة الحماية',
+    'rights-l7': 'فنار الإنقاذ',
+    'rights-l8': 'تطبيق الحقوق'
+  };
+
+  /* سطرين قصيرين: اسم المحاضرة + سطر تاني صغير (إنجليزي لو موجود، وإلا الموضوع) */
+  function nameLines(f) {
+    var ar0 = arName(f);
+    if (NAME[f.id]) {
+      var mk = ar0.match(/(المحاضرة|السكشن|سكشن)\s*\S+$/);
+      return { big: NAME[f.id], small: mk ? AR(mk[0]) : '' };
+    }
+    var ar = arName(f), en = enName(f);
+    var parts = ar0.split(/\s*[—–]\s*/);
+    var MARK = /^(المحاضرة|محاضرة|السكشن|سكشن|سكاشن)/;
+    if (parts.length === 2) {
+      var a = parts[0].trim(), b = parts[1].trim();
+      if (MARK.test(b)) {
+        return (a.length > 12) ? { big: AR(b), small: '' } : { big: a, small: AR(b) };
+      }
+      if (a.length <= 22) return { big: a, small: b };
+    }
+    return { big: ar0, small: en || '' };
+  }
+
   function build() {
     var s = subject();
     if (!s) return '';
@@ -80,7 +119,8 @@
     var islands = rows.map(function (f, k) {
       var isDone = !!done[f.id], isNow = (k === nowIdx);
       var stat = isDone ? 'خلصتها' : (opened[f.id] ? 'بدأتها' : 'لسه');
-      var en = enName(f);
+      var nm = nameLines(f);
+      var small = nm.small ? '<span class="t' + (ARX.test(nm.small) ? 'a' : 'e') + '">' + esc(nm.small) + '</span>' : '';
       return '<div class="im-row">' +
         '<a class="isle' + (isDone ? ' done' : '') + (isNow ? ' now' : '') + '"' +
         ' style="top:' + PAD + 'px;' + (k % 2 === 0 ? 'right:2%' : 'left:2%') +
@@ -88,8 +128,8 @@
         ' href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">' +
         '<span class="n">' + AR(all.indexOf(f) + 1) + '</span>' +
         '<span class="tx">' +
-          '<span class="t">' + esc(arName(f)) + '</span>' +
-          (en ? '<span class="te">' + esc(en) + '</span>' : '') +
+          '<span class="t">' + esc(nm.big) + '</span>' +
+          small +
           '<span class="s' + (isNow ? ' now' : '') + '">' + (isNow ? 'كمّل من هنا' : stat + ' · ' + AR(f.slides) + ' سلايد') + '</span>' +
         '</span>' +
         '</a></div>';
