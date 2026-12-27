@@ -18,12 +18,12 @@
 }
 .im-head{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .im-head b{font-family:'Cairo',sans-serif;font-weight:900;font-size:15px;line-height:1.2}
-.im-num{display:flex;align-items:center;gap:6px;flex:none;white-space:nowrap}
+.im-num{display:flex;align-items:baseline;gap:4px;flex:none;white-space:nowrap}
 .im-num b{
-  flex:none;width:34px;height:34px;border-radius:50%;background:var(--c,#2D7DD2);color:#fff;
-  display:grid;place-items:center;font-family:'Cairo',sans-serif;font-weight:900;font-size:16px;line-height:1;
+  font-family:'Cairo',sans-serif;font-weight:900;font-size:17px;line-height:1;color:var(--c,#2D7DD2);
+  background:#fff;border:1.5px solid rgba(21,21,21,.3);border-radius:9px;padding:1px 8px;
 }
-.im-num span{font-size:9.5px;font-weight:800;color:var(--ink-soft,#5B554E);line-height:1.25}
+.im-num span{font-size:10px;font-weight:800;color:var(--ink-soft,#5B554E);line-height:1.25}
 .im-bar{position:relative;height:14px;border:2px solid rgba(21,21,21,.5);border-radius:99px;background:#fff;overflow:hidden;margin:9px 0 10px}
 .im-bar i{display:block;height:100%;background:var(--c,#2D7DD2);border-radius:99px}
 .im-chips{position:relative;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:4px}
@@ -51,6 +51,7 @@
   display:block;font-size:10.5px;font-weight:900;font-family:'Cairo',sans-serif;line-height:1.35;
   max-height:4.05em;overflow:hidden;
 }
+.isle .ta{display:block;font-size:9px;font-weight:700;color:#6B655C;line-height:1.3;margin-top:1px}
 .isle .te{
   display:block;direction:ltr;text-align:right;font-size:8px;font-weight:700;color:#7C756C;
   line-height:1.35;max-height:2.7em;overflow:hidden;margin-top:1px;
@@ -73,6 +74,7 @@ body.s-map .dock.dock-hide{transform:translateY(180%)}
 @media(max-width:340px){
   .isle{width:48%;min-height:92px;padding:6px 7px}
   .isle .t{font-size:10px}
-  .isle .te{font-size:7.5px}
-  .im-num b{width:30px;height:30px;font-size:14px}
+  .isle .ta{display:block;font-size:9px;font-weight:700;color:#6B655C;line-height:1.3;margin-top:1px}
+.isle .te{font-size:7.5px}
+  .im-num b{font-size:15px}
 }
