@@ -38,46 +38,32 @@
     return ARX.test(t) ? '' : t;
   }
 
-  /* أسماء المحاضرات اللي ملهاش اسم عربي في الداتا (مأخوذة من عنوان الـpptx وموضوعها) */
-  var NAME = {
-    'quality-l1': 'ستوديو الجودة: يعني إيه جودة',
-    'quality-l2': 'متحف الرواد',
-    'quality-l3': 'كوكب الجودة',
-    'quality-l4': 'عيادة الدراسة الذاتية',
-    'quality-l5': 'ورشة الدراسة الذاتية',
-    'quality-l6': 'نهائي كأس المعايير',
-    'quality-l7': 'مهمة التخطيط الاستراتيجي',
-    'quality-l8': 'ملف الحالة: الخطة والمؤشرات',
-    'rights-l1': 'جواز سفر الكرامة',
-    'rights-l2': 'برج الإعلان العالمي',
-    'rights-l3': 'حديقة الكرامة',
-    'rights-l4': 'كابتن الكرامة — العدد ٤',
-    'rights-l6': 'لعبة الحماية',
-    'rights-l7': 'فنار الإنقاذ',
-    'rights-l8': 'تطبيق الحقوق',
-    'infection-l1': 'قلعة الدفاع: مكافحة العدوى',
-    'infection-l2': 'الغطسة: الاحتياطات القياسية',
-    'infection-l3': 'مطار العزل: احتياطات الانتقال',
-    'infection-l5': 'قمة عدوى الرعاية',
-    'infection-l6': 'إغلاق المختبر: الأمان الحيوي',
-    'infection-l7': 'بحر الميكروبات المقاومة',
-    'infection-l8': 'مهرجان المناعة: صحة العاملين'
-  };
+  /* عنوان المحاضرة من محتواها نفسه: أول جملة في مقدمة المحاضرة */
+  function leadTitle(f) {
+    var L = (window.LESSONS || {})[f.id] || {}, bl = L.blocks || [], i;
+    for (i = 0; i < bl.length; i++) {
+      if (bl[i] && bl[i].t === 'lead') {
+        var t = String(bl[i].en || bl[i].ar || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+        var head = t.split(/[:،.]\s/)[0].trim();
+        if (head.length > 2 && head.length < 46) return head;
+        return '';
+      }
+    }
+    return '';
+  }
 
   /* سطرين قصيرين: اسم المحاضرة + سطر تاني صغير (إنجليزي لو موجود، وإلا الموضوع) */
   function nameLines(f) {
     var ar0 = arName(f);
-    if (NAME[f.id]) {
-      var mk = ar0.match(/(المحاضرة|السكشن|سكشن)\s*\S+$/);
-      return { big: NAME[f.id], small: mk ? AR(mk[0]) : '' };
-    }
+
     var ar = arName(f), en = enName(f);
     var parts = ar0.split(/\s*[—–]\s*/);
     var MARK = /^(المحاضرة|محاضرة|السكشن|سكشن|سكاشن)/;
     if (parts.length === 2) {
       var a = parts[0].trim(), b = parts[1].trim();
       if (MARK.test(b)) {
-        return (a.length > 12) ? { big: AR(b), small: '' } : { big: a, small: AR(b) };
+        if (a.length > 12) return { big: leadTitle(f) || AR(b), small: AR(b) };
+        return { big: a, small: AR(b) };
       }
       if (a.length <= 22) return { big: a, small: b };
     }
