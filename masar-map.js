@@ -52,8 +52,18 @@
     return '';
   }
 
+  /* عدد تكرار كل بادئة (الجزء قبل الشرطة) جوه المادة — لو متكررة يبقى دي اسم المادة */
+  function prefixCounts(list) {
+    var c = {};
+    (list || []).forEach(function (x) {
+      var p = arName(x).split(/\s*[—–]\s*/);
+      if (p.length === 2) { var a = p[0].trim(); c[a] = (c[a] || 0) + 1; }
+    });
+    return c;
+  }
+
   /* سطرين قصيرين: اسم المحاضرة + سطر تاني صغير (إنجليزي لو موجود، وإلا الموضوع) */
-  function nameLines(f) {
+  function nameLines(f, pc) {
     var ar0 = arName(f);
 
     var ar = arName(f), en = enName(f);
@@ -62,7 +72,7 @@
     if (parts.length === 2) {
       var a = parts[0].trim(), b = parts[1].trim();
       if (MARK.test(b)) {
-        if (a.length > 12) return { big: leadTitle(f) || AR(b), small: AR(b) };
+        if (pc && pc[a] > 1) return { big: leadTitle(f) || AR(b), small: AR(b) };
         return { big: a, small: AR(b) };
       }
       if (a.length <= 22) return { big: a, small: b };
@@ -109,10 +119,11 @@
     var upTo = (nowIdx === -1 ? pts.length - 1 : nowIdx);
     var dDone = (pts.length && upTo > 0) ? curve(0, upTo) : '';
 
+    var pc = prefixCounts(all);
     var islands = rows.map(function (f, k) {
       var isDone = !!done[f.id], isNow = (k === nowIdx);
       var stat = isDone ? 'خلصتها' : (opened[f.id] ? 'بدأتها' : 'لسه');
-      var nm = nameLines(f);
+      var nm = nameLines(f, pc);
       var small = nm.small ? '<span class="t' + (ARX.test(nm.small) ? 'a' : 'e') + '">' + esc(nm.small) + '</span>' : '';
       return '<div class="im-row">' +
         '<a class="isle' + (isDone ? ' done' : '') + (isNow ? ' now' : '') + '"' +
