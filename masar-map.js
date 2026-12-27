@@ -38,19 +38,31 @@
     return ARX.test(t) ? '' : t;
   }
 
-  /* عنوان المحاضرة من محتواها نفسه: أول جملة في مقدمة المحاضرة */
-  function leadTitle(f) {
-    var L = (window.LESSONS || {})[f.id] || {}, bl = L.blocks || [], i;
-    for (i = 0; i < bl.length; i++) {
-      if (bl[i] && bl[i].t === 'lead') {
-        var t = String(bl[i].en || bl[i].ar || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
-        var head = t.split(/[:،.]\s/)[0].trim();
-        if (head.length > 2 && head.length < 46) return head;
-        return '';
-      }
-    }
-    return '';
-  }
+  /* عنوان وصفي قصير لكل محاضرة (٣-٦ كلمات) من محتواها — مش اسم مُبدع */
+  var TOPIC = {
+    'quality-l1': 'معنى الجودة وقواعد العميل',
+    'quality-l2': 'رواد الجودة ودورة التحسين',
+    'quality-l3': 'تعريفات الجودة وأبعادها السبعة',
+    'quality-l4': 'التقويم الذاتي وأهداف الدراسة الذاتية',
+    'quality-l5': 'مسار الدراسة الذاتية ونموذج الهيئة',
+    'quality-l6': 'معايير الاعتماد العشرة',
+    'quality-l7': 'التخطيط الاستراتيجي وسلسلة التحسين',
+    'quality-l8': 'الخطة ومؤشرات الأداء والتحليل الرباعي',
+    'rights-l1': 'تعريف حقوق الإنسان وخصائصها',
+    'rights-l2': 'الإعلان العالمي لحقوق الإنسان ومواده',
+    'rights-l3': 'العهد الدولي الاقتصادي والاجتماعي',
+    'rights-l4': 'الحق في الحياة والحرية والأمان',
+    'rights-l6': 'منظمات حماية حقوق الإنسان',
+    'rights-l7': 'انتهاكات حقوق الإنسان وأنواعها',
+    'rights-l8': 'حقوق الإنسان والتكنولوجيا واللجوء',
+    'infection-l1': 'أساسيات مكافحة العدوى وسلسلة العدوى',
+    'infection-l2': 'الاحتياطات القياسية ونظافة الأيدي',
+    'infection-l3': 'احتياطات الانتقال: التلامس والرذاذ والهواء',
+    'infection-l5': 'العدوى المرتبطة بالرعاية الصحية',
+    'infection-l6': 'الأمان الحيوي في المختبر',
+    'infection-l7': 'مقاومة المضادات الحيوية',
+    'infection-l8': 'صحة العاملين والتطعيمات'
+  };
 
   /* عدد تكرار كل بادئة (الجزء قبل الشرطة) جوه المادة — لو متكررة يبقى دي اسم المادة */
   function prefixCounts(list) {
@@ -65,6 +77,10 @@
   /* سطرين قصيرين: اسم المحاضرة + سطر تاني صغير (إنجليزي لو موجود، وإلا الموضوع) */
   function nameLines(f, pc) {
     var ar0 = arName(f);
+    if (TOPIC[f.id]) {
+      var mk0 = ar0.match(/(المحاضرة|السكشن|سكشن)\s*\S+$/);
+      return { big: TOPIC[f.id], small: mk0 ? AR(mk0[0]) : '' };
+    }
 
     var ar = arName(f), en = enName(f);
     var parts = ar0.split(/\s*[—–]\s*/);
@@ -72,7 +88,7 @@
     if (parts.length === 2) {
       var a = parts[0].trim(), b = parts[1].trim();
       if (MARK.test(b)) {
-        if (pc && pc[a] > 1) return { big: leadTitle(f) || AR(b), small: AR(b) };
+        if (pc && pc[a] > 1) return { big: TOPIC[f.id] || AR(b), small: AR(b) };
         return { big: a, small: AR(b) };
       }
       if (a.length <= 22) return { big: a, small: b };
