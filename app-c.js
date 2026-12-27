@@ -194,6 +194,7 @@
         <a class="ditem" href="explain.html"><span class="di">✍</span><span>اشرحه بكلامك</span></a>
         <a class="ditem" href="sleep.html"><span class="di">☾</span><span>مراجعة قبل النوم</span></a>
         <a class="ditem" href="quickreview.html"><span class="di">↻</span><span>مراجعة سريعة</span></a>
+        <a class="ditem" href="rights-10.html"><span class="di">★</span><span>مراجعة الحقوق في ١٠ دقايق</span></a>
         ${adminItemHTML()}
       </nav>
       <div class="dsep">المواد</div>
