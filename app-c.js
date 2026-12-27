@@ -11,8 +11,8 @@
   /* ---------- نسخة PDF من كل عرض ---------- */
   /* كل ملف ليه نسخة PDF جنبه في pdf/<id>.pdf، والإجابة معلّمة على طول في ملفات الأسئلة */
   const PDF_IDS = new Set(["rights-l1","rights-l2","rights-l3","rights-l4","rights-l6","rights-l7","rights-l8","rights-final-review","quality-l1","quality-l2","quality-l3","quality-l4","quality-l5","quality-l6","quality-l7","quality-l8","quality-final-review"]);
-  const PDF_PAGES = {"quality-l1": 17, "quality-l2": 21, "quality-l3": 24, "quality-l4": 15, "quality-l5": 16, "quality-l6": 16, "quality-l7": 17, "quality-l8": 23};
-  const PDF_NOTE = {"quality-l1": "شرح كامل ومخططات", "quality-l2": "شرح كامل ومخططات", "quality-l3": "شرح كامل ومخططات", "quality-l4": "شرح كامل ومخططات", "quality-l5": "شرح كامل ومخططات", "quality-l6": "شرح كامل ومخططات", "quality-l7": "شرح كامل ومخططات", "quality-l8": "شرح كامل ومخططات"};
+  const PDF_PAGES = {"quality-l1": 17, "quality-l2": 21, "quality-l3": 24, "quality-l4": 15, "quality-l5": 16, "quality-l6": 16, "quality-l7": 17, "quality-l8": 23, "anatomy-l1": 19};
+  const PDF_NOTE = {"quality-l1": "شرح كامل ومخططات", "quality-l2": "شرح كامل ومخططات", "quality-l3": "شرح كامل ومخططات", "quality-l4": "شرح كامل ومخططات", "quality-l5": "شرح كامل ومخططات", "quality-l6": "شرح كامل ومخططات", "quality-l7": "شرح كامل ومخططات", "quality-l8": "شرح كامل ومخططات", "anatomy-l1": "شرح كامل ومخططات"};
   const hasPdf = f => !!(f && f.id && PDF_IDS.has(f.id));
   const pdfHref = f => 'pdf/' + encodeURIComponent(f.id) + '.pdf';
   const pdfBtnHTML = f => hasPdf(f)
@@ -872,7 +872,7 @@
     }
     const Q = L.quiz;
     const N = Q.length;
-    let idx = [], i = 0, score = 0, answered = false, tick = null, left = 0, mode = 'all', res = [];
+    let idx = [], i = 0, score = 0, answered = false, tick = null, left = 0, mode = 'all';
 
     function clearTick() { if (tick) { clearInterval(tick); tick = null; } }
     function fmtT(sec) { const m = Math.floor(sec / 60), r = sec % 60; return ar(m) + ':' + (r < 10 ? '0' + ar(r) : ar(r)); }
@@ -901,7 +901,7 @@
       clearTick();
       const all = Q.map((q, k) => k);
       idx = (m === 'ten' || m === 'tenfree') ? shuffled(all).slice(0, Math.min(10, N)) : all;
-      i = 0; score = 0; left = 0; res = [];
+      i = 0; score = 0; left = 0;
       if (m === 'ten') left = 10 * 60;
       if (m === 'alltimed') left = N * 60;
       if (left) {
@@ -940,11 +940,9 @@
       const qi = idx[i], q = Q[qi];
       const ok = k === q.a;
       if (ok) score++;
-      res.push({ qi: qi, ok: ok });
       const mk = f.id + '#' + qi;
       if (!ok) {
-        const prevHits = (S.mist[mk] && S.mist[mk].hits) || 0;
-        S.mist[mk] = { k: mk, id: f.id, qi: qi, ts: Date.now(), hits: prevHits + 1,
+        S.mist[mk] = { k: mk, id: f.id, qi: qi, ts: Date.now(),
           q: q.qAr || q.q,
           chose: (q.optAr && q.optAr[k]) || q.opts[k],
           correct: (q.optAr && q.optAr[q.a]) || q.opts[q.a] };
@@ -973,70 +971,16 @@
       S.quiz[f.id] = rec; save();
       const fullLine = rec.best ? `<div class="lbl">أعلى نتيجة في الاختبار الكامل: ${ar(rec.best)}%</div>` : '';
       const tenLine = rec.best10 ? `<div class="lbl">أعلى نتيجة في العشرة أسئلة: ${ar(rec.best10)}%</div>` : '';
-      /* ---------- تحليل نقاط الضعف ---------- */
-      const isTFq = qq => (qq.opts || []).length === 2 && /^(صح|خطأ)/.test(String(qq.opts[0] || '').trim());
-      const mcqR = res.filter(r => !isTFq(Q[r.qi]));
-      const tfR = res.filter(r => isTFq(Q[r.qi]));
-      const okPct = arr => arr.length ? Math.round(arr.filter(r => r.ok).length / arr.length * 100) : 0;
-      const wrong = res.filter(r => !r.ok).map(r => {
-        const mk2 = f.id + '#' + r.qi;
-        return { qi: r.qi, hits: (S.mist[mk2] && S.mist[mk2].hits) || 1 };
-      }).sort((a, b) => b.hits - a.hits);
-      const rep = wrong.filter(w => w.hits > 1);
-      const rowS = 'display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;padding:7px 0;border-bottom:1px solid var(--line)';
-      let wk = '';
-      if (!res.length) {
-        wk = '';
-      } else if (!wrong.length) {
-        wk = `<div class="wkbox" style="margin-top:16px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)">
-          <div style="font-size:13.5px;font-weight:800;color:var(--ink);margin-bottom:4px">تحليل نقاط الضعف</div>
-          <div style="font-size:12.5px;font-weight:600;color:var(--ink-soft);line-height:1.8">كل الأسئلة صح في الاختبار ده. مفيش حاجة محتاجة مراجعة من الملف ده.</div>
-        </div>`;
-      } else {
-        const lines = [];
-        if (mcqR.length) lines.push(`<div style="${rowS}"><span>اختيار من متعدد</span><b>${ar(mcqR.filter(r => r.ok).length)} من ${ar(mcqR.length)} · ${ar(okPct(mcqR))}%</b></div>`);
-        if (tfR.length) lines.push(`<div style="${rowS}"><span>صح / خطأ</span><b>${ar(tfR.filter(r => r.ok).length)} من ${ar(tfR.length)} · ${ar(okPct(tfR))}%</b></div>`);
-        const repHtml = rep.length
-          ? `<div style="margin-top:10px;font-size:12.5px;font-weight:800;color:var(--terra)">أخطاء متكررة (${ar(rep.length)})</div>` +
-            rep.slice(0, 3).map(w => {
-              const qq = Q[w.qi];
-              return `<div style="font-size:12px;font-weight:600;color:var(--ink);line-height:1.8;margin-top:4px">• <bdi dir="rtl">${(qq.qAr || qq.q || '').slice(0, 90)}</bdi> — غلطتها ${ar(w.hits)} مرة</div>`;
-            }).join('')
-          : '';
-        const weakList = wrong.slice(0, 5).map(w => {
-          const qq = Q[w.qi];
-          return `<div style="font-size:12px;font-weight:600;color:var(--ink-soft);line-height:1.8;margin-top:4px">• <bdi dir="rtl">${(qq.qAr || qq.q || '').slice(0, 90)}</bdi></div>`;
-        }).join('');
-        wk = `<div class="wkbox" style="margin-top:16px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)">
-          <div style="font-size:13.5px;font-weight:800;color:var(--ink);margin-bottom:6px">تحليل نقاط الضعف</div>
-          ${lines.join('')}
-          ${repHtml}
-          <div style="margin-top:10px;font-size:12.5px;font-weight:800;color:var(--ink)">اللي غلطت فيه (${ar(wrong.length)})</div>
-          ${weakList}
-          <button class="btn terra" id="weakDrill" style="width:100%;margin-top:12px">امتحن نفسك في الغلط (${ar(wrong.length)})</button>
-          <a class="btn ghost" style="width:100%;margin-top:8px;display:block;text-align:center" href="mistakes.html">افتح دفتر الأخطاء</a>
-        </div>`;
-      }
-
       host.innerHTML = `<div class="qcard scorecard">
         <div class="big">${ar(score)} من ${ar(total)}</div>
         <div class="lbl">${byTime ? 'خلص الوقت — دي درجتك لحد هنا' : p >= 80 ? 'ممتاز، المراجعة دي تمام' : p >= 50 ? 'كويس، راجع الأخطاء وارجع تاني' : 'راجع الأسئلة وبعدها أعِد الاختبار'}</div>
         <div class="qbar" style="margin:16px 0 4px"><i style="width:${p}%"></i></div>
         ${fullLine}${tenLine}
-        ${wk}
         <div style="display:flex;gap:10px;margin-top:18px">
           <a class="btn ghost" style="flex:1" href="lesson.html?subject=${f.subject}&id=${f.id}">راجع الملف</a>
           <button class="btn" style="flex:1" id="again">اختبار تاني</button>
         </div>
       </div>`;
-      const drill = document.getElementById('weakDrill');
-      if (drill) drill.onclick = () => {
-        clearTick();
-        mode = 'drill';
-        idx = wrong.map(w => w.qi);
-        i = 0; score = 0; left = 0; res = [];
-        paint();
-      };
       $('#again').onclick = () => startScreen();
     }
 
