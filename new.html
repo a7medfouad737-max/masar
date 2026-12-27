@@ -50,7 +50,7 @@
     var p = d.split('-');
     return AR(+p[2]) + ' ' + MONTHS[+p[1] - 1];
   }
-  var items = (window.MASAR_NEWS || []).slice().sort(function (a, b) { return a.d < b.d ? 1 : -1; });
+  var items = (window.MASAR_NEWS || []).slice().sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : 0; });
   var head = document.getElementById('nwhead');
   var body = document.getElementById('nwbody');
   if (head) head.innerHTML = '<div class="nw-hero"><h1>الجديد</h1>' +
