@@ -2410,8 +2410,10 @@ document.addEventListener('click', function (e) {
 
   /* ---------- الشرح المبسّط (عن طريق وسيط Apps Script) ---------- */
   var PROXY = {
-    url: 'https://script.google.com/macros/s/AKfycbxtZSJJxowTtJ25uBcHwn-OFAFOShdoNFh8WbLK3KQ8CgxUVrE1Q9dPRKiuDBmndmLQZA/exec',
-    token: 'masar_tEGTxplfg3dw',
+    /* الوسيط الجديد على Cloudflare Worker (المفتاح جوه الـWorker مش في الصفحة).
+       بدّل الرابط بعد النشر، أو حط window.MASAR_ASK_URL قبل تحميل الملف. */
+    url: window.MASAR_ASK_URL || 'https://script.google.com/macros/s/AKfycbxtZSJJxowTtJ25uBcHwn-OFAFOShdoNFh8WbLK3KQ8CgxUVrE1Q9dPRKiuDBmndmLQZA/exec',
+    token: window.MASAR_ASK_URL ? '' : 'masar_tEGTxplfg3dw',
     timeout: 18000
   };
   function deviceId() {
@@ -2437,7 +2439,7 @@ document.addEventListener('click', function (e) {
     fetch(PROXY.url, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ token: PROXY.token, device: deviceId(), q: q, lang: (/^(rights|quality)$/.test(res[0].e.subj) ? 'ar' : 'en'), passages: passages }),
+      body: JSON.stringify({ token: PROXY.token || undefined, device: deviceId(), q: q, lang: (/^(rights|quality)$/.test(res[0].e.subj) ? 'ar' : 'en'), passages: passages }),
       signal: ctl ? ctl.signal : undefined
     }).then(function (r) { return r.json(); })
       .then(function (d) {
