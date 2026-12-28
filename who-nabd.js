@@ -30,7 +30,9 @@
     Object.keys(qz).forEach(function (k) { var b = (qz[k] && qz[k].best) || 0; bs += b; if (b > 0) qn++; });
     var dv = v1.visits || v1.days || {};
     var pts = Math.round(dn * 10 + bs / 10 + Object.keys(dv).length * 2);
-    return { pts: pts, lectures: dn, quizzes: qn };
+    var best = 0;
+    Object.keys(qz).forEach(function (k) { var b = (qz[k] && qz[k].best) || 0; if (b > best) best = b; });
+    return { pts: pts, lectures: dn, quizzes: qn, best: best, days: Object.keys(dv).length };
   }
 
   function paint() {
@@ -63,6 +65,11 @@
         +   '<span><bdi dir="ltr">' + ar(r.lectures) + '</bdi> محاضرة</span>'
         +   '<span><bdi dir="ltr">' + ar(r.quizzes) + '</bdi> كويز</span>'
         +   '<span class="who-pts"><bdi dir="ltr">' + ar(r.pts) + '</bdi> نقطة</span>'
+        + '</div>'
+        + '<div class="who-meta">'
+        +   '<span>أفضل كويز ' + (r.best ? '<bdi dir="ltr">' + ar(r.best) + '</bdi>٪' : 'لسه') + '</span>'
+        +   '<span>أيام نشاط <bdi dir="ltr">' + ar(r.days) + '</bdi></span>'
+        +   '<span>اتسجل ' + esc(dShort(r.createdAt)) + '</span>'
         + '</div></div>';
     }).join('');
     if (rows.length > state.shown) {
@@ -102,7 +109,8 @@
             uid: d.id, name: x.name || x.username || 'طالب', username: x.username || '—',
             gender: x.gender || 'm', createdAt: x.createdAt, lastSeen: x.lastSeen,
             createdMs: x.createdAt && x.createdAt.toMillis ? x.createdAt.toMillis() : 0,
-            today: sameDay(x.lastSeen), pts: m.pts, lectures: m.lectures, quizzes: m.quizzes
+            today: sameDay(x.lastSeen), pts: m.pts, lectures: m.lectures, quizzes: m.quizzes,
+            best: m.best, days: m.days
           });
         });
         state.all = rows; paint();
