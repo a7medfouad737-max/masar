@@ -13,6 +13,7 @@
   function session() { try { return JSON.parse(localStorage.getItem('masar.session') || 'null') || {}; } catch (e) { return {}; } }
 
   var ICON = {
+    android: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 9h12v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2Z"/><path d="M8 9a4 4 0 0 1 8 0"/><path d="M9 6 8 4M15 6l1-2M4 10v5M20 10v5"/></svg>',
     bell: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#3B3B60" stroke-width="1.8" stroke-linecap="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/></svg>',
     search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9A9AB4" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
     q: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 9a3 3 0 1 1 4.5 2.6c-.9.6-1.5 1.2-1.5 2.4"/><circle cx="12" cy="18" r="1" fill="currentColor" stroke="none"/></svg>',
@@ -62,7 +63,7 @@
     });
     var firstStation = null;
     order.forEach(function (s) {
-      if (firstStation) return;
+      if (firstStation || isFin(s.id)) return;
       var f = FILES.filter(function (x) { return x.subject === s.id && !S.done[x.id]; })[0];
       if (f) firstStation = f;
     });
@@ -193,6 +194,11 @@
       +   '<a class="a-cta" href="' + heroHref + '">افتح المحاضرة</a></div>'
       + '</div>'
 
+      + '<div class="a-app" id="aApp" hidden>'
+      +   '<span class="a-app-ic">' + ICON.android + '</span>'
+      +   '<span class="a-app-tx"><b>حمّل تطبيق مسار</b><span>نفس حسابك ومحتواك</span></span>'
+      +   '<a class="a-app-go" id="aAppGo" href="#" rel="noopener">تحميل</a>'
+      + '</div>'
       + '<div class="a-level">'
       +   '<div class="a-lv-left"><div class="a-lv-num">' + ar(level) + '</div>'
       +   '<div><b>المستوى ' + ar(level) + '</b><span><bdi dir="ltr">' + ar(done) + '</bdi> من <bdi dir="ltr">' + ar(total) + '</bdi> ملف للفصل الدراسي</span></div></div>'
@@ -284,8 +290,31 @@
     });
   }
 
+  var APK = 'https://github.com/a7medfouad737-max/masar-app/releases/latest/download/masar-latest.apk';
+  function appCard() {
+    var box = document.getElementById('aApp');
+    if (!box) return;
+    fetch(APK, { method: 'HEAD' }).then(function (r) {
+      if (r && r.ok) {
+        box.hidden = false;
+        var go = document.getElementById('aAppGo');
+        if (go) { go.href = APK; go.textContent = 'تحميل'; }
+      } else {
+        box.hidden = false;
+        box.classList.add('soon');
+        var g2 = document.getElementById('aAppGo');
+        if (g2) { g2.removeAttribute('href'); g2.textContent = 'قريبًا'; g2.setAttribute('aria-disabled', 'true'); }
+      }
+    })['catch'](function () {
+      box.hidden = false; box.classList.add('soon');
+      var g3 = document.getElementById('aAppGo');
+      if (g3) { g3.removeAttribute('href'); g3.textContent = 'قريبًا'; }
+    });
+  }
+
   function boot() {
     build();
+    setTimeout(appCard, 1200);
     var tries = 0;
     var t = setInterval(function () {
       if (document.querySelector('.nh') || ++tries > 12) clearInterval(t);
