@@ -370,8 +370,12 @@
       if (b.t === 'defs') { setBlk(el, cardsHtml(b.items || [])); done++; return; }
       if (b.t === 'steps') {
         var all = b.items || [];
-        var blood = all.filter(function (x) { return /artery|vein|blood/i.test(x[0] || ''); });
-        var urine = all.filter(function (x) { return !/artery|vein|blood/i.test(x[0] || ''); });
+        /* فصل الدم عن البول بيتعمل بس لو المسار مسار بول فعلاً —
+           عند غير كده (زي مسار الجلوكوز) بنسيب الخطوات كلها زي ما هي. */
+        var allTxt = all.map(function (x) { return (x[0] || '') + ' ' + (x[1] || ''); }).join(' ');
+        var urinary = /ureter|urethra|bladder|urinary|حالب|مثانة|إحليل/i.test(allTxt);
+        var blood = urinary ? all.filter(function (x) { return /artery|vein|blood/i.test(x[0] || ''); }) : [];
+        var urine = urinary ? all.filter(function (x) { return !/artery|vein|blood/i.test(x[0] || ''); }) : all;
         var hh = pathHtml(urine);
         if (blood.length) {
           var outB = blood[blood.length - 1];          /* الدم خارج */
