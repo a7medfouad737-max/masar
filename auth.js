@@ -213,7 +213,7 @@
         (v1.visits || []).forEach(function (d) { if (d >= wkKey && d <= ymd2(we)) wDays++; });
         db.collection('board').doc(uid).set({
           name: nm, points: pts, lectures: dn, quizzes: Object.keys(qz).length,
-          weekKey: wkKey, weekLec: wLec, weekQuiz: wn ? Math.round(wsum / wn) : 0, weekDays: wDays,
+          weekKey: wkKey, weekLec: wLec, weekQuiz: wn ? Math.round(wsum / wn) : 0, weekQuizN: wn, weekDays: wDays,
           updatedAt: firebase.firestore.FieldValue.serverTimestamp()
         }, { merge: true }).catch(function () { });
       } catch (e3) { }

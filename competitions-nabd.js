@@ -100,7 +100,7 @@
         snap.forEach(function (d) {
           var u = d.data() || {};
           if (u.weekKey !== WKEY) return;
-          var w = { lec: u.weekLec || 0, quiz: u.weekQuiz || 0, days: u.weekDays || 0, pts: u.points || 0 };
+          var w = { lec: u.weekLec || 0, quiz: u.weekQuiz || 0, qn: u.weekQuizN || (u.weekQuiz ? 1 : 0), days: u.weekDays || 0, pts: u.points || 0 };
           if (!w[TH.k] && !w.pts) return;
           rows.push({ uid: d.id, name: u.name || 'طالب', w: w });
         });
@@ -135,7 +135,7 @@
         var rk = i + 1, cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
         return '<div class="cp-row' + (r.uid === me ? ' me' : '') + '">'
           + '<span class="cp-r ' + cls + '">' + ar(rk) + '</span>'
-          + '<span class="cp-n">' + esc(r.name) + '<small><bdi dir="ltr">' + ar(r.w.lec) + '</bdi> محاضرة · <bdi dir="ltr">' + ar(r.w.qn) + '</bdi> كويز · <bdi dir="ltr">' + ar(r.w.days) + '</bdi> يوم</small></span>'
+          + '<span class="cp-n">' + esc(r.name) + '<small><bdi dir="ltr">' + ar(r.w.lec || 0) + '</bdi> محاضرة · <bdi dir="ltr">' + ar(r.w.qn || 0) + '</bdi> كويز · <bdi dir="ltr">' + ar(r.w.days || 0) + '</bdi> يوم</small></span>'
           + '<span class="cp-v"><bdi dir="ltr">' + ar(r.w[TH.k]) + '</bdi><i>' + TH.u + '</i></span></div>';
       }).join('');
 
