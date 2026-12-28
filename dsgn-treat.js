@@ -5,7 +5,7 @@
   'use strict';
   var AR = '٠١٢٣٤٥٦٧٨٩';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
-  function rich(s) {
+  function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; });
   }
   /* نص البلوكات جاي من data.js وفيه HTML جاهز (bdi وسبان) — بنسمح بـ bdi بس
@@ -17,7 +17,7 @@
     t = t.replace(/<\/bdi>/gi, '\u0003');
     t = t.replace(/<\/?(span|b|i|em|strong|small|br)[^>]*>/gi, ' ');
     t = t.replace(/<[^>]*>/g, '');
-    t = rich(t.replace(/\s+/g, ' ').trim());
+    t = esc(t.replace(/\s+/g, ' ').trim());
     return t.replace(/\u0001/g, '<bdi dir="ltr">').replace(/\u0002/g, '<bdi dir="rtl">').replace(/\u0003/g, '</bdi>');
   }
   function EN(s) { return '<bdi dir="ltr">' + rich(s) + '</bdi>'; }
