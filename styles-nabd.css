@@ -657,3 +657,10 @@ html[data-look="nabd"] body[data-page="home"] ~ .ask-fab{display:none!important}
 html[data-look="nabd"] #strip .chip-sub .cp-done,
 html[data-look="nabd"] .cp-done{background:#EAF7F1!important;color:#0E8F6A!important;border:0!important;
   border-radius:99px!important;font-size:10px!important;font-weight:800!important;padding:3px 8px!important}
+
+/* قسم «خلصوا» في صفحة المواد */
+.nc-head-done{margin-top:26px}
+.nc-head-done h2{font-size:17px;color:#6b7280}
+.nc-head-done span{color:#9aa3af;font-size:12px}
+.nc-grid-done .nc-card{opacity:.72}
+.nc-grid-done .nc-card .nc-st{background:#eef2f7;color:#6b7280}

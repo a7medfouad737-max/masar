@@ -49,11 +49,14 @@
     var cards = _ord.filter(function (s) { return !_isDone(s); }).map(subCard).join('');
     var doneCards = _ord.filter(_isDone).map(subCard).join('');
 
+    var activeN = _ord.filter(function (s) { return !_isDone(s); }).length;
     var host = document.createElement('div');
     host.className = 'nc';
     host.innerHTML =
-      '<div class="nc-head"><h2>موادك</h2><span>' + ar(SUBJECTS.length) + ' مواد</span></div>'
+      '<div class="nc-head"><h2>موادك</h2><span>' + ar(activeN) + ' مواد</span></div>'
       + '<div class="nc-grid">' + cards + '</div>'
+      + (doneCards ? '<div class="nc-head nc-head-done"><h2>خلصوا</h2><span>محتواهم لسه متاح</span></div>'
+          + '<div class="nc-grid nc-grid-done">' + doneCards + '</div>' : '')
       + '<div class="nc-all"><a href="catalog.html?all=1">كل الملفات والفهرس الكامل</a></div>';
     wrap.insertBefore(host, wrap.firstChild);
 
