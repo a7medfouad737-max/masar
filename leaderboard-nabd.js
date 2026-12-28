@@ -53,15 +53,35 @@
     var db;
     try { db = firebase.firestore(); } catch (e) { empty('الترتيب محتاج إنترنت'); return; }
 
-    db.collection('board').orderBy('points', 'desc').limit(200).get().then(function (snap) {
-      var rows = [];
-      snap.forEach(function (d) {
-        var u = d.data() || {};
-        var pts = u.points || 0;
-        if (!pts) return;
-        rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.lectures || 0, quizzes: u.quizzes || 0 });
+    /* بنقرا من board؛ ولو القواعد لسه مش منشورة بنرجع لـusers مؤقتًا */
+    function loadRows() {
+      return db.collection('board').orderBy('points', 'desc').limit(200).get().then(function (snap) {
+        var rows = [];
+        snap.forEach(function (d) {
+          var u = d.data() || {};
+          var pts = u.points || 0;
+          if (!pts) return;
+          rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.lectures || 0, quizzes: u.quizzes || 0 });
+        });
+        rows.sort(function (a, b) { return b.pts - a.pts; });
+        return rows;
+      })['catch'](function () {
+        return db.collection('users').limit(200).get().then(function (snap) {
+          var rows = [];
+          snap.forEach(function (d) {
+            var u = d.data() || {};
+            var pts = points(u.progress || {});
+            if (!pts) return;
+            var dt = detail(u.progress || {});
+            rows.push({ uid: d.id, name: u.name || u.username || 'طالب', pts: pts, done: dt.done, quizzes: dt.quizzes });
+          });
+          rows.sort(function (a, b) { return b.pts - a.pts; });
+          return rows;
+        });
       });
-      rows.sort(function (a, b) { return b.pts - a.pts; });
+    }
+
+    loadRows().then(function (rows) {
       if (!rows.length) { empty('لسه محدش جمع نقاط', '<p>خلص محاضرة أو كويز وهتلاقي اسمك هنا.</p>'); return; }
       var mine = rows.filter(function (r) { return r.uid === me; })[0];
       var top = rows.slice(0, 50);

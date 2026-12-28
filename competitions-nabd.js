@@ -93,14 +93,33 @@
     var db;
     try { db = firebase.firestore(); } catch (e) { gate('التحدي محتاج إنترنت'); return; }
 
-    db.collection('users').limit(200).get().then(function (snap) {
-      var rows = [];
-      snap.forEach(function (d) {
-        var u = d.data() || {};
-        var w = weekOf(u.progress || {});
-        if (!w[TH.k] && !w.pts) return;
-        rows.push({ uid: d.id, name: u.name || u.username || 'طالب', w: w });
+    function loadRows() {
+      /* بنقرا من board؛ ولو القواعد لسه مش منشورة بنرجع لـusers مؤقتًا */
+      return db.collection('board').limit(300).get().then(function (snap) {
+        var rows = [];
+        snap.forEach(function (d) {
+          var u = d.data() || {};
+          if (u.weekKey !== WKEY) return;
+          var w = { lec: u.weekLec || 0, quiz: u.weekQuiz || 0, days: u.weekDays || 0, pts: u.points || 0 };
+          if (!w[TH.k] && !w.pts) return;
+          rows.push({ uid: d.id, name: u.name || 'طالب', w: w });
+        });
+        return rows;
+      })['catch'](function () {
+        return db.collection('users').limit(200).get().then(function (snap) {
+          var rows = [];
+          snap.forEach(function (d) {
+            var u = d.data() || {};
+            var w = weekOf(u.progress || {});
+            if (!w[TH.k] && !w.pts) return;
+            rows.push({ uid: d.id, name: u.name || u.username || 'طالب', w: w });
+          });
+          return rows;
+        });
       });
+    }
+
+    loadRows().then(function (rows) {
       rows.sort(function (a, b) { return b.w[TH.k] - a.w[TH.k] || b.w.pts - a.w.pts; });
       var mine = null, rank = 0;
       rows.forEach(function (r, i) { if (r.uid === me) { mine = r.w; rank = i + 1; } });

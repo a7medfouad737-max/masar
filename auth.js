@@ -199,8 +199,22 @@
         var sess = {};
         try { sess = JSON.parse(getRaw(A_KEY) || '{}'); } catch (e2) { }
         var nm = sess.name || sess.username || 'طالب';
+        /* أرقام الأسبوع للتحدي — نفس حساب competitions-nabd.js */
+        var ws = new Date(); ws.setHours(0, 0, 0, 0);
+        ws.setDate(ws.getDate() - ((ws.getDay() + 1) % 7));
+        function ymd2(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+        var wkKey = ymd2(ws);
+        var w = (v1.wk || {})[wkKey] || {};
+        var wLec = w.d ? Object.keys(w.d).length : 0;
+        var wq = w.q || {}, wsum = 0, wn = 0;
+        Object.keys(wq).forEach(function (k) { if (wq[k] > 0) { wsum += wq[k]; wn++; } });
+        var we = new Date(ws.getTime()); we.setDate(we.getDate() + 6);
+        var wDays = 0;
+        (v1.visits || []).forEach(function (d) { if (d >= wkKey && d <= ymd2(we)) wDays++; });
         db.collection('board').doc(uid).set({
-          name: nm, points: pts, lectures: dn, quizzes: Object.keys(qz).length, updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+          name: nm, points: pts, lectures: dn, quizzes: Object.keys(qz).length,
+          weekKey: wkKey, weekLec: wLec, weekQuiz: wn ? Math.round(wsum / wn) : 0, weekDays: wDays,
+          updatedAt: firebase.firestore.FieldValue.serverTimestamp()
         }, { merge: true }).catch(function () { });
       } catch (e3) { }
     }, 1800);
