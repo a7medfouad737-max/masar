@@ -116,3 +116,19 @@ html[data-look="nabd"] #nh-note.show{opacity:1}
 html[data-look="nabd"] body[data-page="home"] .ask-fab{bottom:96px !important}
 /* الأڤاتار في الهيدر بنفس بنفسجي الموقع */
 .nh .a-ava,html[data-look="nabd"] .nh .a-ava{background:linear-gradient(140deg,#5B3BFF,#8C6BFF)!important;color:#fff!important}
+
+/* كارت الجديد في الرئيسية */
+.nh .a-new{margin-top:14px}
+.nh .a-new-h{display:flex;align-items:center;justify-content:space-between;margin:0 2px 8px}
+.nh .a-new-h b{font-size:13px;font-weight:800;color:#1E1B4B}
+.nh .a-new-h a{font-size:11.5px;font-weight:700;color:#5B3BFF;text-decoration:none;text-align:start}
+.nh .a-new-row{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #EFECF9;border-radius:15px;
+  padding:10px 12px;margin-bottom:7px;text-decoration:none;color:inherit}
+.nh .a-new-row .ic2{flex:0 0 30px;height:30px;border-radius:10px;background:#F1EEFF;color:#5B3BFF;display:flex;
+  align-items:center;justify-content:center;font-size:14px;font-weight:800}
+.nh .a-new-row .tx2{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.nh .a-new-row .tx2 b{font-size:12.5px;font-weight:700;color:#1E1B4B;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nh .a-new-row .tx2 small{font-size:10.5px;font-weight:600;color:#8A88A8}
+.nh .a-new-row .d2{flex:0 0 auto;font-size:10px;font-weight:700;color:#8A88A8}
+.nw-tx .nw-s{display:block;font-size:11px;font-weight:600;color:#8A88A8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nw-tx .nw-c{display:block;font-size:11px;font-weight:700;color:#5B3BFF;margin-top:1px}

@@ -1,0 +1,24 @@
+/* مسار · «نبض» — صفحة الجديد */
+.nw-hero{background:linear-gradient(140deg,#5B3BFF,#8C6BFF);border-radius:22px;padding:18px;color:#fff;box-shadow:0 12px 30px rgba(91,59,255,.24)}
+.nw-k{font-size:11.5px;font-weight:700;color:#E4DCFF;letter-spacing:.04em}
+.nw-big{font-size:22px;font-weight:800;margin:6px 0 4px}
+.nw-sub{font-size:12px;font-weight:600;color:#E7E0FF;line-height:1.8}
+.nw-chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 6px;margin:0 -2px}
+.nw-chips button{flex:0 0 auto;border:1px solid #E7E3F7;background:#fff;border-radius:99px;padding:8px 14px;
+  font:inherit;font-size:12px;font-weight:700;color:#5B5B84;cursor:pointer}
+.nw-chips button.on{background:#5B3BFF;border-color:#5B3BFF;color:#fff}
+.nw-day{display:flex;align-items:center;gap:10px;margin:16px 0 8px}
+.nw-day b{font-size:12.5px;font-weight:800;color:#1E1B4B}
+.nw-day i{flex:1;height:1px;background:#E7E3F7}
+.nw-day span{font-size:11px;font-weight:600;color:#8A88A8}
+.nw-row{display:flex;align-items:center;gap:11px;background:#fff;border:1px solid #EFECF9;border-radius:16px;
+  padding:11px 12px;margin-bottom:8px;text-decoration:none;color:inherit}
+.nw-ic{flex:0 0 auto;min-width:34px;height:34px;border-radius:11px;background:#F1EEFF;color:#5B3BFF;display:flex;
+  align-items:center;justify-content:center;font-size:10.5px;font-weight:800;padding:0 7px}
+.nw-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+.nw-tx b{font-size:13px;font-weight:700;color:#1E1B4B;line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nw-tx small{font-size:11px;font-weight:600;color:#8A88A8}
+.nw-d{flex:0 0 auto;font-size:10px;font-weight:700;color:#8A88A8;background:#F6F5FB;border-radius:9px;padding:5px 7px;white-space:nowrap}
+.nw-empty{background:#fff;border:1px dashed #DCD3FF;border-radius:20px;padding:24px 18px;text-align:center;margin-top:16px}
+.nw-empty b{display:block;font-size:14px;color:#1E1B4B;margin-bottom:6px}
+.nw-empty p{margin:0;font-size:12.5px;font-weight:600;color:#6E6E8C;line-height:1.85}

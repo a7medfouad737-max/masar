@@ -127,6 +127,37 @@
       stationsHTML = '<div class="a-trow"><span class="tx"><b>خلصت كل المحاضرات</b><span class="s">مفيش محطة لسه — روح على الكويزات</span></span></div>';
     }
 
+
+    /* ---- الجديد: آخر ٣ إضافات حقيقية من newdata.js ---- */
+    function newBlock() {
+      var N = window.MASAR_NEW;
+      if (!N || !N.items || !N.items.length) return '';
+      var t = new Date(); t.setHours(0, 0, 0, 0);
+      function rel(iso) {
+        var d = new Date(iso + 'T00:00:00');
+        var n = Math.round((t - d) / 86400000);
+        if (n <= 0) return 'النهاردة';
+        if (n === 1) return 'امبارح';
+        if (n === 2) return 'من يومين';
+        if (n < 11) return 'من ' + ar(n) + ' أيام';
+        return 'من ' + ar(n) + ' يوم';
+      }
+      var rows = N.items.slice(0, 3).map(function (it) {
+        var m = [esc(it.sn)];
+        if (it.q) m.push('<bdi dir="ltr">' + ar(it.q) + '</bdi> سؤال');
+        if (it.c) m.push('<bdi dir="ltr">' + ar(it.c) + '</bdi> كارت');
+        if (it.m) m.push('خريطة');
+        return '<a class="a-new-row" href="' + esc(it.href) + '">'
+          + '<span class="ic2">' + (it.q && !it.c ? '؟' : 'م') + '</span>'
+          + '<span class="tx2"><b>' + esc(it.title) + '</b><small>' + m.join(' · ') + '</small></span>'
+          + '<span class="d2">' + rel(it.d) + '</span></a>';
+      }).join('');
+      return '<div class="a-new"><div class="a-new-h"><b>الجديد</b><a href="new.html">كل الجديد</a></div>'
+        + rows
+        + '<div class="a-new-h" style="margin-top:10px"><a href="features.html">مزايا مسار — كل اللي الموقع بيعمله</a></div>'
+        + '</div>';
+    }
+
     var html = ''
       + '<div class="a-top">'
       +   '<div class="a-hello"><div class="a-date">' + esc(dateTxt) + ' · ' + esc(timeTxt) + '</div><h2>أهلًا يا ' + esc(name) + '</h2></div>'
@@ -164,6 +195,7 @@
       +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
       + '</div>'
 
+      + newBlock()
       + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
       + '<div class="a-subs">' + subsHTML + '</div>'
 
