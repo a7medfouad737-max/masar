@@ -1070,17 +1070,31 @@
   const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function wireReveal() {
-    const els = $$('.reveal');
-    if (reduceMotion() || !('IntersectionObserver' in window)) {
-      els.forEach(e => e.classList.add('in'));
-      return;
+    if (reduceMotion()) { $$('.reveal').forEach(e => e.classList.add('in')); return; }
+    /* كل عنصر بيدخل لوحده بتأثير مختلف وبطء وبالتناوب — مش كله بنفس الحركة.
+       بنعيد القراءة كل مرة لأن المحتوى بيتولد بعد التحميل (المحاضرة بتتبني بالجافاسكربت). */
+    const FX = ['mv-up', 'mv-side', 'mv-zoom', 'mv-soft'];
+    let idx = 0, last = 0;
+    function pass() {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const els = $$('.reveal');
+      for (let i = 0; i < els.length; i++) {
+        const e = els[i];
+        if (e.classList.contains('in')) continue;
+        if (!e.dataset.mv) { e.classList.add(FX[idx++ % FX.length]); e.dataset.mv = '1'; }
+        const r = e.getBoundingClientRect();
+        if (r.top < vh - 24 && r.bottom > 40) {
+          const sibs = e.parentElement ? Array.from(e.parentElement.children).filter(x => x.classList.contains('reveal')) : [];
+          const k = Math.max(0, sibs.indexOf(e));
+          e.style.transitionDelay = Math.min(6, k) * 110 + 'ms';
+          e.classList.add('in');
+        }
+      }
     }
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(en => {
-        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
-    els.forEach(e => io.observe(e));
+    function onScroll() { const t = Date.now(); if (t - last < 60) return; last = t; pass(); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    pass(); [200, 600, 1200, 2200, 3500].forEach(d => setTimeout(pass, d));
   }
 
   function wirePageTransition() {

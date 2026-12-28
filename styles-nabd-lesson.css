@@ -153,3 +153,24 @@ html[data-look="nabd"] .reading.mistakes .warn p.en *,html[data-look="nabd"] .re
 .blk > .lh-sec-h{display:none!important}
 .blk .btools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:0 0 8px}
 .blk .btools .bt{display:inline-flex}
+
+/* ---------- تنظيم صفحة المحاضرة: هرمية واضحة ومسافات مريحة ---------- */
+html[data-look="nabd"] body[data-page="lesson"] .blk{margin:0 0 18px}
+html[data-look="nabd"] body[data-page="lesson"] .blk .bh{margin:2px 0 10px;padding:0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .bh h3{font-size:15.5px;line-height:1.55;font-weight:700;color:#14142B;margin:0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .bh h3 small{display:block;font-size:13px;font-weight:500;color:#6E6E8C;margin-top:3px;line-height:1.7}
+html[data-look="nabd"] body[data-page="lesson"] .blk .tx p.ar,
+html[data-look="nabd"] body[data-page="lesson"] .blk .lead p.ar{line-height:2.05;margin-top:6px}
+html[data-look="nabd"] body[data-page="lesson"] .blk .tx p.en,
+html[data-look="nabd"] body[data-page="lesson"] .blk .lead p.en{line-height:1.75}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig{margin:14px 0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig figcaption{display:flex;flex-direction:column;gap:3px;background:#FBFAFF}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig .cen{font-size:11px;color:#8A8AA6;direction:ltr;text-align:left}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig .car{font-size:11.5px;color:#5E5E7C}
+html[data-look="nabd"] body[data-page="lesson"] .blk .defs .def + .def{margin-top:8px}
+html[data-look="nabd"] body[data-page="lesson"] .blk .section-head{margin:22px 0 10px}
+html[data-look="nabd"] body[data-page="lesson"] #lbody > .blk:first-child{margin-top:4px}
+
+/* مساحة تحت آخر المحتوى عشان الشريط الثابت ما يغطّيش آخر سطر */
+html[data-look="nabd"] body[data-page="lesson"] #lbody{padding-bottom:104px}
+html[data-look="nabd"] body[data-page="lesson"] #lbody > *:last-child{margin-bottom:0}
