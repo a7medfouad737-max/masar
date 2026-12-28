@@ -1193,14 +1193,22 @@
     document.getElementById('timerBtn').onclick = () => panel.classList.toggle('open');
     document.getElementById('badgeBtn').onclick = () => {
       let b = document.getElementById('badgePanel');
+      /* لو البانل مفتوح وأغلقتها بالزرار نفسه، الـlistener القديم لازم يتشال
+         وإلا كل فتحة بتسيب listener على document ومش بيتشال أبدًا */
+      if (badgeOff) { document.removeEventListener('click', badgeOff); badgeOff = null; }
       if (b) { b.remove(); return; }
       b = document.createElement('div');
       b.id = 'badgePanel'; b.className = 'badge-panel';
       b.innerHTML = `<div class="bp-h">شاراتك</div><div class="badge-list">${badgesHTML()}</div>`;
       document.documentElement.appendChild(b);
-      setTimeout(() => document.addEventListener('click', function off(e) {
-        if (!e.target.closest('#badgePanel') && !e.target.closest('#badgeBtn')) { b.remove(); document.removeEventListener('click', off); }
-      }), 0);
+      setTimeout(() => {
+        badgeOff = function (e) {
+          if (!e.target.closest('#badgePanel') && !e.target.closest('#badgeBtn')) {
+            b.remove(); document.removeEventListener('click', badgeOff); badgeOff = null;
+          }
+        };
+        document.addEventListener('click', badgeOff);
+      }, 0);
     };
     updateDock();
     timerTick(); setInterval(timerTick, 1000);
@@ -1214,6 +1222,8 @@
     document.getElementById('tpReset').onclick = () => { S.timer = { phase: 'work', left: 25 * 60, run: false }; save(); timerTick(); };
   }
   let lastTick = 0;
+  let tickSave = 0;
+  let badgeOff = null;
   function timerTick() {
     const t = document.getElementById('timerTxt'); if (!t) return;
     const now = Date.now();
@@ -1221,11 +1231,16 @@
       const d = Math.round((now - lastTick) / 1000);
       if (d > 0) {
         S.timer.left -= d;
+        let flipped = false;
         if (S.timer.left <= 0) {
           S.timer.phase = S.timer.phase === 'work' ? 'rest' : 'work';
           S.timer.left = (S.timer.phase === 'work' ? 25 : 5) * 60;
+          flipped = true;
         }
-        save();
+        /* الحفظ بيرفع للسحابة بعد ١.٨ ثانية من آخر كتابة. لو حفظنا كل ثانية
+           الـpush عمره ما بيوصل والمؤقت مش بيتزامن. بنحفظ كل ١٥ ثانية وعند تبديل المرحلة. */
+        tickSave += d;
+        if (flipped || tickSave >= 15) { tickSave = 0; save(); }
       }
     }
     lastTick = now;

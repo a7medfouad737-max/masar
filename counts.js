@@ -67,35 +67,68 @@ window.MASAR_COUNTS = {
 /* إعادة حساب من FILES الفعلي بعد ما السكربتات تضيف ملفاتها */
 window.MASAR_RECOUNT = function () {
   try {
-    var F = window.FILES || [], SUB = window.SUBJECTS || [], QB = window.MASAR_QBANK || {}, MM = window.MASAR_MM || {};
-    var per = {}, q = 0, m = 0;
-    SUB.forEach(function (s) { per[s.id] = { files: 0, lectures: 0, qfiles: 0, questions: 0, maps: 0 }; });
-    F.forEach(function (f) {
-      var p = per[f.subject]; if (!p) return;
-      p.files++;
-      if (f.part === 'lectures') p.lectures++;
-      if (f.part === 'questions') p.qfiles++;
-    });
-    Object.keys(QB).forEach(function (id) {
-      var f = null, i;
-      for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
-      var n = (QB[id] || []).length; q += n;
-      if (f && per[f.subject]) per[f.subject].questions += n;
-    });
-    Object.keys(MM).forEach(function (id) {
-      var f = null, i; m++;
-      for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
-      if (f && per[f.subject]) per[f.subject].maps++;
-    });
-    var prev = window.MASAR_COUNTS || {};
+    /* بنقرا من globals بأساميها الحقيقية — data.js بيعرّف FILES و SUBJECTS بـconst،
+       فمش موجودين على window غير لما app-c.js ينسخهم. لو مش محمّلين خالص منلمسهمش. */
+    var F = window.FILES || (function () { try { return typeof FILES !== 'undefined' ? FILES : null; } catch (e) { return null; } })() || [];
+    var SUB = window.SUBJECTS || (function () { try { return typeof SUBJECTS !== 'undefined' ? SUBJECTS : null; } catch (e) { return null; } })() || [];
+    var QB = window.MASAR_QBANK || {}, MM = window.MASAR_MM || {};
     var terms = window.MASAR_TERMS;
-    /* لو ملف البيانات مش محمّل في الصفحة دي، منصفّرش الرقم — بنسيب الرقم المحسوب في counts.js */
+    var prev = window.MASAR_COUNTS || {}, prevPer = prev.perSubject || {};
+    /* المصادر: ملف محمّل بالكامل ولا لأ — كل رقم بيعتمد على مصدره هو بس */
+    var hasF = F.length > 0;
+    var hasQ = Object.keys(QB).length > 0;
+    var hasM = Object.keys(MM).length > 0;
+    var per = {}, q = 0, m = 0, ids = {};
+    function slot(id) {
+      if (!per[id]) per[id] = { files: 0, lectures: 0, qfiles: 0, questions: 0, maps: 0 };
+      return per[id];
+    }
+    SUB.forEach(function (s) { ids[s.id] = 1; slot(s.id); });
+    Object.keys(prevPer).forEach(function (k) { ids[k] = 1; slot(k); });
+    if (hasF) {
+      F.forEach(function (f) {
+        var p = slot(f.subject);
+        p.files++;
+        if (f.part === 'lectures') p.lectures++;
+        if (f.part === 'questions') p.qfiles++;
+      });
+    }
+    if (hasQ) {
+      Object.keys(QB).forEach(function (id) {
+        var f = null, i;
+        for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
+        var n = (QB[id] || []).length; q += n;
+        if (f && per[f.subject]) per[f.subject].questions += n;
+      });
+    }
+    if (hasM) {
+      Object.keys(MM).forEach(function (id) {
+        var f = null, i; m++;
+        for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
+        if (f && per[f.subject]) per[f.subject].maps++;
+      });
+    }
+    /* الدمج: بناخد الأكبر بين اللي اتحسب دلوقتي والرقم المحسوب في counts.js.
+       السبب: مش كل صفحة بتحمّل كل مصادر البيانات (bank.html بتحمّل qbank بس،
+       catalog بتحمّل ملفات زيادة)، فلو أخدنا الأصغر الأرقام كانت بتنقص من صفحة لصفحة. */
+    function big(a, b) { a = +a || 0; b = +b || 0; return a > b ? a : b; }
+    var outPer = {};
+    Object.keys(per).forEach(function (k) {
+      var c = per[k], p = prevPer[k] || {};
+      outPer[k] = {
+        files: big(c.files, p.files),
+        lectures: big(c.lectures, p.lectures),
+        qfiles: big(c.qfiles, p.qfiles),
+        questions: big(c.questions, p.questions),
+        maps: big(c.maps, p.maps)
+      };
+    });
     window.MASAR_COUNTS = {
-      files: F.length || prev.files || 0,
-      cards: Array.isArray(terms) && terms.length ? terms.length : (prev.cards || 0),
-      questions: Object.keys(QB).length ? q : (prev.questions || 0),
-      maps: Object.keys(MM).length ? m : (prev.maps || 0),
-      perSubject: F.length ? per : (prev.perSubject || {})
+      files: big(F.length, prev.files),
+      cards: (Array.isArray(terms) && terms.length) ? big(terms.length, prev.cards) : (prev.cards || 0),
+      questions: big(q, prev.questions),
+      maps: big(m, prev.maps),
+      perSubject: Object.keys(outPer).length ? outPer : prevPer
     };
     return window.MASAR_COUNTS;
   } catch (e) { return window.MASAR_COUNTS; }
