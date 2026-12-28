@@ -56,7 +56,7 @@
           return '<div class="ch-m' + (mine ? ' me' : '') + '">'
             + (mine ? '' : '<span class="ch-nm">' + esc(m.name || 'طالب') + '</span>')
             + '<div class="ch-b">' + esc(m.text) + '</div>'
-            + '<span class="ch-t">' + hh + '</span></div>';
+            + '<span class="ch-time">' + hh + '</span></div>';
         }).join('');
         list.scrollTop = list.scrollHeight;
       }, function (e) {
