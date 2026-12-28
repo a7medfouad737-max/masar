@@ -174,7 +174,7 @@
       + '<div class="a-board">'
       +   '<div class="eic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg></div>'
       +   '<b>لسه مفيش ترتيب</b>'
-      +   '<span>الترتيب بيظهر لما الشات والمسابقات يشتغلوا — مش هنحط أسماء وأرقام مش حقيقية.</span>'
+      +   '<span>أول ما تبدأ تعلّم محاضرات وتخلص كويزات، اسمك هيظهر هنا.</span>'
       + '</div>';
 
     var hdr = document.querySelector('#chrome .hdr');
