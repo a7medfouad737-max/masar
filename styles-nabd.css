@@ -627,7 +627,7 @@ html[data-look="nabd"] .ask-in button{flex:0 0 auto!important;font-size:13px!imp
 html[data-look="nabd"] .ask-panel{padding-bottom:0!important}
 html[data-look="nabd"] .ask-in{padding-bottom:16px!important}
 html[data-look="nabd"] body[data-page="account"]{padding-top:0!important}
-html[data-look="nabd"] body[data-page="account"] .wrap{padding:16px 18px 130px!important}
+html[data-look="nabd"] body[data-page="account"] .wrap{padding:16px 18px 210px!important}
 html[data-look="nabd"] body[data-page="account"] #chrome{display:none!important}
 html[data-look="nabd"] body[data-page="account"] .acc-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 html[data-look="nabd"] body[data-page="account"] .acc-head h1{font-size:18px;font-weight:700;color:var(--n-ink)}

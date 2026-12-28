@@ -176,8 +176,12 @@
       '<div class="acc-card">' +
         '<h2>شكل الموقع</h2>' +
         '<div class="opt-cards" id="lookPick">' +
-          '<button type="button" class="opt-card nabd ' + (look !== 'paper' ? 'on' : '') + '" data-v="nabd"><div class="pv"></div><b>نبض</b></button>' +
-          '<button type="button" class="opt-card paper ' + (look === 'paper' ? 'on' : '') + '" data-v="paper"><div class="pv"></div><b>ورق مقصوص</b></button>' +
+          '<button type="button" class="opt-card nabd ' + (look !== 'paper' ? 'on' : '') + '" data-v="nabd">'
+            + '<div class="pv"><i class="m-h"></i><i class="m-r"><b></b><b></b></i></div>'
+            + '<b>نبض</b><em>بنفسجي وخفيف — الشكل الجديد</em></button>' +
+          '<button type="button" class="opt-card paper ' + (look === 'paper' ? 'on' : '') + '" data-v="paper">'
+            + '<div class="pv"><i class="m-h"></i><i class="m-r"><b></b><b></b></i></div>'
+            + '<b>ورق مقصوص</b><em>الشكل القديم بإطارات سودا</em></button>' +
         '</div>' +
       '</div>' +
       '<div class="acc-card">' +

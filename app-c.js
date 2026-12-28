@@ -1627,13 +1627,13 @@
           .map(id => ({ id: id, pct: Math.round(byFile[id].ok / byFile[id].n * 100) }))
           .sort((a, b) => a.pct - b.pct).slice(0, 2);
         analysis = '<div style="margin-top:22px;text-align:start">' +
-          '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 12px;border-top:1px dashed var(--line);padding-top:14px"><b style="font-size:15px;color:var(--ink)">تحليل نتيجتك</b><span style="font-size:12px;font-weight:700;color:var(--ink-soft)">أضعف نقطة: ' + subj(weak.sid).name + ' — ' + ar(weak.ok) + ' من ' + ar(weak.n) + '</span></div>' +
+          '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 12px;border-top:1px dashed var(--line);padding-top:14px"><b style="font-size:15px;color:var(--ink)">تحليل نتيجتك</b><span style="font-size:12px;font-weight:700;color:var(--ink-soft)">أضعف نقطة: ' + subj(weak.sid).name + ' — ' + '<bdi dir="ltr">' + ar(weak.ok) + '</bdi> من <bdi dir="ltr">' + ar(weak.n) + '</bdi></span></div>' +
           rows.map(r => '<div style="display:flex;align-items:center;gap:9px;margin:7px 0;font-size:13px">' +
             '<span style="flex:0 0 34%;font-weight:700;color:var(--ink)">' + subj(r.sid).name + '</span>' +
             '<span style="flex:1;height:9px;border-radius:9px;background:rgba(35,35,91,.09);overflow:hidden"><i style="display:block;height:100%;width:' + r.pct + '%;background:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '"></i></span>' +
             '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + '/' + ar(r.n) + '</span></div>').join('') +
           (weakFiles.length ? '<div style="margin-top:12px;font-size:13px;line-height:1.9;color:var(--ink-soft)">ارجع لـ: ' +
-            weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (' + ar(byFile[w.id].ok) + ' من ' + ar(byFile[w.id].n) + ')</a>').join(' · ') + '</div>' : '') +
+            weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (<bdi dir="ltr">' + ar(byFile[w.id].ok) + '</bdi> من <bdi dir="ltr">' + ar(byFile[w.id].n) + '</bdi>)</a>').join(' · ') + '</div>' : '') +
           '</div>';
       }
       host.innerHTML = `<div class="qcard scorecard">

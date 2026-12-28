@@ -51,7 +51,7 @@
     hero.className = 'bn-hero';
     hero.innerHTML = '<div class="bn-k">كل أسئلة محاضراتك في مكان واحد</div>'
       + '<div class="bn-big">' + ar(totalQ) + '<small>سؤال</small></div>'
-      + '<div class="bn-sub">' + ar(ids.length) + ' محاضرة · ' + ar(Object.keys(bySub).length) + ' مواد</div>';
+      + '<div class="bn-sub"><bdi dir="ltr">' + ar(ids.length) + '</bdi> محاضرة · <bdi dir="ltr">' + ar(Object.keys(bySub).length) + '</bdi> مواد</div>';
     wrap.insertBefore(hero, top.nextSibling);
 
     var foot = document.createElement('div');

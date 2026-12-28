@@ -50,3 +50,20 @@ html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="of
 .opt-card b{font-size:11.5px;font-weight:600;color:#4A4A70}
 .opt-card.on{border-color:#4B3BFF;background:#F7F5FF}
 .acc-card.danger-card{border-color:#FBD6CB}
+
+/* شكل الموقع: ثمبنيل مصغّر بدل المستطيل الفاضي */
+.opt-card{padding:10px 9px 11px}
+.opt-card .pv{height:58px;border-radius:12px;padding:7px;display:flex;flex-direction:column;gap:5px;
+  border:1px solid #EFEDF8;background:#F6F5FB;box-shadow:none!important}
+.opt-card .pv i{display:block;border-radius:4px}
+.opt-card .pv .m-h{height:11px;flex:0 0 auto}
+.opt-card .pv .m-r{display:flex;gap:5px;flex:1}
+.opt-card .pv .m-r b{flex:1;border-radius:5px}
+.opt-card.nabd .pv{background:#F6F5FB}
+.opt-card.nabd .pv .m-h{background:linear-gradient(120deg,#4B3BFF,#8B5CFF)}
+.opt-card.nabd .pv .m-r b{background:#fff;border:1px solid #E7E3F7}
+.opt-card.paper .pv{background:#FFFDF8;border:2px solid #141414}
+.opt-card.paper .pv .m-h{background:#fff;border:2px solid #141414}
+.opt-card.paper .pv .m-r b{background:#FFF6E9;border:2px solid #141414;box-shadow:2px 2px 0 #141414}
+.opt-card em{display:block;font-style:normal;font-size:10px;color:#8A88A8;margin-top:3px;line-height:1.5}
+.opt-card b{font-size:12px;font-weight:700;color:#2E2E52;margin-top:7px}

@@ -65,7 +65,7 @@
     return '<div class="cp-hero"><div class="cp-k">تحدي الأسبوع</div>'
       + '<div class="cp-goal">' + esc(TH.t) + '</div>'
       + '<div class="cp-week">من السبت ' + dm(WS) + ' لـ الجمعة ' + dm(WE) + '</div>'
-      + '<div class="cp-clock"><em>فاضل للأسبوع يخلص</em>'
+      + '<div class="cp-clock"><em>فاضل على آخر الأسبوع</em>'
       + '<span><bdi dir="ltr">' + ar(cd.d) + '</bdi><i>يوم</i></span>'
       + '<span><bdi dir="ltr">' + ar(cd.h) + '</bdi><i>ساعة</i></span>'
       + '<span><bdi dir="ltr">' + ar(cd.m) + '</bdi><i>دقيقة</i></span>'

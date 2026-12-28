@@ -70,7 +70,7 @@
       + '<span id="mmiPct"><bdi dir="ltr">١٠٠٪</bdi></span><button type="button" id="mmiIn" aria-label="تكبير">+</button></div>'
       + '<div class="mmi-stage"><div class="mmi-canvas" id="mmiCanvas">'
       + '<div class="mmi-center">' + esc(m.center || 'الخريطة') + '</div>' + branches + '</div></div>'
-      + '<div class="mmi-bar"><span id="mmiCount">' + ar(done) + ' من ' + ar(total) + '</span>'
+      + '<div class="mmi-bar"><span id="mmiCount"><bdi dir="ltr">' + ar(done) + '</bdi> من <bdi dir="ltr">' + ar(total) + '</bdi></span>'
       + '<i><b id="mmiFill" style="width:' + (total ? Math.round(done / total * 100) : 0) + '%"></b></i>'
       + '<span>فهمت</span></div>';
 
@@ -78,7 +78,7 @@
       var d = 0, t = 0;
       host.querySelectorAll('.mmi-it').forEach(function (el) { t++; if (el.classList.contains('on')) d++; });
       var c = host.querySelector('#mmiCount'), f = host.querySelector('#mmiFill');
-      if (c) c.textContent = ar(d) + ' من ' + ar(t);
+      if (c) c.innerHTML = '<bdi dir="ltr">' + ar(d) + '</bdi> من <bdi dir="ltr">' + ar(t) + '</bdi>';
       if (f) f.style.width = (t ? Math.round(d / t * 100) : 0) + '%';
     }
 

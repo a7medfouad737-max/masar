@@ -65,8 +65,8 @@
         var p = window.MASAR_SPLIT(new Date(ex.start).getTime() - now.getTime());
         if (p) {
           var parts = [];
-          if (p.d) parts.push(ar(p.d) + ' يوم');
-          if (p.h) parts.push(ar(p.h) + ' ساعة');
+          if (p.d) parts.push('<bdi dir="ltr">' + ar(p.d) + '</bdi> يوم');
+          if (p.h) parts.push('<bdi dir="ltr">' + ar(p.h) + '</bdi> ساعة');
           chipTxt = parts.length ? parts.join(' ') : 'باقي أقل من ساعة';
         }
       }
@@ -88,7 +88,7 @@
       }
       return '<a class="a-sub" href="subject.html?subject=' + encodeURIComponent(s.id) + '">'
         + '<b><span class="a-dot" style="background:' + esc(s.color) + '"></span>' + esc(s.name) + '</b>'
-        + '<em class="a-em">' + ar(fs.length) + ' محاضرة' + (qn ? ' · ' + ar(qn) + ' سؤال' : '') + '</em>'
+        + '<em class="a-em"><bdi dir="ltr">' + ar(fs.length) + '</bdi> محاضرة' + (qn ? ' · <bdi dir="ltr">' + ar(qn) + '</bdi> سؤال' : '') + '</em>'
         + (exd ? '<span class="a-ex">' + esc(exd) + '</span>' : '')
         + '<div class="a-sbar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
         + '</a>';
@@ -144,19 +144,19 @@
 
       + '<div class="a-level">'
       +   '<div class="a-lv-left"><div class="a-lv-num">' + ar(level) + '</div>'
-      +   '<div><b>المستوى ' + ar(level) + '</b><span>' + ar(done) + ' من ' + ar(total) + ' ملف للفصل الدراسي</span></div></div>'
-      +   '<div class="a-pills">' + (chipTxt ? '<div class="a-pill">' + ICON.fire + esc(chipTxt) + '</div>' : '') + '</div>'
+      +   '<div><b>المستوى ' + ar(level) + '</b><span><bdi dir="ltr">' + ar(done) + '</bdi> من <bdi dir="ltr">' + ar(total) + '</bdi> ملف للفصل الدراسي</span></div></div>'
+      +   '<div class="a-pills">' + (chipTxt ? '<div class="a-pill">' + ICON.fire + chipTxt + '</div>' : '') + '</div>'
       + '</div>'
 
       + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل الأدوات</a></div>'
       + '<div class="a-grid">'
-      +   '<a class="a-tile" href="quiz.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + ar(C.questions || 0) + ' سؤال</span></a>'
-      +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + ar(C.cards || 0) + ' كارت</span></a>'
+      +   '<a class="a-tile" href="exam.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + '<bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span></a>'
+      +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + '<bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت</span></a>'
       +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + ar(C.maps || 0) + ' خريطة</span></a>'
       +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
       + '</div>'
 
-      + '<div class="a-h"><b>موادك</b><span>' + ar(SUBJECTS.length) + ' مواد</span></div>'
+      + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
       + '<div class="a-subs">' + subsHTML + '</div>'
 
       + '<div class="a-h"><b>مسار النهاردة</b><span>' + ar(stations.length) + ' محطات</span></div>'
