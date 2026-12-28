@@ -39,7 +39,7 @@
     var done = doneIds.length, total = FILES.length;
     var level = Math.floor(done / 8) + 1;
     var name = (sess.name || sess.displayName || 'أحمد').trim().split(/\s+/)[0];
-    var C = window.MASAR_COUNTS || {};
+    var C = (typeof window.MASAR_RECOUNT === 'function' ? window.MASAR_RECOUNT() : window.MASAR_COUNTS) || {};
 
     /* ---- الهيدر ---- */
     var now = new Date();

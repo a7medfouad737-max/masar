@@ -27,7 +27,7 @@
     }
     if (terms.length) {
       add(link('fcLink', 'flashcards.html?subject=' + sub, 'كروت مراجعة',
-        ar(terms.length) + ' كارت · تكرار ١/٣/٧ يوم'));
+        ar(terms.length) + ' كارت · تكرار متباعد'));
     }
     if (sub === 'quality') {
       add(link('rsLink', 'quality-review-a4.pdf', 'ورقة مراجعة (PDF)',

@@ -35,3 +35,11 @@ html[data-look="nabd"] #shead .summ-link span{background:#F3F0FF!important;color
 html[data-look="nabd"] #shead .summ-link.gl-link span{background:#F1F8F3!important;color:#2F6B45!important}
 html[data-look="nabd"] .sh-tabs{margin-top:2px}
 html[data-look="nabd"] #sfoot{display:none!important}
+html[data-look="nabd"] #chrome{display:none!important}
+html[data-look="nabd"] .sh-top{padding-top:6px!important}
+html[data-look="nabd"] body[data-page="subject"] .wrap{padding-top:0!important;margin-top:0!important}
+html[data-look="nabd"] body[data-page="subject"] #chrome{display:none!important;height:0!important;overflow:hidden!important}
+html[data-look="nabd"] body[data-page="subject"] .sh-top{padding:0 0 10px!important;margin:0!important}
+html[data-look="nabd"] body[data-page="subject"] #shead{margin-top:0!important}
+html[data-look="nabd"] body[data-page="subject"]{padding-top:0!important;margin-top:0!important}
+html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;box-shadow:0 6px 18px rgba(76,43,208,.18)!important}

@@ -446,7 +446,7 @@
         const a = document.createElement('a');
         a.className = 'summ-link';
         a.href = 'summaries.html?subject=' + s.id;
-        a.innerHTML = '<b>ملخصات المادة</b><span>' + ar(sms.length) + ' محاضرة</span>';
+        a.innerHTML = '<b>ملخصات المادة</b><span>' + ar(sms.length) + ' ملخص</span>';
         head.appendChild(a);
       }
     }

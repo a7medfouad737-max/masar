@@ -26,6 +26,7 @@
 
     var hdr = document.querySelector('#chrome .hdr'); if (hdr) hdr.style.display = 'none';
     var old = document.getElementById('dock'); if (old) old.style.display = 'none';
+    var chrome = document.getElementById('chrome'); if (chrome) chrome.style.display = 'none';
 
     var top = document.createElement('div');
     top.className = 'sh-top';
