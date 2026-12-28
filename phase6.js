@@ -1,5 +1,6 @@
 /* مسار — المرحلة ٦: عشر حاجات على الموقع */
 (function () {
+  const ymdLocal = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   'use strict';
   const KEY = 'masar.v1', P5K = 'masar.p5', P6K = 'masar.p6';
   const $ = s => document.querySelector(s);
@@ -14,7 +15,7 @@
   const loadP6 = () => { try { return JSON.parse(localStorage.getItem(P6K) || '{}'); } catch (e) { return {}; } };
   const saveP6 = o => localStorage.setItem(P6K, JSON.stringify(o));
   const DAY = 86400000;
-  const todayISO = () => new Date().toISOString().slice(0, 10);
+  const todayISO = () => ymdLocal(new Date());
   const subj = id => (window.SUBJECTS || []).find(s => s.id === id) || { name: '—', color: '#23235B' };
   const filesOf = id => (window.FILES || []).filter(f => f.subject === id);
   const fileById = id => (window.FILES || []).find(f => f.id === id);
@@ -152,7 +153,7 @@
     const perfect = Object.keys(S.quiz || {}).some(k => (S.quiz[k].best || 0) >= 100);
     const visits = (S.visits || []).slice().sort();
     let run = 0; const d = new Date(todayISO());
-    for (; ;) { const k = d.toISOString().slice(0, 10); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
+    for (; ;) { const k = ymdLocal(d); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
     const mist = Object.keys(S.mist || {}).length;
     const notes = Object.keys(S.notes || {}).length;
     return [
@@ -201,7 +202,7 @@
     });
     const visits = (S.visits || []).slice().sort();
     let run = 0; const d = new Date(todayISO());
-    for (; ;) { const k = d.toISOString().slice(0, 10); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
+    for (; ;) { const k = ymdLocal(d); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
     c.textAlign = 'center'; c.fillStyle = '#151515'; c.font = '800 44px Tajawal, sans-serif';
     c.fillText(run ? `${ar(run)} يوم ورا بعض` : 'ابدأ سلسلتك النهاردة', W / 2, H - 150);
     c.font = '500 30px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
@@ -268,7 +269,7 @@
       const days = [];
       for (let i = 0; i < 7; i++) {
         const dt = new Date(Date.now() + i * DAY);
-        days.push({ iso: dt.toISOString().slice(0, 10), label: AR_DAYS[dt.getDay()] + (i === 0 ? ' (النهاردة)' : ''), date: `${dt.getDate()}/${dt.getMonth() + 1}`, items: [] });
+        days.push({ iso: ymdLocal(dt), label: AR_DAYS[dt.getDay()] + (i === 0 ? ' (النهاردة)' : ''), date: `${dt.getDate()}/${dt.getMonth() + 1}`, items: [] });
       }
       rem.forEach((it, i) => days[i % 7].items.push(it));
       P2.week = { made: todayISO(), days, total: rem.length };

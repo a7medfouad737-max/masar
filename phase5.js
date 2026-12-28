@@ -1,5 +1,6 @@
 /* مسار — المرحلة ٥: عشر أدوات مذاكرة */
 (function () {
+  const ymdLocal = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   'use strict';
   const KEY = 'masar.v1', P5K = 'masar.p5';
   const $ = s => document.querySelector(s);
@@ -12,7 +13,7 @@
   const loadP5 = () => { try { return JSON.parse(localStorage.getItem(P5K) || '{}'); } catch (e) { return {}; } };
   const saveP5 = o => localStorage.setItem(P5K, JSON.stringify(o));
   const DAY = 86400000;
-  const todayISO = () => new Date().toISOString().slice(0, 10);
+  const todayISO = () => ymdLocal(new Date());
   const dsince = ts => Math.floor((Date.now() - ts) / DAY);
   const subj = id => (window.SUBJECTS || []).find(s => s.id === id) || { name: id, color: '#23235B' };
   const filesOf = id => (window.FILES || []).filter(f => f.subject === id);
@@ -229,14 +230,14 @@
     const S = load(), P = loadP5();
     const visits = (S.visits || []).slice().sort();
     let run = 0; const d = new Date(todayISO());
-    for (; ;) { const k = d.toISOString().slice(0, 10); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
+    for (; ;) { const k = ymdLocal(d); if (visits.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break; }
     let best = 0, cur = 0, prev = null;
     visits.forEach(v => { const t = new Date(v + 'T00:00:00').getTime(); cur = (prev && (t - prev) === DAY) ? cur + 1 : 1; best = Math.max(best, cur); prev = t; });
     const goal = P.goal || 3;
     const todayN = (P.day && P.day.date === todayISO()) ? P.day.n : 0;
     const goalPct = pctv(Math.min(todayN, goal), goal);
     const week = [];
-    for (let i = 6; i >= 0; i--) { const dt = new Date(Date.now() - i * DAY); const k = dt.toISOString().slice(0, 10); week.push({ k, label: AR_SHORT[dt.getDay()], on: visits.includes(k) }); }
+    for (let i = 6; i >= 0; i--) { const dt = new Date(Date.now() - i * DAY); const k = ymdLocal(dt); week.push({ k, label: AR_SHORT[dt.getDay()], on: visits.includes(k) }); }
     host.innerHTML = `<div class="s5-row">
         <div class="s5-stat"><b>${run ? ar(run) : '—'}</b><span>سلسلة أيام</span></div>
         <div class="s5-stat"><b>${best ? ar(best) : '—'}</b><span>أطول سلسلة</span></div>

@@ -1,5 +1,6 @@
 /* مسار — منطق الموقع */
 (function () {
+  const ymdLocal = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const ar = n => String(n);
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
@@ -7,7 +8,7 @@
 
   /* ---------------- store ---------------- */
   const KEY = 'masar.v1';
-  const today = () => new Date().toISOString().slice(0, 10);
+  const today = () => ymdLocal(new Date());
   function load() {
     let s = {};
     try { s = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { s = {}; }
@@ -45,7 +46,7 @@
     let run = 0;
     let d = new Date(today());
     for (;;) {
-      const k = d.toISOString().slice(0, 10);
+      const k = ymdLocal(d);
       if (days.includes(k)) { run++; d.setDate(d.getDate() - 1); } else break;
     }
     return run;

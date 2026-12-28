@@ -95,7 +95,8 @@
     /* ---- موادك ---- */
     var _subsOrdered = (typeof window.MASAR_SORT_SUBJECTS === 'function') ? window.MASAR_SORT_SUBJECTS(SUBJECTS) : SUBJECTS;
     var subsHTML = _subsOrdered.filter(function (s) { return !isFin(s.id); }).map(function (s) {
-      var fs = FILES.filter(function (f) { return f.subject === s.id; });
+      var fs = FILES.filter(function (f) { return f.subject === s.id && f.part === 'lectures'; });
+      if (!fs.length) fs = FILES.filter(function (f) { return f.subject === s.id; });
       var dn = fs.filter(function (f) { return S.done[f.id]; }).length;
       var pct = fs.length ? Math.round(dn / fs.length * 100) : 0;
       var qn = (C.perSubject && C.perSubject[s.id] && C.perSubject[s.id].questions) || 0;
