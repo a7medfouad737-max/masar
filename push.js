@@ -478,6 +478,7 @@
   function showDiag() {
     var page = document.body && document.body.dataset ? document.body.dataset.page : '';
     if (page !== 'alerts') return;
+    if (!/[?&]pushdebug=1/.test(location.search)) return;
     var st = sub();
     var txt = 'تشخيص: إذن ' + rawPermission() + ' · مشترك ' + (st.ok ? 'أيوه' : 'لأ') +
       ' · optedIn ' + String(st.optedIn) + ' · id ' + (st.id ? st.id.slice(0, 8) : '—') +
