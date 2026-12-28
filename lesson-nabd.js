@@ -54,16 +54,20 @@
     head.parentNode.insertBefore(tabs, head.nextSibling);
 
     /* شريط تقدم رقيق تحت التابات (تقدم القراءة الحقيقي) */
-    /* شيب «عدد الأسئلة» في الهيدر بيتولد قبل ما بيانات المحاضرة توصل — بنصحّحه هنا */
-    try {
-      var chips = document.querySelectorAll('#lhead .chip');
-      for (var ci = 0; ci < chips.length; ci++) {
-        var tx = chips[ci].textContent || '';
-        if (tx.indexOf('سؤال') > -1 || tx.indexOf('مسألة') > -1) {
-          chips[ci].textContent = ar(qn) + (L && L.review ? ' مسألة' : ' سؤال');
+    /* شيب «عدد الأسئلة» في الهيدر بيتولد في app-c.js بعدنا — بنصحّحه أكتر من مرة */
+    function fixChips() {
+      try {
+        var chips = document.querySelectorAll('#lhead .chip');
+        for (var ci = 0; ci < chips.length; ci++) {
+          var tx = chips[ci].textContent || '';
+          if (tx.indexOf('سؤال') > -1 || tx.indexOf('مسألة') > -1) {
+            var want = ar(qn) + (L && L.review ? ' مسألة' : ' سؤال');
+            if (tx.trim() !== want) chips[ci].textContent = want;
+          }
         }
-      }
-    } catch (e) { }
+      } catch (e) { }
+    }
+    fixChips(); [60, 300, 900, 1800, 3200].forEach(function (d) { setTimeout(fixChips, d); });
 
     var prog = document.createElement('div');
     prog.className = 'lh-prog';
