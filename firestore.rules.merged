@@ -89,7 +89,7 @@ service cloud.firestore {
        الحقول: name, points, lectures, quizzes, weekKey, weekLec, weekQuiz, weekQuizN, weekDays, updatedAt بس — مفيش بيانات خاصة هنا. */
     match /board/{uid} {
       allow read: if signedIn();
-      allow create, update: if isSelf(uid)
+      allow create, update: if (isSelf(uid) || isAdmin())
         && request.resource.data.keys().hasOnly(
              ['name','points','lectures','quizzes','weekKey','weekLec','weekQuiz','weekQuizN','weekDays','updatedAt'])
         && request.resource.data.points is number

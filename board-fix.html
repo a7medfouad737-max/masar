@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تعبئة لوحة المتصدرين · مسار</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles-nabd.css">
+<style>
+  body{font-family:'Tajawal','IBM Plex Sans Arabic',system-ui,sans-serif;padding:24px 16px;background:#F7F6FC}
+  h1{font-size:20px;margin:0 0 6px}
+  p.sub{font-size:13px;color:#6E6E8C;margin:0 0 18px}
+  #go{background:#4B3BFF;color:#fff;border:0;border-radius:14px;padding:13px 20px;font:700 14px 'Tajawal',sans-serif;cursor:pointer}
+  #go:disabled{opacity:.5}
+  #log{margin-top:18px;font-size:12.5px;line-height:1.9;color:#3B3B60;white-space:pre-wrap}
+  .ok{color:#1E8E5A}.bad{color:#C0392B}
+</style>
+</head>
+<body data-page="admin">
+<h1>تعبئة لوحة المتصدرين</h1>
+<p class="sub">بيقرا كل الطلاب ويكتب سطر في <bdi dir="ltr">board</bdi> لكل واحد بنفس معادلة المتصدرين. للأدمن بس.</p>
+<button id="go" type="button">ابدأ التعبئة</button>
+<div id="log"></div>
+<script src="firebase-config.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script>
+(function(){
+  var log = document.getElementById('log'), btn = document.getElementById('go');
+  function say(t, cls){ var d=document.createElement('div'); if(cls) d.className=cls; d.textContent=t; log.appendChild(d); }
+  function j(s){ try { return JSON.parse(s||'{}'); } catch(e){ return {}; } }
+  function ymd(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+
+  function metrics(prog){
+    var v1 = j(prog['masar.v1']);
+    var dn = v1.done ? Object.keys(v1.done).length : 0;
+    var qz = v1.quiz || {}, bs = 0, qn = 0;
+    Object.keys(qz).forEach(function(k){ var b=(qz[k]&&qz[k].best)||0; bs += b; if (b>0) qn++; });
+    var dv = v1.visits || v1.days || {};
+    var days = Object.keys(dv).length;
+    var pts = Math.round(dn*10 + bs/10 + days*2);
+    var ws = new Date(); ws.setHours(0,0,0,0); ws.setDate(ws.getDate()-((ws.getDay()+1)%7));
+    var wk = ymd(ws), we = new Date(ws.getTime()); we.setDate(we.getDate()+6);
+    var w = (v1.wk||{})[wk] || {};
+    var wLec = w.d ? Object.keys(w.d).length : 0;
+    var wq = w.q||{}, wsum=0, wn=0;
+    Object.keys(wq).forEach(function(k){ if (wq[k]>0){ wsum+=wq[k]; wn++; } });
+    var wDays = 0;
+    (v1.visits||[]).forEach(function(d){ if (d>=wk && d<=ymd(we)) wDays++; });
+    return { points:pts, lectures:dn, quizzes:qn, weekKey:wk, weekLec:wLec,
+             weekQuiz: wn ? Math.round(wsum/wn) : 0, weekQuizN: wn, weekDays: wDays };
+  }
+
+  btn.onclick = function(){
+    btn.disabled = true; log.innerHTML = '';
+    if (typeof firebase === 'undefined') { say('Firebase مش محمّل', 'bad'); btn.disabled=false; return; }
+    var app;
+    try { app = firebase.app(); } catch(e){ var C = window.MASAR_FB || {};
+      app = firebase.initializeApp({apiKey:C.apiKey,authDomain:C.authDomain,projectId:C.projectId,storageBucket:C.storageBucket,messagingSenderId:C.messagingSenderId,appId:C.appId}); }
+    var db = firebase.firestore(), auth = firebase.auth();
+    auth.onAuthStateChanged(function(u){
+      if (!u) { say('سجّل دخول الأول من start.html', 'bad'); btn.disabled=false; return; }
+      var mail = String(u.email||'').toLowerCase();
+      if (mail !== 'ahmedfouad@masar-students.web.app') { say('الصفحة دي للأدمن بس ('+mail+')', 'bad'); btn.disabled=false; return; }
+      say('بدء القراءة من users…');
+      db.collection('users').get().then(function(snap){
+        say('عدد المستخدمين: ' + snap.size);
+        var batch = db.batch(), n = 0, list = [];
+        snap.forEach(function(d){
+          var u = d.data() || {};
+          var m = metrics(u.progress || {});
+          m.name = u.name || u.username || 'طالب';
+          m.updatedAt = firebase.firestore.FieldValue.serverTimestamp();
+          batch.set(db.collection('board').doc(d.id), m, { merge: true });
+          list.push(m.name + ' — ' + m.points + ' نقطة');
+          n++;
+          if (n % 400 === 0) { batch.commit(); batch = db.batch(); }
+        });
+        return batch.commit().then(function(){
+          say('اتكتب ' + n + ' سطر في board ✓', 'ok');
+          list.slice(0, 60).forEach(function(t){ say('· ' + t); });
+        });
+      }).catch(function(e){
+        say('فشل: ' + (e && (e.code || e.message)), 'bad');
+        if (e && e.code === 'permission-denied') say('القواعد لازم تسمح للأدمن يكتب في board — شوف الرسالة للـparent.', 'bad');
+      }).then(function(){ btn.disabled = false; });
+    });
+  };
+})();
+</script>
+</body>
+</html>
