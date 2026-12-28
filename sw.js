@@ -1,7 +1,7 @@
 /* KEEP: OneSignal Web Push — لازم يفضل في نفس الملف ده */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* مسار — service worker (offline) */
-const VER = 'masar-v22-timer-ar';
+const VER = 'masar-v23-anatomy-cache';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -11,7 +11,7 @@ const CORE = [
   './manifest.json', './icon-192.png', './icon-512.png', './push.js',
   './summaries.html', './summaries.js', './summaries-data.js',
   './glossary.html', './glossary.js', './glossary-data.js',
-  './mindmap.html', './mindmap.js', './testme.js', './audio.js', './labelme.js', './shareimg.js', './quality-detail.js', './detail-more.js', './quality-quiz.js',
+  './mindmap.html', './mindmap.js', './testme.js', './audio.js', './labelme.js', './shareimg.js', './quality-detail.js', './anatomy-detail.js', './detail-more.js', './quality-quiz.js',
   './recent.js', './daily-questions.json', './exams.js',
   './fonts.css',
   './fonts/amiri-400-1.woff2',
