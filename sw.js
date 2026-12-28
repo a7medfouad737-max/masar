@@ -1,7 +1,7 @@
 /* KEEP: OneSignal Web Push — لازم يفضل في نفس الملف ده */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* مسار — service worker (offline) */
-const VER = 'masar-v15-new';
+const VER = 'masar-v16-nav';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -40,6 +40,14 @@ const CORE = [
   './styles-nabd-subject.css', './styles-account.css',
   './new.html', './new-nabd.js', './newdata.js', './styles-nabd-new.css',
   './features.html', './features-nabd.js', './styles-nabd-feat.css',
+  './suborder.js',
+  './nabd-legacy.js',
+  './styles-nabd-legacy.css',
+  './nabd-chrome.css',
+  './nabd-chrome.js',
+  './styles-nabd-who.css',
+  './who-nabd.js',
+  './who.html',
 ];
 
 /* صور الشرح المفصّل — تتحمّل مرة واحدة عشان الدروس تشتغل أوفلاين */
