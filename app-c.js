@@ -1245,9 +1245,9 @@
     }
     lastTick = now;
     const T = S.timer;
-    if (!T) { t.textContent = '25:00'; return; }
+    if (!T) { t.textContent = ar('25:00'); return; }
     const m = Math.floor(Math.max(0, T.left) / 60), sec = Math.max(0, T.left) % 60;
-    const str = String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    const str = ar(String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0'));
     t.textContent = str;
     const tt = document.getElementById('tpTime'), tm = document.getElementById('tpMode'), st = document.getElementById('tpStart');
     if (tt) tt.textContent = str;
