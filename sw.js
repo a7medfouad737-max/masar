@@ -1,7 +1,7 @@
 /* KEEP: OneSignal Web Push — لازم يفضل في نفس الملف ده */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* مسار — service worker (offline) */
-const VER = 'masar-v13-42';
+const VER = 'masar-v14-nabd';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -13,21 +13,31 @@ const CORE = [
   './glossary.html', './glossary.js', './glossary-data.js',
   './mindmap.html', './mindmap.js', './testme.js', './audio.js', './labelme.js', './shareimg.js', './quality-detail.js', './detail-more.js', './quality-quiz.js',
   './recent.js', './daily-questions.json', './exams.js',
-  './fonts.css',,
-  './fonts/amiri-400-1.woff2',,
-  './fonts/amiri-400-2.woff2',,
-  './fonts/amiri-400-3.woff2',,
-  './fonts/amiri-700-4.woff2',,
-  './fonts/amiri-700-5.woff2',,
-  './fonts/amiri-700-6.woff2',,
-  './fonts/tajawal-400-7.woff2',,
-  './fonts/tajawal-400-8.woff2',,
-  './fonts/tajawal-500-10.woff2',,
-  './fonts/tajawal-500-9.woff2',,
-  './fonts/tajawal-700-11.woff2',,
-  './fonts/tajawal-700-12.woff2',,
-  './fonts/tajawal-800-13.woff2',,
+  './fonts.css',
+  './fonts/amiri-400-1.woff2',
+  './fonts/amiri-400-2.woff2',
+  './fonts/amiri-400-3.woff2',
+  './fonts/amiri-700-4.woff2',
+  './fonts/amiri-700-5.woff2',
+  './fonts/amiri-700-6.woff2',
+  './fonts/tajawal-400-7.woff2',
+  './fonts/tajawal-400-8.woff2',
+  './fonts/tajawal-500-10.woff2',
+  './fonts/tajawal-500-9.woff2',
+  './fonts/tajawal-700-11.woff2',
+  './fonts/tajawal-700-12.woff2',
+  './fonts/tajawal-800-13.woff2',
   './fonts/tajawal-800-14.woff2',
+  /* نبض: صفحات وأصول الشكل الجديد */
+  './looks.js', './prefs.js', './start.html', './chat.html', './chat-nabd.js', './leaderboard.html',
+  './leaderboard-nabd.js', './competitions.html', './competitions-nabd.js', './account.html',
+  './account.js', './account-nabd.js', './flashcards.html', './flash-nabd.js', './mind-map.html',
+  './mindmap-nabd.js', './mindmaps-data.js', './nabd.js', './catalog-nabd.js', './subject-nabd.js',
+  './lesson-nabd.js', './quiz-nabd.js', './bank-nabd.js', './qpreview.js', './ask-key.js',
+  './styles-nabd.css', './styles-nabd-auth.css', './styles-nabd-bank.css', './styles-nabd-board.css',
+  './styles-nabd-catalog.css', './styles-nabd-chat.css', './styles-nabd-comp.css', './styles-nabd-flash.css',
+  './styles-nabd-home.css', './styles-nabd-lesson.css', './styles-nabd-mind.css', './styles-nabd-quiz.css',
+  './styles-nabd-subject.css', './styles-account.css',
 ];
 
 /* صور الشرح المفصّل — تتحمّل مرة واحدة عشان الدروس تشتغل أوفلاين */
@@ -75,8 +85,7 @@ const IMGS = [
   './img/q6-evidence.webp',
   './img/q6-mindmap.webp',
   './img/q6-plans.webp',
-  './img/q6-priorities.webp',
-  './img/q6-pyramid.webp',
+    './img/q6-pyramid.webp',
   './img/q6-selfassess.webp',
   './img/q7-chain.webp',
   './img/q7-inputs.webp',

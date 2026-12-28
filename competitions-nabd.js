@@ -65,12 +65,14 @@
     return '<div class="cp-hero"><div class="cp-k">تحدي الأسبوع</div>'
       + '<div class="cp-goal">' + esc(TH.t) + '</div>'
       + '<div class="cp-week">من السبت ' + dm(WS) + ' لـ الجمعة ' + dm(WE) + '</div>'
-      + '<div class="cp-clock"><span><bdi dir="ltr">' + ar(cd.d) + '</bdi><i>يوم</i></span>'
+      + '<div class="cp-clock"><em>فاضل للأسبوع يخلص</em>'
+      + '<span><bdi dir="ltr">' + ar(cd.d) + '</bdi><i>يوم</i></span>'
       + '<span><bdi dir="ltr">' + ar(cd.h) + '</bdi><i>ساعة</i></span>'
       + '<span><bdi dir="ltr">' + ar(cd.m) + '</bdi><i>دقيقة</i></span>'
-      + '<em>فاضل للأسبوع يخلص</em></div>'
-      + '<div class="cp-stat">' + (count ? '<bdi dir="ltr">' + ar(count) + '</bdi> داخل التحدي' : 'التحدي لسه فاضي') + '</div>'
-      + (mine && rank ? '<div class="cp-me">مركزك <b><bdi dir="ltr">' + ar(rank) + '</bdi></b> · <bdi dir="ltr">' + ar(mine[TH.k]) + '</bdi> ' + TH.u + '</div>' : '')
+      + '</div>'
+      + '<div class="cp-stat">' + (count ? '<bdi dir="ltr">' + ar(count) + '</bdi><span>داخل التحدي</span>' : '<span>التحدي لسه فاضي</span>') + '</div>'
+      + (mine && rank ? '<div class="cp-me"><span>مركزك</span><b><bdi dir="ltr">' + ar(rank) + '</bdi></b><span>·</span>'
+        + '<b><bdi dir="ltr">' + ar(mine[TH.k]) + '</bdi></b><span>' + TH.u + '</span></div>' : '')
       + '</div>';
   }
 
@@ -104,7 +106,7 @@
       rows.forEach(function (r, i) { if (r.uid === me) { mine = r.w; rank = i + 1; } });
 
       if (!rows.length) {
-        gate('محدش دخل التحدي الأسبوع ده لسه',
+        gate('لسه محدش دخل التحدي — كن أول واحد',
           '<p>علّم محاضرة إنك خلصتها أو اعمل كويز، وهتلاقي اسمك في التحدي على طول.</p>'
           + '<a class="cp-btn" href="catalog.html">ابدأ من المواد</a>');
         return;
@@ -114,7 +116,7 @@
         var rk = i + 1, cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
         return '<div class="cp-row' + (r.uid === me ? ' me' : '') + '">'
           + '<span class="cp-r ' + cls + '">' + ar(rk) + '</span>'
-          + '<span class="cp-n">' + esc(r.name) + '<small>' + ar(r.w.lec) + ' محاضرة · ' + ar(r.w.qn) + ' كويز · ' + ar(r.w.days) + ' يوم</small></span>'
+          + '<span class="cp-n">' + esc(r.name) + '<small><bdi dir="ltr">' + ar(r.w.lec) + '</bdi> محاضرة · <bdi dir="ltr">' + ar(r.w.qn) + '</bdi> كويز · <bdi dir="ltr">' + ar(r.w.days) + '</bdi> يوم</small></span>'
           + '<span class="cp-v"><bdi dir="ltr">' + ar(r.w[TH.k]) + '</bdi><i>' + TH.u + '</i></span></div>';
       }).join('');
 

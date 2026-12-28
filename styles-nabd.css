@@ -645,3 +645,10 @@ html[data-look="nabd"] .ask-fab b{display:none!important}
 html[data-look="nabd"] .ask-fab::after{content:"؟";font-size:24px!important;font-weight:800;color:#4B3BFF}
 html[data-look="nabd"] body[data-page="account"] .ask-fab,
 html[data-look="nabd"] body[data-page="start"] .ask-fab{display:none!important}
+/* زر اسأل مسار: ميتغطاش أي input وميغطيش آخر المحتوى */
+html[data-look="nabd"] .wrap{padding-bottom:168px}
+html[data-look="nabd"] body[data-page="account"] ~ .ask-fab,
+html[data-look="nabd"] body[data-page="start"] ~ .ask-fab,
+html[data-look="nabd"] body[data-page="chat"] ~ .ask-fab{display:none!important}
+/* الرئيسية فيها كارت «اسأل مسار» أصلاً — مفيش زر عائم فوق البلاطات */
+html[data-look="nabd"] body[data-page="home"] ~ .ask-fab{display:none!important}
