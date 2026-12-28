@@ -41,7 +41,7 @@
         + '<b>' + esc(s.name) + '</b><span class="nc-st ' + (st === 'خلصتها' ? 'ok' : st === 'شغّال' ? 'go' : '') + '">' + st + '</span></div>'
         + '<div class="nc-meta"><span>' + ar(fs.length) + ' محاضرة</span>' + (qf ? '<span>' + ar(qf) + ' ملف أسئلة</span>' : '') + (qn ? '<span>' + ar(qn) + ' سؤال</span>' : '') + (ex ? '<span class="' + (ex === 'الامتحان خلص' ? 'nc-done' : '') + '">' + esc(ex) + '</span>' : '') + '</div>'
         + '<div class="nc-bar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
-        + '<div class="nc-pct"><span dir="ltr">' + ar(pct) + '٪</span> · ' + ar(dn) + ' من ' + ar(fs.length) + '</div>'
+        + '<div class="nc-pct"><bdi>' + ar(dn) + ' من ' + ar(fs.length) + ' محاضرة</bdi></div>'
         + '</a>';
     }).join('');
 
