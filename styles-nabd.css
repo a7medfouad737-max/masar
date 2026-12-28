@@ -589,3 +589,35 @@ html[data-look="nabd"] #nh-note.show{opacity:1}
 html[data-look="nabd"] #dock{display:none!important}
 html[data-look="nabd"] #nh-dock a,html[data-look="nabd"] #nh-dock button{color:#9C9CB8!important}
 html[data-look="nabd"] #nh-dock .on,html[data-look="nabd"] #nh-dock .on svg{color:#4B3BFF!important;stroke:#4B3BFF!important}
+
+/* ---------- شيت «اسأل مسار» ---------- */
+html[data-look="nabd"] .ask-sheet{background:rgba(20,20,43,.42)!important}
+html[data-look="nabd"] .ask-panel{background:#F6F5FB!important;border:0!important;border-radius:24px 24px 0 0!important;
+  box-shadow:0 -18px 40px rgba(20,20,43,.18)!important;padding-bottom:86px!important}
+html[data-look="nabd"] .ask-h{border-bottom:1px solid var(--n-line)!important;padding:16px 18px!important;background:#fff;border-radius:24px 24px 0 0}
+html[data-look="nabd"] .ask-h h3{font:700 15px 'IBM Plex Sans Arabic',sans-serif!important;color:var(--n-ink)!important}
+html[data-look="nabd"] .ask-h span{font:600 11px 'IBM Plex Sans Arabic',sans-serif!important;color:var(--n-soft)!important}
+html[data-look="nabd"] .ask-x{border:1px solid var(--n-line)!important;background:#fff!important;border-radius:50%!important;width:32px!important;height:32px!important;color:#6E6E8C!important}
+html[data-look="nabd"] .ask-b{padding:14px 16px 20px!important;gap:12px!important}
+html[data-look="nabd"] .ask-in{background:#fff!important;border-top:1px solid var(--n-line)!important;padding:12px 14px!important;gap:9px!important}
+html[data-look="nabd"] .ask-in input{border:1px solid var(--n-line)!important;border-radius:14px!important;background:#FBFAFF!important;
+  font:600 13.5px 'IBM Plex Sans Arabic',sans-serif!important;padding:12px 14px!important}
+html[data-look="nabd"] .ask-in button{background:#4B3BFF!important;border:0!important;border-radius:14px!important;
+  font:700 13px 'IBM Plex Sans Arabic',sans-serif!important;padding:0 16px!important;box-shadow:none!important;color:#fff!important}
+html[data-look="nabd"] .ask-card{background:#fff!important;border:1px solid var(--n-line)!important;border-radius:18px!important;padding:14px!important;box-shadow:none!important}
+html[data-look="nabd"] .ask-card p{font-size:13px!important;line-height:1.85!important;color:#22223C!important}
+html[data-look="nabd"] .ask-src{font:700 11px 'IBM Plex Sans Arabic',sans-serif!important;color:#7A7A98!important}
+html[data-look="nabd"] .ask-src i{background:#EDE9FF!important;border:0!important;border-radius:99px!important;color:#4B3BFF!important;padding:2px 9px!important}
+html[data-look="nabd"] .ask-q{font:700 13.5px 'IBM Plex Sans Arabic',sans-serif!important;color:var(--n-ink)!important}
+html[data-look="nabd"] .ask-chip{border:1px solid var(--n-line)!important;background:#fff!important;border-radius:99px!important;
+  font:600 12px 'IBM Plex Sans Arabic',sans-serif!important;padding:7px 12px!important;color:#3B3B60!important}
+html[data-look="nabd"] .ask-sim{background:#F3F1FB!important;border:1px solid #DCD6FA!important;border-radius:18px!important;padding:14px!important;box-shadow:none!important}
+html[data-look="nabd"] .ask-sim.muted{background:#FFF9EC!important;border:1px dashed #F0D9A8!important}
+html[data-look="nabd"] .ask-sim-h b{background:#4B3BFF!important;border:0!important;border-radius:99px!important;font-size:10.5px!important;padding:2px 9px!important}
+html[data-look="nabd"] .ask-sim-b{font:600 13px 'IBM Plex Sans Arabic',sans-serif!important;line-height:1.9!important;color:#22223C!important}
+html[data-look="nabd"] .ask-extra{background:#fff!important;border:1px dashed #DCD6FA!important;border-radius:14px!important;
+  font:600 12.5px 'IBM Plex Sans Arabic',sans-serif!important;padding:10px 12px!important}
+html[data-look="nabd"] .ask-none{background:#FFF9EC!important;border:1px dashed #F0D9A8!important;border-radius:16px!important;
+  font:600 12.5px 'IBM Plex Sans Arabic',sans-serif!important;padding:13px!important;color:#8A6A20!important}
+html[data-look="nabd"] .ask-in input{border:1px solid #E7E5F2!important;box-shadow:none!important;outline:0!important}
+html[data-look="nabd"] .ask-in button{min-width:70px!important;border:0!important;box-shadow:none!important;height:44px}

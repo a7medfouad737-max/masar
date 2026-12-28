@@ -29,6 +29,22 @@ service cloud.firestore {
       allow delete: if signedIn() && resource.data.uid == request.auth.uid;
     }
 
+
+    // ---------- الشات ----------
+    // رسالة الشات: قراءة لأي مستخدم مسجّل، كتابة لصاحب الرسالة بس،
+    // ومنع التعديل والحذف بعد الكتابة. مفيش حد يكتب باسم حد تاني.
+    match /chats/{chatId}/messages/{msgId} {
+      allow read: if signedIn();
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid','name','text','ts','type'])
+        && request.resource.data.text is string
+        && request.resource.data.text.size() > 0
+        && request.resource.data.text.size() <= 1000
+        && request.resource.data.type in ['عام','مادة'];
+      allow update, delete: if false;
+    }
+
     match /{document=**} { allow read, write: if false; }
   }
 }
