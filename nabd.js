@@ -48,9 +48,23 @@
     var dateTxt = WD[now.getDay()] + ' ' + ar(now.getDate()) + ' ' + MO[now.getMonth()] + ' ' + ar(now.getFullYear());
     var timeTxt = now.toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' });
 
-    /* ---- كمّل من هنا ---- */
-    var lastId = (S.last && FILES.some(function (f) { return f.id === S.last; })) ? S.last
-      : (FILES.filter(function (f) { return !S.done[f.id]; })[0] || FILES[0]).id;
+    /* ---- ترتيب المواد حسب أقرب امتحان (نفس الترتيب المستخدم في «مسار النهاردة») ---- */
+    var order = SUBJECTS.slice().sort(function (a, b) {
+      var ea = (typeof window.MASAR_EXAM_OF === 'function' ? window.MASAR_EXAM_OF(a.id) : null);
+      var eb = (typeof window.MASAR_EXAM_OF === 'function' ? window.MASAR_EXAM_OF(b.id) : null);
+      var ta = ea ? new Date(ea.start).getTime() : Infinity, tb = eb ? new Date(eb.start).getTime() : Infinity;
+      return ta - tb;
+    });
+    var firstStation = null;
+    order.forEach(function (s) {
+      if (firstStation) return;
+      var f = FILES.filter(function (x) { return x.subject === s.id && !S.done[x.id]; })[0];
+      if (f) firstStation = f;
+    });
+
+    /* ---- كمّل من هنا: آخر محاضرة فتحتها، وإلا أول محطة في «مسار النهاردة» (نفس المصدر) ---- */
+    var lastId = (S.last && FILES.some(function (f) { return f.id === S.last && !S.done[f.id]; })) ? S.last
+      : (firstStation || FILES.filter(function (f) { return !S.done[f.id]; })[0] || FILES[0]).id;
     var lf = FILES.filter(function (f) { return f.id === lastId; })[0];
     var lsub = SUBJECTS.filter(function (s) { return s.id === lf.subject; })[0] || SUBJECTS[0];
     var qz = (S.quiz || {})[lf.id] || null;
@@ -83,7 +97,7 @@
         var e = window.MASAR_EXAM_OF(s.id);
         if (e) {
           var dp = String(e.start).slice(0, 10).split('-');
-          exd = 'امتحان ' + ar(+dp[2]) + '/' + ar(+dp[1]);
+          exd = 'امتحان ' + ar(+dp[2]) + ' ' + MO[+dp[1] - 1];
         }
       }
       return '<a class="a-sub" href="subject.html?subject=' + encodeURIComponent(s.id) + '">'
@@ -95,12 +109,6 @@
     }).join('');
 
     /* ---- مسار النهاردة: أقرب ٣ محطات حقيقية (أقرب امتحان الأول، وأول محاضرة لسه ما خلصتهاش) ---- */
-    var order = SUBJECTS.slice().sort(function (a, b) {
-      var ea = (typeof window.MASAR_EXAM_OF === 'function' ? window.MASAR_EXAM_OF(a.id) : null);
-      var eb = (typeof window.MASAR_EXAM_OF === 'function' ? window.MASAR_EXAM_OF(b.id) : null);
-      var ta = ea ? new Date(ea.start).getTime() : Infinity, tb = eb ? new Date(eb.start).getTime() : Infinity;
-      return ta - tb;
-    });
     var stations = [];
     order.forEach(function (s) {
       if (stations.length >= 3) return;
@@ -112,7 +120,7 @@
         + '<span class="t">' + ar(i + 1) + '</span>'
         + '<span class="bar" style="background:' + esc(o.s.color) + '"></span>'
         + '<span class="tx"><b>' + esc(o.f.title) + '</b><span class="s">' + esc(o.s.name) + ' · ' + ar(o.f.slides) + ' سلايد</span></span>'
-        + '<span class="st">' + (i === 0 ? 'ابدأ' : 'جاهز') + '</span>'
+        + '<span class="st">ابدأ</span>'
         + '</a>';
     }).join('');
     if (!stations.length) {
@@ -138,7 +146,7 @@
       +   '<h3>' + esc(lsub.name) + '</h3>'
       +   '<p>' + esc(lf.title) + '</p>'
       +   '<div class="a-bar"><i style="width:' + hpct + '%"></i></div>'
-      +   '<div class="a-hero-foot"><span>' + (hpct ? ar(hpct) + '٪ في كويز المحاضرة' : 'لسه ما اختبرتش المحاضرة دي') + '</span>'
+      +   '<div class="a-hero-foot"><span>' + (hpct ? ar(hpct) + '٪ في كويز المحاضرة' : 'لسه ما عملتش كويز المحاضرة دي') + '</span>'
       +   '<a class="a-cta" href="' + heroHref + '">افتح المحاضرة</a></div>'
       + '</div>'
 
@@ -152,7 +160,7 @@
       + '<div class="a-grid">'
       +   '<a class="a-tile" href="exam.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + '<bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span></a>'
       +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + '<bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت</span></a>'
-      +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + ar(C.maps || 0) + ' خريطة</span></a>'
+      +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + '<bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></a>'
       +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
       + '</div>'
 
@@ -162,7 +170,7 @@
       + '<div class="a-h"><b>مسار النهاردة</b><span>' + ar(stations.length) + ' محطات</span></div>'
       + '<div class="a-today">' + stationsHTML + '</div>'
 
-      + '<div class="a-h"><b>المتصدرين الأسبوع ده</b><span>الترتيب الكامل</span></div>'
+      + '<div class="a-h"><b>ترتيب الأسبوع</b><span>الترتيب الكامل</span></div>'
       + '<div class="a-board">'
       +   '<div class="eic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg></div>'
       +   '<b>لسه مفيش ترتيب</b>'

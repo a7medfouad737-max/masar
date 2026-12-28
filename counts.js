@@ -1,7 +1,7 @@
 /* مسار · أعداد حقيقية محسوبة من data.js + qbank.js + mindmaps-data.js — تتولّد آليًا */
 window.MASAR_COUNTS = {
  "files": 64,
- "cards": 394,
+ "cards": 685,
  "questions": 534,
  "maps": 53,
  "perSubject": {
@@ -87,7 +87,16 @@ window.MASAR_RECOUNT = function () {
       for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
       if (f && per[f.subject]) per[f.subject].maps++;
     });
-    window.MASAR_COUNTS = { files: F.length, cards: (window.MASAR_COUNTS || {}).cards || 394, questions: q, maps: m, perSubject: per };
+    var prev = window.MASAR_COUNTS || {};
+    var terms = window.MASAR_TERMS;
+    /* لو ملف البيانات مش محمّل في الصفحة دي، منصفّرش الرقم — بنسيب الرقم المحسوب في counts.js */
+    window.MASAR_COUNTS = {
+      files: F.length || prev.files || 0,
+      cards: Array.isArray(terms) && terms.length ? terms.length : (prev.cards || 0),
+      questions: Object.keys(QB).length ? q : (prev.questions || 0),
+      maps: Object.keys(MM).length ? m : (prev.maps || 0),
+      perSubject: F.length ? per : (prev.perSubject || {})
+    };
     return window.MASAR_COUNTS;
   } catch (e) { return window.MASAR_COUNTS; }
 };
