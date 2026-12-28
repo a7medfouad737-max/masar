@@ -23,6 +23,32 @@
     var old = document.getElementById('dock'); if (old) old.style.display = 'none';
     dock();
   }
+  /* نسبة مئوية كبيرة تحت الدرجة في شاشة النتيجة */
+  var AR = '٠١٢٣٤٥٦٧٨٩';
+  function num(t) { var v = ''; String(t).replace(/[٠-٩]/g, function (c) { v += AR.indexOf(c); return ''; }); return parseInt(v, 10); }
+  function watchScore() {
+    var host = document.getElementById('qbody');
+    if (!host || !window.MutationObserver) return;
+    new MutationObserver(function () {
+      var sc = host.querySelector('.scorecard');
+      if (!sc || sc.querySelector('.n-pct')) return;
+      var big = sc.querySelector('.big');
+      if (!big) return;
+      var m = big.textContent.split('من');
+      var a = num(m[0] || ''), b = num(m[1] || '');
+      if (!b) return;
+      var p = Math.round(a / b * 100);
+      var el = document.createElement('div');
+      el.className = 'n-pct';
+      el.textContent = String(p).replace(/[0-9]/g, function (d) { return AR[+d]; }) + '٪';
+      big.parentNode.insertBefore(el, big.nextSibling);
+    }).observe(host, { childList: true, subtree: true });
+  }
+
+  function boot2() { watchScore(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot2);
+  else setTimeout(boot2, 120);
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else setTimeout(boot, 60);
 })();

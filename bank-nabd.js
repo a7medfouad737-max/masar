@@ -54,11 +54,17 @@
       + '<div class="bn-sub">' + ar(ids.length) + ' محاضرة · ' + ar(Object.keys(bySub).length) + ' مواد</div>';
     wrap.insertBefore(hero, top.nextSibling);
 
+    var foot = document.createElement('div');
+    foot.className = 'bn-foot';
+    foot.innerHTML = '<a class="bn-timed" href="mock-exam.html">'
+      + '<b>امتحان بالوقت</b><span>اختار عدد الأسئلة والمدة، والنتيجة في الآخر</span></a>'
+      + '<div class="bn-tip">الأسئلة كلها من ملخصات محاضراتك — كل سؤال ليه إجابة صح واحدة وشرح.</div>';
+
     var chips = document.createElement('div');
     chips.className = 'bn-chips';
     var list = document.createElement('div');
     list.className = 'bn-list';
-    wrap.appendChild(chips); wrap.appendChild(list);
+    wrap.appendChild(chips); wrap.appendChild(list); wrap.appendChild(foot);
 
     var order = S.filter(function (s) { return bySub[s.id]; });
     var cur = order[0] ? order[0].id : null;
@@ -97,14 +103,14 @@
       var i = 0, score = 0, locked = false;
 
       top.querySelector('.bn-chip').textContent = s.name || 'بنك الأسئلة';
-      chips.style.display = 'none'; list.style.display = 'none'; hero.style.display = 'none';
+      chips.style.display = 'none'; list.style.display = 'none'; hero.style.display = 'none'; foot.style.display = 'none';
       var host = document.getElementById('bnRun');
       if (!host) { host = document.createElement('div'); host.id = 'bnRun'; wrap.appendChild(host); }
       host.style.display = '';
 
       function back() {
         host.style.display = 'none'; host.innerHTML = '';
-        chips.style.display = ''; list.style.display = ''; hero.style.display = '';
+        chips.style.display = ''; list.style.display = ''; hero.style.display = ''; foot.style.display = '';
         top.querySelector('.bn-chip').textContent = 'بنك الأسئلة';
       }
       function paint() {

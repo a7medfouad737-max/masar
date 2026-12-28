@@ -50,3 +50,8 @@ html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;width:
   border:1px solid #E6E1F7!important;box-shadow:0 6px 18px rgba(76,43,208,.22)!important}
 html[data-look="nabd"] .ask-fab b{display:none!important}
 html[data-look="nabd"] .ask-fab::after{content:"؟";font-size:24px!important;font-weight:800;color:#4B3BFF}
+html[data-look="nabd"] body[data-page="quiz"] .ask-fab{width:46px!important;height:46px!important;bottom:104px!important;left:12px!important}
+html[data-look="nabd"] body[data-page="quiz"] .ask-fab::after{font-size:20px!important}
+html[data-look="nabd"] body[data-page="quiz"] .qcard{padding-bottom:22px}
+html[data-look="nabd"] body[data-page="quiz"] .scorecard .big{font-size:46px!important;line-height:1.1;font-weight:600}
+html[data-look="nabd"] body[data-page="quiz"] .scorecard .n-pct{font-family:'Rubik';font-size:15px;font-weight:600;color:#4B3BFF;margin-top:6px}
