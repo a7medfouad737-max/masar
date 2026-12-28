@@ -149,6 +149,38 @@
     setTimeout(quizCard, 950);
     setTimeout(quizCard, 2300);
 
+    /* بلوكات «غلط / الصح» — توسيم بالكلام نفسه، وبالدوران على الأب اللي وراه خلفية ملوّنة */
+    function tagBlocks() {
+      var all = document.querySelectorAll('#lbody *');
+      for (var i = 0; i < all.length; i++) {
+        var e = all[i];
+        if (e.children.length > 4) continue;
+        var t = (e.textContent || '').trim();
+        var bad = /^[-–—\s]*(غلط|خطأ)\s*[:：]?/.test(t), good = /^[-–—\s]*(الصح|صح)\s*[:：]?/.test(t);
+        if (!bad && !good) continue;
+        if (e.classList.contains('lh-bad') || e.classList.contains('lh-good')) continue;
+        if (e.parentElement && e.parentElement.closest('.lh-bad,.lh-good')) continue;
+        e.classList.add(bad ? 'lh-bad' : 'lh-good');
+        var st = e.style, col = bad ? ['#FFF6F6', '#F3D6D6', '#D9534F', '#8E3B38'] : ['#F5FBF6', '#D8EBDC', '#3E9B5A', '#2F6B45'];
+        st.setProperty('background', col[0], 'important');
+        st.setProperty('border', '1px solid ' + col[1], 'important');
+        st.setProperty('border-right', '3px solid ' + col[2], 'important');
+        st.setProperty('border-radius', '14px', 'important');
+        st.setProperty('box-shadow', 'none', 'important');
+        st.setProperty('padding', '11px 13px', 'important');
+        st.setProperty('color', col[3], 'important');
+        var p = e.parentElement, hop = 0;
+        while (p && hop++ < 4) {
+          var bg = getComputedStyle(p).backgroundColor || '';
+          var m = bg.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
+          var tinted = m && (Math.abs(+m[1] - 255) > 6 || Math.abs(+m[2] - 255) > 6 || Math.abs(+m[3] - 255) > 6);
+          if (tinted) { p.classList.add('lh-qa-card'); break; }
+          p = p.parentElement;
+        }
+      }
+    }
+    /* البلوكات بتتظبط بالـCSS على .mistakes .warn p.en / p.ar */
+
     var mark = document.getElementById('lhMark');
     if (mark) mark.onclick = function () {
       mark.classList.toggle('on');

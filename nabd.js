@@ -153,7 +153,7 @@
       +   '<a class="a-tile" href="quiz.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + ar(C.questions || 0) + ' سؤال</span></a>'
       +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + ar(C.cards || 0) + ' كارت</span></a>'
       +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + ar(C.maps || 0) + ' خريطة</span></a>'
-      +   '<a class="a-tile" href="#" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
+      +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
       + '</div>'
 
       + '<div class="a-h"><b>موادك</b><span>' + ar(SUBJECTS.length) + ' مواد</span></div>'
@@ -202,8 +202,7 @@
 
     var ask = document.getElementById('nhask');
     if (ask) ask.onclick = function (e) {
-      e.preventDefault();
-      if (window.MASAR_ASK && window.MASAR_ASK.open) window.MASAR_ASK.open();
+      if (window.MASAR_ASK && window.MASAR_ASK.open) { e.preventDefault(); window.MASAR_ASK.open(); }
     };
 
     buildDock();

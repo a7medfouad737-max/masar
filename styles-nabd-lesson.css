@@ -111,3 +111,34 @@ html[data-look="nabd"] .lh-opt{background:#fff!important;border:1px solid #E9E5F
 html[data-look="nabd"] .lh-opt>span{color:#2B2844!important;font-size:13.5px!important;opacity:1!important}
 html[data-look="nabd"] .lh-opt .l{color:#6C4BF6!important;background:#F3F0FF!important}
 html[data-look="nabd"] .lh-opt.sel{border-color:#6C4BF6!important}
+
+/* منع أي عنصر إنه يطلع أوسع من الشاشة */
+html[data-look="nabd"] .lh-tools2,html[data-look="nabd"] .lh-quiz,html[data-look="nabd"] .lh-sum,html[data-look="nabd"] .lh-mm{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow:visible!important}
+html[data-look="nabd"] .lh-opt{width:100%!important;max-width:100%!important;box-sizing:border-box!important;min-width:0!important}
+html[data-look="nabd"] .lh-opt>span:not(.l){flex:1 1 auto;min-width:0;white-space:normal!important;text-align:right}
+html[data-look="nabd"] .lh-quiz h4{white-space:normal!important;word-break:break-word}
+/* زر «خلصت المحاضرة دي» بنبض */
+html[data-look="nabd"] .done-btn{background:#fff!important;border:1.5px solid #6C4BF6!important;color:#5B3CE0!important;border-radius:14px!important;box-shadow:none!important;font-weight:800!important}
+html[data-look="nabd"] .done-btn.on{background:#EFEBFF!important;border-color:#6C4BF6!important;color:#4B2BD0!important}
+/* بلوكات غلط / الصح */
+html[data-look="nabd"] .lh-bad{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;box-shadow:none!important;padding:12px 14px!important}
+html[data-look="nabd"] .lh-good{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;box-shadow:none!important;padding:12px 14px!important}
+html[data-look="nabd"] .lh-bad *{color:#8E3B38!important;background:transparent!important}
+html[data-look="nabd"] .lh-good *{color:#2F6B45!important;background:transparent!important}
+/* أزرار الخريطة الذهنية */
+html[data-look="nabd"] .lh-mm .vbar .vplay,html[data-look="nabd"] .lh-mm .vbar .vstop,html[data-look="nabd"] .lh-mm .vbar .vspd button{background:#fff!important;border:1px solid #E7E2FB!important;color:#3B3B60!important;border-radius:99px!important;box-shadow:none!important}
+html[data-look="nabd"] .lh-mm .vbar .vspd button.on{background:#6C4BF6!important;border-color:#6C4BF6!important;color:#fff!important}
+html[data-look="nabd"] .lh-mm .vbar .vplay.on{color:#6C4BF6!important}
+
+/* كارت «غلط شائع» أبيض، والصفوف بس هي الملوّنة */
+html[data-look="nabd"] .lh-qa-card{background:#fff!important;border:1px solid #ECE9FA!important;border-radius:18px!important;box-shadow:none!important;padding:14px!important}
+html[data-look="nabd"] .lh-qa-card .lh-bad{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;box-shadow:none!important;padding:11px 13px!important;margin:0 0 8px!important}
+html[data-look="nabd"] .lh-qa-card .lh-good{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;box-shadow:none!important;padding:11px 13px!important;margin:0!important}
+html[data-look="nabd"] .lh-qa-card .lh-bad,html[data-look="nabd"] .lh-qa-card .lh-bad *{color:#8E3B38!important;background:transparent!important}
+html[data-look="nabd"] .lh-qa-card .lh-good,html[data-look="nabd"] .lh-qa-card .lh-good *{color:#2F6B45!important;background:transparent!important}
+
+/* «غلط شائع»: كارت أبيض، غلط أحمر فاتح، الصح أخضر فاتح */
+html[data-look="nabd"] .reading.mistakes .warn{background:#fff!important;border:1px solid #ECE9FA!important;border-radius:18px!important;box-shadow:none!important;padding:14px!important;margin:14px 0!important}
+html[data-look="nabd"] .reading.mistakes .warn p.en{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;padding:11px 13px!important;color:#8E3B38!important;box-shadow:none!important;margin:0 0 8px!important;font-weight:700!important}
+html[data-look="nabd"] .reading.mistakes .warn p.ar{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;padding:11px 13px!important;color:#2F6B45!important;box-shadow:none!important;margin:0!important;font-weight:700!important}
+html[data-look="nabd"] .reading.mistakes .warn p.en *,html[data-look="nabd"] .reading.mistakes .warn p.ar *{color:inherit!important;background:transparent!important;border:0!important}
