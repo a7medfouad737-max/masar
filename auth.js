@@ -200,7 +200,7 @@
         try { sess = JSON.parse(getRaw(A_KEY) || '{}'); } catch (e2) { }
         var nm = sess.name || sess.username || 'طالب';
         db.collection('board').doc(uid).set({
-          name: nm, points: pts, updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+          name: nm, points: pts, lectures: dn, quizzes: Object.keys(qz).length, updatedAt: firebase.firestore.FieldValue.serverTimestamp()
         }, { merge: true }).catch(function () { });
       } catch (e3) { }
     }, 1800);

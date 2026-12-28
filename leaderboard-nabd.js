@@ -59,7 +59,7 @@
         var u = d.data() || {};
         var pts = u.points || 0;
         if (!pts) return;
-        rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.done || 0, quizzes: u.quizzes || 0 });
+        rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.lectures || 0, quizzes: u.quizzes || 0 });
       });
       rows.sort(function (a, b) { return b.pts - a.pts; });
       if (!rows.length) { empty('لسه محدش جمع نقاط', '<p>خلص محاضرة أو كويز وهتلاقي اسمك هنا.</p>'); return; }
@@ -73,7 +73,7 @@
           var cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
           return '<div class="lb-row' + (r.uid === me ? ' me' : '') + '">'
             + '<span class="lb-r ' + cls + '">' + ar(rk) + '</span>'
-            + '<span class="lb-n">' + esc(r.name) + '</span>'
+            + '<span class="lb-n">' + esc(r.name) + '<small>' + ar(r.done) + ' محاضرة · ' + ar(r.quizzes) + ' كويز</small></span>'
             + '<span class="lb-p">' + ar(r.pts) + '<i>نقطة</i></span></div>';
         }).join('') + '</div>'
         + '<p class="lb-note">النقاط: ١٠ لكل محاضرة مخلّصة، وأفضل نسبة كويز ÷ ١٠، ويومين لكل يوم مذاكرة.</p>';
