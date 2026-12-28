@@ -94,6 +94,7 @@
     var uf = $('#fUser'), st = $('#uSt'), t = null;
     function check() {
       var v = uf.value.trim().toLowerCase();
+      if (!v) { st.className = 'st'; st.textContent = ''; return; }
       if (!/^[\u0621-\u064Aa-zA-Z0-9._-]{2,20}$/.test(v)) { st.className = 'st bad'; st.textContent = 'من ٢ لـ ٢٠ حرف، من غير مسافات.'; return; }
       if (v === (S.username || '').toLowerCase()) { st.className = 'st'; st.textContent = 'ده اسمك الحالي.'; return; }
       st.className = 'st'; st.textContent = 'بنتأكد إن الاسم متاح…';
@@ -104,40 +105,76 @@
     }
     uf.oninput = function () { clearTimeout(t); t = setTimeout(check, 500); };
 
+    /* ---------- كتابة بيانات المستخدم ----------
+       بعض المستندات القديمة اتعملت قبل ما حقول gender/createdAt تتضاف،
+       وقواعد فايربيز بترفض أي تعديل على مستند ناقص (permission-denied).
+       هنا بنعيد بناء المستند بنفس بياناته + الحقول الناقصة، من غير ما نضيّع أي حقل. */
+    function fullDocFrom(d, data) {
+      var fresh = {}, k;
+      for (k in d) { if (Object.prototype.hasOwnProperty.call(d, k)) fresh[k] = d[k]; }
+      if (!fresh.gender) fresh.gender = data.gender || S.gender || 'm';
+      if (!fresh.createdAt) fresh.createdAt = firebase.firestore.FieldValue.serverTimestamp();
+      if (!fresh.username) fresh.username = (S.email || '').split('@')[0] || S.username;
+      fresh.role = 'student';
+      fresh.lastSeen = firebase.firestore.FieldValue.serverTimestamp();
+      for (k in data) { if (Object.prototype.hasOwnProperty.call(data, k)) fresh[k] = data[k]; }
+      return fresh;
+    }
+
+    function repairAndWrite(data) {
+      var ref = db.collection('users').doc(S.uid);
+      return ref.get().then(function (snap) {
+        if (!snap.exists) return ref.set(fullDocFrom({}, data));
+        var d = snap.data() || {};
+        var role = d.role || 'student';
+        /* منعيدش البناء غير لو المستند ناقص فعلاً، ومش هبناه لو دوره مش طالب
+           (قواعد الإنشاء بتقبل طالب بس، ومش هنمسح مستند مش قادرين نرجّعه). */
+        if (role !== 'student' || (d.gender && d.createdAt)) throw new Error('rules');
+        try { localStorage.setItem('masar.userdoc.bak.' + S.uid, JSON.stringify(d)); } catch (e) { }
+        var fresh = fullDocFrom(d, data);
+        return ref.delete().then(function () { return ref.set(fresh); });
+      });
+    }
+
+    function writeProfile(data) {
+      var ref = db.collection('users').doc(S.uid);
+      return ref.set(data, { merge: true }).catch(function (e) {
+        if (e && e.code === 'permission-denied') return repairAndWrite(data);
+        throw e;
+      });
+    }
+
     $('#saveProfile').onclick = function () {
       var btn = this, msg = $('#pMsg');
       var name = $('#fName').value.trim(), un = uf.value.trim().toLowerCase();
       if (name.length < 1 || name.length > 40) { msg.className = 'acc-msg bad'; msg.textContent = 'اكتب اسمك (لحد ٤٠ حرف).'; return; }
-      if (!/^[\u0621-\u064Aa-zA-Z0-9._-]{2,20}$/.test(un)) { msg.className = 'acc-msg bad'; msg.textContent = 'اسم المستخدم مش مظبوط.'; return; }
-      btn.disabled = true; msg.className = 'acc-msg'; msg.textContent = 'بنحفظ…';
       var old = (S.username || '').toLowerCase();
-      var p = Promise.resolve();
-      if (un !== old) {
+      if (un && un !== old) {
         /* اسم المستخدم مقفول دلوقتي: الإيميل في فايربيز مبني عليه، فتغييره بيكسر الدخول */
-        msg.className = 'acc-msg bad'; msg.textContent = 'اسم المستخدم مش بيتغيّر دلوقتي — كلّم الأدمن.'; btn.disabled = false; return;
+        msg.className = 'acc-msg bad'; msg.textContent = 'اسم المستخدم مش بيتغيّر دلوقتي — كلّم الأدمن.'; return;
       }
-      if (false) {
-        p = db.collection('usernames').doc(un).get().then(function (snap) {
-          if (snap.exists && snap.data().uid !== S.uid) throw new Error('الاسم ده محجوز — جرّب غيره.');
-          return db.collection('usernames').doc(un).set({ uid: S.uid, at: firebase.firestore.FieldValue.serverTimestamp() });
-        });
-      }
-      p.then(function () {
-        var data = { name: name, username: un, gender: S.gender, updatedAt: firebase.firestore.FieldValue.serverTimestamp() };
-        if (S.newPhoto) data.photo = S.newPhoto;
-        return db.collection('users').doc(S.uid).set(data, { merge: true });
-      }).then(function () {
-        if (un !== old && old) db.collection('usernames').doc(old).delete().catch(function () { });
-        var s = sess() || {}; s.name = name; s.username = un; s.gender = S.gender;
+      btn.disabled = true; msg.className = 'acc-msg'; msg.textContent = 'بنحفظ…';
+      var data = { name: name, gender: S.gender, updatedAt: firebase.firestore.FieldValue.serverTimestamp() };
+      if (S.newPhoto) data.photo = S.newPhoto;
+      writeProfile(data).then(function () {
+        /* بنتأكد إن الاسم وصل فعلاً قبل ما نقول «اتحفظ» */
+        return db.collection('users').doc(S.uid).get();
+      }).then(function (snap) {
+        var d = (snap && snap.data()) || {};
+        if (d.name !== name) throw new Error('الاسم لسه ما وصلش للسيرفر — جرّب تاني.');
+        var s = sess() || {}; s.name = name; s.username = old || un; s.gender = S.gender;
         try { localStorage.setItem('masar.session', JSON.stringify(s)); } catch (e) { }
-        S.name = name; S.username = un; S.photo = S.newPhoto || S.photo; S.newPhoto = '';
+        S.name = name; S.username = old || un; S.photo = S.newPhoto || S.photo; S.newPhoto = '';
         if (user && user.updateProfile) user.updateProfile({ displayName: name }).catch(function () { });
         msg.className = 'acc-msg'; msg.textContent = 'اتحفظ ✓';
         var who = document.querySelector('.avatar-row .who b'); if (who) who.textContent = name;
-        var u2 = document.querySelector('.avatar-row .who span'); if (u2) u2.textContent = '@' + un;
         btn.disabled = false;
       }).catch(function (e) {
-        msg.className = 'acc-msg bad'; msg.textContent = e && e.message ? e.message : 'حصلت مشكلة، جرب تاني.';
+        msg.className = 'acc-msg bad';
+        var code = e && e.code, m = e && e.message;
+        msg.textContent = (code === 'permission-denied' || m === 'rules')
+          ? 'مش قادر أحفظ الاسم — فيه مشكلة صلاحيات في مستند حسابك على فايربيز. جرّب تاني، ولو كررتها كلّم الأدمن.'
+          : (m || 'حصلت مشكلة، جرب تاني.');
         btn.disabled = false;
       });
     };

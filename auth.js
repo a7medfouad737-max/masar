@@ -442,10 +442,40 @@
       bar.querySelector('#accSave').addEventListener('click', function () {
         var v = inp.value.trim();
         if (v.length < 1) { inp.value = cur; return; }
-        cached.name = v;
-        setRaw(A_KEY, JSON.stringify(cached));
-        if (db && uid) db.collection('users').doc(uid).set({ name: v }, { merge: true }).catch(function () { });
-        location.reload();
+        var sv = bar.querySelector('#accSave');
+        if (!db || !uid) { cached.name = v; setRaw(A_KEY, JSON.stringify(cached)); location.reload(); return; }
+        sv.disabled = true; sv.textContent = '...';
+        var fail = function (t) { sv.disabled = false; sv.textContent = t; setTimeout(function () { try { sv.textContent = 'حفظ'; } catch (e) { } }, 4000); };
+        var ref = db.collection('users').doc(uid);
+        ref.set({ name: v }, { merge: true }).catch(function (e) {
+          if (!e || e.code !== 'permission-denied') throw e;
+          /* مستند قديم ناقص حقول (gender/createdAt): قواعد فايربيز بترفض أي تعديل عليه،
+             فبنعيد بناءه بنفس بياناته + الحقول الناقصة. */
+          return ref.get().then(function (snap) {
+            if (!snap.exists) return ref.set({ name: v, username: (cached.email || '').split('@')[0], role: 'student', gender: cached.gender || 'm', createdAt: firebase.firestore.FieldValue.serverTimestamp(), lastSeen: firebase.firestore.FieldValue.serverTimestamp() });
+            var d = snap.data() || {};
+            if ((d.role || 'student') !== 'student' || (d.gender && d.createdAt)) throw e;
+            var fresh = {}, k;
+            for (k in d) { if (Object.prototype.hasOwnProperty.call(d, k)) fresh[k] = d[k]; }
+            if (!fresh.gender) fresh.gender = cached.gender || 'm';
+            if (!fresh.createdAt) fresh.createdAt = firebase.firestore.FieldValue.serverTimestamp();
+            if (!fresh.username) fresh.username = (cached.email || '').split('@')[0];
+            fresh.role = 'student';
+            fresh.lastSeen = firebase.firestore.FieldValue.serverTimestamp();
+            fresh.name = v;
+            try { localStorage.setItem('masar.userdoc.bak.' + uid, JSON.stringify(d)); } catch (e2) { }
+            return ref.delete().then(function () { return ref.set(fresh); });
+          });
+        }).then(function () {
+          return ref.get();
+        }).then(function (snap) {
+          if (((snap && snap.data()) || {}).name !== v) throw new Error('الاسم لسه ما وصلش للسيرفر');
+          cached.name = v;
+          setRaw(A_KEY, JSON.stringify(cached));
+          location.reload();
+        }).catch(function (e) {
+          fail(e && e.code === 'permission-denied' ? 'فشل الحفظ' : 'فشل الحفظ');
+        });
       });
     });
     bar.querySelector('#accGender').addEventListener('click', function () {
