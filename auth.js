@@ -184,9 +184,25 @@
     if (!uid || !db) return;
     clearTimeout(pushT);
     pushT = setTimeout(function () {
+      var packed = pack();
       db.collection('users').doc(uid).set({
-        progress: pack(), lastSeen: firebase.firestore.FieldValue.serverTimestamp()
+        progress: packed, lastSeen: firebase.firestore.FieldValue.serverTimestamp()
       }, { merge: true }).catch(function () { });
+      /* سطر المتصدرين: اسم + نقاط بس (مفيش بيانات خاصة) */
+      try {
+        var v1 = JSON.parse(packed['masar.v1'] || '{}');
+        var dn = v1.done ? Object.keys(v1.done).length : 0;
+        var qz = v1.quiz || {}, bs = 0;
+        Object.keys(qz).forEach(function (k) { bs += (qz[k] && qz[k].best) || 0; });
+        var dv = v1.visits || v1.days || {};
+        var pts = Math.round(dn * 10 + bs / 10 + Object.keys(dv).length * 2);
+        var sess = {};
+        try { sess = JSON.parse(getRaw(A_KEY) || '{}'); } catch (e2) { }
+        var nm = sess.name || sess.username || 'طالب';
+        db.collection('board').doc(uid).set({
+          name: nm, points: pts, updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        }, { merge: true }).catch(function () { });
+      } catch (e3) { }
     }, 1800);
   }
 
