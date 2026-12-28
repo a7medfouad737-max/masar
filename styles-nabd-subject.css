@@ -43,3 +43,5 @@ html[data-look="nabd"] body[data-page="subject"] .sh-top{padding:0 0 10px!import
 html[data-look="nabd"] body[data-page="subject"] #shead{margin-top:0!important}
 html[data-look="nabd"] body[data-page="subject"]{padding-top:0!important;margin-top:0!important}
 html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;box-shadow:0 6px 18px rgba(76,43,208,.18)!important}
+html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;width:54px!important;height:54px!important;padding:0!important;border-radius:50%!important;justify-content:center!important;overflow:hidden!important;font-size:0!important;background:#fff!important;border:1px solid #E6E1F7!important;box-shadow:0 6px 18px rgba(76,43,208,.22)!important}
+html[data-look="nabd"] .ask-fab b{font-size:21px!important;margin:0!important}
