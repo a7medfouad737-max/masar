@@ -5,12 +5,23 @@
   'use strict';
   var AR = '٠١٢٣٤٥٦٧٨٩';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
-  function esc(s) {
-    var t = String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; });
-    return t.replace(/&lt;(\/?bdi(?:\s[^&]*?)?)&gt;/g, '<$1>');
+  function rich(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; });
   }
-  function EN(s) { return '<bdi dir="ltr">' + esc(s) + '</bdi>'; }
-  function RU(s) { return '<bdi dir="rtl">' + esc(s) + '</bdi>'; }
+  /* نص البلوكات جاي من data.js وفيه HTML جاهز (bdi وسبان) — بنسمح بـ bdi بس
+     وبنشيل أي تاج تاني ونسيب نصه، عشان مفيش تاجات خام تظهر للطالب. */
+  function rich(s) {
+    var t = String(s == null ? '' : s);
+    t = t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    t = t.replace(/<bdi\s+dir="(ltr|rtl)"\s*>/gi, function (_, dir) { return dir.toLowerCase() === 'ltr' ? '\u0001' : '\u0002'; });
+    t = t.replace(/<\/bdi>/gi, '\u0003');
+    t = t.replace(/<\/?(span|b|i|em|strong|small|br)[^>]*>/gi, ' ');
+    t = t.replace(/<[^>]*>/g, '');
+    t = rich(t.replace(/\s+/g, ' ').trim());
+    return t.replace(/\u0001/g, '<bdi dir="ltr">').replace(/\u0002/g, '<bdi dir="rtl">').replace(/\u0003/g, '</bdi>');
+  }
+  function EN(s) { return '<bdi dir="ltr">' + rich(s) + '</bdi>'; }
+  function RU(s) { return '<bdi dir="rtl">' + rich(s) + '</bdi>'; }
 
   var ICON = {
     plain: '<path d="M12 20c-4-2-6-5.5-6-9a6 6 0 0 1 12 0c0 3.5-2 7-6 9Z"/>',
@@ -66,6 +77,7 @@
     });
     var fin2 = [];
     fin.forEach(function (u) { if (u.length <= max) fin2.push(u); else hard(u).forEach(function (x) { fin2.push(x); }); });
+    for (var k = 0; k < fin2.length - 1; k++) fin2[k] = fin2[k].replace(/[\s,;:\u060c]+$/, '');
     return fin2.length ? fin2 : [String(text || '')];
   }
 
@@ -83,7 +95,7 @@
       + '<div class="dbd">' + tag(k)
       + '<h4 class="dh4">' + EN(d[0]) + '</h4>'
       + (d[1] ? '<div class="dar">' + RU(d[1]) + '</div>' : '')
-      + splitUnits(d[2], 76).map(function (u) { return '<p class="dp" dir="ltr">' + esc(u) + '</p>'; }).join('')
+      + splitUnits(d[2], 76).map(function (u) { return '<p class="dp" dir="ltr">' + rich(u) + '</p>'; }).join('')
       + splitUnits(d[3], 58).map(function (u) { return '<div class="dar2">' + RU(u) + '</div>'; }).join('')
       + '</div></div>';
   }
@@ -120,7 +132,7 @@
           var en = r[c], arm = r[c + 2];
           if (!en && !arm) return;
           hs += '<span class="sd ' + (c ? 'b' : 'a') + '"><i>' + EN(b.head[c]) + '</i>'
-            + splitUnits(en, 62).map(function (u) { return '<b dir="ltr">' + esc(u) + '</b>'; }).join('')
+            + splitUnits(en, 62).map(function (u) { return '<b dir="ltr">' + rich(u) + '</b>'; }).join('')
             + (arm ? '<em>' + RU(arm) + '</em>' : '') + '</span>';
         });
         hs += '</div>';
@@ -163,12 +175,11 @@
   /* ---- وحدات نص ---- */
   function unitsHtml(en, arm, max) {
     var us = splitUnits(en, max || 84);
-    return '<div class="dunits"><div class="dunit">' + us.map(function (u) { return '<p dir="ltr">' + esc(u) + '</p>'; }).join('')
+    return '<div class="dunits"><div class="dunit">' + us.map(function (u) { return '<p dir="ltr">' + rich(u) + '</p>'; }).join('')
       + (arm ? '<div class="gar">' + RU(arm) + '</div>' : '') + '</div></div>';
   }
   function leadHtml(en, arm) {
-    var us = splitUnits(en, 92);
-    return '<div class="dlead">' + us.map(function (u) { return '<p dir="ltr">' + esc(u) + '</p>'; }).join('')
+    return '<div class="dlead"><p dir="ltr">' + rich(en) + '</p>'
       + (arm ? '<div class="gar">' + RU(arm) + '</div>' : '') + '</div>';
   }
 
@@ -205,7 +216,7 @@
     if (ae.length > 1) {
       var li = ae.map(function (x, i) {
         var a2 = aa.length === ae.length ? aa[i] : '';
-        return '<li><i>' + ar(i + 1) + '</i><bdi dir="ltr">' + esc(x) + '</bdi>' + (a2 ? '<span>' + RU(a2) + '</span>' : '') + '</li>';
+        return '<li><i>' + ar(i + 1) + '</i><bdi dir="ltr">' + rich(x) + '</bdi>' + (a2 ? '<span>' + RU(a2) + '</span>' : '') + '</li>';
       }).join('');
       return '<div class="dans"><ul class="dlist">' + li + '</ul></div>';
     }
@@ -233,7 +244,7 @@
     });
     mistakes.forEach(function (m) {
       h += '<div class="dcallout"><div class="ctt"><b>' + EN(m[0]) + '</b><span>غلط شائع</span></div>'
-        + '<p dir="ltr">' + esc(m[1] || '') + '</p>' + (m[2] ? '<p class="gar">' + RU(m[2]) + '</p>' : '') + '</div>';
+        + '<p dir="ltr">' + rich(m[1] || '') + '</p>' + (m[2] ? '<p class="gar">' + RU(m[2]) + '</p>' : '') + '</div>';
     });
     return h;
   }
@@ -265,7 +276,7 @@
       var d = document.createElement('div');
       d.className = 'dfig';
       d.innerHTML = '<div class="fph"><img loading="lazy" decoding="async" width="720" height="405" src="' + f.src + '" alt="' + esc(f.alt || f.en) + '"></div>'
-        + '<div class="fcap"><b dir="ltr">' + esc(f.en) + '</b><span dir="rtl">' + esc(f.ar) + '</span></div>';
+        + '<div class="fcap"><b dir="ltr">' + rich(f.en) + '</b><span dir="rtl">' + rich(f.ar) + '</span></div>';
       var im = d.querySelector('img');
       if (im) im.addEventListener('error', function () { d.remove(); });
       t.insertAdjacentElement('afterend', d);
@@ -320,8 +331,8 @@
       var et = e ? e.textContent.trim() : '', at = a ? a.textContent.trim() : '';
       if (!et && !at) return;
       var h = '';
-      if (et) h += '<span class="pt-en" dir="ltr">' + esc(shortPoint(et, 46)) + '</span>';
-      if (at) h += '<span class="pt-ar" dir="rtl">' + esc(shortPoint(at, 42)) + '</span>';
+      if (et) h += '<span class="pt-en" dir="ltr">' + rich(shortPoint(et, 46)) + '</span>';
+      if (at) h += '<span class="pt-ar" dir="rtl">' + rich(shortPoint(at, 42)) + '</span>';
       li.innerHTML = h;
       li.setAttribute('data-split', '1');
     });
@@ -381,8 +392,8 @@
           var outB = blood[blood.length - 1];          /* الدم خارج */
           var urineExit = urine[1] || urine[0] || ['', ''];  /* البول خارج من الكلية */
           hh += '<div class="dtwoway"><div class="dtw-h"><b dir="ltr">Two exits from the kidney</b><span>مخرجين من الكلية</span></div>'
-            + '<div class="drow"><span class="dk"><b dir="ltr">' + esc(outB[0]) + '</b><i>' + RU(outB[1] || '') + '</i></span>'
-            + '<span class="dv"><b dir="ltr">' + esc(urineExit[0]) + '</b><i>' + RU(urineExit[1] || '') + '</i></span></div>'
+            + '<div class="drow"><span class="dk"><b dir="ltr">' + rich(outB[0]) + '</b><i>' + RU(outB[1] || '') + '</i></span>'
+            + '<span class="dv"><b dir="ltr">' + rich(urineExit[0]) + '</b><i>' + RU(urineExit[1] || '') + '</i></span></div>'
             + '<div class="drow drow-h"><span class="dk"><b dir="ltr">Blood out</b><i>الدم خارج</i></span>'
             + '<span class="dv"><b dir="ltr">Urine out</b><i>البول خارج</i></span></div></div>';
         }
