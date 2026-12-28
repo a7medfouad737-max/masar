@@ -72,9 +72,15 @@
     }
   }
 
+  var fbTries = 0;
   function boot() {
-    if (typeof firebase === 'undefined' || !firebase.firestore) {
-      if (host) host.innerHTML = '<div class="who-empty">الصفحة محتاجة إنترنت</div>';
+    /* المكتبة بتتحمّل من auth.js بشكل غير متزامن — بنستنى بدل ما نلوم النت */
+    if (typeof firebase === 'undefined' || !firebase.firestore || !firebase.auth) {
+      if (++fbTries > 40) {
+        if (host) host.innerHTML = '<div class="who-empty">مش قادر أحمّل مكتبة Firebase (سكربتات جوجل ما وصلتش). اتأكد إن النت شغال وجرّب تحديث الصفحة.</div>';
+        return;
+      }
+      setTimeout(boot, 400);
       return;
     }
     var auth = firebase.auth();
@@ -100,7 +106,18 @@
           });
         });
         state.all = rows; paint();
-      })['catch'](function () { host.innerHTML = '<div class="who-empty">مش قادر أقرا البيانات دلوقتي</div>'; });
+      })['catch'](function (err) {
+        var code = (err && err.code) || '';
+        var msg = code === 'permission-denied'
+          ? 'مش مسموح اقرأ بيانات الطلاب من قاعدة البيانات (permission-denied) — محتاج مراجعة قواعد Firestore.'
+          : code === 'unavailable'
+            ? 'سيرفر Firebase مش متاح دلوقتي (unavailable) — جرّب تحديث الصفحة بعد شوية.'
+            : code === 'failed-precondition'
+              ? 'القراءة محتاجة فهرس ناقص في قاعدة البيانات (failed-precondition).'
+              : 'مش قادر أقرا البيانات دلوقتي' + (code ? ' (' + code + ')' : '') + '.';
+        host.innerHTML = '<div class="who-empty">' + msg + '</div>';
+        try { if (window.console) console.warn('who:', err); } catch (e) { }
+      });
     });
   }
 

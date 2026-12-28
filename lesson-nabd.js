@@ -8,6 +8,13 @@
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function qs(k) { return new URLSearchParams(location.search).get(k) || ''; }
 
+  /* LESSONS بيتعرّف جوه app-c.js بعد شوية، فبنستنى لحد ما يوصل
+     بدل ما نطلع تابات وعدد أسئلة صفر. */
+  function lessonBank() {
+    if (typeof LESSONS !== 'undefined' && LESSONS) return LESSONS;
+    return window.LESSONS || {};
+  }
+  var waitN = 0;
   function build() {
     if (document.querySelector('.lh-top')) return;
     var wrap = document.querySelector('.wrap');
@@ -16,7 +23,8 @@
 
     var f = FILES.filter(function (x) { return x.id === qs('id'); })[0] || FILES[0];
     var s = (window.SUBJECTS || []).filter(function (x) { return x.id === f.subject; })[0] || {};
-    var L = (window.LESSONS || {})[f.id] || null;
+    var L = lessonBank()[f.id] || null;
+    if (!L && waitN < 60) { waitN++; return; }
     var qn = L ? ((L.review || L.quiz || []).length) : 0;
 
     var hdr = document.querySelector('#chrome .hdr');
@@ -152,7 +160,7 @@
       var PV = (window.MASAR_QPREVIEW || {})[f.id];
       if (!PV || !PV.opts || !PV.opts.length) return;
       var q = { qAr: PV.q }, opts = PV.opts;
-      var L = (window.LESSONS || {})[f.id] || {};
+      var L = lessonBank()[f.id] || {};
       var qs = L.quiz || L.review || [];
       var total = qs.length || ((window.MASAR_QBANK || {})[f.id] || []).length || 0;
       var letters = ['أ', 'ب', 'ج', 'د', 'هـ'];
@@ -217,7 +225,7 @@
     };
   }
 
-  function boot() { build(); var n = 0, t = setInterval(function () { if (document.querySelector('.lh-top') || ++n > 12) clearInterval(t); else build(); }, 250); }
+  function boot() { build(); var n = 0, t = setInterval(function () { if (document.querySelector('.lh-tabs') || ++n > 70) clearInterval(t); else build(); }, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else setTimeout(boot, 60);
 })();
