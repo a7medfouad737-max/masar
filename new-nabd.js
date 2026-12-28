@@ -49,9 +49,7 @@
       + (p.length ? '<span class="nw-c">' + p.join(' · ') + '</span>' : '');
   }
   function kind(it) {
-    if (it.q && it.c) return 'محاضرة';
-    if (it.q) return 'أسئلة';
-    if (it.m) return 'خريطة';
+    if (/\/s\d+$|-s\d+$/.test(it.id) || /^Section/i.test(it.title)) return 'سكشن';
     return 'محاضرة';
   }
 
@@ -88,10 +86,12 @@
     }).join('');
 
     host.innerHTML = '<div class="nw-hero"><div class="nw-k">كل اللي نزل على مسار</div>'
-      + '<div class="nw-big"><bdi dir="ltr">' + ar(items.length) + '</bdi> محاضرة</div>'
+      + '<div class="nw-big"><bdi dir="ltr">' + ar(items.length) + '</bdi> محاضرة وسكشن</div>'
       + '<div class="nw-sub"><bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال · <bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت · <bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة — الأحدث فوق.</div>'
       + '</div>' + chips + body;
 
+    var chipsEl = host.querySelector('.nw-chips');
+    if (chipsEl) { chipsEl.scrollTop = 0; }
     Array.prototype.forEach.call(host.querySelectorAll('.nw-chips button'), function (b) {
       b.onclick = function () { filter = b.getAttribute('data-f'); paint(); };
     });
