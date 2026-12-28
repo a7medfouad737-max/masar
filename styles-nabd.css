@@ -127,7 +127,7 @@ html[data-look="nabd"] #strip .chip-sub{
   width:158px;min-width:158px;max-width:158px;flex:0 0 auto;height:auto;min-height:104px;
   display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;
   padding:11px 12px;border-radius:18px;overflow:visible;
-  background:#fff !important;border:1px solid var(--n-line) !important;text-decoration:none;
+  background:#fff !important;border:1px solid #DFDAF1 !important;text-decoration:none;
 }
 html[data-look="nabd"] #strip .chip-sub .ci{
   width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:13px;
@@ -570,3 +570,7 @@ html[data-look="nabd"] .mm-btn{
 html[data-look="nabd"] .mm-btn span{color:var(--n-soft) !important;font-size:11.5px !important;font-weight:400 !important}
 /* علّم إنك خلصت */
 html[data-look="nabd"] .done-btn{border-style:solid !important}
+
+/* حدّ واضح لأول كارت في الشريط — عشان يبان إن الصف بيبدأ عند نفس مسافة المحتوى */
+html[data-look="nabd"] #strip.strip{padding-inline:0 !important;margin-inline:0 !important;scroll-padding-inline:0 !important}
+html[data-look="nabd"] #strip .chip-sub:first-child{border-color:#D6D0EE !important}
