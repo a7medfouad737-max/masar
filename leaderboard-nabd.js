@@ -66,10 +66,9 @@
         snap.forEach(function (d) {
           var u = d.data() || {};
           var pts = u.points || 0;
-          if (!pts) return;
-          rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.lectures || 0, quizzes: u.quizzes || 0 });
+          rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.lectures || 0, quizzes: u.quizzes || 0, zero: !pts });
         });
-        rows.sort(function (a, b) { return b.pts - a.pts; });
+        rows.sort(function (a, b) { return (b.pts - a.pts) || String(a.name).localeCompare(String(b.name)); });
         return rows;
       })['catch'](function () {
         return db.collection('users').limit(200).get().then(function (snap) {
@@ -90,14 +89,15 @@
     loadRows().then(function (rows) {
       if (!rows.length) { empty('لسه محدش جمع نقاط', '<p>خلص محاضرة أو كويز وهتلاقي اسمك هنا.</p>'); return; }
       var mine = rows.filter(function (r) { return r.uid === me; })[0];
-      var top = rows.slice(0, 50);
+      var withPts = rows.filter(function (r) { return r.pts > 0; }).length;
+      var top = rows;
       host.innerHTML = '<div class="lb-hero"><div class="lb-k">المتصدرين</div>'
-        + '<div class="lb-big">' + ar(rows.length) + '<small>طالب</small></div>'
+        + '<div class="lb-big">' + ar(withPts) + '<small>عندهم نقاط من ' + ar(rows.length) + '</small></div>'
         + '<div class="lb-sub">' + (mine ? 'مركزك: ' + ar(rows.indexOf(mine) + 1) + ' · ' + ar(mine.pts) + ' نقطة' : 'سجّل دخولك عشان تدخل الترتيب') + '</div></div>'
         + '<div class="lb-list">' + top.map(function (r, i) {
           var rk = i + 1;
           var cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
-          return '<div class="lb-row' + (r.uid === me ? ' me' : '') + '">'
+          return '<div class="lb-row' + (r.uid === me ? ' me' : '') + (r.pts ? '' : ' zero') + '">'
             + '<span class="lb-r ' + cls + '">' + ar(rk) + '</span>'
             + '<span class="lb-n">' + esc(r.name) + '<small>' + ar(r.done) + ' محاضرة · ' + ar(r.quizzes) + ' كويز</small></span>'
             + '<span class="lb-p">' + ar(r.pts) + '<i>نقطة</i></span></div>';

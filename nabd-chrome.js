@@ -6,7 +6,7 @@
     home: 'الرئيسية', catalog: 'المواد', subject: 'المادة', lesson: 'المحاضرة', exam: 'بنك الأسئلة',
     quiz: 'الكويز', flashcards: 'فلاش كارد', mmap: 'الخرايط الذهنية', 'mind-map': 'الخرايط الذهنية',
     chat: 'الشات', competitions: 'المسابقات', leaderboard: 'المتصدرين', account: 'حسابي',
-    new: 'الجديد', features: 'المزايا', who: 'مين سجل', explain: 'اسأل مسار', alerts: 'التنبيهات',
+    new: 'الجديد', features: 'المزايا', who: 'الطلاب', explain: 'اسأل مسار', alerts: 'التنبيهات',
     progress: 'المستوى والتقدم', summaries: 'الملخصات الصوتية', start: 'ابدأ من هنا', exams: 'جدول الامتحانات'
   };
   var page = document.body ? (document.body.getAttribute('data-page') || '') : '';
@@ -32,7 +32,7 @@
     { h: 'summaries.html', n: 'الملخصات الصوتية', i: ic('<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="6" rx="2"/><rect x="17.5" y="13" width="4" height="6" rx="2"/>'), k: 'summaries' },
     { h: 'alerts.html', n: 'الإشعارات', i: ic('<path d="M18 15V10a6 6 0 1 0-12 0v5l-1.5 2.5h15Z"/><path d="M10 20a2 2 0 0 0 4 0"/>'), k: 'alerts' },
     { h: 'progress.html', n: 'المستوى والتقدم', i: ic('<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>'), k: 'progress' },
-    { admin: 1, h: 'who.html', n: 'مين سجل', i: ic('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M18 4l1 1M20 7l1 1"/>'), k: 'who' }
+    { admin: 1, h: 'who.html', n: 'الطلاب', i: ic('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M18 4l1 1M20 7l1 1"/>'), k: 'who' }
   ];
 
   function build() {

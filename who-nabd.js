@@ -1,123 +1,114 @@
-/* مسار · «نبض» — «مين سجل» (للأدمن بس) */
+/* مسار · «نبض» — صفحة «الطلاب» للأدمن: كروت، بحث، ترتيب، ملخص */
 (function () {
   'use strict';
-  var host = document.getElementById('whoHost');
-  if (!host) return;
   var AR = '٠١٢٣٤٥٦٧٨٩';
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
-  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
-  var MO = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
-  function toDate(v) {
-    try {
-      var d = (v && typeof v.toDate === 'function') ? v.toDate() : (v ? new Date(v) : null);
-      return (d && !isNaN(d.getTime())) ? d : null;
-    } catch (e) { return null; }
-  }
-  function fmt(v) {
-    var d = toDate(v); if (!d) return '—';
-    return ar(d.getDate()) + ' ' + MO[d.getMonth()] + ' ' + ar(d.getFullYear());
-  }
-  function sameDay(v) {
-    var d = toDate(v); if (!d) return false;
-    var n = new Date();
-    return d.getDate() === n.getDate() && d.getMonth() === n.getMonth() && d.getFullYear() === n.getFullYear();
-  }
-  function doneCount(v) {
-    try {
-      var p = v && v.progress && v.progress['masar.v1'];
-      var o = typeof p === 'string' ? JSON.parse(p) : p;
-      return o && o.done ? Object.keys(o.done).length : 0;
-    } catch (e) { return 0; }
-  }
-  function sess() { try { return JSON.parse(localStorage.getItem('masar.session') || 'null') || {}; } catch (e) { return {}; } }
-
-  var ADMIN_USER = 'ahmedfouad';
+  function ar(n) { return String(n == null ? '' : n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   var ADMIN_MAIL = 'ahmedfouad@masar-students.web.app';
-  var s = sess();
-  var isAdmin = String(s.username || '').toLowerCase() === ADMIN_USER || String(s.email || '').toLowerCase() === ADMIN_MAIL;
+  var host = document.getElementById('whoList');
+  var sumBox = document.getElementById('whoSum');
+  var state = { all: [], q: '', sort: 'new', shown: 20 };
 
-  function shell(inner) {
-    host.innerHTML = '<div class="wh-top"><a class="wh-back" href="index.html" aria-label="رجوع">'
-      + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B3B60" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>'
-      + '<span class="wh-chip">مين سجل</span><span class="wh-sp"></span></div>'
-      + '<div class="wh-note">الصفحة دي ليك انت بس</div>' + inner;
+  function j(s) { try { return JSON.parse(s || '{}'); } catch (e) { return {}; } }
+  var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  function dShort(ts) {
+    if (!ts) return '—';
+    var d = ts.toDate ? ts.toDate() : new Date(ts);
+    if (isNaN(d.getTime())) return '—';
+    return ar(d.getDate()) + ' ' + MON[d.getMonth()] + ' ' + ar(d.getFullYear());
+  }
+  function sameDay(ts) {
+    if (!ts) return false;
+    var d = ts.toDate ? ts.toDate() : new Date(ts);
+    var n = new Date();
+    return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate();
+  }
+  function metrics(prog) {
+    var v1 = j(prog['masar.v1']);
+    var dn = v1.done ? Object.keys(v1.done).length : 0;
+    var qz = v1.quiz || {}, bs = 0, qn = 0;
+    Object.keys(qz).forEach(function (k) { var b = (qz[k] && qz[k].best) || 0; bs += b; if (b > 0) qn++; });
+    var dv = v1.visits || v1.days || {};
+    var pts = Math.round(dn * 10 + bs / 10 + Object.keys(dv).length * 2);
+    return { pts: pts, lectures: dn, quizzes: qn };
   }
 
-  if (!isAdmin) {
-    shell('<div class="wh-empty">الصفحة دي ليك انت بس.</div>');
-    return;
-  }
-
-  shell('<div class="wh-cards"><div class="wh-card"><b id="whTotal">—</b><span>إجمالي المسجلين</span></div>'
-    + '<div class="wh-card"><b id="whToday">—</b><span>دخلوا النهاردة</span></div></div>'
-    + '<div class="wh-search"><input id="whQ" type="search" placeholder="دوّر بالاسم أو اسم الدخول"></div>'
-    + '<div id="whList"><div class="wh-empty">بنجيب القايمة…</div></div>');
-
-  var rows = [];
-  function render() {
-    var q = (document.getElementById('whQ').value || '').trim().toLowerCase();
-    var list = rows.filter(function (r) {
-      return !q || (r.name + ' ' + r.username).toLowerCase().indexOf(q) > -1;
+  function paint() {
+    var q = state.q.trim().toLowerCase();
+    var rows = state.all.filter(function (r) {
+      return !q || r.name.toLowerCase().indexOf(q) >= 0 || r.username.toLowerCase().indexOf(q) >= 0;
     });
-    var el = document.getElementById('whList');
-    if (!list.length) {
-      el.innerHTML = '<div class="wh-empty">' + (rows.length ? 'مفيش حد بالاسم ده.' : 'لسه محدش سجل غيرك.') + '</div>';
-      return;
+    if (state.sort === 'points') rows.sort(function (a, b) { return b.pts - a.pts; });
+    else rows.sort(function (a, b) { return (b.createdMs || 0) - (a.createdMs || 0); });
+    var total = state.all.length;
+    var today = state.all.filter(function (r) { return r.today; }).length;
+    var avg = total ? Math.round(state.all.reduce(function (s, r) { return s + r.pts; }, 0) / total) : 0;
+    if (sumBox) {
+      sumBox.innerHTML = '<div class="who-k"><b>' + ar(total) + '</b><span>إجمالي الطلاب</span></div>'
+        + '<div class="who-k"><b>' + ar(today) + '</b><span>دخلوا النهاردة</span></div>'
+        + '<div class="who-k"><b>' + ar(avg) + '</b><span>متوسط النقاط</span></div>';
     }
-    el.innerHTML = list.map(function (r) {
-      return '<div class="wh-row"><div class="wh-h"><b>' + esc(r.name) + '</b>'
-        + '<span class="wh-g ' + (r.gender === 'f' ? 'f' : 'm') + '">' + (r.gender === 'f' ? 'أنثى' : 'ذكر') + '</span></div>'
-        + '<div class="wh-u">@' + esc(r.username) + '</div>'
-        + '<div class="wh-meta"><span>سجل: ' + r.created + '</span><span>آخر ظهور: ' + r.seen + '</span>'
-        + '<span>' + ar(r.done) + ' محاضرة</span></div></div>';
+    if (!total) { host.innerHTML = '<div class="who-empty">لسه محدش سجل غيرك</div>'; return; }
+    if (!rows.length) { host.innerHTML = '<div class="who-empty">مفيش طالب بالاسم ده</div>'; return; }
+    var slice = rows.slice(0, state.shown);
+    host.innerHTML = slice.map(function (r) {
+      return '<div class="who-card">'
+        + '<div class="who-top"><b>' + esc(r.name) + '</b><span class="who-g">' + (r.gender === 'f' ? 'أنثى' : 'ذكر') + '</span></div>'
+        + '<div class="who-un">@' + esc(r.username) + '</div>'
+        + '<div class="who-meta">'
+        +   '<span>سجل ' + esc(dShort(r.createdAt)) + '</span>'
+        +   '<span>آخر ظهور ' + (r.today ? 'النهاردة' : esc(dShort(r.lastSeen))) + '</span>'
+        + '</div>'
+        + '<div class="who-nums">'
+        +   '<span><bdi dir="ltr">' + ar(r.lectures) + '</bdi> محاضرة</span>'
+        +   '<span><bdi dir="ltr">' + ar(r.quizzes) + '</bdi> كويز</span>'
+        +   '<span class="who-pts"><bdi dir="ltr">' + ar(r.pts) + '</bdi> نقطة</span>'
+        + '</div></div>';
     }).join('');
-  }
-  document.getElementById('whQ').oninput = render;
-
-  function loadFirebase(cb) {
-    if (window.firebase && window.firebase.initializeApp) return cb();
-    var base = (window.MASAR_FB && window.MASAR_FB.sdk) || 'https://www.gstatic.com/firebasejs/10.12.2/';
-    var files = ['firebase-app-compat.js', 'firebase-auth-compat.js', 'firebase-firestore-compat.js'];
-    (function next(i) {
-      if (i >= files.length) return cb();
-      var sc = document.createElement('script');
-      sc.src = base + files[i];
-      sc.onload = function () { next(i + 1); };
-      sc.onerror = function () { cb(new Error('sdk')); };
-      document.head.appendChild(sc);
-    })(0);
+    if (rows.length > state.shown) {
+      host.innerHTML += '<button type="button" class="who-more" id="whoMore">وريني ' + ar(Math.min(20, rows.length - state.shown)) + ' كمان</button>';
+      var b = document.getElementById('whoMore');
+      if (b) b.onclick = function () { state.shown += 20; paint(); };
+    }
   }
 
-  loadFirebase(function (err) {
-    if (err || !window.firebase) {
-      document.getElementById('whList').innerHTML = '<div class="wh-empty">محتاج إنترنت عشان القايمة تظهر.</div>';
+  function boot() {
+    if (typeof firebase === 'undefined' || !firebase.firestore) {
+      if (host) host.innerHTML = '<div class="who-empty">الصفحة محتاجة إنترنت</div>';
       return;
     }
-    var cfg = window.MASAR_FB || {};
-    try { if (!firebase.apps.length) firebase.initializeApp(cfg); } catch (e) { }
-    var db = firebase.firestore();
-    firebase.auth().onAuthStateChanged(function (u) {
-      if (!u) {
-        document.getElementById('whList').innerHTML = '<div class="wh-empty">سجّل دخول الأول.</div>';
-        return;
+    var auth = firebase.auth();
+    auth.onAuthStateChanged(function (u) {
+      if (!u) { host.innerHTML = '<div class="who-empty">سجّل دخولك الأول</div>'; return; }
+      var mail = String(u.email || '').toLowerCase();
+      var sess = {};
+      try { sess = JSON.parse(localStorage.getItem('masar.session') || '{}'); } catch (e) { }
+      if (mail !== ADMIN_MAIL && String(sess.username || '') !== 'ahmedfouad') {
+        host.innerHTML = '<div class="who-empty">الصفحة دي للأدمن بس</div>'; return;
       }
-      db.collection('users').orderBy('createdAt', 'desc').limit(200).get().then(function (qs) {
-        var today = 0;
-        rows = [];
-        qs.forEach(function (d) {
-          var v = d.data() || {};
-          if (sameDay(v.lastSeen)) today++;
+      var db = firebase.firestore();
+      db.collection('users').get().then(function (snap) {
+        var rows = [];
+        snap.forEach(function (d) {
+          var x = d.data() || {};
+          var m = metrics(x.progress || {});
           rows.push({
-            name: v.name || 'بدون اسم', username: v.username || '', gender: v.gender || 'm',
-            created: fmt(v.createdAt), seen: fmt(v.lastSeen), done: doneCount(v)
+            uid: d.id, name: x.name || x.username || 'طالب', username: x.username || '—',
+            gender: x.gender || 'm', createdAt: x.createdAt, lastSeen: x.lastSeen,
+            createdMs: x.createdAt && x.createdAt.toMillis ? x.createdAt.toMillis() : 0,
+            today: sameDay(x.lastSeen), pts: m.pts, lectures: m.lectures, quizzes: m.quizzes
           });
         });
-        document.getElementById('whTotal').textContent = ar(rows.length);
-        document.getElementById('whToday').textContent = ar(today);
-        render();
-      }).catch(function () {
-        document.getElementById('whList').innerHTML = '<div class="wh-empty">مش عارف أجيب القايمة دلوقتي — جرّب تحديث.</div>';
-      });
+        state.all = rows; paint();
+      })['catch'](function () { host.innerHTML = '<div class="who-empty">مش قادر أقرا البيانات دلوقتي</div>'; });
     });
-  });
+  }
+
+  var si = document.getElementById('whoSearch');
+  if (si) si.addEventListener('input', function () { state.q = si.value; state.shown = 20; paint(); });
+  var so = document.getElementById('whoSort');
+  if (so) so.addEventListener('change', function () { state.sort = so.value; state.shown = 20; paint(); });
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 600); });
+  else setTimeout(boot, 600);
 })();

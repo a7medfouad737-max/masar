@@ -26,3 +26,4 @@ html[data-look="nabd"] .lb-empty{margin-top:16px;background:#fff;border:1px soli
 html[data-look="nabd"] .lb-empty b{font-size:14px;color:var(--n-ink)}
 html[data-look="nabd"] .lb-empty p{font-size:12px;color:#6E6E8C;margin:6px 0 0;line-height:1.8}
 html[data-look="nabd"] .lb-note{font-size:11px;color:#8A8AA6;line-height:1.8;margin:14px 4px 0}
+.lb-row.zero{opacity:.55}

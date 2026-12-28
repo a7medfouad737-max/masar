@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#F6F5FB">
 <meta name="color-scheme" content="light only">
-<title>مين سجل · مسار</title>
+<title>الطلاب · مسار</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="styles.css?v=87">
 <link rel="stylesheet" href="styles-c.css?v=25">
 <link rel="stylesheet" href="styles-nabd.css?v=21">
-<link rel="stylesheet" href="styles-nabd-who.css?v=1">
+<link rel="stylesheet" href="styles-nabd-who.css?v=2">
 <link rel="stylesheet" href="nabd-chrome.css?v=1">
 <script src="errlog.js?v=1"></script>
 <script src="looks.js?v=1"></script>
@@ -19,9 +19,21 @@
 </head>
 <body data-page="who">
 <div class="wrap">
-  <div id="whoHost"></div>
+  <div class="who-head">
+    <h1>الطلاب</h1>
+    <p class="who-note">الصفحة دي ليك انت بس</p>
+  </div>
+  <div class="who-sum" id="whoSum"></div>
+  <div class="who-ctl">
+    <input id="whoSearch" type="search" placeholder="دوّر بالاسم أو اسم الدخول…" autocomplete="off">
+    <select id="whoSort" aria-label="الترتيب">
+      <option value="new">الأحدث</option>
+      <option value="points">الأعلى نقاط</option>
+    </select>
+  </div>
+  <div id="whoList" class="who-list"></div>
 </div>
-<script src="who-nabd.js?v=1"></script>
-<script src="nabd-chrome.js?v=1"></script>
+<script src="who-nabd.js?v=2"></script>
+<script src="nabd-chrome.js?v=2"></script>
 </body>
 </html>
