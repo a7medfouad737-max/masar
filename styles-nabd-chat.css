@@ -37,3 +37,36 @@ html[data-look="nabd"] body[data-page="chat"] .acc-bar{display:none!important}
 /* الصفحة تاخد الطول كله والقائمة تتمدد */
 html[data-look="nabd"] body[data-page="chat"] .wrap{min-height:calc(100dvh - 56px - env(safe-area-inset-top, 0px));display:flex;flex-direction:column}
 html[data-look="nabd"] body[data-page="chat"] .ch-list{flex:1 1 auto}
+
+/* ---------- رد / تفاعل / تثبيت / شيت الإجراءات ---------- */
+html[data-look="nabd"] .ch-q{border-inline-start:3px solid #C9C2FF;background:#F6F4FF;border-radius:10px;padding:7px 9px;margin-bottom:7px;display:flex;flex-direction:column;gap:2px}
+html[data-look="nabd"] .ch-q b{font-size:11px;color:#4B3BFF}
+html[data-look="nabd"] .ch-q span{font-size:11.5px;color:#6E6E8C;line-height:1.5}
+html[data-look="nabd"] .ch-m.me .ch-q{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5)}
+html[data-look="nabd"] .ch-m.me .ch-q b,html[data-look="nabd"] .ch-m.me .ch-q span{color:#fff}
+html[data-look="nabd"] .ch-m.del .ch-tx{color:#9A9AB4;font-style:italic}
+html[data-look="nabd"] .ch-pinb{font-size:10px;color:#8B5CFF;font-weight:700}
+html[data-look="nabd"] .ch-re{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+html[data-look="nabd"] .ch-rb{border:1px solid #E7E5F2;background:#fff;border-radius:99px;padding:3px 9px;font:600 12px 'Tajawal',sans-serif;color:#3B3B60;cursor:pointer}
+html[data-look="nabd"] .ch-rb.me{background:#EDE9FF;border-color:#C9C2FF;color:#4B3BFF}
+html[data-look="nabd"] .ch-pinbar{display:none;align-items:center;gap:8px;margin:6px 18px 0;background:#FFF8E6;border:1px solid #F4E3B0;border-radius:14px;padding:9px 12px;font-size:12px;color:#6B5B22}
+html[data-look="nabd"] .ch-pinbar b{color:#8A6A10}
+html[data-look="nabd"] .ch-pintx{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-look="nabd"] .ch-replybar{display:none;align-items:center;gap:8px;position:fixed;right:14px;left:14px;bottom:calc(var(--ch-dock,96px) + 70px + env(safe-area-inset-bottom, 0px));background:#F6F4FF;border:1px solid #D9D2FF;border-radius:14px;padding:8px 12px;font-size:11.5px;color:#4B3BFF;z-index:62}
+html[data-look="nabd"] .ch-replybar .ch-rq{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-look="nabd"] .ch-replybar button{border:0;background:none;color:#4B3BFF;font-size:15px;cursor:pointer}
+html[data-look="nabd"] .ch-sheet{position:fixed;inset:0;background:rgba(14,10,40,.42);z-index:80;display:flex;align-items:flex-end;opacity:0;transition:opacity .18s}
+html[data-look="nabd"] .ch-sheet.open{opacity:1}
+html[data-look="nabd"] .ch-sheet-in{width:100%;max-height:88vh;overflow:auto;background:#fff;border-radius:22px 22px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;gap:8px;font-family:'Tajawal',sans-serif}
+html[data-look="nabd"] .ch-sheet-q{font-size:12px;color:#6E6E8C;background:#F7F6FC;border-radius:12px;padding:9px 11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-look="nabd"] .ch-sheet-r{display:flex;gap:8px;margin:2px 0 4px}
+html[data-look="nabd"] .ch-sheet-r button{flex:1;border:1px solid #E7E5F2;background:#fff;border-radius:14px;font-size:19px;padding:8px 0;cursor:pointer}
+html[data-look="nabd"] .ch-act{border:0;background:#F4F2FF;color:#3B2BD6;border-radius:14px;padding:13px;font:700 13.5px 'Tajawal',sans-serif;cursor:pointer}
+html[data-look="nabd"] .ch-act.bad{background:#FFEFEF;color:#C0392B}
+html[data-look="nabd"] .ch-act.ghost{background:#F5F5FA;color:#6E6E8C}
+html[data-look="nabd"] #chToast{position:fixed;top:calc(64px + env(safe-area-inset-top, 0px));right:50%;transform:translateX(50%) translateY(-14px);background:#14142B;color:#fff;font:600 12px 'Tajawal',sans-serif;padding:10px 14px;border-radius:12px;z-index:90;opacity:0;pointer-events:none;transition:all .2s;max-width:88vw;text-align:center}
+html[data-look="nabd"] #chToast.show{opacity:1;transform:translateX(50%) translateY(0)}
+
+html[data-look="nabd"] .ch-pindot{width:8px;height:8px;border-radius:50%;background:#E2B33C;flex:none}
+html[data-look="nabd"] .ch-pinb{display:inline-flex;align-items:center;gap:4px}
+html[data-look="nabd"] .ch-pinb::before{content:"";width:6px;height:6px;border-radius:50%;background:#8B5CFF}

@@ -11,6 +11,12 @@
   var input = document.getElementById('chInput');
   var send = document.getElementById('chSend');
   var db = null, me = null, myName = 'طالب', room = 'general', unsub = null;
+  var replyTo = null, isAdmin = false, msgs = {}, curPin = null;
+  var ADMIN_MAIL = 'ahmedfouad@masar-students.web.app';
+  try {
+    var _s = JSON.parse(localStorage.getItem('masar.session') || '{}');
+    isAdmin = String(_s.email || '').toLowerCase() === ADMIN_MAIL || String(_s.username || '') === 'ahmedfouad';
+  } catch (e) { }
 
   function fitComposer() {
     var d = document.getElementById('nh-dock');
@@ -57,6 +63,41 @@
     list.innerHTML = '<div class="ch-note"><b>' + txt + '</b>' + (cta || '') + '</div>';
   }
 
+  function fmt(t) { return t ? ar(String(t.getHours()).padStart(2, '0')) + ':' + ar(String(t.getMinutes()).padStart(2, '0')) : ''; }
+
+  function msgHtml(id, m) {
+    var mine = me && m.uid === me;
+    var t = m.ts && m.ts.toDate ? m.ts.toDate() : null;
+    var del = !!m.deleted;
+    var q = '';
+    if (m.replyTo && m.replyTo.text) {
+      q = '<div class="ch-q"><b>' + esc(m.replyTo.name || 'رسالة') + '</b><span>' + esc(String(m.replyTo.text).slice(0, 90)) + '</span></div>';
+    }
+    var re = m.reactions || {}, rk = Object.keys(re).filter(function (k) { return re[k] && re[k].length; });
+    var reHtml = rk.length ? '<div class="ch-re">' + rk.map(function (k) {
+      return '<button type="button" class="ch-rb' + ((re[k] || []).indexOf(me) >= 0 ? ' me' : '') + '" data-react="' + esc(k) + '" data-id="' + id + '">' + esc(k) + ' <bdi dir="ltr">' + ar(re[k].length) + '</bdi></button>';
+    }).join('') + '</div>' : '';
+    return '<div class="ch-m' + (mine ? ' me' : '') + (del ? ' del' : '') + '" data-id="' + id + '">'
+      + (mine || del ? '' : '<span class="ch-nm">' + esc(m.name || 'طالب') + '</span>')
+      + (m.pinned ? '<span class="ch-pinb">مثبتة</span>' : '')
+      + (q ? '<div class="ch-b">' + q + '<span class="ch-tx">' + esc(del ? 'اتشالت' : m.text) + '</span></div>'
+           : '<div class="ch-b"><span class="ch-tx">' + esc(del ? 'اتشالت' : m.text) + '</span></div>')
+      + reHtml
+      + '<span class="ch-time">' + fmt(t) + '</span></div>';
+  }
+
+  function paintPin() {
+    var bar = document.getElementById('chPin');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'chPin'; bar.className = 'ch-pinbar';
+      var host = document.getElementById('chList');
+      host.parentNode.insertBefore(bar, host);
+    }
+    if (!curPin) { bar.style.display = 'none'; bar.innerHTML = ''; return; }
+    bar.style.display = 'flex';
+    bar.innerHTML = '<span class="ch-pindot"></span><b>' + esc(curPin.name || '') + '</b><span class="ch-pintx">' + esc(String(curPin.text || '').slice(0, 70)) + '</span>';
+  }
+
   function listen() {
     if (unsub) { unsub(); unsub = null; }
     if (!db) return;
@@ -64,26 +105,120 @@
     unsub = db.collection('chats').doc(room).collection('messages')
       .orderBy('ts', 'desc').limit(80)
       .onSnapshot(function (snap) {
-        var rows = [];
-        snap.forEach(function (d) { var m = d.data() || {}; rows.push(m); });
+        var rows = [], pin = null, newReply = null;
+        var seenKey = 'masar.chat.seen.' + room;
+        var seenTs = 0;
+        try { seenTs = Number(localStorage.getItem(seenKey) || 0) || 0; } catch (e) { }
+        snap.forEach(function (d) {
+          var m = d.data() || {}; m._id = d.id; msgs[d.id] = m;
+          rows.push(m);
+          if (m.pinned && !m.deleted) pin = m;
+          var tms = m.ts && m.ts.toMillis ? m.ts.toMillis() : 0;
+          if (m.replyTo && m.replyTo.uid === me && tms > seenTs && m.uid !== me) newReply = m;
+        });
         rows.reverse();
+        curPin = pin; paintPin();
         if (!rows.length) { note('مفيش رسايل لسه', '<p>ابعت أول رسالة.</p>'); return; }
-        list.innerHTML = rows.map(function (m) {
-          var mine = me && m.uid === me;
-          var t = m.ts && m.ts.toDate ? m.ts.toDate() : null;
-          var hh = t ? ar(String(t.getHours()).padStart(2, '0')) + ':' + ar(String(t.getMinutes()).padStart(2, '0')) : '';
-          return '<div class="ch-m' + (mine ? ' me' : '') + '">'
-            + (mine ? '' : '<span class="ch-nm">' + esc(m.name || 'طالب') + '</span>')
-            + '<div class="ch-b">' + esc(m.text) + '</div>'
-            + '<span class="ch-time">' + hh + '</span></div>';
-        }).join('');
+        list.innerHTML = rows.map(function (m) { return msgHtml(m._id, m); }).join('');
         list.scrollTop = list.scrollHeight;
-      }, function (e) {
+        if (newReply) {
+          toast('رد عليك ' + (newReply.name || 'حد') + ': ' + String(newReply.text || '').slice(0, 50));
+        }
+        try { localStorage.setItem(seenKey, String(Date.now())); } catch (e) { }
+      }, function () {
         var offline = navigator.onLine === false;
         note(offline ? 'الشات محتاج إنترنت' : 'مش قادر أفتح الشات دلوقتي',
              '<p>' + esc(offline ? 'اتأكد من الاتصال وارجع تاني.' : 'جرّب تحدّث الصفحة.') + '</p>');
       });
   }
+
+  var toastT = null;
+  function toast(txt) {
+    var el = document.getElementById('chToast');
+    if (!el) { el = document.createElement('div'); el.id = 'chToast'; document.documentElement.appendChild(el); }
+    el.textContent = txt; el.classList.add('show');
+    clearTimeout(toastT); toastT = setTimeout(function () { el.classList.remove('show'); }, 3200);
+  }
+
+  /* ---------- شيت الإجراءات على الرسالة ---------- */
+  function sheet(id) {
+    var m = msgs[id]; if (!m) return;
+    var old = document.getElementById('chSheet'); if (old) old.remove();
+    var mine = me && m.uid === me;
+    var box = document.createElement('div');
+    box.id = 'chSheet'; box.className = 'ch-sheet';
+    box.innerHTML = '<div class="ch-sheet-in">'
+      + '<div class="ch-sheet-q">' + esc(String(m.text || '').slice(0, 80)) + '</div>'
+      + '<div class="ch-sheet-r">'
+      + ['👍', '❤️', '😂'].map(function (e) { return '<button type="button" data-emoji="' + e + '">' + e + '</button>'; }).join('')
+      + '</div>'
+      + '<button type="button" class="ch-act" data-act="reply">رد على الرسالة</button>'
+      + (isAdmin ? '<button type="button" class="ch-act" data-act="pin">' + (m.pinned ? 'شيل التثبيت' : 'ثبّت الرسالة') + '</button>' : '')
+      + (mine ? '<button type="button" class="ch-act bad" data-act="del">امسح رسالتك</button>' : '')
+      + '<button type="button" class="ch-act ghost" data-act="close">إلغاء</button></div>';
+    document.documentElement.appendChild(box);
+    requestAnimationFrame(function () { box.classList.add('open'); });
+    box.addEventListener('click', function (e) {
+      if (e.target === box) { close(); return; }
+      var b = e.target.closest('button'); if (!b) return;
+      var em = b.getAttribute('data-emoji'), act = b.getAttribute('data-act');
+      if (em) { react(id, em); close(); return; }
+      if (act === 'reply') { setReply(m); close(); }
+      else if (act === 'del') { del(id); close(); }
+      else if (act === 'pin') { pinMsg(id, !m.pinned); close(); }
+      else if (act === 'close') close();
+    });
+    function close() { box.classList.remove('open'); setTimeout(function () { box.remove(); }, 180); }
+  }
+
+  function react(id, emoji) {
+    if (!db || !me) return;
+    var m = msgs[id] || {}, cur = (m.reactions && m.reactions[emoji]) || [];
+    var add = cur.indexOf(me) < 0;
+    var upd = {};
+    upd['reactions.' + emoji] = add ? firebase.firestore.FieldValue.arrayUnion(me) : firebase.firestore.FieldValue.arrayRemove(me);
+    db.collection('chats').doc(room).collection('messages').doc(id).update(upd)['catch'](function () { toast('مش قادر أسجّل التفاعل دلوقتي'); });
+  }
+
+  function del(id) {
+    if (!db || !me) return;
+    db.collection('chats').doc(room).collection('messages').doc(id).update({ deleted: true })['catch'](function () { toast('مش قادر أمسح الرسالة دلوقتي'); });
+  }
+
+  function pinMsg(id, on) {
+    if (!db || !isAdmin) return;
+    var batch = db.batch();
+    if (on && curPin && curPin._id && curPin._id !== id) {
+      batch.update(db.collection('chats').doc(room).collection('messages').doc(curPin._id), { pinned: false });
+    }
+    batch.update(db.collection('chats').doc(room).collection('messages').doc(id), { pinned: !!on });
+    batch.commit()['catch'](function () { toast('التثبيت للأدمن بس'); });
+  }
+
+  function setReply(m) {
+    replyTo = { uid: m.uid, name: m.name || 'طالب', text: String(m.text || '').slice(0, 120) };
+    var bar = document.getElementById('chReply');
+    if (!bar) {
+      bar = document.createElement('div'); bar.id = 'chReply'; bar.className = 'ch-replybar';
+      var ci = document.querySelector('.ch-in');
+      ci.parentNode.insertBefore(bar, ci);
+    }
+    bar.style.display = 'flex';
+    bar.innerHTML = '<span class="ch-rq">رد على <b>' + esc(replyTo.name) + '</b>: ' + esc(replyTo.text.slice(0, 50)) + '</span><button type="button" id="chReplyX">✕</button>';
+    document.getElementById('chReplyX').onclick = clearReply;
+    try { input.focus(); } catch (e) { }
+  }
+  function clearReply() {
+    replyTo = null;
+    var bar = document.getElementById('chReply'); if (bar) { bar.style.display = 'none'; bar.innerHTML = ''; }
+  }
+
+  list.addEventListener('click', function (e) {
+    var rb = e.target.closest('.ch-rb');
+    if (rb) { react(rb.getAttribute('data-id'), rb.getAttribute('data-react')); return; }
+    var mEl = e.target.closest('.ch-m');
+    if (mEl) sheet(mEl.getAttribute('data-id'));
+  });
 
   function boot() {
     /* خانة الكتابة بره .wrap — لأن أي transform على .wrap بيكسر position:fixed */
@@ -131,9 +266,10 @@
       ts: firebase.firestore.FieldValue.serverTimestamp(),
       type: room === 'general' ? 'عام' : 'مادة'
     };
+    if (replyTo) payload.replyTo = replyTo;
     input.value = '';
     db.collection('chats').doc(room).collection('messages').add(payload).then(function () {
-      input.value = '';
+      input.value = ''; clearReply();
     })['catch'](function (e) {
       input.value = t;
       note('الرسالة ما اتبعتتش', '<p>' + esc(e && e.code === 'permission-denied' ? 'القواعد لسه مش منشورة على Firestore.' : 'جرّب تاني.') + '</p>');

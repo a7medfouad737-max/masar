@@ -60,12 +60,27 @@ service cloud.firestore {
         allow create: if signedIn()
           && request.resource.data.uid == request.auth.uid
           && request.resource.data.name == get(/databases/$(database)/documents/users/$(request.auth.uid)).data.name
-          && request.resource.data.keys().hasOnly(['uid','name','text','ts','type'])
+          && request.resource.data.keys().hasOnly(['uid','name','text','ts','type','replyTo','reactions','deleted','pinned'])
           && request.resource.data.text is string
           && request.resource.data.text.size() > 0
           && request.resource.data.text.size() <= 1000
           && request.resource.data.type in ['عام','مادة'];
-        allow update, delete: if false;
+
+        /* تعديل محدود: صاحب الرسالة يقدر يمسحها (soft delete)،
+           أي مسجّل يقدر يحط/يشيل تفاعله هو بس، والأدمن بس يثبّت. */
+        allow update: if signedIn() && (
+          (resource.data.uid == request.auth.uid
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['deleted'])
+            && request.resource.data.deleted == true)
+          ||
+          (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions']))
+          ||
+          (isAdmin()
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pinned'])
+            && request.resource.data.pinned is bool)
+        );
+
+        allow delete: if false;
       }
     }
 
