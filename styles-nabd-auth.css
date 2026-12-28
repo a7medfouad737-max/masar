@@ -39,3 +39,7 @@ html[data-look="nabd"] .auth-note{font-size:11px!important;color:#8A88A8!importa
 /* مودال الإشعارات ميظهرش فوق شاشة الدخول */
 html[data-look="nabd"].auth-locked .push-modal,
 html[data-look="nabd"].auth-locked .push-fallback{display:none!important}
+
+.auth-guest{display:block;width:100%;margin-top:10px;background:#F4F2FF;color:#4B3BFF;border:1px solid #DDD6FF;border-radius:14px;padding:13px;font:700 13.5px 'Tajawal',sans-serif;cursor:pointer}
+#guestBar{position:fixed;right:0;left:0;bottom:0;background:#14142B;color:#fff;font:600 12px 'Tajawal',sans-serif;display:flex;align-items:center;justify-content:center;gap:10px;padding:9px 12px calc(9px + env(safe-area-inset-bottom, 0px));z-index:95}
+#guestBar a{color:#B9B0FF;text-decoration:none;font-weight:700}

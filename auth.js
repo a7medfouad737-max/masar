@@ -283,6 +283,7 @@
           '<div class="auth-err" id="auErr"></div>' +
         '</form>' +
         '<button type="button" class="auth-switch" id="auSwitch">عندك حساب؟ ادخل</button>' +
+        '<button type="button" class="auth-guest" id="auGuest">جرّب من غير حساب</button>' +
         '<p class="auth-note">الباسورد محفوظ في خدمة الحسابات مش عندنا، والموقع مش بيشوفه.</p>' +
       '</div>';
     document.documentElement.appendChild(el);
@@ -296,6 +297,12 @@
         for (var k = 0; k < gb.length; k++) gb[k].classList.toggle('on', gb[k] === this);
       });
     }
+
+    var gbtn = el.querySelector('#auGuest');
+    if (gbtn) gbtn.addEventListener('click', function () {
+      try { localStorage.setItem('masar.guest', '1'); } catch (e) { }
+      location.href = 'index.html';
+    });
 
     function setMode(m) {
       mode = m;
@@ -406,7 +413,24 @@
     });
   }
 
+  function guestBanner() {
+    if (document.getElementById('guestBar')) return;
+    var b = document.createElement('div');
+    b.id = 'guestBar';
+    b.innerHTML = '<span>وضع التجربة — تقدّمك مش بيتحفظ</span><a href="start.html">سجّل دخولك</a>';
+    document.documentElement.appendChild(b);
+  }
+
   function start() {
+    var isGuest = false;
+    try { isGuest = localStorage.getItem('masar.guest') === '1'; } catch (e) { }
+    if (isGuest && !cached) {
+      /* زائر: الموقع بيشتغل قراءة بس — مفيش كتابة ولا مزامنة */
+      uid = null; onWrite = null;
+      guestBanner();
+      setTimeout(function () { try { doTree(document.body); } catch (e) { } }, 800);
+      return;
+    }
     if (!cached) {
       var shown = false;
       var show = function () { if (shown) return; shown = true; try { gate(); } catch (e) { } };
