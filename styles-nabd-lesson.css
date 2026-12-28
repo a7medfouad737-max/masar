@@ -148,3 +148,18 @@ html[data-look="nabd"] .reading.mistakes .warn p.en *,html[data-look="nabd"] .re
 .lh-sum .pt-en{direction:ltr;text-align:left;font-size:13px;color:#374151;line-height:1.5}
 .lh-sum .pt-ar{direction:rtl;text-align:right;line-height:1.7}
 .lh-sum ul li:has(.pt-en) .pt-ar{font-size:13px;color:#6b7280}
+
+/* أقسام المحاضرة: مقفولة افتراضيًا، أول جزء مفتوح */
+.lh-sec-h{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:#F7F6FC;border:1px solid #ECEAF6;border-radius:14px;padding:11px 13px;font:700 13px 'Tajawal',sans-serif;color:#22223C;text-align:right;cursor:pointer;margin-bottom:2px}
+.lh-sec-h span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lh-sec-h i{width:8px;height:8px;border-right:2px solid #8B8BA8;border-bottom:2px solid #8B8BA8;transform:rotate(45deg);transition:transform .18s;flex:none}
+.blk.open > .lh-sec-h{background:#EFEBFF;border-color:#D9D2FF;color:#3B2BD6}
+.blk.open > .lh-sec-h i{transform:rotate(-135deg)}
+.blk:not(.open) > *:not(.lh-sec-h){display:none!important}
+.blk .btools{display:none}
+.blk.open .btools{display:flex;gap:6px;align-items:center}
+.blk.open .btools .bt{display:none}
+.blk.open.tools-on .btools .bt{display:inline-flex}
+.lh-more{border:1px solid #E7E5F2;background:#fff;border-radius:10px;width:30px;height:28px;line-height:1;font-size:16px;color:#4B3BFF;cursor:pointer;flex:none}
+.blk.open .btools{margin:0 0 8px;flex-wrap:wrap}
+.lh-sec-h + .btools{margin-top:8px}
