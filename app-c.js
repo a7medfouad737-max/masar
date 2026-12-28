@@ -1023,7 +1023,7 @@
           ? `<div style="margin-top:10px;font-size:12.5px;font-weight:800;color:var(--terra)">أخطاء متكررة (${ar(rep.length)})</div>` +
             rep.slice(0, 3).map(w => {
               const qq = Q[w.qi];
-              return `<div style="font-size:12px;font-weight:600;color:var(--ink);line-height:1.8;margin-top:4px">• <bdi dir="rtl">${(qq.qAr || qq.q || '').slice(0, 90)}</bdi> — غلطتها ${ar(w.hits)} مرة</div>`;
+              return `<div style="font-size:12px;font-weight:600;color:var(--ink);line-height:1.8;margin-top:4px">• <bdi dir="rtl">${(qq.qAr || qq.q || '').slice(0, 90)}</bdi> — غلطتها ${w.hits === 2 ? 'مرتين' : ar(w.hits) + (w.hits >= 3 && w.hits <= 10 ? ' مرات' : ' مرة')}</div>`;
             }).join('')
           : '';
         const weakList = wrong.slice(0, 5).map(w => {
