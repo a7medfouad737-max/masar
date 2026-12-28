@@ -4,7 +4,7 @@ html[data-look="nabd"] body[data-page="lesson"] #chrome .hdr,
 html[data-look="nabd"] body[data-page="lesson"] #dock,
 html[data-look="nabd"] body[data-page="lesson"] .tc-card,
 html[data-look="nabd"] body[data-page="lesson"] #askSpacer { display:none !important; }
-html[data-look="nabd"] body[data-page="lesson"] .wrap { padding:0 20px 96px !important; max-width:none !important; }
+html[data-look="nabd"] body[data-page="lesson"] .wrap { padding:0 20px 86px !important; max-width:none !important; }
 html[data-look="nabd"] body[data-page="lesson"] .ask-fab { bottom:96px !important; }
 
 html[data-look="nabd"] .lh-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 0 12px}
@@ -79,3 +79,13 @@ html[data-look="nabd"] body[data-page="lesson"] .au-el{width:100%;height:38px}
 html[data-look="nabd"] body[data-page="lesson"] .au-hint{font-size:11.5px;color:#74748F;line-height:1.8;margin:8px 0 0}
 /* زر «اختبر نفسك» القديم: البار السفلي فيه «ابدأ الكويز» بالفعل */
 html[data-look="nabd"] body[data-page="lesson"] .pre{display:none !important}
+
+/* كارت «اختبر نفسك» */
+html[data-look="nabd"] .lh-quiz{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:16px;margin-top:12px;box-shadow:0 10px 22px rgba(30,20,80,.06)}
+html[data-look="nabd"] .lh-quiz .k{font-size:11px;font-weight:700;color:#E4552F;background:#FFF1EC;border-radius:8px;padding:5px 9px;display:inline-block}
+html[data-look="nabd"] .lh-quiz h4{font-size:14.5px;font-weight:600;margin:10px 0 11px;line-height:1.7;color:#14142B}
+html[data-look="nabd"] .lh-opt{display:flex;align-items:center;gap:9px;width:100%;text-align:right;border:1px solid #E7E5F2;border-radius:12px;padding:11px 12px;font-size:13px;color:#3C3C58;margin-bottom:8px;background:#fff;font-family:inherit;cursor:pointer}
+html[data-look="nabd"] .lh-opt .l{width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D5EA;display:grid;place-items:center;font-size:11px;color:#7B7B98;flex:none}
+html[data-look="nabd"] .lh-opt.sel{border-color:#4B3BFF;background:#FAF9FF}
+html[data-look="nabd"] .lh-opt.sel .l{border-color:#4B3BFF;background:#4B3BFF;color:#fff}
+html[data-look="nabd"] .lh-qbtn{display:block;text-align:center;text-decoration:none;margin-top:4px;background:linear-gradient(120deg,#4B3BFF,#7B4BFF);color:#fff;border-radius:14px;padding:13px;font-weight:700;font-size:13.5px;box-shadow:0 12px 24px rgba(75,59,255,.25)}

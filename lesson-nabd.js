@@ -71,6 +71,38 @@
     setTimeout(reorder, 900);
     setTimeout(reorder, 2200);
 
+    /* كارت «اختبر نفسك» زي الموك أب — من أسئلة المحاضرة الحقيقية */
+    function quizCard() {
+      if (document.querySelector('.lh-quiz')) return;
+      var PV = (window.MASAR_QPREVIEW || {})[f.id];
+      if (!PV || !PV.opts || !PV.opts.length) return;
+      var q = { qAr: PV.q }, opts = PV.opts;
+      var L = (window.LESSONS || {})[f.id] || {};
+      var qs = L.quiz || L.review || [];
+      var total = qs.length || ((window.MASAR_QBANK || {})[f.id] || []).length || 0;
+      var letters = ['أ', 'ب', 'ج', 'د', 'هـ'];
+      var host = document.querySelector('.lh-tools2');
+      if (!host) { host = document.createElement('div'); host.className = 'lh-tools2'; var b = document.getElementById('lbody'); if (b) b.insertAdjacentElement('afterend', host); else return; }
+      var card = document.createElement('div');
+      card.className = 'lh-quiz';
+      card.innerHTML = '<span class="k">اختبر نفسك</span>'
+        + '<h4>' + String(q.qAr || q.q || q.qText || '').replace(/</g, '&lt;') + '</h4>'
+        + opts.slice(0, 4).map(function (o, i) {
+          var t = typeof o === 'string' ? o : (o.t || o.text || o.txt || '');
+          return '<button type="button" class="lh-opt" data-i="' + i + '"><span class="l">' + letters[i] + '</span><span>' + String(t).replace(/</g, '&lt;') + '</span></button>';
+        }).join('')
+        + '<a class="lh-qbtn" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز' + (total ? ' · ' + ar(total) + ' سؤال' : '') + '</a>';
+      host.appendChild(card);
+      card.querySelectorAll('.lh-opt').forEach(function (b2) {
+        b2.onclick = function () {
+          card.querySelectorAll('.lh-opt').forEach(function (x) { x.classList.remove('sel'); });
+          b2.classList.add('sel');
+        };
+      });
+    }
+    setTimeout(quizCard, 950);
+    setTimeout(quizCard, 2300);
+
     var mark = document.getElementById('lhMark');
     if (mark) mark.onclick = function () {
       mark.classList.toggle('on');
