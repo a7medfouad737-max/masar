@@ -21,7 +21,7 @@
 
   function ready() {
     if (document.querySelector('.bn-hero')) return;
-    var B = window.MASAR_QBANK, F = window.FILES, S = window.SUBJECTS;
+    var B = window.MASAR_QBANK, F = window.FILES || (typeof FILES !== 'undefined' ? FILES : null), S = (typeof SUBJECTS !== 'undefined') ? SUBJECTS : window.SUBJECTS;
     if (!B || !F || !S) return;
     var wrap = document.querySelector('.wrap') || document.body;
 
