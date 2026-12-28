@@ -574,3 +574,8 @@ html[data-look="nabd"] .done-btn{border-style:solid !important}
 /* حدّ واضح لأول كارت في الشريط — عشان يبان إن الصف بيبدأ عند نفس مسافة المحتوى */
 html[data-look="nabd"] #strip.strip{padding-inline:0 !important;margin-inline:0 !important;scroll-padding-inline:0 !important}
 html[data-look="nabd"] #strip .chip-sub:first-child{border-color:#D6D0EE !important}
+
+/* كارت «اسأل المدرّس» — الفراغ تحت خانة الكتابة */
+html[data-look="nabd"] .tc-card .tc-a:empty{display:none !important;padding:0 !important;margin:0 !important;border:0 !important}
+html[data-look="nabd"] .tc-card .tc-row{margin-top:10px}
+html[data-look="nabd"] .tc-card .tc-in{min-height:58px;height:58px}

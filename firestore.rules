@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isSelf(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // بيانات المستخدم: كل واحد بيقرا قائمة المستخدمين (صفحة «مين سجل»)
+    // بس مفيش حد بيكتب غير على مستنده هو، وبحقول محددة بس.
+    match /users/{uid} {
+      allow read: if signedIn();
+
+      allow create: if isSelf(uid)
+        && request.resource.data.keys().hasOnly(
+             ['name','username','gender','role','createdAt','lastSeen','progress','photo','settings','updatedAt'])
+        && request.resource.data.role == 'student';
+
+      allow update: if isSelf(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             ['name','username','gender','lastSeen','progress','photo','settings','updatedAt']);
+
+      allow delete: if isSelf(uid);
+    }
+
+    // أسماء المستخدمين: القراءة للكل (فحص التوفّر)، والكتابة لصاحب الاسم بس
+    match /usernames/{name} {
+      allow read: if signedIn();
+      allow create, update: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}

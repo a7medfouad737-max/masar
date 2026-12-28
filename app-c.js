@@ -180,6 +180,7 @@
         <a class="ditem" href="features.html"><span class="di">★</span><span>المزايا</span></a>
         <a class="ditem" href="start.html"><span class="di">➜</span><span>ابدأ من هنا</span></a>
         <a class="ditem" href="index.html#stats"><span class="di">▤</span><span>إحصائياتي</span></a>
+        <a class="ditem" href="account.html"><span class="di">☺</span><span>حسابي</span></a>
         <a class="ditem" href="daily.html"><span class="di">▶</span><span>مراجعة يومية</span></a>
         <a class="ditem" href="exam.html"><span class="di">⏳</span><span>امتحان محاكاة</span></a>
         <a class="ditem" href="lastday.html"><span class="di">⚡</span><span>مراجعة آخر يوم</span></a>
