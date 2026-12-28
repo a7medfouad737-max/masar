@@ -174,3 +174,4 @@ html[data-look="nabd"] body[data-page="lesson"] #lbody > .blk:first-child{margin
 /* مساحة تحت آخر المحتوى عشان الشريط الثابت ما يغطّيش آخر سطر */
 html[data-look="nabd"] body[data-page="lesson"] #lbody{padding-bottom:104px}
 html[data-look="nabd"] body[data-page="lesson"] #lbody > *:last-child{margin-bottom:0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig .cen{unicode-bidi:isolate;direction:ltr;text-align:left}

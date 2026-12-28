@@ -54,6 +54,17 @@
     head.parentNode.insertBefore(tabs, head.nextSibling);
 
     /* شريط تقدم رقيق تحت التابات (تقدم القراءة الحقيقي) */
+    /* شيب «عدد الأسئلة» في الهيدر بيتولد قبل ما بيانات المحاضرة توصل — بنصحّحه هنا */
+    try {
+      var chips = document.querySelectorAll('#lhead .chip');
+      for (var ci = 0; ci < chips.length; ci++) {
+        var tx = chips[ci].textContent || '';
+        if (tx.indexOf('سؤال') > -1 || tx.indexOf('مسألة') > -1) {
+          chips[ci].textContent = ar(qn) + (L && L.review ? ' مسألة' : ' سؤال');
+        }
+      }
+    } catch (e) { }
+
     var prog = document.createElement('div');
     prog.className = 'lh-prog';
     prog.innerHTML = '<i></i>';
