@@ -29,12 +29,31 @@
     s.unsure = s.unsure || {}; s.badges = s.badges || {}; s.timer = s.timer || null; s.fs = s.fs || 1;
     s.sessions = s.sessions || []; s.pre = s.pre || {};
     s.rev = s.rev || {}; s.mist = s.mist || {}; s.got = s.got || {}; s.opened = s.opened || {};
-    s.notes = s.notes || {}; s.hl = s.hl || {};
+    s.notes = s.notes || {}; s.hl = s.hl || {}; s.wk = s.wk || {};
     if (!s.visits.includes(today())) { s.visits.push(today()); }
     return s;
   }
   let S = load();
   const save = () => localStorage.setItem(KEY, JSON.stringify(S));
+
+  /* ---------- سجل الأسبوع (لمسابقة الأسبوع) ---------- */
+  /* الأسبوع يبدأ السبت، وبنحفظ المحاضرات وأفضل كويز لكل أسبوع عشان الترتيب يتحسب من نشاط حقيقي */
+  const wkStamp = ts => {
+    const d = new Date(ts || Date.now());
+    d.setHours(0, 0, 0, 0);
+    d.setDate(d.getDate() - ((d.getDay() + 1) % 7));
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  };
+  function wkRec() {
+    S.wk = S.wk || {};
+    const k = wkStamp();
+    const r = S.wk[k] || (S.wk[k] = { d: {}, q: {} });
+    const keys = Object.keys(S.wk).sort();
+    while (keys.length > 10) delete S.wk[keys.shift()];
+    return r;
+  }
+  function wkDone(id, on) { const r = wkRec(); if (on) r.d[id] = 1; else delete r.d[id]; }
+  function wkQuiz(id, p) { const r = wkRec(); r.q[id] = Math.max(r.q[id] || 0, p || 0); }
 
   const subj = id => SUBJECTS.find(s => s.id === id) || SUBJECTS[0];
   const filesOf = id => FILES.filter(f => f.subject === id);
@@ -587,7 +606,8 @@
 
     const btn = $('#doneBtn');
     btn.onclick = () => {
-      if (S.done[f.id]) delete S.done[f.id]; else S.done[f.id] = 1;
+      if (S.done[f.id]) { delete S.done[f.id]; wkDone(f.id, false); }
+      else { S.done[f.id] = 1; wkDone(f.id, true); }
       save(); renderLesson();
     };
 
@@ -969,7 +989,7 @@
       if (mode === 'all') rec.best = Math.max(rec.best || 0, p);
       else rec.best10 = Math.max(rec.best10 || 0, p);
       rec.last = p; rec.n = (rec.n || 0) + 1;
-      S.quiz[f.id] = rec; save();
+      S.quiz[f.id] = rec; wkQuiz(f.id, rec.best || rec.quick || 0); save();
       const fullLine = rec.best ? `<div class="lbl">أعلى نتيجة في الاختبار الكامل: ${ar(rec.best)}%</div>` : '';
       const tenLine = rec.best10 ? `<div class="lbl">أعلى نتيجة في العشرة أسئلة: ${ar(rec.best10)}%</div>` : '';
       host.innerHTML = `<div class="qcard scorecard">
@@ -1099,7 +1119,7 @@
         const p = Math.round(score / Q.length * 100);
         const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
         rec.quick = Math.max(rec.quick || 0, p);
-        S.quiz[f.id] = rec; save();
+        S.quiz[f.id] = rec; wkQuiz(f.id, rec.best || rec.quick || 0); save();
         host.innerHTML = `<div class="qk-score"><b><bdi dir="ltr">${ar(score)}/${ar(Q.length)}</bdi></b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
           <button class="btn ghost" id="qkAgain" style="width:100%;margin-top:10px">أعِد الكويز السريع</button>`;
         document.getElementById('qkAgain').onclick = () => { i = 0; score = 0; paint(); };

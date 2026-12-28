@@ -1,4 +1,4 @@
-/* مسار · «نبض» — المسابقات: ترتيب حقيقي من progress المستخدمين في Firestore */
+/* مسار · «نبض» — المسابقات: تحدي أسبوعي حقيقي من نشاط الأسبوع في Firestore */
 (function () {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
@@ -13,73 +13,129 @@
     d.id = 'nh-dock';
     d.innerHTML = '<a href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/></svg>الرئيسية</a>'
       + '<a href="catalog.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg>المواد</a>'
-      + '<button type="button" data-soon="الشات"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 14a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/></svg>الشات</button>'
-      + '<a class="on" href="leaderboard.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg>مسابقات</a>'
+      + '<a href="chat.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 14a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/></svg>الشات</a>'
+      + '<a class="on" href="competitions.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg>مسابقات</a>'
       + '<a href="account.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>حسابي</a>';
     document.documentElement.appendChild(d);
   }
 
   function j(s) { try { return JSON.parse(s || '{}'); } catch (e) { return {}; } }
-
-  /* النقاط = ١٠ لكل محاضرة مخلّصة + أفضل نسبة كويز ÷ ١٠ + يوم مذاكرة × ٢ */
-  function points(prog) {
-    var v1 = j(prog['masar.v1']);
-    var done = v1.done ? Object.keys(v1.done).length : 0;
-    var q = v1.quiz || {}, best = 0;
-    Object.keys(q).forEach(function (k) { best += (q[k] && q[k].best) || 0; });
-    var days = v1.days ? Object.keys(v1.days).length : 0;
-    return Math.round(done * 10 + best / 10 + days * 2);
+  function ymd(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  function weekStart() {
+    var d = new Date(); d.setHours(0, 0, 0, 0);
+    d.setDate(d.getDate() - ((d.getDay() + 1) % 7)); /* السبت بداية الأسبوع */
+    return d;
   }
-  function detail(prog) {
+  var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  function dm(d) { return ar(d.getDate()) + ' ' + MON[d.getMonth()]; }
+
+  var WS = weekStart();
+  var WE = new Date(WS.getTime()); WE.setDate(WE.getDate() + 6);
+  var WKEY = ymd(WS);
+  var WI = Math.floor(WS.getTime() / 604800000);
+  var THEMES = [
+    { t: 'مين يخلص أكتر محاضرات الأسبوع ده', k: 'lec', u: 'محاضرة', h: 'كل محاضرة بتعلّمها «خلصتها» بتتحسب هنا مرة واحدة.' },
+    { t: 'مين يجيب أعلى متوسط في كويزات الأسبوع ده', k: 'quiz', u: '٪', h: 'متوسط أفضل نسبة كويز لكل محاضرة جرّبتها الأسبوع ده.' },
+    { t: 'مين يذاكر أكتر أيام الأسبوع ده', k: 'days', u: 'يوم', h: 'كل يوم بتفتح فيه مسار وتذاكر فيه بيتحسب يوم.' }
+  ];
+  var TH = THEMES[WI % 3];
+
+  /* أرقام الأسبوع من progress: محاضرات الأسبوع + أفضل كويز + أيام المذاكرة */
+  function weekOf(prog) {
     var v1 = j(prog['masar.v1']);
-    var done = v1.done ? Object.keys(v1.done).length : 0;
-    var q = v1.quiz || {}, n = Object.keys(q).length;
-    return { done: done, quizzes: n };
+    var w = (v1.wk || {})[WKEY] || {};
+    var lec = w.d ? Object.keys(w.d).length : 0;
+    var q = w.q || {}, sum = 0, n = 0;
+    Object.keys(q).forEach(function (k) { if (q[k] > 0) { sum += q[k]; n++; } });
+    var days = 0;
+    (v1.visits || []).forEach(function (d) { if (d >= WKEY && d <= ymd(WE)) days++; });
+    return { lec: lec, quiz: n ? Math.round(sum / n) : 0, qn: n, days: days, pts: lec * 10 + Math.round(sum / 10) + days * 2 };
   }
 
-  function empty(msg, cta) {
-    host.innerHTML = '<div class="lb-hero"><div class="lb-k">ترتيب حقيقي</div>'
-      + '<div class="lb-big">الترتيب<small>من تقدمك</small></div>'
-      + '<div class="lb-sub">الترتيب بيتحسب من تقدمك الفعلي: محاضرات مخلّصة + نتايج كويزات + أيام مذاكرة.</div></div>'
-      + '<div class="lb-empty"><b>' + msg + '</b>' + (cta || '') + '</div>';
+  function countdown() {
+    var end = new Date(WS.getTime()); end.setDate(end.getDate() + 7);
+    var ms = end - new Date();
+    if (ms < 0) ms = 0;
+    var d = Math.floor(ms / 86400000), h = Math.floor(ms % 86400000 / 3600000), m = Math.floor(ms % 3600000 / 60000);
+    return { d: d, h: h, m: m };
+  }
+
+  function hero(count, mine, rank) {
+    var cd = countdown();
+    return '<div class="cp-hero"><div class="cp-k">تحدي الأسبوع</div>'
+      + '<div class="cp-goal">' + esc(TH.t) + '</div>'
+      + '<div class="cp-week">من السبت ' + dm(WS) + ' لـ الجمعة ' + dm(WE) + '</div>'
+      + '<div class="cp-clock"><span><bdi dir="ltr">' + ar(cd.d) + '</bdi><i>يوم</i></span>'
+      + '<span><bdi dir="ltr">' + ar(cd.h) + '</bdi><i>ساعة</i></span>'
+      + '<span><bdi dir="ltr">' + ar(cd.m) + '</bdi><i>دقيقة</i></span>'
+      + '<em>فاضل للأسبوع يخلص</em></div>'
+      + '<div class="cp-stat">' + (count ? '<bdi dir="ltr">' + ar(count) + '</bdi> داخل التحدي' : 'التحدي لسه فاضي') + '</div>'
+      + (mine && rank ? '<div class="cp-me">مركزك <b><bdi dir="ltr">' + ar(rank) + '</bdi></b> · <bdi dir="ltr">' + ar(mine[TH.k]) + '</bdi> ' + TH.u + '</div>' : '')
+      + '</div>';
+  }
+
+  function note() {
+    return '<p class="cp-note">الترتيب بيتحسب من نشاط الأسبوع ده بس — ' + esc(TH.h) + ' الأرقام من تقدّم الطلاب على الموقع، والأسبوع بيبدأ من جديد كل سبت.</p>';
+  }
+
+  function gate(msg, cta) {
+    host.innerHTML = hero(0, null, 0)
+      + '<div class="cp-empty"><b>' + msg + '</b>' + (cta || '') + '</div>' + note();
   }
 
   function boot() {
     dock();
-    if (typeof firebase === 'undefined' || !firebase.firestore) { empty('الترتيب محتاج إنترنت'); return; }
+    if (typeof firebase === 'undefined' || !firebase.firestore) { gate('التحدي محتاج إنترنت'); return; }
     var auth = firebase.auth ? firebase.auth() : null;
     var me = auth && auth.currentUser ? auth.currentUser.uid : null;
     var db;
-    try { db = firebase.firestore(); } catch (e) { empty('الترتيب محتاج إنترنت'); return; }
+    try { db = firebase.firestore(); } catch (e) { gate('التحدي محتاج إنترنت'); return; }
 
     db.collection('users').limit(200).get().then(function (snap) {
       var rows = [];
       snap.forEach(function (d) {
         var u = d.data() || {};
-        var p = u.progress || {};
-        var pts = points(p);
-        if (!pts) return;
-        var dt = detail(p);
-        rows.push({ uid: d.id, name: u.name || u.username || 'طالب', pts: pts, done: dt.done, quizzes: dt.quizzes });
+        var w = weekOf(u.progress || {});
+        if (!w[TH.k] && !w.pts) return;
+        rows.push({ uid: d.id, name: u.name || u.username || 'طالب', w: w });
       });
-      rows.sort(function (a, b) { return b.pts - a.pts; });
-      if (!rows.length) { empty('لسه محدش جمع نقاط', '<p>خلص محاضرة أو كويز وهتلاقي اسمك هنا.</p>'); return; }
-      var mine = rows.filter(function (r) { return r.uid === me; })[0];
-      var top = rows.slice(0, 50);
-      host.innerHTML = '<div class="lb-hero"><div class="lb-k">المسابقات</div>'
-        + '<div class="lb-big">' + ar(rows.length) + '<small>طالب</small></div>'
-        + '<div class="lb-sub">' + (mine ? 'مركزك: ' + ar(rows.indexOf(mine) + 1) + ' · ' + ar(mine.pts) + ' نقطة' : 'سجّل دخولك عشان تدخل الترتيب') + '</div></div>'
-        + '<div class="lb-list">' + top.map(function (r, i) {
-          var rk = i + 1;
-          var cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
-          return '<div class="lb-row' + (r.uid === me ? ' me' : '') + '">'
-            + '<span class="lb-r ' + cls + '">' + ar(rk) + '</span>'
-            + '<span class="lb-n">' + esc(r.name) + '<small>' + ar(r.done) + ' محاضرة · ' + ar(r.quizzes) + ' كويز</small></span>'
-            + '<span class="lb-p">' + ar(r.pts) + '<i>نقطة</i></span></div>';
-        }).join('') + '</div>'
-        + '<p class="lb-note">النقاط: ١٠ لكل محاضرة مخلّصة، وأفضل نسبة كويز ÷ ١٠، ويومين لكل يوم مذاكرة.</p>';
+      rows.sort(function (a, b) { return b.w[TH.k] - a.w[TH.k] || b.w.pts - a.w.pts; });
+      var mine = null, rank = 0;
+      rows.forEach(function (r, i) { if (r.uid === me) { mine = r.w; rank = i + 1; } });
+
+      if (!rows.length) {
+        gate('محدش دخل التحدي الأسبوع ده لسه',
+          '<p>علّم محاضرة إنك خلصتها أو اعمل كويز، وهتلاقي اسمك في التحدي على طول.</p>'
+          + '<a class="cp-btn" href="catalog.html">ابدأ من المواد</a>');
+        return;
+      }
+
+      var list = rows.slice(0, 50).map(function (r, i) {
+        var rk = i + 1, cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
+        return '<div class="cp-row' + (r.uid === me ? ' me' : '') + '">'
+          + '<span class="cp-r ' + cls + '">' + ar(rk) + '</span>'
+          + '<span class="cp-n">' + esc(r.name) + '<small>' + ar(r.w.lec) + ' محاضرة · ' + ar(r.w.qn) + ' كويز · ' + ar(r.w.days) + ' يوم</small></span>'
+          + '<span class="cp-v"><bdi dir="ltr">' + ar(r.w[TH.k]) + '</bdi><i>' + TH.u + '</i></span></div>';
+      }).join('');
+
+      var meCard = '';
+      if (!me) {
+        meCard = '<div class="cp-join"><b>مش داخل التحدي</b><p>سجّل دخولك عشان تتسجل في تحدي الأسبوع وتشوف مركزك.</p>'
+          + '<a class="cp-btn" href="index.html#login">سجّل دخولك</a></div>';
+      } else if (mine && rank) {
+        meCard = '<div class="cp-join mine"><b>مركزك في التحدي</b><p><bdi dir="ltr">' + ar(mine[TH.k]) + '</bdi> ' + TH.u
+          + ' · ' + ar(mine.pts) + ' نقطة الأسبوع</p></div>';
+      } else {
+        meCard = '<div class="cp-join"><b>لسه ملكش نشاط الأسبوع ده</b><p>خلّص محاضرة واحدة وهتظهر في الترتيب.</p>'
+          + '<a class="cp-btn" href="catalog.html">افتح المواد</a></div>';
+      }
+
+      host.innerHTML = hero(rows.length, mine, rank)
+        + meCard
+        + '<div class="cp-list-h">الترتيب — الأسبوع ده</div>'
+        + '<div class="cp-list">' + list + '</div>' + note();
     })['catch'](function () {
-      empty('مش قادر أجيب الترتيب', '<p>اتأكد من النت وارجع تاني.</p>');
+      gate('مش قادر أجيب التحدي', '<p>اتأكد من النت وارجع تاني.</p>');
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 700); });

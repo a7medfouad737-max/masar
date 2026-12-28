@@ -1,0 +1,40 @@
+/* مسار · «نبض» — شاشة الدخول/إنشاء الحساب (البوابة اللي بيعملها auth.js) */
+html[data-look="nabd"] .auth-gate{
+  background:radial-gradient(120% 80% at 80% 0%, #EDE7FF 0%, #F6F5FB 45%, #F1EEFC 100%)!important;
+  font-family:'Tajawal','Noto Sans Arabic',system-ui,sans-serif!important;
+  padding:22px 16px!important;align-items:center!important}
+html[data-look="nabd"] .auth-card{
+  background:#fff!important;border:1px solid #EAE5F8!important;border-radius:26px!important;
+  box-shadow:0 20px 48px rgba(60,40,140,.14)!important;padding:24px 20px 18px!important;max-width:352px!important}
+html[data-look="nabd"] .auth-mark{
+  width:56px!important;height:56px!important;border-radius:19px!important;margin:0 auto 10px!important;
+  background:linear-gradient(140deg,#5B3BFF,#8A63FF)!important;color:#fff!important;font-size:26px!important;
+  box-shadow:0 10px 24px rgba(91,59,255,.30)!important}
+html[data-look="nabd"] .auth-title{font-size:23px!important;font-weight:800!important;color:#1E1B4B!important;margin:0 0 6px!important}
+html[data-look="nabd"] .auth-lead{font-size:12.5px!important;font-weight:600!important;color:#6E6E8C!important;
+  line-height:1.9!important;margin:0 0 16px!important}
+html[data-look="nabd"] .auth-f{margin-bottom:11px!important}
+html[data-look="nabd"] .auth-f>span{font-size:12px!important;font-weight:700!important;color:#3B3B60!important;margin-bottom:6px!important}
+html[data-look="nabd"] .auth-f input{
+  border:1px solid #E4DFF4!important;border-radius:14px!important;background:#F7F5FD!important;
+  padding:12px 13px!important;font-size:14px!important;color:#1E1B4B!important}
+html[data-look="nabd"] .auth-f input::placeholder{color:#A9A6C2}
+html[data-look="nabd"] .auth-f input:focus{outline:2px solid #5B3BFF!important;outline-offset:1px!important;background:#fff!important}
+html[data-look="nabd"] .auth-g>span{font-size:12px!important;font-weight:700!important;color:#3B3B60!important}
+html[data-look="nabd"] .auth-gb{gap:8px!important}
+html[data-look="nabd"] .auth-gbtn{
+  border:1px solid #E4DFF4!important;border-radius:13px!important;background:#F7F5FD!important;
+  color:#6E6E8C!important;font-size:13px!important;font-weight:700!important;padding:11px 0!important;box-shadow:none!important}
+html[data-look="nabd"] .auth-gbtn.on{background:#EEE9FF!important;border-color:#5B3BFF!important;color:#4B2BD0!important}
+html[data-look="nabd"] .auth-go{
+  background:linear-gradient(135deg,#5B3BFF,#7C5CFF)!important;border:0!important;border-radius:16px!important;
+  box-shadow:0 10px 24px rgba(91,59,255,.26)!important;font-size:15px!important;font-weight:800!important;
+  padding:14px 0!important;color:#fff!important}
+html[data-look="nabd"] .auth-go:active{transform:none!important;box-shadow:0 6px 16px rgba(91,59,255,.24)!important}
+html[data-look="nabd"] .auth-err{color:#C0392B!important;font-weight:700!important}
+html[data-look="nabd"] .auth-switch{color:#5B3BFF!important;text-decoration:none!important;font-weight:800!important;
+  font-size:12.5px!important;margin-top:10px!important;padding:10px!important;border-radius:12px!important}
+html[data-look="nabd"] .auth-note{font-size:11px!important;color:#8A88A8!important;line-height:1.9!important}
+/* مودال الإشعارات ميظهرش فوق شاشة الدخول */
+html[data-look="nabd"].auth-locked .push-modal,
+html[data-look="nabd"].auth-locked .push-fallback{display:none!important}

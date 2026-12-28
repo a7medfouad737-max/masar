@@ -1,28 +1,37 @@
-/* مسار · «نبض» — المتصدرين */
-html[data-look="nabd"] body[data-page="comp"]{padding-top:0!important}
-html[data-look="nabd"] body[data-page="comp"] .wrap{padding:0 18px 130px!important}
-html[data-look="nabd"] .lb-top{display:flex;align-items:center;gap:10px;padding:16px 0 6px}
-html[data-look="nabd"] .lb-back{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--n-line);display:grid;place-items:center;text-decoration:none}
-html[data-look="nabd"] .lb-chip{background:#EDE9FF;color:#4B3BFF;font-size:13px;font-weight:700;border-radius:99px;padding:8px 15px}
-html[data-look="nabd"] .lb-sp{flex:1}
-html[data-look="nabd"] .lb-hero{margin-top:10px;border-radius:22px;padding:20px;color:#fff;background:linear-gradient(140deg,#4B3BFF,#7C4DFF 58%,#8B5CFF);position:relative;overflow:hidden}
-html[data-look="nabd"] .lb-hero::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.14);top:-64px;left:-46px}
-html[data-look="nabd"] .lb-k{font-size:12px;font-weight:600;color:rgba(255,255,255,.88)}
-html[data-look="nabd"] .lb-big{font-family:'Rubik';font-size:34px;font-weight:600;margin-top:6px;line-height:1.1}
-html[data-look="nabd"] .lb-big small{font-size:14px;font-weight:500;margin-inline-start:7px;color:rgba(255,255,255,.85)}
-html[data-look="nabd"] .lb-sub{font-size:11.5px;color:rgba(255,255,255,.86);margin-top:6px;line-height:1.7}
-html[data-look="nabd"] .lb-list{margin-top:16px;display:flex;flex-direction:column;gap:8px}
-html[data-look="nabd"] .lb-row{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--n-line);border-radius:16px;padding:12px 14px}
-html[data-look="nabd"] .lb-row.me{border-color:#C9BEFF;background:#FBFAFF}
-html[data-look="nabd"] .lb-r{flex:none;width:30px;height:30px;border-radius:10px;background:#F3F1FB;color:#6E6E8C;display:grid;place-items:center;font-size:12px;font-weight:700}
-html[data-look="nabd"] .lb-r.g{background:#FFF4D6;color:#B98A16}
-html[data-look="nabd"] .lb-r.s{background:#F0F1F6;color:#6E6E8C}
-html[data-look="nabd"] .lb-r.b{background:#FBEDE3;color:#B4703A}
-html[data-look="nabd"] .lb-n{flex:1;min-width:0;font-size:13px;font-weight:600;color:var(--n-ink);line-height:1.5}
-html[data-look="nabd"] .lb-n small{display:block;font-size:10.5px;font-weight:500;color:var(--n-soft);margin-top:2px}
-html[data-look="nabd"] .lb-p{flex:none;font-family:'Rubik';font-size:15px;font-weight:600;color:#4B3BFF;text-align:center}
-html[data-look="nabd"] .lb-p i{display:block;font-style:normal;font-size:9.5px;font-weight:500;color:#9A9AB4;font-family:'IBM Plex Sans Arabic',sans-serif}
-html[data-look="nabd"] .lb-empty{margin-top:16px;background:#fff;border:1px solid var(--n-line);border-radius:18px;padding:20px;text-align:center}
-html[data-look="nabd"] .lb-empty b{font-size:14px;color:var(--n-ink)}
-html[data-look="nabd"] .lb-empty p{font-size:12px;color:#6E6E8C;margin:6px 0 0;line-height:1.8}
-html[data-look="nabd"] .lb-note{font-size:11px;color:#8A8AA6;line-height:1.8;margin:14px 4px 0}
+/* مسار · «نبض» — المسابقات: تحدي الأسبوع */
+.cp-hero{background:linear-gradient(140deg,#5B3BFF,#7C5CFF 55%,#9A6BFF);border-radius:24px;padding:20px 18px 18px;
+  color:#fff;box-shadow:0 14px 34px rgba(91,59,255,.28)}
+.cp-k{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:#E4DCFF}
+.cp-goal{font-size:19px;font-weight:800;line-height:1.6;margin:8px 0 6px}
+.cp-week{font-size:12px;font-weight:600;color:#DCD3FF}
+.cp-clock{display:flex;align-items:center;gap:8px;margin:14px 0 0;flex-wrap:wrap}
+.cp-clock span{background:rgba(255,255,255,.16);border-radius:12px;padding:7px 10px;text-align:center;min-width:52px}
+.cp-clock span bdi{display:block;font-size:17px;font-weight:800;line-height:1.2}
+.cp-clock span i{display:block;font-size:10px;font-style:normal;color:#E7E0FF;margin-top:2px}
+.cp-clock em{font-style:normal;font-size:11px;color:#DCD3FF;font-weight:600}
+.cp-stat{margin-top:12px;font-size:12px;font-weight:700;color:#EFE9FF}
+.cp-me{margin-top:8px;display:inline-block;background:rgba(255,255,255,.18);border-radius:12px;padding:8px 12px;font-size:12.5px;font-weight:700}
+.cp-me b{font-size:14px}
+
+.cp-join{background:#fff;border:1px solid #ECE8F8;border-radius:20px;padding:16px;margin-top:14px;box-shadow:0 6px 20px rgba(35,35,91,.06)}
+.cp-join b{display:block;font-size:14px;color:#1E1B4B;margin-bottom:4px}
+.cp-join p{margin:0;font-size:12.5px;font-weight:600;color:#6E6E8C;line-height:1.8}
+.cp-join.mine{background:linear-gradient(135deg,#F4F1FF,#FFF);border-color:#DCD3FF}
+.cp-btn{display:inline-block;margin-top:12px;background:#5B3BFF;color:#fff;text-decoration:none;
+  border-radius:14px;padding:11px 18px;font-size:13px;font-weight:800}
+.cp-empty{background:#fff;border:1px dashed #DCD3FF;border-radius:20px;padding:18px;margin-top:14px;text-align:center}
+.cp-empty b{display:block;font-size:14px;color:#1E1B4B;margin-bottom:6px}
+.cp-empty p{margin:0;font-size:12.5px;font-weight:600;color:#6E6E8C;line-height:1.85}
+.cp-list-h{font-size:12.5px;font-weight:800;color:#1E1B4B;margin:18px 0 8px}
+.cp-list{display:flex;flex-direction:column;gap:8px}
+.cp-row{display:flex;align-items:center;gap:11px;background:#fff;border:1px solid #EFECF9;border-radius:18px;padding:12px 13px}
+.cp-row.me{border-color:#5B3BFF;background:linear-gradient(135deg,#F6F3FF,#fff)}
+.cp-r{flex:0 0 30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  font-size:12.5px;font-weight:800;background:#F1EEFB;color:#6E6E8C}
+.cp-r.g{background:#FFF3CC;color:#8A6A00}.cp-r.s{background:#EFEFF4;color:#5A5A6E}.cp-r.b{background:#FBEDE4;color:#8A4B22}
+.cp-n{flex:1 1 auto;min-width:0;font-size:13.5px;font-weight:700;color:#1E1B4B;display:flex;flex-direction:column;gap:3px}
+.cp-n small{font-size:11px;font-weight:600;color:#8A88A8}
+.cp-v{flex:0 0 auto;text-align:center}
+.cp-v bdi{display:block;font-size:16px;font-weight:800;color:#5B3BFF}
+.cp-v i{display:block;font-size:10px;font-style:normal;color:#8A88A8;margin-top:1px}
+.cp-note{margin:16px 0 4px;font-size:11.5px;font-weight:600;color:#8A88A8;line-height:1.85}
