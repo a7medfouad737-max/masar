@@ -57,7 +57,7 @@
       return '<div class="mmi-br" data-bi="' + bi + '">'
         + '<div class="mmi-h" role="button" tabindex="0"><span class="n">' + ar(bi + 1) + '</span>'
         + '<b>' + esc(b.title || '') + '</b>'
-        + '<span class="c">' + ar(got) + '/' + ar(items.length) + '</span><span class="x">−</span></div>'
+        + '<span class="c"><bdi dir="ltr">' + ar(got) + '/' + ar(items.length) + '</bdi></span><span class="x">−</span></div>'
         + '<div class="mmi-items">' + items.map(function (t, i) {
           var on = !!seen[bi + ':' + i];
           return '<div class="mmi-it' + (on ? ' on' : '') + '" data-k="' + bi + ':' + i + '">'
@@ -67,7 +67,7 @@
     }).join('');
 
     host.innerHTML = '<div class="mmi-zoom"><button type="button" id="mmiOut" aria-label="تصغير">−</button>'
-      + '<span id="mmiPct">١٠٠٪</span><button type="button" id="mmiIn" aria-label="تكبير">+</button></div>'
+      + '<span id="mmiPct"><bdi dir="ltr">١٠٠٪</bdi></span><button type="button" id="mmiIn" aria-label="تكبير">+</button></div>'
       + '<div class="mmi-stage"><div class="mmi-canvas" id="mmiCanvas">'
       + '<div class="mmi-center">' + esc(m.center || 'الخريطة') + '</div>' + branches + '</div></div>'
       + '<div class="mmi-bar"><span id="mmiCount">' + ar(done) + ' من ' + ar(total) + '</span>'
@@ -105,7 +105,7 @@
         if (br) {
           var its = br.querySelectorAll('.mmi-it'), g = 0;
           its.forEach(function (x) { if (x.classList.contains('on')) g++; });
-          br.querySelector('.c').textContent = ar(g) + '/' + ar(its.length);
+          br.querySelector('.c').innerHTML = '<bdi dir="ltr">' + ar(g) + '/' + ar(its.length) + '</bdi>';
         }
         recount();
       };
@@ -117,7 +117,7 @@
       var c = host.querySelector('#mmiCanvas');
       if (c) c.style.transform = 'scale(' + scale + ')';
       var p = host.querySelector('#mmiPct');
-      if (p) p.textContent = ar(Math.round(scale * 100)) + '٪';
+      if (p) p.innerHTML = '<bdi dir="ltr">' + ar(Math.round(scale * 100)) + '٪</bdi>';
     }
     host.querySelector('#mmiIn').onclick = function () { setScale(scale + 0.15); };
     host.querySelector('#mmiOut').onclick = function () { setScale(scale - 0.15); };

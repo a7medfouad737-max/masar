@@ -1,6 +1,0 @@
-name = "masar-ask"
-main = "ask-worker.js"
-compatibility_date = "2026-01-01"
-
-[vars]
-MODEL = "gemini-2.5-flash"

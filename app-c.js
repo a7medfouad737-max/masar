@@ -2436,10 +2436,36 @@ document.addEventListener('click', function (e) {
     });
     var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
     var to = setTimeout(function () { if (ctl) ctl.abort(); }, PROXY.timeout);
+    var lang = (/^(rights|quality)$/.test(res[0].e.subj) ? 'ar' : 'en');
+
+    /* المفتاح المقيّد بالـreferrer: نداء مباشر لـGemini من غير أي وسيط */
+    if (window.MASAR_GEMINI_KEY) {
+      var txt = 'أنت «مسار»، مساعد مذاكرة لطالب تمريض. جاوب بس من المقاطع اللي تحت، ومتألّفش حاجة مش موجودة فيها.\n'
+        + 'لو الإجابة مش في المقاطع، اكتب: «مش لاقي ده في الشرح» وبس.\n'
+        + 'اكتب الإجابة بال' + (lang === 'ar' ? 'عربية' : 'إنجليزية') + '، في ٣ سطور أو أقل، وبعدين سطر يبدأ بـ«إضافي:» لو فيه تفصيلة تستاهل.\n'
+        + 'متحطش مقدمات ولا تعرّف بنفسك.\n\nالسؤال: ' + q + '\n\nالمقاطع:\n'
+        + passages.map(function (p, i) { return '[' + (i + 1) + '] ' + (p.s || '') + ' — ' + (p.t || '') + ' (' + (p.ty || '') + ')\nEN: ' + (p.en || '') + '\nAR: ' + (p.ar || ''); }).join('\n\n');
+      var model = window.MASAR_GEMINI_MODEL || 'gemini-2.5-flash';
+      fetch('https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': window.MASAR_GEMINI_KEY },
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: txt }] }], generationConfig: { temperature: 0.3, maxOutputTokens: 500 } }),
+        signal: ctl ? ctl.signal : undefined
+      }).then(function (r) { return r.json(); })
+        .then(function (d) {
+          clearTimeout(to);
+          var parts = (d && d.candidates && d.candidates[0] && d.candidates[0].content && d.candidates[0].content.parts) || [];
+          var answer = parts.map(function (p) { return p.text || ''; }).join('').trim();
+          if (!answer) { drop(); return; }
+          render(answer);
+        })['catch'](function () { clearTimeout(to); drop(); });
+      return;
+    }
+
     fetch(PROXY.url, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify({ token: PROXY.token || undefined, device: deviceId(), q: q, lang: (/^(rights|quality)$/.test(res[0].e.subj) ? 'ar' : 'en'), passages: passages }),
+      body: JSON.stringify({ token: PROXY.token || undefined, device: deviceId(), q: q, lang: lang, passages: passages }),
       signal: ctl ? ctl.signal : undefined
     }).then(function (r) { return r.json(); })
       .then(function (d) {

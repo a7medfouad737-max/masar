@@ -624,3 +624,5 @@ html[data-look="nabd"] .ask-in button{min-width:70px!important;border:0!importan
 html[data-look="nabd"] .ask-in input{min-width:0!important;flex:1 1 auto!important}
 html[data-look="nabd"] .ask-in button{flex:0 0 auto!important;font-size:13px!important;font-weight:700!important;color:#fff!important;
   padding:0 18px!important;min-width:76px!important;height:46px!important;line-height:46px!important;white-space:nowrap!important}
+html[data-look="nabd"] .ask-panel{padding-bottom:0!important}
+html[data-look="nabd"] .ask-in{padding-bottom:16px!important}
