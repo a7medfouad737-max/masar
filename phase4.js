@@ -17,24 +17,30 @@
     if (!('serviceWorker' in navigator)) return;
     if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
-      try { reg.update(); } catch (e) { }
+      /* البطاقة تظهر بس لما يكون فيه worker مستني فعلاً — مش مع كل تحميل */
+      if (reg.waiting && navigator.serviceWorker.controller) toastUpdate(reg);
       reg.addEventListener('updatefound', () => {
         const nw = reg.installing;
         if (!nw) return;
         nw.addEventListener('statechange', () => {
-          if (nw.state === 'installed' && navigator.serviceWorker.controller) toastUpdate(reg);
+          /* لو الـSW الجديد بقى waiting (مش اتفحص على طول) وقتها بس نبلّغ */
+          if (nw.state === 'installed' && reg.waiting && navigator.serviceWorker.controller) toastUpdate(reg);
         });
       });
     }).catch(() => {});
   }
   function toastUpdate(reg) {
     if ($('#swToast')) return;
+    /* مرة واحدة في الجلسة */
+    try { if (sessionStorage.getItem('masar.swToasted') === '1') return; sessionStorage.setItem('masar.swToasted', '1'); } catch (e) { }
     const d = document.createElement('div');
     d.id = 'swToast';
     d.className = 'sw-toast';
     d.innerHTML = `<span>فيه إصدار جديد من الموقع</span><button id="swGo">حدّث</button>`;
     document.documentElement.appendChild(d);
     $('#swGo').onclick = () => {
+      try { sessionStorage.removeItem('masar.swToasted'); } catch (e) { }
+      d.remove();
       if (reg.waiting) reg.waiting.postMessage('skip-waiting');
       setTimeout(() => location.reload(), 400);
     };

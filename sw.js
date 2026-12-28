@@ -170,8 +170,9 @@ async function warm() {
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const keys = await caches.keys();
-    /* كاش التنبيهات (masar-notify) ميتلمسش — تذكيرات الامتحانات بتعيش فيه */
-    await Promise.all(keys.filter(k => k !== VER && k.indexOf('masar-notify') !== 0).map(k => caches.delete(k)));
+    /* نمسح بس كاشات مسار القديمة — مش كاش أي تطبيق تاني على نفس الدومين،
+       وكاش التنبيهات (masar-notify) ميتلمسش */
+    await Promise.all(keys.filter(k => k !== VER && k.indexOf('masar-') === 0 && k.indexOf('masar-notify') !== 0).map(k => caches.delete(k)));
     await self.clients.claim();
     warm();                     /* من غير await — بيشتغل في الخلفية */
   })());
@@ -189,7 +190,7 @@ self.addEventListener('fetch', e => {
     e.respondWith((async () => {
       try {
         const fresh = await fetch(req);
-        const c = await caches.open(VER); c.put(req, fresh.clone());
+        if (fresh && fresh.ok) { const c = await caches.open(VER); c.put(req, fresh.clone()).catch(function () { }); }
         return fresh;
       } catch (err) {
         const c2 = await caches.open(VER);
