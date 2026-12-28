@@ -621,3 +621,6 @@ html[data-look="nabd"] .ask-none{background:#FFF9EC!important;border:1px dashed 
   font:600 12.5px 'IBM Plex Sans Arabic',sans-serif!important;padding:13px!important;color:#8A6A20!important}
 html[data-look="nabd"] .ask-in input{border:1px solid #E7E5F2!important;box-shadow:none!important;outline:0!important}
 html[data-look="nabd"] .ask-in button{min-width:70px!important;border:0!important;box-shadow:none!important;height:44px}
+html[data-look="nabd"] .ask-in input{min-width:0!important;flex:1 1 auto!important}
+html[data-look="nabd"] .ask-in button{flex:0 0 auto!important;font-size:13px!important;font-weight:700!important;color:#fff!important;
+  padding:0 18px!important;min-width:76px!important;height:46px!important;line-height:46px!important;white-space:nowrap!important}

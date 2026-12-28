@@ -29,7 +29,9 @@
     host.innerHTML = '<div class="nf-hero"><div class="nf-k">مراجعة بالكروت</div>'
       + '<div class="nf-big">' + ar(total) + '<small>كارت</small></div>'
       + '<div class="nf-sub">اختار المادة وابدأ — الكارت اللي تنساه بيرجع بعد يوم.</div></div>'
-      + '<div class="nf-list">' + S.map(function (s) {
+      + '<div class="nf-list">' + S.filter(function (s) {
+        return T.filter(function (t) { return t.s === s.id; }).length > 0;
+      }).map(function (s) {
         var n = T.filter(function (t) { return t.s === s.id; }).length;
         return '<a class="nf-row" href="flashcards.html?subject=' + s.id + '">'
           + '<span class="nf-n">' + ar(n) + '</span>'

@@ -22,3 +22,11 @@ html[data-look="nabd"] .mmi-br{background:#fff!important;border:1px solid var(--
 html[data-look="nabd"] .mmi-t{color:var(--n-ink)!important;font-weight:700!important}
 html[data-look="nabd"] .mmi-it{color:#3B3B60!important;font-weight:600!important;border-color:#EFEDF7!important}
 html[data-look="nabd"] .mmi-canvas{border-radius:18px!important}
+html[data-look="nabd"] .mmi-center{background:#4B3BFF!important;border:0!important;border-radius:16px!important;color:#fff!important;
+  font-weight:700!important;padding:14px 16px!important;box-shadow:none!important}
+html[data-look="nabd"] .mmi-h{background:#EDE9FF!important;border:0!important;border-radius:14px!important}
+html[data-look="nabd"] .mmi-h .n{background:#4B3BFF!important;color:#fff!important}
+html[data-look="nabd"] .mmi-h b{color:#22223C!important;font-weight:700!important}
+html[data-look="nabd"] .mmi-h .c{color:#6E6E8C!important}
+html[data-look="nabd"] .mmi-br.closed .mmi-h{background:#F4F2FB!important}
+html[data-look="nabd"] .mmi-items .mmi-it{color:#3B3B60!important}
