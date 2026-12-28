@@ -18,7 +18,9 @@
     var hdr = document.querySelector('#chrome .hdr'); if (hdr) hdr.style.display = 'none';
     var old = document.getElementById('dock'); if (old) old.style.display = 'none';
 
-    var cards = SUBJECTS.map(function (s) {
+    var _ord = (typeof window.MASAR_SORT_SUBJECTS === 'function') ? window.MASAR_SORT_SUBJECTS(SUBJECTS) : SUBJECTS;
+    var _isDone = function (s) { return typeof window.MASAR_SUBJECT_DONE === 'function' && window.MASAR_SUBJECT_DONE(s.id); };
+    function subCard(s) {
       var ps = (C.perSubject && C.perSubject[s.id]) || {};
       var fs = FILES.filter(function (f) { return f.subject === s.id && f.part === 'lectures'; });
       if (!fs.length) fs = FILES.filter(function (f) { return f.subject === s.id; });
@@ -43,7 +45,9 @@
         + '<div class="nc-bar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
         + '<div class="nc-pct"><bdi dir="ltr">' + ar(dn) + '</bdi> من <bdi dir="ltr">' + ar(fs.length) + '</bdi> محاضرة</div>'
         + '</a>';
-    }).join('');
+    }
+    var cards = _ord.filter(function (s) { return !_isDone(s); }).map(subCard).join('');
+    var doneCards = _ord.filter(_isDone).map(subCard).join('');
 
     var host = document.createElement('div');
     host.className = 'nc';

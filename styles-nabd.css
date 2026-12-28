@@ -652,3 +652,8 @@ html[data-look="nabd"] body[data-page="start"] ~ .ask-fab,
 html[data-look="nabd"] body[data-page="chat"] ~ .ask-fab{display:none!important}
 /* الرئيسية فيها كارت «اسأل مسار» أصلاً — مفيش زر عائم فوق البلاطات */
 html[data-look="nabd"] body[data-page="home"] ~ .ask-fab{display:none!important}
+
+/* شارة «خلص» للمواد اللي امتحانها خلص */
+html[data-look="nabd"] #strip .chip-sub .cp-done,
+html[data-look="nabd"] .cp-done{background:#EAF7F1!important;color:#0E8F6A!important;border:0!important;
+  border-radius:99px!important;font-size:10px!important;font-weight:800!important;padding:3px 8px!important}

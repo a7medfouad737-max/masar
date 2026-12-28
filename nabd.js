@@ -35,8 +35,13 @@
 
     var S = store(), sess = session();
     S.done = S.done || {}; S.quiz = S.quiz || {};
-    var doneIds = Object.keys(S.done);
-    var done = doneIds.length, total = FILES.length;
+    var isFin = function (id) { return typeof window.MASAR_SUBJECT_DONE === 'function' && window.MASAR_SUBJECT_DONE(id); };
+    var actFiles = FILES.filter(function (f) { return !isFin(f.subject); });
+    var doneIds = Object.keys(S.done).filter(function (id) {
+      var f = FILES.filter(function (x) { return x.id === id; })[0];
+      return !f || !isFin(f.subject);
+    });
+    var done = doneIds.length, total = actFiles.length;
     var level = Math.floor(done / 8) + 1;
     var name = (sess.name || sess.displayName || 'أحمد').trim().split(/\s+/)[0];
     var C = (typeof window.MASAR_RECOUNT === 'function' ? window.MASAR_RECOUNT() : window.MASAR_COUNTS) || {};
@@ -63,8 +68,8 @@
     });
 
     /* ---- كمّل من هنا: آخر محاضرة فتحتها، وإلا أول محطة في «مسار النهاردة» (نفس المصدر) ---- */
-    var lastId = (S.last && FILES.some(function (f) { return f.id === S.last && !S.done[f.id]; })) ? S.last
-      : (firstStation || FILES.filter(function (f) { return !S.done[f.id]; })[0] || FILES[0]).id;
+    var lastId = (S.last && FILES.some(function (f) { return f.id === S.last && !S.done[f.id] && !isFin(f.subject); })) ? S.last
+      : (firstStation || actFiles.filter(function (f) { return !S.done[f.id]; })[0] || actFiles[0] || FILES[0]).id;
     var lf = FILES.filter(function (f) { return f.id === lastId; })[0];
     var lsub = SUBJECTS.filter(function (s) { return s.id === lf.subject; })[0] || SUBJECTS[0];
     var qz = (S.quiz || {})[lf.id] || null;
@@ -87,16 +92,19 @@
     }
 
     /* ---- موادك ---- */
-    var subsHTML = SUBJECTS.map(function (s) {
+    var _subsOrdered = (typeof window.MASAR_SORT_SUBJECTS === 'function') ? window.MASAR_SORT_SUBJECTS(SUBJECTS) : SUBJECTS;
+    var subsHTML = _subsOrdered.filter(function (s) { return !isFin(s.id); }).map(function (s) {
       var fs = FILES.filter(function (f) { return f.subject === s.id; });
       var dn = fs.filter(function (f) { return S.done[f.id]; }).length;
       var pct = fs.length ? Math.round(dn / fs.length * 100) : 0;
       var qn = (C.perSubject && C.perSubject[s.id] && C.perSubject[s.id].questions) || 0;
       var exd = '';
-      if (typeof window.MASAR_EXAM_OF === 'function') {
-        var e = window.MASAR_EXAM_OF(s.id);
-        if (e) {
-          var dp = String(e.start).slice(0, 10).split('-');
+      if (typeof window.MASAR_SUBJECT_DONE === 'function' && window.MASAR_SUBJECT_DONE(s.id)) {
+        exd = 'خلص';
+      } else if (typeof window.MASAR_EXAM_OF_SUBJECT === 'function') {
+        var e2 = window.MASAR_EXAM_OF_SUBJECT(s.id);
+        if (e2) {
+          var dp = String(e2.start).slice(0, 10).split('-');
           exd = 'امتحان ' + ar(+dp[2]) + ' ' + MO[+dp[1] - 1];
         }
       }
@@ -110,7 +118,7 @@
 
     /* ---- مسار النهاردة: أقرب ٣ محطات حقيقية (أقرب امتحان الأول، وأول محاضرة لسه ما خلصتهاش) ---- */
     var stations = [];
-    order.forEach(function (s) {
+    order.filter(function (s) { return !isFin(s.id); }).forEach(function (s) {
       if (stations.length >= 3) return;
       var f = FILES.filter(function (x) { return x.subject === s.id && !S.done[x.id]; })[0];
       if (f) stations.push({ f: f, s: s });
@@ -133,6 +141,10 @@
       var N = window.MASAR_NEW;
       if (!N || !N.items || !N.items.length) return '';
       var t = new Date(); t.setHours(0, 0, 0, 0);
+      function dShort(iso) {
+        var d = new Date(iso + 'T00:00:00');
+        return ar(d.getDate()) + ' ' + MO[d.getMonth()];
+      }
       function rel(iso) {
         var d = new Date(iso + 'T00:00:00');
         var n = Math.round((t - d) / 86400000);
@@ -150,7 +162,7 @@
         return '<a class="a-new-row" href="' + esc(it.href) + '">'
           + '<span class="ic2">' + (it.q && !it.c ? '؟' : 'م') + '</span>'
           + '<span class="tx2"><b>' + esc(it.title) + '</b><small>' + m.join(' · ') + '</small></span>'
-          + '<span class="d2">' + rel(it.d) + '</span></a>';
+          + '<span class="d2">' + dShort(it.d) + '</span></a>';
       }).join('');
       return '<div class="a-new"><div class="a-new-h"><b>الجديد</b><a href="new.html">كل الجديد</a></div>'
         + rows

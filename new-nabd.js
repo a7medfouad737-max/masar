@@ -31,6 +31,10 @@
     if (days < 11) return 'من ' + ar(days) + ' أيام';
     return 'من ' + ar(days) + ' يوم';
   }
+  function dShort(iso) {
+    var d = new Date(iso + 'T00:00:00');
+    return ar(d.getDate()) + ' ' + MO[d.getMonth()];
+  }
   function dLabel(iso) {
     var d = new Date(iso + 'T00:00:00');
     return ar(d.getDate()) + ' ' + MO[d.getMonth()] + ' ' + ar(d.getFullYear());
@@ -57,7 +61,7 @@
     return '<a class="nw-row" href="' + esc(it.href) + '">'
       + '<span class="nw-ic">' + kind(it) + '</span>'
       + '<span class="nw-tx"><b>' + esc(it.title) + '</b>' + meta(it) + '</span>'
-      + '<span class="nw-d">' + rel(it.d) + '</span></a>';
+      + '<span class="nw-d">' + dShort(it.d) + '</span></a>';
   }
 
   function paint() {
@@ -68,6 +72,9 @@
     }
     var subs = [];
     items.forEach(function (i) { if (subs.indexOf(i.s) < 0) subs.push(i.s); });
+    if (typeof window.MASAR_SORT_SUBJECTS === 'function') {
+      subs = window.MASAR_SORT_SUBJECTS(subs.map(function (id) { return { id: id }; })).map(function (x) { return x.id; });
+    }
     var chips = '<div class="nw-chips"><button type="button" class="' + (filter === '' ? 'on' : '') + '" data-f="">الكل</button>'
       + subs.map(function (s) {
         var nm = (items.filter(function (i) { return i.s === s; })[0] || {}).sn || s;

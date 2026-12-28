@@ -70,3 +70,12 @@ html[data-look="nabd"] .sm-go{background:#F1EEFF!important;color:#4B3BFF!importa
 html[data-look="nabd"] .tp-t{color:#14142B!important;font-size:14.5px!important;font-weight:800!important}
 html[data-look="nabd"] .tp-n,html[data-look="nabd"] .tp-h{color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important}
 html[data-look="nabd"] .links a{color:#4B3BFF!important;font-size:12px!important;font-weight:700!important}
+
+/* إخفاء ديكور الورق المقصوص */
+html[data-look="nabd"] body::before,html[data-look="nabd"] body::after{display:none!important}
+html[data-look="nabd"] body{background:#F6F5FB!important;background-image:none!important}
+html[data-look="nabd"] .empty-state{background:#fff!important;border:1px solid #EFECF9!important;border-radius:16px!important;
+  color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important;padding:18px!important;text-align:center!important}
+html[data-look="nabd"] .made{background:#fff!important;border:1px solid #EFECF9!important;border-radius:18px!important}
+html[data-look="nabd"] .links a{color:#4B3BFF!important}
+html[data-look="nabd"] .scrim{background:rgba(20,20,43,.42)!important}

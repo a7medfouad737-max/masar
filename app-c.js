@@ -149,18 +149,15 @@
   /* ترتيب المواد على حسب أقرب امتحان: اللي امتحانه أقرب يجي الأول،
      والمواد اللي ملهاش امتحان في الجدول تيجي في الآخر. */
   function examOfSubject(id) {
+    if (typeof window.MASAR_EXAM_OF_SUBJECT === 'function') {
+      var e = window.MASAR_EXAM_OF_SUBJECT(id);
+      if (e) return e;
+    }
     return (typeof window.MASAR_EXAM_OF === 'function') ? window.MASAR_EXAM_OF(id) : null;
   }
   function sortByExam(list) {
-    if (typeof window.MASAR_EXAMS === 'undefined') return list.slice();
-    var now = Date.now();
-    return list.slice().sort(function (a, b) {
-      var ea = examOfSubject(a.id), eb = examOfSubject(b.id);
-      var ta = ea ? new Date(ea.start).getTime() : Infinity;
-      var tb = eb ? new Date(eb.start).getTime() : Infinity;
-      if (ta !== tb) return ta - tb;
-      return 0;
-    });
+    if (typeof window.MASAR_SORT_SUBJECTS === 'function') return window.MASAR_SORT_SUBJECTS(list);
+    return list.slice();
   }
   /* سطر «الامتحان الجاي» في الرئيسية */
   function examStripHTML() {
@@ -258,7 +255,9 @@
     return sortByExam(SUBJECTS.filter(s => filesOf(s.id).length)).map(s => {
       const p = subjPct(s.id);
       const ex = examOfSubject(s.id);
-      const tag = ex ? `<span class="cp cp-ex">الامتحان ${examDateShort(ex)}</span>` : `<span class="cp">${ar(p)}%</span>`;
+      const fin = (typeof window.MASAR_SUBJECT_DONE === 'function') && window.MASAR_SUBJECT_DONE(s.id);
+      const tag = fin ? `<span class="cp cp-done">خلص</span>`
+        : ex ? `<span class="cp cp-ex">الامتحان ${examDateShort(ex)}</span>` : `<span class="cp">${ar(p)}%</span>`;
       return `<a class="chip-sub" href="subject.html?subject=${s.id}" style="--c:${s.color}">
         <span class="ci">${GLYPH[s.id] || '●'}</span>
         <span class="cn">${s.name}</span>

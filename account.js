@@ -169,7 +169,9 @@
     var subj = prefs('subject', '');
     var timer = prefs('timer', '0');
     var shuf = prefs('shuffle', '1') !== '0';
-    var subs = (window.SUBJECTS || []).map(function (s) {
+    var _sl = (window.SUBJECTS || []).slice();
+    if (typeof window.MASAR_SORT_SUBJECTS === 'function') _sl = window.MASAR_SORT_SUBJECTS(_sl);
+    var subs = _sl.map(function (s) {
       return '<option value="' + s.id + '"' + (subj === s.id ? ' selected' : '') + '>' + esc(s.name) + '</option>';
     }).join('');
     return '' +

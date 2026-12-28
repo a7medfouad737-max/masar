@@ -6,6 +6,8 @@ const SUBJECTS = [
   "code": "AHST 102",
   "color": "#5B6ABF",
   "num": "01",
+  "exam": "2027-01-10T10:30:00+02:00",
+  "examEnd": "2027-01-10T12:30:00+02:00",
   "count": 1
  },
  {
@@ -14,6 +16,8 @@ const SUBJECTS = [
   "code": "AHST 116",
   "color": "#2E8B7A",
   "num": "02",
+  "exam": "2027-01-12T10:30:00+02:00",
+  "examEnd": "2027-01-12T12:30:00+02:00",
   "count": 7
  },
  {
@@ -22,6 +26,8 @@ const SUBJECTS = [
   "code": "EPU 106",
   "color": "#C77D2E",
   "num": "03",
+  "exam": "2026-12-28T10:30:00+02:00",
+  "examEnd": "2026-12-28T12:30:00+02:00",
   "count": 8
  },
  {
@@ -30,6 +36,8 @@ const SUBJECTS = [
   "code": "AHST 105",
   "color": "#7A5BBF",
   "num": "04",
+  "exam": "2027-01-20T10:30:00+02:00",
+  "examEnd": "2027-01-20T12:30:00+02:00",
   "count": 9
  },
  {
@@ -38,6 +46,8 @@ const SUBJECTS = [
   "code": "AHST 111",
   "color": "#B23A48",
   "num": "05",
+  "exam": "2027-01-17T10:30:00+02:00",
+  "examEnd": "2027-01-17T12:30:00+02:00",
   "count": 12
  },
  {
@@ -46,6 +56,8 @@ const SUBJECTS = [
   "code": "AHST 101",
   "color": "#2C6E9B",
   "num": "06",
+  "exam": "2027-01-14T10:30:00+02:00",
+  "examEnd": "2027-01-14T12:30:00+02:00",
   "count": 9
  },
  {
@@ -54,6 +66,8 @@ const SUBJECTS = [
   "code": "AHST 104",
   "color": "#D9553A",
   "num": "07",
+  "exam": "2027-01-03T10:30:00+02:00",
+  "examEnd": "2027-01-03T12:30:00+02:00",
   "count": 10
  },
  {
@@ -62,6 +76,8 @@ const SUBJECTS = [
   "code": "EPU 107",
   "color": "#3F7D4E",
   "num": "08",
+  "exam": "2026-12-28T12:30:00+02:00",
+  "examEnd": "2026-12-28T14:30:00+02:00",
   "count": 7
  }
 ];
