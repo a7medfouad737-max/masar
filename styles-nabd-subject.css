@@ -1,0 +1,37 @@
+/* مسار · «نبض» — صفحة المادة */
+html[data-look="nabd"] #chrome .hdr,html[data-look="nabd"] #dock{display:none!important}
+html[data-look="nabd"] .wrap{padding:0 20px 104px!important;min-height:0!important}
+html[data-look="nabd"] .sh-top{display:flex;align-items:center;gap:10px;padding:14px 0 10px}
+html[data-look="nabd"] .sh-back{width:38px;height:38px;border-radius:12px;background:#fff;border:1px solid #ECE9FA;display:flex;align-items:center;justify-content:center;text-decoration:none}
+html[data-look="nabd"] .sh-chip{background:#F3F0FF;color:#5B3CE0;border-radius:99px;padding:6px 12px;font-size:12.5px;font-weight:800}
+html[data-look="nabd"] .sh-sp{flex:1}
+html[data-look="nabd"] .sh-hero{background:#fff;border:1px solid #ECE9FA;border-radius:20px;padding:16px;margin:4px 0 14px}
+html[data-look="nabd"] .sh-code{display:inline-block;background:#F7F5FF;color:#6C4BF6;border-radius:99px;padding:4px 10px;font-size:11.5px;font-weight:800;letter-spacing:.3px}
+html[data-look="nabd"] .sh-hero h1{font-size:20px;font-weight:900;color:#221F3B;margin:8px 0 10px}
+html[data-look="nabd"] .sh-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+html[data-look="nabd"] .sh-meta span{background:#F7F6FC;border-radius:99px;padding:5px 10px;font-size:12px;color:#4A4763;font-weight:700}
+html[data-look="nabd"] .sh-bar{height:8px;border-radius:99px;background:#EEEBFB;overflow:hidden}
+html[data-look="nabd"] .sh-bar i{display:block;height:100%;border-radius:99px}
+html[data-look="nabd"] .sh-prog{margin-top:8px;font-size:12px;color:#6B6784;font-weight:700}
+html[data-look="nabd"] .sh-prog bdi{unicode-bidi:isolate}
+/* التابات */
+html[data-look="nabd"] .sh-tabs{display:flex;gap:8px;overflow:auto;padding:0 0 12px;border:0!important;background:transparent!important}
+html[data-look="nabd"] .sh-tabs button{flex:0 0 auto;border:1px solid #ECE9FA!important;background:#fff!important;color:#4A4763!important;border-radius:99px!important;padding:8px 14px!important;font-size:13px!important;font-weight:800!important;box-shadow:none!important}
+html[data-look="nabd"] .sh-tabs button.on{background:#6C4BF6!important;border-color:#6C4BF6!important;color:#fff!important}
+/* كروت المحاضرات */
+html[data-look="nabd"] #list{display:flex;flex-direction:column;gap:10px}
+html[data-look="nabd"] #list .lec{background:#fff!important;border:1px solid #ECE9FA!important;border-radius:18px!important;box-shadow:none!important;padding:12px 14px!important;display:flex;align-items:center;gap:10px}
+html[data-look="nabd"] #list .lec .thumb{display:none!important}
+html[data-look="nabd"] #list .lec .body{flex:1;min-width:0;text-decoration:none;display:flex;flex-direction:column;gap:5px}
+html[data-look="nabd"] #list .lec .body .t{font-size:14.5px;font-weight:800;color:#221F3B;white-space:normal!important;line-height:1.6}
+html[data-look="nabd"] #list .lec .body .s{font-size:12px;color:#7A7691;font-weight:600}
+html[data-look="nabd"] #list .lec .dl{width:34px;height:34px;border-radius:12px;background:#F7F5FF;display:flex;align-items:center;justify-content:center;border:0!important;box-shadow:none!important;color:#6C4BF6}
+html[data-look="nabd"] #list .lec.done{border-color:#D8EBDC!important}
+html[data-look="nabd"] #list .empty-state{background:#fff;border:1px dashed #D9D4F0;border-radius:18px;padding:20px;text-align:center;color:#6B6784;font-size:13px;line-height:1.9}
+/* لينكات «ملخصات المادة / القاموس / الكروت / الورقة / مراجعة ٥ دقايق» */
+html[data-look="nabd"] #shead .summ-link{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px;background:#fff!important;border:1px solid #ECE9FA!important;border-radius:16px!important;box-shadow:none!important;color:#221F3B!important;padding:12px 14px!important;margin:10px 0!important;text-decoration:none!important}
+html[data-look="nabd"] #shead .summ-link b{font-size:13.5px!important;font-weight:800!important;color:#221F3B!important}
+html[data-look="nabd"] #shead .summ-link span{background:#F3F0FF!important;color:#5B3CE0!important;border:0!important;border-radius:99px!important;padding:4px 9px!important;font-size:11.5px!important;font-weight:800!important;white-space:nowrap}
+html[data-look="nabd"] #shead .summ-link.gl-link span{background:#F1F8F3!important;color:#2F6B45!important}
+html[data-look="nabd"] .sh-tabs{margin-top:2px}
+html[data-look="nabd"] #sfoot{display:none!important}

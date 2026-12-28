@@ -1,0 +1,76 @@
+/* مسار · «نبض» — صفحة المادة: هيدر + هيرو + تابات + كروت المحاضرات + البار السفلي */
+(function () {
+  'use strict';
+  if (window.MASAR_LOOK === 'paper') return;
+  if (!document.body || document.body.getAttribute('data-page') !== 'subject') return;
+  var AR = '٠١٢٣٤٥٦٧٨٩';
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+  function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
+  function sid() { return new URLSearchParams(location.search).get('subject') || ''; }
+
+  function build() {
+    if (document.querySelector('.sh-hero')) return;
+    if (typeof FILES === 'undefined' || typeof SUBJECTS === 'undefined') return;
+    var wrap = document.querySelector('.wrap');
+    var head = document.getElementById('shead');
+    if (!wrap || !head) return;
+    var id = sid();
+    var s = SUBJECTS.filter(function (x) { return x.id === id; })[0] || SUBJECTS[0];
+    var fs = FILES.filter(function (f) { return f.subject === s.id; });
+    var lec = fs.filter(function (f) { return f.part === 'lectures'; });
+    var sec = fs.filter(function (f) { return f.part === 'section'; });
+    var qf = fs.filter(function (f) { return f.part === 'questions'; });
+    var S = store(); S.done = S.done || {};
+    var dn = lec.filter(function (f) { return S.done[f.id]; }).length;
+
+    var hdr = document.querySelector('#chrome .hdr'); if (hdr) hdr.style.display = 'none';
+    var old = document.getElementById('dock'); if (old) old.style.display = 'none';
+
+    var top = document.createElement('div');
+    top.className = 'sh-top';
+    top.innerHTML = '<a class="sh-back" href="catalog.html" aria-label="رجوع">'
+      + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B3B60" stroke-width="2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></a>'
+      + '<span class="sh-chip">موادك</span><span class="sh-sp"></span>';
+    wrap.insertBefore(top, wrap.firstChild);
+
+    var hero = document.createElement('section');
+    hero.className = 'sh-hero';
+    hero.innerHTML = '<div class="sh-code">' + esc(s.code || '') + '</div>'
+      + '<h1>' + esc(s.name) + '</h1>'
+      + '<div class="sh-meta">'
+      + '<span>' + ar(lec.length) + ' محاضرة</span>'
+      + (sec.length ? '<span>' + ar(sec.length) + ' سكشن</span>' : '')
+      + (qf.length ? '<span>' + ar(qf.length) + ' ملف أسئلة</span>' : '')
+      + '</div>'
+      + '<div class="sh-bar"><i style="width:' + (lec.length ? Math.round(dn / lec.length * 100) : 0) + '%;background:' + esc(s.color) + '"></i></div>'
+      + '<div class="sh-prog"><bdi>' + ar(dn) + ' من ' + ar(lec.length) + ' محاضرة</bdi></div>';
+    wrap.insertBefore(hero, top.nextSibling);
+
+    var b = head.querySelector('.back'); if (b) b.style.display = 'none';
+    var ban = head.querySelector('.banner'); if (ban) ban.style.display = 'none';
+    var pb = document.getElementById('pboard'); if (pb) pb.style.display = 'none';
+
+    /* التابات: تفضل زي ما هي وظيفيًا، بس بشكل نبض */
+    var tabs = document.getElementById('tabs');
+    if (tabs) tabs.classList.add('sh-tabs');
+
+    dock();
+  }
+
+  function dock() {
+    if (document.getElementById('nh-dock')) return;
+    var d = document.createElement('nav');
+    d.id = 'nh-dock';
+    d.innerHTML = '<a href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/></svg>الرئيسية</a>'
+      + '<a class="on" href="catalog.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg>المواد</a>'
+      + '<button type="button" data-soon="الشات"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 14a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/></svg>الشات</button>'
+      + '<button type="button" data-soon="المسابقات"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg>مسابقات</button>'
+      + '<a href="account.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>حسابي</a>';
+    document.documentElement.appendChild(d);
+  }
+
+  function boot() { build(); var n = 0, t = setInterval(function () { if (document.querySelector('.sh-hero') || ++n > 14) clearInterval(t); else build(); }, 250); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else setTimeout(boot, 60);
+})();

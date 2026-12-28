@@ -63,3 +63,31 @@ window.MASAR_COUNTS = {
   }
  }
 };
+
+/* إعادة حساب من FILES الفعلي بعد ما السكربتات تضيف ملفاتها */
+window.MASAR_RECOUNT = function () {
+  try {
+    var F = window.FILES || [], SUB = window.SUBJECTS || [], QB = window.MASAR_QBANK || {}, MM = window.MASAR_MM || {};
+    var per = {}, q = 0, m = 0;
+    SUB.forEach(function (s) { per[s.id] = { files: 0, lectures: 0, qfiles: 0, questions: 0, maps: 0 }; });
+    F.forEach(function (f) {
+      var p = per[f.subject]; if (!p) return;
+      p.files++;
+      if (f.part === 'lectures') p.lectures++;
+      if (f.part === 'questions') p.qfiles++;
+    });
+    Object.keys(QB).forEach(function (id) {
+      var f = null, i;
+      for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
+      var n = (QB[id] || []).length; q += n;
+      if (f && per[f.subject]) per[f.subject].questions += n;
+    });
+    Object.keys(MM).forEach(function (id) {
+      var f = null, i; m++;
+      for (i = 0; i < F.length; i++) if (F[i].id === id) { f = F[i]; break; }
+      if (f && per[f.subject]) per[f.subject].maps++;
+    });
+    window.MASAR_COUNTS = { files: F.length, cards: (window.MASAR_COUNTS || {}).cards || 394, questions: q, maps: m, perSubject: per };
+    return window.MASAR_COUNTS;
+  } catch (e) { return window.MASAR_COUNTS; }
+};

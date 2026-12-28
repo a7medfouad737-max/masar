@@ -14,7 +14,7 @@
     var wrap = document.querySelector('.wrap');
     if (!wrap) return;
     var S = store(); S.done = S.done || {};
-    var C = window.MASAR_COUNTS || {};
+    var C = (typeof window.MASAR_RECOUNT === 'function' ? window.MASAR_RECOUNT() : window.MASAR_COUNTS) || {};
     var hdr = document.querySelector('#chrome .hdr'); if (hdr) hdr.style.display = 'none';
     var old = document.getElementById('dock'); if (old) old.style.display = 'none';
 
