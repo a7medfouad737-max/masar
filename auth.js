@@ -242,6 +242,21 @@
     G = u.gender || 'm';
     return db.collection('users').doc(u.uid).get().then(function (snap) {
       var d = snap.exists ? snap.data() : null;
+      if (!d) {
+        /* حساب موجود من غير مستند users (تسجيل اتقطع قبل ما المستند يتكتب).
+           بنكمّل المستند من بيانات الحساب نفسه: الاسم المعروض + اسم الدخول من الإيميل. */
+        var un = String(u.email || (cached && cached.email) || '').split('@')[0] || '';
+        if (un) {
+          var rec = {
+            name: u.name || un, username: un, role: 'student',
+            createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+            lastSeen: firebase.firestore.FieldValue.serverTimestamp(), progress: {}
+          };
+          if (u.gender || (cached && cached.gender)) rec.gender = u.gender || cached.gender;
+          d = rec;
+          db.collection('users').doc(u.uid).set(rec, { merge: true }).catch(function () { });
+        }
+      }
       if (d) {
         var merged = { uid: u.uid, email: u.email || (cached && cached.email) || '', name: d.name || u.name, username: d.username || u.username, gender: d.gender || u.gender, role: d.role || 'student' };
         saveSession(merged);
@@ -348,13 +363,26 @@
         go.disabled = true; go.textContent = '...';
         auth.createUserWithEmailAndPassword(email(user), pw).then(function (cred) {
           var u = cred.user;
+          var doc = {
+            name: disp, username: user.toLowerCase(), gender: gender, role: 'student',
+            createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+            lastSeen: firebase.firestore.FieldValue.serverTimestamp(),
+            progress: {}
+          };
+          /* التوكن ممكن يكون لسه مش واصل لـFirestore بعد إنشاء الحساب مباشرة،
+             فبنستنى التوكن وبنعيد المحاولة بدل ما نسيب الحساب من غير مستند. */
+          function writeDoc(tries) {
+            return db.collection('users').doc(u.uid).set(doc, { merge: true })['catch'](function (e) {
+              if (tries <= 0) throw e;
+              return new Promise(function (res) { setTimeout(res, 700); })
+                .then(function () { return u.getIdToken(true); })
+                .then(function () { return writeDoc(tries - 1); });
+            });
+          }
           return u.updateProfile({ displayName: disp }).then(function () {
-            return db.collection('users').doc(u.uid).set({
-              name: disp, username: user.toLowerCase(), gender: gender, role: 'student',
-              createdAt: firebase.firestore.FieldValue.serverTimestamp(),
-              lastSeen: firebase.firestore.FieldValue.serverTimestamp(),
-              progress: {}
-            }, { merge: true });
+            return u.getIdToken(true);
+          }).then(function () {
+            return writeDoc(2);
           }).then(function () {
             /* التقدّم القديم على الجهاز يترحّل للحساب الجديد */
             DATA_KEYS.forEach(function (k) {
@@ -366,7 +394,13 @@
             db.collection('users').doc(u.uid).set({ progress: pack() }, { merge: true }).catch(function () { });
             location.reload();
           });
-        }).catch(function (e) { err.textContent = ERR[e.code] || 'حصلت مشكلة، جرب تاني.'; go.disabled = false; go.textContent = 'اعمل الحساب'; });
+        }).catch(function (e) {
+          var created = auth.currentUser && auth.currentUser.email === email(user);
+          err.textContent = created
+            ? 'الحساب اتعمل بس حفظ البيانات ما كمّلش. سجّل دخول عادي وهنكمّل بياناتك تلقائيًا.'
+            : (ERR[e.code] || 'حصلت مشكلة، جرب تاني.');
+          go.disabled = false; go.textContent = 'اعمل الحساب';
+        });
       } else {
         if (!user || !pw) { err.textContent = 'اكتب اسم الدخول والباسورد.'; return; }
         go.disabled = true; go.textContent = '...';
