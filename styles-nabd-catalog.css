@@ -23,3 +23,9 @@ html[data-look="nabd"] .nc-bar i{display:block;height:100%;border-radius:99px}
 html[data-look="nabd"] .nc-pct{font-size:10.5px;color:#74748F;margin-top:7px}
 html[data-look="nabd"] .nc-all{margin:16px 0 0;text-align:center}
 html[data-look="nabd"] .nc-all a{font-size:12.5px;font-weight:600;color:#4B3BFF;text-decoration:none}
+
+html[data-look="nabd"] .nc-pct{direction:rtl}
+html[data-look="nabd"] .nc-pct span{display:inline-block;direction:ltr;unicode-bidi:isolate}
+html[data-look="nabd"] .nc-meta .nc-done{color:#3E9B5A;font-weight:800}
+html[data-look="nabd"] .nc-all{margin-bottom:0!important}
+html[data-look="nabd"] .wrap{min-height:0!important;padding-bottom:104px!important}

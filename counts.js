@@ -1,4 +1,4 @@
-/* مسار · أعداد حقيقية محسوبة من data.js + qbank.js + mindmaps-data.js — تتولّد آليًا، متعدّلش بإيدك */
+/* مسار · أعداد حقيقية محسوبة من data.js + qbank.js + mindmaps-data.js — تتولّد آليًا */
 window.MASAR_COUNTS = {
  "files": 64,
  "cards": 394,
@@ -6,28 +6,60 @@ window.MASAR_COUNTS = {
  "maps": 53,
  "perSubject": {
   "math": {
-   "questions": 9
+   "files": 1,
+   "lectures": 1,
+   "qfiles": 0,
+   "questions": 9,
+   "maps": 1
   },
   "infection": {
-   "questions": 70
+   "files": 7,
+   "lectures": 7,
+   "qfiles": 0,
+   "questions": 70,
+   "maps": 6
   },
   "quality": {
-   "questions": 80
+   "files": 8,
+   "lectures": 8,
+   "qfiles": 0,
+   "questions": 80,
+   "maps": 8
   },
   "chem": {
-   "questions": 70
+   "files": 9,
+   "lectures": 3,
+   "qfiles": 2,
+   "questions": 70,
+   "maps": 7
   },
   "anatomy": {
-   "questions": 107
+   "files": 12,
+   "lectures": 6,
+   "qfiles": 2,
+   "questions": 107,
+   "maps": 11
   },
   "physics": {
-   "questions": 58
+   "files": 9,
+   "lectures": 4,
+   "qfiles": 3,
+   "questions": 58,
+   "maps": 6
   },
   "mechanics": {
-   "questions": 70
+   "files": 10,
+   "lectures": 7,
+   "qfiles": 3,
+   "questions": 70,
+   "maps": 7
   },
   "rights": {
-   "questions": 70
+   "files": 8,
+   "lectures": 7,
+   "qfiles": 1,
+   "questions": 70,
+   "maps": 7
   }
  }
 };

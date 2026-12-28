@@ -19,22 +19,29 @@
     var old = document.getElementById('dock'); if (old) old.style.display = 'none';
 
     var cards = SUBJECTS.map(function (s) {
-      var fs = FILES.filter(function (f) { return f.subject === s.id; });
+      var ps = (C.perSubject && C.perSubject[s.id]) || {};
+      var fs = FILES.filter(function (f) { return f.subject === s.id && f.part === 'lectures'; });
+      if (!fs.length) fs = FILES.filter(function (f) { return f.subject === s.id; });
       var dn = fs.filter(function (f) { return S.done[f.id]; }).length;
       var pct = fs.length ? Math.round(dn / fs.length * 100) : 0;
-      var qn = (C.perSubject && C.perSubject[s.id] && C.perSubject[s.id].questions) || 0;
+      var qn = ps.questions || 0;
+      var qf = ps.qfiles || 0;
       var ex = '';
       if (typeof window.MASAR_EXAM_OF === 'function') {
         var e = window.MASAR_EXAM_OF(s.id);
-        if (e) { var p = String(e.start).slice(0, 10).split('-'); ex = 'امتحان ' + ar(+p[2]) + '/' + ar(+p[1]); }
+        if (e) {
+          var endMs = (typeof window.MASAR_EXAM_END === 'function') ? window.MASAR_EXAM_END(e) : new Date(e.end).getTime();
+          if (endMs && endMs < Date.now()) ex = 'الامتحان خلص';
+          else { var p = String(e.start).slice(0, 10).split('-'); ex = 'امتحان ' + ar(+p[2]) + '/' + ar(+p[1]); }
+        }
       }
       var st = dn === 0 ? 'لسه' : (dn === fs.length ? 'خلصتها' : 'شغّال');
       return '<a class="nc-card" href="subject.html?subject=' + encodeURIComponent(s.id) + '">'
         + '<div class="nc-top"><span class="nc-dot" style="background:' + esc(s.color) + '"></span>'
         + '<b>' + esc(s.name) + '</b><span class="nc-st ' + (st === 'خلصتها' ? 'ok' : st === 'شغّال' ? 'go' : '') + '">' + st + '</span></div>'
-        + '<div class="nc-meta"><span>' + ar(fs.length) + ' محاضرة</span>' + (qn ? '<span>' + ar(qn) + ' سؤال</span>' : '') + (ex ? '<span>' + esc(ex) + '</span>' : '') + '</div>'
+        + '<div class="nc-meta"><span>' + ar(fs.length) + ' محاضرة</span>' + (qf ? '<span>' + ar(qf) + ' ملف أسئلة</span>' : '') + (qn ? '<span>' + ar(qn) + ' سؤال</span>' : '') + (ex ? '<span class="' + (ex === 'الامتحان خلص' ? 'nc-done' : '') + '">' + esc(ex) + '</span>' : '') + '</div>'
         + '<div class="nc-bar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
-        + '<div class="nc-pct">' + ar(pct) + '٪ · ' + ar(dn) + ' من ' + ar(fs.length) + '</div>'
+        + '<div class="nc-pct"><span dir="ltr">' + ar(pct) + '٪</span> · ' + ar(dn) + ' من ' + ar(fs.length) + '</div>'
         + '</a>';
     }).join('');
 
