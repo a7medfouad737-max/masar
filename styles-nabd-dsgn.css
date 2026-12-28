@@ -150,3 +150,8 @@
 .lh-sum li{text-align:start!important}
 .lh-sum li .pt-en{text-align:left!important}
 .lh-sum li .pt-ar{text-align:right!important}
+
+/* ---- الشريط السفلي الثابت وزر «اسأل مسار» ما يغطّوش المحتوى ---- */
+#lbody .reading.lv{padding-bottom:120px}
+.ask-fab{transition:opacity .18s ease, transform .18s ease}
+html.dsgn-move .ask-fab{opacity:0!important;visibility:hidden!important;transform:translateY(18px) scale(.9)!important;pointer-events:none!important}

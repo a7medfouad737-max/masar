@@ -284,6 +284,19 @@
     host.setAttribute('data-figs', '1');
   }
 
+
+  /* زر «اسأل مسار» العايم يختفي وهو بيتنقّل في المحتوى، ويرجع لما الوقوف */
+  function fabQuiet() {
+    if (document.getElementById('dsgnFab')) return;
+    var tag = document.createElement('style'); tag.id = 'dsgnFab'; tag.textContent = ' '; document.head.appendChild(tag);
+    var t = 0;
+    window.addEventListener('scroll', function () {
+      document.documentElement.classList.add('dsgn-move');
+      clearTimeout(t);
+      t = setTimeout(function () { document.documentElement.classList.remove('dsgn-move'); }, 1100);
+    }, { passive: true });
+  }
+
   function zoomify() {
     if (document.getElementById('dz')) return;
     var dz = document.createElement('div');
@@ -405,6 +418,7 @@
     host.setAttribute('data-dsgn', '1');
     try { insertFigs(host, id); } catch (e) { }
     try { zoomify(); } catch (e) { }
+    try { fabQuiet(); } catch (e) { }
     var close = document.createElement('div');
     close.className = 'blk dclose';
     close.innerHTML = '<div class="dbox">' + closingHtml(L) + '</div>';
