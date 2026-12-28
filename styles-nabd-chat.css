@@ -23,3 +23,11 @@ html[data-look="nabd"] .ch-cta{display:inline-block;margin-top:12px;background:#
 html[data-look="nabd"] .ch-in{position:fixed;bottom:calc(96px + env(safe-area-inset-bottom));right:14px;left:14px;display:flex;gap:9px;background:#fff;border:1px solid var(--n-line);border-radius:20px;padding:8px;box-shadow:0 12px 28px rgba(30,20,80,.10);z-index:59}
 html[data-look="nabd"] .ch-in input{flex:1;min-width:0;border:0;background:#FBFAFF;border-radius:14px;padding:12px 14px;font:600 13.5px 'IBM Plex Sans Arabic',sans-serif;color:#22223C;outline:0}
 html[data-look="nabd"] .ch-in button{flex:0 0 auto;border:0;background:#4B3BFF;color:#fff;border-radius:14px;padding:0 18px;font:700 13px 'IBM Plex Sans Arabic',sans-serif;cursor:pointer}
+
+/* التابات: الحافة بتتلاشى بدل ما تتقص، ومسافة أمان على الجناب */
+html[data-look="nabd"] .ch-tabs{
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 10px),transparent 100%);
+  mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 10px),transparent 100%);
+  padding-inline:22px!important;scroll-padding-inline:22px;
+}
+html[data-look="nabd"] .ch-tabs::-webkit-scrollbar{display:none}

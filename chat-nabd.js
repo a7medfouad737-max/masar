@@ -30,8 +30,13 @@
       return '<button class="ch-t' + (r.id === room ? ' on' : '') + '" data-r="' + r.id + '">' + esc(r.n) + '</button>';
     }).join('');
     [].forEach.call(tabs.children, function (b) {
-      b.onclick = function () { room = b.getAttribute('data-r'); paintTabs(); listen(); };
+      b.onclick = function () {
+        room = b.getAttribute('data-r'); paintTabs(); listen();
+        try { b.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); } catch (e) { }
+      };
     });
+    var on = tabs.querySelector('.ch-t.on');
+    if (on) { try { on.scrollIntoView({ inline: 'center', block: 'nearest' }); } catch (e) { } }
   }
 
   function note(txt, cta) {
@@ -48,7 +53,7 @@
         var rows = [];
         snap.forEach(function (d) { var m = d.data() || {}; rows.push(m); });
         rows.reverse();
-        if (!rows.length) { note('مفيش رسايل هنا لسه', '<p>ابدأ إنت أول رسالة.</p>'); return; }
+        if (!rows.length) { note('مفيش رسايل لسه', '<p>ابدأ الكلام — أول رسالة بتفتح الموضوع.</p>'); return; }
         list.innerHTML = rows.map(function (m) {
           var mine = me && m.uid === me;
           var t = m.ts && m.ts.toDate ? m.ts.toDate() : null;
@@ -60,7 +65,9 @@
         }).join('');
         list.scrollTop = list.scrollHeight;
       }, function (e) {
-        note('مش قادر أفتح الشات', '<p>' + esc(e && e.code === 'permission-denied' ? 'القواعد لسه مش منشورة على Firestore.' : 'اتأكد من النت وارجع تاني.') + '</p>');
+        var offline = navigator.onLine === false;
+        note(offline ? 'الشات محتاج إنترنت' : 'مش قادر أفتح الشات دلوقتي',
+             '<p>' + esc(offline ? 'اتأكد من الاتصال وارجع تاني.' : 'جرّب تحدّث الصفحة.') + '</p>');
       });
   }
 
@@ -69,7 +76,11 @@
     var tries = 0;
     (function waitFb() {
       if (typeof firebase === 'undefined' || !firebase.firestore) {
-        if (++tries > 24) { note('الشات محتاج إنترنت'); return; }
+        if (++tries > 24) {
+          note(navigator.onLine === false ? 'الشات محتاج إنترنت' : 'مش قادر أفتح الشات دلوقتي',
+               '<p>' + (navigator.onLine === false ? 'اتأكد من الاتصال وارجع تاني.' : 'جرّب تحدّث الصفحة.') + '</p>');
+          return;
+        }
         return setTimeout(waitFb, 250);
       }
       start();
