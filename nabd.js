@@ -1,72 +1,246 @@
-/* مسار · «نبض» — إضافات الشكل الجديد (شريط المستوى في الرئيسية)
-   مفيش أي بيانات جديدة: المستوى محسوب من عدد الملفات اللي خلصها فعلًا. */
+/* مسار · «نبض» — الرئيسية الجديدة (موك أب الاتجاه أ بالحرف)
+   كل رقم هنا محسوب من ملفات الموقع أو من تقدّم أحمد الحقيقي.
+   مفيش أي محتوى مخترع: اللي بياناته مش موجودة بيظهر بحالة «لسه». */
 (function () {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
-  if (document.body.getAttribute('data-page') !== 'home') return;
+  if (!document.body || document.body.getAttribute('data-page') !== 'home') return;
 
-  var PER_LEVEL = 8;
   var AR = '٠١٢٣٤٥٦٧٨٩';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+  function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
+  function session() { try { return JSON.parse(localStorage.getItem('masar.session') || 'null') || {}; } catch (e) { return {}; } }
 
-  function readDone() {
-    var s = {};
-    try { s = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { s = {}; }
-    return Object.keys(s.done || {}).length;
-  }
-
-
-  /* ترتيب شرايط المواد: اللي امتحانه خلص يتأخّر لآخر الشريط */
-  function reorderStrip() {
-    var strip = document.getElementById('strip');
-    if (!strip || typeof window.MASAR_EXAM_END !== 'function') return;
-    var kids = Array.prototype.slice.call(strip.children);
-    if (!kids.length) return;
-    var now = Date.now(), live = [], done = [];
-    kids.forEach(function (el) {
-      var m = /subject=([^&]+)/.exec(el.getAttribute('href') || '');
-      var id = m ? decodeURIComponent(m[1]) : '';
-      var ex = window.MASAR_EXAM_OF ? window.MASAR_EXAM_OF(id) : null;
-      var end = ex ? window.MASAR_EXAM_END(ex) : Infinity;
-      (end < now ? done : live).push({ el: el, t: end });
-    });
-    if (!done.length) return;
-    live.sort(function (a, b) { return a.t - b.t; });
-    done.sort(function (a, b) { return a.t - b.t; });
-    live.concat(done).forEach(function (o) { strip.appendChild(o.el); });
-    strip.setAttribute('data-sorted', '1');
-  }
+  var ICON = {
+    bell: '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#3B3B60" stroke-width="1.8" stroke-linecap="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/></svg>',
+    search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#9A9AB4" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+    q: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 9a3 3 0 1 1 4.5 2.6c-.9.6-1.5 1.2-1.5 2.4"/><circle cx="12" cy="18" r="1" fill="currentColor" stroke="none"/></svg>',
+    f: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="6" width="13" height="13" rx="3"/><path d="M8 3h10a3 3 0 0 1 3 3v10"/></svg>',
+    m: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>',
+    a: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M21 12a8 8 0 1 1-3.2-6.4"/><path d="M21 4v5h-5"/></svg>',
+    fire: '<svg width="11" height="11" viewBox="0 0 24 24" fill="#FF7A59"><path d="M12 2s5 5 5 9a5 5 0 0 1-10 0c0-1.6.8-3 1.5-4 .3 1.6 1.5 2.6 2.5 2.6 1.4 0 2-1 2-2.3C13 5.6 12 4 12 2Z"/></svg>',
+    home: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/></svg>',
+    books: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg>',
+    chat: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M20 14a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/></svg>',
+    cup: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg>',
+    me: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>'
+  };
 
   function build() {
-    if (document.querySelector('.n-level')) return;
-    var hero = document.getElementById('hero');
-    if (!hero || typeof FILES === 'undefined' || !FILES.length) return;
+    if (document.querySelector('.nh')) return;
+    if (typeof FILES === 'undefined' || !FILES.length || typeof SUBJECTS === 'undefined') return;
+    var wrap = document.querySelector('.wrap');
+    if (!wrap) return;
 
-    var done = readDone();
-    var total = FILES.length;
-    var level = Math.floor(done / PER_LEVEL) + 1;
-    var inLevel = done % PER_LEVEL;
-    var pct = Math.round(inLevel / PER_LEVEL * 100);
-    var left = PER_LEVEL - inLevel;
+    var S = store(), sess = session();
+    S.done = S.done || {}; S.quiz = S.quiz || {};
+    var doneIds = Object.keys(S.done);
+    var done = doneIds.length, total = FILES.length;
+    var level = Math.floor(done / 8) + 1;
+    var name = (sess.name || sess.displayName || 'أحمد').trim().split(/\s+/)[0];
+    var C = window.MASAR_COUNTS || {};
 
-    var el = document.createElement('div');
-    el.className = 'n-level';
-    el.innerHTML =
-      '<div class="lv">' + ar(level) + '</div>' +
-      '<div class="mid">' +
-        '<b>المستوى ' + ar(level) + '</b>' +
-        '<span>' + (left > 0
-          ? 'باقي ' + ar(left) + ' ملف للمستوى ' + ar(level + 1)
-          : 'خلصت المستوى — باقي ملف واحد وتطلع') + '</span>' +
-        '<div class="bar"><i style="width:' + Math.max(3, Math.min(100, pct)) + '%"></i></div>' +
-      '</div>' +
-      '<div class="side"><b>' + ar(done) + '</b><span>من ' + ar(total) + ' ملف</span></div>';
+    /* ---- الهيدر ---- */
+    var now = new Date();
+    var WD = ['الأحد', 'الاتنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+    var MO = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+    var dateTxt = WD[now.getDay()] + ' ' + ar(now.getDate()) + ' ' + MO[now.getMonth()] + ' ' + ar(now.getFullYear());
+    var timeTxt = now.toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' });
 
-    hero.insertAdjacentElement('afterend', el);
-    reorderStrip();
+    /* ---- كمّل من هنا ---- */
+    var lastId = (S.last && FILES.some(function (f) { return f.id === S.last; })) ? S.last
+      : (FILES.filter(function (f) { return !S.done[f.id]; })[0] || FILES[0]).id;
+    var lf = FILES.filter(function (f) { return f.id === lastId; })[0];
+    var lsub = SUBJECTS.filter(function (s) { return s.id === lf.subject; })[0] || SUBJECTS[0];
+    var qz = (S.quiz || {})[lf.id] || null;
+    var hpct = qz && qz.best ? Math.round(qz.best) : 0;
+    var heroHref = 'lesson.html?subject=' + encodeURIComponent(lf.subject) + '&id=' + encodeURIComponent(lf.id);
+
+    /* ---- أقرب امتحان ---- */
+    var chipTxt = '';
+    if (typeof window.MASAR_NEXT_EXAM === 'function' && typeof window.MASAR_SPLIT === 'function') {
+      var ex = window.MASAR_NEXT_EXAM();
+      if (ex) {
+        var p = window.MASAR_SPLIT(new Date(ex.start).getTime() - now.getTime());
+        if (p) {
+          var parts = [];
+          if (p.d) parts.push(ar(p.d) + ' يوم');
+          if (p.h) parts.push(ar(p.h) + ' ساعة');
+          chipTxt = parts.length ? parts.join(' ') : 'باقي أقل من ساعة';
+        }
+      }
+    }
+
+    /* ---- موادك ---- */
+    var subsHTML = SUBJECTS.map(function (s) {
+      var fs = FILES.filter(function (f) { return f.subject === s.id; });
+      var dn = fs.filter(function (f) { return S.done[f.id]; }).length;
+      var pct = fs.length ? Math.round(dn / fs.length * 100) : 0;
+      var qn = (C.perSubject && C.perSubject[s.id] && C.perSubject[s.id].questions) || 0;
+      var exd = '';
+      if (typeof window.MASAR_EXAM_OF === 'function') {
+        var e = window.MASAR_EXAM_OF(s.id);
+        if (e) {
+          var dp = String(e.start).slice(0, 10).split('-');
+          exd = 'امتحان ' + ar(+dp[2]) + '/' + ar(+dp[1]);
+        }
+      }
+      return '<a class="a-sub" href="subject.html?subject=' + encodeURIComponent(s.id) + '">'
+        + '<b><span class="a-dot" style="background:' + esc(s.color) + '"></span>' + esc(s.name) + '</b>'
+        + '<em class="a-em">' + ar(fs.length) + ' محاضرة' + (qn ? ' · ' + ar(qn) + ' سؤال' : '') + '</em>'
+        + (exd ? '<span class="a-ex">' + esc(exd) + '</span>' : '')
+        + '<div class="a-sbar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
+        + '</a>';
+    }).join('');
+
+    /* ---- مسار النهاردة: أقرب ٣ محطات حقيقية (أقرب امتحان الأول، وأول محاضرة لسه ما خلصتهاش) ---- */
+    var order = SUBJECTS.slice().sort(function (a, b) {
+      var ea = (typeof window.MASAR_EXAM_OF === 'function' ? window.MASAR_EXAM_OF(a.id) : null);
+      var eb = (typeof window.MASAR_EXAM_OF === 'function' ? window.MASAR_EXAM_OF(b.id) : null);
+      var ta = ea ? new Date(ea.start).getTime() : Infinity, tb = eb ? new Date(eb.start).getTime() : Infinity;
+      return ta - tb;
+    });
+    var stations = [];
+    order.forEach(function (s) {
+      if (stations.length >= 3) return;
+      var f = FILES.filter(function (x) { return x.subject === s.id && !S.done[x.id]; })[0];
+      if (f) stations.push({ f: f, s: s });
+    });
+    var stationsHTML = stations.map(function (o, i) {
+      return '<a class="a-trow" href="lesson.html?subject=' + encodeURIComponent(o.f.subject) + '&id=' + encodeURIComponent(o.f.id) + '">'
+        + '<span class="t">' + ar(i + 1) + '</span>'
+        + '<span class="bar" style="background:' + esc(o.s.color) + '"></span>'
+        + '<span class="tx"><b>' + esc(o.f.title) + '</b><span class="s">' + esc(o.s.name) + ' · ' + ar(o.f.slides) + ' سلايد</span></span>'
+        + '<span class="st">' + (i === 0 ? 'ابدأ' : 'جاهز') + '</span>'
+        + '</a>';
+    }).join('');
+    if (!stations.length) {
+      stationsHTML = '<div class="a-trow"><span class="tx"><b>خلصت كل المحاضرات</b><span class="s">مفيش محطة لسه — روح على الكويزات</span></span></div>';
+    }
+
+    var html = ''
+      + '<div class="a-top">'
+      +   '<div class="a-hello"><div class="a-date">' + esc(dateTxt) + ' · ' + esc(timeTxt) + '</div><h2>أهلًا يا ' + esc(name) + '</h2></div>'
+      +   '<div class="a-actions">'
+      +     '<a class="a-ico" href="alerts.html" aria-label="التنبيهات">' + ICON.bell + '</a>'
+      +     '<a class="a-ava" href="account.html" aria-label="المستوى ' + ar(level) + '">' + ar(level) + '</a>'
+      +   '</div>'
+      + '</div>'
+
+      + '<div class="a-search">' + ICON.search
+      +   '<input id="nhq" type="search" placeholder="دوّر على محاضرة أو مادة…" autocomplete="off">'
+      +   '<kbd>بحث</kbd><div class="a-res" id="nhres"></div>'
+      + '</div>'
+
+      + '<div class="a-hero">'
+      +   '<div class="a-hero-top"><span class="a-chip">كمّل من هنا</span><span class="a-hero-time">' + esc(lsub.code || lsub.name) + '</span></div>'
+      +   '<h3>' + esc(lsub.name) + '</h3>'
+      +   '<p>' + esc(lf.title) + '</p>'
+      +   '<div class="a-bar"><i style="width:' + hpct + '%"></i></div>'
+      +   '<div class="a-hero-foot"><span>' + (hpct ? ar(hpct) + '٪ في كويز المحاضرة' : 'لسه ما اختبرتش المحاضرة دي') + '</span>'
+      +   '<a class="a-cta" href="' + heroHref + '">افتح المحاضرة</a></div>'
+      + '</div>'
+
+      + '<div class="a-level">'
+      +   '<div class="a-lv-left"><div class="a-lv-num">' + ar(level) + '</div>'
+      +   '<div><b>المستوى ' + ar(level) + '</b><span>' + ar(done) + ' من ' + ar(total) + ' ملف للفصل الدراسي</span></div></div>'
+      +   '<div class="a-pills">' + (chipTxt ? '<div class="a-pill">' + ICON.fire + esc(chipTxt) + '</div>' : '') + '</div>'
+      + '</div>'
+
+      + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل الأدوات</a></div>'
+      + '<div class="a-grid">'
+      +   '<a class="a-tile" href="quiz.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + ar(C.questions || 0) + ' سؤال</span></a>'
+      +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + ar(C.cards || 0) + ' كارت</span></a>'
+      +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + ar(C.maps || 0) + ' خريطة</span></a>'
+      +   '<a class="a-tile" href="#" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
+      + '</div>'
+
+      + '<div class="a-h"><b>موادك</b><span>' + ar(SUBJECTS.length) + ' مواد</span></div>'
+      + '<div class="a-subs">' + subsHTML + '</div>'
+
+      + '<div class="a-h"><b>مسار النهاردة</b><span>' + ar(stations.length) + ' محطات</span></div>'
+      + '<div class="a-today">' + stationsHTML + '</div>'
+
+      + '<div class="a-h"><b>المتصدرين الأسبوع ده</b><span>الترتيب الكامل</span></div>'
+      + '<div class="a-board">'
+      +   '<div class="eic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg></div>'
+      +   '<b>لسه مفيش ترتيب</b>'
+      +   '<span>الترتيب بيظهر لما الشات والمسابقات يشتغلوا — مش هنحط أسماء وأرقام مش حقيقية.</span>'
+      + '</div>';
+
+    var hdr = document.querySelector('#chrome .hdr');
+    if (hdr) hdr.style.display = 'none';
+    var oldDock = document.getElementById('dock');
+    if (oldDock) oldDock.style.display = 'none';
+
+    var host = document.createElement('div');
+    host.className = 'nh';
+    host.innerHTML = html;
+    wrap.insertBefore(host, wrap.firstChild);
+
+    /* بحث حقيقي على المحاضرات والمواد */
+    var inp = document.getElementById('nhq'), res = document.getElementById('nhres');
+    if (inp && res) {
+      inp.addEventListener('input', function () {
+        var v = inp.value.trim().toLowerCase();
+        if (v.length < 2) { res.classList.remove('open'); res.innerHTML = ''; return; }
+        var hits = FILES.filter(function (f) {
+          var s = SUBJECTS.filter(function (x) { return x.id === f.subject; })[0] || {};
+          return (f.title || '').toLowerCase().indexOf(v) > -1
+            || (s.name || '').toLowerCase().indexOf(v) > -1
+            || (f.detail || '').toLowerCase().indexOf(v) > -1;
+        }).slice(0, 6);
+        res.innerHTML = hits.length ? hits.map(function (f) {
+          var s = SUBJECTS.filter(function (x) { return x.id === f.subject; })[0] || {};
+          return '<a href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">'
+            + esc(f.title) + '<em>' + esc(s.name) + '</em></a>';
+        }).join('') : '<div class="empty">مفيش نتيجة بالاسم ده</div>';
+        res.classList.add('open');
+      });
+    }
+
+    var ask = document.getElementById('nhask');
+    if (ask) ask.onclick = function (e) {
+      e.preventDefault();
+      if (window.MASAR_ASK && window.MASAR_ASK.open) window.MASAR_ASK.open();
+    };
+
+    buildDock();
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(build, 60); });
-  else setTimeout(build, 60);
-  window.addEventListener('load', function () { setTimeout(function () { build(); reorderStrip(); }, 300); });
+  /* البار السفلي: ٥ أيقونات زي الموك أب */
+  function buildDock() {
+    if (document.getElementById('nh-dock')) return;
+    var d = document.createElement('nav');
+    d.id = 'nh-dock';
+    d.innerHTML = ''
+      + '<a class="on" href="index.html">' + ICON.home + 'الرئيسية</a>'
+      + '<a href="catalog.html">' + ICON.books + 'المواد</a>'
+      + '<button type="button" data-soon="الشات">' + ICON.chat + 'الشات</button>'
+      + '<button type="button" data-soon="المسابقات">' + ICON.cup + 'مسابقات</button>'
+      + '<a href="account.html">' + ICON.me + 'حسابي</a>';
+    document.documentElement.appendChild(d);
+    var note = document.createElement('div');
+    note.id = 'nh-note';
+    document.documentElement.appendChild(note);
+    d.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-soon]');
+      if (!b) return;
+      note.textContent = b.getAttribute('data-soon') + ' لسه مش جاهزة — هتتفتح في مرحلة جاية';
+      note.classList.add('show');
+      setTimeout(function () { note.classList.remove('show'); }, 2200);
+    });
+  }
+
+  function boot() {
+    build();
+    var tries = 0;
+    var t = setInterval(function () {
+      if (document.querySelector('.nh') || ++tries > 12) clearInterval(t);
+      else build();
+    }, 250);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else setTimeout(boot, 60);
 })();
