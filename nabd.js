@@ -328,19 +328,15 @@
       +   '<a class="a-cta" href="' + heroHref + '">افتح المحاضرة</a></div>'
       + '</div>'
 
-      + '<div class="a-app" id="aApp" hidden>'
-      +   '<span class="a-app-ic">' + ICON.android + '</span>'
-      +   '<span class="a-app-tx"><b>حمّل تطبيق مسار</b><span>نفس حسابك ومحتواك</span></span>'
-      +   '<a class="a-app-go" id="aAppGo" href="#" rel="noopener">تحميل</a>'
-      + '</div>'
-      + '<div class="a-level">'
-      +   '<div class="a-lv-left"><div class="a-lv-num">' + ar(level) + '</div>'
-      +   '<div><b>المستوى ' + ar(level) + '</b><span><bdi dir="ltr">' + ar(done) + '</bdi> من <bdi dir="ltr">' + ar(total) + '</bdi> ملف للفصل الدراسي</span></div></div>'
-      +   '<div class="a-pills">' + (chipTxt ? '<div class="a-pill">' + ICON.fire + chipTxt + '</div>' : '') + '</div>'
-      + '</div>'
+      + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
+      + '<div class="a-subs">' + subsHTML + '</div>'
+
+      + indexCard(C)
 
       + statsGrid(S, done, total)
+
       + dueCard(S)
+
       + badgesStrip(S, done)
 
       + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل المواد</a></div>'
@@ -352,11 +348,10 @@
       + '</div>'
 
       + toolsGrid()
-      + latestLessons()
-      + additionsList()
 
-      + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
-      + '<div class="a-subs">' + subsHTML + '</div>'
+      + latestLessons()
+
+      + additionsList()
 
       + '<div class="a-h"><b>مسار النهاردة</b><span>' + ar(stations.length) + ' محطات</span></div>'
       + '<div class="a-today">' + stationsHTML + '</div>'
@@ -367,7 +362,19 @@
       +   '<b id="nhBoardT">شوف ترتيب المتصدرين</b>'
       +   '<span id="nhBoardS">مين الأول في مسار الأسبوع ده؟</span>'
       + '</a>'
-      + indexCard(C);
+
+      + '<div class="a-level">'
+      +   '<div class="a-lv-left"><div class="a-lv-num">' + ar(level) + '</div>'
+      +   '<div><b>المستوى ' + ar(level) + '</b><span><bdi dir="ltr">' + ar(done) + '</bdi> من <bdi dir="ltr">' + ar(total) + '</bdi> ملف للفصل الدراسي</span></div></div>'
+      +   '<div class="a-pills">' + (chipTxt ? '<div class="a-pill">' + ICON.fire + chipTxt + '</div>' : '') + '</div>'
+      + '</div>'
+
+      + '<div class="a-app" id="aApp" hidden>'
+      +   '<span class="a-app-ic">' + ICON.android + '</span>'
+      +   '<span class="a-app-tx"><b>حمّل تطبيق مسار</b><span>نفس حسابك ومحتواك</span></span>'
+      +   '<a class="a-app-go" id="aAppGo" href="#" rel="noopener">تحميل</a>'
+      + '</div>';
+
 
     var hdr = document.querySelector('#chrome .hdr');
     if (hdr) hdr.style.display = 'none';

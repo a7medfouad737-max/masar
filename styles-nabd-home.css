@@ -102,7 +102,7 @@ html[data-look="nabd"] .nh *{box-sizing:border-box}
 .nh .a-trow .st{margin-inline-start:auto;font-size:11px;font-weight:600;color:#0A8F6B;background:#E8F9F3;border:1px solid #CFEDE1;border-radius:999px;padding:6px 9px;flex:none}
 .nh .a-trow .st.wait{color:#9A6B00;background:#FFF6E0}
 
-.nh .a-board{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 14px;box-shadow:0 8px 18px rgba(30,20,80,.05);text-align:center}
+.nh .a-board{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 14px;box-shadow:0 8px 18px rgba(30,20,80,.05);text-align:center}
 .nh .a-board .eic{width:38px;height:38px;border-radius:13px;background:#F4F3FB;display:grid;place-items:center;margin:0 auto 8px;color:#8C8CA8}
 .nh .a-board b{font-size:13px;display:block;margin-bottom:4px}
 .nh .a-board span{font-size:11.5px;color:var(--muted);line-height:1.8;display:block}
