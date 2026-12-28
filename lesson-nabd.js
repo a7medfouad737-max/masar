@@ -88,44 +88,19 @@
       card.insertAdjacentElement('afterend', document.querySelector('.lh-prog'));
     }
 
-    /* ---- أقسام المحاضرة: كل جزء يتقفل ويتفتح، وأزراره تتلم في زرار واحد ---- */
+    /* ---- أقسام المحاضرة: كلها مفتوحة على طول، مفيش قايمة مقفولة ---- */
+    /* شال أحمد التقفيل: عايز الشرح كله متفتح زي الشكل القديم، يقرا وينزل بالصفحة */
     function sections() {
       var host = document.getElementById('lbody');
-      if (!host || host.dataset.sec === '1') return;
+      if (!host) return;
       var blks = host.querySelectorAll('.blk');
-      if (!blks.length) return;
-      host.dataset.sec = '1';
-      [].forEach.call(blks, function (b, i) {
-        var tools = b.querySelector('.btools');
-        var title = '';
-        var ar0 = b.querySelector('bdi[dir="rtl"]');
-        var h = b.querySelector('h1,h2,h3,h4');
-        if (h && h.textContent.trim()) title = h.textContent.trim();
-        else if (ar0 && ar0.textContent.trim()) title = ar0.textContent.trim();
-        else { var st = b.querySelector('b,strong'); if (st) title = st.textContent.trim(); }
-        if (!title) title = (b.textContent || '').trim().slice(0, 60);
-        title = title.replace(/\s+/g, ' ').slice(0, 70);
-        var head = document.createElement('button');
-        head.type = 'button';
-        head.className = 'lh-sec-h';
-        head.innerHTML = '<span>' + title + '</span><i></i>';
-        b.insertBefore(head, b.firstChild);
-        head.addEventListener('click', function () { b.classList.toggle('open'); });
-        if (tools) {
-          var more = document.createElement('button');
-          more.type = 'button'; more.className = 'lh-more'; more.setAttribute('aria-label', 'خيارات');
-          more.textContent = '⋯';
-          tools.appendChild(more);
-          more.addEventListener('click', function (e) { e.stopPropagation(); b.classList.toggle('tools-on'); });
-        }
-        if (i === 0) b.classList.add('open');
+      [].forEach.call(blks, function (b) {
+        b.classList.add('open');
+        var h = b.querySelector('.lh-sec-h');
+        if (h && h.parentNode) h.parentNode.removeChild(h);   /* لو اتزرع من نسخة قديمة */
       });
     }
-    var _sn = 0, _st = setInterval(function () {
-      sections();
-      var host = document.getElementById('lbody');
-      if ((host && host.dataset.sec === '1') || ++_sn > 40) clearInterval(_st);
-    }, 400);
+    var _sn = 0, _st = setInterval(function () { sections(); if (++_sn > 40) clearInterval(_st); }, 400);
     setTimeout(sections, 1200);
 
     setTimeout(summaryCard, 900);
