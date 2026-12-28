@@ -46,8 +46,14 @@
   }
 
   function boot() {
+    window.__lbBoot = boot;
     dock();
-    if (typeof firebase === 'undefined' || !firebase.firestore) { empty('الترتيب محتاج إنترنت'); return; }
+    if (typeof firebase === 'undefined' || !firebase.firestore) {
+      /* الـSDK بيوصل متأخر أحيانًا — بنستنى بدل ما نقول «محتاج إنترنت» */
+      var tr = (window.__lbTries = (window.__lbTries || 0) + 1);
+      if (tr < 40) { setTimeout(function () { if (window.__lbBoot) window.__lbBoot(); }, 250); return; }
+      empty('الترتيب محتاج إنترنت'); return;
+    }
     var auth = firebase.auth ? firebase.auth() : null;
     var me = auth && auth.currentUser ? auth.currentUser.uid : null;
     var db;
