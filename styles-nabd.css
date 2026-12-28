@@ -626,3 +626,20 @@ html[data-look="nabd"] .ask-in button{flex:0 0 auto!important;font-size:13px!imp
   padding:0 18px!important;min-width:76px!important;height:46px!important;line-height:46px!important;white-space:nowrap!important}
 html[data-look="nabd"] .ask-panel{padding-bottom:0!important}
 html[data-look="nabd"] .ask-in{padding-bottom:16px!important}
+html[data-look="nabd"] body[data-page="account"]{padding-top:0!important}
+html[data-look="nabd"] body[data-page="account"] .wrap{padding:16px 18px 130px!important}
+html[data-look="nabd"] body[data-page="account"] #chrome{display:none!important}
+html[data-look="nabd"] body[data-page="account"] .acc-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+html[data-look="nabd"] body[data-page="account"] .acc-head h1{font-size:18px;font-weight:700;color:var(--n-ink)}
+html[data-look="nabd"] body[data-page="account"] .acc-back{background:#fff;border:1px solid var(--n-line);border-radius:99px;padding:8px 14px;
+  font-size:12px;font-weight:600;color:#3B3B60;text-decoration:none}
+html[data-look="nabd"] body[data-page="account"] .tabs2{display:flex;gap:8px;background:#EFEDF7;border-radius:16px;padding:5px;margin-top:12px}
+html[data-look="nabd"] body[data-page="account"] .tabs2 button{flex:1;border:0;background:none;border-radius:12px;padding:11px;
+  font:inherit;font-size:13px;font-weight:700;color:#6E6E8C;cursor:pointer}
+html[data-look="nabd"] body[data-page="account"] .tabs2 button.on{background:#fff;color:#4B3BFF}
+/* زر اسأل مسار: دايرة صغيرة فوق الشريط السفلي في كل الصفحات */
+html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;width:54px!important;height:54px!important;padding:0!important;
+  border-radius:50%!important;overflow:hidden!important;font-size:0!important;justify-content:center!important;background:#fff!important;
+  border:1px solid #E6E1F7!important;box-shadow:0 6px 18px rgba(76,43,208,.22)!important}
+html[data-look="nabd"] .ask-fab b{display:none!important}
+html[data-look="nabd"] .ask-fab::after{content:"؟";font-size:24px!important;font-weight:800;color:#4B3BFF}
