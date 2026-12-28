@@ -665,8 +665,9 @@ body.nav-open .scrim{opacity:1;pointer-events:auto}
 .noteitem.due .ni-n{background:#FFE7E1}
 
 /* ---- phase 4: update toast ---- */
-.sw-toast{position:fixed;left:12px;right:12px;bottom:calc(130px + env(safe-area-inset-bottom,0px));z-index:90;display:flex;align-items:center;gap:10px;justify-content:space-between;background:var(--ink);color:#FFF6EA;border-radius:16px;padding:11px 13px;font-size:12.5px;font-weight:800;box-shadow:0 8px 22px rgba(0,0,0,.25)}
-.sw-toast button{font:inherit;font-size:12px;font-weight:900;border:0;border-radius:99px;background:#FFF6EA;color:var(--ink);padding:6px 14px;cursor:pointer}
+.sw-toast{position:fixed;top:calc(54px + env(safe-area-inset-top,0px));left:0;right:0;bottom:auto;z-index:291;display:flex;align-items:center;gap:10px;justify-content:center;background:var(--ink);color:#FFF6EA;border-radius:0 0 12px 12px;padding:6px 14px;font-size:12px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.sw-toast button{font:inherit;font-size:11.5px;font-weight:900;border:0;border-radius:99px;background:#FFF6EA;color:var(--ink);padding:4px 12px;cursor:pointer}
+.sw-toast #swX{background:transparent;color:#FFF6EA;padding:4px 6px;font-size:13px;line-height:1}
 
 /* ---- phase 4: share quiz ---- */
 .share-btn{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:inherit;font-size:12.5px;font-weight:900;padding:8px 15px;border-radius:99px;border:2px solid var(--line);background:#EFE6FF;box-shadow:3px 3px 0 var(--line);cursor:pointer;color:inherit}
