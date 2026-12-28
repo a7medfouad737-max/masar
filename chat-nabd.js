@@ -12,8 +12,18 @@
   var send = document.getElementById('chSend');
   var db = null, me = null, myName = 'طالب', room = 'general', unsub = null;
 
+  function fitComposer() {
+    var d = document.getElementById('nh-dock');
+    if (!d) return;
+    var r = d.getBoundingClientRect();
+    var gap = window.innerHeight - r.top + 10;
+    if (!isFinite(gap) || gap < 80) gap = 84;
+    if (gap > 160) gap = 160;
+    document.documentElement.style.setProperty('--ch-dock', gap + 'px');
+  }
+
   function dock() {
-    if (document.getElementById('nh-dock')) return;
+    if (document.getElementById('nh-dock')) { fitComposer(); return; }
     var d = document.createElement('nav');
     d.id = 'nh-dock';
     d.innerHTML = '<a href="index.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/></svg>الرئيسية</a>'
@@ -22,6 +32,10 @@
       + '<a href="leaderboard.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg>مسابقات</a>'
       + '<a href="account.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>حسابي</a>';
     document.documentElement.appendChild(d);
+    fitComposer();
+    window.addEventListener('resize', fitComposer);
+    setTimeout(fitComposer, 400);
+    setTimeout(fitComposer, 1500);
   }
 
   function paintTabs() {
@@ -53,7 +67,7 @@
         var rows = [];
         snap.forEach(function (d) { var m = d.data() || {}; rows.push(m); });
         rows.reverse();
-        if (!rows.length) { note('مفيش رسايل لسه', '<p>ابدأ الكلام — أول رسالة بتفتح الموضوع.</p>'); return; }
+        if (!rows.length) { note('مفيش رسايل لسه', '<p>ابعت أول رسالة.</p>'); return; }
         list.innerHTML = rows.map(function (m) {
           var mine = me && m.uid === me;
           var t = m.ts && m.ts.toDate ? m.ts.toDate() : null;
@@ -72,6 +86,9 @@
   }
 
   function boot() {
+    /* خانة الكتابة بره .wrap — لأن أي transform على .wrap بيكسر position:fixed */
+    var ci = document.querySelector('.ch-in');
+    if (ci && ci.parentElement !== document.documentElement) document.documentElement.appendChild(ci);
     dock(); paintTabs();
     var tries = 0;
     (function waitFb() {
