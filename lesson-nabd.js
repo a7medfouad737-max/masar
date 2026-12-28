@@ -41,8 +41,41 @@
     tabs.innerHTML =
       '<a class="on" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">الأسئلة' + (qn ? ' · ' + ar(qn) : '') + '</a>'
       + '<a href="summaries.html?subject=' + encodeURIComponent(f.subject) + '">ملخص صوتي</a>'
-      + '<a href="flashcards.html?subject=' + encodeURIComponent(f.subject) + '">فلاش كارد</a>';
+      + '<a href="flashcards.html?subject=' + encodeURIComponent(f.subject) + '">فلاش كارد</a>'
+      + '<a href="#lh-mm" class="mm">خريطة ذهنية</a>';
     head.parentNode.insertBefore(tabs, head.nextSibling);
+
+    /* شريط تقدم رقيق تحت التابات (تقدم القراءة الحقيقي) */
+    var prog = document.createElement('div');
+    prog.className = 'lh-prog';
+    prog.innerHTML = '<i></i>';
+    tabs.insertAdjacentElement('afterend', prog);
+    function tick() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = h > 0 ? Math.min(100, Math.max(0, window.scrollY / h * 100)) : 0;
+      prog.firstChild.style.width = pct + '%';
+    }
+    window.addEventListener('scroll', tick, { passive: true });
+    window.addEventListener('resize', tick);
+    setTimeout(tick, 800); setTimeout(tick, 2200);
+
+    /* كارت «خلاصة المحاضرة في N نقطة» — من الملخصات الجاهزة بس، من غير أي صياغة */
+    function summaryCard() {
+      if (document.querySelector('.lh-sum')) return;
+      var pts = (window.MASAR_SUMM || {})[f.id];
+      if (!pts || !pts.length) return;
+      var tb = document.querySelector('.lh-tabs');
+      if (!tb) return;
+      var card = document.createElement('section');
+      card.className = 'lh-sum';
+      card.innerHTML = '<h4>خلاصة المحاضرة في ' + ar(pts.length) + ' نقطة</h4><ul>'
+        + pts.map(function (t) { return '<li>' + String(t).replace(/</g, '&lt;') + '</li>'; }).join('')
+        + '</ul>';
+      tb.insertAdjacentElement('afterend', card);
+      card.insertAdjacentElement('afterend', document.querySelector('.lh-prog'));
+    }
+    setTimeout(summaryCard, 900);
+    setTimeout(summaryCard, 2200);
 
     /* البار السفلي */
     var bar = document.createElement('div');
@@ -63,7 +96,20 @@
       if (!body) return;
       var host = document.querySelector('.lh-tools2');
       if (!host) { host = document.createElement('div'); host.className = 'lh-tools2'; body.insertAdjacentElement('afterend', host); }
-      ['.vbar', '.mm-btn', '#audioCard', '.prt-btn'].forEach(function (sel) {
+      ['.vbar', '.mm-btn'].forEach(function (sel) {
+        var el = document.querySelector(sel);
+        if (!el) return;
+        var mm = document.getElementById('lh-mm');
+        if (!mm) {
+          mm = document.createElement('section');
+          mm.id = 'lh-mm';
+          mm.className = 'lh-mm';
+          mm.innerHTML = '<h4>خريطة المحاضرة الذهنية</h4>';
+          host.appendChild(mm);
+        }
+        if (el.parentNode !== mm) mm.appendChild(el);
+      });
+      ['#audioCard', '.prt-btn'].forEach(function (sel) {
         var el = document.querySelector(sel);
         if (el && el.parentNode !== host) host.appendChild(el);
       });

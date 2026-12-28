@@ -89,3 +89,25 @@ html[data-look="nabd"] .lh-opt .l{width:22px;height:22px;border-radius:50%;borde
 html[data-look="nabd"] .lh-opt.sel{border-color:#4B3BFF;background:#FAF9FF}
 html[data-look="nabd"] .lh-opt.sel .l{border-color:#4B3BFF;background:#4B3BFF;color:#fff}
 html[data-look="nabd"] .lh-qbtn{display:block;text-align:center;text-decoration:none;margin-top:4px;background:linear-gradient(120deg,#4B3BFF,#7B4BFF);color:#fff;border-radius:14px;padding:13px;font-weight:700;font-size:13.5px;box-shadow:0 12px 24px rgba(75,59,255,.25)}
+
+/* ===== شريط التقدم + كارت الخلاصة + كارت الخريطة (نبض) ===== */
+html[data-look="nabd"] .lh-prog{position:relative;height:3px;border-radius:99px;background:#EEEBFB;margin:10px 20px 0;overflow:hidden}
+html[data-look="nabd"] .lh-prog>i{display:block;height:100%;width:0;border-radius:99px;background:#6C4BF6;transition:width .12s linear}
+html[data-look="nabd"] .lh-sum{background:#fff;border:1px solid #ECE9FA;border-radius:18px;padding:16px 16px 6px;margin:14px 20px 0}
+html[data-look="nabd"] .lh-sum h4{margin:0 0 10px;font-size:15px;font-weight:800;color:#221F3B}
+html[data-look="nabd"] .lh-sum ul{margin:0;padding:0 0 8px;list-style:none}
+html[data-look="nabd"] .lh-sum li{position:relative;padding:0 16px 0 0;margin:0 0 9px;font-size:13.5px;line-height:1.8;color:#4A4763}
+html[data-look="nabd"] .lh-sum li:before{content:"";position:absolute;right:0;top:9px;width:6px;height:6px;border-radius:50%;background:#6C4BF6;opacity:.55}
+html[data-look="nabd"] .lh-mm{background:#fff;border:1px solid #ECE9FA;border-radius:18px;padding:14px 14px 10px;margin:14px 0 0}
+html[data-look="nabd"] .lh-mm h4{margin:0 0 10px;font-size:15px;font-weight:800;color:#221F3B}
+html[data-look="nabd"] .lh-mm .vbar{background:#F7F5FF!important;border:1px solid #E7E2FB!important;border-radius:14px!important;box-shadow:none!important;color:#3B3B60!important}
+html[data-look="nabd"] .lh-mm .vbar *{color:#3B3B60!important;border-color:#E7E2FB!important}
+html[data-look="nabd"] .lh-mm .mm-btn{background:#6C4BF6!important;color:#fff!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
+html[data-look="nabd"] .lh-tabs a.mm{color:#6C4BF6}
+/* منع أي ستايل قديم يخفي نص كارت «اختبر نفسك» */
+html[data-look="nabd"] .lh-quiz h4{color:#221F3B!important;font-size:15px!important;line-height:1.85!important;margin:6px 0 12px!important;opacity:1!important}
+html[data-look="nabd"] .lh-quiz .k{color:#6C4BF6!important;opacity:1!important}
+html[data-look="nabd"] .lh-opt{background:#fff!important;border:1px solid #E9E5F8!important;color:#2B2844!important;opacity:1!important}
+html[data-look="nabd"] .lh-opt>span{color:#2B2844!important;font-size:13.5px!important;opacity:1!important}
+html[data-look="nabd"] .lh-opt .l{color:#6C4BF6!important;background:#F3F0FF!important}
+html[data-look="nabd"] .lh-opt.sel{border-color:#6C4BF6!important}
