@@ -454,7 +454,7 @@
           return ref.get().then(function (snap) {
             if (!snap.exists) return ref.set({ name: v, username: (cached.email || '').split('@')[0], role: 'student', gender: cached.gender || 'm', createdAt: firebase.firestore.FieldValue.serverTimestamp(), lastSeen: firebase.firestore.FieldValue.serverTimestamp() });
             var d = snap.data() || {};
-            if ((d.role || 'student') !== 'student' || (d.gender && d.createdAt)) throw e;
+            if (d.gender && d.createdAt) throw e;
             var fresh = {}, k;
             for (k in d) { if (Object.prototype.hasOwnProperty.call(d, k)) fresh[k] = d[k]; }
             if (!fresh.gender) fresh.gender = cached.gender || 'm';

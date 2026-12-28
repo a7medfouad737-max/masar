@@ -126,10 +126,10 @@
       return ref.get().then(function (snap) {
         if (!snap.exists) return ref.set(fullDocFrom({}, data));
         var d = snap.data() || {};
-        var role = d.role || 'student';
-        /* منعيدش البناء غير لو المستند ناقص فعلاً، ومش هبناه لو دوره مش طالب
-           (قواعد الإنشاء بتقبل طالب بس، ومش هنمسح مستند مش قادرين نرجّعه). */
-        if (role !== 'student' || (d.gender && d.createdAt)) throw new Error('rules');
+        /* منعيدش البناء غير لو المستند ناقص فعلاً. بنصلّح مستند المستخدم نفسه مهما كان دوره
+           (هو اللي بيعيد بناء سجله من بياناته). قواعد الإنشاء بتقبل role = 'student' بس،
+           فالمستند الجديد بيتكتب طالب — وصلاحية الأدمن في القواعد معمولة بالإيميل مش بالدور. */
+        if (d.gender && d.createdAt) throw new Error('rules');
         try { localStorage.setItem('masar.userdoc.bak.' + S.uid, JSON.stringify(d)); } catch (e) { }
         var fresh = fullDocFrom(d, data);
         return ref.delete().then(function () { return ref.set(fresh); });
