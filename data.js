@@ -3834,9 +3834,9 @@ const LESSONS = {
    {
     "t": "defs",
     "items": [
-     ["do", "do", "Object distance: from the lens to the object.", "بعد الجسم: من العدسة للجسم."],
-     ["di", "di", "Image distance: from the lens to the image.", "بعد الصورة: من العدسة للصورة."],
-     ["f", "f", "Focal length of the lens.", "البعد البؤري للعدسة."]
+     ["do", "بُعد الجسم", "Object distance: from the lens to the object.", "بعد الجسم: من العدسة للجسم."],
+     ["di", "بُعد الصورة", "Image distance: from the lens to the image.", "بعد الصورة: من العدسة للصورة."],
+     ["f", "البعد البؤري", "Focal length of the lens.", "البعد البؤري للعدسة."]
     ]
    },
    {
@@ -3852,9 +3852,9 @@ const LESSONS = {
    {
     "t": "defs",
     "items": [
-     ["ho", "ho", "Object height.", "ارتفاع الجسم."],
-     ["hi", "hi", "Image height.", "ارتفاع الصورة."],
-     ["M", "M", "Lateral magnification: minus means an inverted image.", "التكبير الجانبي: الإشارة السالبة معناها صورة مقلوبة."]
+     ["ho", "ارتفاع الجسم", "Object height.", "ارتفاع الجسم."],
+     ["hi", "ارتفاع الصورة", "Image height.", "ارتفاع الصورة."],
+     ["M", "التكبير الجانبي", "Lateral magnification: minus means an inverted image.", "التكبير الجانبي: الإشارة السالبة معناها صورة مقلوبة."]
     ]
    },
    {
@@ -4115,12 +4115,12 @@ const LESSONS = {
    {
     "t": "defs",
     "items": [
-     ["C water", "C water", "Specific heat capacity of water = 4.2 J per (g·°C).", "السعة الحرارية النوعية للمية = 4.2 جول لكل (جم·°C)."],
-     ["m water", "m water", "Mass of water inside the calorimeter = 150 g.", "كتلة المية جوه المسعر = 150 جم."],
-     ["m metal", "m metal", "Mass of each metal block = 60 g.", "كتلة كل قطعة معدن = 60 جم."],
-     ["T water", "T water", "Initial temperature of the water in the calorimeter.", "درجة حرارة المية الأولية في المسعر."],
-     ["T mixture", "T mixture", "The final peak mixture temperature at thermal equilibrium.", "أعلى درجة حرارة نهائية للخليط عند الاتزان الحراري."],
-     ["T metal", "T metal", "Initial temperature of the heated metal = the boiling water temperature, about 100 °C.", "درجة حرارة المعدن الأولية = درجة حرارة المية المغلية، حوالي 100 °C."]
+     ["C water", "الحرارة النوعية للمية", "Specific heat capacity of water = 4.2 J per (g·°C).", "السعة الحرارية النوعية للمية = 4.2 جول لكل (جم·°C)."],
+     ["m water", "كتلة المية", "Mass of water inside the calorimeter = 150 g.", "كتلة المية جوه المسعر = 150 جم."],
+     ["m metal", "كتلة المعدن", "Mass of each metal block = 60 g.", "كتلة كل قطعة معدن = 60 جم."],
+     ["T water", "درجة حرارة المية", "Initial temperature of the water in the calorimeter.", "درجة حرارة المية الأولية في المسعر."],
+     ["T mixture", "درجة حرارة الخليط", "The final peak mixture temperature at thermal equilibrium.", "أعلى درجة حرارة نهائية للخليط عند الاتزان الحراري."],
+     ["T metal", "درجة حرارة المعدن", "Initial temperature of the heated metal = the boiling water temperature, about 100 °C.", "درجة حرارة المعدن الأولية = درجة حرارة المية المغلية، حوالي 100 °C."]
     ]
    },
    {
@@ -4393,10 +4393,10 @@ const LESSONS = {
    {
     "t": "defs",
     "items": [
-     ["r", "r", "Radius of the friction cylinder, in metres.", "نصف قطر أسطوانة الاحتكاك بالمتر."],
-     ["n", "n", "Number of crank rotations.", "عدد لفات الذراع."],
-     ["F2", "F2", "Load force from the hanging weight, in newtons.", "قوة الحمل من الثقل المعلّق بالنيوتن."],
-     ["F1", "F1", "Opposing force read on the spring balance, in newtons.", "القوة المعاكسة اللي بيقراها الميزان الزنبركي بالنيوتن."]
+     ["r", "نصف قطر الأسطوانة", "Radius of the friction cylinder, in metres.", "نصف قطر أسطوانة الاحتكاك بالمتر."],
+     ["n", "عدد اللفات", "Number of crank rotations.", "عدد لفات الذراع."],
+     ["F2", "قوة الحمل", "Load force from the hanging weight, in newtons.", "قوة الحمل من الثقل المعلّق بالنيوتن."],
+     ["F1", "القوة المعاكسة", "Opposing force read on the spring balance, in newtons.", "القوة المعاكسة اللي بيقراها الميزان الزنبركي بالنيوتن."]
     ]
    },
    {
@@ -4417,10 +4417,10 @@ const LESSONS = {
    {
     "t": "defs",
     "items": [
-     ["m", "m", "Mass of the friction cylinder, in kilograms.", "كتلة أسطوانة الاحتكاك بالكيلوجرام."],
-     ["c", "c", "Specific heat capacity of the cylinder material.", "السعة الحرارية النوعية لمادة الأسطوانة."],
-     ["T1", "T1", "Initial temperature before the rotation starts.", "درجة الحرارة الأولية قبل بداية اللف."],
-     ["T2", "T2", "Final temperature after n rotations.", "درجة الحرارة النهائية بعد n لفة."]
+     ["m", "كتلة الأسطوانة", "Mass of the friction cylinder, in kilograms.", "كتلة أسطوانة الاحتكاك بالكيلوجرام."],
+     ["c", "الحرارة النوعية للأسطوانة", "Specific heat capacity of the cylinder material.", "السعة الحرارية النوعية لمادة الأسطوانة."],
+     ["T1", "درجة الحرارة الأولية", "Initial temperature before the rotation starts.", "درجة الحرارة الأولية قبل بداية اللف."],
+     ["T2", "درجة الحرارة النهائية", "Final temperature after n rotations.", "درجة الحرارة النهائية بعد n لفة."]
     ]
    },
    {
@@ -34431,7 +34431,7 @@ const LESSONS = {
    "items": [
     [
      "A = Away",
-     "A = Away",
+     "بعيد عن القلب",
      "Artery carries blood away from the heart",
      "الشريان بياخد الدم بعيد عن القلب"
     ],
@@ -34781,19 +34781,19 @@ const LESSONS = {
     ],
     [
      "B = Baby",
-     "B = Baby",
+     "ناحية الطفل الصغير",
      "Basilic is on the baby, little finger side",
      "البازيليك ناحية الصباع الصغير زي الطفل الصغير"
     ],
     [
      "C = Cool thumb",
-     "C = Cool thumb",
+     "ناحية الإبهام",
      "Cephalic is the thumb side, the thumbs-up vein",
      "السيفاليك ناحية الإبهام زي علامة الإعجاب"
     ],
     [
      "M = Most used",
-     "M = Most used",
+     "الأكتر استخدامًا",
      "Median cubital is the most used for venipuncture",
      "الميديان كيوبيتال أكتر واحد بيتستخدم في السحب"
     ]
