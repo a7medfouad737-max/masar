@@ -36,9 +36,13 @@
     const d = document.createElement('div');
     d.id = 'swToast';
     d.className = 'sw-toast';
-    d.innerHTML = `<span>فيه إصدار جديد من الموقع</span><button id="swGo">حدّث</button>`;
+    d.innerHTML = `<span>فيه إصدار جديد من الموقع</span><button id="swGo">حدّث</button><button id="swX" aria-label="إغلاق">✕</button>`;
     document.documentElement.appendChild(d);
+    const swHide = () => { try { d.remove(); } catch (e) { } };
+    const swTimer = setTimeout(swHide, 7000);
+    $('#swX').onclick = () => { clearTimeout(swTimer); swHide(); };
     $('#swGo').onclick = () => {
+      clearTimeout(swTimer);
       try { sessionStorage.removeItem('masar.swToasted'); } catch (e) { }
       d.remove();
       if (reg.waiting) reg.waiting.postMessage('skip-waiting');
