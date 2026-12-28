@@ -76,8 +76,18 @@
   var applied = new WeakMap();
   var SKIP = /^(SCRIPT|STYLE|TEXTAREA|INPUT|OPTION|CANVAS)$/;
 
+  var SKIP_CLS = /(^|\s)(ch-m|ch-nm|ch-b|ch-q|ch-tx|ch-sheet-q|ch-pintx|lb-n|acc-n)(\s|$)/;
+  function inUserContent(n) {
+    var el = n.parentNode;
+    for (var i = 0; el && i < 6; i++, el = el.parentNode) {
+      if (el.nodeType === 1 && el.className && typeof el.className === 'string' && SKIP_CLS.test(el.className)) return true;
+      if (el.nodeType === 1 && el.hasAttribute && el.hasAttribute('data-nogender')) return true;
+    }
+    return false;
+  }
   function doText(n) {
     var cur = n.nodeValue;
+    if (inUserContent(n)) return;
     if (!cur || !cur.trim()) return;
     if (applied.get(n) === cur) return;
     var t = G === 'f' ? fem(cur) : cur;

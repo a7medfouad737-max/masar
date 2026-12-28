@@ -221,11 +221,11 @@
       + '<div class="a-today">' + stationsHTML + '</div>'
 
       + '<div class="a-h"><b>ترتيب الأسبوع</b><span>الترتيب الكامل</span></div>'
-      + '<div class="a-board">'
+      + '<a class="a-board" id="nhBoard" href="leaderboard.html">'
       +   '<div class="eic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg></div>'
-      +   '<b>لسه مفيش ترتيب</b>'
-      +   '<span>أول ما تبدأ تعلّم محاضرات وتخلص كويزات، اسمك هيظهر هنا.</span>'
-      + '</div>';
+      +   '<b id="nhBoardT">شوف ترتيب المتصدرين</b>'
+      +   '<span id="nhBoardS">مين الأول في مسار الأسبوع ده؟</span>'
+      + '</a>';
 
     var hdr = document.querySelector('#chrome .hdr');
     if (hdr) hdr.style.display = 'none';
@@ -312,9 +312,24 @@
     });
   }
 
+  function fillBoard() {
+    var t = document.getElementById('nhBoardT'), sub = document.getElementById('nhBoardS');
+    if (!t || typeof firebase === 'undefined' || !firebase.firestore) return;
+    var db;
+    try { db = firebase.firestore(); } catch (e) { return; }
+    db.collection('board').orderBy('points', 'desc').limit(3).get().then(function (snap) {
+      var rows = [];
+      snap.forEach(function (d) { var u = d.data() || {}; if (u.points) rows.push(u.name || 'طالب'); });
+      if (!rows.length) return;
+      t.textContent = rows.join(' · ');
+      sub.textContent = 'المتصدرين الأسبوع ده — اضغط للترتيب الكامل';
+    })['catch'](function () { });
+  }
+
   function boot() {
     build();
     setTimeout(appCard, 1200);
+    setTimeout(fillBoard, 2600);
     var tries = 0;
     var t = setInterval(function () {
       if (document.querySelector('.nh') || ++tries > 12) clearInterval(t);
