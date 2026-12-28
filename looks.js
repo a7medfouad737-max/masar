@@ -28,4 +28,30 @@
   if (v !== 'paper') v = DEF;
   document.documentElement.setAttribute('data-look', v);
   window.MASAR_LOOK = v;
+
+  /* الشكل القديم مالوش إعدادات، فأي حد يختاره كان بيتقفل فيه. الزرار ده بيرجّعه للجديد. */
+  function backChip() {
+    if (v !== 'paper' || document.getElementById('lookChip')) return;
+    var b = document.createElement('button');
+    b.id = 'lookChip';
+    b.type = 'button';
+    b.textContent = '✦ الشكل الجديد';
+    b.setAttribute('aria-label', 'ارجع للشكل الجديد');
+    b.style.cssText = 'position:fixed;bottom:16px;right:14px;z-index:400;border:0;border-radius:999px;'
+      + 'padding:11px 16px;background:linear-gradient(135deg,#4B3BFF,#8B5CFF);color:#fff;'
+      + "font:800 12.5px 'Tajawal',system-ui,sans-serif;box-shadow:0 12px 26px rgba(75,59,255,.38);cursor:pointer";
+    b.onclick = function () {
+      try { localStorage.setItem(KEY, 'nabd'); } catch (e) { }
+      try {
+        var u = new URL(location.href);
+        u.searchParams.set('look', 'nabd');
+        location.href = u.toString();
+      } catch (e) { location.reload(); }
+    };
+    document.body.appendChild(b);
+  }
+  if (v === 'paper') {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', backChip);
+    else backChip();
+  }
 })();

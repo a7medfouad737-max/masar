@@ -462,7 +462,10 @@
     var b = document.createElement('div');
     b.id = 'guestBar';
     b.innerHTML = '<span>وضع التجربة — تقدّمك مش بيتحفظ</span><a href="start.html">سجّل دخولك</a>';
-    document.documentElement.appendChild(b);
+    /* في التدفّق فوق المحتوى (مش ثابت فوق البار السفلي) عشان ما يغطّيش أي كارت */
+    var host = document.querySelector('.wrap');
+    if (host && host.parentNode) host.parentNode.insertBefore(b, host);
+    else document.body.insertBefore(b, document.body.firstChild);
   }
 
   function start() {
