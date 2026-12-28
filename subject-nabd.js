@@ -48,6 +48,28 @@
       + '<div class="sh-prog"><bdi>' + ar(dn) + ' من ' + ar(lec.length) + ' محاضرة</bdi></div>';
     wrap.insertBefore(hero, top.nextSibling);
 
+    /* لوحة تقدّم المادة — أرقام حقيقية من التقدّم المحفوظ */
+    var b0 = null;
+    var allLec = fs;
+    var totB = 0, totG = 0, totC = 0, totCD = 0, totM = 0, qzN = 0;
+    allLec.forEach(function (f) {
+      var L = (typeof LESSONS !== 'undefined' && LESSONS[f.id]) || null;
+      var bl = L && L.blocks ? L.blocks.length : 0;
+      totB += bl;
+      totG += countGot(S, f.id);
+      totC += L && L.flash ? L.flash.length : 0;
+      totCD += Object.keys((S.cards || {})[f.id] || {}).length;
+      totM += countMist(S, f.id);
+      if ((S.quiz || {})[f.id]) qzN++;
+    });
+    var board = document.createElement('div');
+    board.className = 'sh-board';
+    board.innerHTML = '<div class="sb-c"><b>' + ar(totB ? Math.round(totG / totB * 100) : 0) + '٪</b><span>بلوكات فهمتها</span></div>'
+      + '<div class="sb-c"><b><bdi dir="ltr">' + (totC ? ar(totCD) + '/' + ar(totC) : '—') + '</bdi></b><span>بطاقات</span></div>'
+      + '<div class="sb-c"><b>' + ar(qzN) + '</b><span>كويزات</span></div>'
+      + '<div class="sb-c"><b>' + ar(totM) + '</b><span>أخطاء</span></div>';
+    wrap.insertBefore(board, hero.nextSibling);
+
     var b = head.querySelector('.back'); if (b) b.style.display = 'none';
     var ban = head.querySelector('.banner'); if (ban) ban.style.display = 'none';
     var pb = document.getElementById('pboard'); if (pb) pb.style.display = 'none';
@@ -57,6 +79,57 @@
     if (tabs) tabs.classList.add('sh-tabs');
 
     dock();
+  }
+
+  function countGot(S, id) {
+    var n = 0;
+    Object.keys(S.got || {}).forEach(function (k) { if (k.indexOf(id + '#') === 0) n++; });
+    return n;
+  }
+  function countMist(S, id) {
+    var n = 0;
+    Object.keys(S.mist || {}).forEach(function (k) { if ((S.mist[k] || {}).id === id) n++; });
+    return n;
+  }
+  function agoText(ts) {
+    if (!ts) return 'لسه';
+    var d = Math.floor((Date.now() - ts) / 864e5);
+    if (d <= 0) return 'النهاردة';
+    if (d === 1) return 'إمبارح';
+    return 'من ' + ar(d) + ' أيام';
+  }
+
+  /* لوحة تقدّم كل محاضرة جوه الكارت نفسه: فهمت كام من كام · بطاقات · أخطاء · آخر فتح */
+  function enrichList() {
+    var list = document.getElementById('list');
+    if (!list || list.classList.contains('mapwrap')) return;
+    var S = store();
+    var cards = list.querySelectorAll('.lec');
+    for (var i = 0; i < cards.length; i++) {
+      var el = cards[i];
+      if (el.querySelector('.lec-prog')) continue;
+      var a = el.querySelector('a.body');
+      if (!a) continue;
+      var m = /[?&]id=([^&]+)/.exec(a.getAttribute('href') || '');
+      if (!m) continue;
+      var id = decodeURIComponent(m[1]);
+      var L = (typeof LESSONS !== 'undefined' && LESSONS[id]) || null;
+      var blocks = L && L.blocks ? L.blocks.length : 0;
+      var gotN = countGot(S, id);
+      var cardsT = L && L.flash ? L.flash.length : 0;
+      var cardsD = Object.keys((S.cards || {})[id] || {}).length;
+      var mistN = countMist(S, id);
+      var op = (S.opened || {})[id];
+      var pct = blocks ? Math.round(gotN / blocks * 100) : 0;
+      var box = document.createElement('div');
+      box.className = 'lec-prog';
+      box.innerHTML = '<span class="lp-c"><b>' + ar(pct) + '٪</b><i>فهمت <bdi dir="ltr">' + ar(gotN) + '/' + ar(blocks) + '</bdi></i></span>'
+        + '<span class="lp-c"><b><bdi dir="ltr">' + (cardsT ? ar(cardsD) + '/' + ar(cardsT) : '—') + '</bdi></b><i>بطاقات</i></span>'
+        + '<span class="lp-c' + (mistN ? ' bad' : '') + '"><b>' + ar(mistN) + '</b><i>أخطاء</i></span>'
+        + '<span class="lp-c"><b>' + agoText(op) + '</b><i>آخر فتح</i></span>'
+        + '<span class="lp-bar"><em style="width:' + pct + '%"></em></span>';
+      el.appendChild(box);
+    }
   }
 
   function dock() {
@@ -71,7 +144,19 @@
     document.documentElement.appendChild(d);
   }
 
-  function boot() { build(); var n = 0, t = setInterval(function () { if (document.querySelector('.sh-hero') || ++n > 14) clearInterval(t); else build(); }, 250); }
+  function boot() {
+    build();
+    var n = 0, t = setInterval(function () {
+      if (document.querySelector('.sh-hero') || ++n > 14) { clearInterval(t); enrichList(); watch(); }
+      else build();
+    }, 250);
+  }
+  function watch() {
+    var list = document.getElementById('list');
+    if (!list || list.__lpWatch) return;
+    list.__lpWatch = 1;
+    new MutationObserver(function () { enrichList(); }).observe(list, { childList: true });
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else setTimeout(boot, 60);
 })();

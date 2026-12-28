@@ -42,9 +42,12 @@
       var f = FILES.filter(function (x) { return x.id === id; })[0];
       return !f || !isFin(f.subject);
     });
-    var done = doneIds.length, total = actFiles.length;
+    /* رقم واحد في كل الموقع: كل الملفات (٦٤) وكل اللي خلصته — نفس اللي في صفحة التقدّم */
+    var done = Object.keys(S.done).length, total = FILES.length;
     var level = Math.floor(done / 8) + 1;
-    var name = (sess.name || sess.displayName || 'أحمد').trim().split(/\s+/)[0];
+    /* الاسم الحقيقي بس — الزائر ميشوفش اسم حد تاني */
+    var logged = !!(sess && (sess.uid || sess.username || sess.email));
+    var name = logged ? String(sess.name || sess.displayName || sess.username || '').trim().split(/\s+/)[0] : '';
     var C = (typeof window.MASAR_RECOUNT === 'function' ? window.MASAR_RECOUNT() : window.MASAR_COUNTS) || {};
 
     /* ---- الهيدر ---- */
@@ -94,7 +97,7 @@
 
     /* ---- موادك ---- */
     var _subsOrdered = (typeof window.MASAR_SORT_SUBJECTS === 'function') ? window.MASAR_SORT_SUBJECTS(SUBJECTS) : SUBJECTS;
-    var subsHTML = _subsOrdered.filter(function (s) { return !isFin(s.id); }).map(function (s) {
+    var subsHTML = _subsOrdered.map(function (s) {
       var fs = FILES.filter(function (f) { return f.subject === s.id && f.part === 'lectures'; });
       if (!fs.length) fs = FILES.filter(function (f) { return f.subject === s.id; });
       var dn = fs.filter(function (f) { return S.done[f.id]; }).length;
@@ -138,43 +141,170 @@
     }
 
 
-    /* ---- الجديد: آخر ٣ إضافات حقيقية من newdata.js ---- */
-    function newBlock() {
-      var N = window.MASAR_NEW;
-      if (!N || !N.items || !N.items.length) return '';
+    /* ================= الأقسام اللي رجعت للرئيسية ================= */
+    var DAY = 864e5, STAGES = [1, 3, 7, 30];
+    function fById(id) { return FILES.filter(function (f) { return f.id === id; })[0]; }
+    function sById(id) { return SUBJECTS.filter(function (s) { return s.id === id; })[0] || {}; }
+    function addedOf(f) { return (typeof MASAR_ADDED !== 'undefined' && MASAR_ADDED[f.id]) || ''; }
+    function kindOf(f) { return f.part === 'questions' ? 'بنك أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'; }
+    function dShort(iso) { var d = new Date(iso + 'T00:00:00'); return ar(d.getDate()) + ' ' + MO[d.getMonth()]; }
+    function relDay(iso) {
       var t = new Date(); t.setHours(0, 0, 0, 0);
-      function dShort(iso) {
-        var d = new Date(iso + 'T00:00:00');
-        return ar(d.getDate()) + ' ' + MO[d.getMonth()];
+      var d = new Date(iso + 'T00:00:00');
+      var n = Math.round((t - d) / 864e5);
+      if (n <= 0) return 'النهاردة';
+      if (n === 1) return 'امبارح';
+      if (n === 2) return 'من يومين';
+      if (n < 11) return 'من ' + ar(n) + ' أيام';
+      return 'من ' + ar(n) + ' يوم';
+    }
+    function streakOf(st) {
+      var days = (st.visits || []).slice().sort();
+      var run = 0, d = new Date(); d.setHours(0, 0, 0, 0);
+      for (;;) {
+        var k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        if (days.indexOf(k) > -1) { run++; d.setDate(d.getDate() - 1); } else break;
       }
-      function rel(iso) {
-        var d = new Date(iso + 'T00:00:00');
-        var n = Math.round((t - d) / 86400000);
-        if (n <= 0) return 'النهاردة';
-        if (n === 1) return 'امبارح';
-        if (n === 2) return 'من يومين';
-        if (n < 11) return 'من ' + ar(n) + ' أيام';
-        return 'من ' + ar(n) + ' يوم';
-      }
-      var rows = N.items.slice(0, 3).map(function (it) {
-        var m = [esc(it.sn)];
-        if (it.q) m.push('<bdi dir="ltr">' + ar(it.q) + '</bdi> سؤال');
-        if (it.c) m.push('<bdi dir="ltr">' + ar(it.c) + '</bdi> كارت');
-        if (it.m) m.push('خريطة');
-        return '<a class="a-new-row" href="' + esc(it.href) + '">'
-          + '<span class="ic2">' + (it.q && !it.c ? '؟' : 'م') + '</span>'
-          + '<span class="tx2"><b>' + esc(it.title) + '</b><small>' + m.join(' · ') + '</small></span>'
-          + '<span class="d2">' + dShort(it.d) + '</span></a>';
-      }).join('');
-      return '<div class="a-new"><div class="a-new-h"><b>الجديد</b><a href="new.html">كل الجديد</a></div>'
-        + rows
-        + '<div class="a-new-h" style="margin-top:10px"><a href="features.html">مزايا مسار — كل اللي الموقع بيعمله</a></div>'
-        + '</div>';
+      return run;
+    }
+
+    /* ١) إحصائياتك — ٦ كروت، كل رقم من تقدّم حقيقي */
+    function statsGrid(st, doneN, totalN) {
+      var term = totalN ? Math.round(doneN / totalN * 100) : 0;
+      var qk = Object.keys(st.quiz || {}), qavg = 0;
+      if (qk.length) { var sum = 0; qk.forEach(function (k) { sum += (st.quiz[k] && st.quiz[k].best) || 0; }); qavg = Math.round(sum / qk.length); }
+      var cardsT = 0, cardsD = 0;
+      if (typeof LESSONS !== 'undefined') Object.keys(LESSONS).forEach(function (id) { cardsT += (LESSONS[id].flash || []).length; cardsD += Object.keys((st.cards || {})[id] || {}).length; });
+      var due = Math.max(0, cardsT - cardsD);
+      var stk = streakOf(st), mist = Object.keys(st.mist || {}).length;
+      var cells = [
+        ['نسبة الترم', ar(term) + '٪', term, '#4B3BFF'],
+        ['متوسط الكويزات', qk.length ? ar(qavg) + '٪' : '—', qavg, '#0FB98A'],
+        ['بطاقات للمراجعة', cardsT ? ar(due) : '—', cardsT ? Math.round(due / cardsT * 100) : 0, '#F0A500'],
+        ['سلسلة الأيام', ar(stk) + ' يوم', Math.min(100, stk * 14), '#FF7A59'],
+        ['ملفات خلصتها', ar(doneN) + ' من ' + ar(totalN), term, '#2A2A55'],
+        ['أخطاء في دفترك', ar(mist), Math.min(100, mist * 4), '#E4552F']
+      ];
+      return '<div class="a-h"><b>إحصائياتك</b><span>بتتحدّث لوحدها</span></div><div class="h-stats">'
+        + cells.map(function (c) {
+          return '<div class="h-stat"><span class="k">' + c[0] + '</span><b>' + c[1] + '</b>'
+            + '<i><em style="width:' + Math.max(3, Math.min(100, c[2])) + '%;background:' + c[3] + '"></em></i></div>';
+        }).join('') + '</div>';
+    }
+
+    /* ٢) مراجعة النهاردة — مواعيد التكرار المتباعد الحقيقية (١ / ٣ / ٧ / ٣٠ يوم) */
+    function dueCard(st) {
+      var due = [];
+      FILES.forEach(function (f) {
+        var r = (st.rev || {})[f.id]; if (!r) return;
+        var stage = r.stage || 0; if (stage >= STAGES.length) return;
+        var t = (r.last || r.first) + STAGES[stage] * DAY;
+        if (t <= Date.now()) due.push({ f: f, t: t });
+      });
+      due.sort(function (a, b) { return a.t - b.t; });
+      var opened = Object.keys(st.rev || {}).length;
+      var num, txt;
+      if (!opened) { num = '—'; txt = 'افتح أول درس وهتبدأ مواعيد المراجعة (١ · ٣ · ٧ · ٣٠ يوم)'; }
+      else if (!due.length) { num = ar(0); txt = 'مفيش حاجة مستحقة النهاردة — تمام'; }
+      else { num = ar(due.length); txt = 'أولها: ' + due[0].f.title; }
+      return '<a class="h-due' + (due.length ? ' hot' : '') + '" href="review.html">'
+        + '<span class="k">مراجعة النهاردة</span><b>' + num + '</b><span class="s">' + esc(txt) + '</span>'
+        + '<span class="go">افتح</span></a>';
+    }
+
+    /* ٣) شريط الشارات — على الرئيسية مش جوه صفحة التقدم بس */
+    function badgesStrip(st, doneN) {
+      var anySubj = SUBJECTS.some(function (s) {
+        var fs = FILES.filter(function (f) { return f.subject === s.id; });
+        return fs.length && fs.every(function (f) { return st.done[f.id]; });
+      });
+      var perfect = Object.keys(st.quiz || {}).some(function (k) { return ((st.quiz[k] && st.quiz[k].best) || 0) >= 100; });
+      var stk = streakOf(st);
+      var list = [
+        ['🏆', 'خلصت مادة كاملة', anySubj],
+        ['١٠', 'خلصت ١٠ دروس', doneN >= 10],
+        ['✓', '١٠/١٠ في كويز', perfect],
+        ['▤', 'أول درس خلصته', doneN >= 1],
+        ['▲', '٥ أيام على التوالي', stk >= 5]
+      ];
+      var got = list.filter(function (b) { return b[2]; }).length;
+      return '<div class="a-h"><b>شاراتك</b><a href="progress.html">' + ar(got) + ' من ' + ar(list.length) + '</a></div><div class="h-badges">'
+        + list.map(function (b) {
+          return '<div class="h-badge' + (b[2] ? ' got' : '') + '"><span>' + b[0] + '</span><b>' + b[1] + '</b><i>' + (b[2] ? 'واخدها' : 'لسه') + '</i></div>';
+        }).join('') + '</div>';
+    }
+
+    /* ٤) أدوات — ٨ تايلز على السطح (كلها صفحات شغالة) */
+    function toolsGrid() {
+      var T = [
+        ['study.html', 'أدوات مذاكرة', 'على بياناتك', '✎', 'i-s'],
+        ['week.html', 'خطة الأسبوع', 'تذاكر إيه كل يوم', '▤', 'i-w'],
+        ['catalog.html?missing=1', 'إيه اللي ناقصني', 'اللي لسه مفتحتهوش', '◎', 'i-n'],
+        ['progress.html', 'تقدّمك وشاراتك', 'صورة تشاركها', '★', 'i-p'],
+        ['quickreview.html', 'المراجعة السريعة', '٥ دقايق قبل ما تنام', '↻', 'i-q2'],
+        ['mistakes.html', 'دفتر الأخطاء', 'اللي غلطت فيه', '✗', 'i-x'],
+        ['glossary.html', 'القاموس', 'المصطلحات', '§', 'i-g'],
+        ['sync.html', 'مزامنة بكود', 'موبايل ↔ لابتوب', '⇄', 'i-y']
+      ];
+      return '<div class="a-h"><b>أدوات</b><span>' + ar(T.length) + ' أدوات</span></div><div class="h-tools">'
+        + T.map(function (t) {
+          return '<a class="h-tool" href="' + t[0] + '"><span class="ic ' + t[4] + '">' + t[3] + '</span>'
+            + '<span class="tx"><b>' + t[1] + '</b><i>' + t[2] + '</i></span></a>';
+        }).join('') + '</div>';
+    }
+
+    /* ٥) أحدث الدروس — بالتاريخ الحقيقي مش ٣ عناصر نفس اليوم */
+    function latestLessons() {
+      var idx = {};
+      FILES.forEach(function (f, i) { idx[f.id] = i; });
+      var list = FILES.filter(function (f) { return f.part !== 'questions' && f.part !== 'section' && addedOf(f); })
+        .slice().sort(function (a, b) { return (addedOf(b) || '').localeCompare(addedOf(a) || '') || (idx[b.id] - idx[a.id]); })
+        .slice(0, 4);
+      if (!list.length) return '';
+      return '<div class="a-h"><b>أحدث الدروس</b><a href="new.html">كل الجديد</a></div><div class="h-list">'
+        + list.map(function (f) {
+          var s = sById(f.subject);
+          return '<a class="h-row" href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">'
+            + '<span class="dot" style="background:' + esc(s.color) + '"></span>'
+            + '<span class="tx"><b>' + esc(f.title) + '</b><i>' + esc(s.name) + ' · ' + ar(f.slides) + ' سلايد</i></span>'
+            + '<span class="d">' + relDay(addedOf(f)) + '</span></a>';
+        }).join('') + '</div>';
+    }
+
+    /* ٦) آخر الإضافات — قائمة حقيقية بالتاريخ (MASAR_ADDED) */
+    function additionsList() {
+      var idx = {};
+      FILES.forEach(function (f, i) { idx[f.id] = i; });
+      var list = FILES.filter(function (f) { return addedOf(f); })
+        .slice().sort(function (a, b) { return (addedOf(b) || '').localeCompare(addedOf(a) || '') || (idx[b.id] - idx[a.id]); })
+        .slice(0, 10);
+      if (!list.length) return '';
+      return '<div class="a-h"><b>آخر الإضافات</b><a href="new.html">كل الجديد</a></div><div class="h-list h-adds">'
+        + list.map(function (f) {
+          var s = sById(f.subject);
+          return '<a class="h-row" href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">'
+            + '<span class="dt"><b>' + dShort(addedOf(f)) + '</b><i>' + kindOf(f) + '</i></span>'
+            + '<span class="tx"><b>' + esc(f.title) + '</b><i>' + esc(s.name) + '</i></span></a>';
+        }).join('') + '</div>';
+    }
+
+    /* ٧) الفهرس الكامل — بارز مش لينك صغير تحت */
+    function indexCard(C) {
+      var lec = FILES.filter(function (f) { return f.part === 'lectures'; }).length;
+      var qf = FILES.filter(function (f) { return f.part === 'questions'; }).length;
+      return '<a class="h-index" href="catalog.html"><div class="hi-t"><b>الفهرس الكامل</b><span>كل اللي على الموقع</span></div>'
+        + '<div class="hi-n">'
+        + '<span><bdi dir="ltr">' + ar(lec) + '</bdi> محاضرة</span>'
+        + '<span><bdi dir="ltr">' + ar(qf) + '</bdi> ملف أسئلة</span>'
+        + '<span><bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span>'
+        + '<span><bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> بطاقة</span>'
+        + '<span><bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></div>'
+        + '<span class="hi-go">افتح الفهرس ←</span></a>';
     }
 
     var html = ''
       + '<div class="a-top">'
-      +   '<div class="a-hello"><div class="a-date">' + esc(dateTxt) + ' · ' + esc(timeTxt) + '</div><h2>أهلًا يا ' + esc(name) + '</h2></div>'
+      +   '<div class="a-hello"><div class="a-date">' + esc(dateTxt) + ' · ' + esc(timeTxt) + '</div><h2>' + (name ? 'أهلًا يا ' + esc(name) : 'أهلًا بيك') + '</h2></div>'
       +   '<div class="a-actions">'
       +     '<a class="a-ico" href="alerts.html" aria-label="التنبيهات">' + ICON.bell + '</a>'
       +     '<a class="a-ava" href="account.html" aria-label="المستوى ' + ar(level) + '">' + ar(level) + '</a>'
@@ -183,6 +313,9 @@
 
       + '<div class="a-search">' + ICON.search
       +   '<input id="nhq" type="search" placeholder="دوّر على محاضرة أو مادة…" autocomplete="off">'
+      +   '<button class="a-mic" id="nhm" type="button" aria-label="بحث بالصوت" title="بحث بالصوت">'
+      +     '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></svg>'
+      +   '</button>'
       +   '<kbd>بحث</kbd><div class="a-res" id="nhres"></div>'
       + '</div>'
 
@@ -206,7 +339,11 @@
       +   '<div class="a-pills">' + (chipTxt ? '<div class="a-pill">' + ICON.fire + chipTxt + '</div>' : '') + '</div>'
       + '</div>'
 
-      + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل الأدوات</a></div>'
+      + statsGrid(S, done, total)
+      + dueCard(S)
+      + badgesStrip(S, done)
+
+      + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل المواد</a></div>'
       + '<div class="a-grid">'
       +   '<a class="a-tile" href="exam.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + '<bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span></a>'
       +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + '<bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت</span></a>'
@@ -214,7 +351,10 @@
       +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
       + '</div>'
 
-      + newBlock()
+      + toolsGrid()
+      + latestLessons()
+      + additionsList()
+
       + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
       + '<div class="a-subs">' + subsHTML + '</div>'
 
@@ -226,7 +366,8 @@
       +   '<div class="eic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 4h10v4a5 5 0 0 1-10 0Z"/><path d="M17 5h2a2 2 0 0 1 0 4h-1M7 5H5a2 2 0 0 0 0 4h1M9 17h6M12 13v4M8 21h8"/></svg></div>'
       +   '<b id="nhBoardT">شوف ترتيب المتصدرين</b>'
       +   '<span id="nhBoardS">مين الأول في مسار الأسبوع ده؟</span>'
-      + '</a>';
+      + '</a>'
+      + indexCard(C);
 
     var hdr = document.querySelector('#chrome .hdr');
     if (hdr) hdr.style.display = 'none';
@@ -256,6 +397,32 @@
             + esc(f.title) + '<em>' + esc(s.name) + '</em></a>';
         }).join('') : '<div class="empty">مفيش نتيجة بالاسم ده</div>';
         res.classList.add('open');
+      });
+    }
+
+    /* المايك في البحث — بحث بالصوت عربي */
+    var mic = document.getElementById('nhm');
+    if (mic) {
+      var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      mic.addEventListener('click', function () {
+        if (!SR) {
+          note('البحث بالصوت مش مدعوم في المتصفح ده');
+          return;
+        }
+        try {
+          var rec = new SR();
+          rec.lang = 'ar-EG';
+          rec.interimResults = false;
+          rec.maxAlternatives = 1;
+          mic.classList.add('on');
+          rec.onresult = function (e) {
+            var txt = (e.results && e.results[0] && e.results[0][0] && e.results[0][0].transcript) || '';
+            if (inp && txt) { inp.value = txt; inp.dispatchEvent(new Event('input')); }
+          };
+          rec.onerror = function () { mic.classList.remove('on'); };
+          rec.onend = function () { mic.classList.remove('on'); };
+          rec.start();
+        } catch (e) { mic.classList.remove('on'); }
       });
     }
 
@@ -293,24 +460,13 @@
 
   var APK = 'https://github.com/a7medfouad737-max/masar-app/releases/latest/download/masar-latest.apk';
   function appCard() {
+    /* لينك مباشر بس — طلب HEAD على GitHub Releases بيترفض بسبب CORS
+       فالكارت كان بيقول «قريبًا» والملف موجود فعلًا. */
     var box = document.getElementById('aApp');
     if (!box) return;
-    fetch(APK, { method: 'HEAD' }).then(function (r) {
-      if (r && r.ok) {
-        box.hidden = false;
-        var go = document.getElementById('aAppGo');
-        if (go) { go.href = APK; go.textContent = 'تحميل'; }
-      } else {
-        box.hidden = false;
-        box.classList.add('soon');
-        var g2 = document.getElementById('aAppGo');
-        if (g2) { g2.removeAttribute('href'); g2.textContent = 'قريبًا'; g2.setAttribute('aria-disabled', 'true'); }
-      }
-    })['catch'](function () {
-      box.hidden = false; box.classList.add('soon');
-      var g3 = document.getElementById('aAppGo');
-      if (g3) { g3.removeAttribute('href'); g3.textContent = 'قريبًا'; }
-    });
+    box.hidden = false;
+    var go = document.getElementById('aAppGo');
+    if (go) { go.href = APK; go.textContent = 'تحميل'; go.setAttribute('rel', 'noopener'); }
   }
 
   function fillBoard() {
@@ -325,6 +481,14 @@
       t.textContent = rows.join(' · ');
       sub.textContent = 'المتصدرين الأسبوع ده — اضغط للترتيب الكامل';
     })['catch'](function () { });
+  }
+
+  function note(txt) {
+    var n = document.getElementById('nh-note');
+    if (!n) return;
+    n.textContent = txt;
+    n.classList.add('show');
+    setTimeout(function () { n.classList.remove('show'); }, 2400);
   }
 
   function boot() {

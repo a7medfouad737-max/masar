@@ -49,7 +49,8 @@
     var cards = _ord.filter(function (s) { return !_isDone(s); }).map(subCard).join('');
     var doneCards = _ord.filter(_isDone).map(subCard).join('');
 
-    var activeN = _ord.filter(function (s) { return !_isDone(s); }).length;
+    /* رقم واحد زي الرئيسية: كل المواد اللي ليها ملفات (٨) — والخلصوا بيتعرضوا في قسم لوحدهم */
+    var activeN = _ord.filter(function (s) { return FILES.some(function (f) { return f.subject === s.id; }); }).length;
     var host = document.createElement('div');
     host.className = 'nc';
     host.innerHTML =

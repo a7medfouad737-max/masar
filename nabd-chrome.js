@@ -7,7 +7,12 @@
     quiz: 'الكويز', flashcards: 'فلاش كارد', mmap: 'الخرايط الذهنية', 'mind-map': 'الخرايط الذهنية',
     chat: 'الشات', competitions: 'المسابقات', leaderboard: 'المتصدرين', account: 'حسابي',
     new: 'الجديد', features: 'المزايا', who: 'الطلاب', explain: 'اسأل مسار', alerts: 'التنبيهات',
-    progress: 'المستوى والتقدم', summaries: 'الملخصات الصوتية', start: 'ابدأ من هنا', exams: 'جدول الامتحانات'
+    progress: 'المستوى والتقدم', summaries: 'الملخصات الصوتية', start: 'ابدأ من هنا', exams: 'جدول الامتحانات',
+    board: 'المتصدرين', due: 'مراجعة النهاردة', mist: 'دفتر الأخطاء', search: 'البحث', notes: 'ملاحظاتي',
+    week: 'خطة الأسبوع', study: 'أدوات مذاكرة', sync: 'مزامنة بكود', glossary: 'القاموس', quickreview: 'مراجعة سريعة',
+    lastday: 'مراجعة آخر يوم', sleep: 'مراجعة قبل النوم', daily: 'مراجعة يومية', dash: 'تقدّمك الأسبوعي',
+    soon: 'الامتحان قرّب', about: 'عن الموقع', share: 'مشاركة', admin: 'الإدارة', mock: 'امتحان محاكاة',
+    review: 'مراجعة', quiz: 'الكويز', flashcards: 'فلاش كارد', lesson: 'المحاضرة'
   };
   var page = document.body ? (document.body.getAttribute('data-page') || '') : '';
   function isAdmin() {

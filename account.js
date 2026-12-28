@@ -316,7 +316,8 @@
   function start() {
     var s = sess() || {};
     S.uid = s.uid || ''; S.email = s.email || ''; S.name = s.name || ''; S.username = s.username || ''; S.gender = s.gender || 'm';
-    if (!S.uid) { body.innerHTML = '<div class="acc-card"><p class="hint">محتاج تسجل دخول الأول.</p></div>'; return; }
+    if (!S.uid) { body.innerHTML = '<div class="acc-card"><p class="hint">محتاج تسجل دخول الأول.</p>'
+      + '<a class="acc-login" href="start.html">سجّل دخولك</a></div>'; return; }
     render();
     waitFB(function () {
       if (!db) return;
