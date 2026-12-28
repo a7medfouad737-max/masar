@@ -45,7 +45,7 @@ html[data-look="nabd"] body{
 html[data-look="nabd"] body::before,
 html[data-look="nabd"] body::after{display:none !important}
 html[data-look="nabd"] *{box-shadow:none !important;text-shadow:none !important}
-html[data-look="nabd"] body{padding-top:70px}
+html[data-look="nabd"] body{padding-top:calc(18px + env(safe-area-inset-top))!important}
 html[data-look="nabd"] .wrap{max-width:720px;margin:0 auto;padding:0 18px 120px}
 
 /* عناوين الأقسام */
