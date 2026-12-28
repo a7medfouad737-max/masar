@@ -7,7 +7,7 @@
   var ADMIN_MAIL = 'ahmedfouad@masar-students.web.app';
   var host = document.getElementById('whoList');
   var sumBox = document.getElementById('whoSum');
-  var state = { all: [], q: '', sort: 'new', shown: 20 };
+  var state = { all: [], q: '', sort: 'new', shown: 50 };
 
   function j(s) { try { return JSON.parse(s || '{}'); } catch (e) { return {}; } }
   var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
@@ -55,7 +55,7 @@
     var slice = rows.slice(0, state.shown);
     host.innerHTML = slice.map(function (r) {
       return '<div class="who-card">'
-        + '<div class="who-top"><b>' + esc(r.name) + '</b><span class="who-g">' + (r.gender === 'f' ? 'أنثى' : 'ذكر') + '</span></div>'
+        + '<div class="who-top"><b>' + esc(r.name) + '</b><span class="who-g">' + (r.gender === 'f' ? 'أنثى' : r.gender === 'm' ? 'ذكر' : 'مش محدد') + '</span></div>'
         + '<div class="who-un">@' + esc(r.username) + '</div>'
         + '<div class="who-meta">'
         +   '<span>سجل ' + esc(dShort(r.createdAt)) + '</span>'
@@ -107,7 +107,7 @@
           var m = metrics(x.progress || {});
           rows.push({
             uid: d.id, name: x.name || x.username || 'طالب', username: x.username || '—',
-            gender: x.gender || 'm', createdAt: x.createdAt, lastSeen: x.lastSeen,
+            gender: x.gender || '', createdAt: x.createdAt, lastSeen: x.lastSeen,
             createdMs: x.createdAt && x.createdAt.toMillis ? x.createdAt.toMillis() : 0,
             today: sameDay(x.lastSeen), pts: m.pts, lectures: m.lectures, quizzes: m.quizzes,
             best: m.best, days: m.days
