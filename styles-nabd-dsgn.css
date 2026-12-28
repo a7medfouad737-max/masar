@@ -1,0 +1,152 @@
+/* مسار · «نبض» — نظام عرض الشرح: أربع معالجات (كروت · مسار · لوحة مقارنة · سؤال وجواب) */
+/* كل الكلاسات d-* عشان متتضاربش مع ستايلات المحاضرة القديمة. */
+
+.dbox{--d-red:#C2415A;--d-line:#ECE9FA;--d-ink:#14142B;--d-mute:#5C5A78;--d-mute2:#6E6C86}
+.dbox [dir="ltr"]{unicode-bidi:isolate}
+
+/* ---------- ١ · كروت المفاهيم ---------- */
+.dcards{display:flex;flex-direction:column;gap:10px;margin:10px 0 4px}
+.dcard{background:#fff;border:1px solid var(--d-line);border-radius:16px;padding:12px 13px;box-shadow:0 6px 16px rgba(30,20,80,.045);display:flex;gap:10px;align-items:flex-start}
+.dic{flex:none;width:34px;height:34px;border-radius:11px;background:#FDEDF0;color:#C2415A;display:grid;place-items:center}
+.dbd{min-width:0;flex:1}
+.dtag{display:inline-block;font-size:9.5px;font-weight:700;letter-spacing:.2px;color:#A03A50;background:#FDEDF0;border-radius:6px;padding:2px 7px;margin-bottom:5px}
+.dtag .ta{color:#B0788A;font-weight:600}
+.dh4{margin:0;font-size:14px;font-weight:700;color:var(--d-ink);line-height:1.35}
+.dar{margin-top:1px;font-size:12px;color:var(--d-mute)}
+.dp{margin:6px 0 0;font-size:11.5px;color:var(--d-mute2);line-height:1.5}
+.dar2{margin-top:3px;font-size:11.5px;color:var(--d-mute2);line-height:1.5}
+.dcard.proc{border-inline-start:3px solid var(--d-red)}
+.dcard.warn{background:#FFF8F6;border-color:#F4DED6;border-inline-start:3px solid #D9534F}
+.dcard.warn .dic{background:#FCE9E5;color:#C0392B}
+.dcard.warn .dtag{background:#FCE9E5;color:#9B3B34}
+.dcard.sig{border-style:dashed;border-color:#E4DEFA;background:#FCFBFF}
+.dcard.sig .dic{background:#F1EDFF;color:#6C5CE0}
+.dcard.sig .dtag{background:#F1EDFF;color:#5B4BC4}
+.dcard.sig .dtag .ta{color:#8E86C8}
+
+/* ---------- ٢ · المسار ---------- */
+.dpath{display:flex;flex-direction:column;gap:0;margin:10px 0 4px}
+.dintro{font-size:12.5px;font-weight:700;color:var(--d-ink);line-height:1.4;margin-bottom:2px}
+.dintro .gar{display:block;font-size:11.5px;font-weight:400;color:var(--d-mute);margin-top:2px}
+.dst{background:#fff;border:1px solid var(--d-line);border-radius:14px;padding:9px 11px;display:flex;align-items:center;gap:9px;box-shadow:0 4px 12px rgba(30,20,80,.04)}
+.dst .sdn{flex:none;width:23px;height:23px;border-radius:8px;background:#FDEDF0;color:var(--d-red);font-weight:700;font-size:11.5px;display:grid;place-items:center}
+.dst .sdt{flex:1;min-width:0}
+.dst .sdt b{display:block;font-size:13px;color:var(--d-ink);line-height:1.3}
+.dst .sdt span{display:block;font-size:11.5px;color:var(--d-mute2);margin-top:2px;line-height:1.4}
+.dst.first{border-color:#F0CBD2;background:#FFFBFC}
+.darrow{height:15px;display:grid;place-items:center;color:#C9A7B0;font-size:11px;line-height:1}
+
+/* ---------- ٣ · لوحة المقارنة ---------- */
+.dboard{background:#fff;border:1px solid var(--d-line);border-radius:16px;padding:11px;margin:10px 0 4px;box-shadow:0 6px 16px rgba(30,20,80,.045)}
+.dcols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dcol{border-radius:12px;padding:9px 10px}
+.dcol.a{background:#FDEDF0;border:1px solid #F5D3DA}
+.dcol.b{background:#EEF2FD;border:1px solid #D9E1F7}
+.dcol .ccn{display:block;font-size:12.5px;font-weight:700;color:var(--d-ink);line-height:1.3}
+.dcol .cca{display:block;font-size:10.5px;color:var(--d-mute);margin-top:1px;margin-bottom:6px}
+.dcol .ccr{display:block;font-size:11px;color:#3B3B58;line-height:1.45;margin-top:5px}
+.dcol .ccr i{display:block;font-style:normal;font-size:10.5px;color:#6E6C86;margin-top:1px}
+.ddiff{margin-top:9px;background:#FFF9F2;border:1px dashed #F0DCC2;border-radius:10px;padding:7px 10px}
+.ddiff b{display:block;font-size:11px;color:#8A5A16;line-height:1.4}
+.ddiff span{display:block;font-size:11px;color:#8A5A16;margin-top:1px;line-height:1.4}
+/* صفوف مقابلة (فئة / وصف) */
+.drows{display:flex;flex-direction:column;gap:7px;margin:10px 0 4px}
+.drow{display:grid;grid-template-columns:1fr 1.25fr;gap:8px;background:#fff;border:1px solid var(--d-line);border-radius:12px;padding:9px 10px}
+.drow .dk b{display:block;font-size:12px;color:var(--d-ink);line-height:1.35}
+.drow .dk i{display:block;font-style:normal;font-size:10.5px;color:var(--d-mute);margin-top:1px}
+.drow .dv b{display:block;font-size:11.5px;color:#3B3B58;line-height:1.45}
+.drow .dv i{display:block;font-style:normal;font-size:11px;color:#6E6C86;margin-top:2px;line-height:1.45}
+
+/* ---------- وحدة نص قصيرة (سطرين كتير) ---------- */
+.dunits{display:flex;flex-direction:column;gap:8px;margin:10px 0 4px}
+.dunit{background:#fff;border:1px solid var(--d-line);border-radius:14px;padding:11px 12px}
+.dunit p{margin:0;font-size:12.5px;color:#22223A;line-height:1.6}
+.dunit p+p{margin-top:6px}
+.dunit .gar{margin-top:5px;font-size:11.5px;color:var(--d-mute2);line-height:1.55}
+.dlead{background:#F7F5FF;border:1px solid #E7E2FB;border-radius:16px;padding:12px 13px;margin:8px 0 12px}
+.dlead p{margin:0;font-size:13px;font-weight:600;color:#22223A;line-height:1.6}
+.dlead .gar{margin-top:5px;font-size:11.5px;font-weight:400;color:var(--d-mute2);line-height:1.55}
+
+/* ---------- ٤ · سؤال وجواب (آخر المحاضرة) ---------- */
+.dsec{display:flex;align-items:center;gap:8px;margin:20px 0 10px}
+.dsec h3{margin:0;font-size:14px;font-weight:700;color:var(--d-ink);line-height:1.3}
+.dsec h3 small{display:block;font-size:11.5px;font-weight:400;color:var(--d-mute);margin-top:1px}
+.dsec .dn2{flex:none;width:26px;height:26px;border-radius:9px;background:#FDEDF0;color:var(--d-red);font-weight:700;font-size:12px;display:grid;place-items:center}
+.dq{background:#fff;border:1px solid var(--d-line);border-radius:16px;padding:11px 12px;margin-bottom:9px;box-shadow:0 5px 14px rgba(30,20,80,.04)}
+.dq .dqq{display:flex;gap:8px;align-items:flex-start}
+.dq .dqq .qk{flex:none;width:19px;height:19px;border-radius:6px;background:var(--d-red);color:#fff;font-size:10.5px;font-weight:700;display:grid;place-items:center}
+.dq .dqq .qqt{min-width:0;flex:1}
+.dq .dqq b{display:block;font-size:12.5px;color:var(--d-ink);line-height:1.4}
+.dq .dqq .qar{display:block;font-size:11px;color:var(--d-mute);margin-top:2px}
+.dans{margin-top:8px;padding:8px 10px;background:#F8F7FF;border-radius:10px}
+.dans b{display:block;font-size:12px;color:#33334E;line-height:1.5}
+.dans span{display:block;font-size:11px;color:#5C5A78;margin-top:2px;line-height:1.5}
+.dwhy{margin-top:6px;font-size:11px;color:#7A7894;line-height:1.5}
+.dwhy b{display:block;color:var(--d-red);font-weight:700;margin-bottom:2px}
+.dwhy .wa{display:block;color:#8B89A6;margin-top:1px}
+.dcallout{background:#FFF8F6;border:1px solid #F4DED6;border-inline-start:3px solid #D9534F;border-radius:14px;padding:10px 12px;margin-top:10px}
+.dcallout .ctt b{display:block;font-size:12px;color:#8E3B38;line-height:1.35}
+.dcallout .ctt span{display:block;font-size:10.5px;color:#B0788A;margin-top:1px}
+.dcallout p{margin:6px 0 0;font-size:11.5px;color:#6E6C86;line-height:1.55}
+.dcallout p.gar{margin-top:3px;color:#8B7C7A}
+
+/* الحاوية جوه بلوك المحاضرة — البلوك نفسه flex، فبنجبر النظام ياخد العرض كامل */
+.dbox,.dclose{display:block!important;width:100%!important;box-sizing:border-box}
+.dcards,.dpath,.dunits,.drows,.dboard,.dq,.dcallout,.dsec,.dlead,.dintro{width:100%;box-sizing:border-box}
+.blk.dclose{padding:0!important;border:0!important;background:none!important;box-shadow:none!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important}
+
+/* لوحة مقارنة — صفوف مكدّسة لما الكلام يطول (على ٣٦٠px عمودين ضيقين) */
+.dcmp{display:flex;flex-direction:column;gap:9px}
+.dcr{display:flex;flex-direction:column;gap:6px;padding-bottom:8px;border-bottom:1px dashed #EFECF8}
+.dcr:last-child{border-bottom:0;padding-bottom:0}
+.dcr .sd{display:block;border-radius:10px;padding:7px 9px}
+.dcr .sd.a{background:#FDEDF0;border:1px solid #F5D3DA}
+.dcr .sd.b{background:#EEF2FD;border:1px solid #D9E1F7}
+.dcr .sd i{display:block;font-style:normal;font-size:10px;font-weight:700;color:#8A5A70;letter-spacing:.2px;margin-bottom:2px}
+.dcr .sd.b i{color:#4A5B96}
+.dcr .sd b{display:block;font-size:11.5px;color:#22223A;line-height:1.45}
+.dcr .sd em{display:block;font-style:normal;font-size:11px;color:#6E6C86;margin-top:2px;line-height:1.45}
+/* خلاصة المحاضرة: كل نقطة على سطور قصيرة */
+.lh-sum li .pt-en,.lh-sum li .pt-ar{display:block}
+
+/* ---------- صور توضيحية (مش تشريح) ---------- */
+.dfig{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:10px;margin:0 0 18px;box-shadow:0 10px 22px rgba(30,20,80,.05)}
+.dfig .fph{border-radius:14px;overflow:hidden;background:#FBF7FA;border:1px solid #F3EDF6}
+.dfig img{display:block;width:100%;height:auto}
+.dfig .fcap{margin:8px 2px 1px}
+.dfig .fcap b{display:block;font-size:12px;font-weight:700;color:#14142B;line-height:1.4}
+.dfig .fcap span{display:block;font-size:11.5px;color:#6E6C86;margin-top:2px;line-height:1.45}
+
+/* الكارت من غير عمود أيقونة: النوع باين من الشريط الجانبي والتاج، والنص ياخد العرض */
+.dcard .dic{display:none!important}
+.dcard{gap:0}
+
+/* صفين مقارنة تحت المسار: الدم خارج منين والبول خارج منين */
+.dtwoway{margin-top:9px}
+
+/* الصور: عرض كامل + دوسة تفتحها كبيرة (مفيش مكتبة، مفيش أنيميشن) */
+.reading.lv .fig img,.reading.lv .dfig img{cursor:zoom-in;width:100%;height:auto;display:block;border-radius:14px}
+.dz{position:fixed;inset:0;background:#0B0B12;z-index:99999;display:none;overflow:auto;-webkit-overflow-scrolling:touch}
+.dz.on{display:block}
+.dz img{display:block;margin:0 auto;max-width:100%;height:auto;background:#0B0B12}
+.dz .dzx{position:fixed;top:10px;left:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#14142B;font-size:15px;font-weight:700;z-index:100000}
+.dtwoway{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.dtw-h b{display:block;font-size:11.5px;font-weight:700;color:#14142B}
+.dtw-h span{display:block;font-size:10.5px;color:#6E6C86;margin-top:1px}
+.dtwoway .drow{margin:0}
+.drow.drow-h{background:#F8F7FF;border-style:dashed}
+.drow.drow-h .dk b,.drow.drow-h .dv b{font-size:10.5px;color:#5C5A78;font-weight:700}
+.drow.drow-h .dk i,.drow.drow-h .dv i{font-size:10px;color:#8B89A6}
+
+/* جواب السؤال كقايمة مرتّبة — الترتيب نفسه هو اللي بيتحفظ */
+.dans ul.dlist{margin:0;padding:0;list-style:none}
+.dans ul.dlist li{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;padding:3px 0;border-bottom:1px dashed #E9E6F7}
+.dans ul.dlist li:last-child{border-bottom:0}
+.dans ul.dlist li i{flex:none;width:16px;height:16px;border-radius:5px;background:#EDEAFB;color:#5A5580;font-style:normal;font-size:9.5px;font-weight:700;display:grid;place-items:center;margin-top:2px}
+.dans ul.dlist li bdi{flex:1;min-width:0;font-size:11.5px;color:#33334E;line-height:1.5}
+.dans ul.dlist li span{flex-basis:100%;font-size:10.5px;color:#5C5A78;line-height:1.5;padding-inline-start:22px}
+
+/* خلاصة المحاضرة: نقاط قصيرة، مش فقرة في النص */
+.lh-sum li{text-align:start!important}
+.lh-sum li .pt-en{text-align:left!important}
+.lh-sum li .pt-ar{text-align:right!important}
