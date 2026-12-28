@@ -39,7 +39,7 @@
 
   function empty(msg, cta) {
     host.innerHTML = '<div class="lb-hero"><div class="lb-k">ترتيب حقيقي</div>'
-      + '<div class="lb-big">—</div>'
+      + '<div class="lb-big">الترتيب<small>من تقدمك</small></div>'
       + '<div class="lb-sub">الترتيب بيتحسب من تقدمك الفعلي: محاضرات مخلّصة + نتايج كويزات + أيام مذاكرة.</div></div>'
       + '<div class="lb-empty"><b>' + msg + '</b>' + (cta || '') + '</div>';
   }
