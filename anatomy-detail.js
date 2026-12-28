@@ -9,10 +9,10 @@
       { anchor: 'The circulatory system', src: 'img/anatomy-s1-flow.webp',
         cap: 'The whole loop: the heart in the middle, arteries leaving it, capillaries in the tissues, veins coming back.',
         capAr: 'الدورة كاملة: القلب في النص، الشرايين طالعة منه، الشعيرات في الأنسجة، والأوردة راجعة له.' },
-      { anchor: 'Structure and function of the three vessels', src: 'img/anatomy-s1-route.webp',
+      { anchor: 'Structure and function of the three vessels', src: 'img/anatomy-s1-route.webp?v=2',
         cap: 'Artery leaves the heart, capillaries exchange substances, vein returns to the heart. The arrows show the direction.',
         capAr: 'الشريان طالع من القلب، الشعيرات بتتبادل المواد، والوريد راجع للقلب. الأسهم بتوضّح الاتجاه.' },
-      { anchor: 'Veins: classification and the arm', src: 'img/anatomy-s1-armveins.webp',
+      { anchor: 'Veins: classification and the arm', src: 'img/anatomy-s1-armveins.webp?v=2',
         cap: 'The deep veins of the arm: brachial, radial and ulnar.',
         capAr: 'أوردة الذراع العميقة: البراكيال، والراديال، والأولنار.' }
     ],
@@ -25,9 +25,9 @@
         capAr: 'أجزاء الميكروسكوب بأسمائها: العينية، والشيئية، والمكثف، والحجاب، ومصدر الضوء، وضابطا الضبط الخشن والدقيق.' }
     ],
     'anatomy-s4': [
-      { anchor: 'The heart and where the aorta starts', src: 'img/anatomy-s4-heart.webp',
-        cap: 'The heart with the ascending aorta leaving it, and the descending aorta running in front of the spine.',
-        capAr: 'القلب والأورطي الصاعد طالع منه، والأورطي النازل ماشي قدام العمود الفقري.' },
+      { anchor: 'The heart and where the aorta starts', src: 'img/anatomy-s4-heart.webp?v=2',
+        cap: 'The aorta from the heart: the ascending part, then the arch, then the descending, thoracic and abdominal parts.',
+        capAr: 'الأورطي من القلب: الجزء الصاعد، ثم القوس، ثم النازل، ثم الصدري، ثم البطني.' },
       { anchor: 'The four sections', src: 'img/anatomy-s4-segments.webp',
         cap: 'The four sections of the aorta, numbered: ascending, arch, descending and abdominal.',
         capAr: 'أقسام الأورطي الأربعة مرقّمة: الصاعد، والقوس، والنازل، والبطنية.' },
