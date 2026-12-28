@@ -142,3 +142,9 @@ html[data-look="nabd"] .reading.mistakes .warn{background:#fff!important;border:
 html[data-look="nabd"] .reading.mistakes .warn p.en{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;padding:11px 13px!important;color:#8E3B38!important;box-shadow:none!important;margin:0 0 8px!important;font-weight:700!important}
 html[data-look="nabd"] .reading.mistakes .warn p.ar{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;padding:11px 13px!important;color:#2F6B45!important;box-shadow:none!important;margin:0!important;font-weight:700!important}
 html[data-look="nabd"] .reading.mistakes .warn p.en *,html[data-look="nabd"] .reading.mistakes .warn p.ar *{color:inherit!important;background:transparent!important;border:0!important}
+
+/* نقاط الخلاصة: إنجليزي شمال، عربي تحته */
+.lh-sum ul li{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.lh-sum .pt-en{direction:ltr;text-align:left;font-size:13px;color:#374151;line-height:1.5}
+.lh-sum .pt-ar{direction:rtl;text-align:right;line-height:1.7}
+.lh-sum ul li:has(.pt-en) .pt-ar{font-size:13px;color:#6b7280}

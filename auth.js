@@ -155,8 +155,13 @@
   function merge(a, b) {
     if (Array.isArray(a) || Array.isArray(b)) {
       var u = [].concat(a || [], b || []);
-      var out = [];
-      u.forEach(function (x) { if (out.indexOf(x) < 0) out.push(x); });
+      var out = [], seen = {};
+      u.forEach(function (x) {
+        var k;
+        try { k = typeof x === 'object' && x !== null ? JSON.stringify(x) : String(typeof x) + ':' + String(x); }
+        catch (e) { k = 'ref:' + String(x); }
+        if (!Object.prototype.hasOwnProperty.call(seen, k)) { seen[k] = 1; out.push(x); }
+      });
       return out;
     }
     if (a && b && typeof a === 'object' && typeof b === 'object') {

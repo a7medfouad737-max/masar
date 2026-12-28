@@ -68,8 +68,21 @@
       if (!tb) return;
       var card = document.createElement('section');
       card.className = 'lh-sum';
+      function esc2(x) { return String(x == null ? '' : x).replace(/[&<>]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c]; }); }
+      function ptHtml(t) {
+        if (t && typeof t === 'object') {
+          var en = t.en != null ? String(t.en).trim() : '';
+          var arb = t.ar != null ? String(t.ar).trim() : '';
+          if (en && arb && en !== arb) return '<span class="pt-en" dir="ltr">' + esc2(en) + '</span><span class="pt-ar" dir="rtl">' + esc2(arb) + '</span>';
+          var one = arb || en;
+          return '<span class="pt-ar" dir="rtl">' + esc2(one) + '</span>';
+        }
+        var txt = String(t == null ? '' : t);
+        var isEn = /^[\x00-\x7F\s]*$/.test(txt) && /[A-Za-z]/.test(txt);
+        return '<span class="' + (isEn ? 'pt-en' : 'pt-ar') + '" dir="' + (isEn ? 'ltr' : 'rtl') + '">' + esc2(txt) + '</span>';
+      }
       card.innerHTML = '<h4>خلاصة المحاضرة في ' + ar(pts.length) + ' نقطة</h4><ul>'
-        + pts.map(function (t) { return '<li>' + String(t).replace(/</g, '&lt;') + '</li>'; }).join('')
+        + pts.map(function (t) { return '<li>' + ptHtml(t) + '</li>'; }).join('')
         + '</ul>';
       tb.insertAdjacentElement('afterend', card);
       card.insertAdjacentElement('afterend', document.querySelector('.lh-prog'));

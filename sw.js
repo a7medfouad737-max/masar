@@ -33,7 +33,7 @@ const CORE = [
   './leaderboard-nabd.js', './competitions.html', './competitions-nabd.js', './account.html',
   './account.js', './account-nabd.js', './flashcards.html', './flash-nabd.js', './mind-map.html',
   './mindmap-nabd.js', './mindmaps-data.js', './nabd.js', './catalog-nabd.js', './subject-nabd.js',
-  './lesson-nabd.js', './quiz-nabd.js', './bank-nabd.js', './qpreview.js', './ask-key.js',
+  './lesson-nabd.js', './quiz-nabd.js', './bank-nabd.js', './qpreview.js', './qbank.js', './ask-key.js',
   './styles-nabd.css', './styles-nabd-auth.css', './styles-nabd-bank.css', './styles-nabd-board.css',
   './styles-nabd-catalog.css', './styles-nabd-chat.css', './styles-nabd-comp.css', './styles-nabd-flash.css',
   './styles-nabd-home.css', './styles-nabd-lesson.css', './styles-nabd-mind.css', './styles-nabd-quiz.css',
@@ -96,7 +96,6 @@ const IMGS = [
   './img/q6-mindmap.webp',
   './img/q6-plans.webp',
     './img/q6-pyramid.webp',
-  './img/q6-selfassess.webp',
   './img/q7-chain.webp',
   './img/q7-inputs.webp',
   './img/q7-levels.webp',
@@ -171,7 +170,8 @@ async function warm() {
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(k => k !== VER).map(k => caches.delete(k)));
+    /* كاش التنبيهات (masar-notify) ميتلمسش — تذكيرات الامتحانات بتعيش فيه */
+    await Promise.all(keys.filter(k => k !== VER && k.indexOf('masar-notify') !== 0).map(k => caches.delete(k)));
     await self.clients.claim();
     warm();                     /* من غير await — بيشتغل في الخلفية */
   })());
@@ -193,7 +193,7 @@ self.addEventListener('fetch', e => {
         return fresh;
       } catch (err) {
         const c2 = await caches.open(VER);
-        const hit = (await c2.match(req)) || (await caches.match(req)) || (await caches.match('./index.html'));
+        const hit = (await c2.match(req, { ignoreSearch: true })) || (await c2.match(req)) || (await caches.match(req, { ignoreSearch: true })) || (await caches.match('./index.html'));
         return hit || new Response('offline', { status: 503 });
       }
     })());
@@ -207,10 +207,10 @@ self.addEventListener('fetch', e => {
       if (req.destination === 'script' || req.destination === 'style') {
         const r = await net;
         if (r) return r;
-        const hitS = await c.match(req);
+        const hitS = (await c.match(req)) || (await c.match(req, { ignoreSearch: true }));
         return hitS || new Response('', { status: 504 });
       }
-      const hit = await c.match(req);
+      const hit = (await c.match(req)) || (await c.match(req, { ignoreSearch: true }));
       if (hit) { net; return hit; }
       const r2 = await net;
       return r2 || new Response('', { status: 504 });

@@ -79,6 +79,7 @@
     var auth = firebase.auth ? firebase.auth() : null;
     auth.onAuthStateChanged(function (u) {
       if (!u) {
+        if (unsub) { unsub(); unsub = null; }
         me = null; db = null;
         note('سجّل دخولك الأول', '<p>الشات للمسجلين بس — كل واحد بيكتب باسمه.</p><a class="ch-cta" href="start.html">دخول / إنشاء حساب</a>');
         return;
@@ -97,12 +98,16 @@
     if (!db || !me) { note('سجّل دخولك الأول'); return; }
     var t = (input.value || '').trim();
     if (!t) return;
-    input.value = '';
-    db.collection('chats').doc(room).collection('messages').add({
+    var payload = {
       uid: me, name: myName, text: t.slice(0, 1000),
       ts: firebase.firestore.FieldValue.serverTimestamp(),
       type: room === 'general' ? 'عام' : 'مادة'
+    };
+    input.value = '';
+    db.collection('chats').doc(room).collection('messages').add(payload).then(function () {
+      input.value = '';
     })['catch'](function (e) {
+      input.value = t;
       note('الرسالة ما اتبعتتش', '<p>' + esc(e && e.code === 'permission-denied' ? 'القواعد لسه مش منشورة على Firestore.' : 'جرّب تاني.') + '</p>');
     });
   };

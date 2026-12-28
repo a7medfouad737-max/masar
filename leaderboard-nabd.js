@@ -27,7 +27,8 @@
     var done = v1.done ? Object.keys(v1.done).length : 0;
     var q = v1.quiz || {}, best = 0;
     Object.keys(q).forEach(function (k) { best += (q[k] && q[k].best) || 0; });
-    var days = v1.days ? Object.keys(v1.days).length : 0;
+    var dv = v1.visits || v1.days || {};
+    var days = Object.keys(dv).length;
     return Math.round(done * 10 + best / 10 + days * 2);
   }
   function detail(prog) {

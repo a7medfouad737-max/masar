@@ -268,8 +268,8 @@
     d.innerHTML = ''
       + '<a class="on" href="index.html">' + ICON.home + 'الرئيسية</a>'
       + '<a href="catalog.html">' + ICON.books + 'المواد</a>'
-      + '<button type="button" data-soon="الشات">' + ICON.chat + 'الشات</button>'
-      + '<button type="button" data-soon="المسابقات">' + ICON.cup + 'مسابقات</button>'
+      + '<a href="chat.html">' + ICON.chat + 'الشات</a>'
+      + '<a href="competitions.html">' + ICON.cup + 'مسابقات</a>'
       + '<a href="account.html">' + ICON.me + 'حسابي</a>';
     document.documentElement.appendChild(d);
     var note = document.createElement('div');

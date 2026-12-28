@@ -664,3 +664,7 @@ html[data-look="nabd"] .cp-done{background:#EAF7F1!important;color:#0E8F6A!impor
 .nc-head-done span{color:#9aa3af;font-size:12px}
 .nc-grid-done .nc-card{opacity:.72}
 .nc-grid-done .nc-card .nc-st{background:#eef2f7;color:#6b7280}
+
+/* زرار «؟» العايم: ميتغطاش على عناوين الكروت */
+html[data-look="nabd"] body[data-page="catalog"] .ask-fab,
+html[data-look="nabd"] body[data-page="new"] .ask-fab{display:none!important}

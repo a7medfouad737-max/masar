@@ -113,6 +113,10 @@
       var old = (S.username || '').toLowerCase();
       var p = Promise.resolve();
       if (un !== old) {
+        /* اسم المستخدم مقفول دلوقتي: الإيميل في فايربيز مبني عليه، فتغييره بيكسر الدخول */
+        msg.className = 'acc-msg bad'; msg.textContent = 'اسم المستخدم مش بيتغيّر دلوقتي — كلّم الأدمن.'; btn.disabled = false; return;
+      }
+      if (false) {
         p = db.collection('usernames').doc(un).get().then(function (snap) {
           if (snap.exists && snap.data().uid !== S.uid) throw new Error('الاسم ده محجوز — جرّب غيره.');
           return db.collection('usernames').doc(un).set({ uid: S.uid, at: firebase.firestore.FieldValue.serverTimestamp() });

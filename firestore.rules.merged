@@ -1,0 +1,72 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /* ===== أدوات مشتركة ===== */
+    function signedIn() { return request.auth != null; }
+    function isSelf(uid) { return signedIn() && request.auth.uid == uid; }
+
+    /* الأدمن بيتعرف من إيميل الحساب نفسه (فايربيز بيملكه، المستخدم مايقدرش يغيّره) */
+    function isAdmin() {
+      return signedIn() && request.auth.token.email == 'ahmedfouad@masar-students.web.app';
+    }
+    function myEmail() { return signedIn() ? request.auth.token.email : ''; }
+    function usernameFromEmail() {
+      return myEmail().replace('@masar-students.web.app', '');
+    }
+
+    /* ===== المستخدمون ===== */
+    match /users/{uid} {
+      /* كل مستند لصاحبه — والأدمن بس يقرا الكل (صفحة «مين سجل») */
+      allow read: if isSelf(uid) || isAdmin();
+
+      /* إنشاء: صاحب المستند بس، طالب، واسم الدخول لازم يطابق الإيميل */
+      allow create: if isSelf(uid)
+        && request.resource.data.role == 'student'
+        && request.resource.data.username == usernameFromEmail()
+        && request.resource.data.keys().hasOnly(
+             ['name','username','gender','role','createdAt','lastSeen','progress','photo','settings','updatedAt']);
+
+      /* تعديل: صاحب المستند بس، والحقول الحسّاسة مقفولة بعد الإنشاء */
+      allow update: if isSelf(uid)
+        && request.resource.data.username == resource.data.username
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.gender == resource.data.gender
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
+             ['name','lastSeen','progress','photo','settings','updatedAt']);
+
+      allow delete: if isSelf(uid);
+    }
+
+    /* ===== أسماء الدخول ===== */
+    match /usernames/{name} {
+      allow read: if signedIn();
+      /* محدش ياخد اسم حد تاني: الاسم لازم يطابق إيميل صاحبه */
+      allow create, update: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && name == usernameFromEmail();
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+
+    /* ===== الشات ===== */
+    /* رسالة الشات: قراءة لأي مستخدم مسجّل، كتابة لصاحب الرسالة بس،
+       والاسم لازم يطابق اسم صاحبه في users — مفيش حد يكتب باسم حد تاني. */
+    match /chats/{chatId} {
+      allow read: if signedIn();
+
+      match /messages/{msgId} {
+        allow read: if signedIn();
+        allow create: if signedIn()
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.name == get(/databases/$(database)/documents/users/$(request.auth.uid)).data.name
+          && request.resource.data.keys().hasOnly(['uid','name','text','ts','type'])
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 1000
+          && request.resource.data.type in ['عام','مادة'];
+        allow update, delete: if false;
+      }
+    }
+  }
+}
