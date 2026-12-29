@@ -1,138 +1,232 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
 <title>فلاش كاردز · مسار</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="styles.css?v=75">
-<link rel="stylesheet" href="styles-c.css?v=36">
-<style>
-:root{--paper:#FBF7EF;--ink:#1F1F1F;--terra:#C0532B;--line:#E6DFD2;--ok:#1F6F4A;--bad:#B23A48}
-*{box-sizing:border-box}
-html,body{max-width:100%;overflow-x:hidden}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;padding:10px 10px 40px}
-.fc-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
-.fc-top b{font-size:16.5px}
-.fc-top a{font-size:12.5px;font-weight:800;color:var(--terra);text-decoration:none;border:2px solid var(--terra);border-radius:999px;padding:5px 11px;white-space:nowrap}
-.fc-stat{display:flex;justify-content:space-between;font-size:12.5px;font-weight:800;color:#5A554D;margin:0 2px 10px}
-.card{background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 16px;min-height:250px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;user-select:none}
-.card .term{font-size:23px;font-weight:800;line-height:1.5;letter-spacing:.2px}
-.card .ar-t{font-size:16px;font-weight:700;color:#6B655C;margin-top:8px}
-.card .hint{font-size:12.5px;font-weight:700;color:#9A9384;margin-top:16px}
-.card .def{font-size:17px;font-weight:700;line-height:1.85;margin-top:6px}
-.card .src{font-size:12px;font-weight:700;color:#9A9384;margin-top:14px}
-.card.flip{background:#FFFDF7;border-color:#E0D5BC}
-.btns{display:flex;gap:10px;margin-top:12px}
-.btns button{flex:1;border:0;border-radius:14px;padding:16px 10px;font:inherit;font-weight:800;font-size:15px;min-height:56px}
-.no{background:#FCEFF0;color:#8E2C38;border:2px solid #EFC7CC}
-.yes{background:#EFF7F1;color:#17573A;border:2px solid #BBDCC6}
-.fc-empty{background:#fff;border:2px solid var(--line);border-radius:20px;padding:26px 16px;text-align:center}
-.fc-empty b{font-size:18px}
-.fc-empty p{font-size:13.5px;color:#6B655C;font-weight:700;margin:8px 0 0}
-.fc-empty button{margin-top:14px;background:var(--terra);color:#fff;border:0;border-radius:13px;padding:13px 18px;font:inherit;font-weight:800;font-size:15px}
-.fc-bar{height:9px;background:#EFE7D8;border-radius:999px;overflow:hidden;margin:0 2px 12px}
-.fc-bar i{display:block;height:100%;background:var(--terra);width:0}
-</style>
-<link rel="stylesheet" href="styles-nabd.css?v=7">
-<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
-<link rel="stylesheet" href="styles-nabd-flash.css?v=2">
-<script src="looks.js?v=4"></script>
-<script src="prefs.js?v=2"></script>
-<link rel="stylesheet" href="nabd-chrome.css?v=2">
-<link rel="stylesheet" href="styles-ask-label.css?v=3">
-<link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=55">
-<script src="silk.js?v=34" defer></script>
-<link rel="stylesheet" href="ds/tokens.css?v=5">
-<link rel="stylesheet" href="ds/fonts.css?v=5">
-<link rel="stylesheet" href="ds/base.css?v=5">
-<link rel="stylesheet" href="ds/layout.css?v=5">
-<link rel="stylesheet" href="ds/clay.css?v=5">
-<link rel="stylesheet" href="ds/clay-legacy.css?v=5">
-<style>.fc-stat,.fc-bar{display:none!important}</style>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="ds/tokens.css?v=6">
+<link rel="stylesheet" href="ds/fonts.css?v=6">
+<link rel="stylesheet" href="ds/base.css?v=6">
+<link rel="stylesheet" href="ds/layout.css?v=6">
+<link rel="stylesheet" href="ds/clay.css?v=6">
 </head>
-<body class="clay legacy">
-<header class="hb" id="clayBand"><span class="dots"></span><div class="in" style="margin-top:0"><div style="font-family:var(--f-head);font-size:19px;font-weight:600;letter-spacing:-.3px">فلاش كاردز</div><div style="font-size:11.5px;color:rgba(255,255,255,.82);margin-top:3px">اختار المادة وابدأ — الكارت اللي تنساه بيرجع بعد يوم</div></div></header>
+<body class="clay">
 
-<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
-<div class="fc-top"><b>فلاش كاردز</b><a id="back" href="index.html">كل المواد</a></div>
-<div class="fc-stat"><span id="s1">…</span><span id="s2"></span></div>
-<div class="fc-bar"><i id="bar"></i></div>
-<div id="host"></div>
-<script src="data.js?v=103"></script>
+<main class="mag">
+
+  <header class="hb">
+    <span class="dots"></span>
+    <div class="in" style="margin-top:0">
+      <div style="display:flex;align-items:center;gap:8px;font-size:11px;color:rgba(255,255,255,.9)">
+        <span id="posTxt">…</span><span style="flex:1"></span>
+        <span class="tpill" id="dueChip" hidden></span>
+      </div>
+      <div style="display:flex;gap:4px;margin-top:11px" id="segs"></div>
+    </div>
+  </header>
+
+  <div class="chiprow" id="chips"></div>
+
+  <div class="pad" style="margin-top:12px;padding-inline:var(--pad)">
+    <div class="flip" id="card">
+      <span class="dots"></span>
+      <div class="k" id="cardK"></div>
+      <div style="position:relative;text-align:center;margin:auto 0">
+        <div class="term" id="term" style="margin:0"></div>
+        <div id="answer" hidden style="margin-top:12px;font-family:var(--f-head);font-size:17px;font-weight:600;color:rgba(255,255,255,.95)"></div>
+        <div id="def" hidden style="margin-top:8px;font-size:12px;line-height:1.8;color:rgba(255,255,255,.8)"></div>
+      </div>
+      <button class="flipbtn" id="flipBtn" type="button">اقلب الكارت</button>
+    </div>
+
+    <div class="rate" id="rate" hidden>
+      <button class="r1" type="button" data-b="1">تاني<small>بعد دقيقة</small></button>
+      <button class="r2" type="button" data-b="2">صعب<small>بعد ٦ ساعات</small></button>
+      <button class="r3" type="button" data-b="3">سهل<small>بعد ٣ أيام</small></button>
+    </div>
+
+    <div class="soft" style="margin-inline:0">
+      <div class="sh"><b id="softT">…</b><span id="softS"></span></div>
+      <div class="pbar"><i id="softBar" style="width:0%;background:var(--c-primary)"></i></div>
+      <div class="sgrid">
+        <div><b id="nEasy">…</b><span>كارد سهل</span></div>
+        <div><b id="nHard">…</b><span>كارد صعب</span></div>
+        <div><b id="nLeft">…</b><span>لسه فاضل</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:14px">
+    <button class="full" type="button" id="go">ابدأ مراجعة المادة</button>
+  </div>
+
+</main>
+
+<script src="ds/nav.js?v=6"></script>
+<script src="ds/icons.js?v=6"></script>
+<script src="ds/layout.js?v=6" data-title="فلاش كاردز" data-sub="الكارت اللي تنساه بيرجع بعد يوم" data-back="1" data-active="book" data-right="refresh"></script>
+
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=104"></script>
 <script src="suborder.js?v=1"></script>
 <script src="glossary-data.js?v=1"></script>
-<script src="flash-nabd.js?v=22"></script>
+<script src="sw-reg.js?v=1"></script>
+
 <script>
-(function(){
-  var m=location.search.match(/[?&]subject=([^&]+)/);
-  var sub=m?decodeURIComponent(m[1]):'';
-  var SUBJ=(typeof SUBJECTS!=='undefined')?SUBJECTS:[];
-  var S=SUBJ.filter(function(x){return x.id===sub})[0];
-  var TERMS=(window.MASAR_TERMS||[]).filter(function(t){return t.s===sub});
-  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '0123456789'[+d]})}
-  var host=document.getElementById('host');
-  document.getElementById('back').href = S ? ('subject.html?subject='+sub) : 'index.html';
-  if(!S){host.innerHTML='<div class="fc-empty"><b>مادة مش موجودة</b></div>';return;}
-  document.title='فلاش كاردز · '+S.name;
-  var KEY='masar.flash.'+sub;
-  var store={};
-  try{store=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){store={}}
-  var DAY=86400000, STEPS=[1,3,7];
-  var today=Date.now();
-  function st(id){ if(!store[id]) store[id]={b:0,d:0}; return store[id]; }
-  function save(){ try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){} }
-  var due=TERMS.filter(function(t){var s=st(t.en);return !s.d || s.d<=today;});
-  var s1=document.getElementById('s1'), s2=document.getElementById('s2');
-  s1.textContent='مستحق النهاردة: '+ar(due.length)+' من '+ar(TERMS.length);
-  s2.textContent='اتعرف عليهم قبل كده: '+ar(TERMS.filter(function(t){return st(t.en).b>0}).length);
-  if(!TERMS.length){host.innerHTML='<div class="fc-empty"><b>مفيش كروت للمادة دي</b><p>الكروت بتتولد من مصطلحات المحاضرات.</p></div>';return;}
-  if(!due.length){
-    host.innerHTML='<div class="fc-empty"><b>خلصت كروت النهاردة 🎉</b><p>الكارت اللي تنساه بيرجع بعد يوم، وبعدها 3 أيام، وبعدها أسبوع.</p><button id="again">راجع الكل من الأول</button></div>';
-    document.getElementById('again').onclick=function(){ store={}; save(); location.reload(); };
-    document.getElementById('bar').style.width='100%';
-    return;
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var TERMS = window.MASAR_TERMS || [];
+  var SUBS = window.SUBJECTS || [];
+
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }
+  S.cards = S.cards || {};
+  S.cardDue = S.cardDue || {};
+  function save() { try { localStorage.setItem('masar.v1', JSON.stringify(S)); } catch (e) {} }
+
+  var curSub = new URLSearchParams(location.search).get('subject') || '';
+  if (!curSub) {
+    var first = TERMS[0];
+    curSub = first ? first.s : '';
   }
-  var idx=0, flipped=false, answered=0;
-  function paint(){
-    var t=due[idx];
-    if(!t){ location.reload(); return; }
-    var s=st(t.en);
-    var step = s.b<STEPS.length ? STEPS[s.b] : STEPS[STEPS.length-1];
-    host.innerHTML='';
-    var d=document.createElement('div'); d.className='card'+(flipped?' flip':'');
-    if(!flipped){
-      d.innerHTML='<div class="term">'+t.en+'</div><div class="ar-t">'+t.ar+'</div><div class="hint">دوس على الكارت تشوف المعنى</div>';
-    } else {
-      d.innerHTML='<div class="term" style="font-size:18px">'+t.en+'</div><div class="def">'+t.def+'</div><div class="src">'+t.lt+'</div>';
-    }
-    d.onclick=function(){ flipped=!flipped; paint(); };
-    host.appendChild(d);
-    if(flipped){
-      var b=document.createElement('div'); b.className='btns';
-      var no=document.createElement('button'); no.className='no'; no.textContent='مش عارف — رجّعه بعد يوم';
-      var yes=document.createElement('button'); yes.className='yes'; yes.textContent='عارفها — بعد '+ar(step)+' يوم';
-      no.onclick=function(){ s.b=0; s.d=Date.now()+DAY; save(); next(); };
-      yes.onclick=function(){ s.b=Math.min(s.b+1,STEPS.length); s.d=Date.now()+step*DAY; save(); next(); };
-      b.appendChild(no); b.appendChild(yes); host.appendChild(b);
-    }
-    document.getElementById('bar').style.width=(answered/due.length*100)+'%';
+
+  /* ---------- الفلترة ---------- */
+  function pool() {
+    return TERMS.filter(function (t) { return !curSub || t.s === curSub; });
   }
-  function next(){ answered++; flipped=false;
-    document.getElementById('s1').textContent='مستحق النهاردة: '+ar(Math.max(0,due.length-answered))+' من '+ar(TERMS.length);
-    document.getElementById('s2').textContent='خلصت '+ar(answered)+' كارت في الجلسة دي';
-    if(answered>=due.length){ location.reload(); } else { idx++; paint(); } }
-  paint();
+
+  var chips = document.getElementById('chips');
+  function drawChips() {
+    chips.innerHTML = SUBS.filter(function (s) {
+      return TERMS.some(function (t) { return t.s === s.id; });
+    }).map(function (s) {
+      return '<button class="chip' + (s.id === curSub ? ' on' : '') + '" type="button" data-s="' + s.id + '">' + s.name + '</button>';
+    }).join('');
+  }
+  chips.addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) return;
+    curSub = b.getAttribute('data-s');
+    history.replaceState(null, '', 'flashcards.html?subject=' + curSub);
+    drawChips(); reset(); render();
+  });
+
+  /* ---------- الكروت ---------- */
+  var list = [], i = 0;
+
+  function box(t, idx) {
+    var k = t.id + ':' + idx;
+    var b = (S.cards[t.id] && S.cards[t.id][idx]) || 0;
+    var due = S.cardDue[k] || 0;
+    return { box: b, due: due };
+  }
+
+  function build() {
+    list = pool().map(function (t) {
+      var idx = TERMS.filter(function (x) { return x.id === t.id; }).indexOf(t);
+      return { t: t, idx: idx };
+    });
+    list.sort(function (a, b) {
+      var A = box(a.t, a.idx), B = box(b.t, b.idx);
+      return (A.due || 0) - (B.due || 0);
+    });
+    i = 0;
+  }
+
+  function render() {
+    var t = list[i];
+    var card = document.getElementById('card');
+    if (!t) {
+      document.getElementById('term').textContent = 'خلصت كروت المادة';
+      document.getElementById('answer').hidden = true;
+      document.getElementById('def').hidden = true;
+      document.getElementById('rate').hidden = true;
+      document.getElementById('flipBtn').hidden = true;
+      document.getElementById('posTxt').textContent = 'مفيش كروت';
+      return;
+    }
+    document.getElementById('flipBtn').hidden = false;
+    document.getElementById('flipBtn').textContent = 'اقلب الكارت';
+    document.getElementById('answer').hidden = true;
+    document.getElementById('def').hidden = true;
+    document.getElementById('rate').hidden = true;
+    document.getElementById('term').textContent = t.t.en;
+    document.getElementById('answer').textContent = t.t.ar || '';
+    document.getElementById('def').textContent = t.t.def || '';
+    document.getElementById('cardK').innerHTML = MasarIcons.get('cards', 14) + ' <span dir="ltr">' + (t.t.lt || t.t.id) + '</span> · مصطلح';
+    document.getElementById('posTxt').innerHTML = 'كارد <b class="num">' + AR(i + 1) + '</b> من <b class="num">' + AR(list.length) + '</b>';
+
+    var seen = list.filter(function (x) { return box(x.t, x.idx).box > 0; }).length;
+    var segs = Math.min(8, list.length || 8);
+    var done = Math.round(seen / (list.length || 1) * segs);
+    document.getElementById('segs').innerHTML = Array.from({ length: segs }, function (_, k) {
+      return '<i style="flex:1;height:5px;border-radius:99px;background:' + (k < done ? '#fff' : 'rgba(255,255,255,.22)') + '"></i>';
+    }).join('');
+
+    var easy = 0, hard = 0, left = 0;
+    list.forEach(function (x) {
+      var b = box(x.t, x.idx).box;
+      if (b >= 3) easy++; else if (b > 0) hard++; else left++;
+    });
+    document.getElementById('softT').textContent = AR(left) + ' كارد فاضل النهاردة';
+    document.getElementById('softS').textContent = 'خلصت ' + AR(seen) + ' من ' + AR(list.length);
+    document.getElementById('softBar').style.width = Math.round(seen / (list.length || 1) * 100) + '%';
+    document.getElementById('nEasy').textContent = AR(easy);
+    document.getElementById('nHard').textContent = AR(hard);
+    document.getElementById('nLeft').textContent = AR(left);
+
+    var due = box(t.t, t.idx).due;
+    var chip = document.getElementById('dueChip');
+    if (due && due > Date.now()) {
+      var mins = Math.max(1, Math.round((due - Date.now()) / 60000));
+      chip.hidden = false;
+      chip.innerHTML = MasarIcons.get('clock', 12) + ' ' + (mins >= 60 ? AR(Math.round(mins / 60)) + ' ساعة' : AR(mins) + ' دقيقة');
+    } else { chip.hidden = true; }
+  }
+
+  function flip() {
+    document.getElementById('answer').hidden = false;
+    document.getElementById('def').hidden = false;
+    document.getElementById('rate').hidden = false;
+    document.getElementById('flipBtn').textContent = 'الكارت مقلوب';
+  }
+
+  document.getElementById('flipBtn').addEventListener('click', flip);
+  document.getElementById('card').addEventListener('click', function (e) {
+    if (e.target.closest('#flipBtn')) return;
+    if (document.getElementById('answer').hidden) flip();
+  });
+
+  var GAP = { 1: 60 * 1000, 2: 6 * 60 * 60 * 1000, 3: 3 * 24 * 60 * 60 * 1000 };
+  document.getElementById('rate').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var t = list[i]; if (!t) return;
+    var n = +b.getAttribute('data-b');
+    S.cards[t.t.id] = S.cards[t.t.id] || {};
+    S.cards[t.t.id][t.idx] = n;
+    S.cardDue[t.t.id + ':' + t.idx] = Date.now() + GAP[n];
+    save();
+    i = (i + 1) % list.length;
+    render();
+  });
+
+  document.getElementById('go').addEventListener('click', function () {
+    var t = list[i];
+    if (t) location.href = 'lesson.html?subject=' + encodeURIComponent(t.t.s) + '&id=' + encodeURIComponent(t.t.id);
+    else location.href = 'catalog.html';
+  });
+
+  function reset() { build(); }
+  drawChips(); build(); render();
 })();
 </script>
-<script src="nabd-chrome.js?v=11"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="ds/nav.js?v=5"></script>
-<script src="ds/icons.js?v=5"></script>
-<script src="ds/layout.js?v=5" data-title="فلاش كاردز" data-sub="اختار المادة وابدأ — الكارت اللي تنساه بيرجع بعد يوم" data-active="book" data-right="refresh"></script>
-<script src="sw-reg.js?v=1"></script>
+
 </body>
 </html>
