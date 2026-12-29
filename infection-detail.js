@@ -33,6 +33,12 @@
   Object.keys(FIGS).forEach(function (id) {
     var L = LESSONS[id];
     if (!L || !L.blocks) return;
+    var LEG = ['infection-l1-ipc-aims.jpg', 'infection-l1-ipc-why.jpg',
+      'infection-l1-chain.jpg', 'infection-l1-portals.jpg'];
+    L.blocks = L.blocks.filter(function (b) {
+      if (!b || b.t !== 'fig' || !b.src) return true;
+      return LEG.indexOf(String(b.src).split('/').pop()) < 0;
+    });
     FIGS[id].slice().reverse().forEach(function (f) {
       var at = -1;
       for (var i = 0; i < L.blocks.length; i++) {
