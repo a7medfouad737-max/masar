@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script src="looks.js?v=1"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<meta name="color-scheme" content="light only">
+<title>خطة المراجعة · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="exams.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<link rel="stylesheet" href="nabd-chrome.css?v=1">
+<link rel="stylesheet" href="styles-nabd-shell.css?v=1">
+<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
+<style>
+  :root{--line:#E7E5F2;--ink:#1B1B33;--muted:#8C8CA8;--brand:#5B3BFF}
+  body[data-page="plan"]{background:#F6F5FB}
+  .pl-head{padding:4px 2px 10px}
+  .pl-back{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);text-decoration:none;margin-bottom:8px}
+  .pl-kicker{font-size:11px;font-weight:800;color:var(--brand);letter-spacing:.02em}
+  .pl-h1{font-size:22px;font-weight:800;margin:4px 0 6px;color:var(--ink)}
+  .pl-sub{font-size:12px;color:var(--muted);line-height:1.8;margin:0 0 14px}
+  .pl-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:13px 14px;margin-bottom:10px;box-shadow:0 8px 18px rgba(30,20,80,.05)}
+  .pl-row{display:flex;align-items:center;gap:10px}
+  .pl-dot{width:10px;height:10px;border-radius:50%;flex:none}
+  .pl-name{font-size:14px;font-weight:800;color:var(--ink);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pl-chip{font-size:10.5px;font-weight:800;border-radius:999px;padding:4px 9px;flex:none;background:#F1EFFF;color:#4B3BFF}
+  .pl-chip.hot{background:#FFF1EC;color:#B24B2A}
+  .pl-chip.over{background:#F1F1F6;color:#8C8CA8}
+  .pl-meta{font-size:11px;color:var(--muted);margin-top:7px;line-height:1.7}
+  .pl-bar{height:6px;border-radius:99px;background:#F0EFF8;overflow:hidden;margin-top:9px}
+  .pl-bar i{display:block;height:100%;border-radius:99px}
+  .pl-h2{display:flex;align-items:baseline;justify-content:space-between;margin:18px 2px 8px}
+  .pl-h2 b{font-size:15px;font-weight:800;color:var(--ink)}
+  .pl-h2 span{font-size:11px;color:var(--brand);font-weight:700}
+  .pl-day{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 13px;margin-bottom:9px}
+  .pl-day.now{border-color:#CFC4FF;box-shadow:0 10px 22px rgba(91,59,255,.12)}
+  .pl-dh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+  .pl-dh b{font-size:12.5px;font-weight:800;color:var(--ink)}
+  .pl-dh span{font-size:10.5px;color:var(--muted)}
+  .pl-item{display:flex;align-items:center;gap:9px;padding:8px 0;border-top:1px solid #F3F1FA;text-decoration:none;color:inherit}
+  .pl-item:first-of-type{border-top:0}
+  .pl-ck{width:20px;height:20px;border-radius:7px;border:1.5px solid #D9D5EC;flex:none;display:grid;place-items:center;background:#fff}
+  .pl-ck.on{background:#22B07D;border-color:#22B07D}
+  .pl-ck svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;display:none}
+  .pl-ck.on svg{display:block}
+  .pl-it{flex:1;min-width:0}
+  .pl-it b{display:block;font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.45}
+  .pl-it span{display:block;font-size:10.5px;color:var(--muted);margin-top:2px}
+  .pl-rest{font-size:11px;color:var(--muted);padding:6px 0}
+  .pl-btn{width:100%;border:0;border-radius:16px;padding:13px;font-family:inherit;font-size:13px;font-weight:800;background:#5B3BFF;color:#fff;margin:6px 0 4px}
+  .pl-btn.ghost{background:#fff;color:#5B3BFF;border:1px solid #DCD5FF}
+  .pl-empty{background:#fff;border:1px dashed var(--line);border-radius:18px;padding:18px;text-align:center;font-size:12px;color:var(--muted);line-height:1.9}
+</style>
+</head>
+<body data-page="plan">
+<div class="wrap">
+  <section id="phead"></section>
+  <section id="pbody"></section>
+</div>
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=99"></script>
+<script src="suborder.js?v=1"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=11"></script>
+<script src="ask-key.js?v=1"></script>
+<script src="app-c.js?v=80"></script>
+<script src="nabd-chrome.js?v=7"></script>
+<script src="nabd-shell.js?v=1"></script>
+<script src="plan.js?v=1"></script>
+</body>
+</html>
