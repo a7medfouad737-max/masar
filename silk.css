@@ -695,6 +695,7 @@ html[data-hero="1"] .a-hero{
   box-shadow:0 10px 30px rgba(34,29,77,.08)!important;
   padding:20px!important;
 }
+html[data-hero="1"] .a-hero::before{content:none!important;display:none!important}
 html[data-hero="1"] .a-hero::after{
   content:""!important;position:absolute!important;right:-70px!important;top:-80px!important;
   width:220px!important;height:220px!important;border-radius:50%!important;pointer-events:none!important;z-index:0!important;
