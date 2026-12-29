@@ -270,7 +270,7 @@
     if (document.querySelector('.msk-b')) return;
     if (bar) {
       var t = document.createElement('div'); t.className = 'msk-t'; t.setAttribute('aria-hidden', 'true');
-      document.body.insertBefore(t, document.body.firstChild);
+      document.documentElement.appendChild(t);
     }
     var b = document.createElement('div'); b.className = 'msk-b'; b.setAttribute('aria-hidden', 'true');
     document.documentElement.appendChild(b);
@@ -283,6 +283,8 @@
     if (bar) bind();
   })();
   function bind() {
+    /* body عليه transform بيعمل containing block فالكبسولة كانت بتسكرول مع الصفحة — ننقلها على html */
+    try { document.documentElement.appendChild(bar); } catch (e) { }
     var lastY = window.scrollY || 0, prevY = lastY, hidden = false, ticking = false, stopTimer = null;
     bar.style.transform = 'translate3d(0,0,0)';
     function apply() {
