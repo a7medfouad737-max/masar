@@ -264,6 +264,24 @@
         G = merged.gender;
       }
       db.collection('users').doc(u.uid).set({ lastSeen: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true }).catch(function () { });
+      /* آخر ظهور حقيقي: بيتحدّث مع النشاط (رجوع للتاب أو فوكس النافذة) — كل ٥ دقايق بالكتير */
+      try {
+        if (!window.__masarSeen) {
+          window.__masarSeen = 1;
+          var seenAt = Date.now();
+          var touchSeen = function () {
+            if (Date.now() - seenAt < 300000) return;
+            seenAt = Date.now();
+            try {
+              db.collection('users').doc(u.uid)
+                .set({ lastSeen: firebase.firestore.FieldValue.serverTimestamp() }, { merge: true })
+                ['catch'](function () { });
+            } catch (e) { }
+          };
+          document.addEventListener('visibilitychange', function () { if (!document.hidden) touchSeen(); });
+          window.addEventListener('focus', touchSeen);
+        }
+      } catch (e) { }
       onWrite = schedulePush;
       return true;
     }).catch(function () { onWrite = schedulePush; return true; });

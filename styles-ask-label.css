@@ -1,0 +1,14 @@
+/* زر «اسأل مسار»: نص واضح بدل علامة الاستفهام، عايم زي ما هو */
+html[data-look="nabd"] .ask-fab,
+html[data-look="paper"] .ask-fab,
+.ask-fab{
+  width:auto!important;height:46px!important;min-width:0!important;
+  padding:0 16px!important;border-radius:99px!important;
+  font-size:13px!important;font-weight:800!important;
+  overflow:visible!important;justify-content:center!important;gap:7px!important;
+  background:#23235B!important;color:#fff!important;border:0!important;
+  box-shadow:0 8px 22px rgba(35,35,91,.28)!important;
+}
+html[data-look="nabd"] .ask-fab b,
+.ask-fab b{display:none!important}
+.ask-fab::after{content:none!important}

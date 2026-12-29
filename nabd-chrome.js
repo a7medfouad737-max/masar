@@ -1,7 +1,36 @@
 /* مسار · «نبض» — هيدر علوي (اسم الصفحة + ☰) وقايمة جانبية، في كل الصفحات */
 (function () {
   'use strict';
-  if (window.MASAR_LOOK === 'paper') return;
+  if (window.MASAR_LOOK === 'paper') { buildPaperMenu(); return; }
+
+  /* وضع الورق: زرار ☰ عايم بيفتح قايمة خفيفة بنفس اللينكات */
+  function buildPaperMenu() {
+    if (document.getElementById('nbcFabPaper')) return;
+    var LINKS = [['index.html', 'الرئيسية'], ['catalog.html', 'المواد'], ['progress.html', 'النشاط'],
+      ['competitions.html', 'مسابقات'], ['new.html', 'الجديد'], ['features.html', 'المزايا'],
+      ['mind-map.html', 'الخرايط الذهنية'], ['summaries.html', 'الملخصات الصوتية'],
+      ['alerts.html', 'الإشعارات'], ['account.html', 'حسابي']];
+    var b = document.createElement('button');
+    b.id = 'nbcFabPaper'; b.type = 'button'; b.setAttribute('aria-label', 'القايمة');
+    b.style.cssText = 'position:fixed;top:calc(env(safe-area-inset-top) + 9px);inset-inline-start:10px;z-index:296;'
+      + 'width:42px;height:42px;border-radius:14px;border:1px solid #E7E5F2;background:#fff;display:flex;'
+      + 'align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(20,20,43,.14);cursor:pointer';
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#14142B" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+    var ov = document.createElement('div');
+    ov.style.cssText = 'position:fixed;inset:0;z-index:295;background:rgba(20,20,43,.42);display:none';
+    var box = document.createElement('div');
+    box.style.cssText = 'position:absolute;top:calc(env(safe-area-inset-top) + 60px);inset-inline-start:10px;width:min(260px,84vw);'
+      + 'background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(20,20,43,.22);padding:10px;font-family:inherit';
+    box.innerHTML = LINKS.map(function (x) {
+      return '<a href="' + x[0] + '" style="display:block;padding:11px 12px;border-radius:12px;text-decoration:none;'
+        + 'color:#14142B;font-weight:800;font-size:14px">' + x[1] + '</a>';
+    }).join('');
+    ov.appendChild(box);
+    b.onclick = function () { ov.style.display = 'block'; };
+    ov.onclick = function () { ov.style.display = 'none'; };
+    document.documentElement.appendChild(ov);
+    document.documentElement.appendChild(b);
+  }
   var T = {
     home: 'الرئيسية', catalog: 'المواد', subject: 'المادة', lesson: 'المحاضرة', exam: 'بنك الأسئلة',
     quiz: 'الكويز', flashcards: 'فلاش كارد', mmap: 'الخرايط الذهنية', 'mind-map': 'الخرايط الذهنية',
@@ -64,6 +93,19 @@
 
     function open() { dr.classList.add('on'); scrim.classList.add('on'); document.documentElement.style.overflow = 'hidden'; }
     function close() { dr.classList.remove('on'); scrim.classList.remove('on'); document.documentElement.style.overflow = ''; }
+    /* الزرار العايم: بره الهيدر خالص، ثابت فوق وهو بيسكرول */
+    try {
+      var inbar = document.getElementById('nbcOpen');
+      if (inbar) inbar.style.display = 'none';
+      var fab = document.createElement('button');
+      fab.id = 'nbcFab'; fab.type = 'button'; fab.setAttribute('aria-label', 'القايمة');
+      fab.style.cssText = 'position:fixed;top:calc(env(safe-area-inset-top) + 9px);inset-inline-start:10px;z-index:296;'
+        + 'width:42px;height:42px;border-radius:14px;border:1px solid #E7E5F2;background:#fff;display:flex;'
+        + 'align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(20,20,43,.14);cursor:pointer';
+      fab.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#14142B" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+      fab.onclick = open;
+      document.documentElement.appendChild(fab);
+    } catch (e) { }
     document.getElementById('nbcOpen').onclick = open;
     document.getElementById('nbcClose').onclick = close;
     scrim.onclick = close;

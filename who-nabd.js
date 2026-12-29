@@ -7,7 +7,7 @@
   var ADMIN_MAIL = 'ahmedfouad@masar-students.web.app';
   var host = document.getElementById('whoList');
   var sumBox = document.getElementById('whoSum');
-  var state = { all: [], q: '', sort: 'new', shown: 50 };
+  var state = { all: [], q: '', sort: 'seen', shown: 50 };
 
   function j(s) { try { return JSON.parse(s || '{}'); } catch (e) { return {}; } }
   var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
@@ -22,6 +22,20 @@
     var d = ts.toDate ? ts.toDate() : new Date(ts);
     var n = new Date();
     return d.getFullYear() === n.getFullYear() && d.getMonth() === n.getMonth() && d.getDate() === n.getDate();
+  }
+  function ago(ts) {
+    if (!ts) return 'لسه';
+    var d = ts.toDate ? ts.toDate() : new Date(ts);
+    if (isNaN(d.getTime())) return 'لسه';
+    var m = Math.floor((Date.now() - d.getTime()) / 60000);
+    if (m < 1) return 'دلوقتي';
+    if (m < 60) return 'قبل ' + ar(m) + ' دقيقة';
+    var h = Math.floor(m / 60);
+    if (h < 24) return 'قبل ' + ar(h) + ' ساعة';
+    var dd = Math.floor(h / 24);
+    if (dd === 1) return 'امبارح';
+    if (dd < 7) return 'قبل ' + ar(dd) + ' أيام';
+    return esc(dShort(ts));
   }
   function metrics(prog) {
     var v1 = j(prog['masar.v1']);
@@ -41,7 +55,8 @@
       return !q || r.name.toLowerCase().indexOf(q) >= 0 || r.username.toLowerCase().indexOf(q) >= 0;
     });
     if (state.sort === 'points') rows.sort(function (a, b) { return b.pts - a.pts; });
-    else rows.sort(function (a, b) { return (b.createdMs || 0) - (a.createdMs || 0); });
+    else if (state.sort === 'new') rows.sort(function (a, b) { return (b.createdMs || 0) - (a.createdMs || 0); });
+    else rows.sort(function (a, b) { return (b.lastMs || 0) - (a.lastMs || 0) || (b.createdMs || 0) - (a.createdMs || 0); });
     var total = state.all.length;
     var today = state.all.filter(function (r) { return r.today; }).length;
     var avg = total ? Math.round(state.all.reduce(function (s, r) { return s + r.pts; }, 0) / total) : 0;
@@ -59,7 +74,7 @@
         + '<div class="who-un">@' + esc(r.username) + '</div>'
         + '<div class="who-meta">'
         +   '<span>سجل ' + esc(dShort(r.createdAt)) + '</span>'
-        +   '<span>آخر ظهور ' + (r.today ? 'النهاردة' : esc(dShort(r.lastSeen))) + '</span>'
+        +   '<span>آخر ظهور ' + (r.lastMs ? ago(r.lastSeen) : 'لسه') + '</span>'
         + '</div>'
         + '<div class="who-nums">'
         +   '<span><bdi dir="ltr">' + ar(r.lectures) + '</bdi> محاضرة</span>'
@@ -109,6 +124,7 @@
             uid: d.id, name: x.name || x.username || 'طالب', username: x.username || '—',
             gender: x.gender || '', createdAt: x.createdAt, lastSeen: x.lastSeen,
             createdMs: x.createdAt && x.createdAt.toMillis ? x.createdAt.toMillis() : 0,
+            lastMs: x.lastSeen && x.lastSeen.toMillis ? x.lastSeen.toMillis() : 0,
             today: sameDay(x.lastSeen), pts: m.pts, lectures: m.lectures, quizzes: m.quizzes,
             best: m.best, days: m.days
           });

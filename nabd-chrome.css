@@ -34,3 +34,8 @@ html[data-look="nabd"] body{padding-top:calc(54px + env(safe-area-inset-top))!im
 @media (prefers-reduced-motion:reduce){.nbc-drawer{transition:none}.nbc-scrim{transition:none}}
 
 html.auth-locked .nbc-bar,html.auth-locked .nbc-drawer,html.auth-locked .nbc-scrim{display:none!important}
+
+/* الزرار العايم: ☰ ثابت فوق وهو بيسكرول، مش جوه الهيدر */
+.nbc-burger{position:fixed;top:calc(env(safe-area-inset-top) + 9px);inset-inline-start:10px;z-index:296;
+  box-shadow:0 6px 16px rgba(20,20,43,.14);background:#fff}
+.nbc-bar{padding-inline-start:62px}
