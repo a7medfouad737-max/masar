@@ -157,9 +157,7 @@ html[data-look="nabd"] .nbc-bar::after{
 body[data-page="home"] .hero-card,
 body[data-page="index"] .hero-card{
   border-radius:var(--silk-r-lg)!important;
-  background:
-    repeating-linear-gradient(118deg, rgba(91,69,240,.05) 0 3px, transparent 3px 11px),
-    linear-gradient(160deg,#FFFFFF 0%,#F4F1FF 100%)!important;
+  background:linear-gradient(160deg,#FFFFFF 0%,#F4F1FF 100%)!important;
   border:1px solid #E2DDFA!important;
   box-shadow:var(--silk-sh2)!important;
 }
@@ -499,3 +497,28 @@ html[data-look="nabd"] body[data-page="index"] .nh{
 }
 html[data-look="nabd"] .a-h{margin:26px 2px 11px}
 html[data-look="nabd"] .a-h b{font-family:var(--silk-font-head);font-size:15px;letter-spacing:0}
+
+/* ---------- ١٨) التوست فوق (تحت الهيدر) مش فوق الكلام ---------- */
+.s6-toast,#toast,.toast{
+  top:calc(env(safe-area-inset-top) + 64px)!important;bottom:auto!important;
+  left:50%!important;right:auto!important;transform:translateX(-50%)!important;
+  max-width:min(340px,calc(100% - 32px))!important;
+  border-radius:var(--silk-r-sm)!important;box-shadow:var(--silk-sh2)!important;
+  border:1px solid #DFD8FF!important;background:var(--silk-surface)!important;color:var(--silk-ink)!important;
+}
+
+/* ---------- ١٩) صفحة المحاضرة: النقط الإنجليزي والعربي تحت بعض مش فوق بعض، ومساحة للبار السفلي ---------- */
+html[data-look="nabd"] .lh-sum li{
+  position:relative!important;display:block!important;height:auto!important;min-height:0!important;
+  overflow:visible!important;padding:9px 0!important;line-height:1.65!important;
+}
+html[data-look="nabd"] .lh-sum li .pt-en,
+html[data-look="nabd"] .lh-sum li .pt-ar{
+  position:static!important;display:block!important;margin:0!important;
+  height:auto!important;line-height:1.65!important;
+}
+html[data-look="nabd"] .lh-sum li .pt-en + .pt-ar{margin-top:5px!important}
+html[data-look="nabd"] body[data-page="lesson"] .wrap,
+html[data-look="nabd"] body[data-page="lesson"] .lh-wrap{
+  padding-bottom:calc(200px + env(safe-area-inset-bottom))!important;
+}
