@@ -253,6 +253,10 @@
       if (l.start < pos) continue;
       if (dateLike.test(s.slice(Math.max(0, p - 6), Math.min(s.length, p + 7)))) continue;
       if (unitRatio(lt, rt)) continue;
+      /* وحدة مركّبة بين قوسين: 150 J/(g·°C) أو 385 J/(kg·K) — تفضل وحدة مش كسر */
+      if (!arDiv && s.charAt(r.end - 1) === ')' &&
+          /^[\d.\s]*[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\u00b7\s]*$/.test(lt) &&
+          /^[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\u00b7\s]{0,12}$/.test(rt)) continue;
       if (s.charAt(l.start - 1) === '[' || s.charAt(r.end) === ']') continue;   /* وحدات بين أقواس: [L]/[T²] */
       if (arDiv) {
         lt = lt.replace(/[.\u060C\u061B\u061F\s]+$/, ''); rt = rt.replace(/[.\u060C\u061B\u061F\s]+$/, '');
@@ -590,12 +594,64 @@
     }
   }
 
+
+  /* قسمة اتقسمت على أكتر من عقدة (الصفحة بتحط bdi حوالين الجُمل اللاتينية):
+     (y2 − y1) ÷ (x2 − x1) بنجمع طرفيها من العناصر المجاورة ونعملها كسر */
+  function firstTextNode(el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+    return w.nextNode();
+  }
+  function lastTextNode(el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false), t, last = null;
+    while ((t = w.nextNode())) last = t;
+    return last;
+  }
+  function passCrossDiv(root) {
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false), t, jobs = [];
+    while ((t = w.nextNode())) {
+      if (t.data.indexOf('\u00f7') < 0) continue;
+      if (!/^\s*\u00f7\s*\(?\s*$/.test(t.data)) continue;
+      var p = t.previousSibling, n = t.nextSibling;
+      if (!p || !n || p.nodeType !== 1 || n.nodeType !== 1) continue;
+      var pn = p.nodeName;
+      if (pn === 'SCRIPT' || pn === 'STYLE' || pn === 'I' || pn === 'B') continue;
+      if (p.className && /mxf|mxr|mxw/.test(p.className)) continue;
+      if (n.className && /mxf|mxr|mxw/.test(n.className)) continue;
+      if (!p.textContent.replace(/\s*\)\s*$/, '').trim()) continue;
+      if (!n.textContent.trim()) continue;
+      jobs.push({ t: t, p: p, n: n });
+    }
+    for (var i = 0; i < jobs.length; i++) {
+      var j = jobs[i];
+      var cnum = j.p.cloneNode(true), cden = j.n.cloneNode(true);
+      var a = lastTextNode(cnum); if (a) a.data = a.data.replace(/\s*\)\s*$/, '');
+      var b = firstTextNode(cden); if (b) b.data = b.data.replace(/^\(\s*/, '');
+      var c = lastTextNode(cden); if (c) c.data = c.data.replace(/[.)\s]+$/, '');
+      if (!cnum.textContent.trim() || !cden.textContent.trim()) continue;
+      var sp = document.createElement('span');
+      sp.className = 'mxf';
+      sp.setAttribute('style', 'display:inline-grid;white-space:nowrap');
+      var i1 = document.createElement('i'), i2 = document.createElement('i');
+      while (cnum.firstChild) i1.appendChild(cnum.firstChild);
+      while (cden.firstChild) i2.appendChild(cden.firstChild);
+      sp.appendChild(i1); sp.appendChild(i2);
+      var par = j.p.parentNode;
+      if (!par) continue;
+      par.insertBefore(document.createTextNode('\u2066'), j.p);
+      par.replaceChild(sp, j.p);
+      if (j.n.parentNode === par) par.removeChild(j.n);
+      if (j.t.parentNode === par) par.removeChild(j.t);
+      par.insertBefore(document.createTextNode('\u2069'), sp.nextSibling);
+    }
+  }
+
   /* ------------------------------------------------------------- runner */
   function run(root) {
     if (!root || !root.nodeType) return;
     addCss();
     passText(root);
     passRadicals(root);
+    try { passCrossDiv(root); } catch (e) { }
     try { fitBoxes(root); } catch (e) { }
   }
 
