@@ -104,8 +104,11 @@
 (function () {
   var P = {anatomy:'#2F6BD8',quality:'#1F8A54',human:'#B8781A',infection:'#C43A55',mechanics:'#5B45F0',physics:'#1C7C8C',chemistry:'#6D3BC4',math:'#8A6420'};
   function sid() { return (new URLSearchParams(location.search).get('subject') || '').toLowerCase(); }
+  var SKIN = { med:'#176B63', atlas:'#0B6E5F', sadaf:'#5B3FD9' };
   function paintTab() {
-    var c = P[sid()]; if (!c) return;
+    var sk = document.documentElement.getAttribute('data-skin');
+    var c = (sk && SKIN[sk]) ? SKIN[sk] : P[sid()];
+    if (!c) return;
     document.querySelectorAll('.tabs button.on, .tabs .on, .tabs [aria-selected="true"]').forEach(function (b) {
       b.style.setProperty('background', c, 'important');
       b.style.setProperty('border-color', c, 'important');

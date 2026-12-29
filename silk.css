@@ -1016,3 +1016,13 @@ html[data-skin="sadaf"] body[data-page] .ic{background:#EFE9FF!important;color:#
 html[data-skin="sadaf"] body[data-page] .h-index{background:linear-gradient(135deg,#5B3FD9,#8B6CFF)!important}
 html[data-skin="sadaf"] .sw-toast{background:rgba(255,255,255,.92)!important;color:#5B3FD9!important;border-bottom-color:#E4DCFA!important}
 html[data-skin="sadaf"] .nbc-burger svg,html[data-skin="sadaf"] .nbc-back svg{fill:currentColor!important;color:#5B3FD9!important}
+
+/* ---------- ٤٠) الرؤى: البار السفلي والكروت الملونة ---------- */
+html[data-skin] #nh-dock svg{color:inherit!important;stroke:currentColor!important;fill:none!important}
+html[data-skin="med"] #nh-dock svg{color:inherit!important}
+html[data-skin="med"] .sk-subj{background:#E4F0EC!important;border-color:#BFDCD4!important}
+html[data-skin="atlas"] .sk-subj{background:#FFFFFF!important;border-color:#E3EAE8!important;border-top:3px solid var(--sk-ac,#0B6E5F)!important;box-shadow:none!important}
+html[data-skin="sadaf"] .sk-subj{background:rgba(255,255,255,.94)!important;border-color:#E4DCFA!important}
+html[data-skin="med"] .sh-back,html[data-skin="med"] .nbc-bar .sh-back{color:#176B63!important}
+html[data-skin="atlas"] .sh-back,html[data-skin="atlas"] .nbc-bar .sh-back{color:#0B6E5F!important}
+html[data-skin="sadaf"] .sh-back,html[data-skin="sadaf"] .nbc-bar .sh-back{color:#5B3FD9!important}
