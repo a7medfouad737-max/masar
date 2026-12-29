@@ -45,7 +45,7 @@
       return '<div class="nm-g"><div class="nm-gh"><span>' + (SUBJ[s] || s) + '</span><i>' + ar(groups[s].length) + ' خريطة</i></div>'
         + groups[s].map(function (k) {
           return '<a class="nm-row" href="mind-map.html?id=' + encodeURIComponent(k) + '">'
-            + '<span class="nm-d"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#4B3BFF" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 5V2M12 22v-3M5 12H2M22 12h-3M7 7 5 5M19 19l-2-2M17 7l2-2M5 19l2-2"/></svg></span>'
+            + '<span class="nm-d"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2C3790" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 5V2M12 22v-3M5 12H2M22 12h-3M7 7 5 5M19 19l-2-2M17 7l2-2M5 19l2-2"/></svg></span>'
             + '<span class="nm-t">' + esc(label(k)) + '</span>'
             + '<span class="nm-go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9A9AB4" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></span></a>';
         }).join('') + '</div>';

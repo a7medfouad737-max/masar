@@ -178,7 +178,7 @@
       var due = Math.max(0, cardsT - cardsD);
       var stk = streakOf(st), mist = Object.keys(st.mist || {}).length;
       var cells = [
-        ['نسبة الترم', ar(term) + '٪', term, '#4B3BFF'],
+        ['نسبة الترم', ar(term) + '٪', term, '#2C3790'],
         ['متوسط الكويزات', qk.length ? ar(qavg) + '٪' : '—', qavg, '#0FB98A'],
         ['بطاقات للمراجعة', cardsT ? ar(due) : '—', cardsT ? Math.round(due / cardsT * 100) : 0, '#F0A500'],
         ['سلسلة الأيام', ar(stk) + ' يوم', Math.min(100, stk * 14), '#FF7A59'],

@@ -28,17 +28,17 @@ html[data-look="nabd"] .n-warn{background:#FFF6E8!important;border:1px solid #F6
 html[data-look="nabd"] .n-rem{background:#FBFAFF!important;border:1px solid #EFECF9!important;border-radius:14px!important;
   color:#3A3A5C!important;font-size:12.5px!important;padding:11px 13px!important;margin:8px 0}
 html[data-look="nabd"] .n-state{border-radius:99px!important;font-size:11px!important;font-weight:800!important;padding:5px 11px!important}
-html[data-look="nabd"] .n-state.n-no{background:#F1EEFF!important;color:#4B3BFF!important}
+html[data-look="nabd"] .n-state.n-no{background:#F1EEFF!important;color:#2C3790!important}
 html[data-look="nabd"] .n-sw{background:#E7E5F2!important;border:0!important}
-html[data-look="nabd"] .n-sw.on{background:#4B3BFF!important}
+html[data-look="nabd"] .n-sw.on{background:#2C3790!important}
 
 /* الأزرار */
 html[data-look="nabd"] .n-btn,html[data-look="nabd"] .btn,html[data-look="nabd"] button.btn{
-  background:linear-gradient(140deg,#4B3BFF,#8B5CFF)!important;color:#fff!important;border:0!important;
+  background:linear-gradient(140deg,#2C3790,#2C3790)!important;color:#fff!important;border:0!important;
   border-radius:14px!important;font-size:13px!important;font-weight:800!important;padding:12px 16px!important;
-  box-shadow:0 10px 22px rgba(75,59,255,.22)!important;cursor:pointer}
+  box-shadow:0 10px 22px rgba(44,55,144,.22)!important;cursor:pointer}
 html[data-look="nabd"] .n-btn.ghost,html[data-look="nabd"] .btn.ghost,html[data-look="nabd"] .got{
-  background:#F1EEFF!important;color:#4B3BFF!important;box-shadow:none!important;border:1px solid #E3DBFF!important}
+  background:#F1EEFF!important;color:#2C3790!important;box-shadow:none!important;border:1px solid #E3DBFF!important}
 html[data-look="nabd"] input,html[data-look="nabd"] textarea,html[data-look="nabd"] select{
   background:#FBFAFF!important;border:1px solid #E7E5F2!important;border-radius:14px!important;
   color:#14142B!important;font-family:inherit!important;font-size:13px!important;padding:12px 14px!important}
@@ -46,30 +46,30 @@ html[data-look="nabd"] input,html[data-look="nabd"] textarea,html[data-look="nab
 /* التقدم */
 html[data-look="nabd"] .pc-row{background:#fff!important;border:1px solid #EFECF9!important;border-radius:16px!important;padding:12px 14px!important;margin:0 0 10px!important}
 html[data-look="nabd"] .pc-name{color:#14142B!important;font-size:13px!important;font-weight:700!important}
-html[data-look="nabd"] .pc-val{color:#4B3BFF!important;font-size:12.5px!important;font-weight:800!important}
+html[data-look="nabd"] .pc-val{color:#2C3790!important;font-size:12.5px!important;font-weight:800!important}
 html[data-look="nabd"] .pc-barline{background:#F1EEFA!important;border-radius:99px!important;overflow:hidden}
-html[data-look="nabd"] .pc-bar{background:linear-gradient(90deg,#4B3BFF,#8B5CFF)!important;border-radius:99px!important}
+html[data-look="nabd"] .pc-bar{background:linear-gradient(90deg,#2C3790,#2C3790)!important;border-radius:99px!important}
 html[data-look="nabd"] .s5-bi{background:#fff!important;border:1px solid #EFECF9!important;border-radius:14px!important}
-html[data-look="nabd"] .s5-badge{background:#F1EEFF!important;color:#4B3BFF!important;border-radius:99px!important}
+html[data-look="nabd"] .s5-badge{background:#F1EEFF!important;color:#2C3790!important;border-radius:99px!important}
 
 /* الملخصات */
 html[data-look="nabd"] .sm-top{background:#F6F5FB!important;border-bottom:0!important;padding:10px 14px 4px!important;
   max-width:560px;margin:0 auto;position:static!important}
 html[data-look="nabd"] .sm-top b{color:#14142B!important;font-size:19px!important;font-weight:800!important}
-html[data-look="nabd"] .sm-top a{background:#F1EEFF!important;color:#4B3BFF!important;border:1px solid #E3DBFF!important;
+html[data-look="nabd"] .sm-top a{background:#F1EEFF!important;color:#2C3790!important;border:1px solid #E3DBFF!important;
   font-size:12px!important;font-weight:800!important;padding:9px 13px!important}
 html[data-look="nabd"] .sm-wrap{max-width:560px!important;padding:10px 14px 104px!important}
 html[data-look="nabd"] .sm-lead{color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important}
 html[data-look="nabd"] .sm-card{display:flex!important;align-items:center!important;gap:10px!important;padding:13px 14px!important}
 html[data-look="nabd"] .sm-h{color:#14142B!important;font-size:13.5px!important;font-weight:800!important}
 html[data-look="nabd"] .sm-n{color:#8A88A8!important;font-size:11.5px!important}
-html[data-look="nabd"] .sm-go{background:#F1EEFF!important;color:#4B3BFF!important;border-radius:11px!important;
+html[data-look="nabd"] .sm-go{background:#F1EEFF!important;color:#2C3790!important;border-radius:11px!important;
   font-size:11px!important;font-weight:800!important;padding:7px 10px!important}
 
 /* اسأل مسار */
 html[data-look="nabd"] .tp-t{color:#14142B!important;font-size:14.5px!important;font-weight:800!important}
 html[data-look="nabd"] .tp-n,html[data-look="nabd"] .tp-h{color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important}
-html[data-look="nabd"] .links a{color:#4B3BFF!important;font-size:12px!important;font-weight:700!important}
+html[data-look="nabd"] .links a{color:#2C3790!important;font-size:12px!important;font-weight:700!important}
 
 /* إخفاء ديكور الورق المقصوص */
 html[data-look="nabd"] body::before,html[data-look="nabd"] body::after{display:none!important}
@@ -77,5 +77,5 @@ html[data-look="nabd"] body{background:#F6F5FB!important;background-image:none!i
 html[data-look="nabd"] .empty-state{background:#fff!important;border:1px solid #EFECF9!important;border-radius:16px!important;
   color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important;padding:18px!important;text-align:center!important}
 html[data-look="nabd"] .made{background:#fff!important;border:1px solid #EFECF9!important;border-radius:18px!important}
-html[data-look="nabd"] .links a{color:#4B3BFF!important}
+html[data-look="nabd"] .links a{color:#2C3790!important}
 html[data-look="nabd"] .scrim{background:rgba(20,20,43,.42)!important}

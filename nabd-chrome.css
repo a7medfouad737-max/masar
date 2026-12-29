@@ -6,7 +6,7 @@ html[data-look="nabd"] body{padding-top:calc(54px + env(safe-area-inset-top))!im
   font-family:'IBM Plex Sans Arabic','Tajawal',system-ui,sans-serif}
 .nbc-bar b{font-size:15px;font-weight:800;color:#14142B;flex:1 1 auto;text-align:center;letter-spacing:0}
 .nbc-burger{flex:0 0 auto;width:38px;height:38px;border-radius:13px;border:1px solid #E7E5F2;background:#fff;
-  display:grid;place-items:center;color:#4B3BFF;cursor:pointer;padding:0}
+  display:grid;place-items:center;color:#2C3790;cursor:pointer;padding:0}
 .nbc-burger svg{width:18px;height:18px}
 .nbc-back{flex:0 0 auto;width:38px;height:38px;border-radius:13px;border:1px solid #E7E5F2;background:#fff;
   display:grid;place-items:center;color:#6E6E8C;text-decoration:none;font-size:16px;font-weight:800}
@@ -27,7 +27,7 @@ html[data-look="nabd"] body{padding-top:calc(54px + env(safe-area-inset-top))!im
 .nbc-nav a{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:13px;text-decoration:none;
   color:#2A2A45;font-size:13.5px;font-weight:700}
 .nbc-nav a:active{background:#F4F1FF}
-.nbc-nav a.on{background:#F1EEFF;color:#4B3BFF}
+.nbc-nav a.on{background:#F1EEFF;color:#2C3790}
 .nbc-nav a i{flex:0 0 auto;width:30px;height:30px;border-radius:10px;background:#F6F4FF;display:grid;place-items:center;color:#5B3BFF}
 .nbc-nav a i svg{width:16px;height:16px}
 .nbc-nav .nbc-sep{height:1px;background:#F1EEFA;margin:8px 12px}

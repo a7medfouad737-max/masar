@@ -70,7 +70,7 @@
     quality:   { bg:'#E8F7EE', bd:'#BFE8D0', ac:'#1F8A54', re:/quality|الجودة/i },
     human:     { bg:'#FFF4E3', bd:'#FFDDAE', ac:'#B8781A', re:/human rights|حقوق الإنسان/i },
     infection: { bg:'#FFEDF0', bd:'#FFC9D4', ac:'#C43A55', re:/infection|مكافحة العدوى/i },
-    mechanics: { bg:'#EDE9FF', bd:'#CFC4FF', ac:'#5B45F0', re:/mechanics|الميكانيكا/i },
+    mechanics: { bg:'#EDE9FF', bd:'#CFC4FF', ac:'#2C3790', re:/mechanics|الميكانيكا/i },
     physics:   { bg:'#E6F7FA', bd:'#BEE7EF', ac:'#1C7C8C', re:/physics|الفيزياء/i },
     chemistry: { bg:'#F3E9FF', bd:'#DCC7FF', ac:'#6D3BC4', re:/chemistry|الكيمياء/i },
     math:      { bg:'#FBF3E4', bd:'#EDDCBC', ac:'#8A6420', re:/mathematics|maths|\bmath\b|الرياضيات/i }
@@ -102,7 +102,7 @@
 
 /* ---- بيل التاب المختار بلون المادة (inline important عشان يتغلب على أي قاعدة) ---- */
 (function () {
-  var P = {anatomy:'#2F6BD8',quality:'#1F8A54',human:'#B8781A',infection:'#C43A55',mechanics:'#5B45F0',physics:'#1C7C8C',chemistry:'#6D3BC4',math:'#8A6420'};
+  var P = {anatomy:'#2F6BD8',quality:'#1F8A54',human:'#B8781A',infection:'#C43A55',mechanics:'#2C3790',physics:'#1C7C8C',chemistry:'#6D3BC4',math:'#8A6420'};
   function sid() { return (new URLSearchParams(location.search).get('subject') || '').toLowerCase(); }
   var SKIN = { med:'#176B63', atlas:'#0B6E5F', sadaf:'#5B3FD9' };
   function paintTab() {
@@ -238,7 +238,7 @@
     var off = isOff();
     d.innerHTML = '<div><b style="font-size:13.5px">الخلفية الحية</b>'
       + '<div style="font-size:11.5px;color:#6F6A8E;margin-top:2px">وهج لوني خفيف في خلفية الصفحات</div></div>'
-      + '<button id="bgfxToggle" type="button" aria-pressed="' + (off ? 'false' : 'true') + '" style="min-width:66px;height:34px;border-radius:999px;border:1px solid #DED3FF;background:' + (off ? '#fff' : '#5B45F0') + ';color:' + (off ? '#5B45F0' : '#fff') + ';font-family:inherit;font-weight:800;font-size:12px">' + (off ? 'مقفولة' : 'مفعّلة') + '</button>';
+      + '<button id="bgfxToggle" type="button" aria-pressed="' + (off ? 'false' : 'true') + '" style="min-width:66px;height:34px;border-radius:999px;border:1px solid #DED3FF;background:' + (off ? '#fff' : '#2C3790') + ';color:' + (off ? '#2C3790' : '#fff') + ';font-family:inherit;font-weight:800;font-size:12px">' + (off ? 'مقفولة' : 'مفعّلة') + '</button>';
     host.appendChild(d);
     d.querySelector('#bgfxToggle').addEventListener('click', function () {
       var nowOff = !isOff();
@@ -246,8 +246,8 @@
       apply();
       this.textContent = nowOff ? 'مقفولة' : 'مفعّلة';
       this.setAttribute('aria-pressed', nowOff ? 'false' : 'true');
-      this.style.background = nowOff ? '#fff' : '#5B45F0';
-      this.style.color = nowOff ? '#5B45F0' : '#fff';
+      this.style.background = nowOff ? '#fff' : '#2C3790';
+      this.style.color = nowOff ? '#2C3790' : '#fff';
     });
   }
   document.addEventListener('DOMContentLoaded', row);

@@ -3,26 +3,26 @@ html[data-look="nabd"] body[data-page="chat"]{padding-top:calc(56px + env(safe-a
 html[data-look="nabd"] body[data-page="chat"] .wrap{padding:0 0 150px!important;max-width:720px;margin:0 auto}
 html[data-look="nabd"] .ch-top{display:none!important} /* الهيدر العلوي بقى من nabd-chrome */
 html[data-look="nabd"] .ch-back{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--n-line);display:grid;place-items:center;text-decoration:none}
-html[data-look="nabd"] .ch-chip{background:#EDE9FF;color:#4B3BFF;font-size:13px;font-weight:700;border-radius:99px;padding:8px 15px}
+html[data-look="nabd"] .ch-chip{background:#EDE9FF;color:#2C3790;font-size:13px;font-weight:700;border-radius:99px;padding:8px 15px}
 html[data-look="nabd"] .ch-sp{flex:1}
 html[data-look="nabd"] .ch-tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 18px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 html[data-look="nabd"] .ch-tabs::-webkit-scrollbar{display:none}
 html[data-look="nabd"] .ch-t{flex:none;background:#fff;border:1px solid var(--n-line);color:#3B3B60;font:inherit;font-size:12.5px;font-weight:600;border-radius:99px;padding:8px 13px;cursor:pointer}
-html[data-look="nabd"] .ch-t.on{background:#4B3BFF;border-color:#4B3BFF;color:#fff}
+html[data-look="nabd"] .ch-t.on{background:#2C3790;border-color:#2C3790;color:#fff}
 html[data-look="nabd"] .ch-list{padding:10px 18px;display:flex;flex-direction:column;gap:10px;min-height:220px}
 html[data-look="nabd"] .ch-m{max-width:82%;display:flex;flex-direction:column;gap:3px;align-self:flex-start}
 html[data-look="nabd"] .ch-m.me{align-self:flex-end;align-items:flex-end}
-html[data-look="nabd"] .ch-nm{font-size:10.5px;font-weight:700;color:#8B5CFF}
+html[data-look="nabd"] .ch-nm{font-size:10.5px;font-weight:700;color:#2C3790}
 html[data-look="nabd"] .ch-b{background:#fff;border:1px solid var(--n-line);border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:13px;line-height:1.75;color:#22223C;white-space:pre-wrap;word-break:break-word}
-html[data-look="nabd"] .ch-m.me .ch-b{background:#4B3BFF;border-color:#4B3BFF;color:#fff;border-radius:16px 16px 4px 16px}
+html[data-look="nabd"] .ch-m.me .ch-b{background:#2C3790;border-color:#2C3790;color:#fff;border-radius:16px 16px 4px 16px}
 html[data-look="nabd"] .ch-time{font-size:9.5px;color:#9A9AB4}
 html[data-look="nabd"] .ch-note{margin:8px 18px;background:#fff;border:1px solid var(--n-line);border-radius:18px;padding:20px;text-align:center}
 html[data-look="nabd"] .ch-note b{font-size:14px;color:var(--n-ink)}
 html[data-look="nabd"] .ch-note p{font-size:12px;color:#6E6E8C;line-height:1.8;margin:6px 0 0}
-html[data-look="nabd"] .ch-cta{display:inline-block;margin-top:12px;background:#4B3BFF;color:#fff;text-decoration:none;border-radius:14px;padding:11px 18px;font-size:13px;font-weight:700}
+html[data-look="nabd"] .ch-cta{display:inline-block;margin-top:12px;background:#2C3790;color:#fff;text-decoration:none;border-radius:14px;padding:11px 18px;font-size:13px;font-weight:700}
 html[data-look="nabd"] .ch-in{position:fixed;bottom:calc(var(--ch-dock,96px) + env(safe-area-inset-bottom, 0px));right:14px;left:14px;display:flex;gap:9px;background:#fff;border:1px solid var(--n-line);border-radius:20px;padding:8px;box-shadow:0 12px 28px rgba(30,20,80,.10);z-index:61}
 html[data-look="nabd"] .ch-in input{flex:1;min-width:0;border:0;background:#FBFAFF;border-radius:14px;padding:12px 14px;font:600 13.5px 'IBM Plex Sans Arabic',sans-serif;color:#22223C;outline:0}
-html[data-look="nabd"] .ch-in button{flex:0 0 auto;border:0;background:#4B3BFF;color:#fff;border-radius:14px;padding:0 18px;font:700 13px 'IBM Plex Sans Arabic',sans-serif;cursor:pointer}
+html[data-look="nabd"] .ch-in button{flex:0 0 auto;border:0;background:#2C3790;color:#fff;border-radius:14px;padding:0 18px;font:700 13px 'IBM Plex Sans Arabic',sans-serif;cursor:pointer}
 
 /* التابات: الحافة بتتلاشى بدل ما تتقص، ومسافة أمان على الجناب */
 html[data-look="nabd"] .ch-tabs{
@@ -40,21 +40,21 @@ html[data-look="nabd"] body[data-page="chat"] .ch-list{flex:1 1 auto}
 
 /* ---------- رد / تفاعل / تثبيت / شيت الإجراءات ---------- */
 html[data-look="nabd"] .ch-q{border-inline-start:3px solid #C9C2FF;background:#F6F4FF;border-radius:10px;padding:7px 9px;margin-bottom:7px;display:flex;flex-direction:column;gap:2px}
-html[data-look="nabd"] .ch-q b{font-size:11px;color:#4B3BFF}
+html[data-look="nabd"] .ch-q b{font-size:11px;color:#2C3790}
 html[data-look="nabd"] .ch-q span{font-size:11.5px;color:#6E6E8C;line-height:1.5}
 html[data-look="nabd"] .ch-m.me .ch-q{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5)}
 html[data-look="nabd"] .ch-m.me .ch-q b,html[data-look="nabd"] .ch-m.me .ch-q span{color:#fff}
 html[data-look="nabd"] .ch-m.del .ch-tx{color:#9A9AB4;font-style:italic}
-html[data-look="nabd"] .ch-pinb{font-size:10px;color:#8B5CFF;font-weight:700}
+html[data-look="nabd"] .ch-pinb{font-size:10px;color:#2C3790;font-weight:700}
 html[data-look="nabd"] .ch-re{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
 html[data-look="nabd"] .ch-rb{border:1px solid #E7E5F2;background:#fff;border-radius:99px;padding:3px 9px;font:600 12px 'Tajawal',sans-serif;color:#3B3B60;cursor:pointer}
-html[data-look="nabd"] .ch-rb.me{background:#EDE9FF;border-color:#C9C2FF;color:#4B3BFF}
+html[data-look="nabd"] .ch-rb.me{background:#EDE9FF;border-color:#C9C2FF;color:#2C3790}
 html[data-look="nabd"] .ch-pinbar{display:none;align-items:center;gap:8px;margin:6px 18px 0;background:#FFF8E6;border:1px solid #F4E3B0;border-radius:14px;padding:9px 12px;font-size:12px;color:#6B5B22}
 html[data-look="nabd"] .ch-pinbar b{color:#8A6A10}
 html[data-look="nabd"] .ch-pintx{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-html[data-look="nabd"] .ch-replybar{display:none;align-items:center;gap:8px;position:fixed;right:14px;left:14px;bottom:calc(var(--ch-dock,96px) + 70px + env(safe-area-inset-bottom, 0px));background:#F6F4FF;border:1px solid #D9D2FF;border-radius:14px;padding:8px 12px;font-size:11.5px;color:#4B3BFF;z-index:62}
+html[data-look="nabd"] .ch-replybar{display:none;align-items:center;gap:8px;position:fixed;right:14px;left:14px;bottom:calc(var(--ch-dock,96px) + 70px + env(safe-area-inset-bottom, 0px));background:#F6F4FF;border:1px solid #D9D2FF;border-radius:14px;padding:8px 12px;font-size:11.5px;color:#2C3790;z-index:62}
 html[data-look="nabd"] .ch-replybar .ch-rq{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-html[data-look="nabd"] .ch-replybar button{border:0;background:none;color:#4B3BFF;font-size:15px;cursor:pointer}
+html[data-look="nabd"] .ch-replybar button{border:0;background:none;color:#2C3790;font-size:15px;cursor:pointer}
 html[data-look="nabd"] .ch-sheet{position:fixed;inset:0;background:rgba(14,10,40,.42);z-index:80;display:flex;align-items:flex-end;opacity:0;transition:opacity .18s}
 html[data-look="nabd"] .ch-sheet.open{opacity:1}
 html[data-look="nabd"] .ch-sheet-in{width:100%;max-height:88vh;overflow:auto;background:#fff;border-radius:22px 22px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;gap:8px;font-family:'Tajawal',sans-serif}
@@ -69,4 +69,4 @@ html[data-look="nabd"] #chToast.show{opacity:1;transform:translateX(50%) transla
 
 html[data-look="nabd"] .ch-pindot{width:8px;height:8px;border-radius:50%;background:#E2B33C;flex:none}
 html[data-look="nabd"] .ch-pinb{display:inline-flex;align-items:center;gap:4px}
-html[data-look="nabd"] .ch-pinb::before{content:"";width:6px;height:6px;border-radius:50%;background:#8B5CFF}
+html[data-look="nabd"] .ch-pinb::before{content:"";width:6px;height:6px;border-radius:50%;background:#2C3790}

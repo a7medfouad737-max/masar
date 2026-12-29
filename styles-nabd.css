@@ -10,8 +10,8 @@ html[data-look="nabd"]{
   --n-ink:#14142B;
   --n-soft:#6E6E8C;
   --n-line:#E7E5F2;
-  --n-pri:#4B3BFF;
-  --n-pri2:#8B5CFF;
+  --n-pri:#2C3790;
+  --n-pri2:#2C3790;
   --n-mint:#0FB98A;
   --n-gold:#E7A93B;
   --n-warm:#FF7A59;
@@ -71,7 +71,7 @@ html[data-look="nabd"] .hdr .burger{font-size:15px;padding:7px 11px}
 html[data-look="nabd"] .hero{padding:16px 0 0}
 html[data-look="nabd"] .hero-card{
   position:relative;overflow:hidden;border:0 !important;border-radius:26px;padding:18px 18px 16px;
-  background:linear-gradient(135deg,#4B3BFF 0%,#6B4BFF 55%,#8B5CFF 100%) !important;
+  background:linear-gradient(135deg,#2C3790 0%,#2C3790 55%,#2C3790 100%) !important;
   color:#fff;
 }
 html[data-look="nabd"] .hero-card::after{
@@ -95,7 +95,7 @@ html[data-look="nabd"] .hero-card .x-strip .xs-t{font-size:11px;color:rgba(255,2
 html[data-look="nabd"] .hero-card .x-strip .xs-n{font-size:12.5px;font-weight:700}
 html[data-look="nabd"] .hero-card .x-strip .xs-c{margin-inline-start:auto;font-size:11px;background:rgba(255,255,255,.2);border-radius:99px;padding:4px 9px}
 html[data-look="nabd"] .hero-card .resume{
-  display:block;margin-top:12px;padding:13px;border-radius:14px;background:#fff !important;color:#3B2BE0 !important;
+  display:block;margin-top:12px;padding:13px;border-radius:14px;background:#fff !important;color:#2C3790 !important;
   font-size:13.5px;font-weight:700;text-align:center;border:0 !important;
 }
 html[data-look="nabd"] .hero-card .lastlec{margin-top:10px;padding:0;border:0 !important;background:transparent !important;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -115,7 +115,7 @@ html[data-look="nabd"] .n-level .mid{flex:1;min-width:0}
 html[data-look="nabd"] .n-level .mid b{display:block;font-size:13.5px;font-weight:700}
 html[data-look="nabd"] .n-level .mid span{display:block;font-size:11px;color:var(--n-soft);margin-top:1px}
 html[data-look="nabd"] .n-level .bar{height:6px;border-radius:99px;background:#F0EFF8;margin-top:8px;overflow:hidden}
-html[data-look="nabd"] .n-level .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4B3BFF,#8B5CFF)}
+html[data-look="nabd"] .n-level .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#2C3790)}
 html[data-look="nabd"] .n-level .side{text-align:center;flex:none;padding-inline-start:12px;border-inline-start:1px solid var(--n-line)}
 html[data-look="nabd"] .n-level .side b{display:block;font-family:'Rubik';font-size:15px;font-weight:600;color:#2A2A50}
 html[data-look="nabd"] .n-level .side span{font-size:9.5px;color:var(--n-soft)}
@@ -195,7 +195,7 @@ html[data-look="nabd"] .station .node{
   width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;
   background:#F1F0F8;color:#8A8AA8;font-family:'Rubik';font-size:12px;font-weight:600;border:0 !important;
 }
-html[data-look="nabd"] .station.now .node{background:linear-gradient(150deg,#4B3BFF,#8B5CFF);color:#fff}
+html[data-look="nabd"] .station.now .node{background:linear-gradient(150deg,#2C3790,#2C3790);color:#fff}
 html[data-look="nabd"] .station.done .node{background:linear-gradient(150deg,#F7C85C,#E39A20);color:#fff}
 html[data-look="nabd"] .station .txt{flex:1;min-width:0}
 html[data-look="nabd"] .station .t{font-size:12.5px;font-weight:600;color:var(--n-ink);display:block;line-height:1.5}
@@ -258,10 +258,10 @@ html[data-look="nabd"] .prt-btn{
 }
 html[data-look="nabd"] .btn{
   border:0 !important;border-radius:14px;font-weight:700;font-size:13px;padding:13px 18px;
-  background:linear-gradient(120deg,#4B3BFF,#7B4BFF) !important;color:#fff !important;
+  background:linear-gradient(120deg,#2C3790,#2C3790) !important;color:#fff !important;
 }
 html[data-look="nabd"] .btn.ghost{background:#fff !important;color:#3A3A5E !important;border:1px solid var(--n-line) !important}
-html[data-look="nabd"] .btn.terra{background:linear-gradient(120deg,#4B3BFF,#7B4BFF) !important}
+html[data-look="nabd"] .btn.terra{background:linear-gradient(120deg,#2C3790,#2C3790) !important}
 
 /* بلوكات الشرح */
 html[data-look="nabd"] .reading .blk,
@@ -434,7 +434,7 @@ html[data-look="nabd"] .pause-btn{
   font-family:'IBM Plex Sans Arabic',sans-serif !important;
 }
 html[data-look="nabd"] .pause-btn.pre{
-  background:linear-gradient(120deg,#4B3BFF,#7B4BFF) !important;color:#fff !important;border:0 !important;
+  background:linear-gradient(120deg,#2C3790,#2C3790) !important;color:#fff !important;border:0 !important;
 }
 
 /* مشغّل الصوت / الشرح الصوتي */
@@ -517,7 +517,7 @@ html[data-look="nabd"] .s5-share{
 
 /* ---------- صفحة المحاضرة · تكميل (v4) ---------- */
 html[data-look="nabd"][style]{
-  --acc:#4B3BFF !important;--acc-soft:#EFEDFF !important;--acc-line:#DDD7FF !important;
+  --acc:#2C3790 !important;--acc-soft:#EFEDFF !important;--acc-line:#DDD7FF !important;
 }
 /* حاويات ما تكونش كارت جوه كارت */
 html[data-look="nabd"] .reading .defs,
@@ -558,7 +558,7 @@ html[data-look="nabd"] .tc-in{
   font-size:12.5px !important;color:#33334E !important;padding:12px !important;
 }
 html[data-look="nabd"] .tc-b{
-  background:linear-gradient(120deg,#4B3BFF,#7B4BFF) !important;border:0 !important;border-radius:12px !important;
+  background:linear-gradient(120deg,#2C3790,#2C3790) !important;border:0 !important;border-radius:12px !important;
   color:#fff !important;font-weight:700 !important;font-size:12.5px !important;padding:10px 20px !important;
 }
 html[data-look="nabd"] .tc-a{background:#F8F7FD !important;border:1px solid var(--n-line) !important;border-radius:14px !important;font-size:12.5px !important;color:#33334E !important}
@@ -583,12 +583,12 @@ html[data-look="nabd"] .tc-card .tc-in{min-height:58px;height:58px}
 /* ---------- البار السفلي (مشترك في كل الصفحات) ---------- */
 html[data-look="nabd"] #nh-dock{position:fixed;bottom:14px;right:14px;left:14px;height:70px;border-radius:24px;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border:1px solid #E7E5F2;box-shadow:0 18px 34px rgba(30,20,80,.14);display:flex;align-items:center;justify-content:space-around;z-index:60;font-family:'Tajawal','IBM Plex Sans Arabic',system-ui,sans-serif}
 html[data-look="nabd"] #nh-dock a,html[data-look="nabd"] #nh-dock button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;color:#9C9CB8;font-weight:600;text-decoration:none;background:none;border:0;font-family:inherit;cursor:pointer;padding:0;position:relative}
-html[data-look="nabd"] #nh-dock .on{color:#4B3BFF}
+html[data-look="nabd"] #nh-dock .on{color:#2C3790}
 html[data-look="nabd"] #nh-note{position:fixed;bottom:96px;right:50%;transform:translateX(50%);background:#14142B;color:#fff;font-size:12px;font-family:'Tajawal',sans-serif;padding:9px 14px;border-radius:12px;z-index:61;opacity:0;transition:opacity .2s;pointer-events:none}
 html[data-look="nabd"] #nh-note.show{opacity:1}
 html[data-look="nabd"] #dock{display:none!important}
 html[data-look="nabd"] #nh-dock a,html[data-look="nabd"] #nh-dock button{color:#9C9CB8!important}
-html[data-look="nabd"] #nh-dock .on,html[data-look="nabd"] #nh-dock .on svg{color:#4B3BFF!important;stroke:#4B3BFF!important}
+html[data-look="nabd"] #nh-dock .on,html[data-look="nabd"] #nh-dock .on svg{color:#2C3790!important;stroke:#2C3790!important}
 
 /* ---------- شيت «اسأل مسار» ---------- */
 html[data-look="nabd"] .ask-sheet{background:rgba(20,20,43,.42)!important}
@@ -602,18 +602,18 @@ html[data-look="nabd"] .ask-b{padding:14px 16px 20px!important;gap:12px!importan
 html[data-look="nabd"] .ask-in{background:#fff!important;border-top:1px solid var(--n-line)!important;padding:12px 14px!important;gap:9px!important}
 html[data-look="nabd"] .ask-in input{border:1px solid var(--n-line)!important;border-radius:14px!important;background:#FBFAFF!important;
   font:600 13.5px 'IBM Plex Sans Arabic',sans-serif!important;padding:12px 14px!important}
-html[data-look="nabd"] .ask-in button{background:#4B3BFF!important;border:0!important;border-radius:14px!important;
+html[data-look="nabd"] .ask-in button{background:#2C3790!important;border:0!important;border-radius:14px!important;
   font:700 13px 'IBM Plex Sans Arabic',sans-serif!important;padding:0 16px!important;box-shadow:none!important;color:#fff!important}
 html[data-look="nabd"] .ask-card{background:#fff!important;border:1px solid var(--n-line)!important;border-radius:18px!important;padding:14px!important;box-shadow:none!important}
 html[data-look="nabd"] .ask-card p{font-size:13px!important;line-height:1.85!important;color:#22223C!important}
 html[data-look="nabd"] .ask-src{font:700 11px 'IBM Plex Sans Arabic',sans-serif!important;color:#7A7A98!important}
-html[data-look="nabd"] .ask-src i{background:#EDE9FF!important;border:0!important;border-radius:99px!important;color:#4B3BFF!important;padding:2px 9px!important}
+html[data-look="nabd"] .ask-src i{background:#EDE9FF!important;border:0!important;border-radius:99px!important;color:#2C3790!important;padding:2px 9px!important}
 html[data-look="nabd"] .ask-q{font:700 13.5px 'IBM Plex Sans Arabic',sans-serif!important;color:var(--n-ink)!important}
 html[data-look="nabd"] .ask-chip{border:1px solid var(--n-line)!important;background:#fff!important;border-radius:99px!important;
   font:600 12px 'IBM Plex Sans Arabic',sans-serif!important;padding:7px 12px!important;color:#3B3B60!important}
 html[data-look="nabd"] .ask-sim{background:#F3F1FB!important;border:1px solid #DCD6FA!important;border-radius:18px!important;padding:14px!important;box-shadow:none!important}
 html[data-look="nabd"] .ask-sim.muted{background:#FFF9EC!important;border:1px dashed #F0D9A8!important}
-html[data-look="nabd"] .ask-sim-h b{background:#4B3BFF!important;border:0!important;border-radius:99px!important;font-size:10.5px!important;padding:2px 9px!important}
+html[data-look="nabd"] .ask-sim-h b{background:#2C3790!important;border:0!important;border-radius:99px!important;font-size:10.5px!important;padding:2px 9px!important}
 html[data-look="nabd"] .ask-sim-b{font:600 13px 'IBM Plex Sans Arabic',sans-serif!important;line-height:1.9!important;color:#22223C!important}
 html[data-look="nabd"] .ask-extra{background:#fff!important;border:1px dashed #DCD6FA!important;border-radius:14px!important;
   font:600 12.5px 'IBM Plex Sans Arabic',sans-serif!important;padding:10px 12px!important}
@@ -636,13 +636,13 @@ html[data-look="nabd"] body[data-page="account"] .acc-back{background:#fff;borde
 html[data-look="nabd"] body[data-page="account"] .tabs2{display:flex;gap:8px;background:#EFEDF7;border-radius:16px;padding:5px;margin-top:12px}
 html[data-look="nabd"] body[data-page="account"] .tabs2 button{flex:1;border:0;background:none;border-radius:12px;padding:11px;
   font:inherit;font-size:13px;font-weight:700;color:#6E6E8C;cursor:pointer}
-html[data-look="nabd"] body[data-page="account"] .tabs2 button.on{background:#fff;color:#4B3BFF}
+html[data-look="nabd"] body[data-page="account"] .tabs2 button.on{background:#fff;color:#2C3790}
 /* زر اسأل مسار: دايرة صغيرة فوق الشريط السفلي في كل الصفحات */
 html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;width:54px!important;height:54px!important;padding:0!important;
   border-radius:50%!important;overflow:hidden!important;font-size:0!important;justify-content:center!important;background:#fff!important;
   border:1px solid #E6E1F7!important;box-shadow:0 6px 18px rgba(76,43,208,.22)!important}
 html[data-look="nabd"] .ask-fab b{display:none!important}
-html[data-look="nabd"] .ask-fab::after{content:"؟";font-size:24px!important;font-weight:800;color:#4B3BFF}
+html[data-look="nabd"] .ask-fab::after{content:"؟";font-size:24px!important;font-weight:800;color:#2C3790}
 html[data-look="nabd"] body[data-page="account"] .ask-fab,
 html[data-look="nabd"] body[data-page="start"] .ask-fab{display:none!important}
 /* زر اسأل مسار: ميتغطاش أي input وميغطيش آخر المحتوى */

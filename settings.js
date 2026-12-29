@@ -102,10 +102,10 @@
 
       + '<div class="sa-sec"><div class="sa-sec-h"><b>الشكل</b><i></i></div>'
       + '<div class="sa-tiles">'
-      + tile('fs', 'حجم الخط', fsLabel(), 'linear-gradient(140deg,#5B45F0,#8A6BFF)', IC.fs)
+      + tile('fs', 'حجم الخط', fsLabel(), 'linear-gradient(140deg,#2C3790,#8A6BFF)', IC.fs)
       + tile('motion', 'الحركة', motionOn() ? 'مفعّلة' : 'مقفولة', 'linear-gradient(140deg,#1E9E6A,#4FCB9A)', IC.motion)
       + tile('look', 'شكل الموقع', lookLabel(), 'linear-gradient(140deg,#E0932B,#F5C15B)', IC.look)
-      + tile('subj', 'المادة', subjLabel(), 'linear-gradient(140deg,#5B45F0,#B7A8FF)', IC.subj)
+      + tile('subj', 'المادة', subjLabel(), 'linear-gradient(140deg,#2C3790,#B7A8FF)', IC.subj)
       + '</div>'
       + panel('fs', seg('fs', [['0.9', 'أصغر'], ['1', 'عادي'], ['1.15', 'أكبر'], ['1.3', 'أكبر كتير']], prefs('fs', '1'), 'c4'),
         'بيتغيّر على طول في كل صفحات الموقع.')
@@ -136,7 +136,7 @@
       + '<div class="tx"><b>إشعارات الموقع</b><span>توصلك لما ينزل ملف جديد</span></div>' + sw('notif', notifOn()) + '</div>'
       + '<div class="sa-row"><div class="ic">' + IC.device + '</div>'
       + '<div class="tx"><b>إشعارات المتصفح</b><span>توصل حتى لو الموقع مقفول</span></div>'
-      + (bs.can ? '<button type="button" data-act="perm" style="font-size:10.5px;font-weight:600;color:#5B45F0;background:#F3F0FF;border-radius:999px;padding:4px 9px;border:0;font-family:inherit;cursor:pointer">' + bs.t + '</button>'
+      + (bs.can ? '<button type="button" data-act="perm" style="font-size:10.5px;font-weight:600;color:#2C3790;background:#F3F0FF;border-radius:999px;padding:4px 9px;border:0;font-family:inherit;cursor:pointer">' + bs.t + '</button>'
         : '<span class="val" style="' + (bs.on ? '' : 'color:#8A86A8;background:#F1EFF8') + '">' + bs.t + '</span>')
       + '</div>'
       + '</div></div>'

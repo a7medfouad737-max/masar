@@ -38,8 +38,8 @@
     b.textContent = '✦ الشكل الجديد';
     b.setAttribute('aria-label', 'ارجع للشكل الجديد');
     b.style.cssText = 'position:fixed;bottom:16px;right:14px;z-index:400;border:0;border-radius:999px;'
-      + 'padding:11px 16px;background:linear-gradient(135deg,#4B3BFF,#8B5CFF);color:#fff;'
-      + "font:800 12.5px 'Tajawal',system-ui,sans-serif;box-shadow:0 12px 26px rgba(75,59,255,.38);cursor:pointer";
+      + 'padding:11px 16px;background:linear-gradient(135deg,#2C3790,#2C3790);color:#fff;'
+      + "font:800 12.5px 'Tajawal',system-ui,sans-serif;box-shadow:0 12px 26px rgba(44,55,144,.38);cursor:pointer";
     b.onclick = function () {
       try { localStorage.setItem(KEY, 'nabd'); } catch (e) { }
       try {

@@ -121,7 +121,7 @@
   function badgesHTML(c) {
     var list = badgeList(c);
     return '<div class="sa-sec"><div class="sa-sec-h"><b>الشارات</b><i></i>'
-      + '<span style="font-size:10px;font-weight:600;color:#5B45F0">' + ar(list.filter(function (b) { return b[2]; }).length) + ' من ' + ar(list.length) + '</span></div>'
+      + '<span style="font-size:10px;font-weight:600;color:#2C3790">' + ar(list.filter(function (b) { return b[2]; }).length) + ' من ' + ar(list.length) + '</span></div>'
       + '<div class="sa-badges">' + list.map(function (b) {
         return '<span class="sa-badge' + (b[2] ? '' : ' off') + '"><span class="e">' + b[0] + '</span>' + b[1] + '</span>';
       }).join('') + '</div></div>';
@@ -135,9 +135,9 @@
         var fs = files().filter(function (f) { return f.subject === s.id; });
         var dn = (c.bySubj && c.bySubj[s.id]) || 0;
         var pc = fs.length ? Math.round(Math.min(dn, fs.length) / fs.length * 100) : 0;
-        return '<div class="sa-subj"><span class="dot" style="background:' + esc(s.color || '#5B45F0') + '"></span>'
+        return '<div class="sa-subj"><span class="dot" style="background:' + esc(s.color || '#2C3790') + '"></span>'
           + '<span class="nm">' + esc(s.name) + '</span>'
-          + '<span class="bar"><em style="width:' + pc + '%;background:' + esc(s.color || '#5B45F0') + '"></em></span>'
+          + '<span class="bar"><em style="width:' + pc + '%;background:' + esc(s.color || '#2C3790') + '"></em></span>'
           + '<span class="pc">' + ar(pc) + '٪</span></div>';
       }).join('') + '</div></div>';
   }

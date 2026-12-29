@@ -80,7 +80,7 @@
           var rows = bySub[s.id] || [];
           var n = rows.reduce(function (a, x) { return a + x.n; }, 0);
           return '<button type="button" class="bn-sub-card' + (s.id === cur ? ' on' : '') + '" data-s="' + s.id + '">'
-            + '<span class="bn-sd" style="background:' + esc(s.color || '#5B45F0') + '"></span>'
+            + '<span class="bn-sd" style="background:' + esc(s.color || '#2C3790') + '"></span>'
             + '<b>' + esc(s.name) + '</b>'
             + '<span class="bn-sm">' + ar(rows.length) + ' محاضرة · ' + ar(n) + ' سؤال</span>'
             + '</button>';
