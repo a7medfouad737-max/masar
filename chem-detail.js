@@ -5,6 +5,38 @@
   'use strict';
   if (typeof LESSONS === 'undefined') return;
   var FIGS = {
+    'chem-s2': [
+      { anchor: 'Gate 0: the physical exam', src: 'img/chem-s2-solub-1.webp',
+        cap: 'Soluble: the solid went in and the tube stays clear.',
+        capAr: 'قابل للذوبان: الصلب داب والأنبوبة فضلت صافية.' },
+      { anchor: 'Gate 0: the physical exam', src: 'img/chem-s2-solub-2.webp',
+        cap: 'Insoluble: the solid sits at the bottom and does not dissolve.',
+        capAr: 'غير قابل للذوبان: الصلب قاعد في القاع ومش بيذوب.' },
+      { anchor: 'Gate 0: the physical exam', src: 'img/chem-s2-solub-3.webp',
+        cap: 'Two layers that do not mix: the liquid is immiscible with water.',
+        capAr: 'طبقتين مش بيختلطوا: السائل غير ممتزج بالماء.' },
+      { anchor: 'Gate 1: carboxylic acids', src: 'img/chem-s2-perm-1.webp',
+        cap: 'Permanganate at the start: the purple is still there.',
+        capAr: 'البرمنجنات في الأول: البنفسجي لسه موجود.' },
+      { anchor: 'Gate 1: carboxylic acids', src: 'img/chem-s2-perm-2.webp',
+        cap: 'Formic acid: the purple fades and a brown precipitate forms. That is the positive result.',
+        capAr: 'حمض الفورميك: البنفسجي بيبهت وراسب بني بيتكوّن. دي النتيجة الإيجابية.' },
+      { anchor: 'Gate 1: carboxylic acids', src: 'img/chem-s2-perm-3.webp',
+        cap: 'Acetic acid: the purple stays as it is, with no brown precipitate.',
+        capAr: 'حمض الأسيتيك: البنفسجي بيفضل زي ما هو، ومفيش راسب بني.' },
+      { anchor: 'Gate 1: carboxylic acids', src: 'img/chem-s2-fecl3.webp',
+        cap: 'A few drops of ferric chloride give a violet colour with salicylic acid.',
+        capAr: 'شوية نقط كلوريد حديديك بتدي لون بنفسجي مع حمض الساليسيليك.' },
+      { anchor: 'Gate 1: carboxylic acids', src: 'img/chem-s2-formalin.webp',
+        cap: 'The formaldehyde confirmation for salicylic acid: the tube turns red.',
+        capAr: 'تأكيد الفورمالدهيد للساليسيليك: الأنبوبة بتبقى حمراء.' },
+      { anchor: 'Gate 4: ketones', src: 'img/chem-s2-acetone.webp',
+        cap: 'Acetone, the ketone of the group: the one the iodoform test is built on.',
+        capAr: 'الأسيتون، كيتون المجموعة: اللي اختبار الأيودوفورم مبني عليه.' },
+      { anchor: 'Gate 4: ketones', src: 'img/chem-s2-iodoform.webp',
+        cap: 'The iodoform test: yellow turbidity first, then a yellow precipitate.',
+        capAr: 'اختبار الأيودوفورم: عكارة صفراء الأول، وبعدها راسب أصفر.' }
+    ],
     'chem-s3': [
       { anchor: 'The solution, solute and solvent', src: 'img/chem-s3-crystals.webp',
         cap: 'The solid before it dissolves: the crystals you start with, before the solvent pulls them apart.',
