@@ -1,71 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#23235B">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light only">
 <title>حسابي · مسار</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<script src="looks.js?v=4"></script>
-<script src="prefs.js?v=2"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="styles.css?v=75">
-<link rel="stylesheet" href="styles-c.css?v=41">
-<link rel="stylesheet" href="phase56.css?v=1">
-<link rel="stylesheet" href="exams.css?v=1">
-<link rel="stylesheet" href="auth.css?v=4">
-<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
-<link rel="stylesheet" href="styles-nabd.css?v=21">
-<link rel="stylesheet" href="styles-account.css?v=2">
-<link rel="stylesheet" href="nabd-chrome.css?v=2">
-<link rel="stylesheet" href="styles-nabd-shell.css?v=1">
-<link rel="stylesheet" href="styles-ask-label.css?v=3">
-<link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=55">
-<script src="silk.js?v=34" defer></script>
-<link rel="stylesheet" href="ds/tokens.css?v=5">
-<link rel="stylesheet" href="ds/fonts.css?v=5">
-<link rel="stylesheet" href="ds/base.css?v=5">
-<link rel="stylesheet" href="ds/layout.css?v=5">
-<link rel="stylesheet" href="ds/clay.css?v=5">
-<link rel="stylesheet" href="ds/clay-legacy.css?v=5">
+<link rel="stylesheet" href="ds/tokens.css?v=6">
+<link rel="stylesheet" href="ds/fonts.css?v=6">
+<link rel="stylesheet" href="ds/base.css?v=6">
+<link rel="stylesheet" href="ds/layout.css?v=6">
+<link rel="stylesheet" href="ds/clay.css?v=6">
 </head>
-<body data-page="account" class="clay legacy">
-<header class="hb" id="clayBand"><span class="dots"></span><div class="in" style="margin-top:0"><div style="font-family:var(--f-head);font-size:19px;font-weight:600;letter-spacing:-.3px">حسابي</div><div style="font-size:11.5px;color:rgba(255,255,255,.82);margin-top:3px">بياناتك وإعداداتك</div></div></header>
+<body class="clay">
 
-<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
-<div class="wrap">
-  <div class="acc-head">
-    <h1>حسابي</h1>
-    <a class="acc-back" href="index.html">رجوع للرئيسية ←</a>
+<main class="mag">
+
+  <header class="hb">
+    <span class="dots"></span>
+    <div class="in" style="margin-top:0;display:flex;align-items:center;gap:12px">
+      <span class="avt" id="avt">أ</span>
+      <div style="flex:1;min-width:0">
+        <div id="nm" style="font-family:var(--f-head);font-size:17px;font-weight:600">…</div>
+        <div id="cl" style="font-size:11px;color:rgba(255,255,255,.82);margin-top:3px">…</div>
+      </div>
+      <span class="tpill" id="streak">…</span>
+    </div>
+    <div class="in" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+      <div class="bstat"><b id="sPts">…</b><span>نقطة</span></div>
+      <div class="bstat"><b id="sQuiz">…</b><span>كويز</span></div>
+      <div class="bstat"><b id="sLec">…</b><span>محاضرة خلصتها</span></div>
+    </div>
+  </header>
+
+  <div class="soft">
+    <div class="sh"><b>ملخصك</b><span>الترم الأول</span></div>
+    <div class="sgrid">
+      <div><b id="mLec">…</b><span>محاضرة خلصتها</span></div>
+      <div><b id="mStreak">…</b><span>يوم ورا بعض</span></div>
+      <div><b id="mSubs">…</b><span>مواد</span></div>
+    </div>
   </div>
-  <div class="tabs2" id="accTabs">
-    <button data-t="profile" class="on">الملف الشخصي</button>
-    <button data-t="settings">الإعدادات</button>
+
+  <div class="sect">
+    <div class="sect-h"><h2>إعداداتك</h2></div>
+    <div id="rows"></div>
   </div>
-  <div id="accBody"></div>
-</div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:12px">
+    <div class="bt">
+      <div class="tx"><h3>عايز تبدأ منين؟</h3><p id="ctaP">…</p></div>
+      <button class="cbtn" type="button" id="cta">افتح</button>
+    </div>
+  </div>
+
+</main>
+
+<script src="ds/nav.js?v=6"></script>
+<script src="ds/icons.js?v=6"></script>
+<script src="ds/layout.js?v=6" data-title="حسابي" data-sub="بياناتك وإعداداتك" data-active="user" data-right="gear"></script>
+
 <script src="exams.js?v=1"></script>
-<script src="data.js?v=103"></script>
-<script src="suborder.js?v=1"></script>
-<script src="firebase-config.js"></script>
-<script src="auth.js?v=12"></script>
-<script src="ask-key.js?v=1"></script>
-<script src="app-c.js?v=89"></script>
-<script src="nabd.js?v=22"></script>
-<script src="account.js?v=7"></script>
-<script src="account-nabd.js?v=22"></script>
-<script src="nabd-chrome.js?v=11"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="ds/nav.js?v=5"></script>
-<script src="ds/icons.js?v=5"></script>
-<script src="ds/layout.js?v=5" data-title="حسابي" data-sub="بياناتك وإعداداتك" data-active="user" data-right="gear"></script>
+<script src="data.js?v=104"></script>
+<script src="counts.js?v=1"></script>
 <script src="sw-reg.js?v=1"></script>
+
+<script>
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var SUBS = window.SUBJECTS || [];
+  var C = window.MASAR_COUNTS || {};
+
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }
+  var sess = {};
+  try { sess = JSON.parse(localStorage.getItem('masar.session') || 'null') || {}; } catch (e) { sess = {}; }
+
+  var DONE = S.done || {}, QZ = S.quiz || {}, VISITS = S.visits || [];
+
+  /* نفس معادلة النقاط اللي في auth.js — مصدر واحد للحساب */
+  var bestSum = 0;
+  Object.keys(QZ).forEach(function (k) { bestSum += (QZ[k] && QZ[k].best) || 0; });
+  var pts = Math.round(Object.keys(DONE).length * 10 + bestSum / 10 + VISITS.length * 2);
+
+  /* سلسلة الأيام */
+  function dayKey(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  var streak = 0, cur = new Date();
+  while (VISITS.indexOf(dayKey(cur)) > -1) { streak++; cur.setDate(cur.getDate() - 1); }
+
+  /* الاسم: من الجلسة لو موجودة، وإلا اسم صاحب المكتبة */
+  var nm = sess.name || sess.username || 'أحمد فؤاد';
+  document.getElementById('nm').textContent = nm;
+  document.getElementById('avt').textContent = nm.trim().charAt(0);
+  document.getElementById('cl').textContent = 'كلية العلوم الصحية التطبيقية · جامعة بورسعيد الأهلية';
+  document.getElementById('streak').innerHTML = MasarIcons.get('flame', 13) + ' ' + AR(streak) + ' يوم';
+
+  document.getElementById('sPts').textContent = AR(pts);
+  document.getElementById('sQuiz').textContent = AR(Object.keys(QZ).length);
+  document.getElementById('sLec').textContent = AR(Object.keys(DONE).length);
+  document.getElementById('mLec').textContent = AR(Object.keys(DONE).length);
+  document.getElementById('mStreak').textContent = AR(streak);
+  document.getElementById('mSubs').textContent = AR(SUBS.length);
+
+  /* ---------- الإعدادات ---------- */
+  var hideNotif = false;
+  try { hideNotif = localStorage.getItem('masar.prefs.hide') === '1'; } catch (e) {}
+
+  var rows = [
+    { i: 'user', t: 'بياناتي', s: 'الاسم والإيميل والكلية', v: '', href: 'settings.html' },
+    { i: 'bell', t: 'الإشعارات', s: 'تذكير المحاضرات والامتحانات', v: hideNotif ? 'مقفلة' : 'مفعّلة', href: 'alerts.html' },
+    { i: 'chat', t: 'اللغة', s: 'العربية', v: 'العربية', href: 'settings.html' },
+    { i: 'spark', t: 'عن مسار', s: 'الإصدار ٢٫٤', v: '', href: 'about.html' },
+    { i: 'search', t: 'مركز المساعدة', s: 'أسئلة شائعة وتواصل', v: '', href: 'about.html' },
+    { i: 'logout', t: 'تسجيل الخروج', s: '', v: '', act: 'logout' }
+  ];
+
+  document.getElementById('rows').innerHTML = rows.map(function (r, i) {
+    return '<div class="lrow" data-i="' + i + '" style="cursor:pointer">'
+      + '<span style="width:34px;height:34px;border-radius:12px;background:var(--c-tint);color:var(--c-primary);display:grid;place-items:center;flex:none">'
+      + MasarIcons.get(r.i, 17) + '</span>'
+      + '<div class="tx"><b>' + r.t + '</b>' + (r.s ? '<small>' + r.s + '</small>' : '') + '</div>'
+      + (r.v ? '<span class="val">' + r.v + '</span>' : '')
+      + '<span class="chev">' + MasarIcons.get('chevL', 15) + '</span></div>';
+  }).join('');
+
+  document.getElementById('rows').addEventListener('click', function (e) {
+    var row = e.target.closest('.lrow'); if (!row) return;
+    var r = rows[+row.getAttribute('data-i')];
+    if (r.act === 'logout') {
+      try { localStorage.removeItem('masar.session'); localStorage.removeItem('masar.guest'); } catch (er) {}
+      location.href = 'index.html';
+      return;
+    }
+    if (r.href) location.href = r.href;
+  });
+
+  /* ---------- CTA ---------- */
+  var LECT = (window.FILES || []).filter(function (f) { return f.part === 'lectures'; });
+  var nextSub = SUBS.map(function (s) { return { s: s, st: new Date(s.exam) }; })
+    .sort(function (a, b) { return a.st - b.st; })
+    .filter(function (x) { return x.st > new Date(); })[0];
+  var left = nextSub ? LECT.filter(function (f) { return f.subject === nextSub.s.id && !DONE[f.id]; }).length : 0;
+  document.getElementById('ctaP').textContent = nextSub
+    ? 'خطة مراجعة جاهزة لحد امتحان ' + nextSub.s.name + ' · فاضل ' + AR(left) + ' محاضرة'
+    : 'راجع اللي خلصته';
+  document.getElementById('cta').onclick = function () {
+    location.href = nextSub ? 'subject.html?subject=' + encodeURIComponent(nextSub.s.id) : 'progress.html';
+  };
+})();
+</script>
+
+<style>
+  .bstat{background:rgba(255,255,255,.14);border-radius:14px;padding:9px 6px;text-align:center}
+  .bstat b{display:block;font-family:var(--f-head);font-size:19px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+  .bstat span{display:block;font-size:9.5px;color:rgba(255,255,255,.82);margin-top:4px}
+</style>
+
 </body>
 </html>

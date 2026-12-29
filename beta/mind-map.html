@@ -1,68 +1,220 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
 <title>الخريطة الذهنية · مسار</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#FFF7ED">
-<link rel="stylesheet" href="styles.css?v=88">
-<style>
-  body{background:var(--cream,#FFF7ED)}
-  .mm-top{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:10px;
-    padding:12px 14px;background:var(--paper,#FFFDF9);border-bottom:1px solid var(--line,rgba(35,35,91,.10))}
-  .mm-top b{font-size:15px;font-weight:800;color:var(--ink,#23235B);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .mm-top .row{display:flex;gap:8px;flex:0 0 auto}
-  .mm-top a,.mm-top button{font:inherit;font-size:13.5px;font-weight:800;border-radius:999px;padding:9px 15px;
-    text-decoration:none;cursor:pointer;border:0}
-  .mm-top #mmDl{background:var(--terra,#D9553A);color:#fff;box-shadow:0 12px 24px -16px rgba(217,85,58,.9)}
-  .mm-top #mmBack{background:var(--paper,#FFFDF9);color:var(--ink,#23235B);border:1px solid var(--line,rgba(35,35,91,.14))}
-  .mm-wrap{padding:14px 12px 40px;max-width:620px;margin:0 auto}
-  .mm-hint{margin:0 2px 10px;font-size:12px;font-weight:700;color:var(--ink-soft,#4A4A72)}
-</style>
-<link rel="stylesheet" href="styles-nabd.css?v=21">
-<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
-<link rel="stylesheet" href="styles-nabd-mind.css?v=3">
-<script src="looks.js?v=4"></script>
-<script src="prefs.js?v=2"></script>
-<link rel="stylesheet" href="nabd-chrome.css?v=2">
-<link rel="stylesheet" href="styles-ask-label.css?v=3">
-<link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=55">
-<script src="silk.js?v=34" defer></script>
-<link rel="stylesheet" href="ds/tokens.css?v=5">
-<link rel="stylesheet" href="ds/fonts.css?v=5">
-<link rel="stylesheet" href="ds/base.css?v=5">
-<link rel="stylesheet" href="ds/layout.css?v=5">
-<link rel="stylesheet" href="ds/clay.css?v=5">
-<link rel="stylesheet" href="ds/clay-legacy.css?v=5">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="ds/tokens.css?v=6">
+<link rel="stylesheet" href="ds/fonts.css?v=6">
+<link rel="stylesheet" href="ds/base.css?v=6">
+<link rel="stylesheet" href="ds/layout.css?v=6">
+<link rel="stylesheet" href="ds/clay.css?v=6">
 </head>
-<body class="clay legacy">
-<header class="hb" id="clayBand"><span class="dots"></span><div class="in" style="margin-top:0"><div style="font-family:var(--f-head);font-size:19px;font-weight:600;letter-spacing:-.3px">الخريطة الذهنية</div><div style="font-size:11.5px;color:rgba(255,255,255,.82);margin-top:3px">الخريطة كاملة في صورة واحدة</div></div></header>
+<body class="clay">
 
-<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
-<div class="mm-top">
-  <b id="mmTitle">الخريطة الذهنية</b>
-  <div class="row">
-    <button type="button" id="mmDl">⬇ نزّل الصورة</button>
-    <a id="mmBack" href="javascript:history.back()">رجوع</a>
+<main class="mag">
+
+  <header class="hb" id="band">
+    <span class="dots"></span>
+    <div class="in" style="margin-top:0;display:flex;align-items:center;gap:10px">
+      <div style="flex:1;min-width:0">
+        <div id="bTitle" style="font-family:var(--f-head);font-size:15px;font-weight:600">…</div>
+        <div id="bSub" style="font-size:11px;color:rgba(255,255,255,.8);margin-top:3px">…</div>
+      </div>
+      <button class="cbtn" type="button" id="dl" style="height:38px;font-size:11.5px" hidden>نزّل الصورة</button>
+    </div>
+  </header>
+
+  <div id="mapView" hidden>
+    <div class="bd brandt mmap" style="padding:10px var(--pad) 12px">
+      <div class="zctl" id="zctl"><button type="button" id="zi" aria-label="تكبير">+</button><button type="button" id="zo" aria-label="تصغير">−</button><button type="button" id="zr" aria-label="إعادة الضبط">⟳</button></div>
+      <div id="svgHost" style="overflow:hidden"></div>
+      <div class="lgd" id="lgd"></div>
+    </div>
+
+    <div class="sect">
+      <div class="sect-h"><h2>فروع الخريطة</h2><span id="brN"></span></div>
+      <div id="branches"></div>
+    </div>
   </div>
-</div>
-<div class="mm-wrap">
-  <p class="mm-hint">الخريطة كاملة في صورة واحدة — دوس «نزّل الصورة» لو عايز تحفظها.</p>
-  <div id="mmHost"></div>
-</div>
+
+  <div id="listView" hidden>
+    <div class="sect">
+      <div class="sect-h"><h2>الخرايط الذهنية</h2><span id="mapsN"></span></div>
+      <div id="maps"></div>
+    </div>
+  </div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:12px">
+    <div class="bt">
+      <div class="tx"><h3 id="ctaT">ذاكر المحاضرة كاملة</h3><p id="ctaP">…</p></div>
+      <button class="cbtn" type="button" id="cta">افتح</button>
+    </div>
+  </div>
+
+</main>
+
+<script src="ds/nav.js?v=6"></script>
+<script src="ds/icons.js?v=6"></script>
+<script src="ds/layout.js?v=6" data-title="الخريطة الذهنية" data-sub="الخريطة كاملة في صورة واحدة" data-back="1" data-active="book" data-right="download"></script>
+
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=104"></script>
+<script src="suborder.js?v=1"></script>
 <script src="mindmaps-data.js?v=1"></script>
-<script src="mmap.js?v=5"></script>
-<script src="mmap-interactive.js?v=99"></script>
-<script src="mindmap-nabd.js?v=22"></script>
-<script src="nabd-chrome.js?v=11"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="ds/nav.js?v=5"></script>
-<script src="ds/icons.js?v=5"></script>
-<script src="ds/layout.js?v=5" data-title="الخريطة الذهنية" data-sub="الخريطة كاملة في صورة واحدة" data-active="book" data-right="download" data-back="1"></script>
 <script src="sw-reg.js?v=1"></script>
+
+<script>
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var MM = window.MASAR_MM || {};
+  var SUBS = window.SUBJECTS || [];
+  var FILES = window.FILES || [];
+  var fileById = {};
+  FILES.forEach(function (f) { fileById[f.id] = f; });
+  var subById = {};
+  SUBS.forEach(function (s) { subById[s.id] = s; });
+
+  var COL = ['#4C5BF0', '#12A47C', '#F0A22E', '#F4573D', '#2E8BFF', '#D9468B', '#6D4DF2'];
+  var id = new URLSearchParams(location.search).get('id');
+
+  function titleOf(k) {
+    var f = fileById[k];
+    return f ? f.title : k;
+  }
+  function subOf(k) {
+    var f = fileById[k];
+    return (subById[f ? f.subject : k.split('-')[0]] || {}).name || '';
+  }
+
+  /* ---------- قائمة كل الخرايط ---------- */
+  function showList() {
+    document.getElementById('listView').hidden = false;
+    document.getElementById('mapView').hidden = true;
+    var keys = Object.keys(MM);
+    document.getElementById('mapsN').textContent = AR(keys.length) + ' خريطة';
+    document.getElementById('bTitle').textContent = 'الخرايط الذهنية';
+    document.getElementById('bSub').textContent = AR(keys.length) + ' محاضرة · ٨ مواد';
+
+    var groups = {};
+    keys.forEach(function (k) {
+      var f = fileById[k];
+      var sid = f ? f.subject : k.split('-')[0];
+      (groups[sid] = groups[sid] || []).push(k);
+    });
+
+    document.getElementById('maps').innerHTML = Object.keys(groups).map(function (sid) {
+      var s = subById[sid] || {};
+      return '<div class="sect-h" style="margin-top:14px"><h2>' + (s.name || sid) + '</h2><span>' + AR(groups[sid].length) + ' خريطة</span></div>'
+        + groups[sid].map(function (k) {
+            var n = (MM[k].branches || []).length;
+            return '<a class="lrow" href="mind-map.html?id=' + encodeURIComponent(k) + '" style="text-decoration:none;color:inherit">'
+              + '<span class="ix" style="width:22px;color:' + (s.color || '#2C3790') + '">' + MasarIcons.get('layers', 14) + '</span>'
+              + '<div class="tx"><b>' + titleOf(k) + '</b><small>' + AR(n) + ' فروع</small></div>'
+              + '<span class="chev">' + MasarIcons.get('chevL', 15) + '</span></a>';
+          }).join('');
+    }).join('');
+
+    document.getElementById('ctaT').textContent = 'ذاكر من المحاضرة';
+    document.getElementById('ctaP').textContent = 'الشرح الكامل والكويز والملخص الصوتي';
+    document.getElementById('cta').onclick = function () { location.href = 'catalog.html'; };
+  }
+
+  /* ---------- خريطة واحدة ---------- */
+  function showMap(k) {
+    document.getElementById('listView').hidden = true;
+    document.getElementById('mapView').hidden = false;
+    document.getElementById('dl').hidden = false;
+
+    var m = MM[k] || { branches: [] };
+    var br = m.branches || [];
+    document.getElementById('bTitle').textContent = titleOf(k);
+    document.getElementById('bSub').textContent = subOf(k) + ' · ' + AR(br.length) + ' فروع';
+    document.getElementById('brN').textContent = AR(br.length) + ' فروع';
+
+    var W = 340, H = 300, cx = W / 2, cy = H / 2, R = 108;
+    var nodes = br.slice(0, 7).map(function (b, i) {
+      var a = (-90 + i * (360 / Math.max(br.length, 1))) * Math.PI / 180;
+      return { x: cx + Math.cos(a) * R, y: cy + Math.sin(a) * R * 0.92, b: b, c: COL[i % COL.length] };
+    });
+
+    var svg = '<svg id="mmSvg" viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">'
+      + '<g stroke="#C3CBF2" stroke-width="2.5" fill="none" stroke-linecap="round">'
+      + nodes.map(function (n) { return '<path d="M' + cx + ' ' + cy + ' L' + n.x.toFixed(1) + ' ' + n.y.toFixed(1) + '"/>'; }).join('')
+      + '</g><g font-family="Alexandria" font-weight="600" text-anchor="middle">'
+      + '<circle cx="' + cx + '" cy="' + cy + '" r="40" fill="#4C5BF0"/>'
+      + '<text x="' + cx + '" y="' + (cy + 6) + '" fill="#fff" font-size="14">' + short(subOf(k)) + '</text>'
+      + nodes.map(function (n) {
+          var lbl = short(n.b.title || '');
+          return '<circle cx="' + n.x.toFixed(1) + '" cy="' + n.y.toFixed(1) + '" r="30" fill="' + n.c + '22" stroke="' + n.c + '44"/>'
+            + '<text x="' + n.x.toFixed(1) + '" y="' + (n.y + 5).toFixed(1) + '" fill="' + n.c + '" font-size="11">' + lbl + '</text>';
+        }).join('')
+      + '</g></svg>';
+    document.getElementById('svgHost').innerHTML = svg;
+
+    document.getElementById('lgd').innerHTML = nodes.map(function (n, i) {
+      return '<span><i style="background:' + n.c + '"></i>' + short(n.b.title || '') + ' ' + AR((n.b.items || []).length) + '</span>';
+    }).join('');
+
+    document.getElementById('branches').innerHTML = br.map(function (b, i) {
+      var c = COL[i % COL.length];
+      return '<div class="lrow">'
+        + '<span class="ix num">' + AR(i + 1) + '</span>'
+        + '<div class="tx"><b>' + (b.title || '') + '</b><small>' + AR((b.items || []).length) + ' نقطة</small></div>'
+        + '<span class="pill" style="background:' + c + '14;color:' + c + '">' + AR((b.items || []).length) + '</span></div>';
+    }).join('');
+
+    var f = fileById[k] || {};
+    document.getElementById('ctaT').textContent = 'ذاكر المحاضرة كاملة';
+    document.getElementById('ctaP').textContent = f.title || '';
+    document.getElementById('cta').onclick = function () {
+      location.href = 'lesson.html?subject=' + encodeURIComponent(f.subject || '') + '&id=' + encodeURIComponent(k);
+    };
+
+    var scale = 1;
+    function applyZoom() {
+      var el = document.getElementById('mmSvg');
+      if (el) { el.style.transform = 'scale(' + scale + ')'; el.style.transformOrigin = 'center center'; el.style.transition = 'transform .18s ease'; }
+    }
+    document.getElementById('zi').onclick = function () { scale = Math.min(2.2, scale + 0.25); applyZoom(); };
+    document.getElementById('zo').onclick = function () { scale = Math.max(0.6, scale - 0.25); applyZoom(); };
+    document.getElementById('zr').onclick = function () { scale = 1; applyZoom(); };
+
+    document.getElementById('dl').onclick = function () {
+      var el = document.getElementById('mmSvg');
+      var data = new XMLSerializer().serializeToString(el);
+      var img = new Image();
+      var blob = new Blob([data], { type: 'image/svg+xml;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      img.onload = function () {
+        var c = document.createElement('canvas');
+        c.width = W * 3; c.height = H * 3;
+        var ctx = c.getContext('2d');
+        ctx.fillStyle = '#F5F6FC'; ctx.fillRect(0, 0, c.width, c.height);
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        var a = document.createElement('a');
+        a.href = c.toDataURL('image/png');
+        a.download = 'masar-mindmap-' + k + '.png';
+        a.click();
+      };
+      img.src = url;
+    };
+  }
+
+  function short(s) { s = String(s || ''); return s.length > 14 ? s.slice(0, 13) + '…' : s; }
+
+  if (id && MM[id]) showMap(id); else if (Object.keys(MM).length) showList(); else showList();
+})();
+</script>
+
 </body>
 </html>
