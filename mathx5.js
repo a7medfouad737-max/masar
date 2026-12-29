@@ -35,7 +35,7 @@
 
   /* ------------------------------------------------------------- helpers */
   var AR = /[\u0600-\u06FF]/;
-  var OCH = /[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\u2080-\u2089\u2032\uE000]/;
+  var OCH = /[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\u2080-\u2089\u2032\uE000\u1d62-\u1d6a\u2090-\u209c]/;
   var GATE = /[=\u221a\u00f7\u00d7\u00b7\u2212\u2264\u2265\u00b1\u00b0\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a]/;
   var UNITS = {};
   ('g,kg,mg,µg,ug,ng,mol,mmol,kmol,L,l,mL,ml,dL,cL,cc,m,cm,mm,km,µm,um,nm,s,ms,min,h,hr,d,' +
@@ -323,8 +323,9 @@
     /* حدود التعبير: بنوسّعها على العمليات والأرقام المجاورة عشان المعادلة تفضل وحدة واحدة */
     var OPCH = /[=+\-\u2212\u00d7\u00b7\u00f7()\/0-9.\u00b2\u00b3\u00b9\u2070-\u2079\s\u00a0]/;
     var segA = hits[0].a, segB = hits[hits.length - 1].b;
-    while (segA > 0 && OPCH.test(s.charAt(segA - 1))) segA--;
-    while (segB < s.length && OPCH.test(s.charAt(segB))) segB++;
+    /* بنلفّ الكسور نفسها بس: التمدّد على العمليات كان بيقطّع التعبير لعُقد
+    /* ما نمدّدش التعبير لآخر عملية معلّقة (= أو /) عشان ما يتقطعش من اللي بعده */
+    while (segB > segA && /[=+\-\u2212\u00d7\u00b7\/\s]/.test(s.charAt(segB - 1))) segB--;
     while (segA < segB && /\s/.test(s.charAt(segA))) segA++;
     while (segB > segA && /\s/.test(s.charAt(segB - 1))) segB--;
 
@@ -456,7 +457,6 @@
     for (var i = 0; i < nodes.length; i++) {
       var n = nodes[i], s = n.data;
       if (!s || s.length < 3) continue;
-      if (n.parentNode && n.parentNode.closest && n.parentNode.closest('[data-raw-tags]')) { applySubSup(n); continue; }
       if (RAW_TAG.test(s)) { try { n.parentNode.setAttribute('data-raw-tags', '1'); } catch (e) { } continue; }
       var wrapped = true;
       if (false) {
@@ -739,6 +739,54 @@
     }
   }
 
+
+  /* لاحقة ملزوقة في كسر: 1/d + <sub>o</sub> ← تتشال جوه المقام */
+  function passSubIntoFrac(root) {
+    if (!root.querySelectorAll) return;
+    var fr = root.querySelectorAll('.mxf');
+    for (var i = 0; i < fr.length; i++) {
+      var f = fr[i], cells = f.children;
+      if (cells.length < 2) continue;
+      var den = cells[cells.length - 1];
+      var n = f.nextSibling;
+      while (n && n.nodeType === 3 && !/\S/.test(n.data.replace(/[\u200e\u200f\u2066\u2069]/g, ''))) n = n.nextSibling;
+      if (!n || n.nodeType !== 1) continue;
+      if (!/^(SUB|SUP)$/.test(n.nodeName)) continue;
+      var tail = den.textContent.replace(/\s+$/, '');
+      if (!/[A-Za-z\u0600-\u06FF0-9]$/.test(tail)) continue;
+      den.appendChild(n);
+    }
+  }
+
+
+  /* لاحقة/أس حقيقي بيتحوّل لحرف يونيكود لما يكون متاح، عشان يفضل جوه الكسر
+     لما التعبير متقسّم على أكتر من عقدة (1/d<sub>o</sub>) */
+  var SUBMAP = { '0':'\u2080','1':'\u2081','2':'\u2082','3':'\u2083','4':'\u2084','5':'\u2085','6':'\u2086','7':'\u2087','8':'\u2088','9':'\u2089',
+    'a':'\u2090','e':'\u2091','o':'\u2092','x':'\u2093','h':'\u2095','k':'\u2096','l':'\u2097','m':'\u2098','n':'\u2099','p':'\u209a','s':'\u209b','t':'\u209c',
+    'i':'\u1d62','j':'\u2c7c','r':'\u1d63','u':'\u1d64','v':'\u1d65' };
+  function uniSub(txt) {
+    var out = '';
+    for (var i = 0; i < txt.length; i++) {
+      var c = txt.charAt(i).toLowerCase(), u = SUBMAP[c];
+      if (!u) return null;
+      out += u;
+    }
+    return out || null;
+  }
+  function passUniSubs(root) {
+    if (!root.querySelectorAll) return;
+    var els = root.querySelectorAll('sub');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i], txt = (el.textContent || '').trim();
+      if (!txt || txt.length > 4) continue;
+      var u = uniSub(txt);
+      if (!u) continue;
+      var tn = document.createTextNode(u);
+      var par = el.parentNode;
+      if (par) { par.replaceChild(tn, el); try { par.normalize(); } catch (e) { } }
+    }
+  }
+
   /* ------------------------------------------------------------- runner */
   function run(root) {
     if (!root || !root.nodeType) return;
@@ -747,6 +795,8 @@
     passRadicals(root);
     try { passCrossDiv(root); } catch (e) { }
     try { passInlineTags(root); } catch (e) { }
+    try { passUniSubs(root); } catch (e) { }
+    try { passSubIntoFrac(root); } catch (e) { }
     try { fitBoxes(root); } catch (e) { }
   }
 
@@ -776,6 +826,8 @@
     } catch (e) { }
     window.addEventListener('load', function () {
       setTimeout(function () { try { run(document.body); } catch (e) { } }, 400);
+      setTimeout(function () { try { run(document.body); } catch (e) { } }, 1400);
+      setTimeout(function () { try { run(document.body); } catch (e) { } }, 3200);
       setTimeout(function () { try { fitBoxes(document.body); } catch (e) { } }, 1200);
     });
     var rz = null;

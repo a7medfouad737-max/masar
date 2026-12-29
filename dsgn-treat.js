@@ -342,6 +342,9 @@
       if (li.getAttribute('data-split') === '1') return;
       /* لو فيه رموز/كسور/جذور اتحوّلت، منسيبها زي ما هي: textContent بيمسح الوسوم */
       if (li.querySelector('.mxf,.mxr,.mxltr')) { li.setAttribute('data-split', '1'); return; }
+      /* وسوم sub/sup (حقيقية أو نصية) — textContent بيمسحها فنسيب السطر زي ما هو */
+      if (li.querySelector('sub,sup')) { li.setAttribute('data-split', '1'); return; }
+      if (/<\s*\/?\s*(sub|sup|b|i|br)\b|&lt;\s*\/?\s*(sub|sup|b|i|br)\b/i.test(li.textContent || '')) { li.setAttribute('data-split', '1'); return; }
       var e = li.querySelector('.pt-en'), a = li.querySelector('.pt-ar');
       var et = e ? e.textContent.trim() : '', at = a ? a.textContent.trim() : '';
       if (!et && !at) return;
