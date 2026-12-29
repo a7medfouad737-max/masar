@@ -1,6 +1,7 @@
 /* بنفسج حريري — لمسات سلوكية صغيرة (ما تغيّرش أي وظيفة موجودة) */
 (function () {
   function norm(s) { return (s || '').replace(/\s+/g, ' ').trim(); }
+  function clean(s) { return norm(s).replace(/[^\u0621-\u064A0-9]/g, ''); }
   function dedupe() {
     try {
       var bar = null, t = '';
@@ -14,7 +15,7 @@
       for (var i = 0; i < cands.length; i++) {
         var el = cands[i];
         if (el.getAttribute('data-silk-hidden')) continue;
-        if (norm(el.textContent) === t) {
+        if (clean(el.textContent) === clean(t)) {
           el.style.setProperty('display', 'none', 'important');
           el.setAttribute('data-silk-hidden', '1');
         }
