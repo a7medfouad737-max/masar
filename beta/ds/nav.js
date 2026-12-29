@@ -14,7 +14,6 @@ window.MASAR_NAV = [
     { href: "flashcards.html", title: "فلاش كاردز" },
     { href: "summaries.html", title: "ملخصات المادة" },
     { href: "mind-map.html", title: "الخريطة الذهنية" },
-    { href: "mindmap.html", title: "الخريطة الذهنية" },
     { href: "study.html", title: "أدوات مذاكرة" },
     { href: "again.html", title: "اشرحها تاني" },
     { href: "explain.html", title: "اشرحه بكلامك" },
@@ -22,8 +21,8 @@ window.MASAR_NAV = [
   { group: "المراجعة والامتحانات", items: [
     { href: "daily.html", title: "مراجعة يومية" },
     { href: "review.html", title: "مراجعة النهاردة" },
-    { href: "review5.html", title: "مراجعة 5 دقايق" },
-    { href: "five.html", title: "مراجعة 5 دقايق" },
+    { href: "review5.html", title: "مراجعة ٥ دقايق — مادة" },
+    { href: "five.html", title: "مراجعة ٥ دقايق — محاضرة" },
     { href: "lastday.html", title: "مراجعة آخر يوم" },
     { href: "sleep.html", title: "مراجعة قبل النوم" },
     { href: "quickreview.html", title: "مراجعة سريعة" },
@@ -38,7 +37,7 @@ window.MASAR_NAV = [
   { group: "الخطط والتقدّم", items: [
     { href: "plan.html", title: "خطة المراجعة" },
     { href: "week.html", title: "خطة الأسبوع" },
-    { href: "dash.html", title: "تقدّمك" },
+    { href: "dash.html", title: "تقدّمك الأسبوعي" },
     { href: "mistakes.html", title: "دفتر الأخطاء" },
     { href: "weak.html", title: "نقاط ضعفك" },
     { href: "leaderboard.html", title: "المتصدرين" },
@@ -68,6 +67,5 @@ window.MASAR_NAV = [
   { group: "الطلاب", items: [
     { href: "who.html", title: "الطلاب" },
     { href: "who2.html", title: "المسجلين" },
-    { href: "who-mock2.html", title: "الطلاب" },
   ]},
 ];
