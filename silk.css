@@ -758,3 +758,30 @@ html[data-hero="3"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!
 html[data-hero="3"] .a-hero .a-bar{background:rgba(255,255,255,.85)!important;height:8px!important;border-radius:999px!important}
 html[data-hero="3"] .a-hero .a-bar i{background:linear-gradient(90deg,#1C7C8C,#5B45F0)!important;border-radius:999px!important}
 html[data-hero="3"] .a-hero .a-cta{background:#1C7C8C!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
+
+/* ---------- ٣٧) تباين نصوص الكارت البنفسجي (شكوى أحمد: الخط مش واضح) ---------- */
+html[data-hero="1"] .a-hero::before{
+  content:""!important;position:absolute!important;inset:0!important;pointer-events:none!important;z-index:1!important;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.10) 100%)!important;
+}
+html[data-hero="1"] .a-hero p{
+  color:rgba(255,255,255,.94)!important;opacity:1!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero h3{
+  color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero .a-hero-foot,
+html[data-hero="1"] .a-hero .a-hero-foot span,
+html[data-hero="1"] .a-hero .a-hero-foot b{
+  color:#fff!important;opacity:1!important;font-weight:600!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero .a-chip{
+  background:rgba(255,255,255,.18)!important;
+  border:1.5px solid rgba(255,255,255,.7)!important;
+  color:#fff!important;font-weight:700!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.28)!important}
+html[data-hero="1"] .a-hero .a-hero-time{color:rgba(255,255,255,.9)!important;opacity:1!important}
