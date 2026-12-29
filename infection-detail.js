@@ -56,11 +56,10 @@
   Object.keys(FIGS).forEach(function (id) {
     var L = LESSONS[id];
     if (!L || !L.blocks) return;
-    var LEG = ['infection-l1-ipc-aims.jpg', 'infection-l1-ipc-why.jpg',
-      'infection-l1-chain.jpg', 'infection-l1-portals.jpg'];
+    /* أشكال قديمة .jpg اتحطت قبل كده لنفس المفاهيم — صوري كلها .webp */
     L.blocks = L.blocks.filter(function (b) {
       if (!b || b.t !== 'fig' || !b.src) return true;
-      return LEG.indexOf(String(b.src).split('/').pop()) < 0;
+      return !/^infection-l\d-.*\.jpg$/i.test(String(b.src).split('/').pop());
     });
     FIGS[id].slice().reverse().forEach(function (f) {
       var at = -1;
