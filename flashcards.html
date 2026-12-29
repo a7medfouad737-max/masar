@@ -44,7 +44,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-ap
 <link rel="stylesheet" href="nabd-chrome.css?v=2">
 <link rel="stylesheet" href="styles-ask-label.css?v=3">
 <link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=11">
+<link rel="stylesheet" href="silk.css?v=12">
 <script src="silk.js?v=6" defer></script>
 </head>
 <body>
@@ -63,7 +63,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-ap
   var SUBJ=(typeof SUBJECTS!=='undefined')?SUBJECTS:[];
   var S=SUBJ.filter(function(x){return x.id===sub})[0];
   var TERMS=(window.MASAR_TERMS||[]).filter(function(t){return t.s===sub});
-  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d]})}
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '0123456789'[+d]})}
   var host=document.getElementById('host');
   document.getElementById('back').href = S ? ('subject.html?subject='+sub) : 'index.html';
   if(!S){host.innerHTML='<div class="fc-empty"><b>مادة مش موجودة</b></div>';return;}
@@ -81,7 +81,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-ap
   s2.textContent='اتعرف عليهم قبل كده: '+ar(TERMS.filter(function(t){return st(t.en).b>0}).length);
   if(!TERMS.length){host.innerHTML='<div class="fc-empty"><b>مفيش كروت للمادة دي</b><p>الكروت بتتولد من مصطلحات المحاضرات.</p></div>';return;}
   if(!due.length){
-    host.innerHTML='<div class="fc-empty"><b>خلصت كروت النهاردة 🎉</b><p>الكارت اللي تنساه بيرجع بعد يوم، وبعدها ٣ أيام، وبعدها أسبوع.</p><button id="again">راجع الكل من الأول</button></div>';
+    host.innerHTML='<div class="fc-empty"><b>خلصت كروت النهاردة 🎉</b><p>الكارت اللي تنساه بيرجع بعد يوم، وبعدها 3 أيام، وبعدها أسبوع.</p><button id="again">راجع الكل من الأول</button></div>';
     document.getElementById('again').onclick=function(){ store={}; save(); location.reload(); };
     document.getElementById('bar').style.width='100%';
     return;

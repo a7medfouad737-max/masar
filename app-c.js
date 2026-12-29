@@ -138,7 +138,7 @@
 
   /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
   /* أرقام عربية-هندية (زي باقي الموقع في العناوين) */
-  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function arNum(n) { return String(n); }
   /* صيغة العدد الصح بالعربي: ١ سؤال، ٢ سؤالان، ٣–١٠ أسئلة */
   function qWord(n) { n = +n || 0; if (n === 1) return 'سؤال'; if (n === 2) return 'سؤالان'; return 'أسئلة'; }
   function mWord(n) { n = +n || 0; if (n === 1) return 'دقيقة'; if (n === 2) return 'دقيقتين'; return 'دقائق'; }
@@ -168,7 +168,7 @@
     var e = window.MASAR_NEXT_EXAM();
     if (!e) return '';
     var st = new Date(e.start).getTime(), p = window.MASAR_SPLIT(st - Date.now());
-    var num = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+    var num = function (n) { return String(n); };
     var left = p.d > 1 ? ('باقي ' + num(p.d) + ' أيام') : (p.d === 1 ? 'باقي يوم' :
       (p.h > 0 ? ('باقي ' + num(p.h) + ' ساعة') : ('باقي ' + num(p.m) + ' دقيقة')));
     return '<a class="x-strip" href="exams.html"><span class="xs-t">الامتحان الجاي</span>' +
@@ -2545,7 +2545,7 @@ document.addEventListener('click', function (e) {
     if (CACHE_KEYS.length > 40) delete CACHE[CACHE_KEYS.shift()];
     return out;
   }
-  function ard(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ard(n) { return String(n); }
   function esc2(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function cut(t, n) { t = String(t || ''); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, '') + '…' : t; }
 

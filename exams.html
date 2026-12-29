@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="styles-nabd-auth.css?v=3">
 <link rel="stylesheet" href="styles-ask-label.css?v=3">
 <link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=11">
+<link rel="stylesheet" href="silk.css?v=12">
 <script src="silk.js?v=6" defer></script>
 </head>
 <body data-page="exams">
@@ -49,7 +49,7 @@
   var E = (window.MASAR_EXAMS || []).slice().sort(function (a, b) { return MASAR_EXAM_START(a) - MASAR_EXAM_START(b); });
   var subj = function (id) { return (window.SUBJECTS || []).filter(function (s) { return s.id === id; })[0] || { name: '', color: '#D9553A' }; };
   var AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
-  var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); };
   var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
 
   /* كل حاجة بتتقرا من نص التاريخ نفسه (بتوقيت مصر) مش من ساعة الجهاز */

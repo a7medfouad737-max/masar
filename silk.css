@@ -568,3 +568,17 @@ html[data-look="nabd"] .sm-card li{
 html[data-look="nabd"] .sm-card{display:block!important}
 html[data-look="nabd"] .sm-card li{line-height:1.75!important}
 html[data-look="nabd"] .sm-card li b{display:inline!important}
+
+/* ---------- ٢٣) مساحة أكتر تحت شرح المحاضرة + كارت الفلاش أقصر ---------- */
+html[data-look="nabd"] body[data-page="lesson"]{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="lesson"] .wrap,
+html[data-look="nabd"] body[data-page="lesson"] .lh-wrap,
+html[data-look="nabd"] body[data-page="lesson"] .lh-sum{padding-bottom:150px!important}
+html[data-look="nabd"] body[data-page="flashcards"] .fc-card,
+html[data-look="nabd"] body[data-page="flashcards"] .fc-stage,
+html[data-look="nabd"] body[data-page="flashcards"] .fc-box{
+  min-height:0!important;height:auto!important;padding:44px 20px!important;
+}
+html[data-look="nabd"] body[data-page="flashcards"] .term{font-size:30px!important;line-height:1.3!important}
+html[data-look="nabd"] body[data-page="flashcards"] .ar-t{font-size:19px!important;margin-top:10px!important}
+html[data-look="nabd"] body[data-page="flashcards"] .hint{font-size:12.5px!important;margin-top:16px!important}

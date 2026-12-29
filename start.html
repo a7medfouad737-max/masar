@@ -40,7 +40,7 @@
 <link rel="stylesheet" href="nabd-chrome.css?v=2">
 <link rel="stylesheet" href="styles-ask-label.css?v=3">
 <link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=11">
+<link rel="stylesheet" href="silk.css?v=12">
 <script src="silk.js?v=6" defer></script>
 </head>
 <body data-page="start">
@@ -59,7 +59,7 @@
   var KEY = 'masar.start.seen';
   var S = [
     { t: 'اعمل حسابك', w: 'اسم دخول وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.', b: 'اعمل الحساب', l: 'index.html' },
-    { t: 'اختار مادتك', w: '٨ مواد، اختار اللي عندك النهاردة وابدأ منها.', b: 'شوف المواد', l: 'index.html' },
+    { t: 'اختار مادتك', w: '8 مواد، اختار اللي عندك النهاردة وابدأ منها.', b: 'شوف المواد', l: 'index.html' },
     { t: 'افتح أول محاضرة', w: 'الشرح إنجليزي وجنبه العربي، وآخر المحاضرة «غلط شائع».', b: 'افتح محاضرة', l: 'subject.html?subject=quality' },
     { t: 'جرّب الفلاش كاردز', w: 'بطاقات تتقلب، أسرع طريقة تراجع قبل ما تدخل.', b: 'افتح الكروت', l: 'flashcards.html' },
     { t: 'اعمل كويز المحاضرة', w: 'تصحيح فوري ودرجة، وأعلى درجة بتتحفظ.', b: 'ابدأ كويز', l: 'quiz.html?subject=quality&id=quality-l1' },
@@ -70,10 +70,10 @@
   var head = document.getElementById('sthead');
   var body = document.getElementById('stbody');
   if (head) head.innerHTML = '<div class="st-hero"><h1>ابدأ من هنا</h1>' +
-    '<p>٨ خطوات بالترتيب من أول ما تفتح مسار لحد ما تذاكر أول محاضرة. كل خطوة فيها زرار بيوديك على طول.</p></div>';
+    '<p>8 خطوات بالترتيب من أول ما تفتح مسار لحد ما تذاكر أول محاضرة. كل خطوة فيها زرار بيوديك على طول.</p></div>';
   if (!body) return;
   body.innerHTML = S.map(function (s, i) {
-    return '<div class="st-step"><span class="st-num">' + String(i + 1).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }) + '</span>' +
+    return '<div class="st-step"><span class="st-num">' + String(i + 1).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }) + '</span>' +
       '<span class="st-body"><b>' + s.t + '</b><span>' + s.w + '</span>' +
       (s.b ? '<a href="' + s.l + '">' + s.b + ' →</a>' : '') + '</span></div>';
   }).join('') +

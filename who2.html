@@ -45,7 +45,7 @@
 <link rel="stylesheet" href="styles-nabd-auth.css?v=3">
 <link rel="stylesheet" href="styles-ask-label.css?v=3">
 <link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=11">
+<link rel="stylesheet" href="silk.css?v=12">
 <script src="silk.js?v=6" defer></script>
 </head>
 <body>
@@ -120,10 +120,10 @@
     fail(r.message || String(r), r.code || '');
   });
 
-  /* لو مفيش حاجة ظهرت خالص بعد ١٠ ثواني، نقول للمستخدم بدل ما يفضل يبص على صفحة فاضية */
+  /* لو مفيش حاجة ظهرت خالص بعد 10 ثواني، نقول للمستخدم بدل ما يفضل يبص على صفحة فاضية */
   setTimeout(function () {
     if (settled) return;
-    fail('الصفحة واقفة من ١٠ ثواني — مكتبة فايربيز مش بتحمّل على جهازك (شبكة أو حاجب).',
+    fail('الصفحة واقفة من 10 ثواني — مكتبة فايربيز مش بتحمّل على جهازك (شبكة أو حاجب).',
       'firebase SDK load timeout');
   }, 10000);
 

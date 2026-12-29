@@ -6,7 +6,7 @@
   if (!head || !body) return;
 
   var KEY = 'masar.v1';
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function nPts(n) { return n === 1 ? 'نقطة واحدة' : (n === 2 ? 'نقطتين' : ar(n) + ' نقاط'); }
   function nWeak(n) { return n === 1 ? 'أضعف نقطة عندك دلوقتي' : (n === 2 ? 'أضعف نقطتين عندك دلوقتي' : 'أضعف ' + ar(n) + ' عندك دلوقتي'); }
