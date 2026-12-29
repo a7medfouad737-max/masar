@@ -49,10 +49,12 @@
     list.forEach(function (f) {
       var base = String(f.src).split('/').pop();
       if (host.querySelector('img[src*="' + base + '"]')) return;
+      var norm = function (t) { return String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); };
+      var want = norm(f.anchor);
       var heads = [].slice.call(host.querySelectorAll('.bh h3, .bh'));
       var target = null;
       for (var i = 0; i < heads.length; i++) {
-        if (plain(heads[i].innerText).indexOf(f.anchor) >= 0) { target = heads[i]; break; }
+        if (norm(heads[i].innerText).indexOf(want) >= 0) { target = heads[i]; break; }
       }
       if (!target) return;
       var anchorEl = target.closest ? (target.closest('.bh') || target) : target;
