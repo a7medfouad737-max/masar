@@ -72,6 +72,26 @@
       { anchor: 'Peak 2: CLABSI', src: 'img/infection-l5-15-4.webp',
         cap: 'Where a central line actually sits: the insertion site and the vessels it reaches.',
         capAr: 'القسطرة الوريدية المركزية بتمشي فين بالظبط: مكان الإدخال والأوعية اللي بتوصلها.' }
+    ],
+    'infection-l6': [
+      { anchor: 'Room 1: biosafety and biohazards', src: 'img/infection-l6-8-4.webp',
+        cap: 'The five major types of pathogen a lab works with: bacterium, virus, fungus, parasite and prion.',
+        capAr: 'الأنواع الخمسة الأساسية اللي المعمل بيتعامل معاها: بكتيريا، فيروس، فطر، طفيلي، وبريون.' },
+      { anchor: 'Room 2: routes of exposure', src: 'img/infection-l6-14-4.webp',
+        cap: 'Every route of exposure on one body: respiratory, digestive, skin, mucous membranes, conjunctiva and blood.',
+        capAr: 'كل طرق التعرّض على جسم واحد: تنفسي، هضمي، جلد، أغشية مخاطية، ملتحمة، ودم.' },
+      { anchor: 'Room 2: routes of exposure', src: 'img/infection-l6-17-4.webp',
+        cap: 'Why the nose is such an easy way in: the cilia and mucus that catch particles, and the cells underneath.',
+        capAr: 'ليه المناخير مدخل سهل: الأهداب والمخاط اللي بيمسكوا الجزيئات، والخلايا اللي تحتهم.' },
+      { anchor: 'Room 3: prevention and safe lab rules', src: 'img/infection-l6-26-4.webp',
+        cap: 'Biosafety in the laboratory: personal protection, the working area, hand washing and clean-up.',
+        capAr: 'الأمان الحيوي في المعمل: الحماية الشخصية، منطقة الشغل، غسل الإيد، والتخلص النظيف.' },
+      { anchor: 'Room 4: aerosols', src: 'img/infection-l6-19-4.webp',
+        cap: 'The procedures that actually make aerosols, and how to do each one so it does not.',
+        capAr: 'الإجراءات اللي بتعمل رذاذ فعلاً، وإزاي تعمل كل واحد منهم من غير ما يطلع رذاذ.' },
+      { anchor: 'Room 5: the ten types of biological hazards', src: 'img/infection-l6-37-4.webp',
+        cap: 'The ten types of biological hazard, each with its example.',
+        capAr: 'الأنواع العشرة للمخاطر البيولوجية، وكل نوع بمثاله.' }
     ]
   };
   var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
