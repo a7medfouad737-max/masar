@@ -52,3 +52,6 @@ button{font:inherit;color:inherit}
 /* تخطي للوصول السريع */
 .skip{position:absolute;inset-inline-start:-9999px;top:0;z-index:var(--z-toast);background:var(--c-surface);color:var(--c-ink);padding:var(--s-3) var(--s-4);border-radius:0 0 var(--r-sm) var(--r-sm);box-shadow:var(--sh-2)}
 .skip:focus{inset-inline-start:var(--s-3)}
+
+/* العناصر المخفية بالـattribute تفضل مخفية حتى لو ليها display في CSS */
+[hidden]{display:none!important}
