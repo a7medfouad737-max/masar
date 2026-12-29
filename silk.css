@@ -1067,3 +1067,8 @@ html body .ask-fab.ask-fab b{display:none!important}
 html[data-skin="med"] .ask-fab.ask-fab{background:#176B63!important;border-color:#176B63!important;color:#fff!important}
 html[data-skin="atlas"] .ask-fab.ask-fab{background:#FFFFFF!important;border:1px solid #0B6E5F!important;color:#0B6E5F!important;box-shadow:none!important}
 html[data-skin="sadaf"] .ask-fab.ask-fab{background:#5B3FD9!important;border-color:#5B3FD9!important;color:#fff!important}
+
+/* ---------- ٤٤) تغليب لون شرائح صفوف المادة على قاعدة #shead القديمة ---------- */
+html[data-skin="med"] #shead .summ-link span:not(#z),html[data-skin="med"] #shead .gl-link span:not(#z){background:#DCEDE7!important;color:#176B63!important;border-color:#BFDCD4!important}
+html[data-skin="atlas"] #shead .summ-link span:not(#z),html[data-skin="atlas"] #shead .gl-link span:not(#z){background:#E6F4F0!important;color:#0B6E5F!important;border-color:#CFE3DE!important}
+html[data-skin="sadaf"] #shead .summ-link span:not(#z),html[data-skin="sadaf"] #shead .gl-link span:not(#z){background:#EDE9FF!important;color:#5B3FD9!important;border-color:#DED3FF!important}
