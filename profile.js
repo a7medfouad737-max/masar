@@ -77,17 +77,18 @@
   }
 
   function statsHTML(c) {
-    var pts = points(P.prog);
+    var pts = P.boardOnly ? (P.boardPoints || 0) : points(P.prog);
+    var doneN = P.boardOnly ? (P.boardLec || 0) : c.done;
     var rank = P.rank ? ar(P.rank) : '—';
     return '<div class="sa-pstats">'
       + '<div class="sa-stat"><div class="k">النقاط</div><b>' + ar(pts) + '</b></div>'
       + '<div class="sa-stat"><div class="k">الترتيب</div><b>' + rank + (P.total ? ' <small>من ' + ar(P.total) + '</small>' : '') + '</b></div>'
-      + '<div class="sa-stat"><div class="k">محاضرات خلصها</div><b>' + ar(c.done) + '</b></div>'
+      + '<div class="sa-stat"><div class="k">محاضرات خلصها</div><b>' + ar(doneN) + '</b></div>'
       + '</div>';
   }
 
   function levelHTML(c) {
-    var inLvl = c.done % 8;
+    var inLvl = (P.boardOnly ? (P.boardLec || 0) : c.done) % 8;
     var left = 8 - inLvl;
     var pc = Math.round(inLvl / 8 * 100);
     return '<div class="sa-lvl"><div class="r"><b>للمستوى ' + ar(P.level + 1) + '</b>'
@@ -122,8 +123,9 @@
 
   function render() {
     var c = counts(P.prog);
-    P.level = Math.floor(c.done / 8) + 1;
-    host.innerHTML = heroHTML() + statsHTML(c) + levelHTML(c) + badgesHTML(c) + subjHTML(c)
+    P.level = Math.floor((P.boardOnly ? (P.boardLec || 0) : c.done) / 8) + 1;
+    host.innerHTML = heroHTML() + statsHTML(c) + levelHTML(c)
+      + (P.boardOnly ? '' : badgesHTML(c) + subjHTML(c))
       + '<div class="sa-foot">مسار · الإعدادات والبروفايل</div>';
   }
 
@@ -166,18 +168,11 @@
 
   function rankOf(uid) {
     if (!db) return;
-    db.collection('users').limit(300).get().then(function (snap) {
-      var rows = [];
-      snap.forEach(function (d) {
-        var u = d.data() || {};
-        var pts = points(u.progress || {});
-        if (pts > 0) rows.push({ uid: d.id, pts: pts });
-      });
-      rows.sort(function (x, y) { return y.pts - x.pts; });
-      for (var i = 0; i < rows.length; i++) {
-        if (rows[i].uid === uid) { P.rank = i + 1; break; }
-      }
-      P.total = rows.length;
+    /* الترتيب من مجموعة board (مسموح قراءتها لأي طالب) مش من users */
+    db.collection('board').orderBy('points', 'desc').limit(300).get().then(function (snap) {
+      var i = 0;
+      snap.forEach(function (d) { i++; if (d.id === uid && !P.rank) P.rank = i; });
+      P.total = snap.size || i;
       if (P.rank) render();
     })['catch'](function () { });
   }
@@ -226,7 +221,20 @@
         P.self = P.self || (d.username && me.username && String(d.username).toLowerCase() === String(me.username).toLowerCase());
         render();
         rankOf(P.uid);
-      })['catch'](function () { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); });
+      })['catch'](function () {
+        /* مستند users مقفول على صاحبه، فبنجيب اللي متاح للكل من board */
+        if (!P.uid) { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); return; }
+        db.collection('board').doc(P.uid).get().then(function (b) {
+          if (!b.exists) { empty('مفيش طالب بالاسم ده', 'اتأكد من اللينك أو شوف الترتيب.'); return; }
+          var d = b.data() || {};
+          P.name = d.name || 'طالب';
+          P.boardOnly = true;
+          P.boardPoints = d.points || 0;
+          P.boardLec = d.lectures || 0;
+          render();
+          rankOf(P.uid);
+        })['catch'](function () { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); });
+      });
     });
   }
 
