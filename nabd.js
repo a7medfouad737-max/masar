@@ -397,14 +397,23 @@
     /* بحث حقيقي على المحاضرات والمواد */
     var inp = document.getElementById('nhq'), res = document.getElementById('nhres');
     if (inp && res) {
+      var arNorm = function (s) {
+        return String(s == null ? '' : s).toLowerCase()
+          .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+          .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+          .replace(/\u0649/g, '\u064A').replace(/\u0629/g, '\u0647')
+          .replace(/\u0624/g, '\u0648').replace(/\u0626/g, '\u064A')
+          .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })
+          .replace(/\s+/g, ' ').trim();
+      };
       inp.addEventListener('input', function () {
-        var v = inp.value.trim().toLowerCase();
+        var v = arNorm(inp.value);
         if (v.length < 2) { res.classList.remove('open'); res.innerHTML = ''; return; }
         var hits = FILES.filter(function (f) {
           var s = SUBJECTS.filter(function (x) { return x.id === f.subject; })[0] || {};
-          return (f.title || '').toLowerCase().indexOf(v) > -1
-            || (s.name || '').toLowerCase().indexOf(v) > -1
-            || (f.detail || '').toLowerCase().indexOf(v) > -1;
+          return arNorm(f.title).indexOf(v) > -1
+            || arNorm(s.name).indexOf(v) > -1
+            || arNorm(f.detail).indexOf(v) > -1;
         }).slice(0, 6);
         res.innerHTML = hits.length ? hits.map(function (f) {
           var s = SUBJECTS.filter(function (x) { return x.id === f.subject; })[0] || {};

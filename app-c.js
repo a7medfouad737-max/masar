@@ -424,12 +424,12 @@
     const input = $('#q'), out = $('#results');
     if (!input || !out) return;
     const run = () => {
-      const v = input.value.trim().toLowerCase();
+      const v = norm(input.value);
       if (v.length < 2) { out.innerHTML = ''; return; }
       const hits = FILES.filter(f =>
-        f.title.toLowerCase().includes(v) ||
-        subj(f.subject).name.toLowerCase().includes(v) ||
-        (f.detail || '').toLowerCase().includes(v)
+        norm(f.title).includes(v) ||
+        norm(subj(f.subject).name).includes(v) ||
+        norm(f.detail).includes(v)
       ).slice(0, 6);
       out.innerHTML = hits.length
         ? hits.map(f => `<a href="lesson.html?subject=${f.subject}&id=${f.id}">
