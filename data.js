@@ -719,7 +719,7 @@ const FILES = [
   "part": "questions",
   "title": "Rotor Atlas: Mechanics Questions",
   "detail": "Circular motion and rotor mechanics: 22 solved questions, a law summary and symbol meanings / أطلس الدوّار",
-  "slides": 32,
+  "slides": 23,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-mech-rotor-atlas/RotorAtlas_Questions-93dcdd98.pptx",
   "file": "RotorAtlas_Questions-93dcdd98.pptx"
  }
