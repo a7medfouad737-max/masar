@@ -262,3 +262,25 @@
   document.addEventListener('visibilitychange', sync);
   sync();
 })();
+
+/* الشريطان العائمان: ستائر التدرّج + إخفاء الشريط العلوي مع السكرول */
+(function () {
+  function scrims() {
+    if (document.querySelector('.scrim-t')) return;
+    var t = document.createElement('div'); t.className = 'scrim scrim-t'; t.setAttribute('aria-hidden', 'true');
+    var b = document.createElement('div'); b.className = 'scrim scrim-b'; b.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(t); document.body.appendChild(b);
+  }
+  scrims();
+
+  var h = document.querySelector('.hdr');
+  if (!h) return;
+  var last = window.scrollY || 0;
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY || 0;
+    if (y <= 8) { h.classList.remove('hdr-hide'); last = y; return; }
+    if (y < last - 6) h.classList.add('hdr-hide');
+    else if (y > last + 6) h.classList.remove('hdr-hide');
+    last = y;
+  }, { passive: true });
+})();
