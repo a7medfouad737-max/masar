@@ -976,3 +976,43 @@ html[data-hero="1"] .a-hero .a-chip{
 }
 html[data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.28)!important}
 html[data-hero="1"] .a-hero .a-hero-time{color:rgba(255,255,255,.9)!important;opacity:1!important}
+
+/* ---------- ٣٩) تصحيحات الرؤى: الأسطح اللي كانت بترفض تغيير اللون ---------- */
+/* (أ) المتوسطي */
+html[data-skin="med"] body,html[data-skin="med"] body[data-page]{
+  background:#F7F5EF!important;
+  background-image:radial-gradient(120% 55% at 100% 0%,rgba(233,187,98,.28),rgba(233,187,98,0) 62%),
+                   radial-gradient(95% 50% at 0% 2%,rgba(39,139,123,.14),rgba(39,139,123,0) 62%)!important;
+  color:#243632!important;
+}
+html[data-skin="med"] body[data-page] .nh{background:#F7F5EF!important;background-image:none!important;color:#243632!important}
+html[data-skin="med"] body[data-page] .a-ava{background:linear-gradient(140deg,#176B63,#278B7B)!important}
+html[data-skin="med"] body[data-page] .a-today{background:#E4F0EC!important;border-color:#BFDCD4!important}
+html[data-skin="med"] body[data-page] .ic{background:#E4F0EC!important;color:#176B63!important}
+html[data-skin="med"] body[data-page] .h-index{background:linear-gradient(135deg,#176B63,#278B7B)!important}
+html[data-skin="med"] .sw-toast{background:#E4F0EC!important;color:#176B63!important;border-bottom-color:#BFDCD4!important}
+html[data-skin="med"] .nbc-burger svg,html[data-skin="med"] .nbc-back svg{fill:currentColor!important;color:#176B63!important}
+/* (ب) الأطلس */
+html[data-skin="atlas"] body,html[data-skin="atlas"] body[data-page]{
+  background:#FDFEFE!important;background-image:none!important;color:#142B2A!important;
+}
+html[data-skin="atlas"] body[data-page] .nh{background:#FDFEFE!important;background-image:none!important;color:#142B2A!important}
+html[data-skin="atlas"] body[data-page] .a-ava{background:linear-gradient(140deg,#0B6E5F,#12806E)!important;border-radius:10px!important}
+html[data-skin="atlas"] body[data-page] .a-today{background:#FFFFFF!important;border-color:#E3EAE8!important;border-top:3px solid #B8902F!important;border-radius:12px!important;box-shadow:none!important}
+html[data-skin="atlas"] body[data-page] .ic{background:#EAF3F1!important;color:#0B6E5F!important;border-radius:8px!important}
+html[data-skin="atlas"] body[data-page] .h-index{background:#0B6E5F!important;border-radius:10px!important;box-shadow:none!important}
+html[data-skin="atlas"] .sw-toast{background:#EAF3F1!important;color:#0B6E5F!important;border-bottom-color:#CFE3DE!important}
+html[data-skin="atlas"] .nbc-burger svg,html[data-skin="atlas"] .nbc-back svg{fill:currentColor!important;color:#0B6E5F!important}
+/* (ج) صَدَف */
+html[data-skin="sadaf"] body,html[data-skin="sadaf"] body[data-page]{
+  background:#FCFAFF!important;
+  background-image:linear-gradient(125deg,#E7DEFF 0%,#D6ECFF 30%,#D4F5EA 60%,#FFE0D2 100%)!important;
+  background-attachment:fixed!important;color:#241C4A!important;
+}
+html[data-skin="sadaf"] body[data-page] .nh{background:transparent!important;background-image:none!important;color:#241C4A!important}
+html[data-skin="sadaf"] body[data-page] .a-ava{background:linear-gradient(140deg,#5B3FD9,#8B6CFF)!important}
+html[data-skin="sadaf"] body[data-page] .a-today{background:rgba(255,255,255,.92)!important;border-color:#E4DCFA!important}
+html[data-skin="sadaf"] body[data-page] .ic{background:#EFE9FF!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] body[data-page] .h-index{background:linear-gradient(135deg,#5B3FD9,#8B6CFF)!important}
+html[data-skin="sadaf"] .sw-toast{background:rgba(255,255,255,.92)!important;color:#5B3FD9!important;border-bottom-color:#E4DCFA!important}
+html[data-skin="sadaf"] .nbc-burger svg,html[data-skin="sadaf"] .nbc-back svg{fill:currentColor!important;color:#5B3FD9!important}
