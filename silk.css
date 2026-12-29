@@ -412,3 +412,59 @@ html[data-look] > .ask-fab.ask-fab{right:16px!important;left:auto!important}
   -webkit-mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
   mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
 }
+
+/* ---------- ١٥) بطل الرئيسية الحقيقي (.a-hero): حرير فاتح بدل البنفسجي الغامق ---------- */
+html[data-look="nabd"] .a-hero{
+  position:relative;
+  background:
+    repeating-linear-gradient(118deg, rgba(91,69,240,.05) 0 3px, transparent 3px 11px),
+    linear-gradient(165deg,#FFFFFF 0%,#F2EFFF 100%) !important;
+  border:1px solid #E2DDFA !important;
+  color:var(--silk-ink) !important;
+  box-shadow:var(--silk-sh2) !important;
+  border-radius:var(--silk-r-lg) !important;
+  padding:20px 18px 16px !important;
+  overflow:hidden;
+}
+html[data-look="nabd"] .a-hero::after{display:none!important}
+html[data-look="nabd"] .a-hero::before{
+  content:"";position:absolute;inset-inline:0;top:0;height:3px;
+  background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad),#EDE9FF,var(--silk-grad),var(--silk-primary));
+  background-size:220% 100%;animation:silk-flow 9s linear infinite;
+}
+html[data-look="nabd"] .a-hero-top{position:relative;z-index:1}
+html[data-look="nabd"] .a-chip{
+  background:var(--silk-lilac)!important;border:1px solid #DFD8FF!important;
+  color:var(--silk-primary)!important;font-weight:700!important;font-size:11.5px!important;
+  padding:5px 12px!important;border-radius:999px!important;
+}
+html[data-look="nabd"] .a-hero-time{
+  color:var(--silk-muted)!important;opacity:1!important;font-weight:600!important;
+  font-size:11px!important;letter-spacing:.06em!important;font-variant-numeric:tabular-nums;
+}
+html[data-look="nabd"] .a-hero h3{
+  color:var(--silk-ink)!important;font-family:var(--silk-font-head)!important;
+  font-size:23px!important;font-weight:700!important;margin:14px 0 3px!important;
+  letter-spacing:0!important;line-height:1.35!important;
+}
+html[data-look="nabd"] .a-hero p{
+  color:var(--silk-ink-soft)!important;opacity:1!important;font-size:12.5px!important;
+  font-weight:500!important;
+}
+html[data-look="nabd"] .a-bar{background:#EAE6FA!important;height:8px!important;border-radius:999px!important;margin:16px 0 13px!important}
+html[data-look="nabd"] .a-bar i{background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad))!important;border-radius:999px!important}
+html[data-look="nabd"] .a-hero-foot{color:var(--silk-ink-soft)!important;font-weight:500!important;gap:12px!important}
+html[data-look="nabd"] .a-cta{
+  background:var(--silk-primary)!important;color:#fff!important;
+  border-radius:var(--silk-r-sm)!important;box-shadow:var(--silk-sh2)!important;
+  min-height:48px!important;display:inline-flex!important;align-items:center!important;
+  justify-content:center!important;padding:0 16px!important;font-weight:700!important;
+  font-size:13px!important;text-decoration:none!important;
+}
+/* بطاقة المستوى: الرقم بألوان الهوية بدل الأخضر */
+html[data-look="nabd"] .a-lv-num{
+  background:linear-gradient(150deg,var(--silk-primary),#7A66FF)!important;
+  box-shadow:0 6px 16px rgba(91,69,240,.28)!important;color:#fff!important;
+}
+html[data-look="nabd"] .a-level{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important;border-radius:var(--silk-r-md)!important}
+html[data-look="nabd"] .a-tile{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important;border-radius:var(--silk-r-md)!important}
