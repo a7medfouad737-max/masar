@@ -1115,8 +1115,8 @@ a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:background-col
 
 /* ---------- ٤٦) أيقونة البحث أوضح + زر «اسأل مسار» أصغر بنص ظاهر ---------- */
 .nh .a-search>svg:first-child{width:18px!important;height:18px!important;color:#6F6A8E!important;stroke:#6F6A8E!important;opacity:1!important;flex:0 0 auto!important}
-html body .ask-fab.ask-fab{
-  min-height:40px!important;height:40px!important;padding:0 14px!important;
+html[data-look] body .ask-fab.ask-fab,html body[data-page] .ask-fab.ask-fab{
+  min-height:40px!important;height:40px!important;line-height:1!important;padding:0 14px!important;
   font-size:12px!important;font-weight:800!important;border-radius:999px!important;
   width:auto!important;max-width:max-content!important;
   box-shadow:0 6px 16px -6px rgba(74,54,224,.45)!important;
