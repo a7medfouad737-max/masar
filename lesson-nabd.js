@@ -132,11 +132,27 @@
     /* البار السفلي */
     var bar = document.createElement('div');
     bar.className = 'lh-bar';
+    var doneLbl = function () {
+      var d = document.getElementById('doneBtn');
+      return (d && d.classList.contains('on')) ? '✓ خلصت المحاضرة' : 'خلصت المحاضرة';
+    };
     bar.innerHTML =
-      '<a class="ghost" href="summaries.html?subject=' + encodeURIComponent(f.subject) + '">الملخص الصوتي</a>'
+      '<a class="ghost" id="lh-done" role="button" tabindex="0">' + doneLbl() + '</a>'
       + '<a class="solid" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز'
       + (qn ? ' · ' + ar(qn) + ' ' + (qn === 1 ? 'سؤال' : qn === 2 ? 'سؤالان' : 'أسئلة') : '') + '</a>';
     document.documentElement.appendChild(bar);
+    var lhDone = bar.querySelector('#lh-done');
+    if (lhDone) {
+      var toggleDone = function () {
+        var d = document.getElementById('doneBtn');
+        if (d) d.click();
+        setTimeout(function () { lhDone.textContent = doneLbl(); }, 60);
+        setTimeout(function () { lhDone.textContent = doneLbl(); }, 400);
+      };
+      lhDone.addEventListener('click', toggleDone);
+      lhDone.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleDone(); } });
+      setTimeout(function () { lhDone.textContent = doneLbl(); }, 700);
+    }
 
     /* ترتيب الشاشة زي الموك أب: العنوان ← التابات ← المحتوى ← الصوت/الخريطة */
     function reorder() {
