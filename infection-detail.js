@@ -92,6 +92,25 @@
       { anchor: 'Room 5: the ten types of biological hazards', src: 'img/infection-l6-37-4.webp',
         cap: 'The ten types of biological hazard, each with its example.',
         capAr: 'الأنواع العشرة للمخاطر البيولوجية، وكل نوع بمثاله.' }
+    ],
+    'infection-l7': [
+      { anchor: 'Island 1: what AMR is', src: 'img/infection-l7-amr-selection.webp',
+        cap: 'Designed diagram (not from the lecture slides): how the antibiotic kills the sensitive bacteria and leaves the resistant ones to take over.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: المضاد الحيوي بيقتل البكتيريا الحساسة وبيسيب المقاومة هي اللي تتكاثر.' },
+      { anchor: 'Island 3: the food chain', src: 'img/infection-l7-amr-cycle.webp',
+        cap: 'Designed diagram (not from the lecture slides): resistance travels the whole circle, animals to food to people to the environment.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: المقاومة بتلف الدايرة كلها، من الحيوان للأكل للإنسان للبيئة.' },
+      { anchor: 'Island 5: antibiotics and control', src: 'img/infection-l7-amr-control.webp',
+        cap: 'Designed diagram (not from the lecture slides): what slows resistance down, and what speeds it up.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: إيه اللي بيبطّأ المقاومة وإيه اللي بيزوّدها.' }
+    ],
+    'infection-l8': [
+      { anchor: 'Stage 2: why vaccinate', src: 'img/infection-l8-herd.webp',
+        cap: 'Designed diagram (not from the lecture slides): the same infection at 40% and at 85% coverage — one keeps spreading, one stops.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: نفس العدوى بتغطية ٤٠٪ و٨٥٪ — واحدة بتفضل تنتشر وواحدة بتقف.' },
+      { anchor: 'Stage 4: tetanus', src: 'img/infection-l8-tetanus.webp',
+        cap: 'Designed diagram (not from the lecture slides): the path from a dirty wound to the toxin to locked muscles.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: الطريق من الجرح الملوّث للسمّ لحد تشنّج العضلات.' }
     ]
   };
   var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
