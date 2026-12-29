@@ -5,6 +5,11 @@
   'use strict';
   if (typeof LESSONS === 'undefined') return;
   var FIGS = {
+    'mechanics-l1': [
+      { anchor: 'Gate 2: speed and velocity', fallback: 'speed and velocity', src: 'img/mech-l1-speed.webp',
+        cap: 'Designed diagram (not from the lecture slides): the speed is the same in both panels, but only the second one keeps turning, so only its velocity keeps changing.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: السرعة واحدة في الحالتين، بس التانية بس اللي بتفضل تلف، فالسرعة المتجهة هي اللي بتتغير.' }
+    ],
     'mechanics-l2': [
       { anchor: 'Station 4: the free-body diagram', src: 'm4-fbd.jpg',
         cap: 'A free-body diagram in practice (the same figure as lecture 4): one object, and only the forces acting on it.',
