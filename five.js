@@ -87,7 +87,7 @@
     var last = F[current.id];
     body.innerHTML = pickHTML()
       + '<div class="fv-card">'
-      +   '<div class="fv-timer"><span class="fv-clock">٠٥:٠٠</span><span class="fv-chip">' + ar(qs.length) + ' أسئلة</span></div>'
+      +   '<div class="fv-timer"><span class="fv-clock">05:00</span><span class="fv-chip">' + ar(qs.length) + ' أسئلة</span></div>'
       +   (last ? '<div class="fv-sub" style="margin:0 0 8px">آخر مرة: ' + ar(last.score) + ' من ' + ar(last.of) + ' في ' + ar(Math.floor(last.secs / 60)) + ':' + (last.secs % 60 < 10 ? '٠' : '') + ar(last.secs % 60) + '</div>' : '')
       +   '<button class="fv-btn" id="fvStart" type="button">ابدأ الـ٥ دقايق</button>'
       + '</div>'
