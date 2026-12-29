@@ -522,3 +522,16 @@ html[data-look="nabd"] body[data-page="lesson"] .wrap,
 html[data-look="nabd"] body[data-page="lesson"] .lh-wrap{
   padding-bottom:calc(200px + env(safe-area-inset-bottom))!important;
 }
+
+/* ---------- ٢٠) توابات المحاضرة: أربعة متساوية، مفيش تاب بيتقص ---------- */
+html[data-look="nabd"] .lh-tabs{
+  display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:7px!important;padding:0!important;overflow:visible!important;
+  -webkit-mask-image:none!important;mask-image:none!important;
+}
+html[data-look="nabd"] .lh-tabs > *{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  text-align:center!important;min-height:42px!important;padding:6px 3px!important;
+  font-size:11.5px!important;font-weight:600!important;line-height:1.25!important;
+  border-radius:var(--silk-r-sm)!important;white-space:nowrap!important;
+}

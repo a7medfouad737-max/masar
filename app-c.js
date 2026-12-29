@@ -139,6 +139,9 @@
   /* ---------------- الهيدر والقائمة الجانبية (مرحلة ب٢) ---------------- */
   /* أرقام عربية-هندية (زي باقي الموقع في العناوين) */
   function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  /* صيغة العدد الصح بالعربي: ١ سؤال، ٢ سؤالان، ٣–١٠ أسئلة */
+  function qWord(n) { n = +n || 0; if (n === 1) return 'سؤال'; if (n === 2) return 'سؤالان'; return 'أسئلة'; }
+  function mWord(n) { n = +n || 0; if (n === 1) return 'دقيقة'; if (n === 2) return 'دقيقتين'; return 'دقائق'; }
   /* عدد الأسئلة المعروض على الكارت: عدد الملف نفسه لو متسجّل، وإلا عدد أسئلة الكويز في الموقع */
   function qCount(f) {
     const L = (LESSONS[f.id] || {});
@@ -603,7 +606,7 @@
         <div class="meta">
           <span class="chip">${s.name}</span>
           <span class="chip">${ar(f.slides)} سلايد</span>
-          ${L ? `<span class="chip">${ar(qCount(f))} ${L.review ? 'مسألة' : 'سؤال'}</span>` : ''}
+          ${L ? `<span class="chip">${ar(qCount(f))} ${L.review ? 'مسألة' : qWord(qCount(f))}</span>` : ''}
         </div>
       </div>
       <button class="done-btn ${S.done[f.id] ? 'on' : ''}" id="doneBtn">
@@ -918,12 +921,12 @@
       host.innerHTML = `<div class="qcard">
         <div class="qnum">${s.name}</div>
         <h2>${f.title}</h2>
-        <p class="qar" style="margin:8px 0 18px">${ar(N)} سؤال في الملف ده — اختار طريقة الاختبار</p>
+        <p class="qar" style="margin:8px 0 18px">${ar(N)} ${qWord(N)} في الملف ده — اختار طريقة الاختبار</p>
         <button class="btn terra" style="width:100%;margin-bottom:10px" data-m="all">اختبار ${ar(N)} أسئلة</button>
         ${N > 10
-          ? `<button class="btn" style="width:100%;margin-bottom:10px" data-m="ten">${ar(ten)} أسئلة عشوائية · ١٠ دقايق</button>
+          ? `<button class="btn" style="width:100%;margin-bottom:10px" data-m="ten">${ar(ten)} أسئلة عشوائية · ${ar(10)} ${mWord(10)}</button>
              <button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="tenfree">${ar(ten)} أسئلة عشوائية · من غير وقت</button>`
-          : `<button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="alltimed">اختبار ${ar(N)} دقايق</button>`}
+          : `<button class="btn ghost" style="width:100%;margin-bottom:10px" data-m="alltimed">اختبار ${ar(N)} ${mWord(N)}</button>`}
         <p class="qar" style="text-align:center;margin:10px 0 0">تصحيح فوري بعد كل سؤال، ودرجتك في الآخر، وأعلى نتيجة بتتحفظ.</p>
       </div>`;
       $$('[data-m]').forEach(b => b.onclick = () => start(b.getAttribute('data-m')));
