@@ -606,3 +606,14 @@ html[data-look="nabd"] .opt.on .k{background:#5B45F0!important;color:#fff!import
 html[data-look="nabd"] body[data-page="catalog"] .wrap,
 html[data-look="nabd"] body[data-page="catalog"] #grid{padding-bottom:calc(140px + env(safe-area-inset-bottom))!important}
 html[data-look="nabd"] body[data-page="mock-exam"] .wrap{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
+
+/* ---------- ٢٩) شيل النقط/الشرط اللي بتفضل لوحدها في المحاضرة ---------- */
+html[data-look="nabd"] .lh-sum li{list-style:none!important}
+html[data-look="nabd"] .lh-sum li::before,
+html[data-look="nabd"] .lh-sum li::marker,
+html[data-look="nabd"] .lh-sum li > span:empty{display:none!important;content:none!important}
+html[data-look="nabd"] #lbody hr,
+html[data-look="nabd"] .wrap hr{display:none!important}
+/* ---------- ٣٠) الملخصات: مساحة تحت + عنوان مش تحت الهيدر ---------- */
+html[data-look="nabd"] body[data-page="summaries"] .wrap{padding-bottom:calc(160px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="summaries"] [id]{scroll-margin-top:88px!important}
