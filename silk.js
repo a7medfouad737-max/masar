@@ -24,5 +24,9 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dedupe);
   setTimeout(dedupe, 300);
   setTimeout(dedupe, 900);
-  window.addEventListener('load', function () { setTimeout(dedupe, 200); });
+  setTimeout(dedupe, 1600);
+  setTimeout(dedupe, 2400);
+  setTimeout(dedupe, 3400);
+  setTimeout(dedupe, 5000);
+  window.addEventListener('load', function () { setTimeout(dedupe, 200); setTimeout(dedupe, 1200); });
 })();
