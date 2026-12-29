@@ -49,12 +49,13 @@
     list.forEach(function (f) {
       var base = String(f.src).split('/').pop();
       if (host.querySelector('img[src*="' + base + '"]')) return;
-      var heads = [].slice.call(host.querySelectorAll('.bh'));
+      var heads = [].slice.call(host.querySelectorAll('.bh h3, .bh'));
       var target = null;
       for (var i = 0; i < heads.length; i++) {
-        if (plain(heads[i].innerText).indexOf(f.anchor) === 0) { target = heads[i]; break; }
+        if (plain(heads[i].innerText).indexOf(f.anchor) >= 0) { target = heads[i]; break; }
       }
       if (!target) return;
+      var anchorEl = target.closest ? (target.closest('.bh') || target) : target;
       var fig = document.createElement('figure');
       fig.className = 'fig reveal open';
       var im = document.createElement('img');
@@ -68,11 +69,14 @@
       c2.appendChild(b2);
       cap.appendChild(c1); cap.appendChild(c2);
       fig.appendChild(im); fig.appendChild(cap);
-      target.parentNode.insertBefore(fig, target.nextSibling);
+      anchorEl.parentNode.insertBefore(fig, anchorEl.nextSibling);
     });
   }
-  function later() { setTimeout(injectDom, 60); setTimeout(injectDom, 700); setTimeout(injectDom, 2000); }
+  var tries = 0;
+  function tick() { injectDom(); tries++; if (tries < 40) setTimeout(tick, 500); }
+  function later() { tick(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later);
   else later();
   window.addEventListener('load', later);
+  window.addEventListener('scroll', function () { injectDom(); }, { passive: true });
 })();
