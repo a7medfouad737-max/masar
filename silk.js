@@ -283,23 +283,22 @@
     if (bar) bind();
   })();
   function bind() {
-    var lastY = window.scrollY || 0, hidden = false, ticking = false, stopTimer = null;
+    var lastY = window.scrollY || 0, prevY = lastY, hidden = false, ticking = false, stopTimer = null;
     bar.style.transform = 'translate3d(0,0,0)';
     function apply() {
       ticking = false;
-      var y = lastY;
+      var dy = lastY - prevY;
       var next = hidden;
-      if (y <= 24) next = false;
-      else if (y < lastYRef - 6) next = true;
-      else if (y > lastYRef + 6) next = false;
+      if (lastY <= 24) next = false;
+      else if (dy > 6) next = true;
+      else if (dy < -6) next = false;
+      prevY = lastY;
       if (next !== hidden) {
         hidden = next;
         bar.style.transform = hidden ? 'translate3d(0,-88px,0)' : 'translate3d(0,0,0)';
       }
     }
-    var lastYRef = lastY;
     window.addEventListener('scroll', function () {
-      lastYRef = lastY;
       lastY = window.scrollY || 0;
       document.documentElement.classList.add('bg-scrolling');
       if (stopTimer) clearTimeout(stopTimer);
