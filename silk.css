@@ -1029,3 +1029,17 @@ html[data-skin="sadaf"] .sh-back,html[data-skin="sadaf"] .nbc-bar .sh-back{color
 html[data-skin="med"] #nh-dock .on,html[data-skin="med"] #nh-dock .on svg,html[data-skin="med"] #nh-dock a.on svg{color:#176B63!important;stroke:#176B63!important;filter:none!important}
 html[data-skin="atlas"] #nh-dock .on,html[data-skin="atlas"] #nh-dock .on svg,html[data-skin="atlas"] #nh-dock a.on svg{color:#0B6E5F!important;stroke:#0B6E5F!important;filter:none!important}
 html[data-skin="sadaf"] #nh-dock .on,html[data-skin="sadaf"] #nh-dock .on svg,html[data-skin="sadaf"] #nh-dock a.on svg{color:#5B3FD9!important;stroke:#5B3FD9!important;filter:none!important}
+
+/* ---------- ٤١) توحيد شرايط/شرائح الرؤى على بالِت كل رؤية ---------- */
+html[data-skin="med"] .sh-chip{background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
+html[data-skin="med"] .sh-prog{background:#DCEDE7!important}
+html[data-skin="med"] .sh-prog i,html[data-skin="med"] .lec-prog i,html[data-skin="med"] .lec-prog span{background:#176B63!important}
+html[data-skin="med"] .tabs button:not(.on){background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
+html[data-skin="atlas"] .sh-chip{background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="atlas"] .sh-prog{background:#E6F4F0!important}
+html[data-skin="atlas"] .sh-prog i,html[data-skin="atlas"] .lec-prog i,html[data-skin="atlas"] .lec-prog span{background:#0B6E5F!important}
+html[data-skin="atlas"] .tabs button:not(.on){background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="sadaf"] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] .sh-prog{background:#EDE9FF!important}
+html[data-skin="sadaf"] .sh-prog i,html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#5B3FD9!important}
+html[data-skin="sadaf"] .tabs button:not(.on){background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
