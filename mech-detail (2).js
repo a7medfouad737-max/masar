@@ -1,0 +1,40 @@
+/* مسار — صور الميكانيكا من عروضه الأصلية
+   بيحط بلوك «شكل» بعد عنوان معيّن جوه الدرس، مع تعليق إنجليزي وعربي.
+   مبيلمسش data.js ومبيغيّرش أي نص. */
+(function () {
+  'use strict';
+  if (typeof LESSONS === 'undefined') return;
+  var FIGS = {
+    'mechanics-l2': [
+      { anchor: 'Station 4: the free-body diagram', src: 'm4-fbd.jpg',
+        cap: 'A free-body diagram in practice (the same figure as lecture 4): one object, and only the forces acting on it.',
+        capAr: 'الـ free-body diagram على الحقيقة (نفس شكل محاضرة ٤): جسم واحد، وعليه القوى اللي بتأثر فيه بس.' }
+    ],
+    'mechanics-l5': [
+      { anchor: 'Station 4: the couple', src: 'img/mech-l5-couple.webp',
+        cap: 'Designed diagram (not from the lecture slides): two equal, opposite forces a distance d apart turn the object, and the moment is F x d.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: قوتين متساويتين في اتجاهين متضادين بينهم مسافة d بيلفّوا الجسم، والعزم = F × d.' }
+    ],
+    'mechanics-l7': [
+      { anchor: 'Station 4: turning velocity', src: 'img/mech-l7-turning.webp',
+        cap: 'Designed diagram (not from the lecture slides): the speed stays the same, the direction changes, so the velocity changes towards the centre.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: السرعة ثابتة والاتجاه بيتغيّر، فالسرعة المتجهة بتتغيّر ناحية المركز.' }
+    ]
+  };
+  var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
+  Object.keys(FIGS).forEach(function (id) {
+    var L = LESSONS[id];
+    if (!L || !L.blocks) return;
+    FIGS[id].slice().reverse().forEach(function (f) {
+      var at = -1;
+      for (var i = 0; i < L.blocks.length; i++) {
+        var b = L.blocks[i];
+        if (b && b.t === 'h' && plain(b.en).indexOf(f.anchor) === 0) { at = i; break; }
+      }
+      if (at < 0) return;
+      var dup = L.blocks.some(function (b) { return b && b.src === f.src; });
+      if (dup) return;
+      L.blocks.splice(at + 1, 0, { t: 'fig', src: f.src, cap: f.cap, capAr: f.capAr });
+    });
+  });
+})();
