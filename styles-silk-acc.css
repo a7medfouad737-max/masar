@@ -28,7 +28,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
   display:grid;place-items:center;color:#4A4470;text-decoration:none;flex:none}
 .sa-top b{font-family:'Alexandria','IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;flex:1}
 .sa-top .sa-mini{width:32px;height:32px;border-radius:50%;overflow:hidden;flex:none;
-  background:linear-gradient(140deg,#2C3790,#9A7BFF);color:#fff;display:grid;place-items:center;
+  background:linear-gradient(140deg,#2C3790,#2C3790);color:#fff;display:grid;place-items:center;
   font-size:13px;font-weight:700;text-decoration:none}
 .sa-top .sa-mini img{width:100%;height:100%;object-fit:cover;display:block}
 
@@ -40,7 +40,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
 .sa-hero::before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;left:-70px;top:-90px;
   background:radial-gradient(circle,rgba(155,120,255,.28),rgba(155,120,255,0) 70%)}
 .sa-hero .av{width:52px;height:52px;border-radius:17px;flex:none;overflow:hidden;
-  background:linear-gradient(145deg,#2C3790,#A98BFF);color:#fff;display:grid;place-items:center;
+  background:linear-gradient(145deg,#2C3790,#2C3790);color:#fff;display:grid;place-items:center;
   font-family:'Alexandria',sans-serif;font-size:19px;font-weight:800;box-shadow:0 10px 22px -12px rgba(44,55,144,.8)}
 .sa-hero .av img{width:100%;height:100%;object-fit:cover;display:block}
 .sa-hero .who{flex:1;min-width:0;position:relative}
@@ -49,7 +49,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
 .sa-hero .who span{display:block;font-size:11.5px;color:#6D6890;direction:ltr;text-align:start}
 .sa-hero .lv{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;flex:none}
 .sa-hero .lv .ring{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
-  background:linear-gradient(145deg,#2C3790,#A98BFF);color:#fff;flex:none;
+  background:linear-gradient(145deg,#2C3790,#2C3790);color:#fff;flex:none;
   box-shadow:0 10px 20px -12px rgba(44,55,144,.95)}
 .sa-hero .lv .ring b{font-family:'Alexandria',sans-serif;font-size:15px;font-weight:800;color:#fff;line-height:1}
 .sa-hero .lv small{font-size:9px;font-weight:600;color:#7A759C}
@@ -95,7 +95,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
   padding:0;cursor:pointer;transition:background .18s}
 .sa-sw i{position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff;
   transition:left .18s,right .18s;box-shadow:0 1px 3px rgba(30,20,80,.25)}
-.sa-sw.on{background:linear-gradient(120deg,#2C3790,#8A6BFF)}
+.sa-sw.on{background:linear-gradient(120deg,#2C3790,#2C3790)}
 .sa-sw.on i{right:auto;left:3px}
 
 /* ---------- الأزرار المقسّمة ---------- */
@@ -114,7 +114,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
   font-family:inherit;font-size:12.5px;font-weight:600;color:#2E2A5C}
 .sa-fld input:focus{outline:2px solid #D9D3FF;outline-offset:1px}
 .sa-btn{width:100%;border:0;border-radius:13px;padding:12px;font-family:'Alexandria',sans-serif;font-size:12.5px;
-  font-weight:700;color:#fff;background:linear-gradient(120deg,#2C3790,#7B5BFF);cursor:pointer;
+  font-weight:700;color:#fff;background:linear-gradient(120deg,#2C3790,#2C3790);cursor:pointer;
   box-shadow:0 12px 24px -16px rgba(44,55,144,.9)}
 .sa-btn[disabled]{opacity:.55}
 .sa-btn.ghost{background:#fff;color:#3A3A5E;border:1px solid #E6E3F1;box-shadow:none}
@@ -130,7 +130,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
   box-shadow:0 16px 32px -22px rgba(44,55,144,.45);background:#fff;margin-top:6px}
 .sa-phero .band{height:86px;position:relative;
   background:radial-gradient(120% 120% at 85% 10%,rgba(255,255,255,.55),rgba(255,255,255,0) 55%),
-  linear-gradient(120deg,#6E52F5,#A98BFF 60%,#C9B8FF)}
+  linear-gradient(120deg,#2C3790,#2C3790 60%,#C9B8FF)}
 .sa-phero .band .dots{position:absolute;inset:0;opacity:.35;
   background-image:radial-gradient(rgba(255,255,255,.7) 1px,transparent 1px);background-size:14px 14px}
 .sa-phero .band .edit{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:#2C3790;
@@ -138,7 +138,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
   text-decoration:none}
 .sa-phero .pbody{padding:0 15px 13px;position:relative}
 .sa-phero .pav{width:80px;height:80px;border-radius:25px;margin-top:-42px;overflow:hidden;
-  background:linear-gradient(145deg,#2C3790,#9A7BFF);color:#fff;display:grid;place-items:center;
+  background:linear-gradient(145deg,#2C3790,#2C3790);color:#fff;display:grid;place-items:center;
   font-family:'Alexandria',sans-serif;font-size:28px;font-weight:800;border:4px solid #fff;position:relative;
   box-shadow:0 14px 26px -16px rgba(60,40,150,.7)}
 .sa-phero .pav img{width:100%;height:100%;object-fit:cover;display:block}
@@ -158,7 +158,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sa-stat small{font-size:9.5px;font-weight:600;color:#8A86A8}
 .sa-stat .bar{height:4px;border-radius:99px;background:#F0EFF8;margin-top:6px;overflow:hidden}
-.sa-stat .bar em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#9A7BFF)}
+.sa-stat .bar em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#2C3790)}
 
 .sa-lvl{margin-top:10px;padding:12px;border-radius:16px;border:1px solid #E4DEFF;
   background:linear-gradient(120deg,#F7F5FF,#fff)}
@@ -166,7 +166,7 @@ html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
 .sa-lvl .r b{font-family:'Alexandria',sans-serif;font-size:12.5px;font-weight:700;color:#221D4D}
 .sa-lvl .r span{font-size:10.5px;font-weight:600;color:#2C3790}
 .sa-lvl .bar{height:8px;border-radius:99px;background:#E9E4FF;overflow:hidden}
-.sa-lvl .bar em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#9A7BFF)}
+.sa-lvl .bar em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#2C3790)}
 .sa-lvl small{display:block;margin-top:6px;font-size:10px;font-weight:500;color:#7A759C}
 
 .sa-badges{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}

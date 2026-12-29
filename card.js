@@ -105,7 +105,7 @@
     c.width = W; c.height = H;
     var g = c.getContext('2d');
     var grad = g.createLinearGradient(0, 0, W, H);
-    grad.addColorStop(0, '#2A2A66'); grad.addColorStop(.55, '#3B2A8C'); grad.addColorStop(1, '#5B3BFF');
+    grad.addColorStop(0, '#2A2A66'); grad.addColorStop(.55, '#3B2A8C'); grad.addColorStop(1, '#2C3790');
     g.fillStyle = grad; g.fillRect(0, 0, W, H);
     g.direction = 'rtl';
     g.textAlign = 'right';

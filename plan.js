@@ -108,12 +108,12 @@
     var lb = daysLabel(r.left), pct = r.all ? Math.round(r.dn / r.all * 100) : 0;
     return '<div class="pl-card">'
       + '<div class="pl-row">'
-      +   '<span class="pl-dot" style="background:' + esc(r.s.color || '#5B3BFF') + '"></span>'
+      +   '<span class="pl-dot" style="background:' + esc(r.s.color || '#2C3790') + '"></span>'
       +   '<span class="pl-name">' + esc(r.s.name) + '</span>'
       +   '<span class="pl-chip ' + lb.c + '">' + lb.t + '</span>'
       + '</div>'
       + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + ' من ' + ar(r.all) + ' محاضرة</div>'
-      + '<div class="pl-bar"><i style="width:' + pct + '%;background:' + esc(r.s.color || '#5B3BFF') + '"></i></div>'
+      + '<div class="pl-bar"><i style="width:' + pct + '%;background:' + esc(r.s.color || '#2C3790') + '"></i></div>'
       + '</div>';
   }).join('');
 

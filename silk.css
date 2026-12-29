@@ -625,7 +625,7 @@ html[data-subject="human"]{--s-bg:#FFF4E3;--s-bd:#FFDDAE;--s-ac:#B8781A}
 html[data-subject="infection"]{--s-bg:#FFEDF0;--s-bd:#FFC9D4;--s-ac:#C43A55}
 html[data-subject="mechanics"]{--s-bg:#EDE9FF;--s-bd:#CFC4FF;--s-ac:#2C3790}
 html[data-subject="physics"]{--s-bg:#E6F7FA;--s-bd:#BEE7EF;--s-ac:#1C7C8C}
-html[data-subject="chemistry"]{--s-bg:#F3E9FF;--s-bd:#DCC7FF;--s-ac:#6D3BC4}
+html[data-subject="chemistry"]{--s-bg:#F3E9FF;--s-bd:#DCC7FF;--s-ac:#2C3790}
 html[data-subject="math"]{--s-bg:#FBF3E4;--s-bd:#EDDCBC;--s-ac:#8A6420}
 html[data-subject] .sh-hero,
 html[data-subject] .sh-top,
@@ -729,7 +729,7 @@ html[data-hero="2"] .a-hero::after{
   background:radial-gradient(circle at 35% 35%,rgba(183,168,255,.55),rgba(255,214,232,.35) 60%,transparent 70%)!important;
 }
 html[data-hero="2"] .a-hero *{color:#221D4D!important;position:relative!important;z-index:2}
-html[data-hero="2"] .a-hero .a-chip{color:#6D3BC4!important;font-weight:800!important}
+html[data-hero="2"] .a-hero .a-chip{color:#2C3790!important;font-weight:800!important}
 html[data-hero="2"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!important}
 html[data-hero="2"] .a-hero .a-bar{background:#EFE9FF!important;height:8px!important;border-radius:999px!important}
 html[data-hero="2"] .a-hero .a-bar i{background:linear-gradient(90deg,#2C3790,#F09AC6)!important;border-radius:999px!important}
@@ -889,14 +889,14 @@ html[data-skin="atlas"] .sb-c{box-shadow:none!important;border:1px solid #E3EAE8
 
 /* ---------- (ج) صَدَف: خلفية لؤلؤية + بنفسجي عميق ---------- */
 html[data-skin="sadaf"]{
-  --silk-bg:#FCFAFF; --silk-surface:#FFFFFF; --silk-primary:#5B3FD9;
+  --silk-bg:#FCFAFF; --silk-surface:#FFFFFF; --silk-primary:#2C3790;
   --silk-ink:#241C4A; --silk-ink-soft:#4A4070; --silk-muted:#7E769B;
   --silk-lilac:#EFE9FF; --silk-line:#E4DCFA; --silk-grad:#C9B8FF;
-  --silk-sh1:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10);
-  --silk-sh2:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10);
+  --silk-sh1:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10);
+  --silk-sh2:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10);
   --paper:#FFFFFF; --cream:#FCFAFF; --sand:#FCFAFF; --ink:#241C4A; --ink-soft:#4A4070;
-  --muted:#7E769B; --brand:#5B3FD9; --line:#E4DCFA; --line-soft:#F1ECFF;
-  --terra:#5B3FD9; --terra-soft:#EFE9FF; --acc:#5B3FD9;
+  --muted:#7E769B; --brand:#2C3790; --line:#E4DCFA; --line-soft:#F1ECFF;
+  --terra:#2C3790; --terra-soft:#EFE9FF; --acc:#2C3790;
 }
 html[data-skin="sadaf"],html[data-skin="sadaf"] body{background-color:#FCFAFF!important;color:#241C4A!important}
 html[data-skin="sadaf"] body{
@@ -904,51 +904,51 @@ html[data-skin="sadaf"] body{
   background-attachment:fixed!important;background-size:cover!important;
 }
 html[data-skin="sadaf"] .nbc-bar{background:rgba(252,250,255,.9)!important;border-bottom:1px solid #E4DCFA!important}
-html[data-skin="sadaf"] .nbc-bar::after{background:linear-gradient(90deg,#5B3FD9,#C9B8FF,#D4F5EA,#FFD7C2,#5B3FD9)!important}
-html[data-skin="sadaf"] .nbc-burger,html[data-skin="sadaf"] .nbc-back{color:#5B3FD9!important}
-html[data-skin="sadaf"] #nh-dock{background:rgba(255,255,255,.92)!important;border:1px solid #E4DCFA!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10)!important;backdrop-filter:blur(10px)!important}
+html[data-skin="sadaf"] .nbc-bar::after{background:linear-gradient(90deg,#2C3790,#C9B8FF,#D4F5EA,#FFD7C2,#2C3790)!important}
+html[data-skin="sadaf"] .nbc-burger,html[data-skin="sadaf"] .nbc-back{color:#2C3790!important}
+html[data-skin="sadaf"] #nh-dock{background:rgba(255,255,255,.92)!important;border:1px solid #E4DCFA!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important;backdrop-filter:blur(10px)!important}
 html[data-skin="sadaf"] #nh-dock a,html[data-skin="sadaf"] #nh-dock button{color:#948CB5!important}
-html[data-skin="sadaf"] #nh-dock .on{color:#5B3FD9!important}
-html[data-skin="sadaf"] .ask-fab{background:#5B3FD9!important;border-color:#5B3FD9!important;color:#fff!important;box-shadow:0 14px 28px -12px rgba(91,63,217,.55)!important}
+html[data-skin="sadaf"] #nh-dock .on{color:#2C3790!important}
+html[data-skin="sadaf"] .ask-fab{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important;box-shadow:0 14px 28px -12px rgba(44,55,144,.55)!important}
 html[data-skin="sadaf"] .ask-fab::after{color:#fff!important}
 html[data-skin="sadaf"] .ask-fab b{color:#fff!important}
 html[data-skin="sadaf"] .a-tile,html[data-skin="sadaf"] .a-sub,html[data-skin="sadaf"] .a-level,
-html[data-skin="sadaf"] .a-search{background:rgba(255,255,255,.96)!important;border:0!important;border-radius:20px!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10)!important}
-html[data-skin="sadaf"] .a-h a,html[data-skin="sadaf"] .a-h span{color:#5B3FD9!important}
-html[data-skin="sadaf"] .a-lv-num{background:linear-gradient(150deg,#5B3FD9,#8B6CFF)!important}
+html[data-skin="sadaf"] .a-search{background:rgba(255,255,255,.96)!important;border:0!important;border-radius:20px!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important}
+html[data-skin="sadaf"] .a-h a,html[data-skin="sadaf"] .a-h span{color:#2C3790!important}
+html[data-skin="sadaf"] .a-lv-num{background:linear-gradient(150deg,#2C3790,#2C3790)!important}
 /* الكارت */
 html[data-skin="sadaf"][data-hero="1"] .a-hero{
   background:linear-gradient(125deg,#F3ECFF 0%,#E8F4FF 45%,#EAFBF4 100%)!important;
   border:0!important;border-radius:26px!important;
-  box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10)!important;padding:20px!important;
+  box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important;padding:20px!important;
 }
 html[data-skin="sadaf"][data-hero="1"] .a-hero::before{content:none!important;display:none!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero::after{
   content:""!important;display:block!important;position:absolute!important;right:-70px!important;top:-80px!important;
   width:230px!important;height:230px!important;border-radius:50%!important;pointer-events:none!important;
-  background:radial-gradient(circle,rgba(91,63,217,.12),rgba(91,63,217,0) 68%)!important;
+  background:radial-gradient(circle,rgba(44,55,144,.12),rgba(44,55,144,0) 68%)!important;
 }
 html[data-skin="sadaf"][data-hero="1"] .a-hero *{color:#241C4A!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero h3{color:#241C4A!important;font-weight:800!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero p{color:#514884!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero .a-hero-time{color:#7E769B!important}
-html[data-skin="sadaf"][data-hero="1"] .a-hero .a-chip{background:#FFFFFF!important;border:1px solid #E4DCFA!important;color:#5B3FD9!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-chip{background:#FFFFFF!important;border:1px solid #E4DCFA!important;color:#2C3790!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.9)!important}
-html[data-skin="sadaf"][data-hero="1"] .a-hero .a-bar i{background:linear-gradient(90deg,#5B3FD9,#8B6CFF)!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-bar i{background:linear-gradient(90deg,#2C3790,#2C3790)!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero .a-hero-foot,
 html[data-skin="sadaf"][data-hero="1"] .a-hero .a-hero-foot span{color:#514884!important}
-html[data-skin="sadaf"][data-hero="1"] .a-hero .a-cta{background:#5B3FD9!important;color:#fff!important;box-shadow:0 14px 26px -12px rgba(91,63,217,.6)!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-cta{background:#2C3790!important;color:#fff!important;box-shadow:0 14px 26px -12px rgba(44,55,144,.6)!important}
 html[data-skin="sadaf"][data-hero="1"] .a-hero .a-cta *{color:#fff!important}
 /* صفحة المادة */
 html[data-skin="sadaf"][data-subject] .sh-hero,html[data-skin="sadaf"][data-subject] .sh-top,
-html[data-skin="sadaf"][data-subject] .sh-board{background:rgba(255,255,255,.95)!important;border:0!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10)!important}
+html[data-skin="sadaf"][data-subject] .sh-board{background:rgba(255,255,255,.95)!important;border:0!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important}
 html[data-skin="sadaf"][data-subject] .sh-hero .chip,
 html[data-skin="sadaf"][data-subject] .sh-hero [class*="chip"],
-html[data-skin="sadaf"][data-subject] .sh-hero .sh-code{background:#EFE9FF!important;border:1px solid #DED3FF!important;color:#5B3FD9!important}
-html[data-skin="sadaf"][data-subject] .sh-hero .kicker,html[data-skin="sadaf"][data-subject] .sh-hero b{color:#5B3FD9!important}
-html[data-skin="sadaf"] .tabs .on,html[data-skin="sadaf"] .tabs.sh-tabs button.on{background:#5B3FD9!important;border-color:#5B3FD9!important;color:#fff!important}
-html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#5B3FD9!important}
-html[data-skin="sadaf"] .sb-c{box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(91,63,217,.10)!important;border:0!important}
+html[data-skin="sadaf"][data-subject] .sh-hero .sh-code{background:#EFE9FF!important;border:1px solid #DED3FF!important;color:#2C3790!important}
+html[data-skin="sadaf"][data-subject] .sh-hero .kicker,html[data-skin="sadaf"][data-subject] .sh-hero b{color:#2C3790!important}
+html[data-skin="sadaf"] .tabs .on,html[data-skin="sadaf"] .tabs.sh-tabs button.on{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important}
+html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#2C3790!important}
+html[data-skin="sadaf"] .sb-c{box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important;border:0!important}
 
 /* ---------- ٣٧) تباين نصوص الكارت البنفسجي (شكوى أحمد: الخط مش واضح) ---------- */
 html[data-hero="1"] .a-hero::before{
@@ -1010,12 +1010,12 @@ html[data-skin="sadaf"] body,html[data-skin="sadaf"] body[data-page]{
   background-attachment:fixed!important;color:#241C4A!important;
 }
 html[data-skin="sadaf"] body[data-page] .nh{background:transparent!important;background-image:none!important;color:#241C4A!important}
-html[data-skin="sadaf"] body[data-page] .a-ava{background:linear-gradient(140deg,#5B3FD9,#8B6CFF)!important}
+html[data-skin="sadaf"] body[data-page] .a-ava{background:linear-gradient(140deg,#2C3790,#2C3790)!important}
 html[data-skin="sadaf"] body[data-page] .a-today{background:rgba(255,255,255,.92)!important;border-color:#E4DCFA!important}
-html[data-skin="sadaf"] body[data-page] .ic{background:#EFE9FF!important;color:#5B3FD9!important}
-html[data-skin="sadaf"] body[data-page] .h-index{background:linear-gradient(135deg,#5B3FD9,#8B6CFF)!important}
-html[data-skin="sadaf"] .sw-toast{background:rgba(255,255,255,.92)!important;color:#5B3FD9!important;border-bottom-color:#E4DCFA!important}
-html[data-skin="sadaf"] .nbc-burger svg,html[data-skin="sadaf"] .nbc-back svg{fill:currentColor!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] body[data-page] .ic{background:#EFE9FF!important;color:#2C3790!important}
+html[data-skin="sadaf"] body[data-page] .h-index{background:linear-gradient(135deg,#2C3790,#2C3790)!important}
+html[data-skin="sadaf"] .sw-toast{background:rgba(255,255,255,.92)!important;color:#2C3790!important;border-bottom-color:#E4DCFA!important}
+html[data-skin="sadaf"] .nbc-burger svg,html[data-skin="sadaf"] .nbc-back svg{fill:currentColor!important;color:#2C3790!important}
 
 /* ---------- ٤٠) الرؤى: البار السفلي والكروت الملونة ---------- */
 html[data-skin] #nh-dock svg{color:inherit!important;stroke:currentColor!important;fill:none!important}
@@ -1025,10 +1025,10 @@ html[data-skin="atlas"] .sk-subj{background:#FFFFFF!important;border-color:#E3EA
 html[data-skin="sadaf"] .sk-subj{background:rgba(255,255,255,.94)!important;border-color:#E4DCFA!important}
 html[data-skin="med"] .sh-back,html[data-skin="med"] .nbc-bar .sh-back{color:#176B63!important}
 html[data-skin="atlas"] .sh-back,html[data-skin="atlas"] .nbc-bar .sh-back{color:#0B6E5F!important}
-html[data-skin="sadaf"] .sh-back,html[data-skin="sadaf"] .nbc-bar .sh-back{color:#5B3FD9!important}
+html[data-skin="sadaf"] .sh-back,html[data-skin="sadaf"] .nbc-bar .sh-back{color:#2C3790!important}
 html[data-skin="med"] #nh-dock .on,html[data-skin="med"] #nh-dock .on svg,html[data-skin="med"] #nh-dock a.on svg{color:#176B63!important;stroke:#176B63!important;filter:none!important}
 html[data-skin="atlas"] #nh-dock .on,html[data-skin="atlas"] #nh-dock .on svg,html[data-skin="atlas"] #nh-dock a.on svg{color:#0B6E5F!important;stroke:#0B6E5F!important;filter:none!important}
-html[data-skin="sadaf"] #nh-dock .on,html[data-skin="sadaf"] #nh-dock .on svg,html[data-skin="sadaf"] #nh-dock a.on svg{color:#5B3FD9!important;stroke:#5B3FD9!important;filter:none!important}
+html[data-skin="sadaf"] #nh-dock .on,html[data-skin="sadaf"] #nh-dock .on svg,html[data-skin="sadaf"] #nh-dock a.on svg{color:#2C3790!important;stroke:#2C3790!important;filter:none!important}
 
 /* ---------- ٤١) توحيد شرايط/شرائح الرؤى على بالِت كل رؤية ---------- */
 html[data-skin="med"] .sh-chip{background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
@@ -1039,18 +1039,18 @@ html[data-skin="atlas"] .sh-chip{background:#E6F4F0!important;border-color:#CFE3
 html[data-skin="atlas"] .sh-prog{background:#E6F4F0!important}
 html[data-skin="atlas"] .sh-prog i,html[data-skin="atlas"] .lec-prog i,html[data-skin="atlas"] .lec-prog span{background:#0B6E5F!important}
 html[data-skin="atlas"] .tabs button:not(.on){background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
-html[data-skin="sadaf"] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#2C3790!important}
 html[data-skin="sadaf"] .sh-prog{background:#EDE9FF!important}
-html[data-skin="sadaf"] .sh-prog i,html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#5B3FD9!important}
-html[data-skin="sadaf"] .tabs button:not(.on){background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] .sh-prog i,html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#2C3790!important}
+html[data-skin="sadaf"] .tabs button:not(.on){background:#EDE9FF!important;border-color:#DED3FF!important;color:#2C3790!important}
 
 /* ---------- ٤٢) شريحة «موادك» وشرائح صفوف المادة بلون الرؤية ---------- */
 html[data-skin="med"] body[data-page] .sh-chip{background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
 html[data-skin="med"] .summ-link span,html[data-skin="med"] .gl-link span{background:#DCEDE7!important;color:#176B63!important}
 html[data-skin="atlas"] body[data-page] .sh-chip{background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
 html[data-skin="atlas"] .summ-link span,html[data-skin="atlas"] .gl-link span{background:#E6F4F0!important;color:#0B6E5F!important}
-html[data-skin="sadaf"] body[data-page] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
-html[data-skin="sadaf"] .summ-link span,html[data-skin="sadaf"] .gl-link span{background:#EDE9FF!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] body[data-page] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#2C3790!important}
+html[data-skin="sadaf"] .summ-link span,html[data-skin="sadaf"] .gl-link span{background:#EDE9FF!important;color:#2C3790!important}
 
 /* ---------- ٤٣) زر «اسأل مسار» العايم: بيضاوي مكتوب عليه بالنص في كل الرؤى ---------- */
 html[data-look] .ask-fab.ask-fab,html body .ask-fab.ask-fab{
@@ -1066,12 +1066,12 @@ html body .ask-fab.ask-fab::after{content:none!important;display:none!important}
 html body .ask-fab.ask-fab b{display:none!important}
 html[data-skin="med"] .ask-fab.ask-fab{background:#176B63!important;border-color:#176B63!important;color:#fff!important}
 html[data-skin="atlas"] .ask-fab.ask-fab{background:#FFFFFF!important;border:1px solid #0B6E5F!important;color:#0B6E5F!important;box-shadow:none!important}
-html[data-skin="sadaf"] .ask-fab.ask-fab{background:#5B3FD9!important;border-color:#5B3FD9!important;color:#fff!important}
+html[data-skin="sadaf"] .ask-fab.ask-fab{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important}
 
 /* ---------- ٤٤) تغليب لون شرائح صفوف المادة على قاعدة #shead القديمة ---------- */
 html[data-skin="med"] #shead .summ-link span:not(#z),html[data-skin="med"] #shead .gl-link span:not(#z){background:#DCEDE7!important;color:#176B63!important;border-color:#BFDCD4!important}
 html[data-skin="atlas"] #shead .summ-link span:not(#z),html[data-skin="atlas"] #shead .gl-link span:not(#z){background:#E6F4F0!important;color:#0B6E5F!important;border-color:#CFE3DE!important}
-html[data-skin="sadaf"] #shead .summ-link span:not(#z),html[data-skin="sadaf"] #shead .gl-link span:not(#z){background:#EDE9FF!important;color:#5B3FD9!important;border-color:#DED3FF!important}
+html[data-skin="sadaf"] #shead .summ-link span:not(#z),html[data-skin="sadaf"] #shead .gl-link span:not(#z){background:#EDE9FF!important;color:#2C3790!important;border-color:#DED3FF!important}
 
 /* ---------- ٤٥) تحسينات التصميم المعتمدة (١ قص البحث · ٢ التوست · ٤ المسافة السفلية · ٦ الحواف والظلال · ٨ الخلفية والكروت · ٩ مسافة كارت المحاضرة · ١٠ الانتقالات) ---------- */
 

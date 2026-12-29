@@ -92,25 +92,25 @@ html[data-look="nabd"] .lh-qbtn{display:block;text-align:center;text-decoration:
 
 /* ===== شريط التقدم + كارت الخلاصة + كارت الخريطة (نبض) ===== */
 html[data-look="nabd"] .lh-prog{position:relative;height:3px;border-radius:99px;background:#EEEBFB;margin:10px 20px 0;overflow:hidden}
-html[data-look="nabd"] .lh-prog>i{display:block;height:100%;width:0;border-radius:99px;background:#6C4BF6;transition:width .12s linear}
+html[data-look="nabd"] .lh-prog>i{display:block;height:100%;width:0;border-radius:99px;background:#2C3790;transition:width .12s linear}
 html[data-look="nabd"] .lh-sum{background:#fff;border:1px solid #ECE9FA;border-radius:18px;padding:16px 16px 6px;margin:14px 20px 0}
 html[data-look="nabd"] .lh-sum h4{margin:0 0 10px;font-size:15px;font-weight:800;color:#221F3B}
 html[data-look="nabd"] .lh-sum ul{margin:0;padding:0 0 8px;list-style:none}
 html[data-look="nabd"] .lh-sum li{position:relative;padding:0 16px 0 0;margin:0 0 9px;font-size:13.5px;line-height:1.8;color:#4A4763}
-html[data-look="nabd"] .lh-sum li:before{content:"";position:absolute;right:0;top:9px;width:6px;height:6px;border-radius:50%;background:#6C4BF6;opacity:.55}
+html[data-look="nabd"] .lh-sum li:before{content:"";position:absolute;right:0;top:9px;width:6px;height:6px;border-radius:50%;background:#2C3790;opacity:.55}
 html[data-look="nabd"] .lh-mm{background:#fff;border:1px solid #ECE9FA;border-radius:18px;padding:14px 14px 10px;margin:14px 0 0}
 html[data-look="nabd"] .lh-mm h4{margin:0 0 10px;font-size:15px;font-weight:800;color:#221F3B}
 html[data-look="nabd"] .lh-mm .vbar{background:#F7F5FF!important;border:1px solid #E7E2FB!important;border-radius:14px!important;box-shadow:none!important;color:#3B3B60!important}
 html[data-look="nabd"] .lh-mm .vbar *{color:#3B3B60!important;border-color:#E7E2FB!important}
-html[data-look="nabd"] .lh-mm .mm-btn{background:#6C4BF6!important;color:#fff!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
-html[data-look="nabd"] .lh-tabs a.mm{color:#6C4BF6}
+html[data-look="nabd"] .lh-mm .mm-btn{background:#2C3790!important;color:#fff!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
+html[data-look="nabd"] .lh-tabs a.mm{color:#2C3790}
 /* منع أي ستايل قديم يخفي نص كارت «اختبر نفسك» */
 html[data-look="nabd"] .lh-quiz h4{color:#221F3B!important;font-size:15px!important;line-height:1.85!important;margin:6px 0 12px!important;opacity:1!important}
-html[data-look="nabd"] .lh-quiz .k{color:#6C4BF6!important;opacity:1!important}
+html[data-look="nabd"] .lh-quiz .k{color:#2C3790!important;opacity:1!important}
 html[data-look="nabd"] .lh-opt{background:#fff!important;border:1px solid #E9E5F8!important;color:#2B2844!important;opacity:1!important}
 html[data-look="nabd"] .lh-opt>span{color:#2B2844!important;font-size:13.5px!important;opacity:1!important}
-html[data-look="nabd"] .lh-opt .l{color:#6C4BF6!important;background:#F3F0FF!important}
-html[data-look="nabd"] .lh-opt.sel{border-color:#6C4BF6!important}
+html[data-look="nabd"] .lh-opt .l{color:#2C3790!important;background:#F3F0FF!important}
+html[data-look="nabd"] .lh-opt.sel{border-color:#2C3790!important}
 
 /* منع أي عنصر إنه يطلع أوسع من الشاشة */
 html[data-look="nabd"] .lh-tools2,html[data-look="nabd"] .lh-quiz,html[data-look="nabd"] .lh-sum,html[data-look="nabd"] .lh-mm{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow:visible!important}
@@ -118,8 +118,8 @@ html[data-look="nabd"] .lh-opt{width:100%!important;max-width:100%!important;box
 html[data-look="nabd"] .lh-opt>span:not(.l){flex:1 1 auto;min-width:0;white-space:normal!important;text-align:right}
 html[data-look="nabd"] .lh-quiz h4{white-space:normal!important;word-break:break-word}
 /* زر «خلصت المحاضرة دي» بنبض */
-html[data-look="nabd"] .done-btn{background:#fff!important;border:1.5px solid #6C4BF6!important;color:#5B3CE0!important;border-radius:14px!important;box-shadow:none!important;font-weight:800!important}
-html[data-look="nabd"] .done-btn.on{background:#EFEBFF!important;border-color:#6C4BF6!important;color:#4B2BD0!important}
+html[data-look="nabd"] .done-btn{background:#fff!important;border:1.5px solid #2C3790!important;color:#2C3790!important;border-radius:14px!important;box-shadow:none!important;font-weight:800!important}
+html[data-look="nabd"] .done-btn.on{background:#EFEBFF!important;border-color:#2C3790!important;color:#2C3790!important}
 /* بلوكات غلط / الصح */
 html[data-look="nabd"] .lh-bad{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;box-shadow:none!important;padding:12px 14px!important}
 html[data-look="nabd"] .lh-good{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;box-shadow:none!important;padding:12px 14px!important}
@@ -127,8 +127,8 @@ html[data-look="nabd"] .lh-bad *{color:#8E3B38!important;background:transparent!
 html[data-look="nabd"] .lh-good *{color:#2F6B45!important;background:transparent!important}
 /* أزرار الخريطة الذهنية */
 html[data-look="nabd"] .lh-mm .vbar .vplay,html[data-look="nabd"] .lh-mm .vbar .vstop,html[data-look="nabd"] .lh-mm .vbar .vspd button{background:#fff!important;border:1px solid #E7E2FB!important;color:#3B3B60!important;border-radius:99px!important;box-shadow:none!important}
-html[data-look="nabd"] .lh-mm .vbar .vspd button.on{background:#6C4BF6!important;border-color:#6C4BF6!important;color:#fff!important}
-html[data-look="nabd"] .lh-mm .vbar .vplay.on{color:#6C4BF6!important}
+html[data-look="nabd"] .lh-mm .vbar .vspd button.on{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important}
+html[data-look="nabd"] .lh-mm .vbar .vplay.on{color:#2C3790!important}
 
 /* كارت «غلط شائع» أبيض، والصفوف بس هي الملوّنة */
 html[data-look="nabd"] .lh-qa-card{background:#fff!important;border:1px solid #ECE9FA!important;border-radius:18px!important;box-shadow:none!important;padding:14px!important}

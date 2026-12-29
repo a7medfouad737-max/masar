@@ -15,7 +15,7 @@
   --r:20px;
   --a-anatomy:#2D7DD2;
   --a-chem:#2EA36B;
-  --a-physics:#7B5CE0;
+  --a-physics:#2C3790;
   --a-mechanics:#F2762E;
   --a-quality:#C98A2B;
   --a-rights:#B8483C;
@@ -45,7 +45,7 @@ body::after{width:150px;height:150px;bottom:14%;right:-50px;background:rgba(255,
 /* نقشة خفيفة لكل مادة */
 body[data-subject="anatomy"]{background-image:radial-gradient(rgba(45,125,210,.12) 1.5px, transparent 1.6px);background-size:22px 22px;background-attachment:fixed}
 body[data-subject="chem"]{background-image:linear-gradient(rgba(46,163,107,.10) 1px, transparent 1px),linear-gradient(90deg, rgba(46,163,107,.10) 1px, transparent 1px);background-size:26px 26px;background-attachment:fixed}
-body[data-subject="physics"]{background-image:repeating-linear-gradient(115deg, rgba(123,92,224,.09) 0 2px, transparent 2px 14px);background-attachment:fixed}
+body[data-subject="physics"]{background-image:repeating-linear-gradient(115deg, rgba(44,55,144,.09) 0 2px, transparent 2px 14px);background-attachment:fixed}
 body[data-subject="mechanics"]{background-image:linear-gradient(rgba(242,118,46,.10) 1px, transparent 1px),linear-gradient(90deg, rgba(242,118,46,.10) 1px, transparent 1px);background-size:24px 24px;background-attachment:fixed}
 body[data-subject="infection"]{background-image:radial-gradient(rgba(31,158,143,.13) 1.5px, transparent 1.6px);background-size:20px 20px;background-attachment:fixed}
 body[data-subject="quality"],body[data-subject="rights"]{background-image:repeating-linear-gradient(45deg, rgba(201,138,43,.08) 0 8px, transparent 8px 20px);background-attachment:fixed}

@@ -72,7 +72,7 @@
     infection: { bg:'#FFEDF0', bd:'#FFC9D4', ac:'#C43A55', re:/infection|مكافحة العدوى/i },
     mechanics: { bg:'#EDE9FF', bd:'#CFC4FF', ac:'#2C3790', re:/mechanics|الميكانيكا/i },
     physics:   { bg:'#E6F7FA', bd:'#BEE7EF', ac:'#1C7C8C', re:/physics|الفيزياء/i },
-    chemistry: { bg:'#F3E9FF', bd:'#DCC7FF', ac:'#6D3BC4', re:/chemistry|الكيمياء/i },
+    chemistry: { bg:'#F3E9FF', bd:'#DCC7FF', ac:'#2C3790', re:/chemistry|الكيمياء/i },
     math:      { bg:'#FBF3E4', bd:'#EDDCBC', ac:'#8A6420', re:/mathematics|maths|\bmath\b|الرياضيات/i }
   };
   function sidFromUrl() { return (new URLSearchParams(location.search).get('subject') || '').toLowerCase(); }
@@ -102,9 +102,9 @@
 
 /* ---- بيل التاب المختار بلون المادة (inline important عشان يتغلب على أي قاعدة) ---- */
 (function () {
-  var P = {anatomy:'#2F6BD8',quality:'#1F8A54',human:'#B8781A',infection:'#C43A55',mechanics:'#2C3790',physics:'#1C7C8C',chemistry:'#6D3BC4',math:'#8A6420'};
+  var P = {anatomy:'#2F6BD8',quality:'#1F8A54',human:'#B8781A',infection:'#C43A55',mechanics:'#2C3790',physics:'#1C7C8C',chemistry:'#2C3790',math:'#8A6420'};
   function sid() { return (new URLSearchParams(location.search).get('subject') || '').toLowerCase(); }
-  var SKIN = { med:'#176B63', atlas:'#0B6E5F', sadaf:'#5B3FD9' };
+  var SKIN = { med:'#176B63', atlas:'#0B6E5F', sadaf:'#2C3790' };
   function paintTab() {
     var sk = document.documentElement.getAttribute('data-skin');
     var c = (sk && SKIN[sk]) ? SKIN[sk] : P[sid()];
@@ -138,7 +138,7 @@
 
 /* ---- الرؤى: توحيد أي بنفسجي متبقي على بالِت الرؤية ---- */
 (function () {
-  var T = { med:{bg:'#DCEDE7',fg:'#176B63'}, atlas:{bg:'#E6F4F0',fg:'#0B6E5F'}, sadaf:{bg:'#EDE9FF',fg:'#5B3FD9'} };
+  var T = { med:{bg:'#DCEDE7',fg:'#176B63'}, atlas:{bg:'#E6F4F0',fg:'#0B6E5F'}, sadaf:{bg:'#EDE9FF',fg:'#2C3790'} };
   function parse(v){var m=v&&v.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);return m?[+m[1],+m[2],+m[3]]:null;}
   function kind(rgb){
     var r=rgb[0],g=rgb[1],b=rgb[2];

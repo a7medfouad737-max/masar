@@ -19,7 +19,7 @@ html[data-look="nabd"] body{padding-top:calc(54px + env(safe-area-inset-top))!im
   font-family:'IBM Plex Sans Arabic','Tajawal',system-ui,sans-serif}
 .nbc-drawer.on{transform:translateX(0)}
 .nbc-dhead{padding:calc(16px + env(safe-area-inset-top)) 16px 12px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #F1EEFA}
-.nbc-dlogo{width:34px;height:34px;border-radius:12px;background:linear-gradient(140deg,#5B3BFF,#8A63FF);color:#fff;
+.nbc-dlogo{width:34px;height:34px;border-radius:12px;background:linear-gradient(140deg,#2C3790,#2C3790);color:#fff;
   display:grid;place-items:center;font-weight:800;font-size:16px}
 .nbc-dhead b{font-size:15px;font-weight:800;color:#14142B;flex:1}
 .nbc-x{width:30px;height:30px;border-radius:50%;border:1px solid #E7E5F2;background:#fff;color:#6E6E8C;font-size:15px;line-height:1;cursor:pointer}
@@ -28,7 +28,7 @@ html[data-look="nabd"] body{padding-top:calc(54px + env(safe-area-inset-top))!im
   color:#2A2A45;font-size:13.5px;font-weight:700}
 .nbc-nav a:active{background:#F4F1FF}
 .nbc-nav a.on{background:#F1EEFF;color:#2C3790}
-.nbc-nav a i{flex:0 0 auto;width:30px;height:30px;border-radius:10px;background:#F6F4FF;display:grid;place-items:center;color:#5B3BFF}
+.nbc-nav a i{flex:0 0 auto;width:30px;height:30px;border-radius:10px;background:#F6F4FF;display:grid;place-items:center;color:#2C3790}
 .nbc-nav a i svg{width:16px;height:16px}
 .nbc-nav .nbc-sep{height:1px;background:#F1EEFA;margin:8px 12px}
 @media (prefers-reduced-motion:reduce){.nbc-drawer{transition:none}.nbc-scrim{transition:none}}

@@ -102,7 +102,7 @@
 
       + '<div class="sa-sec"><div class="sa-sec-h"><b>الشكل</b><i></i></div>'
       + '<div class="sa-tiles">'
-      + tile('fs', 'حجم الخط', fsLabel(), 'linear-gradient(140deg,#2C3790,#8A6BFF)', IC.fs)
+      + tile('fs', 'حجم الخط', fsLabel(), 'linear-gradient(140deg,#2C3790,#2C3790)', IC.fs)
       + tile('motion', 'الحركة', motionOn() ? 'مفعّلة' : 'مقفولة', 'linear-gradient(140deg,#1E9E6A,#4FCB9A)', IC.motion)
       + tile('look', 'شكل الموقع', lookLabel(), 'linear-gradient(140deg,#E0932B,#F5C15B)', IC.look)
       + tile('subj', 'المادة', subjLabel(), 'linear-gradient(140deg,#2C3790,#B7A8FF)', IC.subj)

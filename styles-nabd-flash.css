@@ -22,7 +22,7 @@ html[data-look="nabd"] .fc-empty b{font-size:15px!important;color:var(--n-ink)!i
 html[data-look="nabd"] .fc-empty p{font-size:12.5px!important;color:#6E6E8C!important;font-weight:600!important;line-height:1.8!important}
 html[data-look="nabd"] .fc-empty button{background:#2C3790!important;border-radius:16px!important;padding:13px 18px!important;font-size:13.5px!important;font-weight:700!important;color:#fff!important}
 /* اختيار المادة */
-html[data-look="nabd"] .nf-hero{background:linear-gradient(140deg,#2C3790,#7C4DFF 58%,#2C3790);border-radius:22px;padding:20px;color:#fff;position:relative;overflow:hidden}
+html[data-look="nabd"] .nf-hero{background:linear-gradient(140deg,#2C3790,#2C3790 58%,#2C3790);border-radius:22px;padding:20px;color:#fff;position:relative;overflow:hidden}
 html[data-look="nabd"] .nf-hero::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.14);top:-64px;left:-46px}
 html[data-look="nabd"] .nf-k{font-size:12px;font-weight:600;color:rgba(255,255,255,.88)}
 html[data-look="nabd"] .nf-big{font-family:'Rubik';font-size:34px;font-weight:600;margin-top:6px;line-height:1.1}
