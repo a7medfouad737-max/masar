@@ -63,7 +63,7 @@
   if (document.getElementById('mathxjs')) return;
   var s = document.createElement('script');
   s.id = 'mathxjs';
-  s.src = 'mathx5.js?v=6';
+  s.src = 'mathx5.js?v=7';
   s.async = false;
   (document.head || document.documentElement).appendChild(s);
 })();
