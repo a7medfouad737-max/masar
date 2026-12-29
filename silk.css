@@ -648,3 +648,10 @@ html[data-subject] .tabs .is-on,
 html[data-subject] .tabs [aria-selected="true"]{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
 html[data-subject] .sh-hero .chip,
 html[data-subject] .sh-hero [class*="chip"]{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important}
+
+/* ---------- ٣٣) لون المادة على التابات والشرائح (markup فعلي) ---------- */
+html[data-subject] .tabs.sh-tabs button.on,
+html[data-subject] .tabs.sh-tabs .on{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
+html[data-subject] .sh-hero .sh-code{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important;font-weight:800!important}
+html[data-subject] .sh-hero .sh-meta span,
+html[data-subject] .sh-hero .chip{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important}
