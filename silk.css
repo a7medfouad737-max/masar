@@ -640,3 +640,11 @@ html[data-subject] .tabs .on{background:var(--s-ac)!important;border-color:var(-
 /* الكروت اللي silk.js بيلوّنها */
 .sk-subj{background:var(--sk-bg)!important;border-color:var(--sk-bd)!important}
 .sk-subj .sk-dot,.sk-subj [class*="dot"],.sk-subj [class*="badge"],.sk-subj [class*="tag"],.sk-subj [class*="pill"]{color:var(--sk-ac)!important}
+
+/* ---------- ٣٢) تابات وشرائح صفحة المادة بلون المادة ---------- */
+html[data-subject] .tabs .on,
+html[data-subject] .tabs .active,
+html[data-subject] .tabs .is-on,
+html[data-subject] .tabs [aria-selected="true"]{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
+html[data-subject] .sh-hero .chip,
+html[data-subject] .sh-hero [class*="chip"]{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important}
