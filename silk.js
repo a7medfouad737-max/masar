@@ -170,3 +170,31 @@
   [600,1500,3000,5000].forEach(function (t) { setTimeout(sweep, t); });
   window.addEventListener('load', sweep);
 })();
+
+/* ---------- وصولية: lang للإنجليزي، alt للصور، تسميات لأزرار التنقل ---------- */
+(function () {
+  function a11y() {
+    var i;
+    var en = document.querySelectorAll('.en, .en-line, [data-lang="en"]');
+    for (i = 0; i < en.length; i++) if (!en[i].getAttribute('lang')) { en[i].setAttribute('lang', 'en'); if (!en[i].getAttribute('dir')) en[i].setAttribute('dir', 'ltr'); }
+
+    var imgs = document.querySelectorAll('img:not([alt])');
+    for (i = 0; i < imgs.length; i++) imgs[i].setAttribute('alt', '');
+
+    var btns = document.querySelectorAll('button:not([aria-label]), a.btn:not([aria-label])');
+    for (i = 0; i < btns.length; i++) {
+      var b = btns[i];
+      if ((b.textContent || '').trim().length) continue;
+      b.setAttribute('aria-label', b.getAttribute('title') || b.getAttribute('data-label') || 'زر');
+    }
+
+    var navs = document.querySelectorAll('#nh-dock, .dock, nav');
+    for (i = 0; i < navs.length; i++) if (!navs[i].getAttribute('role')) navs[i].setAttribute('role', 'navigation');
+
+    var fab = document.querySelector('.ask-fab');
+    if (fab && !fab.getAttribute('aria-label')) fab.setAttribute('aria-label', 'اسأل مسار');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', a11y); else a11y();
+  window.addEventListener('load', a11y);
+  [900, 2200].forEach(function (t) { setTimeout(a11y, t); });
+})();
