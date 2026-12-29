@@ -61,6 +61,17 @@
       { anchor: 'Compare the three gates', src: 'img/infection-l3-6-4.webp',
         cap: 'The three precautions side by side: contact, droplet and airborne, and the PPE each one needs.',
         capAr: 'التلات احتياطات جنب بعض: التلامس والرذاذ والهوا، والمعدات المطلوبة في كل واحدة.' }
+    ],
+    'infection-l5': [
+      { anchor: 'Base camp: what an HAI is', src: 'img/infection-l5-6-4.webp',
+        cap: 'The four healthcare-associated infections this lecture covers: urinary, surgical site, bloodstream and pneumonia.',
+        capAr: 'العدوى الأربعة المرتبطة بالرعاية الصحية اللي المحاضرة بتشرحها: البولية، موقع الجراحة، الدم، والالتهاب الرئوي.' },
+      { anchor: 'Peak 1: CAUTI', src: 'img/infection-l5-11-4.webp',
+        cap: 'The CAUTI prevention bundle: what to check before, during and after a urinary catheter.',
+        capAr: 'حزمة الوقاية من عدوى القسطرة البولية: تعمل إيه قبل وبعد وأثناء القسطرة.' },
+      { anchor: 'Peak 2: CLABSI', src: 'img/infection-l5-15-4.webp',
+        cap: 'Where a central line actually sits: the insertion site and the vessels it reaches.',
+        capAr: 'القسطرة الوريدية المركزية بتمشي فين بالظبط: مكان الإدخال والأوعية اللي بتوصلها.' }
     ]
   };
   var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
