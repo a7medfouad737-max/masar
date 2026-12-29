@@ -1072,3 +1072,35 @@ html[data-skin="sadaf"] .ask-fab.ask-fab{background:#5B3FD9!important;border-col
 html[data-skin="med"] #shead .summ-link span:not(#z),html[data-skin="med"] #shead .gl-link span:not(#z){background:#DCEDE7!important;color:#176B63!important;border-color:#BFDCD4!important}
 html[data-skin="atlas"] #shead .summ-link span:not(#z),html[data-skin="atlas"] #shead .gl-link span:not(#z){background:#E6F4F0!important;color:#0B6E5F!important;border-color:#CFE3DE!important}
 html[data-skin="sadaf"] #shead .summ-link span:not(#z),html[data-skin="sadaf"] #shead .gl-link span:not(#z){background:#EDE9FF!important;color:#5B3FD9!important;border-color:#DED3FF!important}
+
+/* ---------- ٤٥) تحسينات التصميم المعتمدة (١ قص البحث · ٢ التوست · ٤ المسافة السفلية · ٦ الحواف والظلال · ٨ الخلفية والكروت · ٩ مسافة كارت المحاضرة · ١٠ الانتقالات) ---------- */
+
+/* ١) أيقونة البحث ميتقصّش عليها النص */
+.nh .a-search{gap:12px!important;padding:13px 16px!important}
+.nh .a-search>svg{flex:0 0 auto!important;display:block!important}
+.nh .a-search input{min-width:0!important;padding-inline:2px!important}
+.nh .a-search kbd,.nh .a-search .a-mic{flex:0 0 auto!important}
+
+/* ٢) توست «نزل درس جديد» ينزل تحت شريط وضع التجربة */
+#swToast.sw-toast,.sw-toast{top:calc(env(safe-area-inset-top) + 104px)!important;z-index:58!important}
+
+/* ٤) مسافة سفلية موحّدة — آخر كارت ميتغطاش تحت شريط التنقل */
+html[data-look="nabd"] body[data-page="home"] .wrap{padding-bottom:calc(124px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="subject"] .wrap,
+html[data-look="nabd"] body[data-page="catalog"] .wrap{padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
+
+/* ٦) توحيد الحواف والظلال */
+.nh .a-tile,.card,.lec,.sb-c,.exam-card,.mgroup,.qtop,.lh-card{border-radius:16px!important}
+.nh .a-ico,.nh .a-chip,.sh-chip,.tabs button,.lec .s{border-radius:12px!important}
+.nh .a-tile,.card,.lec,.sb-c,.exam-card,.mgroup{box-shadow:0 1px 2px rgba(45,35,110,.06)!important}
+
+/* ٨) خلفية الصفحة #F8F9FA والكروت أبيض صريح */
+html[data-look="nabd"] body[data-page="home"],.nh{background:#F8F9FA!important}
+.nh .a-tile,.card,.lec,.sb-c,.exam-card,.mgroup{background:#FFFFFF!important}
+
+/* ٩) مسافة أفقية أكبر جوه بطاقة المحاضرة */
+.a-hero{padding-left:20px!important;padding-right:20px!important}
+
+/* ١٠) انتقالات .15s على الأزرار والكروت */
+a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:background-color .15s ease,color .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease!important}
+@media (prefers-reduced-motion: reduce){a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:none!important}}
