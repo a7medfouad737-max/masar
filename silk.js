@@ -135,3 +135,38 @@
     if (k === 'med' || k === 'atlas' || k === 'sadaf') document.documentElement.setAttribute('data-skin', k);
   } catch (e) {}
 })();
+
+/* ---- الرؤى: توحيد أي بنفسجي متبقي على بالِت الرؤية ---- */
+(function () {
+  var T = { med:{bg:'#DCEDE7',fg:'#176B63'}, atlas:{bg:'#E6F4F0',fg:'#0B6E5F'}, sadaf:{bg:'#EDE9FF',fg:'#5B3FD9'} };
+  function parse(v){var m=v&&v.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);return m?[+m[1],+m[2],+m[3]]:null;}
+  function kind(rgb){
+    var r=rgb[0],g=rgb[1],b=rgb[2];
+    if(b<110) return 0;
+    if(b-g<25) return 0;
+    if(r>g+12) return 0;
+    var l=(r+g+b)/3;
+    if(l>233) return 1;
+    if(l<160) return 2;
+    return 0;
+  }
+  function sweep(){
+    var sk=document.documentElement.getAttribute('data-skin');
+    if(!sk||!T[sk]) return;
+    var t=T[sk];
+    var els=document.querySelectorAll('body *');
+    for(var i=0;i<els.length;i++){
+      var el=els[i];
+      if(el===document.querySelector('.a-hero')||el.closest('.a-hero')) continue;
+      var cs=getComputedStyle(el);
+      var bg=parse(cs.backgroundColor);
+      if(bg&&kind(bg)===1) el.style.setProperty('background',t.bg,'important');
+      var col=parse(cs.color);
+      if(col&&kind(col)===2) el.style.setProperty('color',t.fg,'important');
+      var bd=parse(cs.borderColor);
+      if(bd&&kind(bd)===1) el.style.setProperty('border-color',t.bg,'important');
+    }
+  }
+  [600,1500,3000,5000].forEach(function (t) { setTimeout(sweep, t); });
+  window.addEventListener('load', sweep);
+})();

@@ -1051,3 +1051,19 @@ html[data-skin="atlas"] body[data-page] .sh-chip{background:#E6F4F0!important;bo
 html[data-skin="atlas"] .summ-link span,html[data-skin="atlas"] .gl-link span{background:#E6F4F0!important;color:#0B6E5F!important}
 html[data-skin="sadaf"] body[data-page] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
 html[data-skin="sadaf"] .summ-link span,html[data-skin="sadaf"] .gl-link span{background:#EDE9FF!important;color:#5B3FD9!important}
+
+/* ---------- ٤٣) زر «اسأل مسار» العايم: بيضاوي مكتوب عليه بالنص في كل الرؤى ---------- */
+html[data-look] .ask-fab.ask-fab,html body .ask-fab.ask-fab{
+  width:auto!important;min-width:0!important;max-width:none!important;
+  height:48px!important;min-height:48px!important;padding:0 18px!important;
+  border-radius:999px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  font-size:13px!important;font-weight:800!important;line-height:1!important;
+  font-family:var(--silk-font-body)!important;
+  background:#FFFFFF!important;border:1px solid #CFC4FF!important;color:#5B45F0!important;
+  box-shadow:0 16px 32px -20px rgba(74,54,224,.35)!important;
+}
+html body .ask-fab.ask-fab::after{content:none!important;display:none!important}
+html body .ask-fab.ask-fab b{display:none!important}
+html[data-skin="med"] .ask-fab.ask-fab{background:#176B63!important;border-color:#176B63!important;color:#fff!important}
+html[data-skin="atlas"] .ask-fab.ask-fab{background:#FFFFFF!important;border:1px solid #0B6E5F!important;color:#0B6E5F!important;box-shadow:none!important}
+html[data-skin="sadaf"] .ask-fab.ask-fab{background:#5B3FD9!important;border-color:#5B3FD9!important;color:#fff!important}
