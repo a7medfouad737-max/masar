@@ -1156,7 +1156,7 @@ body.bg-off .bgfx{display:none}
 
 /* ---------- ٤٨) شريطان عائمان + ستارة تدرّج + شرح متصل ---------- */
 html[data-look="nabd"] .hdr{
-  top:12px!important;left:12px!important;right:12px!important;height:56px!important;
+  top:12px!important;min-height:56px!important;left:12px!important;right:12px!important;height:56px!important;
   border-radius:18px!important;border:1px solid #E7E5F2!important;
   background:rgba(255,255,255,.88)!important;-webkit-backdrop-filter:blur(16px)!important;backdrop-filter:blur(16px)!important;
   box-shadow:0 10px 26px -14px rgba(30,20,80,.26)!important;padding:10px 14px!important;
@@ -1168,9 +1168,9 @@ html[data-look="nabd"] #nh-dock{bottom:12px!important;left:12px!important;right:
 html body .wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
 html[data-look="nabd"] body[data-page="home"] .wrap{padding-bottom:calc(116px + env(safe-area-inset-bottom))!important}
 
-.scrim{position:fixed;left:0;right:0;pointer-events:none;z-index:50}
-.scrim-t{top:0;height:calc(84px + env(safe-area-inset-top));background:linear-gradient(to bottom,#F8F9FA 0%,rgba(248,249,250,.94) 42%,rgba(248,249,250,0) 100%)}
-.scrim-b{bottom:0;height:calc(108px + env(safe-area-inset-bottom));background:linear-gradient(to top,#F8F9FA 0%,rgba(248,249,250,.94) 42%,rgba(248,249,250,0) 100%)}
+.msk-t,.msk-b{position:fixed;left:0;right:0;pointer-events:none;z-index:50;opacity:1!important;display:block!important}
+.msk-t{top:0;height:calc(84px + env(safe-area-inset-top));background:linear-gradient(to bottom,#F8F9FA 0%,rgba(248,249,250,.94) 42%,rgba(248,249,250,0) 100%)}
+.msk-b{bottom:0;height:calc(108px + env(safe-area-inset-bottom));background:linear-gradient(to top,#F8F9FA 0%,rgba(248,249,250,.94) 42%,rgba(248,249,250,0) 100%)}
 
 #lbody .sdt,#lbody .pt-en,#lbody .pt-ar,#lbody .stop-block,#lbody .reading>section{
   background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;
