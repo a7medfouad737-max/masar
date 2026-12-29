@@ -58,14 +58,14 @@
     + '</div>';
 
   body.innerHTML = '<div class="kc-card" id="kcCard">'
-    + '<div class="kc-brand"><span>مسار · MASAR</span><span>' + ar(pct) + '٪ من المنهج</span></div>'
+    + '<div class="kc-brand"><span>مسار · MASAR</span><span>من المنهج <bdi dir="rtl">' + ar(pct) + '٪</bdi></span></div>'
     + '<div class="kc-name">' + esc(name) + '</div>'
     + '<div class="kc-date">' + esc(dateStr) + '</div>'
     + '<div class="kc-big"><b>' + ar(done) + '</b><span>محاضرة خلّصتها من ' + ar(total) + '</span></div>'
     + '<div class="kc-grid">'
     + '<div class="kc-cell"><i>سلسلة الأيام</i><b>' + ar(st) + ' يوم</b></div>'
     + '<div class="kc-cell"><i>كويزات خلّصتها</i><b>' + ar(quizN) + '</b></div>'
-    + '<div class="kc-cell"><i>متوسط الكويزات</i><b>' + ar(avg) + '٪</b></div>'
+    + '<div class="kc-cell"><i>متوسط الكويزات</i><b><bdi dir="rtl">' + ar(avg) + '٪</bdi></b></div>'
     + '<div class="kc-cell"><i>بطاقات مذاكرة</i><b>' + ar(cs) + '</b></div>'
     + '</div>'
     + '<div class="kc-foot">' + (mins ? ar(mins) + ' دقيقة تركيز · ' : '') + 'اتحسبت من نشاطك على مسار.</div>'
