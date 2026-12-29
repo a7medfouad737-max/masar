@@ -14,6 +14,12 @@ html body[data-page="settings"],html body[data-page="profile"]{
   color:#221D4D;
 }
 .sa-wrap{max-width:520px;margin:0 auto;padding:6px 16px 116px}
+/* مسافة تحت أكبر من البار السفلي (70px + 14px) + منطقة الأمان، عشان آخر عنصر مايتغطاش */
+html body[data-page="settings"] .sa-wrap,html body[data-page="profile"] .sa-wrap,
+html[data-look="nabd"] body[data-page="settings"] .wrap.sa-wrap,
+html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
+  padding:6px 16px calc(112px + env(safe-area-inset-bottom))!important}
+
 .sa-wrap *{box-sizing:border-box}
 
 /* ---------- الهيدر العلوي الصغير داخل الصفحة ---------- */
