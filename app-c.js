@@ -1586,10 +1586,10 @@
         ${ranked.map((r, i) => {
           const f = fileById(r.id); const s = f ? subj(f.subject) : null;
           return `<a class="mst-rank-row" href="lesson.html?subject=${f ? f.subject : ''}&id=${r.id}" style="display:block;padding:11px 12px;border-top:1px solid var(--line);text-decoration:none;color:inherit">
-            <div style="display:flex;align-items:baseline;gap:8px">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">
               <span style="font-weight:800;color:var(--ink-soft)">${ar(i + 1)}</span>
-              <span style="flex:1;min-width:0;font-weight:700;line-height:1.4">${f ? f.title : r.id}</span>
-              <span style="font-size:12px;font-weight:700;color:var(--terra,#c1543a);white-space:nowrap">${mcount(r.n)}</span>
+              <span style="flex:1 1 55%;min-width:0;font-weight:700;line-height:1.4">${f ? f.title : r.id}</span>
+              <span style="font-size:12px;font-weight:700;color:var(--terra,#c1543a);white-space:nowrap;margin-inline-start:auto">${mcount(r.n)}</span>
             </div>
             ${s ? `<div style="margin:5px 0 0 20px"><span class="chip">${s.name}</span></div>` : ''}
           </a>`;
