@@ -1,138 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#23235B">
-<title>جدول الامتحانات · مسار</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>الامتحانات · مسار</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="styles.css?v=87">
-<link rel="stylesheet" href="styles-c.css?v=25">
-<link rel="stylesheet" href="phase56.css?v=1">
-<link rel="stylesheet" href="auth.css?v=4">
-<link rel="stylesheet" href="styles-nabd.css?v=21">
-<link rel="stylesheet" href="exams.css?v=1">
-<script src="looks.js?v=4"></script>
-<script src="prefs.js?v=2"></script>
-<link rel="stylesheet" href="nabd-chrome.css?v=2">
-<link rel="stylesheet" href="styles-nabd-shell.css?v=1">
-<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
-<link rel="stylesheet" href="styles-ask-label.css?v=3">
-<link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=55">
-<script src="silk.js?v=34" defer></script>
+<link rel="stylesheet" href="ds/tokens.css?v=3">
+<link rel="stylesheet" href="ds/fonts.css?v=1">
+<link rel="stylesheet" href="ds/base.css?v=1">
+<link rel="stylesheet" href="ds/layout.css?v=2">
+<link rel="stylesheet" href="ds/clay.css?v=1">
 </head>
-<body data-page="exams">
-<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
-<div class="wrap">
-  <section id="xhead"></section>
-  <section id="xbody"></section>
-  <div id="xfoot"></div>
-</div>
+<body class="clay">
+
+<main class="mag">
+
+  <header class="hb">
+    <span class="dots"></span>
+    <div class="in" style="margin-top:0">
+      <div style="display:flex;align-items:baseline;gap:9px;white-space:nowrap">
+        <span id="bigN" style="font-family:var(--f-head);font-size:44px;font-weight:600;letter-spacing:-2px;line-height:1">…</span>
+        <span id="bigL" style="font-size:12.5px;color:rgba(255,255,255,.9)">…</span>
+      </div>
+      <div id="bigSub" style="font-size:11.5px;color:rgba(255,255,255,.76);margin-top:6px">…</div>
+    </div>
+  </header>
+
+  <div class="sect">
+    <div class="sect-h"><h2>جدول الامتحانات</h2><span id="count"></span></div>
+    <div id="list"></div>
+  </div>
+
+  <div class="soft" id="ready">
+    <div class="sh"><b id="rTitle">استعدادك</b><span id="rPct">…</span></div>
+    <div class="pbar"><i id="rBar" style="width:0%;background:var(--c-primary)"></i></div>
+    <div class="sgrid" id="rGrid"></div>
+  </div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:12px">
+    <div class="bt">
+      <div class="tx"><h3 id="ctaT">ذاكر للامتحان الجاي</h3><p id="ctaP">…</p></div>
+      <button class="cbtn" type="button" id="cta">ابدأ</button>
+    </div>
+  </div>
+
+</main>
+
+<script src="ds/nav.js?v=3"></script>
+<script src="ds/icons.js?v=2"></script>
+<script src="ds/layout.js?v=2" data-title="الامتحانات" data-sub="الجدول الرسمي · توقيت مصر" data-back="1" data-active="book" data-right="calendar"></script>
+
 <script src="exams.js?v=1"></script>
-<script src="data.js?v=98"></script>
+<script src="data.js?v=102"></script>
 <script src="suborder.js?v=1"></script>
-<script src="firebase-config.js"></script>
-<script src="auth.js?v=12"></script>
-<script src="ask-key.js?v=1"></script>
-<script src="app-c.js?v=89"></script>
-<script src="notify.js?v=2"></script>
+
 <script>
 (function () {
   'use strict';
-  var E = (window.MASAR_EXAMS || []).slice().sort(function (a, b) { return MASAR_EXAM_START(a) - MASAR_EXAM_START(b); });
-  var subj = function (id) { return (window.SUBJECTS || []).filter(function (s) { return s.id === id; })[0] || { name: '', color: '#D9553A' }; };
-  var AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
-  var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); };
-  var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var SUBS = window.SUBJECTS || [];
+  var FILES = window.FILES || [];
+  var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  var DAY = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
 
-  /* كل حاجة بتتقرا من نص التاريخ نفسه (بتوقيت مصر) مش من ساعة الجهاز */
-  function isoDay(iso) {
-    var p = iso.slice(0, 10).split('-');
-    return AR[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()];
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }
+  var DONE = S.done || {};
+
+  function hhmm(d) { return AR((d.getHours() < 10 ? '0' : '') + d.getHours() + ':' + (d.getMinutes() < 10 ? '0' : '') + d.getMinutes()); }
+
+  var now = new Date();
+  var list = SUBS.map(function (s) {
+    var st = new Date(s.exam), en = new Date(s.examEnd || s.exam);
+    var left = st - now;
+    return { s: s, st: st, en: en, left: left, past: left <= 0 };
+  }).sort(function (a, b) { return a.st - b.st; });
+
+  var next = list.filter(function (x) { return !x.past; })[0] || null;
+
+  /* ---------- الهيدر ---------- */
+  var bigN = document.getElementById('bigN'), bigL = document.getElementById('bigL'), bigSub = document.getElementById('bigSub');
+  if (next) {
+    var d = Math.ceil(next.left / 86400000);
+    bigN.textContent = AR(d);
+    bigL.innerHTML = 'يوم على امتحان <b style="font-weight:600">' + next.s.name + '</b>';
+    bigSub.textContent = DAY[next.st.getDay()] + ' ' + AR(next.st.getDate()) + ' ' + MON[next.st.getMonth()] + ' · ' + hhmm(next.st) + ' – ' + hhmm(next.en);
+  } else {
+    bigN.textContent = '✓'; bigL.textContent = 'خلصت امتحانات الترم';
+    bigSub.textContent = 'استعد للترم الجاي';
   }
-  function dateText(iso) {
-    var p = iso.slice(0, 10).split('-');
-    return isoDay(iso) + ' ' + ar(+p[2]) + '/' + ar(+p[1]) + '/' + ar(+p[0]);
-  }
-  function hm(iso) { return iso.slice(11, 16); }
 
-  var head = document.getElementById('xhead');
-  var body = document.getElementById('xbody');
-  var foot = document.getElementById('xfoot');
-
-  if (!E.length) {
-    body.innerHTML = '<div class="x-empty">مفيش جدول امتحانات محمّل.</div>';
-    if (window.footerHTML) foot.innerHTML = window.footerHTML();
-    return;
+  /* ---------- الجدول ---------- */
+  function leftText(x) {
+    if (x.past) return 'خلص';
+    var ms = x.left, dd = Math.floor(ms / 86400000), hh = Math.floor((ms % 86400000) / 3600000);
+    if (dd > 0) return 'فاضل ' + AR(dd) + ' يوم' + (hh ? ' و' + AR(hh) + ' ساعة' : '');
+    if (hh > 0) return 'فاضل ' + AR(hh) + ' ساعة';
+    return 'فاضل ' + AR(Math.max(1, Math.floor(ms / 60000))) + ' دقيقة';
   }
 
-  var next = window.MASAR_NEXT_EXAM ? window.MASAR_NEXT_EXAM() : E[0];
-  var ns = next ? MASAR_EXAM_START(next) : 0;
+  document.getElementById('count').textContent = AR(list.length) + ' امتحان';
+  document.getElementById('list').innerHTML = list.map(function (x, i) {
+    var near = next && x.s.id === next.s.id;
+    var col = x.past ? '#8A90A8' : (near ? 'var(--c-coral)' : '#6B7390');
+    return '<div class="lrow" style="cursor:pointer" data-sub="' + x.s.id + '">'
+      + '<span class="ix num">' + AR(i + 1) + '</span>'
+      + '<div class="tx"><b dir="ltr" style="text-align:right">' + x.s.name + '</b>'
+      + '<small>' + DAY[x.st.getDay()] + ' ' + AR(x.st.getDate()) + ' ' + MON[x.st.getMonth()] + ' · ' + hhmm(x.st) + ' – ' + hhmm(x.en)
+      + ' · <span style="color:' + col + ';font-weight:600">' + leftText(x) + '</span></small></div>'
+      + (near ? '<span class="pill" style="background:var(--c-coral)14;color:var(--c-coral)">الأقرب</span>' : '')
+      + '</div>';
+  }).join('');
 
-  head.innerHTML = '<div class="x-wrap">' +
-    '<a class="back" href="index.html">→ الرئيسية</a>' +
-    '<div class="x-hero">' +
-      '<p class="x-kick">الامتحان الجاي</p>' +
-      '<h1 class="x-h1">' + (next ? next.name : 'خلص جدول الامتحانات') + '</h1>' +
-      '<p class="x-sub">' + (next ? dateText(next.start) + ' · ' + hm(next.start) + '–' + hm(next.end) + ' بتوقيت مصر' : '') + '</p>' +
-      '<div class="x-clock" id="xclock">' +
-        '<div class="x-unit"><b id="xd">—</b><span>يوم</span></div>' +
-        '<div class="x-unit"><b id="xh">—</b><span>ساعة</span></div>' +
-        '<div class="x-unit"><b id="xm">—</b><span>دقيقة</span></div>' +
-        '<div class="x-unit"><b id="xs">—</b><span>ثانية</span></div>' +
-      '</div>' +
-      (next ? '<div class="x-meta"><span class="x-code">' + next.code + '</span><span>العدّاد بيتحسب على توقيت مصر</span></div>' : '') +
-    '</div></div>';
+  document.getElementById('list').addEventListener('click', function (e) {
+    var r = e.target.closest('.lrow'); if (!r) return;
+    location.href = 'subject.html?subject=' + encodeURIComponent(r.getAttribute('data-sub'));
+  });
 
-  body.innerHTML = '<div class="x-wrap"><div class="x-list">' + E.map(function (e) {
-    var s = subj(e.subject), st = MASAR_EXAM_START(e), en = MASAR_EXAM_END(e);
-    return '<a class="x-item" href="subject.html?subject=' + e.subject + '">' +
-      '<span class="x-dot" style="background:' + (s.color || '#D9553A') + '"></span>' +
-      '<span class="x-b">' +
-        '<p class="x-n">' + e.name + '<small>' + (s.name && s.name !== e.name ? s.name + ' · ' : '') + e.code + '</small></p>' +
-        '<span class="x-when"><span>' + dateText(e.start) + '</span><span class="x-time">' + hm(e.start) + ' – ' + hm(e.end) + '</span></span>' +
-        '<span class="x-left" data-start="' + st + '" data-end="' + en + '">…</span>' +
-      '</span></a>';
-  }).join('') + '</div>' +
-  '<p class="x-note">الجدول ده هو المرجع — كل المواعيد بتوقيت مصر (UTC+2).</p></div>';
-
-  if (window.footerHTML) foot.innerHTML = window.footerHTML();
-
-  var elD = document.getElementById('xd'), elH = document.getElementById('xh'),
-      elM = document.getElementById('xm'), elS = document.getElementById('xs');
-  var rows = Array.prototype.slice.call(document.querySelectorAll('.x-left[data-start]'));
-
-  function tick() {
-    var now = Date.now();
-    if (elD && ns) {
-      var p = MASAR_SPLIT(ns - now);
-      elD.textContent = ar(p.d); elH.textContent = ar(p.h); elM.textContent = ar(p.m); elS.textContent = ar(p.s);
-    }
-    rows.forEach(function (r) {
-      var st = +r.getAttribute('data-start'), en = +r.getAttribute('data-end');
-      r.classList.remove('done', 'soon');
-      if (now >= en) { r.textContent = 'خلص'; r.classList.add('done'); return; }
-      if (now >= st) { r.textContent = 'شغال دلوقتي'; r.classList.add('soon'); return; }
-      var p = MASAR_SPLIT(st - now);
-      r.textContent = p.d > 0 ? ('باقي ' + ar(p.d) + ' يوم و' + ar(p.h) + ' ساعة')
-        : ('باقي ' + ar(p.h) + ' ساعة و' + ar(p.m) + ' دقيقة');
-      if (p.d === 0 && p.h <= 6) r.classList.add('soon');
-    });
+  /* ---------- الاستعداد ---------- */
+  if (next) {
+    var mine = FILES.filter(function (f) { return f.subject === next.s.id && f.part === 'lectures'; });
+    var doneN = mine.filter(function (f) { return DONE[f.id]; }).length;
+    var pct = mine.length ? Math.round(doneN / mine.length * 100) : 0;
+    document.getElementById('rTitle').textContent = 'استعدادك لامتحان ' + next.s.name;
+    document.getElementById('rPct').textContent = AR(pct) + '٪';
+    document.getElementById('rBar').style.width = pct + '%';
+    document.getElementById('rGrid').innerHTML =
+      '<div><b>' + AR(mine.length - doneN) + '</b><span>محاضرات فاضلة</span></div>'
+      + '<div><b>' + AR((window.MASAR_QBANK ? Object.keys(window.MASAR_QBANK).filter(function (k) { return k.indexOf(next.s.id + '-') === 0; }).reduce(function (a, k) { return a + window.MASAR_QBANK[k].length; }, 0) : 0)) + '</b><span>سؤال في البنك</span></div>'
+      + '<div><b>' + AR(pct) + '٪</b><span>خلّصت</span></div>';
+    document.getElementById('ctaT').textContent = 'ذاكر للامتحان الجاي';
+    document.getElementById('ctaP').textContent = AR(mine.length - doneN) + ' محاضرة ' + next.s.name + ' فاضلة';
+    document.getElementById('cta').onclick = function () { location.href = 'subject.html?subject=' + encodeURIComponent(next.s.id); };
+  } else {
+    document.getElementById('ready').style.display = 'none';
+    document.getElementById('ctaT').textContent = 'راجع اللي خلصته';
+    document.getElementById('ctaP').textContent = 'كل الامتحانات خلصت';
+    document.getElementById('cta').onclick = function () { location.href = 'progress.html'; };
   }
-  tick();
-  setInterval(tick, 1000);
 })();
 </script>
-<script src="nabd-chrome.js?v=11"></script>
-<script src="nabd-shell.js?v=1"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
+
+<script src="qbank.js?v=1"></script>
 </body>
 </html>

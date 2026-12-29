@@ -1,54 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#23235B">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
 <title>تقدّمك وشاراتك · مسار</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="styles.css?v=87">
-<link rel="stylesheet" href="styles-c.css?v=25">
-<link rel="stylesheet" href="phase56.css?v=1">
-<link rel="stylesheet" href="exams.css?v=1">
-<link rel="stylesheet" href="auth.css?v=4">
-<script src="looks.js?v=4"></script>
-<script src="prefs.js?v=2"></script>
-<link rel="stylesheet" href="styles-nabd.css?v=21">
-<link rel="stylesheet" href="styles-nabd-legacy.css?v=2">
-<link rel="stylesheet" href="nabd-chrome.css?v=2">
-<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
-<link rel="stylesheet" href="styles-ask-label.css?v=3">
-<link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=55">
-<script src="silk.js?v=34" defer></script>
+<link rel="stylesheet" href="ds/tokens.css?v=3">
+<link rel="stylesheet" href="ds/fonts.css?v=1">
+<link rel="stylesheet" href="ds/base.css?v=1">
+<link rel="stylesheet" href="ds/layout.css?v=2">
+<link rel="stylesheet" href="ds/clay.css?v=1">
 </head>
-<body data-page="progress">
-<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
-<div class="wrap">
-  <section id="phead"></section>
-  <div id="pbody"></div>
-</div>
+<body class="clay">
+
+<main class="mag">
+
+  <header class="hb">
+    <span class="dots"></span>
+    <h1 id="h1" style="display:flex;align-items:baseline;gap:8px;margin-top:0">… <span id="h1s" style="font-size:14px;font-weight:500;color:rgba(255,255,255,.82)"></span></h1>
+    <div class="in">
+      <div class="bar"><i id="topBar" style="width:0%"></i></div>
+      <div style="display:flex;justify-content:space-between;margin-top:7px;font-size:10.5px;color:rgba(255,255,255,.82)">
+        <span id="pctTxt">…</span><span id="leftTxt">…</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="chips4" id="chips"></div>
+
+  <div class="sect">
+    <div class="sect-h"><h2>تقدّمك في المواد</h2><span id="subsN"></span></div>
+    <div id="subs"></div>
+  </div>
+
+  <div class="bd mintt" style="margin-top:14px">
+    <div class="bt">
+      <div class="tx"><h3 style="color:var(--c-mint)" id="streakT">…</h3><p style="color:#3F7F6C" id="streakP">…</p></div>
+      <span style="width:38px;height:38px;border-radius:13px;background:var(--c-mint);color:#fff;display:grid;place-items:center;flex:none" id="flame"></span>
+    </div>
+  </div>
+
+  <div class="sect" style="margin-top:18px">
+    <div class="sect-h"><h2>آخر ما فتحته</h2><span id="recentN"></span></div>
+    <div id="recent"></div>
+  </div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:12px">
+    <div class="bt">
+      <div class="tx"><h3>كمّل من حيث ما وقفت</h3><p id="ctaP">…</p></div>
+      <button class="cbtn" type="button" onclick="location.href='catalog.html'">المواد</button>
+    </div>
+  </div>
+
+</main>
+
+<script src="ds/nav.js?v=3"></script>
+<script src="ds/icons.js?v=2"></script>
+<script src="ds/layout.js?v=2" data-title="تقدّمك" data-sub="الترم الأول · ٢٠٢٦/٢٠٢٧" data-back="1" data-active="user" data-right="chart"></script>
+
 <script src="exams.js?v=1"></script>
-<script src="data.js?v=98"></script>
+<script src="data.js?v=102"></script>
 <script src="suborder.js?v=1"></script>
-<script src="firebase-config.js"></script>
-<script src="auth.js?v=12"></script>
-<script src="ask-key.js?v=1"></script>
-<script src="app-c.js?v=89"></script>
-<script src="notify.js?v=2"></script>
-<script src="phase4.js?v=2"></script>
-<script src="phase5.js?v=2"></script>
-<script src="phase6.js?v=4"></script>
-<script src="progress-chart.js?v=6"></script>
-<script src="nabd-legacy.js?v=1"></script>
-<script src="nabd-chrome.js?v=11"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="glossary-data.js?v=1"></script>
+<script src="mindmaps-data.js?v=1"></script>
+<script src="summaries-data.js?v=9"></script>
+
+<script>
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var SUBS = window.SUBJECTS || [];
+  var FILES = window.FILES || [];
+  var TERMS = window.MASAR_TERMS || [];
+  var MM = window.MASAR_MM || {};
+  var SUMM = window.MASAR_SUMM || {};
+
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }
+  var DONE = S.done || {};
+  var OPENED = S.opened || {};
+
+  var LECT = FILES.filter(function (f) { return f.part === 'lectures'; });
+  var doneN = LECT.filter(function (f) { return DONE[f.id]; }).length;
+  var total = LECT.length || 1;
+  var pct = Math.round(doneN / total * 100);
+
+  document.getElementById('h1').innerHTML = AR(doneN) +
+    ' <span style="font-size:14px;font-weight:500;color:rgba(255,255,255,.82)">من ' + AR(total) + ' محاضرة</span>';
+  document.getElementById('topBar').style.width = pct + '%';
+  document.getElementById('pctTxt').textContent = 'خلصت ' + AR(pct) + '٪ من المنهج';
+  document.getElementById('leftTxt').textContent = 'فاضل ' + AR(total - doneN) + ' محاضرة';
+
+  /* ---------- الأرقام ---------- */
+  document.getElementById('chips').innerHTML = [
+    ['cards', '#D9468B', '#FCE8F1', TERMS.length, 'كارد'],
+    ['layers', '#6D4DF2', '#EFEBFE', Object.keys(MM).length, 'خريطة'],
+    ['file', '#12A47C', '#E3F7F0', Object.keys(SUMM).length, 'ملخص'],
+    ['doc', '#2E8BFF', '#E8F1FE', LECT.length, 'محاضرة']
+  ].map(function (c) {
+    return '<div class="chip4" style="background:linear-gradient(160deg,' + c[2] + ' 0%,#fff 150%)">'
+      + '<span class="ci" style="color:' + c[1] + '">' + MasarIcons.get(c[0], 14) + '</span>'
+      + '<b class="n" style="color:' + c[1] + '">' + AR(c[3]) + '</b><span class="l">' + c[4] + '</span></div>';
+  }).join('');
+
+  /* ---------- المواد ---------- */
+  document.getElementById('subsN').textContent = AR(SUBS.length) + ' مواد';
+  document.getElementById('subs').innerHTML = SUBS.map(function (s) {
+    var mine = LECT.filter(function (f) { return f.subject === s.id; });
+    var d = mine.filter(function (f) { return DONE[f.id]; }).length;
+    var p = mine.length ? Math.round(d / mine.length * 100) : 0;
+    var col = s.color || '#2C3790';
+    return '<div class="lrow" style="align-items:flex-start;flex-direction:column;gap:0">'
+      + '<div style="display:flex;align-items:baseline;gap:8px;width:100%">'
+      + '<b style="direction:ltr;text-align:right">' + s.name + '</b>'
+      + '<span style="font-size:10.5px;color:var(--c-ink-soft)">' + AR(mine.length) + ' محاضرة</span>'
+      + '<span style="margin-inline-start:auto;font-size:11.5px;font-weight:600;color:' + col + ';font-variant-numeric:tabular-nums">' + AR(p) + '٪</span></div>'
+      + '<div class="pbar" style="width:100%"><i style="width:' + p + '%;background:' + col + '"></i></div></div>';
+  }).join('');
+
+  /* ---------- السلسلة ---------- */
+  function dayKey(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  var visits = (S.visits || []).slice().sort();
+  var streak = 0, cur = new Date();
+  while (visits.indexOf(dayKey(cur)) > -1) { streak++; cur.setDate(cur.getDate() - 1); }
+  document.getElementById('streakT').textContent = streak ? AR(streak) + (streak === 1 ? ' يوم متتابع' : ' يوم ورا بعض') : 'ابدأ سلسلتك النهاردة';
+  document.getElementById('streakP').textContent = streak ? 'أطول سلسلة ليك · النهاردة رقم ' + AR(streak) : 'افتح محاضرة واحدة وابدأ';
+  document.getElementById('flame').innerHTML = MasarIcons.get('flame', 20);
+
+  /* ---------- آخر ما فتحته ---------- */
+  var recent = Object.keys(OPENED).map(function (id) {
+    var f = LECT.filter(function (x) { return x.id === id; })[0];
+    return f ? { f: f, t: OPENED[id] } : null;
+  }).filter(Boolean).sort(function (a, b) { return b.t - a.t; }).slice(0, 5);
+
+  document.getElementById('recentN').textContent = recent.length ? AR(recent.length) : '';
+  document.getElementById('recent').innerHTML = recent.length
+    ? recent.map(function (r) {
+        var sub = SUBS.filter(function (s) { return s.id === r.f.subject; })[0] || {};
+        return '<a class="lrow" href="lesson.html?subject=' + encodeURIComponent(r.f.subject) + '&id=' + encodeURIComponent(r.f.id) + '" style="text-decoration:none;color:inherit">'
+          + '<span class="ix" style="width:24px;color:var(--c-primary)">' + MasarIcons.get('play', 14) + '</span>'
+          + '<div class="tx"><b>' + r.f.title + '</b><small>' + (sub.name || r.f.subject) + '</small></div>'
+          + '<span class="chev">' + MasarIcons.get('chevL', 15) + '</span></a>';
+      }).join('')
+    : '<div style="padding:14px 0;font-size:12.5px;color:var(--c-ink-soft)">لسه مفتحتش محاضرة</div>';
+
+  var lastF = recent[0] ? recent[0].f : (LECT.filter(function (f) { return !DONE[f.id]; })[0] || LECT[0]);
+  document.getElementById('ctaP').textContent = lastF ? lastF.title : 'اختار مادة وابدأ';
+  document.querySelector('.bd.act .cbtn').onclick = function () {
+    if (lastF) location.href = 'lesson.html?subject=' + encodeURIComponent(lastF.subject) + '&id=' + encodeURIComponent(lastF.id);
+    else location.href = 'catalog.html';
+  };
+})();
+</script>
+
 </body>
 </html>

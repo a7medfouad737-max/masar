@@ -274,3 +274,20 @@ body.clay{padding-top:0;padding-bottom:0;background:var(--c-bg);color:var(--c-in
   .mag>.wrap{max-width:var(--max-w);margin-inline:auto}
   .read p{font-size:13.5px}
 }
+
+/* ---------- الرئيسية: الهيرو ---------- */
+.b1 .hero2{display:flex;align-items:flex-end;gap:8px;margin-top:10px;position:relative}
+.b1 .hero2 .hcopy{flex:1;min-width:0}
+.b1 h1{font-size:21px;font-weight:600;letter-spacing:-.4px;margin:0}
+.b1 .cd{display:flex;align-items:center;gap:11px;margin-top:8px}
+.b1 .cdn{display:flex;flex-direction:column;line-height:.9;flex:none;align-items:center}
+.b1 #cdN{font-family:var(--f-head);font-size:52px;font-weight:600;letter-spacing:-2.5px;text-shadow:0 6px 14px rgba(10,14,40,.35);font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.b1 #cdL{font-size:11.5px;color:rgba(255,255,255,.82);margin-top:4px;letter-spacing:.3px}
+.b1 #cdT{font-size:12.5px;color:rgba(255,255,255,.94);line-height:1.7}
+.b1 #cdT b{background:rgba(255,255,255,.16);border-radius:8px;padding:1px 6px;font-weight:600}
+.b1 .art{width:92px;height:84px;flex:none;margin-inline-start:-6px;margin-bottom:2px;filter:drop-shadow(0 10px 14px rgba(10,14,40,.35))}
+.b1 .art svg{width:100%;height:100%;display:block}
+.ring2{width:72px;height:72px;flex:none;position:relative;display:grid;place-items:center}
+.ring2 svg{position:absolute;inset:0;width:72px;height:72px;transform:rotate(-90deg);filter:drop-shadow(0 6px 10px rgba(18,164,124,.28))}
+.ring2 span{font-size:12px;font-weight:600;color:var(--c-mint);font-family:var(--f-head)}
+.sc h4{font-family:var(--f-head)}

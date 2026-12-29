@@ -41538,3 +41538,5 @@ const LESSONS = {
  "quiz": []
 }
 };
+/* تصدير للصفحات اللي بتقرا نفس البيانات (بنك الأسئلة، الملخص الصوتي) — المصدر واحد */
+window.SUBJECTS = SUBJECTS; window.FILES = FILES; window.LESSONS = LESSONS;

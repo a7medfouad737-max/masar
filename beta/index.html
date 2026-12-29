@@ -1,109 +1,179 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#23235B">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light only">
 <title>مسار</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="description" content="مسار — موقع أحمد فؤاد الدراسي: محاضرات، سكاشن، أسئلة، كويزات وفلاش كاردز لكل مواد الترم.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="مسار">
-<meta property="og:title" content="مسار">
-<meta property="og:description" content="مسار — موقع أحمد فؤاد الدراسي: محاضرات، سكاشن، أسئلة، كويزات وفلاش كاردز لكل مواد الترم.">
-<meta property="og:url" content="https://a7medfouad737-max.github.io/masar/">
-<meta property="og:image" content="https://a7medfouad737-max.github.io/masar/og-cover.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="مسار">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="مسار">
-<meta name="twitter:description" content="مسار — موقع أحمد فؤاد الدراسي: محاضرات، سكاشن، أسئلة، كويزات وفلاش كاردز لكل مواد الترم.">
-<meta name="twitter:image" content="https://a7medfouad737-max.github.io/masar/og-cover.png">
-<script src="looks.js?v=4"></script>
-<script src="prefs.js?v=2"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="stylesheet" href="styles.css?v=75">
-<link rel="stylesheet" href="styles-c.css?v=31">
-<link rel="stylesheet" href="phase56.css?v=1">
-<link rel="stylesheet" href="exams.css?v=1">
-<link rel="stylesheet" href="auth.css?v=4">
-<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
-<link rel="stylesheet" href="styles-nabd.css?v=21">
-<link rel="stylesheet" href="styles-nabd-home.css?v=14">
-<script src="errlog.js?v=1"></script>
-<link rel="stylesheet" href="nabd-chrome.css?v=2">
-<link rel="stylesheet" href="styles-ask-label.css?v=3">
-<link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="silk.css?v=55">
-<script src="silk.js?v=34" defer></script>
+<meta name="theme-color" content="#2C3790">
+<link rel="stylesheet" href="ds/tokens.css?v=3">
+<link rel="stylesheet" href="ds/fonts.css?v=1">
+<link rel="stylesheet" href="ds/base.css?v=1">
+<link rel="stylesheet" href="ds/layout.css?v=2">
+<link rel="stylesheet" href="ds/clay.css?v=1">
 </head>
-<body data-page="home">
-<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
-<div class="wrap">
+<body class="clay">
 
-  <header class="top">
-    <div class="brand">
-      <span class="mark">م</span>
-      <div>
-        <b>مسار</b>
-        <span class="sub">AHMED FOUAD</span>
+<main class="mag">
+
+  <header class="b1">
+    <span class="dots"></span>
+    <div class="hero2">
+      <div class="hcopy">
+        <h1>أهلًا بيك، أحمد</h1>
+        <div class="cd">
+          <div class="cdn"><span class="num" id="cdN">…</span><span id="cdL"></span></div>
+          <div id="cdT">…</div>
+        </div>
       </div>
+      <div class="art" id="art"></div>
     </div>
-    <a class="iconbtn" href="#q" aria-label="بحث">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    </a>
   </header>
 
-  <section class="hero" id="hero"></section>
+  <div class="chips4" id="chips"></div>
 
-  <div class="searchbox">
-    <label class="field">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="دوّر على محاضرة أو مادة…" autocomplete="off">
-    </label>
-    <div class="results" id="results"></div>
+  <div class="bd mintt">
+    <div class="bt">
+      <div class="tx">
+        <span style="font-size:10px;font-weight:600;color:var(--c-mint);display:flex;align-items:center;gap:4px" id="contK"></span>
+        <h3 id="contT" style="margin-top:5px;direction:ltr;text-align:right;unicode-bidi:isolate">…</h3>
+        <div style="font-size:11px;color:#3F7F6C;margin-top:3px" id="contM">…</div>
+        <button class="btn mint" id="contGo" type="button" style="min-height:36px;margin-top:10px;font-size:11.5px;box-shadow:0 3px 0 var(--c-mint-2)">افتح المحاضرة</button>
+      </div>
+      <div class="ring2" id="ring"></div>
+    </div>
   </div>
 
-  <div class="section-head"><h2>إحصائياتك</h2><span>بيتحدّث لوحده</span></div>
-  <div class="stats" id="stats"></div>
-  <div id="duecard"></div>
+  <div class="sect">
+    <div class="sect-h"><h2>موادك</h2><a href="catalog.html">كل المواد · <bdi class="num" id="subsN"></bdi></a></div>
+  </div>
+  <div class="strip" id="strip"></div>
 
-  <div class="section-head"><h2>مسار النهاردة</h2><span>4 محطات</span></div>
-  <div class="track" id="stations"></div>
-  <div class="index" id="index"></div>
+  <div class="sect">
+    <div class="sect-h"><h2 id="taskH">فاضل في أقرب مادة</h2><a id="taskA" href="#"></a></div>
+    <div class="tline" id="tasks"></div>
+  </div>
 
-  <footer>
-    <div class="made">CREATED BY AHMED FOUAD</div>
-    <div class="links"><a href="about.html">عن الموقع</a></div>
-  </footer>
+</main>
 
-</div>
+<a class="fab" href="chat.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg> اسأل مسار</a>
+
+<script src="ds/nav.js?v=3"></script>
+<script src="ds/icons.js?v=2"></script>
+<script src="ds/art.js?v=1"></script>
+<script src="ds/layout.js?v=2" data-title="مسار" data-sub="مكتبتك الدراسية" data-active="home" data-right="bell"></script>
+
 <script src="exams.js?v=1"></script>
 <script src="data.js?v=102"></script>
 <script src="suborder.js?v=1"></script>
-<script src="newdata.js?v=1"></script>
 <script src="counts.js?v=1"></script>
-<script src="firebase-config.js"></script>
-<script src="auth.js?v=12"></script>
-<script src="quality-quiz.js?v=2"></script>
-<script src="recent.js?v=2"></script>
-<script src="ask-key.js?v=1"></script>
-<script src="app-c.js?v=89"></script>
-<script src="nabd.js?v=22"></script>
-<script src="notify.js?v=2"></script>
-<script src="push.js?v=5"></script>
-<script src="phase4.js?v=2"></script>
-<script src="phase5.js?v=2"></script>
-<script src="phase6.js?v=3"></script>
-<script src="nabd-chrome.js?v=11"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
+
+<script>
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var SUBS = window.SUBJECTS || [];
+  var FILES = window.FILES || [];
+  var C = window.MASAR_COUNTS || {};
+  var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }
+  var DONE = S.done || {}, OPENED = S.opened || {};
+
+  document.getElementById('art').innerHTML = window.MasarArt ? MasarArt.get('header') : '';
+
+  /* ---------- العدّاد ---------- */
+  var now = new Date(), next = null;
+  SUBS.map(function (s) { return { s: s, st: new Date(s.exam) }; })
+    .sort(function (a, b) { return a.st - b.st; })
+    .forEach(function (x) { if (!next && x.st >= now) next = x; });
+
+  function daysLabel(d) { return d === 1 ? 'يوم' : (d >= 3 && d <= 10 ? 'أيام' : 'يوم'); }
+
+  if (next) {
+    var d = Math.ceil((next.st - now) / 86400000);
+    document.getElementById('cdN').textContent = AR(d);
+    document.getElementById('cdL').textContent = daysLabel(d);
+    document.getElementById('cdT').innerHTML = 'على امتحان <b>' + next.s.name + '</b><br>'
+      + AR(next.st.getDate()) + ' ' + MON[next.st.getMonth()];
+  } else {
+    document.getElementById('cdN').textContent = '✓';
+    document.getElementById('cdL').textContent = 'خلصت';
+    document.getElementById('cdT').innerHTML = 'خلصت امتحانات الترم<br>استعد للترم الجاي';
+  }
+
+  /* ---------- الأرقام ---------- */
+  document.getElementById('chips').innerHTML = [
+    ['doc', '#2E8BFF', '#E8F1FE', C.questions || 0, 'سؤال'],
+    ['cards', '#D9468B', '#FCE8F1', C.cards || 0, 'كارد'],
+    ['layers', '#6D4DF2', '#EFEBFE', C.maps || 0, 'خريطة'],
+    ['file', '#12A47C', '#E3F7F0', C.files || 0, 'ملف']
+  ].map(function (c) {
+    return '<div class="chip4" style="background:linear-gradient(160deg,' + c[2] + ' 0%,#fff 150%)">'
+      + '<span class="ci" style="color:' + c[1] + '">' + MasarIcons.get(c[0], 14) + '</span>'
+      + '<b class="n" style="color:' + c[1] + '">' + AR(c[3]) + '</b><span class="l">' + c[4] + '</span></div>';
+  }).join('');
+
+  /* ---------- كمّل من هنا ---------- */
+  var LECT = FILES.filter(function (f) { return f.part === 'lectures'; });
+  var lastId = Object.keys(OPENED).sort(function (a, b) { return OPENED[b] - OPENED[a]; })[0];
+  var last = LECT.filter(function (f) { return f.id === lastId; })[0]
+    || LECT.filter(function (f) { return !DONE[f.id]; })[0] || LECT[0];
+
+  if (last) {
+    var sub = SUBS.filter(function (s) { return s.id === last.subject; })[0] || {};
+    document.getElementById('contK').innerHTML = MasarIcons.get('spark', 12) + ' كمّل من هنا';
+    document.getElementById('contT').textContent = last.title;
+    document.getElementById('contM').textContent = (sub.name || last.subject) + (DONE[last.id] ? ' · خلصتها' : ' · لسه مخلصتهاش');
+    document.getElementById('contGo').onclick = function () {
+      location.href = 'lesson.html?subject=' + encodeURIComponent(last.subject) + '&id=' + encodeURIComponent(last.id);
+    };
+    var mineSub = LECT.filter(function (f) { return f.subject === last.subject; });
+    var doneSub = mineSub.filter(function (f) { return DONE[f.id]; }).length;
+    var pct = mineSub.length ? Math.round(doneSub / mineSub.length * 100) : 0;
+    document.getElementById('ring').innerHTML =
+      '<svg viewBox="0 0 66 66"><circle cx="33" cy="33" r="28" fill="none" stroke="#C6EBDD" stroke-width="7"/>'
+      + '<circle cx="33" cy="33" r="28" fill="none" stroke="#12A47C" stroke-width="7" stroke-linecap="round" stroke-dasharray="' + (pct * 1.76) + ' 176"/></svg>'
+      + '<span>' + AR(pct) + '٪</span>';
+  }
+
+  /* ---------- ستريب المواد ---------- */
+  document.getElementById('subsN').textContent = AR(SUBS.length);
+  document.getElementById('strip').innerHTML = SUBS.map(function (s) {
+    var mine = LECT.filter(function (f) { return f.subject === s.id; });
+    var col = s.color || '#2C3790';
+    var art = (window.MasarArt ? MasarArt.get(s.art || 'clipboard') : '');
+    return '<a class="sc" href="subject.html?subject=' + encodeURIComponent(s.id) + '" style="background:linear-gradient(160deg,' + col + '1A 0%,' + col + '33 130%);border-color:' + col + '2E;text-decoration:none;color:inherit">'
+      + '<span class="glow" style="background:' + col + '26"></span>'
+      + '<div><span class="ic" style="color:' + col + '">' + art + '</span>'
+      + '<div class="code">' + (s.code || '') + '</div><h4>' + s.name + '</h4>'
+      + '<div class="m">' + AR(mine.length) + ' محاضرة</div></div>'
+      + '<span class="dt" style="color:' + col + '">' + AR(new Date(s.exam).getDate()) + ' ' + MON[new Date(s.exam).getMonth()] + '</span></a>';
+  }).join('');
+
+  /* ---------- فاضل في أقرب مادة ---------- */
+  if (next) {
+    var leftL = LECT.filter(function (f) { return f.subject === next.s.id && !DONE[f.id]; });
+    document.getElementById('taskH').textContent = 'فاضل في ' + next.s.name;
+    document.getElementById('taskA').textContent = AR(leftL.length) + ' محاضرة';
+    document.getElementById('taskA').href = 'subject.html?subject=' + encodeURIComponent(next.s.id);
+    document.getElementById('tasks').innerHTML = leftL.slice(0, 4).map(function (f, i) {
+      return '<a class="trow" href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '" style="text-decoration:none;color:inherit">'
+        + '<div class="tx"><h4>' + f.title + '</h4><p class="ar">' + (next.s.name) + '</p></div>'
+        + '<div class="rail"><i style="color:' + (next.s.color || '#4C5BF0') + ';background:' + (next.s.color || '#4C5BF0') + '"></i></div>'
+        + '<bdi class="tm">' + AR(i + 1) + '</bdi></a>';
+    }).join('') || '<div style="padding:10px 0;font-size:12.5px;color:var(--c-ink-soft)">خلصت كل محاضرات المادة دي</div>';
+  } else {
+    document.getElementById('taskH').textContent = 'كمّل مراجعتك';
+    document.getElementById('tasks').innerHTML = '<div style="padding:10px 0;font-size:12.5px;color:var(--c-ink-soft)">كل الامتحانات خلصت</div>';
+  }
+})();
+</script>
+
 </body>
 </html>
