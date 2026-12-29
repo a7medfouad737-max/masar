@@ -124,3 +124,11 @@
     document.documentElement.setAttribute('data-hero', (h === '2' || h === '3') ? h : '1');
   } catch (e) {}
 })();
+
+/* ---- رؤى الشكل البديلة من ?look=med/atlas/sadaf (موك-أب، الافتراضي ما بيتغيّرش) ---- */
+(function () {
+  try {
+    var k = new URLSearchParams(location.search).get('look');
+    if (k === 'med' || k === 'atlas' || k === 'sadaf') document.documentElement.setAttribute('data-skin', k);
+  } catch (e) {}
+})();
