@@ -114,7 +114,7 @@
   }
 
   /* ---------- Firebase ---------- */
-  var app = null, auth = null, db = null, uid = null;
+  var app = null, auth = null, db = null, uid = null, PUBPHOTO = '';
 
   function loadScript(src) {
     return new Promise(function (res, rej) {
@@ -221,10 +221,38 @@
         var we = new Date(ws.getTime()); we.setDate(we.getDate() + 6);
         var wDays = 0;
         (v1.visits || []).forEach(function (d) { if (d >= wkKey && d <= ymd2(we)) wDays++; });
+        /* حقول البروفايل العامة: الشارات وتقدّم كل مادة — من غير أي بيانات خاصة */
+        var bySubj = {}, fullSubs = [], perfect = false, streak = 0;
+        try {
+          var FL = (typeof FILES !== 'undefined' ? FILES : (window.FILES || []));
+          var idmap = {};
+          FL.forEach(function (f) { idmap[f.id] = f.subject; });
+          Object.keys(v1.done || {}).forEach(function (id) {
+            var sb = idmap[id]; if (sb) bySubj[sb] = (bySubj[sb] || 0) + 1;
+          });
+          var subsList = (window.SUBJECTS || (typeof SUBJECTS !== 'undefined' ? SUBJECTS : [])) || [];
+          subsList.forEach(function (sb) {
+            var fs = FL.filter(function (f) { return f.subject === sb.id; });
+            if (fs.length && fs.every(function (f) { return v1.done && v1.done[f.id]; })) fullSubs.push(sb.id);
+          });
+          Object.keys(qz).forEach(function (k) { if (((qz[k] && qz[k].best) || 0) >= 100) perfect = true; });
+          var days = Object.keys(v1.visits || v1.days || {}).sort();
+          var dd = new Date(); dd.setHours(0, 0, 0, 0);
+          for (;;) {
+            var kk = dd.getFullYear() + '-' + String(dd.getMonth() + 1).padStart(2, '0') + '-' + String(dd.getDate()).padStart(2, '0');
+            if (days.indexOf(kk) > -1) { streak++; dd.setDate(dd.getDate() - 1); } else break;
+          }
+        } catch (e4) { }
+        /* سطر المتصدرين (الحقول القديمة) — بيكتب لوحده عشان يفضل شغال لو القواعد لسه قديمة */
         db.collection('board').doc(uid).set({
           name: nm, points: pts, lectures: dn, quizzes: Object.keys(qz).length,
           weekKey: wkKey, weekLec: wLec, weekQuiz: wn ? Math.round(wsum / wn) : 0, weekQuizN: wn, weekDays: wDays,
           updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+        }, { merge: true }).catch(function () { });
+        /* حقول البروفايل العامة — لو القواعد ما اتحدّثتش بعد، الكتابة دي بترجع مرفوضة وبنكمل عادي */
+        db.collection('board').doc(uid).set({
+          username: String(sess.username || '').toLowerCase(), photo: String(PUBPHOTO || ''),
+          pub: { done: dn, subj: bySubj, full: fullSubs, perfect: perfect, streak: streak }
         }, { merge: true }).catch(function () { });
       } catch (e3) { }
     }, 1800);
@@ -242,6 +270,7 @@
     G = u.gender || 'm';
     return db.collection('users').doc(u.uid).get().then(function (snap) {
       var d = snap.exists ? snap.data() : null;
+      if (d && d.photo) PUBPHOTO = d.photo;
       if (!d) {
         /* حساب موجود من غير مستند users (تسجيل اتقطع قبل ما المستند يتكتب).
            بنكمّل المستند من بيانات الحساب نفسه: الاسم المعروض + اسم الدخول من الإيميل. */

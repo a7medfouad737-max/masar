@@ -1,5 +1,6 @@
 /* مسار · البروفايل — صفحة عامة للطلبة («لوحة ملوّنة»)
-   بتقرا الاسم والصورة والنقاط والشارات وبس. مفيش إيميل ولا أي بيانات شخصية. */
+   بتقرا الاسم والصورة والنقاط والشارات والمواد وبس. مفيش إيميل ولا أي بيانات شخصية.
+   مصدر البروفايل للطلبة التانيين هو مستند board (عام للطلبة)، وصاحب الحساب بيقرا مستنده. */
 (function () {
   'use strict';
   var host = document.getElementById('pfHost');
@@ -19,7 +20,7 @@
   var want = String(q.get('u') || '').trim();
   var self = !want || want === String(me.uid || '');
 
-  var P = { uid: '', name: '', username: '', photo: '', prog: {}, self: self, rank: 0, total: 0 };
+  var P = { uid: '', name: '', username: '', photo: '', self: self, level: 1, rank: 0, total: 0, C: null };
   var auth = null, db = null;
 
   /* نفس معادلة النقاط اللي في المتصدرين */
@@ -46,18 +47,40 @@
     }
     return run;
   }
-  function badgeList(c) {
-    var anySubj = subs().some(function (s) {
+
+  /* ---------- تجميع أرقام البروفايل من تقدّم الجهاز/المستند ---------- */
+  function ctxFromProgress(prog) {
+    var c = counts(prog);
+    var bySubj = {};
+    files().forEach(function (f) { if (c.doneIds.indexOf(f.id) > -1) bySubj[f.subject] = (bySubj[f.subject] || 0) + 1; });
+    var full = subs().filter(function (s) {
       var fs = files().filter(function (f) { return f.subject === s.id; });
       return fs.length && fs.every(function (f) { return c.doneIds.indexOf(f.id) > -1; });
-    });
+    }).map(function (s) { return s.id; });
     var perfect = Object.keys(c.quiz).some(function (k) { return ((c.quiz[k] && c.quiz[k].best) || 0) >= 100; });
+    return { done: c.done, bySubj: bySubj, full: full, perfect: perfect, streak: streakOf(c.raw), quizzes: c.quizzes, pts: points(prog) };
+  }
+  /* ---------- تجميع أرقام البروفايل من مستند board العام ---------- */
+  function ctxFromBoard(d) {
+    var pub = d.pub || {};
+    return {
+      done: typeof pub.done === 'number' ? pub.done : (d.lectures || 0),
+      bySubj: pub.subj || {},
+      full: pub.full || [],
+      perfect: !!pub.perfect,
+      streak: pub.streak || 0,
+      quizzes: d.quizzes || 0,
+      pts: d.points || 0
+    };
+  }
+
+  function badgeList(c) {
     return [
-      ['🏆', 'خلصت مادة كاملة', anySubj],
+      ['🏆', 'خلصت مادة كاملة', (c.full || []).length > 0],
       ['١٠', 'خلصت ١٠ دروس', c.done >= 10],
-      ['✓', '١٠ من ١٠ في كويز', perfect],
+      ['✓', '١٠ من ١٠ في كويز', !!c.perfect],
       ['▤', 'أول درس خلصته', c.done >= 1],
-      ['▲', '٥ أيام على التوالي', streakOf(c.raw) >= 5]
+      ['▲', '٥ أيام على التوالي', (c.streak || 0) >= 5]
     ];
   }
 
@@ -70,25 +93,23 @@
       + '<div class="pbody">'
       + '<div class="pav">' + (P.photo ? '<img src="' + esc(P.photo) + '" alt="">' : esc(initial)) + '</div>'
       + '<h2>' + esc(P.name || 'طالب') + '</h2>'
-      + '<div class="user">@' + esc(P.username || '') + '</div>'
+      + (P.username ? '<div class="user">@' + esc(P.username) + '</div>' : '')
       + '<div class="sa-chips"><span class="sa-chip">المستوى ' + ar(P.level) + '</span>'
       + (P.self ? '<span class="sa-chip g">ده حسابك</span>' : '')
       + '</div></div></div>';
   }
 
   function statsHTML(c) {
-    var pts = P.boardOnly ? (P.boardPoints || 0) : points(P.prog);
-    var doneN = P.boardOnly ? (P.boardLec || 0) : c.done;
     var rank = P.rank ? ar(P.rank) : '—';
     return '<div class="sa-pstats">'
-      + '<div class="sa-stat"><div class="k">النقاط</div><b>' + ar(pts) + '</b></div>'
+      + '<div class="sa-stat"><div class="k">النقاط</div><b>' + ar(c.pts) + '</b></div>'
       + '<div class="sa-stat"><div class="k">الترتيب</div><b>' + rank + (P.total ? ' <small>من ' + ar(P.total) + '</small>' : '') + '</b></div>'
-      + '<div class="sa-stat"><div class="k">محاضرات خلصها</div><b>' + ar(doneN) + '</b></div>'
+      + '<div class="sa-stat"><div class="k">محاضرات خلصها</div><b>' + ar(c.done) + '</b></div>'
       + '</div>';
   }
 
   function levelHTML(c) {
-    var inLvl = (P.boardOnly ? (P.boardLec || 0) : c.done) % 8;
+    var inLvl = c.done % 8;
     var left = 8 - inLvl;
     var pc = Math.round(inLvl / 8 * 100);
     return '<div class="sa-lvl"><div class="r"><b>للمستوى ' + ar(P.level + 1) + '</b>'
@@ -112,8 +133,8 @@
     return '<div class="sa-sec"><div class="sa-sec-h"><b>المواد</b><i></i></div>'
       + '<div class="sa-card">' + list.map(function (s) {
         var fs = files().filter(function (f) { return f.subject === s.id; });
-        var dn = fs.filter(function (f) { return c.doneIds.indexOf(f.id) > -1; }).length;
-        var pc = fs.length ? Math.round(dn / fs.length * 100) : 0;
+        var dn = (c.bySubj && c.bySubj[s.id]) || 0;
+        var pc = fs.length ? Math.round(Math.min(dn, fs.length) / fs.length * 100) : 0;
         return '<div class="sa-subj"><span class="dot" style="background:' + esc(s.color || '#5B45F0') + '"></span>'
           + '<span class="nm">' + esc(s.name) + '</span>'
           + '<span class="bar"><em style="width:' + pc + '%;background:' + esc(s.color || '#5B45F0') + '"></em></span>'
@@ -122,10 +143,9 @@
   }
 
   function render() {
-    var c = counts(P.prog);
-    P.level = Math.floor((P.boardOnly ? (P.boardLec || 0) : c.done) / 8) + 1;
-    host.innerHTML = heroHTML() + statsHTML(c) + levelHTML(c)
-      + (P.boardOnly ? '' : badgesHTML(c) + subjHTML(c))
+    var c = P.C;
+    P.level = Math.floor(c.done / 8) + 1;
+    host.innerHTML = heroHTML() + statsHTML(c) + levelHTML(c) + badgesHTML(c) + subjHTML(c)
       + '<div class="sa-foot">مسار · الإعدادات والبروفايل</div>';
   }
 
@@ -158,7 +178,6 @@
 
   function withSelf() {
     /* لصاحب الحساب: تقدّم الجهاز أدقّ من المستند لو أحدث */
-    if (!P.self) return P.prog;
     var local = {};
     try { local = { 'masar.v1': localStorage.getItem('masar.v1') || '{}' }; } catch (e) { }
     var a = j(local['masar.v1']).done || {}, b = j(P.prog['masar.v1']).done || {};
@@ -168,13 +187,24 @@
 
   function rankOf(uid) {
     if (!db) return;
-    /* الترتيب من مجموعة board (مسموح قراءتها لأي طالب) مش من users */
+    /* الترتيب من مجموعة board (مسموح قراءتها لأي طالب) */
     db.collection('board').orderBy('points', 'desc').limit(300).get().then(function (snap) {
       var i = 0;
       snap.forEach(function (d) { i++; if (d.id === uid && !P.rank) P.rank = i; });
       P.total = snap.size || i;
       if (P.rank) render();
     })['catch'](function () { });
+  }
+
+  function fromBoard(doc) {
+    var d = doc.data() || {};
+    P.uid = doc.id;
+    P.name = d.name || 'طالب';
+    P.username = d.username || '';
+    P.photo = d.photo || '';
+    P.C = ctxFromBoard(d);
+    render();
+    rankOf(P.uid);
   }
 
   function start() {
@@ -186,55 +216,40 @@
     }
     waitFB(function () {
       if (!db) { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); return; }
-      var p;
       if (self) {
+        /* صاحب الحساب: مستنده فيه التفاصيل الكاملة */
         P.uid = me.uid;
-        p = db.collection('users').doc(P.uid).get();
-      } else if (/^[A-Za-z0-9]{20,}$/.test(want)) {
-        P.uid = want;
-        p = db.collection('users').doc(want).get();
-      } else {
-        p = db.collection('usernames').doc(want.toLowerCase()).get().then(function (s) {
-          if (!s.exists) return null;
-          P.uid = (s.data() || {}).uid || '';
-          return P.uid ? db.collection('users').doc(P.uid).get() : null;
-        }).then(function (snap) {
-          if (snap) return snap;
-          /* الحسابات القديمة اللي اتسجلت قبل مجموعة usernames: بندوّر على الاسم في users */
-          return db.collection('users').where('username', '==', want.toLowerCase()).limit(1).get()
-            .then(function (q) {
-              if (!q || q.empty) return null;
-              var d0 = q.docs[0];
-              P.uid = d0.id;
-              return d0;
-            })['catch'](function () { return null; });
-        });
-      }
-      p.then(function (snap) {
-        if (!snap || !snap.exists) { empty('مفيش طالب بالاسم ده', 'اتأكد من اللينك أو شوف الترتيب.'); return; }
-        var d = snap.data() || {};
-        P.name = d.name || d.username || 'طالب';
-        P.username = d.username || '';
-        P.photo = d.photo || '';
-        P.prog = d.progress || {};
-        if (P.self) P.prog = withSelf();
-        P.self = P.self || (d.username && me.username && String(d.username).toLowerCase() === String(me.username).toLowerCase());
-        render();
-        rankOf(P.uid);
-      })['catch'](function () {
-        /* مستند users مقفول على صاحبه، فبنجيب اللي متاح للكل من board */
-        if (!P.uid) { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); return; }
-        db.collection('board').doc(P.uid).get().then(function (b) {
-          if (!b.exists) { empty('مفيش طالب بالاسم ده', 'اتأكد من اللينك أو شوف الترتيب.'); return; }
-          var d = b.data() || {};
-          P.name = d.name || 'طالب';
-          P.boardOnly = true;
-          P.boardPoints = d.points || 0;
-          P.boardLec = d.lectures || 0;
+        db.collection('users').doc(P.uid).get().then(function (snap) {
+          if (!snap || !snap.exists) { empty('مفيش طالب بالاسم ده', 'اتأكد من اللينك أو شوف الترتيب.'); return; }
+          var d = snap.data() || {};
+          P.name = d.name || d.username || 'طالب';
+          P.username = d.username || '';
+          P.photo = d.photo || '';
+          P.prog = d.progress || {};
+          P.prog = withSelf();
+          P.C = ctxFromProgress(P.prog);
           render();
           rankOf(P.uid);
+        })['catch'](function () {
+          db.collection('board').doc(P.uid).get().then(function (b) {
+            if (!b.exists) { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); return; }
+            fromBoard(b);
+          })['catch'](function () { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); });
+        });
+        return;
+      }
+      /* طالب تاني: من مستند board العام */
+      if (/^[A-Za-z0-9]{20,}$/.test(want)) {
+        db.collection('board').doc(want).get().then(function (snap) {
+          if (!snap || !snap.exists) { empty('مفيش طالب بالاسم ده', 'اتأكد من اللينك أو شوف الترتيب.'); return; }
+          fromBoard(snap);
         })['catch'](function () { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); });
-      });
+      } else {
+        db.collection('board').where('username', '==', want.toLowerCase()).limit(1).get().then(function (q2) {
+          if (!q2 || q2.empty) { empty('مفيش طالب بالاسم ده', 'اتأكد من اللينك أو شوف الترتيب.'); return; }
+          fromBoard(q2.docs[0]);
+        })['catch'](function () { empty('مش قادر أفتح البروفايل', 'اتأكد من النت وجرّب تاني.'); });
+      }
     });
   }
 
