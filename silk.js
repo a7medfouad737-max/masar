@@ -265,7 +265,7 @@
 
 /* الشريطان العائمان: ستائر التدرّج + كبسولة علوية عائمة + إخفاء مع السكرول */
 (function () {
-  var bar = document.querySelector('.nbc-bar');
+  var bar = null;
   function scrims() {
     if (document.querySelector('.msk-b')) return;
     if (bar) {
@@ -275,8 +275,14 @@
     var b = document.createElement('div'); b.className = 'msk-b'; b.setAttribute('aria-hidden', 'true');
     document.documentElement.appendChild(b);
   }
-  scrims();
-  if (!bar) return;
+  var tries = 0;
+  (function wait() {
+    bar = document.querySelector('.nbc-bar');
+    if (!bar && tries++ < 40) { setTimeout(wait, 60); return; }
+    scrims();
+    if (bar) bind();
+  })();
+  function bind() {
   var last = window.scrollY || 0;
   window.addEventListener('scroll', function () {
     var y = window.scrollY || 0;
@@ -285,4 +291,5 @@
     else if (y > last + 6) bar.classList.remove('nbc-hide');
     last = y;
   }, { passive: true });
+  }
 })();
