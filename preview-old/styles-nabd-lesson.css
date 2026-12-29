@@ -1,0 +1,177 @@
+/* مسار · «نبض» — صفحة المحاضرة */
+html[data-look="nabd"] body[data-page="lesson"] { background:#FBFAFF !important; font-family:'Tajawal','IBM Plex Sans Arabic',system-ui,sans-serif; }
+html[data-look="nabd"] body[data-page="lesson"] #chrome .hdr,
+html[data-look="nabd"] body[data-page="lesson"] #dock,
+html[data-look="nabd"] body[data-page="lesson"] .tc-card,
+html[data-look="nabd"] body[data-page="lesson"] #askSpacer { display:none !important; }
+html[data-look="nabd"] body[data-page="lesson"] .wrap { padding:0 20px 86px !important; max-width:none !important; }
+html[data-look="nabd"] body[data-page="lesson"] .ask-fab { bottom:96px !important; }
+
+html[data-look="nabd"] .lh-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 0 12px}
+html[data-look="nabd"] .lh-back{width:40px;height:40px;border-radius:13px;background:#fff;border:1px solid #E7E5F2;display:grid;place-items:center;box-shadow:0 6px 14px rgba(30,20,80,.06);cursor:pointer}
+html[data-look="nabd"] .lh-chip{font-size:11.5px;font-weight:600;color:#B87A00;background:#FFF6E0;border:1px solid #F5E4BE;border-radius:999px;padding:7px 12px}
+
+html[data-look="nabd"] body[data-page="lesson"] #lhead .back{display:none !important}
+html[data-look="nabd"] body[data-page="lesson"] #lhead h1{font-size:26px;font-weight:700;letter-spacing:-.02em;line-height:1.35;margin:2px 0 6px;color:#14142B}
+html[data-look="nabd"] body[data-page="lesson"] #lhead .kicker{font-size:12px;color:#74748F;font-weight:500}
+html[data-look="nabd"] body[data-page="lesson"] #lhead .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+html[data-look="nabd"] body[data-page="lesson"] #lhead .meta .chip{font-size:11px;color:#6C6C8A;background:#F1F0F8;border:0;border-radius:8px;padding:5px 9px;font-weight:500}
+html[data-look="nabd"] body[data-page="lesson"] .done-btn{margin-top:14px;width:100%;background:linear-gradient(120deg,#4B3BFF,#7B4BFF);color:#fff;border:0;border-radius:14px;padding:13px;font-family:inherit;font-weight:700;font-size:13.5px;box-shadow:0 12px 24px rgba(75,59,255,.25)}
+html[data-look="nabd"] body[data-page="lesson"] .done-btn.on{background:#0FB98A;box-shadow:0 12px 24px rgba(15,185,138,.22)}
+html[data-look="nabd"] body[data-page="lesson"] .prt-btn{display:block;text-align:center;margin-top:8px;background:#fff;border:1px solid #DEDBF0;color:#3B3B60;border-radius:14px;padding:11px;font-weight:600;font-size:12.5px;text-decoration:none}
+
+html[data-look="nabd"] .lh-tabs{display:flex;gap:8px;margin:16px 0 4px;overflow-x:auto;scrollbar-width:none}
+html[data-look="nabd"] .lh-tabs::-webkit-scrollbar{display:none}
+html[data-look="nabd"] .lh-tabs a{flex:none;font-size:12.5px;font-weight:600;color:#54547A;background:#fff;border:1px solid #E7E5F2;border-radius:999px;padding:9px 14px;text-decoration:none}
+html[data-look="nabd"] .lh-tabs a.on{background:#4B3BFF;border-color:#4B3BFF;color:#fff;box-shadow:0 8px 18px rgba(75,59,255,.25)}
+
+/* المحتوى: كروت بيضاء وأقسام مرقّمة */
+html[data-look="nabd"] body[data-page="lesson"] #lbody .reading{display:block}
+html[data-look="nabd"] body[data-page="lesson"] .stop-block,
+html[data-look="nabd"] body[data-page="lesson"] .blk{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:16px;margin:0 0 14px;box-shadow:0 10px 22px rgba(30,20,80,.05)}
+html[data-look="nabd"] body[data-page="lesson"] .stop-head{display:flex;align-items:center;gap:9px;margin:0 0 10px}
+html[data-look="nabd"] body[data-page="lesson"] .stop-head .n{font-size:11px;font-weight:700;color:#fff;background:#1C1B3A;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;flex:none}
+html[data-look="nabd"] body[data-page="lesson"] .stop-head h3{font-size:16.5px;font-weight:700;margin:0;line-height:1.5;color:#14142B}
+html[data-look="nabd"] body[data-page="lesson"] .stop-head h3 small{display:block;font-size:12px;color:#74748F;font-weight:500;margin-top:2px}
+html[data-look="nabd"] body[data-page="lesson"] #lbody p{font-size:14.5px;line-height:2;color:#33334E;margin:0 0 10px}
+html[data-look="nabd"] body[data-page="lesson"] #lbody .en{font-size:13.5px;color:#4A4A6A;direction:ltr;text-align:left;background:#F8F7FF;border:1px solid #EDEAFB;border-radius:14px;padding:12px 14px;line-height:1.85;margin:0 0 12px}
+html[data-look="nabd"] body[data-page="lesson"] .fig{border-radius:18px;overflow:hidden;border:1px solid #E7E5F2;background:#fff;margin:12px 0}
+html[data-look="nabd"] body[data-page="lesson"] .fig img{width:100%;display:block}
+html[data-look="nabd"] body[data-page="lesson"] .fig figcaption{font-size:11.5px;color:#74748F;padding:9px 12px;border-top:1px solid #E7E5F2}
+html[data-look="nabd"] body[data-page="lesson"] .terms{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 0}
+html[data-look="nabd"] body[data-page="lesson"] .terms span{font-size:11px;color:#4B3BFF;background:#F2F0FF;border:1px solid #E4DEFF;border-radius:8px;padding:5px 9px;font-weight:600}
+html[data-look="nabd"] body[data-page="lesson"] .steps{margin:10px 0 0;padding-inline-start:18px}
+html[data-look="nabd"] body[data-page="lesson"] .steps li{font-size:13.5px;line-height:1.9;color:#33334E;margin-bottom:8px}
+html[data-look="nabd"] body[data-page="lesson"] #lnav{display:none !important}
+html[data-look="nabd"] body[data-page="lesson"] .ltools,
+html[data-look="nabd"] body[data-page="lesson"] .au-card,
+html[data-look="nabd"] body[data-page="lesson"] .mm-btn{background:#fff !important;border:1px solid #E7E5F2 !important;border-radius:18px !important;box-shadow:0 10px 22px rgba(30,20,80,.05) !important}
+html[data-look="nabd"] body[data-page="lesson"] .btn.terra{background:linear-gradient(120deg,#4B3BFF,#7B4BFF) !important;border:0 !important;border-radius:14px !important;box-shadow:0 12px 24px rgba(75,59,255,.25) !important;font-family:inherit !important;font-weight:700 !important}
+html[data-look="nabd"] body[data-page="lesson"] .defs .def{border:0 !important;border-bottom:1px solid #F1F0F8 !important;padding:11px 0 !important}
+
+html[data-look="nabd"] .lh-bar{position:fixed;bottom:0;right:0;left:0;padding:14px 20px 20px;background:linear-gradient(to top,#FBFAFF 62%,rgba(251,250,255,0));display:flex;gap:10px;z-index:55}
+html[data-look="nabd"] .lh-bar a{text-align:center;text-decoration:none;font-family:inherit;font-weight:700;font-size:13px;border-radius:14px;padding:14px}
+html[data-look="nabd"] .lh-bar .ghost{flex:1;background:#fff;border:1px solid #DEDBF0;color:#3B3B60;font-weight:600}
+html[data-look="nabd"] .lh-bar .solid{flex:1.2;background:linear-gradient(120deg,#4B3BFF,#7B4BFF);color:#fff;box-shadow:0 12px 24px rgba(75,59,255,.3)}
+
+/* شريط الصوت القديم: بنحافظ على الوظيفة بشكل نبض */
+html[data-look="nabd"] body[data-page="lesson"] #ltools{display:none !important}
+html[data-look="nabd"] body[data-page="lesson"] .vbar{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #E7E5F2;border-radius:14px;padding:8px 10px;margin-top:10px;box-shadow:0 6px 16px rgba(30,20,80,.05)}
+html[data-look="nabd"] body[data-page="lesson"] .vbar .vplay{display:flex;align-items:center;gap:7px;background:#F2F0FF;border:1px solid #E4DEFF;color:#4B3BFF;border-radius:10px;padding:8px 12px;font-family:inherit;font-weight:600;font-size:12px}
+html[data-look="nabd"] body[data-page="lesson"] .vbar .vspd{display:flex;gap:4px;margin-inline-start:auto}
+html[data-look="nabd"] body[data-page="lesson"] .vbar .vspd button{border:1px solid #E7E5F2;background:#fff;color:#54547A;border-radius:9px;padding:6px 8px;font-size:11px;font-family:inherit}
+html[data-look="nabd"] body[data-page="lesson"] .vbar .vspd button.on{background:#4B3BFF;border-color:#4B3BFF;color:#fff}
+html[data-look="nabd"] body[data-page="lesson"] .vbar .vstop{border:1px solid #E7E5F2;background:#fff;color:#9A9AB4;border-radius:9px;padding:6px 9px;font-size:11px}
+html[data-look="nabd"] body[data-page="lesson"] .mm-btn{display:flex;align-items:center;gap:8px;margin-top:10px;padding:13px 14px !important;text-decoration:none;color:#14142B !important;font-weight:600;font-size:13px}
+html[data-look="nabd"] body[data-page="lesson"] .mm-btn span{font-size:11px;color:#74748F;font-weight:500;margin-inline-start:auto}
+html[data-look="nabd"] body[data-page="lesson"] .blk{margin-bottom:14px}
+html[data-look="nabd"] body[data-page="lesson"] .blk h4,
+html[data-look="nabd"] body[data-page="lesson"] .blk .bt{font-size:15px;font-weight:700;margin:0 0 8px}
+
+html[data-look="nabd"] body[data-page="lesson"] .lh-tools2{margin-top:14px}
+html[data-look="nabd"] body[data-page="lesson"] .lh-tools2 > *{margin-top:10px}
+html[data-look="nabd"] body[data-page="lesson"] .au-card{background:#fff !important;border:1px solid #E7E5F2 !important;border-radius:20px !important;padding:16px !important;box-shadow:0 10px 22px rgba(30,20,80,.05) !important}
+html[data-look="nabd"] body[data-page="lesson"] .au-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+html[data-look="nabd"] body[data-page="lesson"] .au-t{font-size:13px;font-weight:700;color:#14142B}
+html[data-look="nabd"] body[data-page="lesson"] .au-s{font-size:11px;color:#74748F}
+html[data-look="nabd"] body[data-page="lesson"] .au-d{font-size:11px;color:#0A8F6B;background:#E8F9F3;border-radius:8px;padding:4px 8px;margin-inline-start:auto}
+html[data-look="nabd"] body[data-page="lesson"] .au-el{width:100%;height:38px}
+html[data-look="nabd"] body[data-page="lesson"] .au-hint{font-size:11.5px;color:#74748F;line-height:1.8;margin:8px 0 0}
+/* زر «اختبر نفسك» القديم: البار السفلي فيه «ابدأ الكويز» بالفعل */
+html[data-look="nabd"] body[data-page="lesson"] .pre{display:none !important}
+
+/* كارت «اختبر نفسك» */
+html[data-look="nabd"] .lh-quiz{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:16px;margin-top:12px;box-shadow:0 10px 22px rgba(30,20,80,.06)}
+html[data-look="nabd"] .lh-quiz .k{font-size:11px;font-weight:700;color:#E4552F;background:#FFF1EC;border-radius:8px;padding:5px 9px;display:inline-block}
+html[data-look="nabd"] .lh-quiz h4{font-size:14.5px;font-weight:600;margin:10px 0 11px;line-height:1.7;color:#14142B}
+html[data-look="nabd"] .lh-opt{display:flex;align-items:center;gap:9px;width:100%;text-align:right;border:1px solid #E7E5F2;border-radius:12px;padding:11px 12px;font-size:13px;color:#3C3C58;margin-bottom:8px;background:#fff;font-family:inherit;cursor:pointer}
+html[data-look="nabd"] .lh-opt .l{width:22px;height:22px;border-radius:50%;border:1.5px solid #D8D5EA;display:grid;place-items:center;font-size:11px;color:#7B7B98;flex:none}
+html[data-look="nabd"] .lh-opt.sel{border-color:#4B3BFF;background:#FAF9FF}
+html[data-look="nabd"] .lh-opt.sel .l{border-color:#4B3BFF;background:#4B3BFF;color:#fff}
+html[data-look="nabd"] .lh-qbtn{display:block;text-align:center;text-decoration:none;margin-top:4px;background:linear-gradient(120deg,#4B3BFF,#7B4BFF);color:#fff;border-radius:14px;padding:13px;font-weight:700;font-size:13.5px;box-shadow:0 12px 24px rgba(75,59,255,.25)}
+
+/* ===== شريط التقدم + كارت الخلاصة + كارت الخريطة (نبض) ===== */
+html[data-look="nabd"] .lh-prog{position:relative;height:3px;border-radius:99px;background:#EEEBFB;margin:10px 20px 0;overflow:hidden}
+html[data-look="nabd"] .lh-prog>i{display:block;height:100%;width:0;border-radius:99px;background:#6C4BF6;transition:width .12s linear}
+html[data-look="nabd"] .lh-sum{background:#fff;border:1px solid #ECE9FA;border-radius:18px;padding:16px 16px 6px;margin:14px 20px 0}
+html[data-look="nabd"] .lh-sum h4{margin:0 0 10px;font-size:15px;font-weight:800;color:#221F3B}
+html[data-look="nabd"] .lh-sum ul{margin:0;padding:0 0 8px;list-style:none}
+html[data-look="nabd"] .lh-sum li{position:relative;padding:0 16px 0 0;margin:0 0 9px;font-size:13.5px;line-height:1.8;color:#4A4763}
+html[data-look="nabd"] .lh-sum li:before{content:"";position:absolute;right:0;top:9px;width:6px;height:6px;border-radius:50%;background:#6C4BF6;opacity:.55}
+html[data-look="nabd"] .lh-mm{background:#fff;border:1px solid #ECE9FA;border-radius:18px;padding:14px 14px 10px;margin:14px 0 0}
+html[data-look="nabd"] .lh-mm h4{margin:0 0 10px;font-size:15px;font-weight:800;color:#221F3B}
+html[data-look="nabd"] .lh-mm .vbar{background:#F7F5FF!important;border:1px solid #E7E2FB!important;border-radius:14px!important;box-shadow:none!important;color:#3B3B60!important}
+html[data-look="nabd"] .lh-mm .vbar *{color:#3B3B60!important;border-color:#E7E2FB!important}
+html[data-look="nabd"] .lh-mm .mm-btn{background:#6C4BF6!important;color:#fff!important;border:0!important;border-radius:14px!important;box-shadow:none!important}
+html[data-look="nabd"] .lh-tabs a.mm{color:#6C4BF6}
+/* منع أي ستايل قديم يخفي نص كارت «اختبر نفسك» */
+html[data-look="nabd"] .lh-quiz h4{color:#221F3B!important;font-size:15px!important;line-height:1.85!important;margin:6px 0 12px!important;opacity:1!important}
+html[data-look="nabd"] .lh-quiz .k{color:#6C4BF6!important;opacity:1!important}
+html[data-look="nabd"] .lh-opt{background:#fff!important;border:1px solid #E9E5F8!important;color:#2B2844!important;opacity:1!important}
+html[data-look="nabd"] .lh-opt>span{color:#2B2844!important;font-size:13.5px!important;opacity:1!important}
+html[data-look="nabd"] .lh-opt .l{color:#6C4BF6!important;background:#F3F0FF!important}
+html[data-look="nabd"] .lh-opt.sel{border-color:#6C4BF6!important}
+
+/* منع أي عنصر إنه يطلع أوسع من الشاشة */
+html[data-look="nabd"] .lh-tools2,html[data-look="nabd"] .lh-quiz,html[data-look="nabd"] .lh-sum,html[data-look="nabd"] .lh-mm{width:100%!important;max-width:100%!important;box-sizing:border-box!important;overflow:visible!important}
+html[data-look="nabd"] .lh-opt{width:100%!important;max-width:100%!important;box-sizing:border-box!important;min-width:0!important}
+html[data-look="nabd"] .lh-opt>span:not(.l){flex:1 1 auto;min-width:0;white-space:normal!important;text-align:right}
+html[data-look="nabd"] .lh-quiz h4{white-space:normal!important;word-break:break-word}
+/* زر «خلصت المحاضرة دي» بنبض */
+html[data-look="nabd"] .done-btn{background:#fff!important;border:1.5px solid #6C4BF6!important;color:#5B3CE0!important;border-radius:14px!important;box-shadow:none!important;font-weight:800!important}
+html[data-look="nabd"] .done-btn.on{background:#EFEBFF!important;border-color:#6C4BF6!important;color:#4B2BD0!important}
+/* بلوكات غلط / الصح */
+html[data-look="nabd"] .lh-bad{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;box-shadow:none!important;padding:12px 14px!important}
+html[data-look="nabd"] .lh-good{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;box-shadow:none!important;padding:12px 14px!important}
+html[data-look="nabd"] .lh-bad *{color:#8E3B38!important;background:transparent!important}
+html[data-look="nabd"] .lh-good *{color:#2F6B45!important;background:transparent!important}
+/* أزرار الخريطة الذهنية */
+html[data-look="nabd"] .lh-mm .vbar .vplay,html[data-look="nabd"] .lh-mm .vbar .vstop,html[data-look="nabd"] .lh-mm .vbar .vspd button{background:#fff!important;border:1px solid #E7E2FB!important;color:#3B3B60!important;border-radius:99px!important;box-shadow:none!important}
+html[data-look="nabd"] .lh-mm .vbar .vspd button.on{background:#6C4BF6!important;border-color:#6C4BF6!important;color:#fff!important}
+html[data-look="nabd"] .lh-mm .vbar .vplay.on{color:#6C4BF6!important}
+
+/* كارت «غلط شائع» أبيض، والصفوف بس هي الملوّنة */
+html[data-look="nabd"] .lh-qa-card{background:#fff!important;border:1px solid #ECE9FA!important;border-radius:18px!important;box-shadow:none!important;padding:14px!important}
+html[data-look="nabd"] .lh-qa-card .lh-bad{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;box-shadow:none!important;padding:11px 13px!important;margin:0 0 8px!important}
+html[data-look="nabd"] .lh-qa-card .lh-good{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;box-shadow:none!important;padding:11px 13px!important;margin:0!important}
+html[data-look="nabd"] .lh-qa-card .lh-bad,html[data-look="nabd"] .lh-qa-card .lh-bad *{color:#8E3B38!important;background:transparent!important}
+html[data-look="nabd"] .lh-qa-card .lh-good,html[data-look="nabd"] .lh-qa-card .lh-good *{color:#2F6B45!important;background:transparent!important}
+
+/* «غلط شائع»: كارت أبيض، غلط أحمر فاتح، الصح أخضر فاتح */
+html[data-look="nabd"] .reading.mistakes .warn{background:#fff!important;border:1px solid #ECE9FA!important;border-radius:18px!important;box-shadow:none!important;padding:14px!important;margin:14px 0!important}
+html[data-look="nabd"] .reading.mistakes .warn p.en{background:#FFF6F6!important;border:1px solid #F3D6D6!important;border-right:3px solid #D9534F!important;border-radius:14px!important;padding:11px 13px!important;color:#8E3B38!important;box-shadow:none!important;margin:0 0 8px!important;font-weight:700!important}
+html[data-look="nabd"] .reading.mistakes .warn p.ar{background:#F5FBF6!important;border:1px solid #D8EBDC!important;border-right:3px solid #3E9B5A!important;border-radius:14px!important;padding:11px 13px!important;color:#2F6B45!important;box-shadow:none!important;margin:0!important;font-weight:700!important}
+html[data-look="nabd"] .reading.mistakes .warn p.en *,html[data-look="nabd"] .reading.mistakes .warn p.ar *{color:inherit!important;background:transparent!important;border:0!important}
+
+/* نقاط الخلاصة: إنجليزي شمال، عربي تحته */
+.lh-sum ul li{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.lh-sum .pt-en{direction:ltr;text-align:left;font-size:13px;color:#374151;line-height:1.5}
+.lh-sum .pt-ar{direction:rtl;text-align:right;line-height:1.7}
+.lh-sum ul li:has(.pt-en) .pt-ar{font-size:13px;color:#6b7280}
+
+/* أقسام المحاضرة: كلها مفتوحة على طول — الشرح صفحة واحدة متصلة */
+.blk > .lh-sec-h{display:none!important}
+.blk .btools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:0 0 8px}
+.blk .btools .bt{display:inline-flex}
+
+/* ---------- تنظيم صفحة المحاضرة: هرمية واضحة ومسافات مريحة ---------- */
+html[data-look="nabd"] body[data-page="lesson"] .blk{margin:0 0 18px}
+html[data-look="nabd"] body[data-page="lesson"] .blk .bh{margin:2px 0 10px;padding:0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .bh h3{font-size:15.5px;line-height:1.55;font-weight:700;color:#14142B;margin:0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .bh h3 small{display:block;font-size:13px;font-weight:500;color:#6E6E8C;margin-top:3px;line-height:1.7}
+html[data-look="nabd"] body[data-page="lesson"] .blk .tx p.ar,
+html[data-look="nabd"] body[data-page="lesson"] .blk .lead p.ar{line-height:2.05;margin-top:6px}
+html[data-look="nabd"] body[data-page="lesson"] .blk .tx p.en,
+html[data-look="nabd"] body[data-page="lesson"] .blk .lead p.en{line-height:1.75}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig{margin:14px 0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig figcaption{display:flex;flex-direction:column;gap:3px;background:#FBFAFF}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig .cen{font-size:11px;color:#8A8AA6;direction:ltr;text-align:left}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig .car{font-size:11.5px;color:#5E5E7C}
+html[data-look="nabd"] body[data-page="lesson"] .blk .defs .def + .def{margin-top:8px}
+html[data-look="nabd"] body[data-page="lesson"] .blk .section-head{margin:22px 0 10px}
+html[data-look="nabd"] body[data-page="lesson"] #lbody > .blk:first-child{margin-top:4px}
+
+/* مساحة تحت آخر المحتوى عشان الشريط الثابت ما يغطّيش آخر سطر */
+html[data-look="nabd"] body[data-page="lesson"] #lbody{padding-bottom:104px}
+html[data-look="nabd"] body[data-page="lesson"] #lbody > *:last-child{margin-bottom:0}
+html[data-look="nabd"] body[data-page="lesson"] .blk .fig .cen{unicode-bidi:isolate;direction:ltr;text-align:left}

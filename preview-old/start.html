@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<title>ابدأ من هنا · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<link rel="stylesheet" href="styles-nabd.css?v=21">
+<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
+<style>
+  .st-hero{margin:6px 0 18px}
+  .st-hero h1{margin:0 0 6px;font-size:24px;color:var(--ink)}
+  .st-hero p{margin:0;font-size:13.5px;font-weight:600;color:var(--ink-soft);line-height:1.85}
+  .st-step{display:flex;gap:12px;background:var(--paper);border:1.5px solid var(--line);
+    border-radius:18px;padding:14px;margin:0 0 10px}
+  .st-num{flex:0 0 auto;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;
+    justify-content:center;background:var(--terra);color:#fff;font-size:13px;font-weight:800}
+  .st-body{flex:1 1 auto;min-width:0}
+  .st-body b{display:block;font-size:14.5px;font-weight:800;color:var(--ink);margin-bottom:3px}
+  .st-body span{display:block;font-size:12.5px;font-weight:600;color:var(--ink-soft);line-height:1.8}
+  .st-body a{display:inline-block;margin-top:9px;font-size:12.5px;font-weight:800;color:var(--terra);text-decoration:none}
+  .st-done{margin:16px 0 8px;width:100%;border:0;border-radius:16px;padding:14px;font-family:inherit;
+    font-size:14.5px;font-weight:800;background:var(--ink);color:#fff;cursor:pointer}
+  .st-hint{margin:0 0 6px;font-size:11.5px;font-weight:600;color:var(--ink-soft);text-align:center;line-height:1.8}
+</style>
+<script src="looks.js?v=4"></script>
+<script src="prefs.js?v=2"></script>
+<link rel="stylesheet" href="nabd-chrome.css?v=2">
+<link rel="stylesheet" href="styles-ask-label.css?v=3">
+</head>
+<body data-page="start">
+<div class="wrap">
+  <section id="sthead"></section>
+  <div id="stbody"></div>
+</div>
+<script src="data.js?v=98"></script>
+<script src="suborder.js?v=1"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=11"></script>
+<script src="app-c.js?v=80"></script>
+<script>
+(function () {
+  'use strict';
+  var KEY = 'masar.start.seen';
+  var S = [
+    { t: 'اعمل حسابك', w: 'اسم دخول وباسورد من عندك، وتقدّمك يتحفظ ويتزامن بين أجهزتك.', b: 'اعمل الحساب', l: 'index.html' },
+    { t: 'اختار مادتك', w: '٨ مواد، اختار اللي عندك النهاردة وابدأ منها.', b: 'شوف المواد', l: 'index.html' },
+    { t: 'افتح أول محاضرة', w: 'الشرح إنجليزي وجنبه العربي، وآخر المحاضرة «غلط شائع».', b: 'افتح محاضرة', l: 'subject.html?subject=quality' },
+    { t: 'جرّب الفلاش كاردز', w: 'بطاقات تتقلب، أسرع طريقة تراجع قبل ما تدخل.', b: 'افتح الكروت', l: 'flashcards.html' },
+    { t: 'اعمل كويز المحاضرة', w: 'تصحيح فوري ودرجة، وأعلى درجة بتتحفظ.', b: 'ابدأ كويز', l: 'quiz.html?subject=quality&id=quality-l1' },
+    { t: 'نزّل ورقة المراجعة', w: 'ورق مراجعة PDF جاهز للطباعة، من صفحة المادة.', b: 'نزّل الورقة', l: 'subject.html?subject=quality' },
+    { t: 'فعّل الإشعارات', w: 'إشعار بيوصلك أول ما ينزل جديد، وحتى لو الموقع مقفول.', b: 'فعّل الإشعارات', l: 'alerts.html' },
+    { t: 'ثبّت الموقع على الشاشة', w: 'من متصفح الموبايل: القائمة، وبعدين «إضافة إلى الشاشة الرئيسية». يفتح زي أي تطبيق، ويشتغل لو النت قطع.', b: '', l: '' }
+  ];
+  var head = document.getElementById('sthead');
+  var body = document.getElementById('stbody');
+  if (head) head.innerHTML = '<div class="st-hero"><h1>ابدأ من هنا</h1>' +
+    '<p>٨ خطوات بالترتيب من أول ما تفتح مسار لحد ما تذاكر أول محاضرة. كل خطوة فيها زرار بيوديك على طول.</p></div>';
+  if (!body) return;
+  body.innerHTML = S.map(function (s, i) {
+    return '<div class="st-step"><span class="st-num">' + String(i + 1).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }) + '</span>' +
+      '<span class="st-body"><b>' + s.t + '</b><span>' + s.w + '</span>' +
+      (s.b ? '<a href="' + s.l + '">' + s.b + ' →</a>' : '') + '</span></div>';
+  }).join('') +
+    '<button class="st-done" id="stDone">خلصت، ودّيني على المواد</button>' +
+    '<p class="st-hint">الدليل ده هيفضل في المنيو، تقدر ترجعله في أي وقت.</p>';
+  var btn = document.getElementById('stDone');
+  if (btn) btn.onclick = function () {
+    try { localStorage.setItem(KEY, '1'); } catch (e) { }
+    location.href = 'index.html';
+  };
+  try { if (localStorage.getItem(KEY)) { btn.textContent = 'تمام، رجّعني للمواد'; } } catch (e) { }
+})();
+</script>
+<script src="nabd-chrome.js?v=11"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

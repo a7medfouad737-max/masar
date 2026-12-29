@@ -1,0 +1,81 @@
+/* مسار · «نبض» — توحيد الصفحات القديمة (explain / alerts / progress / summaries) */
+html[data-look="nabd"] body{background:#F6F5FB!important;font-family:'IBM Plex Sans Arabic','Tajawal',system-ui,sans-serif!important;color:#14142B}
+html[data-look="nabd"] #chrome,html[data-look="nabd"] #dock,html[data-look="nabd"] .dock-b,html[data-look="nabd"] .dnav{display:none!important}
+html[data-look="nabd"] .wrap{max-width:560px;margin:0 auto;padding:14px 14px 104px!important}
+
+/* هيدر الصفحة */
+html[data-look="nabd"] .lhead{background:transparent!important;border:0!important;padding:6px 2px 10px!important}
+html[data-look="nabd"] .lhead .kicker{color:#8A88A8!important;font-size:11.5px!important;font-weight:700!important;letter-spacing:.02em}
+html[data-look="nabd"] .lhead h1{color:#14142B!important;font-size:21px!important;font-weight:800!important;margin:4px 0 8px!important;letter-spacing:0}
+html[data-look="nabd"] .lhead .meta{gap:6px!important;display:flex!important;flex-wrap:wrap}
+html[data-look="nabd"] .chip{background:#fff!important;border:1px solid #E7E5F2!important;border-radius:99px!important;
+  color:#5B5B84!important;font-size:11.5px!important;font-weight:700!important;padding:6px 11px!important;box-shadow:none!important}
+
+/* الكروت */
+html[data-look="nabd"] .n-card,html[data-look="nabd"] .sm-card,html[data-look="nabd"] .tp-b,
+html[data-look="nabd"] .timer-panel,html[data-look="nabd"] .made{
+  background:#fff!important;border:1px solid #EFECF9!important;border-radius:18px!important;
+  box-shadow:0 6px 18px rgba(30,20,80,.05)!important;padding:16px!important;margin:0 0 12px!important}
+html[data-look="nabd"] .n-h{border:0!important;padding:0 0 10px!important;display:flex;align-items:center;justify-content:space-between;gap:8px}
+html[data-look="nabd"] .n-t{color:#14142B!important;font-size:14.5px!important;font-weight:800!important}
+html[data-look="nabd"] .n-p,html[data-look="nabd"] .hint,html[data-look="nabd"] .n-note{
+  color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important}
+html[data-look="nabd"] .lbl{color:#14142B!important;font-size:13px!important;font-weight:700!important}
+html[data-look="nabd"] .n-row{border-top:1px solid #F1EEFA!important;padding:12px 0!important}
+html[data-look="nabd"] .n-row:first-of-type{border-top:0!important}
+html[data-look="nabd"] .n-warn{background:#FFF6E8!important;border:1px solid #F6E2BE!important;color:#8A5B12!important;
+  border-radius:14px!important;font-size:12px!important;line-height:1.9!important;padding:11px 13px!important}
+html[data-look="nabd"] .n-rem{background:#FBFAFF!important;border:1px solid #EFECF9!important;border-radius:14px!important;
+  color:#3A3A5C!important;font-size:12.5px!important;padding:11px 13px!important;margin:8px 0}
+html[data-look="nabd"] .n-state{border-radius:99px!important;font-size:11px!important;font-weight:800!important;padding:5px 11px!important}
+html[data-look="nabd"] .n-state.n-no{background:#F1EEFF!important;color:#4B3BFF!important}
+html[data-look="nabd"] .n-sw{background:#E7E5F2!important;border:0!important}
+html[data-look="nabd"] .n-sw.on{background:#4B3BFF!important}
+
+/* الأزرار */
+html[data-look="nabd"] .n-btn,html[data-look="nabd"] .btn,html[data-look="nabd"] button.btn{
+  background:linear-gradient(140deg,#4B3BFF,#8B5CFF)!important;color:#fff!important;border:0!important;
+  border-radius:14px!important;font-size:13px!important;font-weight:800!important;padding:12px 16px!important;
+  box-shadow:0 10px 22px rgba(75,59,255,.22)!important;cursor:pointer}
+html[data-look="nabd"] .n-btn.ghost,html[data-look="nabd"] .btn.ghost,html[data-look="nabd"] .got{
+  background:#F1EEFF!important;color:#4B3BFF!important;box-shadow:none!important;border:1px solid #E3DBFF!important}
+html[data-look="nabd"] input,html[data-look="nabd"] textarea,html[data-look="nabd"] select{
+  background:#FBFAFF!important;border:1px solid #E7E5F2!important;border-radius:14px!important;
+  color:#14142B!important;font-family:inherit!important;font-size:13px!important;padding:12px 14px!important}
+
+/* التقدم */
+html[data-look="nabd"] .pc-row{background:#fff!important;border:1px solid #EFECF9!important;border-radius:16px!important;padding:12px 14px!important;margin:0 0 10px!important}
+html[data-look="nabd"] .pc-name{color:#14142B!important;font-size:13px!important;font-weight:700!important}
+html[data-look="nabd"] .pc-val{color:#4B3BFF!important;font-size:12.5px!important;font-weight:800!important}
+html[data-look="nabd"] .pc-barline{background:#F1EEFA!important;border-radius:99px!important;overflow:hidden}
+html[data-look="nabd"] .pc-bar{background:linear-gradient(90deg,#4B3BFF,#8B5CFF)!important;border-radius:99px!important}
+html[data-look="nabd"] .s5-bi{background:#fff!important;border:1px solid #EFECF9!important;border-radius:14px!important}
+html[data-look="nabd"] .s5-badge{background:#F1EEFF!important;color:#4B3BFF!important;border-radius:99px!important}
+
+/* الملخصات */
+html[data-look="nabd"] .sm-top{background:#F6F5FB!important;border-bottom:0!important;padding:10px 14px 4px!important;
+  max-width:560px;margin:0 auto;position:static!important}
+html[data-look="nabd"] .sm-top b{color:#14142B!important;font-size:19px!important;font-weight:800!important}
+html[data-look="nabd"] .sm-top a{background:#F1EEFF!important;color:#4B3BFF!important;border:1px solid #E3DBFF!important;
+  font-size:12px!important;font-weight:800!important;padding:9px 13px!important}
+html[data-look="nabd"] .sm-wrap{max-width:560px!important;padding:10px 14px 104px!important}
+html[data-look="nabd"] .sm-lead{color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important}
+html[data-look="nabd"] .sm-card{display:flex!important;align-items:center!important;gap:10px!important;padding:13px 14px!important}
+html[data-look="nabd"] .sm-h{color:#14142B!important;font-size:13.5px!important;font-weight:800!important}
+html[data-look="nabd"] .sm-n{color:#8A88A8!important;font-size:11.5px!important}
+html[data-look="nabd"] .sm-go{background:#F1EEFF!important;color:#4B3BFF!important;border-radius:11px!important;
+  font-size:11px!important;font-weight:800!important;padding:7px 10px!important}
+
+/* اسأل مسار */
+html[data-look="nabd"] .tp-t{color:#14142B!important;font-size:14.5px!important;font-weight:800!important}
+html[data-look="nabd"] .tp-n,html[data-look="nabd"] .tp-h{color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important}
+html[data-look="nabd"] .links a{color:#4B3BFF!important;font-size:12px!important;font-weight:700!important}
+
+/* إخفاء ديكور الورق المقصوص */
+html[data-look="nabd"] body::before,html[data-look="nabd"] body::after{display:none!important}
+html[data-look="nabd"] body{background:#F6F5FB!important;background-image:none!important}
+html[data-look="nabd"] .empty-state{background:#fff!important;border:1px solid #EFECF9!important;border-radius:16px!important;
+  color:#6E6E8C!important;font-size:12.5px!important;line-height:1.9!important;padding:18px!important;text-align:center!important}
+html[data-look="nabd"] .made{background:#fff!important;border:1px solid #EFECF9!important;border-radius:18px!important}
+html[data-look="nabd"] .links a{color:#4B3BFF!important}
+html[data-look="nabd"] .scrim{background:rgba(20,20,43,.42)!important}
