@@ -55,3 +55,15 @@
     else backChip();
   }
 })();
+
+/* مسار — تحميل ملف تنسيق المعادلات (جذور طويلة، كسور، أسس ولواحق) */
+(function () {
+  if (window.__MASAR_MATHX_LOAD) return;
+  window.__MASAR_MATHX_LOAD = 1;
+  if (document.getElementById('mathxjs')) return;
+  var s = document.createElement('script');
+  s.id = 'mathxjs';
+  s.src = 'mathx.js?v=1';
+  s.async = false;
+  (document.head || document.documentElement).appendChild(s);
+})();

@@ -340,6 +340,8 @@
     var lis = document.querySelectorAll('.lh-sum li');
     [].forEach.call(lis, function (li) {
       if (li.getAttribute('data-split') === '1') return;
+      /* لو فيه رموز/كسور/جذور اتحوّلت، منسيبها زي ما هي: textContent بيمسح الوسوم */
+      if (li.querySelector('.mxf,.mxr,.mxltr')) { li.setAttribute('data-split', '1'); return; }
       var e = li.querySelector('.pt-en'), a = li.querySelector('.pt-ar');
       var et = e ? e.textContent.trim() : '', at = a ? a.textContent.trim() : '';
       if (!et && !at) return;
