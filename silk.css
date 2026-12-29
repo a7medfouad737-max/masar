@@ -617,3 +617,26 @@ html[data-look="nabd"] .wrap hr{display:none!important}
 /* ---------- ٣٠) الملخصات: مساحة تحت + عنوان مش تحت الهيدر ---------- */
 html[data-look="nabd"] body[data-page="summaries"] .wrap{padding-bottom:calc(160px + env(safe-area-inset-bottom))!important}
 html[data-look="nabd"] body[data-page="summaries"] [id]{scroll-margin-top:88px!important}
+
+/* ---------- ٣١) لون لكل مادة ---------- */
+html[data-subject="anatomy"]{--s-bg:#E7F1FF;--s-bd:#BBD3FF;--s-ac:#2F6BD8}
+html[data-subject="quality"]{--s-bg:#E8F7EE;--s-bd:#BFE8D0;--s-ac:#1F8A54}
+html[data-subject="human"]{--s-bg:#FFF4E3;--s-bd:#FFDDAE;--s-ac:#B8781A}
+html[data-subject="infection"]{--s-bg:#FFEDF0;--s-bd:#FFC9D4;--s-ac:#C43A55}
+html[data-subject="mechanics"]{--s-bg:#EDE9FF;--s-bd:#CFC4FF;--s-ac:#5B45F0}
+html[data-subject="physics"]{--s-bg:#E6F7FA;--s-bd:#BEE7EF;--s-ac:#1C7C8C}
+html[data-subject="chemistry"]{--s-bg:#F3E9FF;--s-bd:#DCC7FF;--s-ac:#6D3BC4}
+html[data-subject="math"]{--s-bg:#FBF3E4;--s-bd:#EDDCBC;--s-ac:#8A6420}
+html[data-subject] .sh-hero,
+html[data-subject] .sh-top,
+html[data-subject] .sh-board{background:var(--s-bg)!important;border-color:var(--s-bd)!important}
+html[data-subject] .sh-hero *{color:#221D4D}
+html[data-subject] .sh-hero .kicker,
+html[data-subject] .sh-hero .chip,
+html[data-subject] .sh-hero b{color:var(--s-ac)!important}
+html[data-subject] .lec-prog i,
+html[data-subject] .lec-prog span{background:var(--s-ac)!important}
+html[data-subject] .tabs .on{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
+/* الكروت اللي silk.js بيلوّنها */
+.sk-subj{background:var(--sk-bg)!important;border-color:var(--sk-bd)!important}
+.sk-subj .sk-dot,.sk-subj [class*="dot"],.sk-subj [class*="badge"],.sk-subj [class*="tag"],.sk-subj [class*="pill"]{color:var(--sk-ac)!important}

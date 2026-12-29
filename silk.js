@@ -62,3 +62,40 @@
   [300, 900, 1800, 3000, 5000].forEach(function (t) { setTimeout(clean, t); });
   window.addEventListener('load', clean);
 })();
+
+/* ---- لون لكل مادة: كروت الصفحات + صفحة المادة ---- */
+(function () {
+  var P = {
+    anatomy:   { bg:'#E7F1FF', bd:'#BBD3FF', ac:'#2F6BD8', re:/anatomy|أناتومي|التشريح|هيستولوج/i },
+    quality:   { bg:'#E8F7EE', bd:'#BFE8D0', ac:'#1F8A54', re:/quality|الجودة/i },
+    human:     { bg:'#FFF4E3', bd:'#FFDDAE', ac:'#B8781A', re:/human rights|حقوق الإنسان/i },
+    infection: { bg:'#FFEDF0', bd:'#FFC9D4', ac:'#C43A55', re:/infection|مكافحة العدوى/i },
+    mechanics: { bg:'#EDE9FF', bd:'#CFC4FF', ac:'#5B45F0', re:/mechanics|الميكانيكا/i },
+    physics:   { bg:'#E6F7FA', bd:'#BEE7EF', ac:'#1C7C8C', re:/physics|الفيزياء/i },
+    chemistry: { bg:'#F3E9FF', bd:'#DCC7FF', ac:'#6D3BC4', re:/chemistry|الكيمياء/i },
+    math:      { bg:'#FBF3E4', bd:'#EDDCBC', ac:'#8A6420', re:/mathematics|maths|\bmath\b|الرياضيات/i }
+  };
+  function sidFromUrl() { return (new URLSearchParams(location.search).get('subject') || '').toLowerCase(); }
+  function match(t) { for (var k in P) { if (P[k].re.test(t)) return P[k]; } return null; }
+  function setVars(e, c) {
+    e.style.setProperty('--sk-bg', c.bg); e.style.setProperty('--sk-bd', c.bd); e.style.setProperty('--sk-ac', c.ac);
+    e.classList.add('sk-subj');
+  }
+  function paint() {
+    var sid = sidFromUrl();
+    if (sid && P[sid]) document.documentElement.setAttribute('data-subject', sid);
+    var els = document.querySelectorAll('div,article,section,a,li');
+    for (var i = 0; i < els.length; i++) {
+      var e = els[i], r = e.getBoundingClientRect();
+      if (r.width < 130 || r.width > 620 || r.height < 70 || r.height > 420) continue;
+      if (e.classList.contains('sk-subj')) continue;
+      var bg = getComputedStyle(e).backgroundColor;
+      var m = bg.match(/rgba?\((\d+), (\d+), (\d+)/);
+      if (!m || +m[1] < 240 || +m[2] < 240 || +m[3] < 240) continue;
+      var c = match((e.innerText || '').slice(0, 90));
+      if (c) setVars(e, c);
+    }
+  }
+  [400, 1000, 2000, 3200, 5000].forEach(function (t) { setTimeout(paint, t); });
+  window.addEventListener('load', paint);
+})();
