@@ -270,7 +270,7 @@
     if (document.querySelector('.msk-b')) return;
     if (bar) {
       var t = document.createElement('div'); t.className = 'msk-t'; t.setAttribute('aria-hidden', 'true');
-      document.documentElement.appendChild(t);
+      document.body.insertBefore(t, document.body.firstChild);
     }
     var b = document.createElement('div'); b.className = 'msk-b'; b.setAttribute('aria-hidden', 'true');
     document.documentElement.appendChild(b);

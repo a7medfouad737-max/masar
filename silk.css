@@ -1194,5 +1194,6 @@ html[data-look="nabd"] body{padding-top:calc(74px + env(safe-area-inset-top))!im
 #nbcFab{display:none!important}
 html[data-look="nabd"] .nbc-bar::after{inset-inline:20px!important;bottom:5px!important;height:2px!important;border-radius:99px!important;opacity:.75}
 /* زر «اسأل مسار»: مساحة محجوزة في عمود نص المحاضرة عشان مفيش جملة تحته */
-#lbody .blk{padding-inline-end:0!important;padding-right:78px!important}
+#lbody .blk,#lbody p,#lbody li,.lh-sum li{padding-right:78px!important}
+.msk-t{z-index:40!important}
 html[data-look="nabd"] .ask-fab{width:64px!important;min-width:64px!important;height:34px!important;min-height:34px!important;inset-inline-end:12px!important;right:12px!important;bottom:calc(100px + env(safe-area-inset-bottom))!important;border-radius:999px!important;font-size:11px!important;font-weight:700!important}
