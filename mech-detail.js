@@ -11,7 +11,7 @@
         capAr: 'الـ free-body diagram على الحقيقة (نفس شكل محاضرة ٤): جسم واحد، وعليه القوى اللي بتأثر فيه بس.' }
     ],
     'mechanics-l5': [
-      { anchor: 'Station 4: the couple', src: 'img/mech-l5-couple.webp',
+      { anchor: 'Station 4: the couple', fallback: 'Couple C', src: 'img/mech-l5-couple.webp',
         cap: 'Designed diagram (not from the lecture slides): two equal, opposite forces a distance d apart turn the object, and the moment is F x d.',
         capAr: 'شكل مصمم — مش من ملف المحاضرة: قوتين متساويتين في اتجاهين متضادين بينهم مسافة d بيلفّوا الجسم، والعزم = F × d.' }
     ],
@@ -54,7 +54,18 @@
       var heads = [].slice.call(host.querySelectorAll('.bh h3, .bh'));
       var target = null;
       for (var i = 0; i < heads.length; i++) {
-        if (norm(heads[i].innerText).indexOf(want) >= 0) { target = heads[i]; break; }
+        if (norm(heads[i].textContent).indexOf(want) >= 0) { target = heads[i]; break; }
+      }
+      if (!target && f.fallback) {
+        var fw = norm(f.fallback);
+        var all = [].slice.call(host.querySelectorAll('*'));
+        for (var k = 0; k < all.length; k++) {
+          var el = all[k];
+          if (norm(el.textContent).indexOf(fw) < 0) continue;
+          var top = el;
+          while (top.parentNode && top.parentNode !== host) { top = top.parentNode; }
+          if (top.parentNode === host) { target = top; break; }
+        }
       }
       if (!target) return;
       var anchorEl = target.closest ? (target.closest('.bh') || target) : target;
