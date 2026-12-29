@@ -203,6 +203,16 @@
           if (!s.exists) return null;
           P.uid = (s.data() || {}).uid || '';
           return P.uid ? db.collection('users').doc(P.uid).get() : null;
+        }).then(function (snap) {
+          if (snap) return snap;
+          /* الحسابات القديمة اللي اتسجلت قبل مجموعة usernames: بندوّر على الاسم في users */
+          return db.collection('users').where('username', '==', want.toLowerCase()).limit(1).get()
+            .then(function (q) {
+              if (!q || q.empty) return null;
+              var d0 = q.docs[0];
+              P.uid = d0.id;
+              return d0;
+            })['catch'](function () { return null; });
         });
       }
       p.then(function (snap) {
