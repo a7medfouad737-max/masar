@@ -170,7 +170,9 @@
     save(FK, F);
     body.innerHTML = '<div class="fv-score"><b>' + ar(score) + ' من ' + ar(qs.length) + '</b>'
       + '<span>خلّصت في ' + clockTxt(secs) + '</span></div>'
-      + '<div class="fv-card">'
+      + '<button class="fv-btn" id="fvAgain" type="button">جرّب تاني</button>'
+      + '<a class="fv-btn ghost" style="display:block;text-align:center;text-decoration:none;margin-top:8px" href="lesson.html?subject=' + encodeURIComponent(current.subject) + '&id=' + encodeURIComponent(current.id) + '">افتح المحاضرة</a>'
+      + '<div class="fv-card" style="margin-top:10px;margin-bottom:170px">'
       +   '<div class="fv-h2" style="margin:0 0 6px"><b>اللي جاوبته</b><span>' + esc(current.title || '') + '</span></div>'
       +   qs.map(function (q, i) {
         var a = state.answers[i];
@@ -178,9 +180,7 @@
         return '<div class="fv-pt"><span class="fv-n" style="background:' + (ok ? '#EAF8F1' : (a === undefined ? '#F3F1FA' : '#FDEDEB')) + ';color:' + (ok ? '#1D8A5F' : (a === undefined ? '#8C8CA8' : '#C0442F')) + '">' + (ok ? '✓' : (a === undefined ? '—' : '✕')) + '</span>'
           + '<p>' + esc((q.optAr || q.opts)[q.a]) + '</p></div>';
       }).join('')
-      + '</div>'
-      + '<button class="fv-btn" id="fvAgain" type="button">جرّب تاني</button>'
-      + '<a class="fv-btn ghost" style="display:block;text-align:center;text-decoration:none;margin-top:8px" href="lesson.html?subject=' + encodeURIComponent(current.subject) + '&id=' + encodeURIComponent(current.id) + '">افتح المحاضرة</a>';
+      + '</div>';
     document.getElementById('fvAgain').onclick = function () { state = { running: false, left: SECS, tick: null, answers: {}, done: false }; drawIdle(); };
   }
 
