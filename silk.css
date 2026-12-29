@@ -1123,7 +1123,8 @@ html[data-look] body .ask-fab.ask-fab,html body[data-page] .ask-fab.ask-fab{
 }
 
 /* ---------- ٤٧) خلفية «وهج حبر هادي» ---------- */
-.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
+.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;contain:strict}
+body>.wrap,body>main,body>header,body>section,body>article,body>.page{position:relative;z-index:1}
 .bgfx i{position:absolute;display:block;border-radius:50%;filter:blur(34px);will-change:transform}
 .bgfx i:nth-child(1){width:340px;height:340px;right:-90px;top:-70px;opacity:.42;background:radial-gradient(circle at 50% 50%,#B7A8FF 0%,rgba(183,168,255,0) 70%);animation:bgA 26s ease-in-out infinite alternate}
 .bgfx i:nth-child(2){width:420px;height:420px;left:-140px;top:38%;opacity:.26;background:radial-gradient(circle at 50% 50%,#A9D8FF 0%,rgba(169,216,255,0) 72%);animation:bgB 34s ease-in-out infinite alternate}
