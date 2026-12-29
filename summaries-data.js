@@ -463,21 +463,21 @@ window.MASAR_SUMM = {
     if (typeof LESSONS === 'undefined') return;
     var FIGS = {
       'infection-l1': [
-        { after: 'What IPC measures aim to do', src: 'img/infection-l1-ipc-aims.jpg',
+        { after: 'What IPC measures aim to do', src: 'img/infection-l1-ipc-aims.webp',
           cap: 'IPC includes measures designed to prevent infections before they occur, break the chain of infection, reduce the spread of infectious diseases, protect healthcare workers and patients, and prevent healthcare-associated infections.',
           capAr: 'مكافحة العدوى فيها إجراءات هدفها: منع العدوى قبل ما تحصل، وكسر سلسلة العدوى، وتقليل انتشار الأمراض المعدية، وحماية الفريق الطبي والمرضى، ومنع العدوى المرتبطة بالرعاية الصحية.' },
-        { after: 'What IPC measures aim to do', src: 'img/infection-l1-ipc-why.jpg',
+        { after: 'What IPC measures aim to do', src: 'img/infection-l1-ipc-why.webp',
           cap: 'Why IPC matters: it lowers death and complication rates, prevents outbreaks, cuts healthcare costs, protects staff, and controls antimicrobial-resistant organisms.',
           capAr: 'ليه مكافحة العدوى مهمة: بتقلل الوفيات والمضاعفات، وبتمنع الأوبئة، وبتقلل تكلفة العلاج، وبتحمي الفريق، وبتتحكم في الميكروبات المقاومة للمضادات الحيوية.' },
-        { after: 'Gate 2: the six links', src: 'img/infection-l1-chain.jpg',
+        { after: 'Gate 2: the six links', src: 'img/infection-l1-chain.webp',
           cap: 'The chain of infection has six links: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host. Breaking any one link prevents the infection.',
           capAr: 'سلسلة العدوى ستة حلقات: الميكروب، والمخزن، ومخرج الميكروب، وطريقة الانتقال، ومدخل الميكروب، والشخص القابل للإصابة. وكسر أي حلقة منهم بيمنع العدوى.' },
-        { after: 'Transmission, direct and indirect', src: 'img/infection-l1-portals.jpg',
+        { after: 'Transmission, direct and indirect', src: 'img/infection-l1-portals.webp',
           cap: 'Portals of entry include the respiratory tract, the mouth, broken skin, the eye, the urinary tract and the intestine.',
           capAr: 'مداخل الميكروب بتشمل الجهاز التنفسي، والفم، والجلد المجروح، والعين، والجهاز البولي، والأمعاء.' }
       ],
       'infection-l2': [
-        { after: 'Stop 1: standard precautions', src: 'img/infection-l2-standard.jpg',
+        { after: 'Stop 1: standard precautions', src: 'img/infection-l2-standard.webp',
           cap: 'Standard precautions: hand hygiene, personal protective equipment, safe handling of medical equipment and sharps, and environmental cleaning.',
           capAr: 'الاحتياطات القياسية: نظافة الإيدين، ومهمات الوقاية الشخصية، والتعامل الآمن مع الأدوات والأدوات الحادة، وتنظيف البيئة.' }
       ]
@@ -503,42 +503,42 @@ window.MASAR_SUMM = {
     if (typeof LESSONS === 'undefined') return;
     var FIGS = {
       'infection-l3': [
-        { after: 'Compare the three gates', src: 'img/infection-l3-three-gates.jpg',
+        { after: 'Compare the three gates', src: 'img/infection-l3-three-gates.webp',
           cap: 'Compare the three gates: contact needs a gown and gloves; droplet adds a surgical mask and eye protection; airborne needs a fit-tested N95 respirator plus eye protection, gown and gloves.',
           capAr: 'قارن بين البوابات التلاتة: التلامس محتاج جاون وجوانتي؛ والرذاذ بيزوّد كمامة جراحية وحماية للعين؛ والهواء محتاج ماسك N95 متظبط المقاس مع حماية للعين وجاون وجوانتي.' },
-        { after: 'Gate 2: droplet precautions', src: 'img/infection-l3-droplet.jpg',
+        { after: 'Gate 2: droplet precautions', src: 'img/infection-l3-droplet.webp',
           cap: 'Droplet precautions: surgical mask and eye protection, keep a distance of about 6 feet, put a mask on the patient, and use a private room.',
           capAr: 'احتياطات الرذاذ: كمامة جراحية وحماية للعين، ومسافة حوالي 6 أقدام، وكمامة على المريض، وغرفة منفصلة.' },
-        { after: 'Gate 3: airborne precautions', src: 'img/infection-l3-airborne.jpg',
+        { after: 'Gate 3: airborne precautions', src: 'img/infection-l3-airborne.webp',
           cap: 'Airborne precautions: hand hygiene, an FFP2 or FFP3 (N95) respirator, eye protection, gloves when needed, and a closed door.',
           capAr: 'احتياطات الهواء: نظافة الإيدين، وماسك FFP2 أو FFP3 (N95)، وحماية للعين، وجوانتي لو محتاج، والباب مقفول.' }
       ],
       'infection-l5': [
-        { after: 'Base camp: what an HAI is', src: 'img/infection-l5-hai-types.jpg',
+        { after: 'Base camp: what an HAI is', src: 'img/infection-l5-hai-types.webp',
           cap: 'The common healthcare-associated infections: CAUTI, surgical site infection, CLABSI, ventilator-associated pneumonia, Clostridioides difficile, and hospital-acquired pneumonia.',
           capAr: 'أشهر العدوى المرتبطة بالرعاية الصحية: عدوى المسالك البولية بالقسطرة (CAUTI)، وعدوى مكان الجراحة، وعدوى الدم بالقسطرة الوريدية (CLABSI)، والالتهاب الرئوي المرتبط بالتنفس الصناعي، وعدوى الكلوستريديوم ديفيسيل، والالتهاب الرئوي المكتسب في المستشفى.' },
-        { after: 'Peak 1: CAUTI', src: 'img/infection-l5-cauti.jpg',
+        { after: 'Peak 1: CAUTI', src: 'img/infection-l5-cauti.webp',
           cap: 'CAUTI prevention in five steps: insert the catheter only when necessary, use aseptic technique, keep a closed drainage system, keep the bag below the level of the bladder, and remove the catheter as soon as possible.',
           capAr: 'منع عدوى القسطرة في خمس خطوات: تحط القسطرة لما يكون فيه داعي طبي بس، وتستخدم تقنية معقّمة، وتحافظ على نظام تصريف مغلق، وتخلي الكيس تحت مستوى المثانة، وتشيل القسطرة بأسرع ما يمكن.' },
-        { after: 'Peak 2: CLABSI', src: 'img/infection-l5-lines.jpg',
+        { after: 'Peak 2: CLABSI', src: 'img/infection-l5-lines.webp',
           cap: 'Central line sites: the internal jugular, the subclavian, a PICC in the arm, and the femoral vein.',
           capAr: 'أماكن القسطرة الوريدية المركزية: الوداجي الداخلي، وتحت الترقوة، وPICC في الذراع، والوريد الفخذي.' }
       ],
       'infection-l6': [
-        { after: 'Prions: an infectious agent with no DNA', src: 'img/infection-l6-prion.jpg',
+        { after: 'Prions: an infectious agent with no DNA', src: 'img/infection-l6-prion.webp',
           cap: 'How a prion works: the normal prion protein misfolds into PrP-Sc, then converts other proteins by templated conversion, then aggregates. The damage shows as spongiform change and protein deposits in the brain.',
           capAr: 'إزاي البريون بيشتغل: البروتين الطبيعي بيتشكّل غلط ويبقى PrP-Sc، وبعدين بيحوّل بروتينات تانية بنفس الطريقة، وبعدين بيتجمّع. والضرر بيبان في المخ كتغيّر إسفنجي وترسّبات بروتينية.' },
-        { after: 'Room 2: routes of exposure', src: 'img/infection-l6-routes.jpg',
+        { after: 'Room 2: routes of exposure', src: 'img/infection-l6-routes.webp',
           cap: 'The six routes of exposure: the respiratory tract, the alimentary tract, the genitourinary tract, broken skin, the parenteral route (needles and bites), and the conjunctiva.',
           capAr: 'مسارات التعرض الستة: الجهاز التنفسي، والجهاز الهضمي، والجهاز البولي التناسلي، والجلد المجروح، والطريق الحقني (إبر وعضّات)، والملتحمة.' }
       ],
       'infection-l7': [
-        { after: 'Island 1: what AMR is', src: 'img/infection-l7-resistance.jpg',
+        { after: 'Island 1: what AMR is', src: 'img/infection-l7-resistance.webp',
           cap: 'How resistance works: a mutation changes the penicillin-binding protein, the beta-lactam can no longer bind it, cell wall synthesis is not inhibited, and the bacterium survives the antibiotic.',
           capAr: 'إزاي المقاومة بتحصل: طفرة بتغيّر بروتين ربط البنسلين، فالبكتيريا بقت مش بتتأثر بالبيتالاكتام، وتصنيع جدار الخلية مش بيتوقف، والبكتيريا بتعيش رغم المضاد الحيوي.' }
       ],
       'infection-l8': [
-        { after: 'Stage 1: occupational health and its hazards', src: 'img/infection-l8-safety.jpg',
+        { after: 'Stage 1: occupational health and its hazards', src: 'img/infection-l8-safety.webp',
           cap: 'Occupational safety prevents accidents and injuries through PPE, guards and safe procedures, while occupational health protects against diseases and hazards; safety protects you today and health protects your future.',
           capAr: 'السلامة المهنية بتمنع الحوادث والإصابات عن طريق مهمات الوقاية والحواجز والإجراءات الآمنة، أما الصحة المهنية فبتحمي من الأمراض والمخاطر؛ السلامة بتحميك النهاردة والصحة بتحمي مستقبلك.' }
       ]

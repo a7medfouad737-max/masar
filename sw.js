@@ -1,7 +1,7 @@
 /* KEEP: OneSignal Web Push — لازم يفضل في نفس الملف ده */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* مسار — service worker (offline) */
-const VER = 'masar-v31-silk';
+const VER = 'masar-v32-webp';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -54,15 +54,15 @@ const CORE = [
 
 /* صور الشرح المفصّل — تتحمّل مرة واحدة عشان الدروس تشتغل أوفلاين */
 const IMGS = [
-  './img/anatomy-l1-excretory.jpg',
-  './img/anatomy-l1-histology.jpg',
-  './img/anatomy-l1-kidney.jpg',
-  './img/anatomy-l1-nephron.jpg',
-  './img/anatomy-l1-raas.jpg',
-  './img/anatomy-l2-glands.jpg',
-  './img/anatomy-l2-histology.jpg',
-  './img/anatomy-l2-parts.jpg',
-  './img/anatomy-l2-tract.jpg',
+  './img/anatomy-l1-excretory.webp',
+  './img/anatomy-l1-histology.webp',
+  './img/anatomy-l1-kidney.webp',
+  './img/anatomy-l1-nephron.webp',
+  './img/anatomy-l1-raas.webp',
+  './img/anatomy-l2-glands.webp',
+  './img/anatomy-l2-histology.webp',
+  './img/anatomy-l2-parts.webp',
+  './img/anatomy-l2-tract.webp',
   './img/q1-juran-trilogy.webp',
   './img/q1-mindmap.webp',
   './img/q1-pdca-flow.webp',

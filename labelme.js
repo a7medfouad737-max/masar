@@ -8,7 +8,7 @@
   var FIGS = {
     'anatomy-l1': [
       {
-        src: 'img/kidney-blank.jpg',
+        src: 'img/kidney-blank.webp',
         title: 'الكلية — قطاع طولي',
         parts: [
           { en: "Renal cortex", ar: "القشرة الكلوية", x: 75.5, y: 4.5 },
@@ -27,7 +27,7 @@
         ]
       },
       {
-        src: 'img/nephron-blank.jpg',
+        src: 'img/nephron-blank.webp',
         title: 'النفرون — وحدة تكوين البول',
         parts: [
           { en: "Glomerulus", ar: "الكبيبة", x: 25.0, y: 9.0 },

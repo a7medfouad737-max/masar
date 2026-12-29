@@ -253,15 +253,15 @@
   /* صور توضيحية — مش صور تشريح: تشبيه وشكل، والنص كله HTML فوقها. مفيش حروف جوه الصورة. */
   var FIGS = {
     'anatomy-l1': [
-      { after: 3, src: 'img/dsg-l1-route.jpg', en: 'Two streams in, one way out', ar: 'مجرى من الاتنين، ومخرج واحد',
+      { after: 3, src: 'img/dsg-l1-route.webp', en: 'Two streams in, one way out', ar: 'مجرى من الاتنين، ومخرج واحد',
         alt: 'Two soft shapes sending streams into one small reservoir, with a single tube leaving it' },
-      { after: 6, src: 'img/dsg-l1-place.jpg', en: 'Two kidneys, one on each side of the spine', ar: 'كليتين، واحدة على كل جنب من العمود الفقري',
+      { after: 6, src: 'img/dsg-l1-place.webp', en: 'Two kidneys, one on each side of the spine', ar: 'كليتين، واحدة على كل جنب من العمود الفقري',
         alt: 'Simplified back of a body with two soft rose shapes high on either side of the spine' },
-      { after: 11, src: 'img/dsg-l1-filter.jpg', en: 'A filter first, then a long tube', ar: 'فلتر الأول، وبعده أنبوب طويل',
+      { after: 11, src: 'img/dsg-l1-filter.webp', en: 'A filter first, then a long tube', ar: 'فلتر الأول، وبعده أنبوب طويل',
         alt: 'A fine mesh with droplets passing through it while small solid particles stay on top' },
-      { after: 14, src: 'img/dsg-l1-limbs.jpg', en: 'Water leaves one limb; ions leave the other', ar: 'المية بتخرج من فرع، والأيونات من الفرع التاني',
+      { after: 14, src: 'img/dsg-l1-limbs.webp', en: 'Water leaves one limb; ions leave the other', ar: 'المية بتخرج من فرع، والأيونات من الفرع التاني',
         alt: 'Two U-shaped channels: the left wall lets water droplets out, the right wall is closed to water while small sparkles pass outward' },
-      { after: 21, src: 'img/dsg-l1-water.jpg', en: 'Water goes back to the blood', ar: 'المية بترجع للدم',
+      { after: 21, src: 'img/dsg-l1-water.webp', en: 'Water goes back to the blood', ar: 'المية بترجع للدم',
         alt: 'Droplets rising from a pale tube into a soft rose ribbon of flow above it' }
     ]
   };

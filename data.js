@@ -1399,7 +1399,7 @@ const LESSONS = {
     },
     {
       "t": "fig",
-      "src": "img/anatomy-l1-excretory.jpg",
+      "src": "img/anatomy-l1-excretory.webp",
       "eager": true,
       "cap": "The excretory system: kidneys, ureters, bladder, urethra.",
       "capAr": "الجهاز الإخراجي: الكلى والحالبين والمثانة ومجرى البول."
@@ -1440,7 +1440,7 @@ const LESSONS = {
     },
     {
       "t": "fig",
-      "src": "img/anatomy-l1-kidney.jpg",
+      "src": "img/anatomy-l1-kidney.webp",
       "cap": "Kidney anatomy: capsule, cortex, medulla, pyramids, calyces, pelvis.",
       "capAr": "تشريح الكلية: الكبسولة، القشرة، اللب، الأهرامات، الكأسات وحوض الكلية."
     },
@@ -1490,7 +1490,7 @@ const LESSONS = {
     },
     {
       "t": "fig",
-      "src": "img/anatomy-l1-nephron.jpg",
+      "src": "img/anatomy-l1-nephron.webp",
       "cap": "The nephron with its blood supply, labelled.",
       "capAr": "النيفرون بالأوعية الدموية المغذية، بالمسميات."
     },
@@ -1601,7 +1601,7 @@ const LESSONS = {
     },
     {
       "t": "fig",
-      "src": "img/anatomy-l1-histology.jpg",
+      "src": "img/anatomy-l1-histology.webp",
       "cap": "Renal cortex: renal corpuscle, PCT and DCT.",
       "capAr": "قشرة الكلية: الكرية الكلوية والأنابيب الملتفة."
     },
@@ -1637,7 +1637,7 @@ const LESSONS = {
     },
     {
       "t": "fig",
-      "src": "img/anatomy-l1-raas.jpg",
+      "src": "img/anatomy-l1-raas.webp",
       "cap": "The renin–angiotensin–aldosterone system.",
       "capAr": "نظام الرينين والأنجيوتنسين والألدوستيرون."
     },
@@ -1679,7 +1679,7 @@ const LESSONS = {
     "en": "The urinary system is the body's filter. The kidneys filter the blood and remove waste, and the ureter carries the urine from each kidney down to the bladder. Blood arrives through the renal artery, is filtered in the kidney, and leaves through the renal vein.",
     "ar": "الجهاز البولي هو فلتر الجسم. الكلى بترشّح الدم وتخلّصه من الفضلات، والحالب بينقل البول من الكلية للمثانة. الدم بيوصل من الشريان الكلوي، بيتنضّف جوه الكلية، وبيخرج من الوريد الكلوي.",
     "img": {
-     "src": "img/anatomy-l1-excretory.jpg",
+     "src": "img/anatomy-l1-excretory.webp",
      "cap": "The excretory system: kidneys, ureters, bladder, urethra.",
      "capAr": "الجهاز الإخراجي: الكلى والحالبين والمثانة ومجرى البول."
     }
@@ -1696,7 +1696,7 @@ const LESSONS = {
     "en": "From the outside in: the renal capsule is a thin protective covering, the renal cortex is the outer layer and is rich in blood vessels, and the renal medulla is the inner layer that holds the renal pyramids. The pyramids end in renal papillae that drain urine into the minor and major calyces, which empty into the funnel-shaped renal pelvis and then into the ureter.",
     "ar": "من برّه لجوّه: الكبسولة الكلوية غطاء رفيع بيحمي الكلية، والقشرة الكلوية هي الطبقة الخارجية وفيها أوعية دموية كتير، واللب الكلوي هو الطبقة الداخلية اللي فيها الأهرامات الكلوية. الأهرامات بتنتهي بحلمات كلوية بتصرّف البول في الكأسات الصغيرة والكبيرة، والكأسات بتفرّغ في حوض الكلية على شكل قمع، وبعده الحالب.",
     "img": {
-     "src": "img/anatomy-l1-kidney.jpg",
+     "src": "img/anatomy-l1-kidney.webp",
      "cap": "Kidney anatomy: capsule, cortex, medulla, pyramids, calyces, pelvis.",
      "capAr": "تشريح الكلية: الكبسولة، القشرة، اللب، الأهرامات، الكأسات وحوض الكلية."
     },
@@ -1761,7 +1761,7 @@ const LESSONS = {
     "en": "The nephron begins with the glomerulus, a network of capillaries inside Bowman's capsule where the blood is filtered. Then come the proximal convoluted tubule (PCT), the loop of Henle, the distal convoluted tubule (DCT) and the collecting duct.",
     "ar": "النيفرون بيبدأ بالجلوميرولس، شبكة شعيرات دموية جوه كبسولة بومان وبيترشّح فيها الدم. وبعده الأنبوب الملتف القريب (PCT)، وحلقة هنلي، والأنبوب الملتف البعيد (DCT)، والقناة الجامعة.",
     "img": {
-     "src": "img/anatomy-l1-nephron.jpg",
+     "src": "img/anatomy-l1-nephron.webp",
      "cap": "The nephron with its blood supply, labelled.",
      "capAr": "النيفرون بالاوعية الدموية المغذية، بالمسميات."
     }
@@ -1808,7 +1808,7 @@ const LESSONS = {
     "en": "In the renal cortex you can see the renal corpuscles (the glomerulus inside Bowman's capsule) together with the proximal and distal convoluted tubules. The PCT is simple cuboidal with microvilli, and the DCT is simple cuboidal.",
     "ar": "في القشرة الكلوية بتظهر الكريّات الكلوية (الجلوميرولس جوه كبسولة بومان) مع الأنابيب الملتفة القريبة والبعيدة. الـ PCT مكعبي بسيط وله زغيبات دقيقة (microvilli)، والـ DCT مكعبي بسيط.",
     "img": {
-     "src": "img/anatomy-l1-histology.jpg",
+     "src": "img/anatomy-l1-histology.webp",
      "cap": "Renal cortex: renal corpuscle, PCT and DCT.",
      "capAr": "قشرة الكلية: الكرية الكلوية والأنابيب الملتفة القريبة والبعيدة."
     }
@@ -1831,7 +1831,7 @@ const LESSONS = {
     "en": "RAAS is the renin–angiotensin–aldosterone system, and the organs in the picture are the kidney, liver, lung and adrenal gland. When the pressure or the blood flow to the kidney drops, the kidney releases renin. The liver makes angiotensinogen, renin turns it into angiotensin I, and ACE from the lung turns angiotensin I into angiotensin II. Angiotensin II constricts the vessels and raises the pressure, and the adrenal gland releases aldosterone so the kidney reabsorbs more Na+ and water, which raises blood volume.",
     "ar": "RAAS اختصار Renin–Angiotensin–Aldosterone System، والأعضاء اللي في الصورة هي الكلية والكبد والرئة والغدة الكظرية. لما الضغط أو تدفق الدم للكلية يقل، الكلية بتفرز رينين. الكبد بينتج أنجيوتنسينوجين، والرينين بيحوّله لأنجيوتنسين 1، وإنزيم ACE من الرئة بيحوّله لأنجيوتنسين 2. أنجيوتنسين 2 بيقبض الأوعية ويرفع الضغط، والغدة الكظرية بتفرز ألدوستيرون فالكلية بترجّع صوديوم وماء أكتر، وحجم الدم يزيد.",
     "img": {
-     "src": "img/anatomy-l1-raas.jpg",
+     "src": "img/anatomy-l1-raas.webp",
      "cap": "RAAS: kidney, liver, lung and adrenal gland.",
      "capAr": "نظام RAAS: الكلية والكبد والرئة والغدة الكظرية."
     },
@@ -2048,7 +2048,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l2-tract.jpg",
+    "src": "img/anatomy-l2-tract.webp",
     "cap": "The gastrointestinal tract: the stomach between esophagus and duodenum.",
     "capAr": "القناة الهضمية: المعدة بين المريء والاثنا عشر."
    },
@@ -2064,7 +2064,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l2-parts.jpg",
+    "src": "img/anatomy-l2-parts.webp",
     "cap": "Parts of the stomach: cardia, fundus, body, antrum, pylorus.",
     "capAr": "أجزاء المعدة: الفؤاد، القاع، الجسم، الأنتروم، البواب."
    },
@@ -2101,7 +2101,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l2-histology.jpg",
+    "src": "img/anatomy-l2-histology.webp",
     "cap": "A section of the stomach wall with its layers labelled.",
     "capAr": "قطاع في جدار المعدة بطبقاته المكتوبة."
    },
@@ -2121,7 +2121,7 @@ const LESSONS = {
    },
    {
     "t": "fig",
-    "src": "img/anatomy-l2-glands.jpg",
+    "src": "img/anatomy-l2-glands.webp",
     "cap": "Gastric glands: mucous, parietal, chief and G-cells.",
     "capAr": "الغدد المعدية: المخاطية والجدارية والرئيسية وخلايا G."
    },
