@@ -165,6 +165,30 @@
     }, { passive: true });
   }
 
+  /* الشيت بيتموضع بالقياس، لأن body عليه transform من أنيميشن الصفحة
+     فبقى هو الـ containing block للعناصر الثابتة، وbottom الثابت بيطلع برة الشاشة.
+     بنقيس والعنصر لسه مخفي وبدون transform عشان الانتقال ميأثرش على القياس. */
+  function placeSheet() {
+    var s = document.getElementById('mxSheet');
+    if (!s) return;
+    var gap = 104;
+    var pt = s.style.transition, pf = s.style.transform;
+    s.style.transition = 'none';
+    s.style.transform = 'none';
+    s.style.maxHeight = Math.max(200, Math.min(480, window.innerHeight - gap - 40)) + 'px';
+    s.style.bottom = gap + 'px';
+    var r = s.getBoundingClientRect();
+    var diff = r.bottom - (window.innerHeight - gap);
+    if (Math.abs(diff) > 1) {
+      var cur = parseFloat(getComputedStyle(s).bottom) || gap;
+      s.style.bottom = (cur + diff) + 'px';
+    }
+    s.style.transition = pt;
+    s.style.transform = pf;
+  }
+  window.addEventListener('resize', function () { if (sheet.classList.contains('on')) placeSheet(); });
+  window.addEventListener('scroll', function () { if (sheet.classList.contains('on')) placeSheet(); }, { passive: true });
+
   function openSheet(i) {
     var M = MM[curId], f = fileOf(curId);
     var b = M.branches[i];
@@ -174,6 +198,7 @@
       + '<p class="mx-src">' + esc(f.title) + ' · ' + esc(subjName(f.subject)) + ' · ' + (b.items || []).length + ' نقطة</p>'
       + '<ul>' + (items || '<li>مفيش نقط في الفرع ده.</li>') + '</ul>'
       + '<div class="mx-act"><a href="lesson.html?subject=' + f.subject + '&id=' + f.id + '">افتح الدرس</a><button id="mxClose">اقفل</button></div>';
+    placeSheet();
     sheet.classList.add('on');
     document.getElementById('mxClose').onclick = function () { sheet.classList.remove('on'); };
   }
