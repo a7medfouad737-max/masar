@@ -13,7 +13,10 @@
 
   var F = load();
   F.sessions = F.sessions || [];
-  var st = { mode: 'work', left: WORK, on: false, timer: null, started: 0 };
+  var st = { mode: 'work', left: WORK, on: false, timer: null, started: 0, endAt: 0 };
+  var TK = 'masar.focus.run.v1';
+  function saveRun() { try { localStorage.setItem(TK, JSON.stringify({ mode: st.mode, left: st.left, on: st.on, endAt: st.endAt })); } catch (e) { } }
+  function loadRun() { try { var r = JSON.parse(localStorage.getItem(TK) || 'null'); return r && typeof r.left === 'number' ? r : null; } catch (e) { return null; } }
 
   head.innerHTML = '<div class="fc-head">'
     + '<a class="fc-back" href="index.html">→ الرئيسية</a>'
@@ -80,19 +83,21 @@
   }
 
   function tick() {
-    st.left--;
+    /* الوقت محسوب من الساعة مش من عدّاد — فالمؤقت بيكمل صح لو الشاشة اتقفلت أو التاب اتجمّد */
+    if (st.on && st.endAt) st.left = Math.max(0, Math.round((st.endAt - Date.now()) / 1000));
+    else st.left--;
     if (st.left <= 0) {
       if (st.mode === 'work') {
         var mins = Math.round((WORK - Math.max(0, st.left)) / 60) || 25;
         F.sessions.push({ t: Date.now(), m: WORK / 60 });
         save(F);
         drawWeek();
-        st.mode = 'break'; st.left = BREAK; st.on = false;
+        st.mode = 'break'; st.left = BREAK; st.on = false; st.endAt = 0; saveRun();
         clearInterval(st.timer);
         paint();
         return;
       }
-      st.mode = 'work'; st.left = WORK; st.on = false; clearInterval(st.timer); paint();
+      st.mode = 'work'; st.left = WORK; st.on = false; st.endAt = 0; saveRun(); clearInterval(st.timer); paint();
       return;
     }
     paint();
@@ -101,15 +106,45 @@
   document.getElementById('fcGo').onclick = function () {
     st.on = !st.on;
     this.textContent = st.on ? 'وقّف' : 'كمّل';
-    if (st.on) { st.timer = setInterval(tick, 1000); } else { clearInterval(st.timer); }
+    if (st.on) {
+      if (!st.left) st.left = st.mode === 'work' ? WORK : BREAK;
+      st.endAt = Date.now() + st.left * 1000;
+      st.timer = setInterval(tick, 1000);
+      tick();
+    } else {
+      if (st.endAt) st.left = Math.max(0, Math.round((st.endAt - Date.now()) / 1000));
+      st.endAt = 0;
+      clearInterval(st.timer);
+    }
+    saveRun();
     paint();
   };
   document.getElementById('fcReset').onclick = function () {
     clearInterval(st.timer);
-    st = { mode: 'work', left: WORK, on: false, timer: null, started: 0 };
+    st = { mode: 'work', left: WORK, on: false, timer: null, started: 0, endAt: 0 };
+    saveRun();
     document.getElementById('fcGo').textContent = 'ابدأ';
     paint();
   };
+
+  (function restoreRun() {
+    var r = loadRun();
+    if (!r) { paint(); return; }
+    st.mode = r.mode === 'break' ? 'break' : 'work';
+    st.on = !!r.on;
+    st.endAt = r.endAt || 0;
+    st.left = r.on && st.endAt ? Math.max(0, Math.round((st.endAt - Date.now()) / 1000)) : (r.left || WORK);
+    if (st.on && st.left > 0) {
+      document.getElementById('fcGo').textContent = 'وقّف';
+      st.timer = setInterval(tick, 1000);
+    } else if (st.on && st.left <= 0) {
+      st.on = false; st.left = st.mode === 'work' ? WORK : BREAK; st.endAt = 0;
+    }
+  })();
+
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && st.on) { tick(); }
+  });
 
   paint();
   drawWeek();
