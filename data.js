@@ -699,7 +699,7 @@ const FILES = [
   "part": "questions",
   "title": "Polar Rig: Mechanics Questions",
   "detail": "18 worked problems",
-  "slides": 24,
+  "slides": 22,
   "url": "https://a7medfouad737-max.github.io/ahmedfouad-library/1-PolarRig02_Mechanics_Questions-419bc96b.pptx",
   "file": "1-PolarRig02_Mechanics_Questions-419bc96b.pptx"
  },
