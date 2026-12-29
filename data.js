@@ -722,16 +722,6 @@ const FILES = [
   "slides": 32,
   "url": "https://github.com/a7medfouad737-max/ahmedfouad-library/releases/download/files-mech-rotor-atlas/RotorAtlas_Questions-93dcdd98.pptx",
   "file": "RotorAtlas_Questions-93dcdd98.pptx"
- },
- {
-  "id": "mechanics-review",
-  "subject": "mechanics",
-  "part": "questions",
-  "title": "ورقة مراجعة الميكانيكا",
-  "detail": "Mechanics review sheet: the laws in one place, then worked problems with drawings, English with Arabic underneath",
-  "slides": 18,
-  "url": "pdf/mechanics-review.pdf",
-  "file": "mechanics-review.pdf"
  }
 ];
 const LESSONS = {
