@@ -468,3 +468,23 @@ html[data-look="nabd"] .a-lv-num{
 }
 html[data-look="nabd"] .a-level{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important;border-radius:var(--silk-r-md)!important}
 html[data-look="nabd"] .a-tile{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important;border-radius:var(--silk-r-md)!important}
+
+/* ---------- ١٦) عناوين إنجليزي جوه صفحة عربي: تفضل مقروءة وما تتقصّش من أولها ---------- */
+html[data-look="nabd"] .wk-t b,
+html[data-look="nabd"] .wk-t > b,
+html[data-look="nabd"] .bn-row b,
+html[data-look="nabd"] .lec b,
+html[data-look="nabd"] .a-tile b,
+html[data-look="nabd"] .bn-list b{
+  unicode-bidi:plaintext;
+}
+html[data-look="nabd"] .wk-t > b{
+  display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;
+  overflow:hidden!important;white-space:normal!important;text-overflow:clip!important;
+  line-height:1.45!important;
+}
+html[data-look="nabd"] .wk-t > b .wk-weak{
+  display:inline-block;margin-inline-start:8px;font-style:normal;font-size:10.5px;font-weight:700;
+  color:var(--silk-primary);background:var(--silk-lilac);border:1px solid #DFD8FF;
+  border-radius:999px;padding:2px 8px;vertical-align:1px;
+}
