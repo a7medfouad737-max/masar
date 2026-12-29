@@ -104,7 +104,7 @@
         var isEn = /^[\x00-\x7F\s]*$/.test(txt) && /[A-Za-z]/.test(txt);
         return '<span class="' + (isEn ? 'pt-en' : 'pt-ar') + '" dir="' + (isEn ? 'ltr' : 'rtl') + '">' + esc2(txt) + '</span>';
       }
-      card.innerHTML = '<h4>خلاصة المحاضرة في <b class="lh-sum-n">' + ar(pts.length) + '</b> ' + (pts.length === 1 ? 'نقطة' : pts.length === 2 ? 'نقطتين' : 'نقاط') + '</h4><ul>'
+      card.innerHTML = '<h4>خلاصة المحاضرة في <b class="lh-sum-n">' + (pts.length >= 3 && pts.length <= 10 ? ['', '', '', 'ثلاث', 'أربع', 'خمس', 'ست', 'سبع', 'ثماني', 'تسع', 'عشر'][pts.length] : ar(pts.length)) + '</b> ' + (pts.length === 1 ? 'نقطة' : pts.length === 2 ? 'نقطتين' : 'نقاط') + '</h4><ul>'
         + pts.map(function (t) { return '<li>' + ptHtml(t) + '</li>'; }).join('')
         + '</ul>';
       tb.insertAdjacentElement('afterend', card);
