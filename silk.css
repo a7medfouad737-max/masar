@@ -1043,3 +1043,11 @@ html[data-skin="sadaf"] .sh-chip{background:#EDE9FF!important;border-color:#DED3
 html[data-skin="sadaf"] .sh-prog{background:#EDE9FF!important}
 html[data-skin="sadaf"] .sh-prog i,html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#5B3FD9!important}
 html[data-skin="sadaf"] .tabs button:not(.on){background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
+
+/* ---------- ٤٢) شريحة «موادك» وشرائح صفوف المادة بلون الرؤية ---------- */
+html[data-skin="med"] body[data-page] .sh-chip{background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
+html[data-skin="med"] .summ-link span,html[data-skin="med"] .gl-link span{background:#DCEDE7!important;color:#176B63!important}
+html[data-skin="atlas"] body[data-page] .sh-chip{background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="atlas"] .summ-link span,html[data-skin="atlas"] .gl-link span{background:#E6F4F0!important;color:#0B6E5F!important}
+html[data-skin="sadaf"] body[data-page] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#5B3FD9!important}
+html[data-skin="sadaf"] .summ-link span,html[data-skin="sadaf"] .gl-link span{background:#EDE9FF!important;color:#5B3FD9!important}
