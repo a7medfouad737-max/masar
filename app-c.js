@@ -1576,7 +1576,24 @@
     if (!list.length) {
       body.innerHTML = `<div class="empty-state">لسه مغلطتش في أي سؤال. أي غلط في أي كويز هيتجمع هنا لوحده عشان تراجعه قبل الامتحان.</div>`;
     } else {
-      body.innerHTML = list.map(m => {
+      const byLesson = {};
+      list.forEach(m => { byLesson[m.id] = (byLesson[m.id] || 0) + 1; });
+      const ranked = Object.keys(byLesson).map(id => ({ id: id, n: byLesson[id] }))
+        .sort((a, b) => b.n - a.n || String(a.id).localeCompare(String(b.id))).slice(0, 5);
+      const mcount = n => n === 1 ? 'غلطة واحدة' : n === 2 ? 'غلطتين' : (n >= 3 && n <= 10 ? ar(n) + ' غلطات' : ar(n) + ' غلطة');
+      const rankHTML = ranked.length >= 2 ? `<div class="mst-rank" style="margin:0 0 18px">
+        <div class="lbl" style="font-size:13px;font-weight:800;color:var(--ink-soft);margin:0 0 6px">أكتر ٥ دروس بتغلط فيها — من ${mcount(list.length)}</div>
+        ${ranked.map((r, i) => {
+          const f = fileById(r.id); const s = f ? subj(f.subject) : null;
+          return `<a class="mst-rank-row" href="lesson.html?subject=${f ? f.subject : ''}&id=${r.id}" style="display:flex;align-items:center;gap:10px;padding:11px 12px;border-top:1px solid var(--line);text-decoration:none;color:inherit">
+            <span style="min-width:20px;font-weight:800;color:var(--ink-soft)">${ar(i + 1)}</span>
+            <span style="flex:1;font-weight:700;line-height:1.35">${f ? f.title : r.id}</span>
+            ${s ? `<span class="chip">${s.name}</span>` : ''}
+            <span style="font-size:12px;font-weight:700;color:var(--terra,#c1543a);white-space:nowrap">${mcount(r.n)}</span>
+          </a>`;
+        }).join('')}
+      </div>` : '';
+      body.innerHTML = rankHTML + list.map(m => {
         const f = fileById(m.id);
         const s = f ? subj(f.subject) : null;
         return `<div class="mst">
