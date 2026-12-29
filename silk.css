@@ -1127,7 +1127,7 @@ html{background:#F8F9FA!important}
 html body{background:transparent!important}
 .nh{background:transparent!important}
 
-.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;-webkit-mask-image:radial-gradient(ellipse 74% 58% at 50% 46%,transparent 0 46%,#000 92%);mask-image:radial-gradient(ellipse 74% 58% at 50% 46%,transparent 0 46%,#000 92%)}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
 .bgfx>*{position:absolute;inset:0;display:block;pointer-events:none}
 
 .bgfx>i:nth-child(1){background:radial-gradient(circle at 78% 6%,rgba(44,55,144,.18) 0%,rgba(44,55,144,0) 58%);animation:bgA 30s ease-in-out infinite alternate}
@@ -1186,8 +1186,8 @@ html[data-look="nabd"] body{padding-top:calc(74px + env(safe-area-inset-top))!im
   inset-inline:12px!important;right:12px!important;left:12px!important;
   height:56px!important;padding:0 10px!important;
   border-radius:20px!important;border:1px solid #E6E3F1!important;
-  background:rgba(255,255,255,.86)!important;
-  -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
+  background:rgba(255,255,255,.94)!important;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   box-shadow:0 10px 26px rgba(34,29,77,.10)!important;
   transition:transform 220ms cubic-bezier(.2,.8,.2,1);
 }
