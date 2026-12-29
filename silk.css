@@ -1026,3 +1026,6 @@ html[data-skin="sadaf"] .sk-subj{background:rgba(255,255,255,.94)!important;bord
 html[data-skin="med"] .sh-back,html[data-skin="med"] .nbc-bar .sh-back{color:#176B63!important}
 html[data-skin="atlas"] .sh-back,html[data-skin="atlas"] .nbc-bar .sh-back{color:#0B6E5F!important}
 html[data-skin="sadaf"] .sh-back,html[data-skin="sadaf"] .nbc-bar .sh-back{color:#5B3FD9!important}
+html[data-skin="med"] #nh-dock .on,html[data-skin="med"] #nh-dock .on svg,html[data-skin="med"] #nh-dock a.on svg{color:#176B63!important;stroke:#176B63!important;filter:none!important}
+html[data-skin="atlas"] #nh-dock .on,html[data-skin="atlas"] #nh-dock .on svg,html[data-skin="atlas"] #nh-dock a.on svg{color:#0B6E5F!important;stroke:#0B6E5F!important;filter:none!important}
+html[data-skin="sadaf"] #nh-dock .on,html[data-skin="sadaf"] #nh-dock .on svg,html[data-skin="sadaf"] #nh-dock a.on svg{color:#5B3FD9!important;stroke:#5B3FD9!important;filter:none!important}
