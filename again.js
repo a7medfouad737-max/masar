@@ -6,6 +6,25 @@
 
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function rich(html) {
+    var d = document.createElement('div');
+    d.innerHTML = String(html == null ? '' : html);
+    [].slice.call(d.querySelectorAll('span.fr')).forEach(function (el) {
+      var kids = [].slice.call(el.children);
+      var num = kids[0] ? kids[0].innerHTML.trim() : '';
+      var den = kids[1] ? kids[1].innerHTML.trim() : '';
+      var w = document.createElement('span');
+      w.className = 'ag-fr';
+      w.innerHTML = '<span class="n">' + num + '</span><span class="d">' + den + '</span>';
+      el.replaceWith(w);
+    });
+    var keep = { 'ag-fr': 1, n: 1, d: 1 };
+    [].slice.call(d.querySelectorAll('*')).reverse().forEach(function (el) {
+      if (keep[el.className]) { [].slice.call(el.attributes).forEach(function (at) { if (at.name !== 'class') el.removeAttribute(at.name); }); return; }
+      el.replaceWith(document.createTextNode(el.textContent || ''));
+    });
+    return d.innerHTML;
+  }
   function plain(s) { var d = document.createElement('div'); d.innerHTML = String(s == null ? '' : s); return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
 
   var FILES = window.FILES || [], LES = window.LESSONS || {}, SUBJ = window.SUBJECTS || [];
@@ -15,12 +34,12 @@
   /* نجمع العربي بس، بلوك بلوك، عشان كل نقطة تبقى جملة كاملة من الدرس */
   function walk(v, out) {
     if (v == null) return;
-    if (typeof v === 'string') { var t = plain(v); if (t) out.push(t); return; }
+    if (typeof v === 'string') { var t = plain(v); if (t) out.push({ txt: t, html: v }); return; }
     if (typeof v === 'number') return;
     if (Array.isArray(v)) {
       v.forEach(function (x) {
         if (Array.isArray(x) && x.length >= 2 && typeof x[0] === 'string' && typeof x[1] === 'string') {
-          var t = plain(x[1]); if (t) out.push(t); return;
+          var t = plain(x[1]); if (t) out.push({ txt: t, html: x[1] }); return;
         }
         walk(x, out);
       });
@@ -29,7 +48,7 @@
     if (typeof v === 'object') {
       Object.keys(v).forEach(function (k) {
         if (k === 't' || k === 'k' || k === 'en') return;
-        if (k === 'ar') { var t = plain(v[k]); if (t) out.push(t); return; }
+        if (k === 'ar') { var t = plain(v[k]); if (t) out.push({ txt: t, html: v[k] }); return; }
         walk(v[k], out);
       });
     }
@@ -40,7 +59,7 @@
     var out = [];
     (L.blocks || []).forEach(function (b) {
       var a = []; walk(b, a);
-      a.forEach(function (t) { if (t.length > 25) out.push(t); });
+      a.forEach(function (t) { if (t.txt.length > 25) out.push(t); });
     });
     return out;
   }
@@ -67,8 +86,8 @@
     var show = pts.slice(0, want);
     if (level === 3 && show.length) {
       var first = show[0];
-      var dot = first.indexOf('.');
-      if (dot > 40) show = [first.slice(0, dot + 1)];
+      var dot = first.txt.indexOf('.');
+      if (dot > 40) show = [{ txt: first.txt.slice(0, dot + 1), html: rich(first.txt.slice(0, dot + 1)) }];
     }
 
     head.innerHTML = '<div class="ag-head">'
@@ -84,7 +103,7 @@
       + '<div class="ag-top"><span class="ag-step">مرة ' + ar(level) + ' من ٣</span><span class="ag-dots">' + dots + '</span></div>'
       + '<p class="ag-src">' + esc(f ? f.title : '') + ' · ' + esc(f ? subjName(f.subject) : '') + '</p>'
       + (show.length
-        ? '<ul class="ag-list">' + show.map(function (t, i) { return '<li><b>' + ar(i + 1) + '</b>' + esc(t) + '</li>'; }).join('') + '</ul>'
+        ? '<ul class="ag-list">' + show.map(function (t, i) { return '<li><b>' + ar(i + 1) + '</b><span>' + rich(t.html) + '</span></li>'; }).join('') + '</ul>'
         : '<div class="ag-empty">المحاضرة دي لسه ملهاش شرح عربي.</div>')
       + (level < 3
         ? '<button class="ag-btn" id="agAgain">اشرحها تاني — أبسط</button>'
