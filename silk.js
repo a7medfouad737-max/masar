@@ -175,7 +175,7 @@
 (function () {
   function a11y() {
     var i;
-    var en = document.querySelectorAll('.en, .en-line, [data-lang="en"]');
+    var en = document.querySelectorAll('.en, .en-line, .pt-en, .lh-en, [data-lang="en"]');
     for (i = 0; i < en.length; i++) if (!en[i].getAttribute('lang')) { en[i].setAttribute('lang', 'en'); if (!en[i].getAttribute('dir')) en[i].setAttribute('dir', 'ltr'); }
 
     var imgs = document.querySelectorAll('img:not([alt])');
@@ -196,5 +196,5 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', a11y); else a11y();
   window.addEventListener('load', a11y);
-  [900, 2200].forEach(function (t) { setTimeout(a11y, t); });
+  [900, 2200, 4000, 6500].forEach(function (t) { setTimeout(a11y, t); });
 })();
