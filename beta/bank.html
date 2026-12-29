@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>بنك الأسئلة · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="ds/tokens.css?v=3">
+<link rel="stylesheet" href="ds/fonts.css?v=1">
+<link rel="stylesheet" href="ds/base.css?v=1">
+<link rel="stylesheet" href="ds/layout.css?v=2">
+<link rel="stylesheet" href="ds/clay.css?v=1">
+</head>
+<body class="clay">
+
+<main class="mag">
+
+  <header class="hb">
+    <span class="dots"></span>
+    <div class="in" style="margin-top:0">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" inputmode="search" placeholder="دوّر في الأسئلة أو المحاضرات" aria-label="بحث في بنك الأسئلة">
+      </div>
+      <div class="chiprow" id="chips"></div>
+    </div>
+  </header>
+
+  <div class="chips4" id="stats"></div>
+
+  <div class="sect">
+    <div class="sect-h"><h2 id="listTitle">الأسئلة</h2><span id="listCount"></span></div>
+    <div id="list" aria-live="polite"></div>
+    <div id="moreWrap" style="text-align:center;padding:14px 0 2px">
+      <button class="btn ghost" id="more" type="button" style="min-height:44px">حمّل اللي بعده</button>
+    </div>
+  </div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:14px">
+    <div class="bt">
+      <div class="tx"><h3>امتحن نفسك بالبنك</h3><p id="ctaSub">كويز كامل من الأسئلة</p></div>
+      <button class="cbtn" type="button" onclick="location.href='exam.html'">ابدأ</button>
+    </div>
+  </div>
+
+</main>
+
+<script src="ds/nav.js?v=3"></script>
+<script src="ds/icons.js?v=2"></script>
+<script src="ds/layout.js?v=2" data-title="بنك الأسئلة" data-sub="٨ مواد · بنك الامتحان" data-back="1" data-active="book" data-right="search"></script>
+
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=102"></script>
+<script src="suborder.js?v=1"></script>
+<script src="qbank.js?v=1"></script>
+
+<script>
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var BANK = window.MASAR_QBANK || {};
+  var SUBS = window.SUBJECTS || [];
+  var FILES = window.FILES || [];
+
+  var S = {};
+  try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }
+  var MIST = S.mist || {};
+
+  var fileById = {};
+  FILES.forEach(function (f) { fileById[f.id] = f; });
+  var subById = {};
+  SUBS.forEach(function (s) { subById[s.id] = s; });
+
+  /* كل سؤال: {lecture, subject, q, opts, a, n} */
+  var ALL = [];
+  Object.keys(BANK).forEach(function (lect) {
+    var list = BANK[lect] || [];
+    var f = fileById[lect] || {};
+    var sid = f.subject || (lect.split('-')[0]);
+    var sub = subById[sid] || {};
+    list.forEach(function (it, i) {
+      ALL.push({
+        lect: lect, subject: sid, subName: sub.name || sid,
+        lecTitle: f.title || lect,
+        q: it.q, opts: it.opts || [], a: it.a || 0,
+        n: i + 1
+      });
+    });
+  });
+
+  var TOTAL = ALL.length;
+  var LECTS = Object.keys(BANK).length;
+  var WRONG = Object.keys(MIST).length;
+
+  /* ---------- شريط الأرقام ---------- */
+  document.getElementById('stats').innerHTML = [
+    ['doc', '#2E8BFF', '#E8F1FE', TOTAL, 'سؤال'],
+    ['clock', '#F0A22E', '#FEF1DE', LECTS, 'محاضرة'],
+    ['x', '#F4573D', '#FEECE9', WRONG, 'في دفتر الأخطاء'],
+    ['book', '#6D4DF2', '#EFEBFE', SUBS.length, 'مواد']
+  ].map(function (c) {
+    return '<div class="chip4" style="background:linear-gradient(160deg,' + c[2] + ' 0%,#fff 150%)">'
+      + '<span class="ci" style="color:' + c[1] + '">' + MasarIcons.get(c[0], 14) + '</span>'
+      + '<b class="n" style="color:' + c[1] + '">' + AR(c[3]) + '</b><span class="l">' + c[4] + '</span></div>';
+  }).join('');
+
+  /* ---------- شرائح المواد ---------- */
+  var subjCount = {};
+  ALL.forEach(function (q) { subjCount[q.subject] = (subjCount[q.subject] || 0) + 1; });
+  var chips = document.getElementById('chips');
+  var cur = '';
+  var chipList = [{ id: '', name: 'الكل', n: TOTAL }];
+  SUBS.forEach(function (s) {
+    if (subjCount[s.id]) chipList.push({ id: s.id, name: s.name, n: subjCount[s.id] });
+  });
+  chips.innerHTML = chipList.map(function (c, i) {
+    return '<button class="chip' + (i === 0 ? ' on' : '') + '" type="button" data-s="' + c.id + '">' + c.name + ' · ' + AR(c.n) + '</button>';
+  }).join('');
+  chips.addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) return;
+    cur = b.getAttribute('data-s');
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function (x) { x.classList.toggle('on', x === b); });
+    shown = PAGE; render();
+  });
+
+  /* ---------- القائمة ---------- */
+  var q = '';
+  var PAGE = 20, shown = PAGE;
+  var input = document.getElementById('q');
+  input.addEventListener('input', function () { q = input.value.trim(); shown = PAGE; render(); });
+
+  function match(x) {
+    if (cur && x.subject !== cur) return false;
+    if (!q) return true;
+    var hay = (x.q + ' ' + x.lecTitle + ' ' + x.subName + ' ' + (x.opts || []).join(' ')).toLowerCase();
+    return hay.indexOf(q.toLowerCase()) > -1;
+  }
+
+  function row(x, i) {
+    var st = MIST[x.lect + '#' + (x.n - 1)] ? ['غلط', 'var(--c-coral)'] : ['لسه', '#6B7390'];
+    return '<div class="lrow qrowx" data-i="' + i + '" style="cursor:pointer">'
+      + '<span class="ix num">' + AR(x.n) + '</span>'
+      + '<div class="tx"><b>' + x.q + '</b><small>' + x.subName + ' · ' + x.lecTitle + '</small>'
+      + '<div class="ans" hidden style="margin-top:8px">' + (x.opts || []).map(function (o, k) {
+          return '<div class="opt' + (k === x.a ? ' ok' : '') + '"><span class="k">' + 'أبجد'[k] + '</span><span class="t">' + o + '</span></div>';
+        }).join('') + '</div></div>'
+      + '<span class="pill" style="background:' + st[1] + '14;color:' + st[1] + '">' + st[0] + '</span></div>';
+  }
+
+  var list = document.getElementById('list');
+  var filtered = [];
+  function render() {
+    filtered = ALL.filter(match);
+    var slice = filtered.slice(0, shown);
+    list.innerHTML = slice.length
+      ? slice.map(row).join('')
+      : '<div style="padding:22px 0;text-align:center;color:var(--c-ink-soft);font-size:12.5px">مفيش أسئلة بالبحث ده</div>';
+    document.getElementById('listCount').textContent = 'بتشوف ' + AR(slice.length) + ' من ' + AR(filtered.length);
+    document.getElementById('listTitle').textContent = cur ? (subById[cur] || {}).name || 'الأسئلة' : 'كل الأسئلة';
+    document.getElementById('moreWrap').style.display = filtered.length > shown ? '' : 'none';
+    document.getElementById('ctaSub').textContent = WRONG
+      ? AR(WRONG) + ' سؤال في دفتر الأخطاء'
+      : AR(TOTAL) + ' سؤال جاهز للمراجعة';
+  }
+
+  list.addEventListener('click', function (e) {
+    var r = e.target.closest('.qrowx'); if (!r) return;
+    var a = r.querySelector('.ans'); if (a) a.hidden = !a.hidden;
+  });
+  document.getElementById('more').addEventListener('click', function () { shown += PAGE; render(); });
+
+  render();
+})();
+</script>
+
+</body>
+</html>

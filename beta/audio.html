@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>ملخص صوتي · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="ds/tokens.css?v=3">
+<link rel="stylesheet" href="ds/fonts.css?v=1">
+<link rel="stylesheet" href="ds/base.css?v=1">
+<link rel="stylesheet" href="ds/layout.css?v=2">
+<link rel="stylesheet" href="ds/clay.css?v=1">
+</head>
+<body class="clay">
+
+<main class="mag">
+
+  <header class="hb" id="band">
+    <span class="dots"></span>
+    <div class="in" style="margin-top:0">
+      <div id="nowTitle" style="font-family:var(--f-head);font-size:13.5px;font-weight:600;letter-spacing:-.2px;line-height:1.5">…</div>
+      <div id="nowMeta" style="font-size:11px;color:rgba(255,255,255,.78);margin-top:3px">…</div>
+      <div class="wrow">
+        <button class="pbtn" id="play" type="button" aria-label="تشغيل"></button>
+        <div class="wave" id="wave" role="slider" aria-label="موضع التشغيل" tabindex="0"></div>
+      </div>
+      <div class="ptime"><span id="tNow">٠٠:٠٠</span><span id="tAll">--:--</span></div>
+      <div class="speeds" id="speeds">
+        <span data-r="1">١×</span><span data-r="1.25" class="on">١٫٢٥×</span><span data-r="1.5">١٫٥×</span><span data-r="2">٢×</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="chiprow" id="chips"></div>
+
+  <div class="sect">
+    <div class="sect-h"><h2>المحاضرات اللي ليها صوت</h2><span id="count"></span></div>
+    <div id="list"></div>
+  </div>
+
+  <div class="sect" style="margin-top:18px">
+    <div class="sect-h"><h2>مواد المحاضرة</h2></div>
+    <div class="trio" id="trio"></div>
+  </div>
+
+  <div class="grow"></div>
+
+  <div class="bd act" style="margin-top:14px">
+    <button class="full" id="dl" type="button">نزّل الملف الصوتي</button>
+  </div>
+
+</main>
+
+<audio id="au" preload="metadata"></audio>
+
+<script src="ds/nav.js?v=3"></script>
+<script src="ds/icons.js?v=2"></script>
+<script src="ds/layout.js?v=2" data-title="ملخص صوتي" data-sub="٥٤ محاضرة بصوت سلمى" data-back="1" data-active="book" data-right="download"></script>
+
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=102"></script>
+<script src="suborder.js?v=1"></script>
+<script src="audio.js?v=10"></script>
+
+<script>
+(function () {
+  'use strict';
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (c) { return '٠١٢٣٤٥٦٧٨٩'[+c]; }); };
+  var MAP = window.MASAR_AUDIO || {};
+  var FILES = window.FILES || [];
+  var SUBS = window.SUBJECTS || [];
+
+  var fileById = {}, subById = {};
+  FILES.forEach(function (f) { fileById[f.id] = f; });
+  SUBS.forEach(function (s) { subById[s.id] = s; });
+
+  /* قائمة المحاضرات اللي ليها ملف صوتي — من نفس الخريطة اللي الدرس بيستعملها */
+  var ITEMS = Object.keys(MAP).map(function (id) {
+    var f = fileById[id] || {};
+    var sid = f.subject || id.split('-')[0];
+    return { id: id, src: MAP[id], title: f.title || id, subject: sid, subName: (subById[sid] || {}).name || sid };
+  });
+
+  var au = document.getElementById('au');
+  var wave = document.getElementById('wave');
+  var BARS = 44;
+  wave.innerHTML = Array.from({ length: BARS }, function () { return '<i></i>'; }).join('');
+  var bars = Array.prototype.slice.call(wave.children);
+
+  var cur = null;
+
+  function pick(id) {
+    cur = ITEMS.filter(function (x) { return x.id === id; })[0] || ITEMS[0];
+    if (!cur) return;
+    au.src = cur.src;
+    document.getElementById('nowTitle').textContent = cur.title;
+    document.getElementById('nowMeta').innerHTML = cur.subName + ' · <bdi class="num" id="tAll2">--:--</bdi> دقيقة';
+    var hs = document.querySelector('.msr-hdr__t small'); if (hs) hs.textContent = cur.title;
+    document.getElementById('tAll').textContent = '--:--';
+    document.getElementById('tNow').textContent = '٠٠:٠٠';
+    setPlayIcon(false);
+    document.getElementById('dl').onclick = function () { location.href = cur.src; };
+    document.getElementById('trio').innerHTML = trio(cur);
+    paint(0);
+    try { au.load(); } catch (e) {}
+  }
+
+  function mmss(t) {
+    if (!isFinite(t)) return '--:--';
+    var m = Math.floor(t / 60), s = Math.floor(t % 60);
+    return AR((m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s);
+  }
+
+  function setPlayIcon(playing) {
+    document.getElementById('play').innerHTML = MasarIcons.get(playing ? 'pause' : 'play', 18);
+  }
+
+  function paint(ratio) {
+    var n = Math.round(ratio * BARS);
+    bars.forEach(function (b, i) {
+      b.classList.toggle('on', i < n);
+      var h = 10 + Math.abs(Math.sin((i + 1) * 1.7)) * 30;
+      b.style.height = Math.round(h) + 'px';
+    });
+  }
+
+  au.addEventListener('loadedmetadata', function () {
+    document.getElementById('tAll').textContent = mmss(au.duration);
+    var all = document.getElementById('tAll2');
+    if (all) all.textContent = mmss(au.duration);
+  });
+  au.addEventListener('timeupdate', function () {
+    document.getElementById('tNow').textContent = mmss(au.currentTime);
+    if (au.duration) paint(au.currentTime / au.duration);
+  });
+  au.addEventListener('play', function () { setPlayIcon(true); });
+  au.addEventListener('pause', function () { setPlayIcon(false); });
+  au.addEventListener('ended', function () { setPlayIcon(false); paint(0); });
+
+  document.getElementById('play').addEventListener('click', function () {
+    if (au.paused) { au.play().catch(function () {}); } else { au.pause(); }
+  });
+
+  wave.addEventListener('click', function (e) {
+    var r = wave.getBoundingClientRect();
+    var x = (e.clientX - r.left) / r.width;
+    if (document.dir === 'rtl') x = 1 - x;
+    if (au.duration) au.currentTime = Math.max(0, Math.min(1, x)) * au.duration;
+  });
+
+  document.getElementById('speeds').addEventListener('click', function (e) {
+    var s = e.target.closest('span'); if (!s) return;
+    Array.prototype.forEach.call(this.children, function (x) { x.classList.toggle('on', x === s); });
+    au.playbackRate = parseFloat(s.getAttribute('data-r'));
+  });
+
+  function trio(x) {
+    var f = fileById[x.id] || {};
+    return ''
+      + '<a class="tile" href="lesson.html?subject=' + encodeURIComponent(x.subject) + '&id=' + encodeURIComponent(x.id) + '">'
+      + '<span class="tic" style="color:#F4573D;background:#FEECE9">' + MasarIcons.get('file', 17) + '</span><b>المحاضرة</b><small>الشرح الكامل</small></a>'
+      + '<a class="tile" href="flashcards.html">'
+      + '<span class="tic" style="color:#D9468B;background:#FCE8F1">' + MasarIcons.get('cards', 17) + '</span><b>فلاش كاردز</b><small>مراجعة سريعة</small></a>'
+      + '<a class="tile" href="mind-map.html?id=' + encodeURIComponent(x.id) + '">'
+      + '<span class="tic" style="color:#6D4DF2;background:#EFEBFE">' + MasarIcons.get('layers', 17) + '</span><b>خريطة ذهنية</b><small>الخريطة كاملة</small></a>';
+  }
+
+  /* ---------- الفلترة ---------- */
+  var chips = document.getElementById('chips');
+  var curSub = '';
+  var subs = [];
+  ITEMS.forEach(function (x) { if (subs.indexOf(x.subject) < 0) subs.push(x.subject); });
+  chips.innerHTML = '<button class="chip on" type="button" data-s="">الكل · ' + AR(ITEMS.length) + '</button>'
+    + subs.map(function (s) {
+        var n = ITEMS.filter(function (x) { return x.subject === s; }).length;
+        return '<button class="chip" type="button" data-s="' + s + '">' + ((subById[s] || {}).name || s) + ' · ' + AR(n) + '</button>';
+      }).join('');
+
+  chips.addEventListener('click', function (e) {
+    var b = e.target.closest('.chip'); if (!b) return;
+    curSub = b.getAttribute('data-s');
+    Array.prototype.forEach.call(chips.children, function (x) { x.classList.toggle('on', x === b); });
+    render();
+  });
+
+  function render() {
+    var list = ITEMS.filter(function (x) { return !curSub || x.subject === curSub; });
+    document.getElementById('count').textContent = AR(list.length) + ' محاضرة';
+    document.getElementById('list').innerHTML = list.map(function (x) {
+      var on = cur && x.id === cur.id;
+      return '<div class="lrow" data-id="' + x.id + '" style="cursor:pointer">'
+        + '<span class="ix" style="width:30px;color:' + (on ? 'var(--c-primary)' : '#B4BACB') + '">' + MasarIcons.get('play', 15) + '</span>'
+        + '<div class="tx"><b style="' + (on ? 'color:var(--c-primary)' : '') + '">' + x.title + '</b><small>' + x.subName + '</small></div>'
+        + (on ? '<span class="pill" style="background:var(--c-primary)14;color:var(--c-primary)">شغال</span>' : '')
+        + '</div>';
+    }).join('');
+  }
+
+  document.getElementById('list').addEventListener('click', function (e) {
+    var r = e.target.closest('.lrow'); if (!r) return;
+    pick(r.getAttribute('data-id'));
+    render();
+    au.play().catch(function () {});
+  });
+
+  var start = new URLSearchParams(location.search).get('id');
+  pick(start && MAP[start] ? start : (ITEMS[0] || {}).id);
+  render();
+})();
+</script>
+
+</body>
+</html>

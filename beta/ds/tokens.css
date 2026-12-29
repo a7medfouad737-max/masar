@@ -1,53 +1,82 @@
 /* ============================================================
-   مسار · التوكنز — المصدر الوحيد للألوان والقياسات.
+   مسار · التوكنز — المصدر الوحيد للألوان والقياسات والعمق.
    يُحمَّل أول ملف في كل صفحة. ممنوع أي لون هارد-كود في الصفحات.
+   الاتجاه المعتمد: «بولد كلاي» — نفي واحد، عمق طيني، أشرطة ملوّنة.
    ============================================================ */
 :root{
-  /* لون */
-  --c-bg:#F8F9FA;
+  /* ---------- لون ---------- */
+  --c-bg:#F5F6FC;            /* رمادي بارد — ممنوع البيج أو الكريمي */
   --c-surface:#FFFFFF;
-  --c-ink:#221D4D;
-  --c-ink-soft:#5A5680;
-  --c-primary:#2C3790;
+  --c-ink:#141A2E;
+  --c-ink-soft:#6B7390;      /* أرضية التباين للنص الثانوي */
+  --c-primary:#2C3790;       /* لون الحركة الوحيد */
+  --c-primary-2:#1F2769;     /* ظل الإزاحة تحت النفي */
   --c-on-primary:#FFFFFF;
-  --c-tint:#EDE9FF;
-  --c-tint-2:#F4F1FF;
-  --c-line:#E6E3F1;
-  --c-ok:#0E7C5A;
-  --c-warn:#A96400;
-  --c-danger:#B3261E;
+  --c-tint:#E9EBFA;
+  --c-tint-2:#F2F4FE;
+  --c-line:#E7E9F4;
 
-  /* خط */
+  /* دلالة */
+  --c-mint:#12A47C; --c-mint-2:#0B7D5E; --c-mint-t:#E3F7F0;
+  --c-coral:#F4573D; --c-coral-2:#C93E28; --c-coral-t:#FEECE9;
+  --c-amber:#F0A22E; --c-amber-2:#C87F14; --c-amber-t:#FEF2DF;
+  --c-sky:#2E8BFF; --c-sky-2:#1F6FD0; --c-sky-t:#E8F1FE;
+  --c-violet:#6D4DF2; --c-violet-2:#5236C9; --c-violet-t:#EFEBFE;
+  --c-pink:#D9468B; --c-pink-2:#AE2F6C; --c-pink-t:#FCE8F1;
+
+  /* أسماء قديمة — بتفضل شغالة عشان مفيش صفحة تتكسر */
+  --c-ok:var(--c-mint); --c-warn:var(--c-amber-2); --c-danger:var(--c-coral);
+
+  /* تدرّج الهيدر — نفس التدرّج في كل شريط حركة */
+  --g-brand:linear-gradient(158deg,#3D4CD2 0%,#2C3790 48%,#222B73 100%);
+  --g-mint:linear-gradient(150deg,#EFFCF7 0%,#D9F4EA 100%);
+  --g-brandt:linear-gradient(150deg,#F2F4FE 0%,#E5E8FB 100%);
+  --g-amber:linear-gradient(150deg,#F8B93F 0%,#EF9C1F 100%);
+  --g-coral:linear-gradient(150deg,#F76A50 0%,#E8503A 100%);
+
+  /* ---------- خط ---------- */
   --f-head:'Alexandria',system-ui,-apple-system,'Segoe UI',sans-serif;
   --f-body:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
   --fs-xs:12px; --fs-sm:13px; --fs-md:15px; --fs-lg:17px; --fs-xl:20px; --fs-2xl:24px; --fs-3xl:30px;
   --lh-tight:1.35; --lh-body:1.7;
 
-  /* مسافة (شبكة 4px) */
+  /* ---------- مسافة (شبكة 4px) ---------- */
   --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:20px; --s-6:24px; --s-7:32px; --s-8:40px;
 
-  /* حواف */
-  --r-sm:12px; --r-md:16px; --r-lg:24px; --r-pill:999px;
+  /* ---------- حواف ---------- */
+  --r-sm:12px; --r-md:16px; --r-lg:24px; --r-xl:26px; --r-pill:999px;
+  --r-band:26px; --r-card:20px; --r-btn:15px; --r-chip:11px;
 
-  /* ظل — اتنين بس */
-  --sh-1:0 1px 2px rgba(34,29,77,.06);
-  --sh-2:0 10px 26px rgba(34,29,77,.10);
+  /* ---------- عمق كلاي (وصفة واحدة لكل عنصر بارز) ---------- */
+  --sh-hi:inset 0 1px 0 rgba(255,255,255,.85);
+  --sh-lip:0 3px 0 rgba(20,26,46,.05);
+  --sh-contact:0 12px 18px -14px rgba(20,26,46,.4);
+  --sh-clay:var(--sh-hi),var(--sh-lip),var(--sh-contact);
+  --sh-1:0 1px 2px rgba(20,26,46,.06);
+  --sh-2:0 10px 26px rgba(20,26,46,.10);
 
-  /* حركة */
+  /* ---------- حركة ---------- */
   --t-press:120ms; --t-base:220ms; --ease:cubic-bezier(.2,.8,.2,1);
 
-  /* تخطيط سائل */
-  --max-w:720px;
-  --gutter:20px;
-  --hdr-h:56px;
+  /* ---------- تخطيط سائل ---------- */
+  --max-w:720px;             /* عمود القراءة */
+  --max-row:46rem;           /* أقصى عرض لصف قائمة */
+  --gutter:18px;             /* = --pad */
+  --pad:var(--gutter);
+  --hdr-h:52px;
   --hdr-inset:12px;
   --dock-h:64px;
-  --dock-inset:12px;
+  --dock-inset:16px;
+  --bar-h:var(--hdr-h);
+  --bar-top:calc(var(--safe-t) + var(--hdr-inset));
   --safe-t:env(safe-area-inset-top,0px);
   --safe-b:env(safe-area-inset-bottom,0px);
   --shell-top:calc(var(--safe-t) + var(--hdr-inset) + var(--hdr-h) + var(--s-3));
   --shell-bottom:calc(var(--safe-b) + var(--dock-inset) + var(--dock-h) + var(--s-4));
 
-  /* طبقات */
+  /* ---------- طبقات ---------- */
   --z-bg:-1; --z-content:1; --z-scrim:40; --z-hdr:60; --z-drawer:80; --z-toast:90;
 }
+@media (max-width:359px){ :root{ --gutter:14px } }
+@media (min-width:768px){ :root{ --gutter:24px; --max-w:820px } }
+@media (min-width:1200px){ :root{ --max-w:980px } }

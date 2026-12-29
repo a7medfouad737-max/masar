@@ -14,6 +14,7 @@
     'anatomy-l1', 'anatomy-l2', 'anatomy-l3', 'anatomy-l4', 'anatomy-l6', 'anatomy-l7',
     'anatomy-s1', 'anatomy-s2', 'anatomy-s3', 'anatomy-s4', 'anatomy-q1', 'anatomy-q2'
   ].forEach(function (k) { AUDIO[k] = 'audio/' + k + '.mp3?v=3'; });
+  window.MASAR_AUDIO = AUDIO;
 
   function el(tag, cls, txt) {
     var e = document.createElement(tag);
