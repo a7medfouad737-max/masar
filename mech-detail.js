@@ -37,4 +37,42 @@
       L.blocks.splice(at + 1, 0, { t: 'fig', src: f.src, cap: f.cap, capAr: f.capAr });
     });
   });
+
+  /* لو الصفحة اترسمت قبل الحقن، بنحط الشكل في الـ DOM بنفسه بعد العنوان */
+  function injectDom() {
+    var m = (location.search.match(/[?&]id=([^&]+)/) || [])[1];
+    var key = m ? decodeURIComponent(m) : '';
+    var list = FIGS[key];
+    if (!list) return;
+    var host = document.querySelector('#lbody .reading.lv') || document.querySelector('.reading.lv');
+    if (!host) return;
+    list.forEach(function (f) {
+      var base = String(f.src).split('/').pop();
+      if (host.querySelector('img[src*="' + base + '"]')) return;
+      var heads = [].slice.call(host.querySelectorAll('.bh'));
+      var target = null;
+      for (var i = 0; i < heads.length; i++) {
+        if (plain(heads[i].innerText).indexOf(f.anchor) === 0) { target = heads[i]; break; }
+      }
+      if (!target) return;
+      var fig = document.createElement('figure');
+      fig.className = 'fig reveal open';
+      var im = document.createElement('img');
+      im.src = f.src; im.alt = f.cap; im.loading = 'lazy'; im.decoding = 'async';
+      var cap = document.createElement('figcaption');
+      var c1 = document.createElement('span'); c1.className = 'cen';
+      var b1 = document.createElement('bdi'); b1.setAttribute('dir', 'ltr'); b1.textContent = f.cap;
+      c1.appendChild(b1);
+      var c2 = document.createElement('span'); c2.className = 'car';
+      var b2 = document.createElement('bdi'); b2.setAttribute('dir', 'rtl'); b2.textContent = f.capAr || '';
+      c2.appendChild(b2);
+      cap.appendChild(c1); cap.appendChild(c2);
+      fig.appendChild(im); fig.appendChild(cap);
+      target.parentNode.insertBefore(fig, target.nextSibling);
+    });
+  }
+  function later() { setTimeout(injectDom, 60); setTimeout(injectDom, 700); setTimeout(injectDom, 2000); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', later);
+  else later();
+  window.addEventListener('load', later);
 })();
