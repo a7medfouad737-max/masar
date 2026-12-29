@@ -293,3 +293,14 @@
   }, { passive: true });
   }
 })();
+
+/* مساحة محجوزة لزر «اسأل مسار» في نص المحاضرة */
+(function () {
+  function pad() {
+    if (!document.querySelector('.ask-fab')) return;
+    var els = document.querySelectorAll('.lh-sum li, #lbody p, #lbody .blk');
+    for (var i = 0; i < els.length; i++) els[i].style.paddingRight = '82px';
+  }
+  document.addEventListener('DOMContentLoaded', pad);
+  setTimeout(pad, 700); setTimeout(pad, 1600);
+})();
