@@ -116,3 +116,11 @@
   document.addEventListener('click', function () { setTimeout(paintTab, 60); }, true);
   window.addEventListener('load', paintTab);
 })();
+
+/* ---- شكل كارت الرئيسية من ?hero=1/2/3 (الافتراضي زي ما هو) ---- */
+(function () {
+  try {
+    var h = new URLSearchParams(location.search).get('hero');
+    if (h === '1' || h === '2' || h === '3') document.documentElement.setAttribute('data-hero', h);
+  } catch (e) {}
+})();
