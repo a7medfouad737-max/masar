@@ -263,26 +263,26 @@
   sync();
 })();
 
-/* الشريطان العائمان: ستائر التدرّج + إخفاء الشريط العلوي مع السكرول */
+/* الشريطان العائمان: ستائر التدرّج + كبسولة علوية عائمة + إخفاء مع السكرول */
 (function () {
+  var bar = document.querySelector('.nbc-bar');
   function scrims() {
-    if (document.querySelector('.msk-t')) return;
-    if (!document.querySelector('.nh .a-top') && !document.querySelector('.hdr')) return;
-    var t = document.createElement('div'); t.className = 'msk-t'; t.setAttribute('aria-hidden', 'true');
+    if (document.querySelector('.msk-b')) return;
+    if (bar) {
+      var t = document.createElement('div'); t.className = 'msk-t'; t.setAttribute('aria-hidden', 'true');
+      document.documentElement.appendChild(t);
+    }
     var b = document.createElement('div'); b.className = 'msk-b'; b.setAttribute('aria-hidden', 'true');
-    if (document.querySelector('.nh .a-top')) document.documentElement.appendChild(t);
     document.documentElement.appendChild(b);
   }
   scrims();
-
-  var h = document.querySelector('.nh .a-top') || document.querySelector('.hdr');
-  if (!h || getComputedStyle(h).display === 'none') return;
+  if (!bar) return;
   var last = window.scrollY || 0;
   window.addEventListener('scroll', function () {
     var y = window.scrollY || 0;
-    if (y <= 8) { h.classList.remove('hdr-hide'); last = y; return; }
-    if (y < last - 6) h.classList.add('hdr-hide');
-    else if (y > last + 6) h.classList.remove('hdr-hide');
+    if (y <= 24) { bar.classList.remove('nbc-hide'); last = y; return; }
+    if (y < last - 6) bar.classList.add('nbc-hide');
+    else if (y > last + 6) bar.classList.remove('nbc-hide');
     last = y;
   }, { passive: true });
 })();
