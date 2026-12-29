@@ -34,9 +34,9 @@
   }
 
   /* ------------------------------------------------------------- helpers */
-  var AR = /[\u0600-\u06FF]/;
-  var OCH = /[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\u2080-\u2089\u2032\uE000\u1d62-\u1d6a\u2090-\u209c]/;
-  var GATE = /[=\u221a\u00f7\u00d7\u00b7\u2212\u2264\u2265\u00b1\u00b0\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a]/;
+  var AR = /[\u0621-\u063A\u0641-\u064A\u064B-\u065F\u0670-\u06D3]/;   /* حروف عربية بس، مش أرقام/ترقيم */
+  var OCH = /[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\u2080-\u2089\u2032\uE000\u1d62-\u1d6a\u2090-\u209c\u0660-\u0669\u06f0-\u06f9]/;
+  var GATE = /[=\u221a\u00f7\u00d7\u00b7\u2212\u2264\u2265\u00b1\u00b0\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\/]/;
   var UNITS = {};
   ('g,kg,mg,µg,ug,ng,mol,mmol,kmol,L,l,mL,ml,dL,cL,cc,m,cm,mm,km,µm,um,nm,s,ms,min,h,hr,d,' +
     'J,kJ,cal,kcal,W,kW,N,kN,Pa,kPa,MPa,V,mV,A,mA,Hz,kHz,MHz,ppm,ppb,IU,rpm,bpm,eq')
@@ -254,7 +254,7 @@
     return out;
   }
 
-  function buildText(s) {
+  function buildText(s, rtl) {
     var gate = GATE.test(s);
     var pure = /^[\s\u00a0]*[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070-\u2079]{1,3}\s*[\/\u00f7]\s*[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070-\u2079]{1,3}[\s\u00a0]*$/.test(s);
     if (!gate && !pure) return { html: null };
@@ -323,9 +323,14 @@
     /* حدود التعبير: بنوسّعها على العمليات والأرقام المجاورة عشان المعادلة تفضل وحدة واحدة */
     var OPCH = /[=+\-\u2212\u00d7\u00b7\u00f7()\/0-9.\u00b2\u00b3\u00b9\u2070-\u2079\s\u00a0]/;
     var segA = hits[0].a, segB = hits[hits.length - 1].b;
+    /* في سطر عربي بنلفّ المعادلة كلها (مع العمليات) ونعزلها LTR عشان ترتيبها ما يقلبش */
+    if (rtl) {
+      while (segA > 0 && OPCH.test(s.charAt(segA - 1))) segA--;
+      while (segB < s.length && OPCH.test(s.charAt(segB))) segB++;
+    }
     /* بنلفّ الكسور نفسها بس: التمدّد على العمليات كان بيقطّع التعبير لعُقد
     /* ما نمدّدش التعبير لآخر عملية معلّقة (= أو /) عشان ما يتقطعش من اللي بعده */
-    while (segB > segA && /[=+\-\u2212\u00d7\u00b7\/\s]/.test(s.charAt(segB - 1))) segB--;
+    while (segB > segA && /[=+\-\u2212\u00d7\u00b7\/.\u060C\u061B\s]/.test(s.charAt(segB - 1))) segB--;
     while (segA < segB && /\s/.test(s.charAt(segA))) segA++;
     while (segB > segA && /\s/.test(s.charAt(segB - 1))) segB--;
 
@@ -348,7 +353,7 @@
 
     var wrap = (segB - segA) <= 44;
     var html = escKeepTags(s.slice(0, segA));
-    if (wrap) html += '<span class="mxw">' + render(segA, segB) + '</span>';
+    if (wrap) html += (rtl ? '<span class="mxw" dir="ltr" style="unicode-bidi:isolate">' : '<span class="mxw">') + render(segA, segB) + '</span>';
     else html += render(segA, segB);
     html += escKeepTags(s.slice(segB));
     return { html: html };
@@ -475,7 +480,15 @@
           continue;
         }
       }
-      var f = buildText(s);
+      var rtl = false;
+      try {
+        var pe = n.parentNode;
+        if (pe && pe.nodeType === 1) {
+          var dw = pe.closest ? pe.closest('[dir="rtl"]') : null;
+          rtl = dw ? true : (window.getComputedStyle(pe).direction === 'rtl');
+        }
+      } catch (e) { }
+      var f = buildText(s, rtl);
       if (f.html) {
         /* النص الجديد (جوه الكسور) لسه محتاج اللواحق والأسس */
         var fresh = replaceNodeWithHtml(n, f.html);
