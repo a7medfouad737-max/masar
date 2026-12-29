@@ -99,3 +99,20 @@
   [400, 1000, 2000, 3200, 5000].forEach(function (t) { setTimeout(paint, t); });
   window.addEventListener('load', paint);
 })();
+
+/* ---- بيل التاب المختار بلون المادة (inline important عشان يتغلب على أي قاعدة) ---- */
+(function () {
+  var P = {anatomy:'#2F6BD8',quality:'#1F8A54',human:'#B8781A',infection:'#C43A55',mechanics:'#5B45F0',physics:'#1C7C8C',chemistry:'#6D3BC4',math:'#8A6420'};
+  function sid() { return (new URLSearchParams(location.search).get('subject') || '').toLowerCase(); }
+  function paintTab() {
+    var c = P[sid()]; if (!c) return;
+    document.querySelectorAll('.tabs button.on, .tabs .on, .tabs [aria-selected="true"]').forEach(function (b) {
+      b.style.setProperty('background', c, 'important');
+      b.style.setProperty('border-color', c, 'important');
+      b.style.setProperty('color', '#fff', 'important');
+    });
+  }
+  [500, 1200, 2400, 4000, 6000].forEach(function (t) { setTimeout(paintTab, t); });
+  document.addEventListener('click', function () { setTimeout(paintTab, 60); }, true);
+  window.addEventListener('load', paintTab);
+})();
