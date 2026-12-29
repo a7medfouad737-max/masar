@@ -66,8 +66,33 @@
     list.className = 'bn-list';
     wrap.appendChild(chips); wrap.appendChild(list); wrap.appendChild(foot);
 
+    /* تحت الصفحة: كل المواد — الصفحة كانت بتخلص في نص شاشة ويفضل فراغ */
+    var allBox = document.createElement('div');
+    allBox.className = 'bn-allsubs';
+    wrap.appendChild(allBox);
+
     var order = S.filter(function (s) { return bySub[s.id]; });
     var cur = order[0] ? order[0].id : null;
+
+    function paintAll() {
+      allBox.innerHTML = '<div class="bn-h2"><b>كل المواد</b><span>' + ar(order.length) + ' مواد · ' + ar(totalQ) + ' سؤال</span></div>'
+        + '<div class="bn-grid">' + order.map(function (s) {
+          var rows = bySub[s.id] || [];
+          var n = rows.reduce(function (a, x) { return a + x.n; }, 0);
+          return '<button type="button" class="bn-sub-card' + (s.id === cur ? ' on' : '') + '" data-s="' + s.id + '">'
+            + '<span class="bn-sd" style="background:' + esc(s.color || '#5B45F0') + '"></span>'
+            + '<b>' + esc(s.name) + '</b>'
+            + '<span class="bn-sm">' + ar(rows.length) + ' محاضرة · ' + ar(n) + ' سؤال</span>'
+            + '</button>';
+        }).join('') + '</div>';
+      [].forEach.call(allBox.querySelectorAll('.bn-sub-card'), function (b) {
+        b.onclick = function () {
+          cur = b.getAttribute('data-s');
+          paintChips(); paintList(); paintAll();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+      });
+    }
 
     function paintChips() {
       chips.innerHTML = order.map(function (s) {
@@ -76,7 +101,7 @@
           + esc(s.name) + '<i>' + ar(n) + '</i></button>';
       }).join('');
       [].forEach.call(chips.children, function (b) {
-        b.onclick = function () { cur = b.getAttribute('data-s'); paintChips(); paintList(); };
+        b.onclick = function () { cur = b.getAttribute('data-s'); paintChips(); paintList(); paintAll(); };
       });
     }
 
@@ -167,7 +192,7 @@
       paint();
     }
 
-    paintChips(); paintList();
+    paintChips(); paintList(); paintAll();
     dock();
     var od = document.getElementById('dock'); if (od) od.style.display = 'none';
   }

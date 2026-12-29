@@ -8,6 +8,8 @@
   var KEY = 'masar.v1';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function nPts(n) { return n === 1 ? 'نقطة واحدة' : (n === 2 ? 'نقطتين' : ar(n) + ' نقاط'); }
+  function nWeak(n) { return n === 1 ? 'أضعف نقطة عندك دلوقتي' : (n === 2 ? 'أضعف نقطتين عندك دلوقتي' : 'أضعف ' + ar(n) + ' عندك دلوقتي'); }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
 
   var S = load();
@@ -62,24 +64,20 @@
     var pct = Math.min(100, Math.max(8, 100 - (t.best === null ? 50 : t.best)));
     return '<div class="wk-row">'
       + '<span class="wk-n">' + ar(i + 1) + '</span>'
-      + '<span class="wk-t"><b>' + esc(f.title || f.id) + '</b><span>' + esc(sub.join(' · ')) + '</span>'
+      + '<span class="wk-t"><b>' + esc(f.title || f.id) + (f.id === weakestId ? '<em class="wk-weak">الأضعف</em>' : '') + '</b><span>' + esc(sub.join(' · ')) + '</span>'
       +   '<span class="wk-bar"><i style="width:' + pct + '%' + (color ? ';background:' + color : '') + '"></i></span></span>'
       + '<a class="wk-go" href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">راجعها</a>'
       + '</div>';
   }
 
-  var topHTML = '<div class="wk-top"><h3>أضعف ٣ عندك دلوقتي</h3>'
-    + top.map(function (x) {
-      return '<a href="lesson.html?subject=' + encodeURIComponent(x.r.f.subject) + '&id=' + encodeURIComponent(x.r.f.id) + '">'
-        + esc(x.r.f.title || x.r.f.id) + '<span>' + esc(x.s.name) + '</span></a>';
-    }).join('')
-    + '</div>';
+  /* مفيش صندوق مكرر: أول صف هو الأضعف وبيتعلّم عليه */
+  var weakestId = top.length ? top[0].r.f.id : null;
 
   var groups = all.map(function (g) {
-    return '<div class="wk-h2"><b>' + esc(g.s.name) + '</b><span>' + ar(g.rows.length) + ' نقاط</span></div>'
+    return '<div class="wk-h2"><b>' + esc(g.s.name) + '</b><span>' + nPts(g.rows.length) + '</span></div>'
       + '<div class="wk-card">' + g.rows.map(function (r, i) { return rowHTML(r, i, g.s.color); }).join('') + '</div>';
   }).join('');
 
-  body.innerHTML = topHTML + groups
+  body.innerHTML = groups
     + '<p class="wk-sub" style="margin:12px 2px 0">ضعف المحاضرة بيتحسب من درجتك في الكويز ومن عدد الغلطات فيها. كل ما تعمل كويز جديد الأرقام بتتحدّث.</p>';
 })();

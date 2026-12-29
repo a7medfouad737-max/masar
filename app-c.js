@@ -245,11 +245,15 @@
   }
 
   /* ---------------- الرئيسية (مرحلة ب٢) ---------------- */
-  /* تاريخ الامتحان مختصر: «٣/١» من نص التاريخ نفسه (توقيت مصر) */
+  /* تاريخ الامتحان في شارة المادة: «٣ يناير · فاضل ٥ أيام» — اسم الشهر وكام يوم فاضل */
+  var AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   function examDateShort(e) {
-    var p = String(e.start).slice(0, 10).split('-');
-    var num = function (n) { return String(+n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
-    return num(p[2]) + '/' + num(p[1]);
+    var d = new Date(e.start);
+    var num = function (n) { return String(n).replace(/[0-9]/g, function (x) { return '٠١٢٣٤٥٦٧٨٩'[+x]; }); };
+    var day = num(d.getDate()) + ' ' + AR_MONTHS[d.getMonth()];
+    var left = Math.ceil((d.getTime() - Date.now()) / 86400000);
+    var tail = left < 0 ? 'خلص' : left === 0 ? 'النهاردة' : left === 1 ? 'بكرة' : (left === 2 ? 'فاضل يومين' : 'فاضل ' + num(left) + ' أيام');
+    return day + ' · ' + tail;
   }
   function stripHTML() {
     return sortByExam(SUBJECTS.filter(s => filesOf(s.id).length)).map(s => {
@@ -257,7 +261,7 @@
       const ex = examOfSubject(s.id);
       const fin = (typeof window.MASAR_SUBJECT_DONE === 'function') && window.MASAR_SUBJECT_DONE(s.id);
       const tag = fin ? `<span class="cp cp-done">خلص</span>`
-        : ex ? `<span class="cp cp-ex">الامتحان ${examDateShort(ex)}</span>` : `<span class="cp">${ar(p)}%</span>`;
+        : ex ? `<span class="cp cp-ex">${examDateShort(ex)}</span>` : `<span class="cp">${ar(p)}%</span>`;
       return `<a class="chip-sub" href="subject.html?subject=${s.id}" style="--c:${s.color}">
         <span class="ci">${GLYPH[s.id] || '●'}</span>
         <span class="cn">${s.name}</span>

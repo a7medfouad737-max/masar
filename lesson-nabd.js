@@ -189,7 +189,7 @@
           var t = typeof o === 'string' ? o : (o.t || o.text || o.txt || '');
           return '<button type="button" class="lh-opt" data-i="' + i + '"><span class="l">' + letters[i] + '</span><span>' + String(t).replace(/</g, '&lt;') + '</span></button>';
         }).join('')
-        + '<a class="lh-qbtn" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز' + (total ? ' · ' + ar(total) + ' سؤال' : '') + '</a>';
+        + '<a class="lh-qbtn" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز' + (total ? ' (' + ar(total) + (total === 1 ? ' سؤال' : ' أسئلة') + ')' : '') + '</a>';
       host.appendChild(card);
       card.querySelectorAll('.lh-opt').forEach(function (b2) {
         b2.onclick = function () {

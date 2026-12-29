@@ -32,6 +32,20 @@
     current = pool.filter(function (f) { return !done[f.id]; })[0] || pool[0];
   }
 
+
+  /* النقاط بتيجي من المحاضرة فيها كسور وأسس؛ بنعرضها زي ما هي بدل ما نلغيها نص */
+  function clean(html) {
+    var d = document.createElement('div');
+    d.innerHTML = String(html == null ? '' : html);
+    d.querySelectorAll('script,style,iframe,object,embed,img,svg').forEach(function (n) { n.remove(); });
+    d.querySelectorAll('*').forEach(function (n) {
+      Array.prototype.slice.call(n.attributes).forEach(function (a) {
+        if (/^on/i.test(a.name) || a.name === 'href' || a.name === 'src') n.removeAttribute(a.name);
+      });
+    });
+    return d.innerHTML.replace(/\s+/g, ' ').trim();
+  }
+
   function txt(s) {
     var d = document.createElement('div');
     d.innerHTML = String(s == null ? '' : s);
@@ -46,12 +60,12 @@
       if (b.items && b.items.length) {
         b.items.forEach(function (it) {
           if (out.length >= 5) return;
-          var t = txt(Array.isArray(it) ? (it[1] || it[0]) : (it.ar || it.en || it));
-          if (t) out.push(t);
+          var raw = Array.isArray(it) ? (it[1] || it[0]) : (it.ar || it.en || it);
+          if (txt(raw)) out.push(raw);   /* بنحفظ الـ HTML عشان الكسور تفضل كسور */
         });
       } else {
-        var t2 = txt(b.ar || b.en || '');
-        if (t2 && b.t !== 'h') out.push(t2);
+        var raw2 = b.ar || b.en || '';
+        if (txt(raw2) && b.t !== 'h') out.push(raw2);
       }
     });
     if (!out.length) out.push(f.title || 'المحاضرة');
@@ -87,13 +101,13 @@
     var last = F[current.id];
     body.innerHTML = pickHTML()
       + '<div class="fv-card">'
-      +   '<div class="fv-timer"><span class="fv-clock">05:00</span><span class="fv-chip">' + ar(qs.length) + ' أسئلة</span></div>'
+      +   '<div class="fv-timer"><span class="fv-clock">' + clockTxt(SECS) + '</span><span class="fv-chip">' + ar(qs.length) + ' أسئلة</span></div>'
       +   (last ? '<div class="fv-sub" style="margin:0 0 8px">آخر مرة: ' + ar(last.score) + ' من ' + ar(last.of) + ' في ' + ar(Math.floor(last.secs / 60)) + ':' + (last.secs % 60 < 10 ? '٠' : '') + ar(last.secs % 60) + '</div>' : '')
       +   '<button class="fv-btn" id="fvStart" type="button">ابدأ الـ٥ دقايق</button>'
       + '</div>'
       + '<div class="fv-h2"><b>أهم ٥ نقط</b><span>' + esc(current.title || '') + '</span></div>'
       + '<div class="fv-card">' + pts.map(function (p, i) {
-        return '<div class="fv-pt"><span class="fv-n">' + ar(i + 1) + '</span><p>' + esc(p.slice(0, 220)) + '</p></div>';
+        return '<div class="fv-pt"><span class="fv-n">' + ar(i + 1) + '</span><p>' + clean(p) + '</p></div>';
       }).join('') + '</div>';
     var sel = document.getElementById('fvPick');
     if (sel) sel.onchange = function () { location.hash = sel.value; location.reload(); };
@@ -103,7 +117,7 @@
 
   function clockTxt(s) {
     var m = Math.floor(s / 60), r = s % 60;
-    return (m < 10 ? '0' + m : '' + m) + ':' + (r < 10 ? '0' + r : '' + r);
+    return ar((m < 10 ? '0' + m : '' + m) + ':' + (r < 10 ? '0' + r : '' + r));
   }
 
   function start() {

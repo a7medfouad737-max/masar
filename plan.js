@@ -29,7 +29,7 @@
     return s && s.exam ? { subject: subjectId, start: s.exam, name: s.name } : null;
   }
   function startMs(e) { return e ? new Date(e.start).getTime() : 0; }
-  function filesOf(id) { return FILES.filter(function (f) { return f.subject === id; }); }
+  function filesOf(id) { return FILES.filter(function (f) { return f.subject === id && f.part === 'lectures'; }); }
 
   var rows = SUBJ.map(function (s) {
     var e = examOf(s.id), all = filesOf(s.id), dn = all.filter(function (f) { return done[f.id]; }).length;
