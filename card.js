@@ -4,7 +4,7 @@
   var head = document.getElementById('kchead'), body = document.getElementById('kcbody');
   if (!head || !body) return;
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   var FILES = window.FILES || [], LESSONS = window.LESSONS || {};
@@ -49,7 +49,9 @@
     if (sess.name) name = sess.name;
     if (sess.displayName) name = sess.displayName;
   } catch (e) { }
-  var dateStr = new Date().toLocaleDateString('ar-EG', { day: 'numeric', month: 'long', year: 'numeric' });
+  var MON = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  var now = new Date();
+  var dateStr = now.getDate() + ' ' + MON[now.getMonth()] + ' ' + now.getFullYear();
 
   head.innerHTML = '<div class="kc-head">'
     + '<a class="kc-back" href="index.html">→ الرئيسية</a>'
