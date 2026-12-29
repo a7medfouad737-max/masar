@@ -70,6 +70,7 @@
 <script src="glossary-data.js?v=1"></script>
 <script src="mindmaps-data.js?v=1"></script>
 <script src="summaries-data.js?v=9"></script>
+<script src="counts.js?v=1"></script>
 
 <script>
 (function () {
@@ -86,9 +87,12 @@
   var DONE = S.done || {};
   var OPENED = S.opened || {};
 
+  var C = window.MASAR_COUNTS || {};
+  var PS = C.perSubject || {};
   var LECT = FILES.filter(function (f) { return f.part === 'lectures'; });
   var doneN = LECT.filter(function (f) { return DONE[f.id]; }).length;
-  var total = LECT.length || 1;
+  var totalLect = Object.keys(PS).reduce(function (a, k) { return a + (PS[k].lectures || 0); }, 0);
+  var total = totalLect || LECT.length || 1;
   var pct = Math.round(doneN / total * 100);
 
   document.getElementById('h1').innerHTML = AR(doneN) +
@@ -102,7 +106,7 @@
     ['cards', '#D9468B', '#FCE8F1', TERMS.length, 'كارد'],
     ['layers', '#6D4DF2', '#EFEBFE', Object.keys(MM).length, 'خريطة'],
     ['file', '#12A47C', '#E3F7F0', Object.keys(SUMM).length, 'ملخص'],
-    ['doc', '#2E8BFF', '#E8F1FE', LECT.length, 'محاضرة']
+    ['doc', '#2E8BFF', '#E8F1FE', (Object.keys(PS).reduce(function (a, k) { return a + (PS[k].lectures || 0); }, 0) || LECT.length), 'محاضرة']
   ].map(function (c) {
     return '<div class="chip4" style="background:linear-gradient(160deg,' + c[2] + ' 0%,#fff 150%)">'
       + '<span class="ci" style="color:' + c[1] + '">' + MasarIcons.get(c[0], 14) + '</span>'
@@ -114,12 +118,13 @@
   document.getElementById('subs').innerHTML = SUBS.map(function (s) {
     var mine = LECT.filter(function (f) { return f.subject === s.id; });
     var d = mine.filter(function (f) { return DONE[f.id]; }).length;
-    var p = mine.length ? Math.round(d / mine.length * 100) : 0;
+    var nLec = (PS[s.id] && PS[s.id].lectures) || mine.length;
+    var p = nLec ? Math.round(d / nLec * 100) : 0;
     var col = s.color || '#2C3790';
     return '<div class="lrow" style="align-items:flex-start;flex-direction:column;gap:0">'
       + '<div style="display:flex;align-items:baseline;gap:8px;width:100%">'
       + '<b style="direction:ltr;text-align:right">' + s.name + '</b>'
-      + '<span style="font-size:10.5px;color:var(--c-ink-soft)">' + AR(mine.length) + ' محاضرة</span>'
+      + '<span style="font-size:10.5px;color:var(--c-ink-soft)">' + AR(nLec) + ' محاضرة</span>'
       + '<span style="margin-inline-start:auto;font-size:11.5px;font-weight:600;color:' + col + ';font-variant-numeric:tabular-nums">' + AR(p) + '٪</span></div>'
       + '<div class="pbar" style="width:100%"><i style="width:' + p + '%;background:' + col + '"></i></div></div>';
   }).join('');
