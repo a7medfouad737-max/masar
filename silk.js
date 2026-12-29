@@ -49,3 +49,16 @@
     new MutationObserver(run).observe(document.body, { childList: true, subtree: true, characterData: true });
   } catch (e) {}
 })();
+
+/* ---- شيل أي li فاضي بيسيب نقطة لوحده ---- */
+(function () {
+  function clean() {
+    try {
+      document.querySelectorAll('li').forEach(function (li) {
+        if (!li.textContent.trim() && !li.querySelector('img,svg,button,a,input')) li.remove();
+      });
+    } catch (e) {}
+  }
+  [300, 900, 1800, 3000, 5000].forEach(function (t) { setTimeout(clean, t); });
+  window.addEventListener('load', clean);
+})();
