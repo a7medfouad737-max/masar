@@ -688,65 +688,65 @@ html[data-subject] .ask-fab{border-color:var(--s-bd,#CFC4FF)!important;color:var
 
 /* ---------- ٣٦) ٣ أشكال لكارت الرئيسية (?hero=1/2/3) — الافتراضي زي ما هو ---------- */
 /* ١) حرير بنفسجي */
-html[data-hero="1"] .hero-card{
+html[data-hero="1"] .a-hero{
   position:relative!important;overflow:hidden!important;
   background:linear-gradient(135deg,#5B45F0 0%,#8B6CFF 100%)!important;
   border:0!important;border-radius:24px!important;
   box-shadow:inset 0 0 0 1px #E9C97A,0 18px 40px -22px rgba(74,54,224,.55)!important;
   padding:24px!important;
 }
-html[data-hero="1"] .hero-card::after{
+html[data-hero="1"] .a-hero::after{
   content:""!important;position:absolute!important;inset:0!important;pointer-events:none!important;opacity:.08!important;
   background-image:repeating-linear-gradient(45deg,#fff 0 1px,transparent 1px 14px),
                    repeating-linear-gradient(-45deg,#fff 0 1px,transparent 1px 14px)!important;
 }
-html[data-hero="1"] .hero-card *{color:#fff!important;position:relative!important;z-index:2}
-html[data-hero="1"] .hero-card .kicker{color:rgba(255,255,255,.82)!important;letter-spacing:.02em!important}
-html[data-hero="1"] .hero-card .hc-date{font-size:13px!important;opacity:.85!important}
-html[data-hero="1"] .hero-card .tmeta b{font-size:22px!important;font-weight:900!important}
-html[data-hero="1"] .hero-card .tbar{background:rgba(255,255,255,.28)!important;height:8px!important;border-radius:999px!important}
-html[data-hero="1"] .hero-card .tbar i{background:#fff!important;border-radius:999px!important}
-html[data-hero="1"] .hero-card .resume{background:#fff!important;color:#5B45F0!important;border-radius:12px!important;font-weight:800!important}
+html[data-hero="1"] .a-hero *{color:#fff!important;position:relative!important;z-index:2}
+html[data-hero="1"] .a-hero .a-chip{color:rgba(255,255,255,.82)!important;letter-spacing:.02em!important}
+html[data-hero="1"] .a-hero .a-hero-time{font-size:13px!important;opacity:.85!important}
+html[data-hero="1"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!important}
+html[data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.28)!important;height:8px!important;border-radius:999px!important}
+html[data-hero="1"] .a-hero .a-bar i{background:#fff!important;border-radius:999px!important}
+html[data-hero="1"] .a-hero .a-cta{background:#fff!important;color:#5B45F0!important;border-radius:12px!important;font-weight:800!important}
 
 /* ٢) رخام فاتح */
-html[data-hero="2"] .hero-card{
+html[data-hero="2"] .a-hero{
   position:relative!important;overflow:hidden!important;
   background:linear-gradient(135deg,#F3EEFF 0%,#FFEFF6 100%)!important;
   border:1px solid #E9C97A!important;border-radius:24px!important;
   box-shadow:0 16px 32px -20px rgba(74,54,224,.35)!important;padding:24px!important;
 }
-html[data-hero="2"] .hero-card::after{
+html[data-hero="2"] .a-hero::after{
   content:""!important;position:absolute!important;left:-30px!important;top:-30px!important;width:170px!important;height:170px!important;
   border-radius:999px!important;pointer-events:none!important;
   background:radial-gradient(circle at 35% 35%,rgba(183,168,255,.55),rgba(255,214,232,.35) 60%,transparent 70%)!important;
 }
-html[data-hero="2"] .hero-card *{color:#221D4D!important;position:relative!important;z-index:2}
-html[data-hero="2"] .hero-card .kicker{color:#6D3BC4!important;font-weight:800!important}
-html[data-hero="2"] .hero-card .tmeta b{font-size:22px!important;font-weight:900!important}
-html[data-hero="2"] .hero-card .tbar{background:#EFE9FF!important;height:8px!important;border-radius:999px!important}
-html[data-hero="2"] .hero-card .tbar i{background:linear-gradient(90deg,#5B45F0,#F09AC6)!important;border-radius:999px!important}
-html[data-hero="2"] .hero-card .resume{background:#5B45F0!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
+html[data-hero="2"] .a-hero *{color:#221D4D!important;position:relative!important;z-index:2}
+html[data-hero="2"] .a-hero .a-chip{color:#6D3BC4!important;font-weight:800!important}
+html[data-hero="2"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!important}
+html[data-hero="2"] .a-hero .a-bar{background:#EFE9FF!important;height:8px!important;border-radius:999px!important}
+html[data-hero="2"] .a-hero .a-bar i{background:linear-gradient(90deg,#5B45F0,#F09AC6)!important;border-radius:999px!important}
+html[data-hero="2"] .a-hero .a-cta{background:#5B45F0!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
 
 /* ٣) زجاج ملون */
-html[data-hero="3"] .hero-card{
+html[data-hero="3"] .a-hero{
   position:relative!important;overflow:hidden!important;
   background:linear-gradient(135deg,#E7F1FF 0%,#DFF7F1 100%)!important;
   border:1px solid #BEE7EF!important;border-radius:24px!important;padding:24px!important;
   box-shadow:inset 0 0 0 3px #fff,0 16px 32px -20px rgba(28,124,140,.35)!important;
 }
-html[data-hero="3"] .hero-card::before{
+html[data-hero="3"] .a-hero::before{
   content:""!important;position:absolute!important;right:-40px!important;bottom:-50px!important;width:190px!important;height:190px!important;
   border-radius:999px!important;pointer-events:none!important;
   background:radial-gradient(circle,rgba(28,124,140,.22),transparent 68%)!important;
 }
-html[data-hero="3"] .hero-card::after{
+html[data-hero="3"] .a-hero::after{
   content:""!important;position:absolute!important;left:-30px!important;top:-40px!important;width:150px!important;height:150px!important;
   border-radius:999px!important;pointer-events:none!important;
   background:radial-gradient(circle,rgba(91,69,240,.16),transparent 70%)!important;
 }
-html[data-hero="3"] .hero-card *{color:#221D4D!important;position:relative!important;z-index:2}
-html[data-hero="3"] .hero-card .kicker{color:#1C7C8C!important;font-weight:800!important}
-html[data-hero="3"] .hero-card .tmeta b{font-size:22px!important;font-weight:900!important}
-html[data-hero="3"] .hero-card .tbar{background:rgba(255,255,255,.85)!important;height:8px!important;border-radius:999px!important}
-html[data-hero="3"] .hero-card .tbar i{background:linear-gradient(90deg,#1C7C8C,#5B45F0)!important;border-radius:999px!important}
-html[data-hero="3"] .hero-card .resume{background:#1C7C8C!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
+html[data-hero="3"] .a-hero *{color:#221D4D!important;position:relative!important;z-index:2}
+html[data-hero="3"] .a-hero .a-chip{color:#1C7C8C!important;font-weight:800!important}
+html[data-hero="3"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!important}
+html[data-hero="3"] .a-hero .a-bar{background:rgba(255,255,255,.85)!important;height:8px!important;border-radius:999px!important}
+html[data-hero="3"] .a-hero .a-bar i{background:linear-gradient(90deg,#1C7C8C,#5B45F0)!important;border-radius:999px!important}
+html[data-hero="3"] .a-hero .a-cta{background:#1C7C8C!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
