@@ -56,18 +56,18 @@
 .msr-scrim--bottom{bottom:0;height:calc(var(--shell-bottom) + var(--s-2));background:linear-gradient(to top,var(--c-bg) 0%,rgba(248,249,250,.92) 55%,rgba(248,249,250,0) 100%)}
 
 .msr-drawer{
-  position:fixed;inset-block:0;inset-inline-end:0;
+  position:fixed;inset-block:0;inset-inline-start:0;
   width:min(86vw,340px);
   background:var(--c-surface);
-  border-inline-start:1px solid var(--c-line);
+  border-inline-end:1px solid var(--c-line);
   box-shadow:var(--sh-2);
   z-index:var(--z-drawer);
-  transform:translateX(105%);
+  transform:translateX(-105%);
   transition:transform var(--t-base) var(--ease);
   overflow-y:auto;overscroll-behavior:contain;
   padding:calc(var(--safe-t) + var(--s-4)) var(--s-4) calc(var(--safe-b) + var(--s-6));
 }
-[dir="rtl"] .msr-drawer{transform:translateX(-105%)}
+[dir="rtl"] .msr-drawer{transform:translateX(105%)}
 .msr-drawer[data-open="true"]{transform:translateX(0)}
 .msr-drawer__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--s-4)}
 .msr-drawer__g{font-size:var(--fs-xs);font-weight:800;color:var(--c-ink-soft);margin:var(--s-4) 0 var(--s-2)}
