@@ -83,3 +83,13 @@
     });
   });
 })();
+
+/* قاعدة عامة لعرض الأشكال: الشكل مبياخدش أكتر من نص الشاشة، والتعليق بيفضل معاه */
+(function () {
+  if (typeof document === 'undefined' || document.getElementById('fig-fit-css')) return;
+  var st = document.createElement('style');
+  st.id = 'fig-fit-css';
+  st.textContent = 'figure.fig > img{max-height:44vh;width:auto;max-width:100%;height:auto;display:block;margin:0 auto;object-fit:contain}' +
+                   'figure.fig > figcaption{max-height:none}';
+  (document.head || document.documentElement).appendChild(st);
+})();
