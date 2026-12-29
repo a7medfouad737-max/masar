@@ -1,0 +1,120 @@
+/* clay-lesson.css — صفحة المحاضرة على مسارات كلاي.
+   بيغطّي اللي بيبنيه lesson-nabd.js من غير ما يلمس أي فيتشر أو محتوى.
+   كل القواعد محصورة في body[data-page="lesson"]. */
+
+body[data-page="lesson"]{background:var(--c-bg);color:var(--c-ink)}
+body[data-page="lesson"] .wrap{max-width:var(--max-w);margin:0 auto;padding-inline:var(--pad)}
+
+/* ---- الهيدر: باندة كلاي ---- */
+body[data-page="lesson"] #lhead .back{
+  display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;margin-top:var(--s-3);
+  border-radius:var(--r-pill);background:var(--c-surface);border:1px solid var(--c-line);
+  color:var(--c-ink-soft);font-size:12px;font-weight:600;text-decoration:none;
+}
+body[data-page="lesson"] .lhead{
+  background:var(--g-brand)!important;color:#fff;border:0!important;
+  border-radius:var(--r-band);padding:var(--s-4);margin-top:var(--s-3);
+  box-shadow:var(--sh-clay);position:relative;overflow:hidden;
+}
+body[data-page="lesson"] .lhead .kicker{
+  display:inline-block;background:rgba(255,255,255,.17);border-radius:var(--r-pill);
+  padding:4px 10px;font-size:10.5px;font-weight:600;color:#fff;letter-spacing:.2px;
+}
+body[data-page="lesson"] .lhead h1{
+  color:#fff;font-family:var(--f-head);font-size:20px;font-weight:600;
+  line-height:1.35;letter-spacing:-.3px;margin:10px 0 12px;
+}
+body[data-page="lesson"] .lhead .meta{display:flex;flex-wrap:wrap;gap:6px}
+body[data-page="lesson"] .lhead .meta .chip{
+  background:rgba(255,255,255,.16)!important;border:0!important;color:#fff!important;
+  border-radius:var(--r-pill);padding:5px 10px;font-size:11px;font-weight:600;
+}
+
+/* ---- زر «خلصت المحاضرة» ---- */
+body[data-page="lesson"] #doneBtn,
+body[data-page="lesson"] .done-btn{
+  display:block;width:100%;min-height:48px;margin-top:var(--s-3);
+  border:0;border-radius:var(--r-btn);background:var(--c-primary);color:#fff;
+  font-family:var(--f-head);font-size:14px;font-weight:600;box-shadow:var(--sh-clay);
+}
+body[data-page="lesson"] .done-btn.on,
+body[data-page="lesson"] .done-btn[disabled]{
+  background:var(--c-mint);color:#fff;opacity:1;
+}
+
+/* ---- كروت علوية: المدرّس + الصورة ---- */
+body[data-page="lesson"] .tc-card,
+body[data-page="lesson"] .fig-card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-card);
+  padding:var(--s-3);margin-top:var(--s-3);box-shadow:var(--sh-1);
+}
+body[data-page="lesson"] .fig-card img{border-radius:var(--r-md);display:block;width:100%;height:auto}
+
+/* ---- عناوين الأقسام ---- */
+body[data-page="lesson"] .section-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:var(--s-3);
+  margin:var(--s-5) 0 var(--s-2);padding:0 2px;
+}
+body[data-page="lesson"] .section-head h2{
+  font-family:var(--f-head);font-size:16px;font-weight:600;letter-spacing:-.3px;
+  margin:0;color:var(--c-ink);
+}
+body[data-page="lesson"] .section-head span{font-size:11.5px;color:var(--c-ink-soft);font-weight:500}
+
+/* ---- نص القراءة: إنجليزي هادي + عربي هو الأساس ---- */
+body[data-page="lesson"] .dbox{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-card);
+  padding:var(--s-3);margin:var(--s-2) 0;box-shadow:var(--sh-1);
+}
+body[data-page="lesson"] .dlead>p{
+  direction:ltr;text-align:left;margin:0 0 7px;
+  font-size:12.5px;line-height:1.65;color:var(--c-ink-soft);
+}
+body[data-page="lesson"] .dlead .gar bdi,
+body[data-page="lesson"] .dlead bdi{
+  display:block;direction:rtl;text-align:right;
+  font-family:var(--f-body);font-size:15px;line-height:1.9;color:var(--c-ink);
+}
+
+/* ---- أزرار الجزء: ملاحظة / علّم / اشرحه ---- */
+body[data-page="lesson"] .blk .btools{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+body[data-page="lesson"] .blk .btools .bt{
+  height:auto;min-height:0;padding:5px 9px;border:1px solid var(--c-line);border-radius:var(--r-pill);
+  background:var(--c-tint);color:var(--c-ink-soft);font-size:10.5px;font-weight:600;
+  display:inline-flex;align-items:center;gap:4px;
+}
+
+/* ---- صندوق التفاصيل (dcard/drow) ---- */
+body[data-page="lesson"] .dcard,
+body[data-page="lesson"] .drow{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-md);
+  box-shadow:var(--sh-1);
+}
+body[data-page="lesson"] .dh4{font-family:var(--f-head);font-size:14px;font-weight:600;color:var(--c-ink)}
+
+/* ---- أرقام أسئلة الكويز ---- */
+body[data-page="lesson"] .qk{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:26px;height:26px;border-radius:var(--r-pill);
+  background:var(--c-primary);color:#fff;font-size:12px;font-weight:700;
+}
+
+/* ---- المحاضرات الجاية: صفوف كلاي ---- */
+body[data-page="lesson"] .lec{
+  display:flex;align-items:center;gap:10px;min-height:52px;padding:10px 12px;margin:6px 0;
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-md);
+  box-shadow:var(--sh-1);color:var(--c-ink);text-decoration:none;
+}
+body[data-page="lesson"] .lec .idx{
+  flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;
+  background:var(--c-tint);color:var(--c-primary);
+}
+body[data-page="lesson"] .lec .idx svg{width:15px;height:15px}
+
+/* ---- فوتر التنقل ---- */
+body[data-page="lesson"] .qfoot{display:flex;gap:8px}
+body[data-page="lesson"] .qfoot a{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+  border-radius:var(--r-btn);background:var(--c-surface);border:1px solid var(--c-line);
+  color:var(--c-ink);font-weight:600;font-size:13px;text-decoration:none;
+}
