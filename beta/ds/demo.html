@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>أساس البناء · مسار</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="layout.css">
+<style>
+  .card{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--r-lg);box-shadow:var(--sh-1);padding:var(--s-4);margin-bottom:var(--s-3)}
+  .card h2{font-size:var(--fs-lg);margin-bottom:var(--s-2)}
+  .card p{color:var(--c-ink-soft);font-size:var(--fs-sm);margin:0}
+  .row{display:flex;gap:var(--s-2);flex-wrap:wrap;margin-bottom:var(--s-4)}
+  .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:0 var(--s-5);border-radius:var(--r-md);border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-ink);font-weight:700;font-size:var(--fs-sm);cursor:pointer;transition:transform var(--t-press) var(--ease)}
+  .btn--primary{background:var(--c-primary);color:var(--c-on-primary);border-color:var(--c-primary)}
+  .btn:active{transform:scale(.98)}
+  .wide{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--s-3)}
+  .probe{font-size:var(--fs-xs);color:var(--c-ink-soft);margin-bottom:var(--s-4)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطي للمحتوى</a>
+<main id="main" class="wrap">
+  <p class="probe">عرض الشاشة: <span class="num" id="vw">—</span>px · الأساس بيشتغل من 320 لأي عرض</p>
+  <div class="row">
+    <button class="btn btn--primary" type="button">زر أساسي</button>
+    <button class="btn" type="button">زر ثانوي</button>
+  </div>
+  <section class="card">
+    <h2>كارت نموذجي</h2>
+    <p>ده محتوى تجريبي بيتحرك مع عرض الشاشة. الأرقام جوه العربي معزولة: <span class="num">٣ من ٨ · 62% · 2026-01-20</span></p>
+  </section>
+  <div class="wide">
+    <section class="card"><h2>عمود</h2><p>شبكة سائلة</p></section>
+    <section class="card"><h2>عمودين</h2><p>من غير عرض ثابت</p></section>
+    <section class="card"><h2>تلاتة</h2><p>على الشاشات الكبيرة</p></section>
+    <section class="card"><h2>أربعة</h2><p>لحد ٤ أعمدة</p></section>
+  </div>
+  <section class="card"><h2>نص إنجليزي</h2><p dir="ltr" style="text-align:left">The kidney is a bean-shaped organ; pH 7.35–7.45, 1/2 and 3/4 fractions render correctly.</p></section>
+</main>
+<script src="nav.js"></script>
+<script src="icons.js"></script>
+<script src="layout.js" data-title="أساس البناء"></script>
+<script>document.getElementById('vw').textContent=window.innerWidth;</script>
+</body>
+</html>

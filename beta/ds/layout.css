@@ -1,0 +1,77 @@
+/* ============================================================
+   مسار · الشكل الخارجي الوحيد — هيدر كبسولة + درج + شريط سفلي + ستائر
+   كل الصفحات بتستعمل نفس الملف ده؛ مفيش أي كروم تاني في المشروع.
+   ============================================================ */
+.msr-hdr{
+  position:fixed;
+  top:calc(var(--safe-t) + var(--hdr-inset));
+  inset-inline:var(--hdr-inset);
+  height:var(--hdr-h);
+  display:flex;align-items:center;gap:var(--s-2);
+  padding-inline:var(--s-2);
+  background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  border:1px solid var(--c-line);
+  border-radius:var(--r-lg);
+  box-shadow:var(--sh-2);
+  z-index:var(--z-hdr);
+  transition:transform var(--t-base) var(--ease);
+  will-change:auto;
+}
+.msr-hdr[data-hidden="true"]{transform:translate3d(0,-160%,0)}
+.msr-hdr__btn{
+  flex:0 0 auto;width:40px;height:40px;display:grid;place-items:center;
+  border:1px solid var(--c-line);border-radius:var(--r-md);
+  background:var(--c-surface);color:var(--c-primary);cursor:pointer;padding:0;
+  transition:transform var(--t-press) var(--ease);
+}
+.msr-hdr__btn:active{transform:scale(.96)}
+.msr-hdr__title{
+  flex:1 1 auto;text-align:center;margin:0;
+  font-family:var(--f-head);font-size:var(--fs-lg);font-weight:700;color:var(--c-ink);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+
+.msr-dock{
+  position:fixed;
+  bottom:calc(var(--safe-b) + var(--dock-inset));
+  inset-inline:var(--dock-inset);
+  height:var(--dock-h);
+  display:flex;align-items:center;justify-content:space-around;
+  background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  border:1px solid var(--c-line);
+  border-radius:var(--r-lg);
+  box-shadow:var(--sh-2);
+  z-index:var(--z-hdr);
+}
+.msr-dock__a{
+  flex:1 1 0;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  color:var(--c-ink-soft);font-size:10.5px;font-weight:600;
+}
+.msr-dock__a[aria-current="page"]{color:var(--c-primary)}
+
+.msr-scrim{position:fixed;left:0;right:0;pointer-events:none;z-index:var(--z-scrim)}
+.msr-scrim--top{top:0;height:calc(var(--shell-top) + var(--s-2));background:linear-gradient(to bottom,var(--c-bg) 0%,rgba(248,249,250,.92) 55%,rgba(248,249,250,0) 100%)}
+.msr-scrim--bottom{bottom:0;height:calc(var(--shell-bottom) + var(--s-2));background:linear-gradient(to top,var(--c-bg) 0%,rgba(248,249,250,.92) 55%,rgba(248,249,250,0) 100%)}
+
+.msr-drawer{
+  position:fixed;inset-block:0;inset-inline-end:0;
+  width:min(86vw,340px);
+  background:var(--c-surface);
+  border-inline-start:1px solid var(--c-line);
+  box-shadow:var(--sh-2);
+  z-index:var(--z-drawer);
+  transform:translateX(105%);
+  transition:transform var(--t-base) var(--ease);
+  overflow-y:auto;overscroll-behavior:contain;
+  padding:calc(var(--safe-t) + var(--s-4)) var(--s-4) calc(var(--safe-b) + var(--s-6));
+}
+[dir="rtl"] .msr-drawer{transform:translateX(-105%)}
+.msr-drawer[data-open="true"]{transform:translateX(0)}
+.msr-drawer__head{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--s-4)}
+.msr-drawer__g{font-size:var(--fs-xs);font-weight:800;color:var(--c-ink-soft);margin:var(--s-4) 0 var(--s-2)}
+.msr-drawer__a{display:flex;align-items:center;gap:var(--s-3);min-height:48px;padding:0 var(--s-3);border-radius:var(--r-md);color:var(--c-ink);font-size:var(--fs-sm);font-weight:600}
+.msr-drawer__a[aria-current="page"],.msr-drawer__a:hover{background:var(--c-tint-2);color:var(--c-primary)}
+.msr-veil{position:fixed;inset:0;background:rgba(20,20,43,.42);z-index:calc(var(--z-drawer) - 1);opacity:0;pointer-events:none;transition:opacity var(--t-base) var(--ease)}
+.msr-veil[data-open="true"]{opacity:1;pointer-events:auto}
