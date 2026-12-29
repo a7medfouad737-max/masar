@@ -7,7 +7,7 @@
       if (!bar) return;
       var t = norm(bar.textContent);
       if (!t) return;
-      var cands = document.querySelectorAll('.fv-h1,.wk-h1,.pl-h1,.page-h1,.wrap h1,.bn-top .bn-k,.lhead h1,.banner h1');
+      var cands = document.querySelectorAll('.fv-h1,.wk-h1,.pl-h1,.page-h1,.wrap h1,.bn-top .bn-k,.lhead h1,.banner h1,.sm-h1,.sm-title,[class*="h1"],[class*="title"]');
       for (var i = 0; i < cands.length; i++) {
         var el = cands[i];
         if (el.getAttribute('data-silk-hidden')) continue;

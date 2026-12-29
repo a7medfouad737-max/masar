@@ -558,3 +558,13 @@ html[data-look="nabd"] .lh-sum h4 .lh-sum-n{
   background:var(--silk-lilac)!important;color:var(--silk-primary)!important;
 }
 html[data-look="nabd"] .kicker bdi{display:inline!important;white-space:nowrap!important}
+
+/* ---------- ٢٢) الملخصات: العمود ما يبقاش ١٣٩px في نص الكارت ---------- */
+html[data-look="nabd"] .sm-l,
+html[data-look="nabd"] .sm-card ul,
+html[data-look="nabd"] .sm-card li{
+  width:100%!important;max-width:none!important;flex:1 1 auto!important;display:block!important;
+}
+html[data-look="nabd"] .sm-card{display:block!important}
+html[data-look="nabd"] .sm-card li{line-height:1.75!important}
+html[data-look="nabd"] .sm-card li b{display:inline!important}
