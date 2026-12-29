@@ -70,7 +70,8 @@
       if (tab !== 'الكل' && it.kind !== tab) continue;
       var at = it.txt.toLowerCase().indexOf(q);
       if (at < 0) continue;
-      var from = Math.max(0, at - 50);
+      var from = Math.max(0, at - 60);
+      if (from > 0) { var sp = it.txt.indexOf(' ', from); if (sp > 0 && sp < at) from = sp + 1; }
       hits.push({ it: it, snip: (from ? '…' : '') + it.txt.slice(from, at + q.length + 70) + '…' });
     }
     if (!hits.length) {
