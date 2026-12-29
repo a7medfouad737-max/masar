@@ -198,3 +198,21 @@
   window.addEventListener('load', a11y);
   [900, 2200, 4000, 6500].forEach(function (t) { setTimeout(a11y, t); });
 })();
+
+/* زر «اسأل مسار»: بيضاوي صغير بنص ظاهر — بنفرض المقاس inline عشان مفيش قاعدة تغلبه */
+(function () {
+  function sizeFab() {
+    var f = document.querySelector('.ask-fab');
+    if (!f) return;
+    f.style.setProperty('height', '40px', 'important');
+    f.style.setProperty('min-height', '40px', 'important');
+    f.style.setProperty('padding', '0 14px', 'important');
+    f.style.setProperty('font-size', '12px', 'important');
+    f.style.setProperty('line-height', '1', 'important');
+    f.style.setProperty('border-radius', '999px', 'important');
+    f.style.setProperty('width', 'auto', 'important');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sizeFab); else sizeFab();
+  window.addEventListener('load', sizeFab);
+  [700, 1800, 3500].forEach(function (t) { setTimeout(sizeFab, t); });
+})();
