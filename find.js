@@ -58,6 +58,61 @@
 
   var tab = 'الكل', tmr = null;
 
+  function sc(ch) { return /[\u0600-\u06FF]/.test(ch) ? 'ar' : (/[A-Za-z0-9]/.test(ch) ? 'en' : 'x'); }
+  function segsOf(str) {
+    var out = [], cur = '', t = 'x';
+    for (var i = 0; i < str.length; i++) {
+      var c = sc(str[i]);
+      if (c === 'x') { cur += str[i]; continue; }
+      if (t !== 'x' && c !== t) { out.push({ t: t, s: cur }); cur = str[i]; t = c; }
+      else { cur += str[i]; if (t === 'x') t = c; }
+    }
+    if (cur) out.push({ t: t, s: cur });
+    return out;
+  }
+  function mkSnip(txt, q, at) {
+    var D = '.!?\u061F\u061B\n\u2022';
+    var st = at, en = at + q.length;
+    while (st > 0 && D.indexOf(txt[st - 1]) < 0) st--;
+    while (en < txt.length && D.indexOf(txt[en]) < 0) en++;
+    if (en < txt.length) en++;
+    var sent = txt.slice(st, en).trim();
+    var mAt = sent.indexOf(txt.substr(at, q.length));
+    if (mAt < 0) mAt = 0;
+    var segs0 = segsOf(sent), offs = [], o = 0;
+    segs0.forEach(function (g) { offs.push(o); o += g.s.length; });
+    var merged = [], moff = [];
+    segs0.forEach(function (g, i) {
+      var s0 = offs[i], hasM = mAt >= s0 && mAt < s0 + g.s.length;
+      var last = merged.length - 1;
+      var prevHasM = last >= 0 && mAt >= moff[last] && mAt < moff[last] + merged[last].s.length;
+      var n = g.s.replace(/\s/g, '').length;
+      if (n < 12 && last >= 0 && !hasM && !prevHasM) { merged[last].s += g.s; return; }
+      merged.push({ t: g.t, s: g.s }); moff.push(s0);
+    });
+    var k = 0;
+    for (var i = 0; i < merged.length; i++) {
+      if (mAt >= moff[i] && mAt < moff[i] + merged[i].s.length) { k = i; break; }
+    }
+    var want = merged[k].t;
+    var startIdx = k;
+    if (merged[k].s.replace(/\s/g, '').length < 25 && k > 0 && merged[k - 1].t === want) startIdx = k - 1;
+    var total = 0, out = [];
+    for (var z = startIdx; z < merged.length; z++) {
+      total += merged[z].s.length;
+      if (total > 210 && out.length) break;
+      out.push(merged[z]);
+    }
+    var mine = [], other = [];
+    out.forEach(function (g) { (g.t === want ? mine : other).push(g.s.replace(/\s+/g, ' ').trim()); });
+    var grp = [];
+    if (mine.length) grp.push({ t: want, s: mine.join(' ') });
+    if (other.length) grp.push({ t: (want === 'ar' ? 'en' : 'ar'), s: other.join(' ') });
+    if (grp.length) grp[grp.length - 1].s = grp[grp.length - 1].s.replace(/[\s.\u060C,]+$/, '') + '\u2026';
+    if (grp.length && startIdx > 0) grp[0].s = '\u2026' + grp[0].s;
+    return { segs: grp, lead: false, tail: false };
+  }
+
   function run() {
     var q = (document.getElementById('fdq').value || '').trim().toLowerCase();
     if (q.length < 2) {
@@ -70,9 +125,7 @@
       if (tab !== 'الكل' && it.kind !== tab) continue;
       var at = it.txt.toLowerCase().indexOf(q);
       if (at < 0) continue;
-      var from = Math.max(0, at - 60);
-      if (from > 0) { var sp = it.txt.indexOf(' ', from); if (sp > 0 && sp < at) from = sp + 1; }
-      hits.push({ it: it, snip: (from ? '…' : '') + it.txt.slice(from, at + q.length + 70) + '…' });
+      hits.push({ it: it, snip: mkSnip(it.txt, q, at) });
     }
     if (!hits.length) {
       body.innerHTML = '<div class="fd-empty">مفيش نتيجة لـ«' + esc(q) + '».<br>جرّب كلمة تانية أو بالإنجليزي.</div>';
@@ -86,7 +139,12 @@
         return '<div class="fd-g">' + byKind[k].slice(0, 12).map(function (h) {
           return '<a class="fd-r" href="' + h.it.href + '">'
             + '<span class="fd-k ' + h.it.cls + '">' + h.it.kind + '</span>'
-            + '<p class="fd-t">' + esc(h.snip) + '</p>'
+            + '<p class="fd-t">' + (h.snip.lead ? '<span class="fd-l">…</span>' : '')
+            + h.snip.segs.map(function (g) {
+              var d = g.t === 'ar' ? 'rtl' : (g.t === 'en' ? 'ltr' : 'auto');
+              return '<span class="fd-l ' + g.t + '" dir="' + d + '">' + esc(g.s.replace(/\s+/g, ' ').trim()) + '</span>';
+            }).join('')
+            + '</p>'
             + '<span class="fd-s">' + esc(h.it.label || '') + ' · ' + esc(subjName(h.it.f.subject)) + '</span>'
             + '</a>';
         }).join('') + '</div>';
