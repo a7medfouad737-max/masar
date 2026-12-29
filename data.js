@@ -709,7 +709,7 @@ const FILES = [
   "part": "questions",
   "title": "أسئلة العملي",
   "detail": "35 worked questions",
-  "slides": 43,
+  "slides": 36,
   "url": "https://a7medfouad737-max.github.io/ahmedfouad-library/2-2-HarborLantern_Mechanics_FinalQuestions-b11eb518.pptx",
   "file": "2-2-HarborLantern_Mechanics_FinalQuestions-b11eb518.pptx"
  },
