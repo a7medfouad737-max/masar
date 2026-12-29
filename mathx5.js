@@ -641,7 +641,7 @@
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false), t, jobs = [];
     while ((t = w.nextNode())) {
       if (t.data.indexOf('\u00f7') < 0) continue;
-      if (!/^\s*\u00f7\s*\(?\s*$/.test(t.data)) continue;
+      if (!/^\s*\u00f7\s*[(\[]?\s*$/.test(t.data)) continue;
       var p = t.previousSibling, n = t.nextSibling;
       if (!p || !n || p.nodeType !== 1 || n.nodeType !== 1) continue;
       var pn = p.nodeName;
@@ -655,9 +655,11 @@
     for (var i = 0; i < jobs.length; i++) {
       var j = jobs[i];
       var cnum = j.p.cloneNode(true), cden = j.n.cloneNode(true);
-      var a = lastTextNode(cnum); if (a) a.data = a.data.replace(/\s*\)\s*$/, '');
-      var b = firstTextNode(cden); if (b) b.data = b.data.replace(/^\(\s*/, '');
-      var c = lastTextNode(cden); if (c) c.data = c.data.replace(/[.)\s]+$/, '');
+      var fa = firstTextNode(cnum);
+      if (fa && fa.data.indexOf('=') >= 0) fa.data = fa.data.slice(fa.data.lastIndexOf('=') + 1).replace(/^\s*\[/, '');
+      var a = lastTextNode(cnum); if (a) a.data = a.data.replace(/\s*[)\]]\s*$/, '');
+      var b = firstTextNode(cden); if (b) b.data = b.data.replace(/^[(\[]\s*/, '');
+      var c = lastTextNode(cden); if (c) c.data = c.data.replace(/[.)\]\s]+$/, '');
       if (!cnum.textContent.trim() || !cden.textContent.trim()) continue;
       var sp = document.createElement('span');
       sp.className = 'mxf';
