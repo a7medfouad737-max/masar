@@ -1,0 +1,1205 @@
+/* ==========================================================================
+   مسار · «بنفسج حريري» — نظام التصميم الموحّد (Silk)
+   يُحمَّل آخر ملف في كل صفحة: يعيد ضبط الألوان والخطوط والزوايا والظلال،
+   ويصلّح المساحات والتوابات والشرائط، ويضيف عنصر التوقيع: «خيط الحرير».
+   فاتح دايمًا — ممنوع أي خلفية غامقة.
+   ========================================================================== */
+
+/* ---------- ١) الرموز (tokens) ---------- */
+:root{
+  --silk-bg:#F8F7FF;
+  --silk-surface:#FFFFFF;
+  --silk-primary:#2C3790;
+  --silk-ink:#221D4D;
+  --silk-ink-soft:#4A4470;
+  --silk-muted:#7A759C;
+  --silk-lilac:#EDE9FF;
+  --silk-line:#E6E3F1;
+  --silk-grad:#B7A8FF;
+
+  --silk-r-lg:24px;
+  --silk-r-md:16px;
+  --silk-r-sm:12px;
+  --silk-r-pill:999px;
+
+  --silk-sh1:0 1px 2px rgba(45,35,110,.06);
+  --silk-sh2:0 16px 32px -20px rgba(44,55,144,.35);
+
+  --silk-s1:4px; --silk-s2:8px; --silk-s3:12px; --silk-s4:16px; --silk-s5:24px; --silk-s6:32px;
+  --silk-page:20px;
+
+  --silk-ease:cubic-bezier(.2,.8,.2,1);
+  --silk-dur:220ms;
+
+  --silk-font-head:'Alexandria','IBM Plex Sans Arabic',system-ui,sans-serif;
+  --silk-font-body:'IBM Plex Sans Arabic','Alexandria',system-ui,sans-serif;
+
+  /* إعادة ربط متغيرات الطبقات القديمة على لوحة الحرير */
+  --paper:#FFFFFF;
+  --cream:#F8F7FF;
+  --sand:#F8F7FF;
+  --ink:#221D4D;
+  --ink-soft:#4A4470;
+  --muted:#7A759C;
+  --brand:#2C3790;
+  --line:#E6E3F1;
+  --line-soft:#EFECF8;
+  --terra:#2C3790;
+  --terra-soft:#EDE9FF;
+  --mustard:#F0B429;
+  --mint:#9BE3C8;
+  --green:#22A06B;
+  --acc:#2C3790;
+  --edge:1px;
+  --pop:0px;
+  --r:var(--silk-r-md);
+}
+
+/* ---------- ٢) الأساس ---------- */
+html{background:var(--silk-bg)}
+html,body{
+  background-color:var(--silk-bg)!important;
+  color:var(--silk-ink);
+  font-family:var(--silk-font-body)!important;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+/* خلفية الحرير: نسيج خفيف جدًا بدل الدواير الباهتة */
+body{
+  background-image:
+    repeating-linear-gradient(115deg, rgba(44,55,144,.028) 0 2px, transparent 2px 9px),
+    radial-gradient(120% 60% at 100% 0%, rgba(183,168,255,.20) 0%, rgba(183,168,255,0) 60%)!important;
+  background-attachment:fixed;
+  background-repeat:no-repeat;
+}
+/* الدواير/الأشكال العائمة القديمة تتشال */
+body::before,body::after{display:none!important;content:none!important}
+body[data-subject]{
+  background-image:
+    repeating-linear-gradient(115deg, rgba(44,55,144,.028) 0 2px, transparent 2px 9px),
+    radial-gradient(120% 60% at 100% 0%, rgba(183,168,255,.20) 0%, rgba(183,168,255,0) 60%)!important;
+}
+
+/* خطوط: خط عربي واحد للواجهة */
+body,button,input,select,textarea,label,small,span,b,i,p,li,td,th,a,div{
+  font-family:var(--silk-font-body);
+}
+h1,h2,h3,h4,.hero h1,.hero-card h1,.banner h1,.lhead h1,.brand b,.brand .mark,
+.section-head h2,.pl-h1,.pl-h2 b,.fv-h1,.fv-h2 b,.wk-h1,.wk-h2 b,.bn-big,.bn-k{
+  font-family:var(--silk-font-head)!important;
+  letter-spacing:0;
+  color:var(--silk-ink);
+}
+h1,.hero h1,.banner h1,.lhead h1{font-size:26px;line-height:1.35;font-weight:800}
+h2,.section-head h2{font-size:19px;line-height:1.45;font-weight:700}
+h3{font-size:16px;font-weight:700}
+p,li{font-size:15px;line-height:1.8}
+
+/* أرقام لاتينية للوقت والأكواد بس؛ الأعداد عربية-هندية في النص */
+.num,.bdi-ltr,bdi[dir="ltr"]{font-variant-numeric:tabular-nums}
+
+/* أزرار ولمسات: أي عنصر تفاعلي ٤٨px على الأقل */
+a,button,[role="button"]{transition:transform 120ms var(--silk-ease),background-color var(--silk-dur) var(--silk-ease),color var(--silk-dur) var(--silk-ease),box-shadow var(--silk-dur) var(--silk-ease)}
+a:active,button:active{transform:scale(.98)}
+button,.btn,.solid{min-height:48px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  a:active,button:active{transform:none}
+}
+
+/* ---------- ٣) شيل «الورق المقصوص»: حدود سميكة + ظل أسود مُزاح ---------- */
+.hero,.hero-card,.banner,.card,.lec,.chip-sub,.stat,.s5-panel,.s5-grid>a,
+.wk-card,.wk-top,.fv-card,.fv-q,.pl-card,.pl-day,.bn-hero,.bn-row,.x-strip,
+.lh-card,.summ-link,.qtop,.mtile,.maphead,.mgroup,.exam-card,.cp,.rev-card{
+  border:1px solid var(--silk-line)!important;
+  border-radius:var(--silk-r-md)!important;
+  box-shadow:var(--silk-sh1)!important;
+  background:var(--silk-surface)!important;
+}
+.hero,.hero-card,.banner,.pl-day.now,.bn-hero{box-shadow:var(--silk-sh2)!important}
+.brand .mark,.iconbtn,.nbc-burger,.nbc-back{border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important}
+/* الصناديق الغامقة تبقى فاتحة */
+.fv-score,.wk-top,.bn-timed,.s6-toast,.sw-toast,.qtop .rq-t,.stop-head .n,.nb.save,.vbar .vspd button.on,.warn-r .wr-k{
+  background:var(--silk-lilac)!important;
+  color:var(--silk-ink)!important;
+  border:1px solid var(--silk-line)!important;
+  box-shadow:var(--silk-sh1)!important;
+}
+.fv-score b,.wk-top h3,.bn-timed b,.s6-toast,.sw-toast{color:var(--silk-ink)!important}
+.fv-score span,.bn-timed span{color:var(--silk-ink-soft)!important}
+
+/* ---------- ٤) عنصر التوقيع: خيط الحرير ---------- */
+/* شريط رفيع متدرّج أسفل الهيدر العلوي — علامة المنصة */
+html[data-look="nabd"] .nbc-bar::after{
+  content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;animation:none!important;
+  background:linear-gradient(90deg,var(--silk-primary) 0%,var(--silk-grad) 38%,#E9E4FF 50%,var(--silk-grad) 62%,var(--silk-primary) 100%);
+  background-size:220% 100%;
+  animation:silk-flow 9s linear infinite;
+}
+@keyframes silk-flow{from{background-position:0 0}to{background-position:220% 0}}
+@media (prefers-reduced-motion:reduce){html[data-look="nabd"] .nbc-bar::after{animation:none}}
+
+/* «عقدة الحرير» قبل عناوين الأقسام */
+.silk-knot::before,
+.section-head h2::before,
+.pl-h2 b::before,
+.fv-h2 b::before,
+.wk-h2 b::before{
+  content:"";display:inline-block;width:7px;height:7px;border-radius:50%;
+  margin-inline-end:8px;vertical-align:middle;
+  background:linear-gradient(140deg,var(--silk-primary),var(--silk-grad));
+  box-shadow:0 0 0 3px rgba(44,55,144,.10);
+}
+
+/* شكل الصفحة نفسه يفرّق بين الرئيسية/المادة/المحاضرة/الكويز */
+/* الرئيسية: بطاقة البطل بنسيج حرير */
+body[data-page="home"] .hero-card,
+body[data-page="index"] .hero-card{
+  border-radius:var(--silk-r-lg)!important;
+  background:linear-gradient(160deg,#FFFFFF 0%,#F4F1FF 100%)!important;
+  border:1px solid #E2DDFA!important;
+  box-shadow:var(--silk-sh2)!important;
+}
+/* المادة: شريط جانبي بلون المادة + هيدر عريض */
+body[data-page="subject"] .banner{
+  border-inline-start:6px solid var(--c,#2C3790)!important;
+  border-radius:var(--silk-r-lg)!important;
+}
+body[data-page="subject"] .banner h1{font-size:24px}
+/* المحاضرة: خيط رأسي على حافة القراءة */
+body[data-page="lesson"] .wrap{position:relative}
+body[data-page="lesson"] .bh h3::before,
+body[data-page="lesson"] .stop-head .n{
+  background:linear-gradient(140deg,var(--silk-primary),var(--silk-grad))!important;
+  color:#fff!important;border:0!important;
+}
+/* الكويز: شريط تقدّم حريري أعلى الكارت */
+body[data-page="quiz"] .qtop{
+  border-radius:var(--silk-r-md)!important;
+  background:
+    linear-gradient(90deg,rgba(183,168,255,.35),rgba(44,55,144,.12)),
+    #FFFFFF!important;
+}
+
+/* ---------- ٥) الهيدر والبار السفلي والأزرار العائمة ---------- */
+html[data-look="nabd"] .nbc-bar{
+  background:rgba(248,247,255,.92)!important;
+  border-bottom:1px solid var(--silk-line)!important;
+  font-family:var(--silk-font-body)!important;
+  padding-inline:var(--silk-page)!important;
+}
+html[data-look="nabd"] .nbc-bar b{font-family:var(--silk-font-head)!important;font-size:16px;font-weight:700;color:var(--silk-ink)}
+html[data-look="nabd"] .nbc-burger,
+html[data-look="nabd"] .nbc-back{
+  width:44px!important;height:44px!important;border-radius:var(--silk-r-sm)!important;color:var(--silk-primary)!important;
+}
+html[data-look="nabd"] .nbc-burger{inset-inline-start:14px!important;top:calc(env(safe-area-inset-top) + 5px)!important}
+html[data-look="nabd"] .nbc-bar{padding-inline-start:68px!important}
+
+html[data-look="nabd"] #nh-dock{
+  border-radius:var(--silk-r-lg)!important;
+  border:1px solid var(--silk-line)!important;
+  background:rgba(255,255,255,.96)!important;
+  box-shadow:var(--silk-sh2)!important;
+  height:68px!important;
+  bottom:calc(12px + env(safe-area-inset-bottom))!important;
+  font-family:var(--silk-font-body)!important;
+}
+html[data-look="nabd"] #nh-dock a,html[data-look="nabd"] #nh-dock button{
+  min-height:48px!important;font-size:10.5px!important;font-weight:600!important;color:#9A95BC!important;
+}
+html[data-look="nabd"] #nh-dock .on{color:var(--silk-primary)!important}
+html[data-look="nabd"] #nh-dock .on svg{filter:drop-shadow(0 2px 6px rgba(44,55,144,.35))}
+
+/* زر «اسأل مسار»: دايرة ٤٨px موحّدة، فوق البار السفلي، ومساحة محجوزة تحته */
+.ask-fab.ask-fab,
+html[data-look] > .ask-fab.ask-fab,
+html > .ask-fab.ask-fab{
+  position:fixed!important;
+  inset-inline-end:16px!important;inset-inline-start:auto!important;
+  bottom:calc(96px + env(safe-area-inset-bottom))!important;top:auto!important;
+  width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;
+  padding:0!important;border-radius:50%!important;
+  display:grid!important;place-items:center!important;
+  background:var(--silk-surface)!important;color:var(--silk-primary)!important;
+  border:1px solid var(--silk-line)!important;
+  box-shadow:var(--silk-sh2)!important;
+  font-size:0!important;gap:0!important;
+}
+.ask-fab.ask-fab::after{
+  content:"؟";font-family:var(--silk-font-head)!important;
+  font-size:22px!important;font-weight:700!important;line-height:1;color:var(--silk-primary);
+  position:static!important;display:block!important;
+}
+.ask-fab.ask-fab b,.ask-fab.ask-fab svg{display:none!important}
+/* التوست: فوق البار السفلي ومش فوق المحتوى */
+.s6-toast{
+  bottom:calc(104px + env(safe-area-inset-bottom))!important;
+  border-radius:var(--silk-r-sm)!important;
+  font-family:var(--silk-font-body)!important;
+  font-size:12.5px!important;font-weight:700!important;
+  max-width:calc(100vw - 40px);text-align:center;
+}
+.sw-toast{background:var(--silk-lilac)!important;border-bottom:1px solid var(--silk-line)!important;border-radius:0 0 var(--silk-r-sm) var(--silk-r-sm)!important}
+.sw-toast button{background:var(--silk-primary)!important;color:#fff!important}
+
+/* ---------- ٦) المساحات: محتوى مش بيتغطّى ---------- */
+html[data-look="nabd"] body:has(#nh-dock){padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] .wrap{padding-bottom:calc(120px + env(safe-area-inset-bottom))!important;padding-inline:var(--silk-page)!important;max-width:720px}
+/* صفحات الخطة/المراجعة كانت بتتقطع تحت البار */
+html[data-look="nabd"] body[data-page="plan"] .wrap,
+html[data-look="nabd"] body[data-page="weak"] .wrap,
+html[data-look="nabd"] body[data-page="five"] .wrap,
+html[data-look="nabd"] body[data-page="exam"] .wrap{
+  padding-bottom:calc(150px + env(safe-area-inset-bottom))!important;
+}
+
+/* ---------- ٧) التوابات: تتزحلق بدل ما تتقطع ---------- */
+#tabs,.tabs,.bn-chips,.chips,.fchips{
+  display:flex!important;gap:8px!important;
+  overflow-x:auto!important;overflow-y:hidden!important;
+  -webkit-overflow-scrolling:touch;
+  scroll-snap-type:x proximity;
+  scrollbar-width:none;
+  padding-inline:var(--silk-page)!important;
+  margin-inline:calc(-1 * var(--silk-page))!important;
+  padding-block:2px 6px;
+}
+#tabs::-webkit-scrollbar,.tabs::-webkit-scrollbar,.bn-chips::-webkit-scrollbar{display:none}
+#tabs>*, .tabs>*, .bn-chips>*{flex:0 0 auto!important;scroll-snap-align:center}
+#tabs button,.tabs button,.bn-chip,.bn-c{
+  border-radius:var(--silk-r-pill)!important;
+  border:1px solid var(--silk-line)!important;
+  background:var(--silk-surface)!important;
+  color:var(--silk-ink-soft)!important;
+  font-family:var(--silk-font-body)!important;
+  font-size:13px!important;font-weight:600!important;
+  min-height:44px!important;padding:10px 16px!important;
+  box-shadow:none!important;white-space:nowrap;
+}
+#tabs button.on,.tabs button.on,.bn-c.on,.bn-chip{
+  background:var(--silk-lilac)!important;color:var(--silk-primary)!important;border-color:#D9D1FF!important;
+}
+.bn-chip{background:var(--silk-surface)!important;color:var(--silk-ink)!important;font-weight:700!important}
+
+/* ---------- ٨) الكسور والرموز ---------- */
+.fr{
+  display:inline-flex!important;flex-direction:column!important;
+  vertical-align:middle!important;text-align:center;line-height:1.15;
+  margin:0 2px;font-size:.95em;
+}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 4px}
+.fr>span:last-child{padding:0 4px}
+sup,sub{font-size:.72em;line-height:0}
+/* الكسور القديمة المكتوبة بـ inline style */
+span[style*="flex-direction:column"]{vertical-align:middle!important}
+
+/* ---------- ٩) تفاصيل ---------- */
+.cp,.cp-ex,.cp-done,.newbadge,.pl-chip,.fv-chip,.bn-c i,.wk-n,.fv-n{
+  border-radius:var(--silk-r-pill)!important;
+  font-weight:700!important;
+}
+.cp-ex{background:var(--silk-lilac)!important;color:var(--silk-primary)!important;white-space:nowrap}
+.cp-done{background:#E7F6EE!important;color:#1C7A52!important}
+.chip-sub{border-radius:var(--silk-r-md)!important;padding:12px 14px!important;min-height:48px}
+.chip-sub .cn{font-size:13.5px;font-weight:700;color:var(--silk-ink)}
+.btn,.solid,.pl-btn,.fv-btn,.lb-cta{
+  border-radius:var(--silk-r-sm)!important;
+  background:var(--silk-primary)!important;color:#fff!important;
+  border:0!important;box-shadow:var(--silk-sh2)!important;
+  font-family:var(--silk-font-body)!important;font-weight:700!important;
+  min-height:48px;display:inline-flex;align-items:center;justify-content:center;
+}
+.btn.ghost,.pl-btn.ghost,.fv-btn.ghost,.lb-cta.ghost{
+  background:var(--silk-surface)!important;color:var(--silk-primary)!important;
+  border:1px solid #D9D1FF!important;box-shadow:var(--silk-sh1)!important;
+}
+input,select,textarea,.fv-pick{
+  border-radius:var(--silk-r-sm)!important;
+  border:1px solid var(--silk-line)!important;
+  background:var(--silk-surface)!important;
+  min-height:48px;font-family:var(--silk-font-body)!important;font-size:15px!important;color:var(--silk-ink)!important;
+}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(44,55,144,.35);outline-offset:1px}
+/* أشرطة التقدّم */
+.tbar,.pl-bar,.mh-bar,.wk-bar{background:#F0EEFA!important;border-radius:var(--silk-r-pill)!important;height:6px!important;overflow:hidden}
+.tbar i,.pl-bar i,.mh-bar i,.wk-bar i{background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad))!important;border-radius:var(--silk-r-pill)!important}
+/* فواصل ناعمة */
+hr,.nbc-sep{background:var(--silk-line)!important;border:0}
+
+/* ---------- ١٠) بنك الأسئلة: كل المواد تحت بدل الفراغ ---------- */
+.bn-allsubs{margin:18px 0 4px}
+.bn-h2{display:flex;align-items:baseline;justify-content:space-between;margin:0 2px 10px}
+.bn-h2 b{font-family:var(--silk-font-head)!important;font-size:16px;font-weight:700;color:var(--silk-ink)}
+.bn-h2 span{font-size:11.5px;color:var(--silk-muted);font-weight:600}
+.bn-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bn-sub-card{
+  display:flex;flex-direction:column;align-items:flex-start;gap:4px;
+  background:var(--silk-surface);border:1px solid var(--silk-line);border-radius:var(--silk-r-md);
+  box-shadow:var(--silk-sh1);padding:12px 13px;min-height:74px;text-align:start;cursor:pointer;
+}
+.bn-sub-card.on{border-color:#D9D1FF;background:#FBFAFF}
+.bn-sub-card b{font-size:13px;font-weight:700;color:var(--silk-ink);line-height:1.45}
+.bn-sub-card .bn-sm{font-size:11px;color:var(--silk-muted);font-weight:600}
+.bn-sub-card .bn-sd{width:18px;height:4px;border-radius:99px;display:block}
+.bn-timed{border-radius:var(--silk-r-md)!important}
+
+/* ---------- ١١) تفاصيل صغيرة ---------- */
+.wk-weak{display:inline-block;margin-inline-start:8px;font-size:10px;font-weight:700;font-style:normal;
+  background:var(--silk-lilac);color:var(--silk-primary);border-radius:999px;padding:2px 8px;vertical-align:middle}
+.cp-ex{white-space:normal!important;text-align:center;line-height:1.5}
+.wk-h2 b::before,.fv-h2 b::before,.pl-h2 b::before{margin-inline-end:6px}
+/* الجداول والأكواد تفضل لاتينية */
+bdi[dir="ltr"],.code,.bn-big small{font-variant-numeric:tabular-nums}
+
+/* ---------- ١٢) بطاقة البطل في الرئيسية: حرير فاتح بدل التدرّج الغامق ---------- */
+html[data-look="nabd"] .hero-card{
+  background:linear-gradient(165deg,#FFFFFF 0%,#F4F1FF 100%) !important;
+  border:1px solid #E2DDFA !important;
+  color:var(--silk-ink) !important;
+  box-shadow:var(--silk-sh2) !important;
+  border-radius:var(--silk-r-lg) !important;
+}
+html[data-look="nabd"] .hero-card::after{display:none!important}
+html[data-look="nabd"] .hero-card::before{
+  content:"";position:absolute;inset-inline:0;top:0;height:3px;
+  background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad),#EDE9FF,var(--silk-grad),var(--silk-primary));
+  background-size:220% 100%;animation:silk-flow 9s linear infinite;
+}
+html[data-look="nabd"] .hero-card .kicker{color:var(--silk-muted)!important}
+html[data-look="nabd"] .hero-card .hc-date{color:var(--silk-ink)!important;font-family:var(--silk-font-head)!important;font-size:20px!important;font-weight:700!important}
+html[data-look="nabd"] .hero-card .ring{background:var(--silk-lilac)!important;border:1px solid #DFD8FF!important}
+html[data-look="nabd"] .hero-card .ring .val{color:var(--silk-primary)!important}
+html[data-look="nabd"] .hero-card .ring .val small{color:var(--silk-muted)!important}
+html[data-look="nabd"] .hero-card .tbar{background:#EAE6FA!important}
+html[data-look="nabd"] .hero-card .tbar i{background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad))!important}
+html[data-look="nabd"] .hero-card .tmeta{color:var(--silk-ink-soft)!important}
+html[data-look="nabd"] .hero-card .tmeta b{color:var(--silk-ink)!important}
+html[data-look="nabd"] .hero-card .x-strip{background:var(--silk-lilac)!important;border:1px solid #DFD8FF!important;color:var(--silk-primary)!important}
+html[data-look="nabd"] .hero-card .x-strip .xs-t{color:var(--silk-ink-soft)!important}
+html[data-look="nabd"] .hero-card .x-strip .xs-n{color:var(--silk-ink)!important;font-weight:700}
+html[data-look="nabd"] .hero-card .x-strip .xs-c{color:var(--silk-primary)!important}
+html[data-look="nabd"] .hero-card .resume{background:var(--silk-primary)!important;color:#fff!important;border:0!important;border-radius:var(--silk-r-sm)!important;box-shadow:var(--silk-sh2)!important}
+
+/* ---------- ١٣) شريط وضع التجربة: فاتح ---------- */
+#guestBar{
+  background:var(--silk-lilac)!important;color:var(--silk-ink)!important;
+  border:1px solid #DFD8FF!important;border-radius:var(--silk-r-sm)!important;
+  font-family:var(--silk-font-body)!important;font-weight:600!important;font-size:12px!important;
+  padding:10px 12px!important;
+}
+#guestBar a{color:var(--silk-primary)!important;font-weight:700!important}
+
+/* ---------- ١٤) نصوص الكروت اللي كانت على خلفية غامقة ---------- */
+html[data-look="nabd"] .bn-hero .bn-k,
+html[data-look="nabd"] .bn-hero .bn-sub{color:var(--silk-ink-soft)!important}
+html[data-look="nabd"] .bn-hero .bn-big{color:var(--silk-primary)!important;font-family:var(--silk-font-head)!important}
+html[data-look="nabd"] .bn-hero .bn-big small{color:var(--silk-muted)!important}
+.stat,.stat .k,.stat .v,.stat b,.stat span,.stat small{color:var(--silk-ink)!important}
+.stat{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important}
+
+/* زر «اسأل مسار» على اليمين، ٤٨px، وفوقه مساحة */
+.ask-fab.ask-fab,
+html[data-look] > .ask-fab.ask-fab{right:16px!important;left:auto!important}
+
+/* توابات بتنزلق: تدرّج خفيف على الحافتين يقول إن فيه كمان */
+#tabs,.tabs,.bn-chips{
+  -webkit-mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
+  mask-image:linear-gradient(to left,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%);
+}
+
+/* ---------- ١٥) بطل الرئيسية الحقيقي (.a-hero): حرير فاتح بدل البنفسجي الغامق ---------- */
+html[data-look="nabd"] .a-hero{
+  position:relative;
+  background:linear-gradient(165deg,#FFFFFF 0%,#F4F1FF 100%) !important;
+  border:1px solid #E2DDFA !important;
+  color:var(--silk-ink) !important;
+  box-shadow:var(--silk-sh2) !important;
+  border-radius:var(--silk-r-lg) !important;
+  padding:20px 18px 16px !important;
+  overflow:hidden;
+}
+html[data-look="nabd"] .a-hero::after{
+  content:"";display:block!important;position:absolute;z-index:0;pointer-events:none;
+  inset-inline-start:-46px;bottom:-70px;width:200px;height:200px;border-radius:50%;
+  background:repeating-linear-gradient(118deg, rgba(44,55,144,.13) 0 3px, transparent 3px 12px);
+  -webkit-mask-image:radial-gradient(circle at 60% 40%, #000 0%, transparent 68%);
+  mask-image:radial-gradient(circle at 60% 40%, #000 0%, transparent 68%);
+}
+html[data-look="nabd"] .a-hero::before{
+  content:"";position:absolute;inset-inline:0;top:0;height:3px;
+  background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad),#EDE9FF,var(--silk-grad),var(--silk-primary));
+  background-size:220% 100%;animation:silk-flow 9s linear infinite;
+}
+html[data-look="nabd"] .a-hero-top,html[data-look="nabd"] .a-hero h3,html[data-look="nabd"] .a-hero p,
+html[data-look="nabd"] .a-hero .a-bar,html[data-look="nabd"] .a-hero .a-hero-foot{position:relative;z-index:1}
+html[data-look="nabd"] .a-chip{
+  background:var(--silk-lilac)!important;border:1px solid #DFD8FF!important;
+  color:var(--silk-primary)!important;font-weight:700!important;font-size:11.5px!important;
+  padding:5px 12px!important;border-radius:999px!important;
+}
+html[data-look="nabd"] .a-hero-time{
+  color:var(--silk-muted)!important;opacity:1!important;font-weight:600!important;
+  font-size:11px!important;letter-spacing:.06em!important;font-variant-numeric:tabular-nums;
+}
+html[data-look="nabd"] .a-hero h3{
+  color:var(--silk-ink)!important;font-family:var(--silk-font-head)!important;
+  font-size:23px!important;font-weight:700!important;margin:14px 0 3px!important;
+  letter-spacing:0!important;line-height:1.35!important;
+}
+html[data-look="nabd"] .a-hero p{
+  color:var(--silk-ink-soft)!important;opacity:1!important;font-size:12.5px!important;
+  font-weight:500!important;
+}
+html[data-look="nabd"] .a-bar{background:#EAE6FA!important;height:8px!important;border-radius:999px!important;margin:16px 0 13px!important}
+html[data-look="nabd"] .a-bar i{background:linear-gradient(90deg,var(--silk-primary),var(--silk-grad))!important;border-radius:999px!important}
+html[data-look="nabd"] .a-hero-foot{color:var(--silk-ink-soft)!important;font-weight:500!important;gap:12px!important}
+html[data-look="nabd"] .a-cta{
+  background:var(--silk-primary)!important;color:#fff!important;
+  border-radius:var(--silk-r-sm)!important;box-shadow:var(--silk-sh2)!important;
+  min-height:48px!important;display:inline-flex!important;align-items:center!important;
+  justify-content:center!important;padding:0 16px!important;font-weight:700!important;
+  font-size:13px!important;text-decoration:none!important;
+}
+/* بطاقة المستوى: الرقم بألوان الهوية بدل الأخضر */
+html[data-look="nabd"] .a-lv-num{
+  background:linear-gradient(150deg,var(--silk-primary),#2C3790)!important;
+  box-shadow:0 6px 16px rgba(44,55,144,.28)!important;color:#fff!important;
+}
+html[data-look="nabd"] .a-level{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important;border-radius:var(--silk-r-md)!important}
+html[data-look="nabd"] .a-tile{background:var(--silk-surface)!important;border:1px solid var(--silk-line)!important;box-shadow:var(--silk-sh1)!important;border-radius:var(--silk-r-md)!important}
+
+/* ---------- ١٦) عناوين إنجليزي جوه صفحة عربي: تفضل مقروءة وما تتقصّش من أولها ---------- */
+html[data-look="nabd"] .wk-t b,
+html[data-look="nabd"] .wk-t > b,
+html[data-look="nabd"] .bn-row b,
+html[data-look="nabd"] .lec b,
+html[data-look="nabd"] .a-tile b,
+html[data-look="nabd"] .bn-list b{
+  unicode-bidi:plaintext;
+}
+html[data-look="nabd"] .wk-t > b{
+  display:-webkit-box!important;-webkit-line-clamp:2!important;-webkit-box-orient:vertical!important;
+  overflow:hidden!important;white-space:normal!important;text-overflow:clip!important;
+  line-height:1.45!important;
+}
+html[data-look="nabd"] .wk-t > b .wk-weak{
+  display:inline-block;margin-inline-start:8px;font-style:normal;font-size:10.5px;font-weight:700;
+  color:var(--silk-primary);background:var(--silk-lilac);border:1px solid #DFD8FF;
+  border-radius:999px;padding:2px 8px;vertical-align:1px;
+}
+
+/* ---------- ١٧) مساحة تحت في الرئيسية + ترتيب الأقسام ---------- */
+html[data-look="nabd"] body[data-page="home"] .nh,
+html[data-look="nabd"] body[data-page="index"] .nh{
+  padding-bottom:calc(150px + env(safe-area-inset-bottom))!important;
+}
+html[data-look="nabd"] .a-h{margin:26px 2px 11px}
+html[data-look="nabd"] .a-h b{font-family:var(--silk-font-head);font-size:15px;letter-spacing:0}
+
+/* ---------- ١٨) التوست فوق (تحت الهيدر) مش فوق الكلام ---------- */
+.s6-toast,#toast,.toast{
+  top:calc(env(safe-area-inset-top) + 64px)!important;bottom:auto!important;
+  left:50%!important;right:auto!important;transform:translateX(-50%)!important;
+  max-width:min(340px,calc(100% - 32px))!important;
+  border-radius:var(--silk-r-sm)!important;box-shadow:var(--silk-sh2)!important;
+  border:1px solid #DFD8FF!important;background:var(--silk-surface)!important;color:var(--silk-ink)!important;
+}
+
+/* ---------- ١٩) صفحة المحاضرة: النقط الإنجليزي والعربي تحت بعض مش فوق بعض، ومساحة للبار السفلي ---------- */
+html[data-look="nabd"] .lh-sum li{
+  position:relative!important;display:block!important;height:auto!important;min-height:0!important;
+  overflow:visible!important;padding:9px 0!important;line-height:1.65!important;
+}
+html[data-look="nabd"] .lh-sum li .pt-en,
+html[data-look="nabd"] .lh-sum li .pt-ar{
+  position:static!important;display:block!important;margin:0!important;
+  height:auto!important;line-height:1.65!important;
+}
+html[data-look="nabd"] .lh-sum li .pt-en + .pt-ar{margin-top:5px!important}
+html[data-look="nabd"] body[data-page="lesson"] .wrap,
+html[data-look="nabd"] body[data-page="lesson"] .lh-wrap{
+  padding-bottom:calc(200px + env(safe-area-inset-bottom))!important;
+}
+
+/* ---------- ٢٠) توابات المحاضرة: أربعة متساوية، مفيش تاب بيتقص ---------- */
+html[data-look="nabd"] .lh-tabs{
+  display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:7px!important;padding:0!important;overflow:visible!important;
+  -webkit-mask-image:none!important;mask-image:none!important;
+}
+html[data-look="nabd"] .lh-tabs > *{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  text-align:center!important;min-height:42px!important;padding:6px 3px!important;
+  font-size:11.5px!important;font-weight:600!important;line-height:1.25!important;
+  border-radius:var(--silk-r-sm)!important;white-space:nowrap!important;
+}
+html[data-look="nabd"] .lh-sum h4 .lh-sum-n{
+  display:inline-block;min-width:26px;text-align:center;padding:1px 7px;margin:0 2px;
+  border-radius:8px;background:var(--silk-lilac);color:var(--silk-primary);
+  font-family:var(--silk-font-head);font-size:17px;font-weight:800;vertical-align:-3px;letter-spacing:0;
+}
+
+/* ---------- ٢١) إشعار «فيه إصدار جديد»: شريط رفيع تحت الهيدر، مش فوق الكروت ---------- */
+#swToast.sw-toast,.sw-toast{
+  position:fixed!important;top:calc(env(safe-area-inset-top) + 58px)!important;bottom:auto!important;
+  left:12px!important;right:12px!important;transform:none!important;width:auto!important;
+  display:flex!important;align-items:center!important;gap:8px!important;
+  padding:7px 10px!important;border-radius:12px!important;
+  background:var(--silk-surface)!important;color:var(--silk-ink)!important;
+  border:1px solid #DFD8FF!important;box-shadow:var(--silk-sh1)!important;
+  font-size:11.5px!important;font-weight:600!important;z-index:60!important;
+}
+#swToast.sw-toast span,.sw-toast span{flex:1!important;min-width:0!important;text-align:start!important}
+#swToast.sw-toast button,.sw-toast button{
+  min-height:30px!important;padding:0 10px!important;border-radius:9px!important;
+  font-size:11px!important;font-weight:700!important;border:1px solid #DFD8FF!important;
+  background:var(--silk-lilac)!important;color:var(--silk-primary)!important;
+}
+html[data-look="nabd"] .kicker bdi{display:inline!important;white-space:nowrap!important}
+
+/* ---------- ٢٢) الملخصات: العمود ما يبقاش ١٣٩px في نص الكارت ---------- */
+html[data-look="nabd"] .sm-l,
+html[data-look="nabd"] .sm-card ul,
+html[data-look="nabd"] .sm-card li{
+  width:100%!important;max-width:none!important;flex:1 1 auto!important;display:block!important;
+}
+html[data-look="nabd"] .sm-card{display:block!important}
+html[data-look="nabd"] .sm-card li{line-height:1.75!important}
+html[data-look="nabd"] .sm-card li b{display:inline!important}
+
+/* ---------- ٢٣) مساحة أكتر تحت شرح المحاضرة + كارت الفلاش أقصر ---------- */
+html[data-look="nabd"] body[data-page="lesson"]{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="lesson"] .wrap,
+html[data-look="nabd"] body[data-page="lesson"] .lh-wrap,
+html[data-look="nabd"] body[data-page="lesson"] .lh-sum{padding-bottom:150px!important}
+html[data-look="nabd"] body[data-page="flashcards"] .fc-card,
+html[data-look="nabd"] body[data-page="flashcards"] .fc-stage,
+html[data-look="nabd"] body[data-page="flashcards"] .fc-box{
+  min-height:0!important;height:auto!important;padding:44px 20px!important;
+}
+html[data-look="nabd"] body[data-page="flashcards"] .term{font-size:30px!important;line-height:1.3!important}
+html[data-look="nabd"] body[data-page="flashcards"] .ar-t{font-size:19px!important;margin-top:10px!important}
+html[data-look="nabd"] body[data-page="flashcards"] .hint{font-size:12.5px!important;margin-top:16px!important}
+
+/* ---------- ٢٤) مساحة حقيقية تحت آخر سطر في المحاضرة ---------- */
+html[data-look="nabd"] #lbody{padding-bottom:calc(150px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="lesson"] .wrap > *:last-child{margin-bottom:120px!important}
+
+/* ---------- ٢٥) الملخصات: العربي سطر تحت الإنجليزي + شيل بادج مكسور ---------- */
+html[data-look="nabd"] .sm-l li b{display:block!important;direction:ltr!important;text-align:left!important;font-weight:600!important}
+html[data-look="nabd"] .sm-l li i{display:block!important;direction:rtl!important;text-align:right!important;font-style:normal!important;margin-top:5px!important;color:#3B3470!important}
+html[data-look="nabd"] .sm-l li{padding:10px 0!important}
+html[data-look="nabd"] .sm-h .sm-n{display:none!important}
+/* ---------- ٢٦) نُقَط فاضية ---------- */
+html[data-look="nabd"] li:empty,
+html[data-look="nabd"] .lh-sum li:empty{display:none!important}
+html[data-look="nabd"] li:not(:has(*)):not(:has(*)){}
+
+/* ---------- ٢٧) mock-exam: مفيش خلفيات غامقة ---------- */
+html[data-look="nabd"] .mx-top a{background:#EDE9FF!important;color:#2C3790!important;border:1px solid #E6E3F1!important}
+html[data-look="nabd"] .chip.on{background:#EDE9FF!important;color:#2C3790!important;border-color:#CFC4FF!important;font-weight:800!important}
+html[data-look="nabd"] .opt.on{border-color:#2C3790!important;background:#F4F1FF!important}
+html[data-look="nabd"] .opt.on .k{background:#2C3790!important;color:#fff!important}
+/* ---------- ٢٨) مساحة تحت كروت الفهرس ---------- */
+html[data-look="nabd"] body[data-page="catalog"] .wrap,
+html[data-look="nabd"] body[data-page="catalog"] #grid{padding-bottom:calc(140px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="mock-exam"] .wrap{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
+
+/* ---------- ٢٩) شيل النقط/الشرط اللي بتفضل لوحدها في المحاضرة ---------- */
+html[data-look="nabd"] .lh-sum li{list-style:none!important}
+html[data-look="nabd"] .lh-sum li::before,
+html[data-look="nabd"] .lh-sum li::marker,
+html[data-look="nabd"] .lh-sum li > span:empty{display:none!important;content:none!important}
+html[data-look="nabd"] #lbody hr,
+html[data-look="nabd"] .wrap hr{display:none!important}
+/* ---------- ٣٠) الملخصات: مساحة تحت + عنوان مش تحت الهيدر ---------- */
+html[data-look="nabd"] body[data-page="summaries"] .wrap{padding-bottom:calc(160px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="summaries"] [id]{scroll-margin-top:88px!important}
+
+/* ---------- ٣١) لون لكل مادة ---------- */
+html[data-subject="anatomy"]{--s-bg:#E7F1FF;--s-bd:#BBD3FF;--s-ac:#2F6BD8}
+html[data-subject="quality"]{--s-bg:#E8F7EE;--s-bd:#BFE8D0;--s-ac:#1F8A54}
+html[data-subject="human"]{--s-bg:#FFF4E3;--s-bd:#FFDDAE;--s-ac:#B8781A}
+html[data-subject="infection"]{--s-bg:#FFEDF0;--s-bd:#FFC9D4;--s-ac:#C43A55}
+html[data-subject="mechanics"]{--s-bg:#EDE9FF;--s-bd:#CFC4FF;--s-ac:#2C3790}
+html[data-subject="physics"]{--s-bg:#E6F7FA;--s-bd:#BEE7EF;--s-ac:#1C7C8C}
+html[data-subject="chemistry"]{--s-bg:#F3E9FF;--s-bd:#DCC7FF;--s-ac:#2C3790}
+html[data-subject="math"]{--s-bg:#FBF3E4;--s-bd:#EDDCBC;--s-ac:#8A6420}
+html[data-subject] .sh-hero,
+html[data-subject] .sh-top,
+html[data-subject] .sh-board{background:var(--s-bg)!important;border-color:var(--s-bd)!important}
+html[data-subject] .sh-hero *{color:#221D4D}
+html[data-subject] .sh-hero .kicker,
+html[data-subject] .sh-hero .chip,
+html[data-subject] .sh-hero b{color:var(--s-ac)!important}
+html[data-subject] .lec-prog i,
+html[data-subject] .lec-prog span{background:var(--s-ac)!important}
+html[data-subject] .tabs .on{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
+/* الكروت اللي silk.js بيلوّنها */
+.sk-subj{background:var(--sk-bg)!important;border-color:var(--sk-bd)!important}
+.sk-subj .sk-dot,.sk-subj [class*="dot"],.sk-subj [class*="badge"],.sk-subj [class*="tag"],.sk-subj [class*="pill"]{color:var(--sk-ac)!important}
+
+/* ---------- ٣٢) تابات وشرائح صفحة المادة بلون المادة ---------- */
+html[data-subject] .tabs .on,
+html[data-subject] .tabs .active,
+html[data-subject] .tabs .is-on,
+html[data-subject] .tabs [aria-selected="true"]{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
+html[data-subject] .sh-hero .chip,
+html[data-subject] .sh-hero [class*="chip"]{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important}
+
+/* ---------- ٣٣) لون المادة على التابات والشرائح (markup فعلي) ---------- */
+html[data-subject] .tabs.sh-tabs button.on,
+html[data-subject] .tabs.sh-tabs .on{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
+html[data-subject] .sh-hero .sh-code{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important;font-weight:800!important}
+html[data-subject] .sh-hero .sh-meta span,
+html[data-subject] .sh-hero .chip{background:#fff!important;border:1px solid var(--s-bd)!important;color:var(--s-ac)!important}
+
+/* ---------- ٣٤) زر «اسأل مسار» العايم: علامة ؟ ظاهرة على كل الصفحات ---------- */
+html[data-look="nabd"] .ask-fab{
+  font-size:0!important;line-height:1!important;display:grid!important;place-items:center!important;
+  width:48px!important;height:48px!important;min-width:48px!important;padding:0!important;
+  background:#fff!important;border:1px solid #E6E3F1!important;border-radius:999px!important;
+  box-shadow:0 16px 32px -20px rgba(44,55,144,.35)!important;color:#2C3790!important;
+}
+html[data-look="nabd"] .ask-fab b,
+html[data-look="nabd"] .ask-fab span{display:none!important}
+html[data-look="nabd"] .ask-fab::after{
+  content:"؟"!important;font-family:"Alexandria","IBM Plex Sans Arabic",system-ui,sans-serif!important;
+  font-size:24px!important;font-weight:800!important;color:#2C3790!important;line-height:1!important;
+  display:block!important;
+}
+html[data-subject] .ask-fab::after{color:var(--s-ac,#2C3790)!important}
+
+/* ---------- ٣٥) زر «اسأل مسار»: بيضاوي بنص مقروء (إلغاء الدايرة) ---------- */
+html[data-look="nabd"] .ask-fab{
+  width:auto!important;min-width:0!important;height:48px!important;padding:0 20px!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  font-size:14.5px!important;font-weight:800!important;line-height:1!important;
+  background:#fff!important;border:1px solid #CFC4FF!important;border-radius:999px!important;
+  color:#2C3790!important;box-shadow:0 16px 32px -20px rgba(44,55,144,.35)!important;
+  font-family:"Alexandria","IBM Plex Sans Arabic",system-ui,sans-serif!important;
+  white-space:nowrap!important;
+}
+html[data-look="nabd"] .ask-fab::after{content:none!important;display:none!important}
+html[data-look="nabd"] .ask-fab b{display:none!important}
+html[data-subject] .ask-fab{border-color:var(--s-bd,#CFC4FF)!important;color:var(--s-ac,#2C3790)!important}
+
+/* ---------- ٣٦) ٣ أشكال لكارت الرئيسية (?hero=1/2/3) — الافتراضي زي ما هو ---------- */
+/* ١) حرير بنفسجي — بقى الافتراضي (مطابق لكارت ما قبل «بنفسج حريري») */
+html[data-hero="1"] .a-hero{
+  position:relative!important;overflow:hidden!important;color:#fff!important;
+  background:linear-gradient(135deg,#2C3790 0%,#2C3790 55%,#2C3790 100%)!important;
+  border:0!important;border-radius:26px!important;
+  box-shadow:0 18px 38px rgba(44,55,144,.30)!important;
+  padding:18px 18px 16px!important;
+}
+html[data-hero="1"] .a-hero::after{
+  content:""!important;position:absolute!important;left:-70px!important;top:-90px!important;
+  width:220px!important;height:220px!important;border-radius:50%!important;pointer-events:none!important;
+  background:radial-gradient(circle,rgba(255,255,255,.34),transparent 65%)!important;
+}
+html[data-hero="1"] .a-hero *{color:#fff!important;position:relative!important;z-index:2}
+html[data-hero="1"] .a-hero .a-chip{
+  background:rgba(255,255,255,.20)!important;border:1px solid rgba(255,255,255,.28)!important;
+  color:#fff!important;padding:5px 11px!important;border-radius:999px!important;font-weight:600!important;
+}
+html[data-hero="1"] .a-hero .a-hero-time{font-size:12px!important;opacity:.85!important}
+html[data-hero="1"] .a-hero h3{font-size:22px!important;font-weight:700!important;margin:12px 0 4px!important;line-height:1.4!important;letter-spacing:-.01em!important}
+html[data-hero="1"] .a-hero p{font-size:13px!important;opacity:.86!important}
+html[data-hero="1"] .a-hero .a-bar{height:7px!important;border-radius:99px!important;background:rgba(255,255,255,.26)!important;margin:14px 0 12px!important;overflow:hidden!important}
+html[data-hero="1"] .a-hero .a-bar i{display:block!important;height:100%!important;background:#fff!important;border-radius:99px!important}
+html[data-hero="1"] .a-hero .a-cta{
+  background:#fff!important;color:#2C3790!important;border:0!important;border-radius:12px!important;
+  padding:10px 14px!important;font-weight:700!important;font-size:13px!important;
+  box-shadow:0 6px 14px rgba(20,10,80,.20)!important;
+}
+
+/* ٢) رخام فاتح */
+html[data-hero="2"] .a-hero{
+  position:relative!important;overflow:hidden!important;
+  background:linear-gradient(135deg,#F3EEFF 0%,#FFEFF6 100%)!important;
+  border:1px solid #E9C97A!important;border-radius:24px!important;
+  box-shadow:0 16px 32px -20px rgba(44,55,144,.35)!important;padding:24px!important;
+}
+html[data-hero="2"] .a-hero::after{
+  content:""!important;position:absolute!important;left:-30px!important;top:-30px!important;width:170px!important;height:170px!important;
+  border-radius:999px!important;pointer-events:none!important;
+  background:radial-gradient(circle at 35% 35%,rgba(183,168,255,.55),rgba(255,214,232,.35) 60%,transparent 70%)!important;
+}
+html[data-hero="2"] .a-hero *{color:#221D4D!important;position:relative!important;z-index:2}
+html[data-hero="2"] .a-hero .a-chip{color:#2C3790!important;font-weight:800!important}
+html[data-hero="2"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!important}
+html[data-hero="2"] .a-hero .a-bar{background:#EFE9FF!important;height:8px!important;border-radius:999px!important}
+html[data-hero="2"] .a-hero .a-bar i{background:linear-gradient(90deg,#2C3790,#F09AC6)!important;border-radius:999px!important}
+html[data-hero="2"] .a-hero .a-cta{background:#2C3790!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
+
+/* ٣) زجاج ملون */
+html[data-hero="3"] .a-hero{
+  position:relative!important;overflow:hidden!important;
+  background:linear-gradient(135deg,#E7F1FF 0%,#DFF7F1 100%)!important;
+  border:1px solid #BEE7EF!important;border-radius:24px!important;padding:24px!important;
+  box-shadow:inset 0 0 0 3px #fff,0 16px 32px -20px rgba(28,124,140,.35)!important;
+}
+html[data-hero="3"] .a-hero::before{
+  content:""!important;position:absolute!important;right:-40px!important;bottom:-50px!important;width:190px!important;height:190px!important;
+  border-radius:999px!important;pointer-events:none!important;
+  background:radial-gradient(circle,rgba(28,124,140,.22),transparent 68%)!important;
+}
+html[data-hero="3"] .a-hero::after{
+  content:""!important;position:absolute!important;left:-30px!important;top:-40px!important;width:150px!important;height:150px!important;
+  border-radius:999px!important;pointer-events:none!important;
+  background:radial-gradient(circle,rgba(44,55,144,.16),transparent 70%)!important;
+}
+html[data-hero="3"] .a-hero *{color:#221D4D!important;position:relative!important;z-index:2}
+html[data-hero="3"] .a-hero .a-chip{color:#1C7C8C!important;font-weight:800!important}
+html[data-hero="3"] .a-hero .a-hero h3{font-size:22px!important;font-weight:900!important}
+html[data-hero="3"] .a-hero .a-bar{background:rgba(255,255,255,.85)!important;height:8px!important;border-radius:999px!important}
+html[data-hero="3"] .a-hero .a-bar i{background:linear-gradient(90deg,#1C7C8C,#2C3790)!important;border-radius:999px!important}
+html[data-hero="3"] .a-hero .a-cta{background:#1C7C8C!important;color:#fff!important;border-radius:12px!important;font-weight:800!important}
+
+/* ==========================================================================
+   ٣٨) ٣ رؤى بديلة للشكل (?look=med / atlas / sadaf) — موك-أب بس، الافتراضي ما يتغيّرش
+   ========================================================================== */
+
+/* ---------- (أ) المتوسطي: رمل دافي + أخضر بحري + مرجاني ---------- */
+html[data-skin="med"]{
+  --silk-bg:#F7F5EF; --silk-surface:#FFFFFF; --silk-primary:#176B63;
+  --silk-ink:#243632; --silk-ink-soft:#3E514C; --silk-muted:#7C8A85;
+  --silk-lilac:#E4F0EC; --silk-line:#E2DED2; --silk-grad:#278B7B;
+  --silk-sh1:0 1px 2px rgba(36,54,50,.06);
+  --silk-sh2:0 14px 30px -18px rgba(23,107,99,.35);
+  --silk-font-head:'IBM Plex Sans Arabic',system-ui,sans-serif;
+  --silk-font-body:'IBM Plex Sans Arabic',system-ui,sans-serif;
+  --paper:#FFFFFF; --cream:#F7F5EF; --sand:#F7F5EF; --ink:#243632; --ink-soft:#3E514C;
+  --muted:#7C8A85; --brand:#176B63; --line:#E2DED2; --line-soft:#EDEAE0;
+  --terra:#E77B5B; --terra-soft:#FBEDE8; --acc:#176B63;
+}
+html[data-skin="med"],html[data-skin="med"] body{background-color:#F7F5EF!important;color:#243632!important}
+html[data-skin="med"] body{
+  background-image:
+    radial-gradient(120% 55% at 100% 0%,rgba(233,187,98,.28),rgba(233,187,98,0) 62%),
+    radial-gradient(95% 50% at 0% 2%,rgba(39,139,123,.14),rgba(39,139,123,0) 62%)!important;
+  font-family:'IBM Plex Sans Arabic',system-ui,sans-serif!important;
+}
+html[data-skin="med"] h1,html[data-skin="med"] h2,html[data-skin="med"] h3,
+html[data-skin="med"] h4,html[data-skin="med"] .nbc-bar b,
+html[data-skin="med"] .section-head h2{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif!important;font-weight:800!important}
+html[data-skin="med"] .nbc-bar{background:rgba(247,245,239,.95)!important;border-bottom:1px solid #E2DED2!important}
+html[data-skin="med"] .nbc-bar::after{background:linear-gradient(90deg,#176B63,#278B7B,#E9BB62,#278B7B,#176B63)!important}
+html[data-skin="med"] .nbc-burger,html[data-skin="med"] .nbc-back{color:#176B63!important}
+html[data-skin="med"] #nh-dock{background:rgba(255,255,255,.98)!important;border:1px solid #E2DED2!important;box-shadow:0 14px 30px -18px rgba(23,107,99,.45)!important}
+html[data-skin="med"] #nh-dock a,html[data-skin="med"] #nh-dock button{color:#8C9A95!important}
+html[data-skin="med"] #nh-dock .on{color:#176B63!important}
+html[data-skin="med"] .ask-fab{background:#176B63!important;border-color:#176B63!important;color:#fff!important}
+html[data-skin="med"] .ask-fab::after{color:#fff!important}
+html[data-skin="med"] .ask-fab b{color:#fff!important}
+html[data-skin="med"] .a-tile,html[data-skin="med"] .a-sub,html[data-skin="med"] .a-level,
+html[data-skin="med"] .a-search{background:#fff!important;border:1px solid #E2DED2!important;border-radius:18px!important}
+html[data-skin="med"] .a-h a,html[data-skin="med"] .a-h span{color:#176B63!important}
+html[data-skin="med"] .a-lv-num{background:linear-gradient(150deg,#E77B5B,#D2603F)!important}
+/* الكارت */
+html[data-skin="med"][data-hero="1"] .a-hero{
+  background:linear-gradient(135deg,#176B63 0%,#278B7B 100%)!important;
+  border:0!important;border-radius:24px!important;
+  box-shadow:0 18px 40px -22px rgba(23,107,99,.55)!important;padding:20px!important;
+}
+html[data-skin="med"][data-hero="1"] .a-hero::before{content:none!important;display:none!important}
+html[data-skin="med"][data-hero="1"] .a-hero::after{
+  content:""!important;display:block!important;position:absolute!important;inset:auto -60px -80px auto!important;
+  width:230px!important;height:230px!important;border-radius:50%!important;pointer-events:none!important;
+  background:radial-gradient(circle,rgba(233,187,98,.42),rgba(233,187,98,0) 66%)!important;
+}
+html[data-skin="med"][data-hero="1"] .a-hero *{color:#fff!important}
+html[data-skin="med"][data-hero="1"] .a-hero h3{color:#fff!important;font-weight:800!important}
+html[data-skin="med"][data-hero="1"] .a-hero p{color:rgba(255,255,255,.92)!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-hero-time{color:rgba(255,255,255,.8)!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-chip{background:rgba(255,255,255,.16)!important;border:1.5px solid rgba(255,255,255,.55)!important;color:#fff!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.24)!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-bar i{background:#E9BB62!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-hero-foot,html[data-skin="med"][data-hero="1"] .a-hero .a-hero-foot span{color:rgba(255,255,255,.92)!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-cta{background:#E77B5B!important;color:#fff!important;box-shadow:0 10px 22px -10px rgba(0,0,0,.4)!important}
+html[data-skin="med"][data-hero="1"] .a-hero .a-cta *{color:#fff!important}
+/* صفحة المادة */
+html[data-skin="med"][data-subject] .sh-hero,html[data-skin="med"][data-subject] .sh-top,
+html[data-skin="med"][data-subject] .sh-board{background:#FFFFFF!important;border:1px solid #E2DED2!important}
+html[data-skin="med"][data-subject] .sh-hero .chip,
+html[data-skin="med"][data-subject] .sh-hero [class*="chip"],
+html[data-skin="med"][data-subject] .sh-hero .sh-code{background:#E4F0EC!important;border:1px solid #BFDCD4!important;color:#176B63!important}
+html[data-skin="med"][data-subject] .sh-hero .kicker,html[data-skin="med"][data-subject] .sh-hero b{color:#176B63!important}
+html[data-skin="med"] .tabs .on,html[data-skin="med"] .tabs.sh-tabs button.on{background:#176B63!important;border-color:#176B63!important;color:#fff!important}
+html[data-skin="med"] .lec-prog i,html[data-skin="med"] .lec-prog span{background:#278B7B!important}
+
+/* ---------- (ب) الأطلس الطبي: أبيض نقي + زمردي + ذهبي، بدون ظلال ---------- */
+html[data-skin="atlas"]{
+  --silk-bg:#FDFEFE; --silk-surface:#FFFFFF; --silk-primary:#0B6E5F;
+  --silk-ink:#142B2A; --silk-ink-soft:#33514D; --silk-muted:#6B7C79;
+  --silk-lilac:#EAF3F1; --silk-line:#E3EAE8; --silk-grad:#0B6E5F;
+  --silk-sh1:none; --silk-sh2:none;
+  --paper:#FFFFFF; --cream:#FDFEFE; --sand:#FDFEFE; --ink:#142B2A; --ink-soft:#33514D;
+  --muted:#6B7C79; --brand:#0B6E5F; --line:#E3EAE8; --line-soft:#EFF5F3;
+  --terra:#B8902F; --terra-soft:#F7F0DD; --acc:#0B6E5F;
+}
+html[data-skin="atlas"],html[data-skin="atlas"] body{background-color:#FDFEFE!important;color:#142B2A!important}
+html[data-skin="atlas"] body{background-image:none!important}
+html[data-skin="atlas"] .nbc-bar{background:rgba(253,254,254,.97)!important;border-bottom:1px solid #E3EAE8!important}
+html[data-skin="atlas"] .nbc-bar::after{background:#B8902F!important;height:2px!important;animation:none!important}
+html[data-skin="atlas"] .nbc-burger,html[data-skin="atlas"] .nbc-back{color:#0B6E5F!important}
+html[data-skin="atlas"] #nh-dock{background:#FFFFFF!important;border:1px solid #E3EAE8!important;border-radius:14px!important;box-shadow:none!important}
+html[data-skin="atlas"] #nh-dock a,html[data-skin="atlas"] #nh-dock button{color:#7D8F8C!important}
+html[data-skin="atlas"] #nh-dock .on{color:#0B6E5F!important}
+html[data-skin="atlas"] #nh-dock .on svg{filter:none!important}
+html[data-skin="atlas"] .ask-fab{background:#FFFFFF!important;border:1px solid #0B6E5F!important;color:#0B6E5F!important;box-shadow:none!important}
+html[data-skin="atlas"] .ask-fab::after{color:#0B6E5F!important}
+html[data-skin="atlas"] .ask-fab b{color:#0B6E5F!important}
+html[data-skin="atlas"] .a-tile,html[data-skin="atlas"] .a-sub,html[data-skin="atlas"] .a-level,
+html[data-skin="atlas"] .a-search{background:#fff!important;border:1px solid #E3EAE8!important;border-radius:12px!important;box-shadow:none!important}
+html[data-skin="atlas"] .a-tile,html[data-skin="atlas"] .a-sub,html[data-skin="atlas"] .a-level{border-top:3px solid var(--s-ac,#0B6E5F)!important}
+html[data-skin="atlas"] .a-h a,html[data-skin="atlas"] .a-h span{color:#0B6E5F!important}
+html[data-skin="atlas"] .a-lv-num{background:#0B6E5F!important;border-radius:10px!important;box-shadow:none!important}
+/* الكارت */
+html[data-skin="atlas"][data-hero="1"] .a-hero{
+  background:#FFFFFF!important;border:1px solid #D8E4E1!important;border-radius:14px!important;
+  box-shadow:none!important;border-top:3px solid #0B6E5F!important;padding:18px!important;
+}
+html[data-skin="atlas"][data-hero="1"] .a-hero::before{content:none!important;display:none!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero::after{content:none!important;display:none!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero *{color:#142B2A!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero h3{color:#142B2A!important;font-weight:800!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero p{color:#3F5A56!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-hero-time{color:#6B7C79!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-chip{background:#F7F0DD!important;border:1px solid #E3D3A8!important;color:#8A6A17!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-bar{background:#EAF3F1!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-bar i{background:#0B6E5F!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-hero-foot,
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-hero-foot span{color:#3F5A56!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-cta{background:#0B6E5F!important;color:#fff!important;box-shadow:none!important;border-radius:10px!important}
+html[data-skin="atlas"][data-hero="1"] .a-hero .a-cta *{color:#fff!important}
+/* صفحة المادة */
+html[data-skin="atlas"][data-subject] .sh-hero,html[data-skin="atlas"][data-subject] .sh-top,
+html[data-skin="atlas"][data-subject] .sh-board{background:#FFFFFF!important;border:1px solid #E3EAE8!important;border-top:3px solid var(--s-ac,#0B6E5F)!important;box-shadow:none!important}
+html[data-skin="atlas"][data-subject] .sh-hero .chip,
+html[data-skin="atlas"][data-subject] .sh-hero [class*="chip"],
+html[data-skin="atlas"][data-subject] .sh-hero .sh-code{background:#EAF3F1!important;border:1px solid #CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="atlas"][data-subject] .sh-hero .kicker,html[data-skin="atlas"][data-subject] .sh-hero b{color:#0B6E5F!important}
+html[data-skin="atlas"] .tabs .on,html[data-skin="atlas"] .tabs.sh-tabs button.on{background:#0B6E5F!important;border-color:#0B6E5F!important;color:#fff!important;border-radius:10px!important}
+html[data-skin="atlas"] .lec-prog i,html[data-skin="atlas"] .lec-prog span{background:#0B6E5F!important}
+html[data-skin="atlas"] .sb-c{box-shadow:none!important;border:1px solid #E3EAE8!important}
+
+/* ---------- (ج) صَدَف: خلفية لؤلؤية + بنفسجي عميق ---------- */
+html[data-skin="sadaf"]{
+  --silk-bg:#FCFAFF; --silk-surface:#FFFFFF; --silk-primary:#2C3790;
+  --silk-ink:#241C4A; --silk-ink-soft:#4A4070; --silk-muted:#7E769B;
+  --silk-lilac:#EFE9FF; --silk-line:#E4DCFA; --silk-grad:#C9B8FF;
+  --silk-sh1:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10);
+  --silk-sh2:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10);
+  --paper:#FFFFFF; --cream:#FCFAFF; --sand:#FCFAFF; --ink:#241C4A; --ink-soft:#4A4070;
+  --muted:#7E769B; --brand:#2C3790; --line:#E4DCFA; --line-soft:#F1ECFF;
+  --terra:#2C3790; --terra-soft:#EFE9FF; --acc:#2C3790;
+}
+html[data-skin="sadaf"],html[data-skin="sadaf"] body{background-color:#FCFAFF!important;color:#241C4A!important}
+html[data-skin="sadaf"] body{
+  background-image:linear-gradient(125deg,#E7DEFF 0%,#D6ECFF 30%,#D4F5EA 60%,#FFE0D2 100%)!important;
+  background-attachment:fixed!important;background-size:cover!important;
+}
+html[data-skin="sadaf"] .nbc-bar{background:rgba(252,250,255,.9)!important;border-bottom:1px solid #E4DCFA!important}
+html[data-skin="sadaf"] .nbc-bar::after{background:linear-gradient(90deg,#2C3790,#C9B8FF,#D4F5EA,#FFD7C2,#2C3790)!important}
+html[data-skin="sadaf"] .nbc-burger,html[data-skin="sadaf"] .nbc-back{color:#2C3790!important}
+html[data-skin="sadaf"] #nh-dock{background:rgba(255,255,255,.92)!important;border:1px solid #E4DCFA!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important;backdrop-filter:blur(10px)!important}
+html[data-skin="sadaf"] #nh-dock a,html[data-skin="sadaf"] #nh-dock button{color:#948CB5!important}
+html[data-skin="sadaf"] #nh-dock .on{color:#2C3790!important}
+html[data-skin="sadaf"] .ask-fab{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important;box-shadow:0 14px 28px -12px rgba(44,55,144,.55)!important}
+html[data-skin="sadaf"] .ask-fab::after{color:#fff!important}
+html[data-skin="sadaf"] .ask-fab b{color:#fff!important}
+html[data-skin="sadaf"] .a-tile,html[data-skin="sadaf"] .a-sub,html[data-skin="sadaf"] .a-level,
+html[data-skin="sadaf"] .a-search{background:rgba(255,255,255,.96)!important;border:0!important;border-radius:20px!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important}
+html[data-skin="sadaf"] .a-h a,html[data-skin="sadaf"] .a-h span{color:#2C3790!important}
+html[data-skin="sadaf"] .a-lv-num{background:linear-gradient(150deg,#2C3790,#2C3790)!important}
+/* الكارت */
+html[data-skin="sadaf"][data-hero="1"] .a-hero{
+  background:linear-gradient(125deg,#F3ECFF 0%,#E8F4FF 45%,#EAFBF4 100%)!important;
+  border:0!important;border-radius:26px!important;
+  box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important;padding:20px!important;
+}
+html[data-skin="sadaf"][data-hero="1"] .a-hero::before{content:none!important;display:none!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero::after{
+  content:""!important;display:block!important;position:absolute!important;right:-70px!important;top:-80px!important;
+  width:230px!important;height:230px!important;border-radius:50%!important;pointer-events:none!important;
+  background:radial-gradient(circle,rgba(44,55,144,.12),rgba(44,55,144,0) 68%)!important;
+}
+html[data-skin="sadaf"][data-hero="1"] .a-hero *{color:#241C4A!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero h3{color:#241C4A!important;font-weight:800!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero p{color:#514884!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-hero-time{color:#7E769B!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-chip{background:#FFFFFF!important;border:1px solid #E4DCFA!important;color:#2C3790!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.9)!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-bar i{background:linear-gradient(90deg,#2C3790,#2C3790)!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-hero-foot,
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-hero-foot span{color:#514884!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-cta{background:#2C3790!important;color:#fff!important;box-shadow:0 14px 26px -12px rgba(44,55,144,.6)!important}
+html[data-skin="sadaf"][data-hero="1"] .a-hero .a-cta *{color:#fff!important}
+/* صفحة المادة */
+html[data-skin="sadaf"][data-subject] .sh-hero,html[data-skin="sadaf"][data-subject] .sh-top,
+html[data-skin="sadaf"][data-subject] .sh-board{background:rgba(255,255,255,.95)!important;border:0!important;box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important}
+html[data-skin="sadaf"][data-subject] .sh-hero .chip,
+html[data-skin="sadaf"][data-subject] .sh-hero [class*="chip"],
+html[data-skin="sadaf"][data-subject] .sh-hero .sh-code{background:#EFE9FF!important;border:1px solid #DED3FF!important;color:#2C3790!important}
+html[data-skin="sadaf"][data-subject] .sh-hero .kicker,html[data-skin="sadaf"][data-subject] .sh-hero b{color:#2C3790!important}
+html[data-skin="sadaf"] .tabs .on,html[data-skin="sadaf"] .tabs.sh-tabs button.on{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important}
+html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#2C3790!important}
+html[data-skin="sadaf"] .sb-c{box-shadow:0 0 0 1px #E4DCFA,0 18px 40px rgba(44,55,144,.10)!important;border:0!important}
+
+/* ---------- ٣٧) تباين نصوص الكارت البنفسجي (شكوى أحمد: الخط مش واضح) ---------- */
+html[data-hero="1"] .a-hero::before{
+  content:""!important;position:absolute!important;inset:0!important;pointer-events:none!important;z-index:1!important;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.10) 100%)!important;
+}
+html[data-hero="1"] .a-hero p{
+  color:rgba(255,255,255,.94)!important;opacity:1!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero h3{
+  color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero .a-hero-foot,
+html[data-hero="1"] .a-hero .a-hero-foot span,
+html[data-hero="1"] .a-hero .a-hero-foot b{
+  color:#fff!important;opacity:1!important;font-weight:600!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero .a-chip{
+  background:rgba(255,255,255,.18)!important;
+  border:1.5px solid rgba(255,255,255,.7)!important;
+  color:#fff!important;font-weight:700!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.18)!important;
+}
+html[data-hero="1"] .a-hero .a-bar{background:rgba(255,255,255,.28)!important}
+html[data-hero="1"] .a-hero .a-hero-time{color:rgba(255,255,255,.9)!important;opacity:1!important}
+
+/* ---------- ٣٩) تصحيحات الرؤى: الأسطح اللي كانت بترفض تغيير اللون ---------- */
+/* (أ) المتوسطي */
+html[data-skin="med"] body,html[data-skin="med"] body[data-page]{
+  background:#F7F5EF!important;
+  background-image:radial-gradient(120% 55% at 100% 0%,rgba(233,187,98,.28),rgba(233,187,98,0) 62%),
+                   radial-gradient(95% 50% at 0% 2%,rgba(39,139,123,.14),rgba(39,139,123,0) 62%)!important;
+  color:#243632!important;
+}
+html[data-skin="med"] body[data-page] .nh{background:#F7F5EF!important;background-image:none!important;color:#243632!important}
+html[data-skin="med"] body[data-page] .a-ava{background:linear-gradient(140deg,#176B63,#278B7B)!important}
+html[data-skin="med"] body[data-page] .a-today{background:#E4F0EC!important;border-color:#BFDCD4!important}
+html[data-skin="med"] body[data-page] .ic{background:#E4F0EC!important;color:#176B63!important}
+html[data-skin="med"] body[data-page] .h-index{background:linear-gradient(135deg,#176B63,#278B7B)!important}
+html[data-skin="med"] .sw-toast{background:#E4F0EC!important;color:#176B63!important;border-bottom-color:#BFDCD4!important}
+html[data-skin="med"] .nbc-burger svg,html[data-skin="med"] .nbc-back svg{fill:currentColor!important;color:#176B63!important}
+/* (ب) الأطلس */
+html[data-skin="atlas"] body,html[data-skin="atlas"] body[data-page]{
+  background:#FDFEFE!important;background-image:none!important;color:#142B2A!important;
+}
+html[data-skin="atlas"] body[data-page] .nh{background:#FDFEFE!important;background-image:none!important;color:#142B2A!important}
+html[data-skin="atlas"] body[data-page] .a-ava{background:linear-gradient(140deg,#0B6E5F,#12806E)!important;border-radius:10px!important}
+html[data-skin="atlas"] body[data-page] .a-today{background:#FFFFFF!important;border-color:#E3EAE8!important;border-top:3px solid #B8902F!important;border-radius:12px!important;box-shadow:none!important}
+html[data-skin="atlas"] body[data-page] .ic{background:#EAF3F1!important;color:#0B6E5F!important;border-radius:8px!important}
+html[data-skin="atlas"] body[data-page] .h-index{background:#0B6E5F!important;border-radius:10px!important;box-shadow:none!important}
+html[data-skin="atlas"] .sw-toast{background:#EAF3F1!important;color:#0B6E5F!important;border-bottom-color:#CFE3DE!important}
+html[data-skin="atlas"] .nbc-burger svg,html[data-skin="atlas"] .nbc-back svg{fill:currentColor!important;color:#0B6E5F!important}
+/* (ج) صَدَف */
+html[data-skin="sadaf"] body,html[data-skin="sadaf"] body[data-page]{
+  background:#FCFAFF!important;
+  background-image:linear-gradient(125deg,#E7DEFF 0%,#D6ECFF 30%,#D4F5EA 60%,#FFE0D2 100%)!important;
+  background-attachment:fixed!important;color:#241C4A!important;
+}
+html[data-skin="sadaf"] body[data-page] .nh{background:transparent!important;background-image:none!important;color:#241C4A!important}
+html[data-skin="sadaf"] body[data-page] .a-ava{background:linear-gradient(140deg,#2C3790,#2C3790)!important}
+html[data-skin="sadaf"] body[data-page] .a-today{background:rgba(255,255,255,.92)!important;border-color:#E4DCFA!important}
+html[data-skin="sadaf"] body[data-page] .ic{background:#EFE9FF!important;color:#2C3790!important}
+html[data-skin="sadaf"] body[data-page] .h-index{background:linear-gradient(135deg,#2C3790,#2C3790)!important}
+html[data-skin="sadaf"] .sw-toast{background:rgba(255,255,255,.92)!important;color:#2C3790!important;border-bottom-color:#E4DCFA!important}
+html[data-skin="sadaf"] .nbc-burger svg,html[data-skin="sadaf"] .nbc-back svg{fill:currentColor!important;color:#2C3790!important}
+
+/* ---------- ٤٠) الرؤى: البار السفلي والكروت الملونة ---------- */
+html[data-skin] #nh-dock svg{color:inherit!important;stroke:currentColor!important;fill:none!important}
+html[data-skin="med"] #nh-dock svg{color:inherit!important}
+html[data-skin="med"] .sk-subj{background:#E4F0EC!important;border-color:#BFDCD4!important}
+html[data-skin="atlas"] .sk-subj{background:#FFFFFF!important;border-color:#E3EAE8!important;border-top:3px solid var(--sk-ac,#0B6E5F)!important;box-shadow:none!important}
+html[data-skin="sadaf"] .sk-subj{background:rgba(255,255,255,.94)!important;border-color:#E4DCFA!important}
+html[data-skin="med"] .sh-back,html[data-skin="med"] .nbc-bar .sh-back{color:#176B63!important}
+html[data-skin="atlas"] .sh-back,html[data-skin="atlas"] .nbc-bar .sh-back{color:#0B6E5F!important}
+html[data-skin="sadaf"] .sh-back,html[data-skin="sadaf"] .nbc-bar .sh-back{color:#2C3790!important}
+html[data-skin="med"] #nh-dock .on,html[data-skin="med"] #nh-dock .on svg,html[data-skin="med"] #nh-dock a.on svg{color:#176B63!important;stroke:#176B63!important;filter:none!important}
+html[data-skin="atlas"] #nh-dock .on,html[data-skin="atlas"] #nh-dock .on svg,html[data-skin="atlas"] #nh-dock a.on svg{color:#0B6E5F!important;stroke:#0B6E5F!important;filter:none!important}
+html[data-skin="sadaf"] #nh-dock .on,html[data-skin="sadaf"] #nh-dock .on svg,html[data-skin="sadaf"] #nh-dock a.on svg{color:#2C3790!important;stroke:#2C3790!important;filter:none!important}
+
+/* ---------- ٤١) توحيد شرايط/شرائح الرؤى على بالِت كل رؤية ---------- */
+html[data-skin="med"] .sh-chip{background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
+html[data-skin="med"] .sh-prog{background:#DCEDE7!important}
+html[data-skin="med"] .sh-prog i,html[data-skin="med"] .lec-prog i,html[data-skin="med"] .lec-prog span{background:#176B63!important}
+html[data-skin="med"] .tabs button:not(.on){background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
+html[data-skin="atlas"] .sh-chip{background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="atlas"] .sh-prog{background:#E6F4F0!important}
+html[data-skin="atlas"] .sh-prog i,html[data-skin="atlas"] .lec-prog i,html[data-skin="atlas"] .lec-prog span{background:#0B6E5F!important}
+html[data-skin="atlas"] .tabs button:not(.on){background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="sadaf"] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#2C3790!important}
+html[data-skin="sadaf"] .sh-prog{background:#EDE9FF!important}
+html[data-skin="sadaf"] .sh-prog i,html[data-skin="sadaf"] .lec-prog i,html[data-skin="sadaf"] .lec-prog span{background:#2C3790!important}
+html[data-skin="sadaf"] .tabs button:not(.on){background:#EDE9FF!important;border-color:#DED3FF!important;color:#2C3790!important}
+
+/* ---------- ٤٢) شريحة «موادك» وشرائح صفوف المادة بلون الرؤية ---------- */
+html[data-skin="med"] body[data-page] .sh-chip{background:#DCEDE7!important;border-color:#BFDCD4!important;color:#176B63!important}
+html[data-skin="med"] .summ-link span,html[data-skin="med"] .gl-link span{background:#DCEDE7!important;color:#176B63!important}
+html[data-skin="atlas"] body[data-page] .sh-chip{background:#E6F4F0!important;border-color:#CFE3DE!important;color:#0B6E5F!important}
+html[data-skin="atlas"] .summ-link span,html[data-skin="atlas"] .gl-link span{background:#E6F4F0!important;color:#0B6E5F!important}
+html[data-skin="sadaf"] body[data-page] .sh-chip{background:#EDE9FF!important;border-color:#DED3FF!important;color:#2C3790!important}
+html[data-skin="sadaf"] .summ-link span,html[data-skin="sadaf"] .gl-link span{background:#EDE9FF!important;color:#2C3790!important}
+
+/* ---------- ٤٣) زر «اسأل مسار» العايم: بيضاوي مكتوب عليه بالنص في كل الرؤى ---------- */
+html[data-look] .ask-fab.ask-fab,html body .ask-fab.ask-fab{
+  width:auto!important;min-width:0!important;max-width:none!important;
+  height:48px!important;min-height:48px!important;padding:0 18px!important;
+  border-radius:999px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;
+  font-size:13px!important;font-weight:800!important;line-height:1!important;
+  font-family:var(--silk-font-body)!important;
+  background:#FFFFFF!important;border:1px solid #CFC4FF!important;color:#2C3790!important;
+  box-shadow:0 16px 32px -20px rgba(44,55,144,.35)!important;
+}
+html body .ask-fab.ask-fab::after{content:none!important;display:none!important}
+html body .ask-fab.ask-fab b{display:none!important}
+html[data-skin="med"] .ask-fab.ask-fab{background:#176B63!important;border-color:#176B63!important;color:#fff!important}
+html[data-skin="atlas"] .ask-fab.ask-fab{background:#FFFFFF!important;border:1px solid #0B6E5F!important;color:#0B6E5F!important;box-shadow:none!important}
+html[data-skin="sadaf"] .ask-fab.ask-fab{background:#2C3790!important;border-color:#2C3790!important;color:#fff!important}
+
+/* ---------- ٤٤) تغليب لون شرائح صفوف المادة على قاعدة #shead القديمة ---------- */
+html[data-skin="med"] #shead .summ-link span:not(#z),html[data-skin="med"] #shead .gl-link span:not(#z){background:#DCEDE7!important;color:#176B63!important;border-color:#BFDCD4!important}
+html[data-skin="atlas"] #shead .summ-link span:not(#z),html[data-skin="atlas"] #shead .gl-link span:not(#z){background:#E6F4F0!important;color:#0B6E5F!important;border-color:#CFE3DE!important}
+html[data-skin="sadaf"] #shead .summ-link span:not(#z),html[data-skin="sadaf"] #shead .gl-link span:not(#z){background:#EDE9FF!important;color:#2C3790!important;border-color:#DED3FF!important}
+
+/* ---------- ٤٥) تحسينات التصميم المعتمدة (١ قص البحث · ٢ التوست · ٤ المسافة السفلية · ٦ الحواف والظلال · ٨ الخلفية والكروت · ٩ مسافة كارت المحاضرة · ١٠ الانتقالات) ---------- */
+
+/* ١) أيقونة البحث ميتقصّش عليها النص */
+.nh .a-search{gap:12px!important;padding:13px 16px!important}
+.nh .a-search>svg{flex:0 0 auto!important;display:block!important}
+.nh .a-search input{min-width:0!important;padding-inline:2px!important}
+.nh .a-search kbd,.nh .a-search .a-mic{flex:0 0 auto!important}
+
+/* ٢) توست «نزل درس جديد» ينزل تحت شريط وضع التجربة */
+#swToast.sw-toast,.sw-toast{top:calc(env(safe-area-inset-top) + 104px)!important;z-index:58!important}
+
+/* ٤) مسافة سفلية موحّدة — آخر كارت ميتغطاش تحت شريط التنقل */
+html[data-look="nabd"] body[data-page="home"] .wrap{padding-bottom:calc(124px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="subject"] .wrap,
+html[data-look="nabd"] body[data-page="catalog"] .wrap{padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
+
+/* ٦) توحيد الحواف والظلال */
+.nh .a-tile,.card,.lec,.sb-c,.exam-card,.mgroup,.qtop,.lh-card{border-radius:16px!important}
+.nh .a-ico,.nh .a-chip,.sh-chip,.tabs button,.lec .s{border-radius:12px!important}
+.nh .a-tile,.card,.lec,.sb-c,.exam-card,.mgroup{box-shadow:0 1px 2px rgba(45,35,110,.06)!important}
+
+/* ٨) خلفية الصفحة #F8F9FA والكروت أبيض صريح */
+html[data-look="nabd"] body[data-page="home"],.nh{background:#F8F9FA!important}
+.nh .a-tile,.card,.lec,.sb-c,.exam-card,.mgroup{background:#FFFFFF!important}
+
+/* ٩) مسافة أفقية أكبر جوه بطاقة المحاضرة */
+.a-hero{padding-left:20px!important;padding-right:20px!important}
+
+/* ١٠) انتقالات .15s على الأزرار والكروت */
+a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:background-color .15s ease,color .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease!important}
+@media (prefers-reduced-motion: reduce){a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:none!important}}
+
+/* ٥) شارة تاريخ الامتحان: «10 يناير» بخط أعرض */
+.nh .a-ex,.a-ex{font-weight:800!important;letter-spacing:0!important;font-size:11.5px!important}
+
+/* ٧) التبويبات في سطر واحد بتمرير أفقي بدل ما تتكسر */
+.tabs,.sh-tabs,.lh-tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-ms-overflow-style:none!important;gap:8px!important}
+.tabs::-webkit-scrollbar,.sh-tabs::-webkit-scrollbar,.lh-tabs::-webkit-scrollbar{display:none!important}
+.tabs button,.tabs a,.sh-tabs button,.sh-tabs a,.lh-tabs a{flex:0 0 auto!important;white-space:nowrap!important}
+
+/* ---------- ٤٦) أيقونة البحث أوضح + زر «اسأل مسار» أصغر بنص ظاهر ---------- */
+.nh .a-search>svg:first-child{width:18px!important;height:18px!important;color:#6F6A8E!important;stroke:#6F6A8E!important;opacity:1!important;flex:0 0 auto!important}
+html[data-look] body .ask-fab.ask-fab,html body[data-page] .ask-fab.ask-fab{
+  min-height:40px!important;height:40px!important;line-height:1!important;padding:0 14px!important;
+  font-size:12px!important;font-weight:800!important;border-radius:999px!important;
+  width:auto!important;max-width:max-content!important;
+  box-shadow:0 6px 16px -6px rgba(44,55,144,.45)!important;
+}
+
+/* ---------- ٤٧) خلفية «شبكة طبية ملوّنة»: وهج + شبكة نقط في زوايا مختلفة ---------- */
+html{background:#F8F9FA!important}
+html body{background:transparent!important}
+.nh{background:transparent!important}
+
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
+.bgfx>*{position:absolute;inset:0;display:block;pointer-events:none}
+
+.bgfx>i:nth-child(1){background:radial-gradient(circle at 78% 6%,rgba(44,55,144,.18) 0%,rgba(44,55,144,0) 58%);animation:bgA 30s ease-in-out infinite alternate}
+.bgfx>i:nth-child(2){background:radial-gradient(circle at 10% 64%,rgba(47,168,160,.10) 0%,rgba(47,168,160,0) 56%);animation:bgB 38s ease-in-out infinite alternate}
+
+.bgfx>b{background-image:radial-gradient(circle,currentColor 1px,transparent 1.2px),radial-gradient(circle,var(--d2,currentColor) 1px,transparent 1.2px);background-size:22px 22px,34px 34px;background-position:0 0,11px 17px;opacity:.09;animation:bgDot 9s ease-in-out infinite alternate}
+.bgfx>b:nth-child(5),.bgfx>b:nth-child(6){display:none!important}
+.bg-scrolling .bgfx>*{animation-play-state:paused!important}
+.bgfx>b:nth-child(3){--d2:#C9A227;color:#2C3790;-webkit-mask-image:radial-gradient(circle at 92% 3%,#000 0%,rgba(0,0,0,0) 34%);mask-image:radial-gradient(circle at 92% 3%,#000 0%,rgba(0,0,0,0) 34%);animation-delay:0s}
+.bgfx>b:nth-child(4){--d2:#7C6BE8;color:#2FA8A0;-webkit-mask-image:radial-gradient(circle at 3% 92%,#000 0%,rgba(0,0,0,0) 36%);mask-image:radial-gradient(circle at 3% 92%,#000 0%,rgba(0,0,0,0) 36%);animation-delay:-2.2s}
+.bgfx>b:nth-child(5){color:#7C6BE8;-webkit-mask-image:radial-gradient(circle at 95% 95%,#000 0%,rgba(0,0,0,0) 34%);mask-image:radial-gradient(circle at 95% 95%,#000 0%,rgba(0,0,0,0) 34%);animation-delay:-4.4s}
+.bgfx>b:nth-child(6){color:#C9A227;-webkit-mask-image:radial-gradient(circle at 4% 6%,#000 0%,rgba(0,0,0,0) 32%);mask-image:radial-gradient(circle at 4% 6%,#000 0%,rgba(0,0,0,0) 32%);animation-delay:-6.6s}
+
+@keyframes bgA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-24px,32px,0) scale(1.07)}}
+@keyframes bgB{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(28px,-26px,0) scale(1.05)}}
+@keyframes bgDot{from{opacity:.06}to{opacity:.12}}
+
+.bg-paused .bgfx>*{animation-play-state:paused!important}
+body.bg-off .bgfx{display:none}
+@media (prefers-reduced-motion: reduce){
+  .bgfx>*{animation:none!important}
+  .bgfx>b{display:none!important}
+}
+
+/* شريط «وضع التجربة»: عنصرين منفصلين بمسافة 5px بدل سطر ملزوق */
+#guestBar{gap:5px!important;flex-wrap:wrap!important}
+#guestBar span,#guestBar a{margin:0!important;display:inline-block}
+
+/* ---------- ٤٨) شريطان عائمان + ستارة تدرّج + شرح متصل ---------- */
+html[data-look="nabd"] .hdr{
+  top:12px!important;min-height:56px!important;left:12px!important;right:12px!important;height:56px!important;
+  border-radius:18px!important;border:1px solid #E7E5F2!important;
+  background:rgba(255,255,255,.88)!important;-webkit-backdrop-filter:blur(9px)!important;backdrop-filter:blur(9px)!important;
+  box-shadow:0 10px 26px -14px rgba(30,20,80,.26)!important;padding:10px 14px!important;
+  transition:transform .22s cubic-bezier(.2,.8,.2,1)!important;
+}
+html[data-look="nabd"] .hdr.hdr-hide{transform:translateY(calc(-100% - 18px))!important}
+html[data-look="nabd"] #nh-dock{bottom:12px!important;left:12px!important;right:12px!important}
+
+html body .wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="home"] .wrap{padding-bottom:calc(116px + env(safe-area-inset-bottom))!important}
+
+.msk-t,.msk-b{position:fixed!important;left:0!important;right:0!important;top:auto;pointer-events:none!important;z-index:50!important;opacity:1!important;display:block!important}
+.msk-t{top:0!important;height:calc(84px + env(safe-area-inset-top));background:linear-gradient(to bottom,#F8F9FA 0%,rgba(248,249,250,.94) 42%,rgba(248,249,250,0) 100%)}
+.msk-b{bottom:0!important;height:calc(108px + env(safe-area-inset-bottom));background:linear-gradient(to top,#F8F9FA 0%,rgba(248,249,250,.94) 42%,rgba(248,249,250,0) 100%)}
+
+#lbody .sdt,#lbody .pt-en,#lbody .pt-ar,#lbody .stop-block,#lbody .reading>section{
+  background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;
+  padding:0!important;margin:0 0 12px!important;
+}
+
+/* ---------- الكبسولة العلوية العائمة (nbc-bar) ---------- */
+html[data-look="nabd"] body{padding-top:calc(74px + env(safe-area-inset-top))!important}
+.nbc-bar.nbc-bar{
+  top:calc(env(safe-area-inset-top) + 12px)!important;
+  inset-inline:12px!important;right:12px!important;left:12px!important;
+  height:56px!important;padding:0 10px!important;
+  border-radius:20px!important;border:1px solid #E6E3F1!important;
+  background:rgba(255,255,255,.94)!important;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  box-shadow:0 10px 26px rgba(34,29,77,.10)!important;
+  transition:transform 220ms cubic-bezier(.2,.8,.2,1);
+}
+.nbc-bar.nbc-bar.nbc-hide{transform:translateY(-88px)!important}
+.nbc-bar.nbc-bar .nbc-burger{position:static!important;display:grid!important;width:40px!important;height:40px!important;border-radius:14px!important;border:1px solid #E6E3F1!important;background:#fff!important;flex:0 0 auto}
+#nbcFab{display:none!important}
+html[data-look="nabd"] .nbc-bar::after{inset-inline:20px!important;bottom:5px!important;height:2px!important;border-radius:99px!important;opacity:.75}
+/* زر «اسأل مسار»: مساحة محجوزة في عمود نص المحاضرة عشان مفيش جملة تحته */
+#lbody .blk,#lbody p,#lbody li,.lh-sum li{padding-right:78px!important}
+.msk-t{z-index:40!important}
+html[data-look="nabd"] .ask-fab{width:64px!important;min-width:64px!important;height:34px!important;min-height:34px!important;inset-inline-end:12px!important;right:12px!important;bottom:calc(100px + env(safe-area-inset-bottom))!important;border-radius:999px!important;font-size:11px!important;font-weight:700!important}
+
+/* مساحة محجوزة لزر «اسأل مسار» في نص المحاضرة — أولوية أعلى من قاعدة الكارت */
+html[data-look="nabd"] .lh-sum li{padding:9px 84px 9px 0!important}
+html[data-look="nabd"] #lbody p,html[data-look="nabd"] #lbody .blk{padding-right:84px!important}

@@ -1,0 +1,13 @@
+/* مسار · «نبض» — صفحة المزايا */
+.ft-hero{background:linear-gradient(140deg,#2C3790,#2C3790);border-radius:22px;padding:18px;color:#fff;box-shadow:0 12px 30px rgba(44,55,144,.24)}
+.ft-k{font-size:11.5px;font-weight:700;color:#E4DCFF;letter-spacing:.04em}
+.ft-big{font-size:21px;font-weight:800;margin:6px 0 4px}
+.ft-sub{font-size:12px;font-weight:600;color:#E7E0FF}
+.ft-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.ft-card{background:#fff;border:1px solid #EFECF9;border-radius:18px;padding:13px;text-decoration:none;color:inherit;
+  display:flex;flex-direction:column;gap:6px;box-shadow:0 4px 14px rgba(35,35,91,.05)}
+.ft-ic{width:34px;height:34px;border-radius:11px;background:#F1EEFF;color:#2C3790;display:flex;align-items:center;
+  justify-content:center;font-size:16px}
+.ft-card b{font-size:13px;font-weight:800;color:#1E1B4B}
+.ft-card small{font-size:11px;font-weight:600;color:#6E6E8C;line-height:1.7;flex:1}
+.ft-go{font-size:11px;font-weight:800;color:#2C3790;margin-top:2px}

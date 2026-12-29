@@ -1,0 +1,429 @@
+مسار — Polar Rig: Mechanics Questions
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Polar Rig: eighteen solved problems on forces and equilibrium, in three stages. Each question keeps its own diagram and givens, and the method with the answer stays hidden until you tap the card. Try it first, then compare your steps.
+منصة القطب: 18 مسألة محلولة في القوى والاتزان على ثلاث مراحل. كل سؤال برسمه ومعطياته، والحل والإجابة مخفيين لحد ما تضغط على الكارت. جرّب تحل الأول وبعدها قارن خطواتك.
+١
+How to work through the sheet
+إزاي تشتغل على الورقة
+- ١: Read the problem and try it yourself first
+اقرأ المسألة وجرّب تحلها بنفسك الأول
+- ٢: Tap the white panel to reveal the method and the answer
+اضغط على اللوحة البيضاء ليظهر الحل والإجابة
+- ٣: Compare your steps with the method, then check the answer
+قارن خطواتك بالحل وبعدها راجع الإجابة
+٤
+Do Stage 3 again without looking
+أعد المرحلة الثالثة من غير ما تبص
+٢
+The three stages
+المراحل الثلاث
+Stage
+المرحلة
+What it trains
+بتدرّب إيه
+Stage 1 · Load Deck — Q1 to Q5
+- المرحلة 1 · سطح الحمل — س1 لس5: Guided: weight and normal force, resultant and equilibrant on one line, two perpendicular forces
+موجّهة: الوزن وقوة السطح، والمحصلة والموازنة، وقوتان متعامدتان
+Stage 2 · Rig Floor — Q6 to Q13
+المرحلة 2 · أرضية المنصة — س6 لس13
+Developing: components of an inclined force, friction, slopes, angled ropes
+متقدمة: مركبات القوة المائلة، والاحتكاك، والسطح المائل، والحبال بزوايا
+Stage 3 · Deep Ice — Q14 to Q18
+المرحلة 3 · الجليد العميق — س14 لس18
+Challenge: two different angles, testing whether equilibrium is possible, tension limits, counting forces
+تحدي: زاويتين مختلفتين، واختبار إمكانية الاتزان، وحدود الشد، وعدّ القوى
+٣
+Stage 1 · Load Deck: Q1 to Q5
+المرحلة 1 · سطح الحمل: من س1 لس5
+Q1
+A book resting on a table
+- كتاب على منضدة: m = 0.750 kg · g = 9.81 m/s² · no pushes or pulls
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = m g = 0.750 × 9.81 = 7.36 N downward
+الوزن = 0.750 × 9.81 = 7.36 نيوتن لتحت
+٢
+- ΣFy = N − W = 0: مجموع القوى الرأسية = قوة السطح − الوزن = 0
+٣
+N = W = 7.36 N upward
+قوة السطح = الوزن = 7.36 نيوتن لفوق
+✓
+Answer · الإجابة
+- W = 7.36 N ↓ and N = 7.36 N ↑: Only two forces act: weight down and the table's normal force up, equal because the book is at rest.
+قوتين بس: الوزن لتحت وقوة السطح لفوق، ومتساويتين لأن الكتاب ساكن.
+Q2
+A bag hanging from a rope
+- كيس معلّق بحبل: m = 2.50 kg · g = 9.81 m/s² · one vertical rope
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = m g = 2.50 × 9.81 = 24.5 N downward
+الوزن = 2.50 × 9.81 = 24.5 نيوتن لتحت
+٢
+ΣFy = T − W = 0
+مجموع القوى الرأسية = الشد − الوزن = 0
+٣
+T = W = 24.5 N upward
+الشد = الوزن = 24.5 نيوتن لفوق
+✓
+Answer · الإجابة
+- W = 24.5 N ↓ and T = 24.5 N ↑: One rope carries the whole weight at rest, so the tension equals the weight.
+حبل واحد شايل الوزن كله في السكون، فالشد بيساوي الوزن.
+Q3
+Resultant and equilibrant on one line
+المحصلة والموازنة على خط واحد
+- 22.0 N → · 8.00 N ← · 5.00 N ←: اضغط لعرض الحل · tap to reveal the answer
+١
+Take right as positive
+نأخذ اتجاه اليمين موجب
+٢
+Rx = 22.0 − 8.00 − 5.00 = +9.00 N
+المحصلة = 22.0 − 8.00 − 5.00 = +9.00 نيوتن
+٣
+Ex = −Rx = −9.00 N
+الموازنة عكس المحصلة = 9.00 نيوتن يسار
+✓
+Answer · الإجابة
+- R = 9.00 N → and E = 9.00 N ←: The equilibrant is always equal in size and opposite in direction to the resultant.
+الموازنة دايمًا بنفس المقدار وعكس اتجاه المحصلة.
+Q4
+Balancing forces in different units
+اتزان قوى بوحدات مختلفة
+- 1.20 kN ← · 500 N →: اضغط لعرض الحل · tap to reveal the answer
+١
+1.20 kN = 1200 N
+1.20 كيلونيوتن = 1200 نيوتن
+٢
+Rx = −1200 + 500 = −700 N
+المحصلة = −1200 + 500 = −700 نيوتن
+٣
+Ex = −Rx = +700 N = 0.700 kN
+الموازنة = +700 نيوتن = 0.700 كيلونيوتن
+✓
+Answer · الإجابة
+700 N to the right, which is 0.700 kN →
+Convert to one unit before adding, and 1 kN is 1000 N.
+حوّل لوحدة واحدة قبل الجمع، والكيلونيوتن = 1000 نيوتن.
+Q5
+Combining perpendicular forces
+جمع قوتين متعامدتين
+- 24.0 N east · 18.0 N north: اضغط لعرض الحل · tap to reveal the answer
+١
+- Rx = 24.0 N and Ry = 18.0 N: المركبة الأفقية = 24.0 نيوتن والرأسية = 18.0 نيوتن
+٢
+R = √(24.0² + 18.0²) = 30.0 N
+المحصلة = √(24.0² + 18.0²) = 30.0 نيوتن
+٣
+18.0
+24.0
+18.0
+24.0
+✓
+Answer · الإجابة
+R = 30.0 N at 36.9° north of east
+Ry
+Rx.
+الرأسي
+الأفقي.
+٤
+Stage 2 · Rig Floor: Q6 to Q13
+المرحلة 2 · أرضية المنصة: من س6 لس13
+Q6
+An inclined force and a horizontal force
+قوة مائلة وقوة أفقية
+- 40.0 N at 60° ↗ · 20.0 N ←: اضغط لعرض الحل · tap to reveal the answer
+١
+- Fx = 40.0 cos 60° = +20.0 N: المركبة الأفقية = 40.0 cos 60° = +20.0 نيوتن
+٢
+- Fy = 40.0 sin 60° = +34.6 N: المركبة الرأسية = 40.0 sin 60° = +34.6 نيوتن
+٣
+Rx = 20.0 − 20.0 = 0 and Ry = +34.6 N
+المحصلة = 0 أفقيًا و+34.6 نيوتن رأسيًا
+٤
+Equilibrant = opposite of the resultant
+الموازنة عكس المحصلة
+✓
+- Answer · الإجابة: R = 34.6 N ↑ with components (0, +34.6) N, so E = 34.6 N ↓
+The horizontal parts cancel exactly, so the whole resultant is vertical.
+المركبتين الأفقيتين بيتلغوا بالظبط، فالمحصلة رأسية بالكامل.
+Q7
+A balancing force from known components
+قوة موازنة من مركبات معلومة
+combined effect: 16.0 N → and 12.0 N ↓
+اضغط لعرض الحل · tap to reveal the answer
+١
+Ex + 16.0 = 0 ⇒ Ex = −16.0 N
+Ex + 16.0 = 0 إذن Ex = −16.0 نيوتن
+٢
+Ey − 12.0 = 0 ⇒ Ey = +12.0 N
+Ey − 12.0 = 0 إذن Ey = +12.0 نيوتن
+٣
+E = √(16.0² + 12.0²) = 20.0 N
+المقدار = √(16.0² + 12.0²) = 20.0 نيوتن
+٤
+12.0
+16.0
+الزاوية = 36.9 درجة
+✓
+- Answer · الإجابة: E = 20.0 N with components (−16.0, +12.0) N, at 36.9° above the leftward horizontal
+For equilibrium each component of the extra force cancels the matching component of the resultant.
+للاتزان، كل مركبة من القوة الإضافية تلغي مركبة المحصلة اللي في نفس الاتجاه.
+Q8
+A crate pulled across a rough floor
+- صندوق يُسحب على أرض خشنة: m = 12.0 kg · P = 60.0 N → · at rest, enough friction
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 12.0 × 9.81 = 117.7 N
+الوزن = 12.0 × 9.81 = 117.7 نيوتن
+٢
+ΣFx = 60.0 − f = 0 ⇒ f = 60.0 N
+ΣFx = 60.0 − الاحتكاك = 0 إذن الاحتكاك = 60.0 نيوتن
+٣
+- ΣFy = N − W = 0 ⇒ N = 117.7 N: ΣFy = قوة السطح − الوزن = 0 إذن قوة السطح = 117.7 نيوتن
+✓
+Answer · الإجابة
+- f = 60.0 N ← and N = 118 N ↑: At rest the friction only matches the pull; it does not jump to its maximum.
+في السكون الاحتكاك بيساوي قوة السحب بس، ومش بيطلع لأقصى قيمة على طول.
+Q9
+An upward pull reducing contact force
+شد لفوق يقلل قوة السطح
+m = 10.0 kg · T = 35.0 N ↑ · at rest
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 10.0 × 9.81 = 98.1 N
+الوزن = 10.0 × 9.81 = 98.1 نيوتن
+٢
+ΣFy = N + 35.0 − 98.1 = 0
+ΣFy = قوة السطح + 35.0 − 98.1 = 0
+٣
+N = 98.1 − 35.0 = 63.1 N
+قوة السطح = 98.1 − 35.0 = 63.1 نيوتن
+✓
+Answer · الإجابة
+- N = 63.1 N ↑: An upward rope shares the load with the floor, so the normal force drops.
+الحبل اللي لفوق بيشارك الأرض في الحمل، فقوة السطح بتقل.
+Q10
+A push that increases the normal force
+- دفع يزيد قوة السطح: m = 10.0 kg · P = 40.0 N at 30° below horizontal ↘ · rough floor
+اضغط لعرض الحل · tap to reveal the answer
+١
+Px = 40.0 cos 30° = +34.6 N
+المركبة الأفقية = 34.6 نيوتن
+٢
+Py = −40.0 sin 30° = −20.0 N
+المركبة الرأسية = −20.0 نيوتن
+٣
+ΣFx = 34.6 − f = 0 ⇒ f = 34.6 N
+ΣFx = 34.6 − الاحتكاك = 0 إذن الاحتكاك = 34.6 نيوتن
+٤
+ΣFy = N − 98.1 − 20.0 = 0 ⇒ N = 118.1 N
+ΣFy = قوة السطح − 98.1 − 20.0 = 0 إذن 118.1 نيوتن
+✓
+Answer · الإجابة
+- f = 34.6 N ← and N = 118 N ↑: A downward push adds to the floor force, the opposite of an upward pull.
+الدفع لتحت بيزوّد قوة السطح، عكس الشد لفوق.
+Q11
+Equilibrium on a smooth slope
+- اتزان على سطح مائل أملس: m = 8.00 kg · θ = 25° · rope parallel to the slope
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 8.00 × 9.81 = 78.5 N
+الوزن = 78.5 نيوتن
+٢
+Along the slope: T − W sin 25° = 0
+في اتجاه السطح: الشد − الوزن sin 25° = 0
+٣
+T = 78.48 sin 25° = 33.2 N
+الشد = 33.2 نيوتن
+- ٤: Perpendicular: N − W cos 25° = 0 ⇒ N = 71.1 N
+عموديًا: قوة السطح = 71.1 نيوتن
+✓
+- Answer · الإجابة: T = 33.2 N uphill and N = 71.1 N perpendicular to the slope
+On a slope, resolve along and perpendicular to the surface, not horizontally and vertically.
+على السطح المائل حلّل في اتجاه السطح وعمودي عليه، مش أفقي ورأسي.
+Q12
+A horizontal rope and an inclined rope
+- حبل أفقي وحبل مائل: W = 80.0 N ↓ · inclined rope at 40° above rightward horizontal
+اضغط لعرض الحل · tap to reveal the answer
+١
+ΣFy = T sin 40° − 80.0 = 0
+ΣFy = الشد sin 40° − 80.0 = 0
+٢
+80.0
+sin
+الشد = 124 نيوتن
+٣
+ΣFx = T cos 40° − H = 0
+ΣFx = الشد cos 40° − القوة الأفقية = 0
+٤
+H = 124.46 cos 40° = 95.3 N
+القوة الأفقية = 95.3 نيوتن
+✓
+- Answer · الإجابة: T = 124 N in the inclined rope and H = 95.3 N in the horizontal rope
+Start with the vertical balance because only the inclined rope has a vertical part.
+ابدأ بالاتزان الرأسي لأن الحبل المائل هو الوحيد اللي له مركبة رأسية.
+Q13
+Two ropes sharing a load symmetrically
+- حبلان يتقاسمان الحمل بالتماثل: W = 150 N · two ropes, each 35° above horizontal
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Symmetry: the same tension T in both ropes
+التماثل: نفس الشد في الحبلين
+- ٢: ΣFx = 0 because the horizontal parts cancel
+ΣFx = 0 لأن المركبتين الأفقيتين تتلغيان
+٣
+ΣFy = 2T sin 35° − 150 = 0
+ΣFy = 2 الشد sin 35° − 150 = 0
+٤
+150
+(2 sin 35°)
+الشد = 131 نيوتن
+✓
+Answer · الإجابة
+- T = 131 N in each rope: Two equal ropes each take half the load divided by sin θ, so a flatter rope carries more.
+حبلين متساويين كل واحد بياخد نص الحمل على sin الزاوية، فالحبل الأفطح بيشيل أكتر.
+٥
+Stage 3 · Deep Ice: Q14 to Q18
+المرحلة 3 · الجليد العميق: من س14 لس18
+Q14
+Two ropes at different angles
+- حبلان بزاويتين مختلفتين: W = 200 N · left rope 20° above leftward horizontal · right rope 50° above rightward horizontal
+اضغط لعرض الحل · tap to reveal the answer
+١
+ΣFx: −TL cos 20° + TR cos 50° = 0
+ΣFx: −TL cos 20° + TR cos 50° = 0
+٢
+20°
+cos
+TR = 1.46 × TL
+٣
+ΣFy: TL sin 20° + TR sin 50° − 200 = 0
+ΣFy: TL sin 20° + TR sin 50° − 200 = 0
+- ٤: TL(sin 20° + 1.46 sin 50°) = 200 ⇒ TL = 137 N
+TL(sin 20° + 1.46 sin 50°) = 200 إذن TL = 137 نيوتن
+٥
+TR = 1.46 × 137 = 200 N
+TR = 1.46 × 137 = 200 نيوتن
+٦
+Check: ΣFx = −128.6 + 128.6 = 0 ✓
+تحقّق: ΣFx = −128.6 + 128.6 = 0 ✓
+✓
+Answer · الإجابة
+- TL = 137 N and TR = 200 N: Eliminate one unknown by writing TR in terms of TL from the horizontal balance, then substitute.
+احذف مجهول واحد بكتابة TR بدلالة TL من الاتزان الأفقي، وبعدها عوّض.
+Q15
+Testing whether contact can remain
+- اختبار بقاء التلامس: m = 7.00 kg · T = 85.0 N ↑ · box touches a level floor
+اضغط لعرض الحل · tap to reveal the answer
+١
+W = 7.00 × 9.81 = 68.7 N
+الوزن = 68.7 نيوتن
+٢
+Assume contact: N + 85.0 − 68.7 = 0
+بافتراض التلامس: قوة السطح + 85.0 − 68.7 = 0
+٣
+N = −16.3 N, negative means impossible
+قوة السطح = −16.3 نيوتن، والسالبة مستحيلة
+٤
+The box lifts off, so N = 0
+الصندوق بيرتفع، إذن قوة السطح = 0
+٥
+Fnet = 85.0 − 68.7 = +16.3 N
+المحصلة = 85.0 − 68.7 = +16.3 نيوتن
+✓
+- Answer · الإجابة: Resting contact is impossible: N = 0 and the net force is 16.3 N ↑
+A negative normal force is the signal that the contact assumption was wrong.
+قوة السطح السالبة إشارة إن افتراض التلامس كان غلط.
+Q16
+A single rope over an ideal pulley
+- حبل واحد على بكرة مثالية: m1 = 3.00 kg · m2 = 5.00 kg · light rope, ideal pulley, nothing else supports them
+اضغط لعرض الحل · tap to reveal the answer
+١
+Same tension T on both sides of the rope
+نفس الشد على جانبي الحبل
+- ٢: 3.00 kg at rest: T = 3.00 × 9.81 = 29.4 N
+3.00 كجم ساكنة: الشد = 29.4 نيوتن
+- ٣: 5.00 kg at rest: T = 5.00 × 9.81 = 49.1 N
+5.00 كجم ساكنة: الشد = 49.1 نيوتن
+٤
+29.4 N ≠ 49.1 N, so both cannot rest
+29.4 ≠ 49.1 إذن الاثنتين مش ممكن يبقوا ساكنتين
+✓
+- Answer · الإجابة: No: both cannot be at rest, because 29.4 N ≠ 49.1 N
+One rope cannot hold two different weights at once, so the system accelerates.
+حبل واحد مش بيقدر يشيل وزنيت مختلفين، فالنظام بيتسارع.
+- Q17: The largest load for a stated tension limit
+- أكبر حمل لشد مسموح: two ropes at 25° above horizontal · Tmax = 180 N each
+اضغط لعرض الحل · tap to reveal the answer
+١
+The horizontal parts cancel by symmetry
+المركبتين الأفقيتين تتلغيان بالتماثل
+٢
+W = 2T sin 25°
+الوزن = 2 × الشد sin 25°
+٣
+Wmax = 2(180) sin 25° = 152 N
+أقصى وزن = 2 × 180 × sin 25° = 152 نيوتن
+٤
+152.14
+9.81
+أقصى كتلة = 15.5 كجم
+✓
+Answer · الإجابة
+Wmax = 152 N and mmax = 15.5 kg
+The limit sits on the tension, so put T = Tmax and solve for the weight.
+الحد على الشد، فحط الشد = أقصى شد وحل للوزن.
+Q18
+Counting forces correctly on a diagram
+- عدّ القوى بشكل صحيح على الرسم: a student draws W, both components of W, T and the resultant R on one free-body diagram
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Actual external forces: weight W and tension T
+القوى الخارجية الحقيقية: الوزن والشد
+- ٢: Components of W and the resultant R are derived, not new forces
+مركبتا الوزن والمحصلة كميات مشتقة ومش قوى جديدة
+٣
+Vector form: W = Wx + Wy and R = T + W
+بصيغة المتجهات: W = Wx + Wy و R = T + W
+✓
+- Answer · الإجابة: Count only W and T; adding the components or R counts the same force twice
+A free-body diagram shows only real external forces, and a resultant is a sum, not an arrow of its own.
+المخطط الحر بيوضح القوى الخارجية الحقيقية بس، والمحصلة مجموع مش سهم لوحده.
+٦
+Formula bank
+بنك القوانين
+Formula
+القانون
+When it applies
+امتى ينفع
+W = m g, g = 9.81 m/s²
+- الوزن: Every weight, and the starting line of most problems
+في كل مسألة تقريبًا
+ΣF = 0
+الاتزان
+Equilibrium in each direction separately
+في كل اتجاه لوحده
+Ry
+Rx
+- المحصلة: Two perpendicular parts, magnitude and angle
+مركبتين متعامدتين
+E = −R
+- الموازنة: The equilibrant is the opposite of the resultant
+عكس المحصلة
+Fx = F cos θ, Fy = F sin θ
+المركبات
+Components of an inclined force
+قوة مائلة
+Along a slope: W sin θ and W cos θ
+على السطح المائل
+A box on an inclined plane
+الوزن على سطح مائل
+N = W − T sin θ or N = W + P sin θ
+- قوة السطح: Normal force with an upward pull or downward push
+مع شد لفوق أو دفع لتحت
+2T sin θ = W
+حبلين متماثلين
+A load held symmetrically by two ropes
+حمل على حبلين بزاوية
+اختبرني
+- ١٠ أسئلة سريعة: ١٠ أسئلة من المحاضرة. الإجابة مش هتظهر غير لما تختار، وبعدها بتشوف التفسير وتضغط «السؤال اللي بعده».
+ابدأ الـ١٠ أسئلة

@@ -1,0 +1,260 @@
+مسار — Lecture 3: General Chemistry
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Oasis Trek in five legs: what a solution is, the polarity match test, the fill line of solubility, the ration scale of concentration units, and the mirage alerts that catch the look-alikes. Concentration is the biggest leg, and the one the exam leans on.
+رحلة الواحة في خمس مراحل: إيه هو المحلول، واختبار التوافق القطبي، وخط امتلاء الذوبانية، ومقياس حصص وحدات التركيز، وإنذارات السراب اللي بتكشف المتشابهات. التركيز أكبر مرحلة وهو اللي الامتحان بيعتمد عليه.
+١
+Leg 1: the vanishing
+المرحلة 1: الاختفاء
+Solution
+- المحلول: A homogeneous mixture of solute and solvent · one phase, no layers, nothing settles, and no filter splits it
+مخلوط متجانس من مذاب ومذيب · طور واحد، بلا طبقات ولا ترسيب، والفلتر مش بيفصله
+Solute
+- المذاب: The substance that dissolves away · always the smaller amount
+المادة اللي بتذوب · دايما الكمية الأقل
+Solvent
+- المذيب: The substance doing the dissolving · always the larger amount
+المادة اللي بتعمل الإذابة · دايما الكمية الأكبر
+Aqueous solution
+- محلول مائي: A solution whose solvent is water · written (aq) in equations
+محلول مذيبه الماء · بيتكتب (aq) في المعادلات
+Homogeneous
+- متجانس: The same composition in every sample, which is the word the examiner wants
+نفس التركيب في أي عينة، وهي الكلمة اللي الممتحن عايزها
+- ١: Water molecules pull particles off the crystal and carry them everywhere
+جزيئات الماء بتشد دقائق البلورة وتوزعها في كل مكان
+- ٢: The spread continues until no corner holds more than another
+الانتشار بيكمل لحد ما مفيش حتة فيها أكتر من غيرها
+- ٣: That even, invisible spread is dissolving
+الانتشار المتساوي غير المرئي هو الذوبان
+- ٤: Name the two roles and the definition is yours
+سمّي الدورين والتعريف يبقى معاك
+Type
+النوع
+Example
+مثال
+Gas in gas
+غاز في غاز
+Air
+الهواء
+Gas in liquid
+غاز في سائل
+Soda water, CO2 in water
+الصودا
+Liquid in liquid
+سائل في سائل
+Vinegar
+الخل
+Solid in liquid
+صلب في سائل
+Seawater
+ماء البحر
+Solid in solid
+صلب في صلب
+Brass, dental amalgam
+النحاس الأصفر والملغم
+Solid in gas
+صلب في غاز
+Smoke particles in air
+دقائق الدخان
+٢
+Leg 2: the match test
+المرحلة 2: اختبار التوافق
+Like dissolves like
+- المثل يذيب المثل: Polar and ionic solutes dissolve in polar solvents · nonpolar solutes dissolve in nonpolar solvents
+المذاب القطبي والأيوني بيذوب في مذيب قطبي · وغير القطبي في مذيب غير قطبي
+Polar solvent
+- مذيب قطبي: Water · its molecules carry partial charges that pull ions off the crystal
+الماء · جزيئاته عليها شحنات جزئية بتشد الأيونات من البلورة
+Nonpolar solvent
+- مذيب غير قطبي: Kerosene and oils · no charges, so nothing pulls an ion free, and salt never dissolves
+الكيروسين والزيوت · مفيش شحنات فمفيش حاجة تحرر أيون، والملح مش بيذوب
+Electrolyte
+- إلكتروليت: A solute whose solution holds ions and conducts electricity · the brighter the bulb, the more ions
+مذاب محلوله فيه أيونات فيوصل الكهرباء · ولمبة أقوى معناها أيونات أكتر
+Class
+الصنف
+Behaviour
+السلوك
+Strong electrolyte
+- إلكتروليت قوي: Complete dissociation, ions only, conducts very well · NaCl, KBr, MgCl2, NaNO3, KOH, HCl, HBr, HI, HNO3, HClO4, H2SO4
+تفكك كامل، أيونات بس، توصيل قوي
+Weak electrolyte
+- إلكتروليت ضعيف: Partial dissociation, mostly molecules, conducts poorly · HF, H2O, NH3, acetic acid
+تفكك جزئي، أغلبه جزيئات، توصيل ضعيف
+Nonelectrolyte
+- غير إلكتروليتي: No ions, molecules only, no conduction · CH3OH, C2H5OH, C12H22O11, CH4N2O
+مفيش أيونات، جزيئات بس، مبيوصلش
+٣
+Leg 3: the fill line
+المرحلة 3: خط الامتلاء
+١
+Take exactly 100 g of water at 20 °C
+خد بالظبط 100 جرام ماء عند 20 درجة
+٢
+Add NaCl slowly while stirring
+ضيف الملح بالراحة مع التقليب
+- ٣: At 36 g everything still dissolves, so the water holds it all
+عند 36 جرام كل حاجة لسه بتذوب، فالماء شايلها كلها
+- ٤: The 37th gram sinks and stays: the water is full
+الجرام الـ37 بيرسب ويفضل: الماء امتلت
+Solubility of NaCl
+- ذوبانية الملح: 36 g per 100 g of water at 20 °C · memorize this number
+36 جرام لكل 100 جرام ماء عند 20 درجة · احفظ الرقم ده
+The three locks
+- التلات أقفال: An amount of solute · in 100 g of solvent, never solution · at a given temperature
+كمية مذاب · في 100 جرام مذيب مش محلول · عند درجة حرارة معينة
+Unsaturated
+- غير مشبع: Below the mark, so there is room for more solute
+تحت العلامة ففيه مكان لمزيد
+Saturated
+- مشبع: Exactly at the mark: dissolving and crystallising run at the same speed
+عند العلامة بالظبط: الذوبان والتبلور بنفس السرعة
+Supersaturated
+- فوق مشبع: Above the mark and unstable, so one shake crashes the extra out
+فوق العلامة وغير مستقر، فرهزة واحدة بتنزّل الزيادة
+Control
+العامل
+Effect
+التأثير
+Disorder
+- الفوضى: Particles spread out on their own, and mixing is easier than separating
+الجسيمات بتنتشر لوحدها، والامتزاج أسهل من الانفصال
+Attraction
+- التجاذب: Dissolving wins only when the solute-solvent pull beats the other two pulls
+الذوبان لما تجاذب المذاب والمذيب يغلب الاتنين التانيين
+Temperature
+- الحرارة: Most solids dissolve more when heated, and gases dissolve less
+معظم الصلب بيذوب أكتر بالحرارة والغازات أقل
+Pressure
+- الضغط: Solids ignore it, and gases dissolve more under higher pressure
+الصلب مبتفرقش معاه والغازات بتذوب أكتر بالضغط
+The two curves: the solid curve climbs with temperature while the gas curve falls.
+المنحنيان: منحنى الصلب بيطلع مع الحرارة ومنحنى الغاز بينزل.
+Henry's law in one line: S = Kh times P, so more pressure above the liquid pushes more gas in, and opening the cap lets it rush out as fizz.
+قانون هنري في سطر: الذوبانية = ثابت هنري × الضغط، فضغط أكبر بيدخل غاز أكتر، وفتح الغطا بيخلي الغاز يهرب فوران.
+٤
+Leg 4: the ration scale
+المرحلة 4: مقياس الحصص
+Concentration
+- التركيز: The relative amount of solute in a given amount of solution · diluted and concentrated are only words, not numbers
+الكمية النسبية للمذاب في كمية معينة من المحلول · مخفف ومركز كلام مش أرقام
+% w/w
+- النسبة الوزنية: Grams of solute per 100 g of the final solution · mass-based, so temperature cannot move it
+جرام لكل 100 جرام من المحلول النهائي · كتلية فالحرارة مش بتحركها
+% w/v
+- الكتلية الحجمية: Grams of solute per 100 mL of the final solution · lab and biological formulations
+جرام لكل 100 ملليلتر من المحلول النهائي · للمعمل والتركيبات الحيوية
+% v/v
+- الحجمية: mL of solute per 100 mL of final solution · for mixing liquids
+ملليلتر لكل 100 ملليلتر محلول · لمزج السوائل
+ppm and ppb
+- المليوني والبليوني: In dilute aqueous solutions 1 ppm is about 1 mg per liter and 1 ppb about 1 µg per liter
+في المحاليل المخففة: المليوني ملليجرام لكل لتر والبليوني ميكروجرام لكل لتر
+Formality F
+- الصيغية: Formula moles of solute added over the final volume · suits ionic compounds because it counts what was added
+مولات الصيغة المضافة على الحجم النهائي · تناسب المركبات الأيونية لأنها بتعد المضاف
+The molarity triangle: n over M and V, and the flask filled to the mark, not topped with a fixed litre of water.
+مثلث المولارية: المولات فوق المولارية والحجم، والدورق بيكمل لحد العلامة مش بإضافة لتر ماء ثابت.
+١
+solute
+liters
+المذاب
+لترات
+٢
+W
+molar
+الكتلة
+الكتلة
+- ٣: Drill: n in 27.4 mL of 0.08543 M NaOH: 0.0274 L times 0.08543 = 0.00234 mol
+تدريب: 27.4 ملليلتر من 0.08543 مولار تعطي 0.00234 مول
+- ٤: Drill: 250 mL of 0.2 M CuSO4·5H2O with MW 249.5: 0.05 mol gives 12.475 g
+تدريب: 250 ملليلتر من 0.2 مولار كبريتات نحاس بكتلة مولية 249.5 تعطي 12.475 جرام
+٥
+mol
+- 0.185: تدريب: 32 جرام في 185 ملليلتر تعطي 4.32 مولار
+Molality m
+- المولالية: Moles of solute per KILOGRAM of solvent · mass-based, so heating never changes it · used for colligative properties
+مولات المذاب لكل كيلوجرام من المذيب · كتلية فالحرارة مش بتغيرها · تستخدم للخواص التجميعية
+Normality N
+- النورمالية: Equivalents per liter · the n-factor counts reactive H+ or OH- or electrons · N = M times the hands, for the same solution
+مكافئات لكل لتر · عامل التكافؤ بيعد H+ أو OH- أو الإلكترونات · والنورمالية = المولارية × عدد الإيدين
+Grams per liter to molarity
+من جرام لكل لتر لمولارية
+NaCl
+58.44
+5.85
+58.44
+Dilution
+- التخفيف: The moles never change, so C1 V1 = C2 V2 · dilute by completing to a final volume
+المولات مبتتغيرش فـ C1V1 = C2V2 · وخفف بالإكمال لحجم نهائي
+Density bridge
+- جسر الكثافة: Density turns solution volume into solvent mass, which is how you cross between M and m
+الكثافة بتحول حجم المحلول لكتلة المذيب، وبها تعبر بين المولارية والمولالية
+Job
+الشغلانة
+Unit
+الوحدة
+Prepare a reagent for a reaction
+- تحضير كاشف لتفاعل: Molarity, it ties moles to solution volume
+المولارية لأنها تربط المولات بالحجم
+Boiling-point elevation or freezing-point depression
+- رفع الغليان أو خفض التجمد: Molality, mass-based and unaffected by expansion
+المولالية لأنها كتلية ثابتة
+Commercial formulation by weight
+- تركيبة تجارية بالوزن: % w/w, convenient when ingredients are weighed
+النسبة الوزنية
+Mixing two liquids by volume
+مزج سائلين بالحجم
+% v/v
+النسبة الحجمية
+Trace contaminant in water
+ملوث نزر في الماء
+ppm or ppb, and state the basis
+المليوني أو البليوني مع ذكر الأساس
+Titration
+- معايرة: Molarity, with normality to simplify equivalents
+المولارية وأحيانا النورمالية
+Thermodynamic composition
+حسابات حرارية
+Mole fraction, a dimensionless variable
+الكسر المولي بلا وحدات
+٥
+Leg 5: mirage alerts
+المرحلة 5: إنذارات السراب
+Look-alike
+المتشابه
+The difference
+الفرق
+Solute vs solvent
+- المذاب والمذيب: The solute dissolves and is the lesser amount; the solvent dissolves it and is larger
+المذاب بيذوب وبكمية أقل، والمذيب بيذيب وبكمية أكبر
+Molarity vs molality
+- المولارية والمولالية: M is moles per liter of the whole solution; m is moles per kilogram of solvent only
+المولارية لكل لتر محلول، والمولالية لكل كيلوجرام مذيب
+Saturated vs supersaturated
+- المشبع وفوق المشبع: Saturated holds the maximum at that temperature; supersaturated holds more and is unstable
+المشبع عند الحد الأقصى، وفوق المشبع أكتر وغير مستقر
+% w/w vs % w/v
+- الوزنية والكتلية الحجمية: w/w is grams per 100 g of solution; w/v is grams per 100 mL of solution
+الوزنية لكل 100 جرام، والكتلية الحجمية لكل 100 ملليلتر
+ppm vs ppb
+- المليوني والبليوني: ppm is a part in a million, about 1 mg/L; ppb is a part in a billion, about 1 µg/L
+المليوني ملليجرام لكل لتر، والبليوني ميكروجرام لكل لتر
+Normality vs molarity
+- النورمالية والمولارية: Normality counts equivalents and depends on the reaction; molarity counts moles
+النورمالية مكافئات وتتعتمد على التفاعل، والمولارية مولات
+٦
+
+### ملخص المحاضرة
+- ١: A solution is a homogeneous mixture of a solute in a solvent, and the solvent is the component present in the larger amount.
+المحلول مخلوط متجانس من مذاب في مذيب، والمذيب هو المكوّن الأكبر كمًا.
+- ٢: Like dissolves like: polar solutes dissolve in polar solvents and non-polar in non-polar, which is the polarity match test.
+المتشابه بيذيب المتشابه: المذاب القطبي بيذوب في مذيب قطبي وغير القطبي في غير قطبي، وده اختبار تطابق القطبية.
+- ٣: Solubility is the maximum amount of solute that dissolves in a given amount of solvent at a given temperature; temperature and pressure move that limit.
+الذوبانية هي أقصى كمية مذاب بتذوب في كمية معينة من المذيب عند درجة حرارة معينة؛ والحرارة والضغط بيحركوا الحد ده.
+- ٤: Concentration units: molarity (mol per litre of solution), molality (mol per kilogram of solvent) and the percentage trio (mass/mass, mass/volume, volume/volume).
+وحدات التركيز: المولارية (مول لكل لتر محلول)، والمولالية (مول لكل كيلوجرام مذيب)، وثلاثية النسبة المئوية (كتلة/كتلة، كتلة/حجم، حجم/حجم).
+- ٥: The look-alikes the exam catches: molarity depends on the volume of the solution while molality depends on the mass of the solvent, so they are not interchangeable.
+المتشابهات اللي الامتحان بيلعب عليها: المولارية بتعتمد على حجم المحلول والمولالية على كتلة المذيب، فمش بديلين لبعض.

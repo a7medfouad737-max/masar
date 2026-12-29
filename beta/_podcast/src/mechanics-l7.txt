@@ -1,0 +1,219 @@
+مسار — Lecture 7: Mechanics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Lecture 7 in six stations: the circle, period and frequency, the speed along the path, the velocity that keeps turning, the inward force and the interaction that really provides it, then the exam room. One order of work runs through it all: convert rpm to hertz, then use v = 2πrf and a = 4π²rf².
+المحاضرة السابعة في ست محطات: الدايرة، والدورة والتردد، وسرعة المسار، والسرعة المتجهة اللي بتلف، والقوة للداخل والتفاعل الحقيقي اللي بيديها، وبعدها غرفة الامتحان. ترتيب واحد بيعدي على المحاضرة كلها: حوّل لفة كل دقيقة لهرتز، وبعدها استخدم السرعة والتسارع.
+١
+The route: six stations
+خريطة المحاضرة: ست محطات
+١
+Station 1 — the circle
+المحطة 1 — الدايرة
+٢
+Station 2 — period and frequency
+المحطة 2 — الدورة والتردد
+٣
+Station 3 — speed on the path
+المحطة 3 — سرعة المسار
+٤
+Station 4 — turning velocity
+المحطة 4 — السرعة المتجهة
+٥
+Station 5 — the inward force
+المحطة 5 — القوة للداخل
+٦
+Station 6 — the exam room
+المحطة 6 — غرفة الامتحان
+٢
+What the exam asks first
+الأهم للامتحان
+Weight
+الوزن
+The point it tests
+النقطة اللي بيختبرها
+★★★
+★★★
+rpm
+- 60: حوّل لفة كل دقيقة لهرتز بالقسمة على 60 قبل أي خطوة
+★★★
+- ★★★: v = 2πrf and a = 4π²rf² are the two most used formulas
+السرعة والتسارع هما القانونين الأكتر استخدامًا
+★★★
+- ★★★: The centripetal force is the inward resultant, never an extra arrow
+القوة الجاذبة المركزية هي المحصلة للداخل ومش سهم إضافي
+★★★
+- ★★★: Name the real interaction that provides the inward force
+سمّي التفاعل الحقيقي اللي بيدي القوة للداخل
+★★☆
+- ★★☆: At a fixed radius a ∝ v²: double the speed and a becomes four times
+عند نصف قطر ثابت التسارع ∝ مربع السرعة: ضعف السرعة يعطي أربع أضعاف
+★★☆
+- ★★☆: A calculation never sets a safe speed; the manual does
+الحساب مش بيحدد سرعة آمنة، الكتالوج هو اللي بيحدد
+٣
+Station 1: the circle
+- المحطة 1: الدايرة: Seen from above, the sample keeps a fixed radius: the velocity is tangent and the acceleration points at the axis.
+من فوق، العينة على نصف قطر ثابت: السرعة مماسية والتسارع نحو المحور.
+Axis
+- المحور: The line the object turns about · from above it is a point at the centre · every distance is measured from it
+الخط اللي الجسم بيلف حوله · من فوق بيبقى نقطة في المركز · كل مسافة بتتقاس منه
+Radius r
+- نصف القطر: The distance from the axis to the object on its circular path · not to the edge of the rotor
+المسافة من المحور للجسم على مساره الدائري · مش لحرف الروتور
+One revolution
+- اللفة الكاملة: One complete trip around the circle · the distance is 2πr and the time is the period T
+لفة كاملة حول الدايرة · المسافة 2πr والزمن هو الدورة T
+Rotation is everywhere in a lab: a centrifuge separates blood or cells, a fan moves air, a peristaltic pump squeezes the tube with rollers on a circle, and a mixer stirs with a spinning blade. Each blade point travels its own circle.
+الدوران موجود في كل معمل: جهاز الطرد المركزي بيفصل الدم أو الخلايا، والمروحة بتحرك الهوا، ومضخة بيرستالتيك بتضغط الأنبوب ببكرات على دايرة، والخلاط بيلف ريشة. كل نقطة على الريشة بتمشي دايرة خاصة بيها.
+٤
+Station 2: period and frequency
+المحطة 2: الدورة والتردد
+1
+- 20: 1200 لفة كل دقيقة يعني 20 هرتز، والدورة = 0.050 ثانية يعني 50 مللي ثانية.
+Period T
+الدورة
+1
+f
+1
+التردد
+Frequency f
+التردد
+1
+T
+1
+الدورة
+Hertz
+- الهرتز: 1 Hz is one revolution each second · it is a rate per second and never written as rpm
+هرتز يعني لفة كل ثانية · معدل لكل ثانية ومش بيتكتب لفة كل دقيقة
+١
+Given 1,200 revolutions per minute
+المعطى 1200 لفة كل دقيقة
+٢
+200
+60
+1200
+60
+٣
+1
+20
+1
+20
+- ٤: Divide by 60 first, because every later formula needs hertz
+اقسم على 60 الأول، لأن كل القوانين بعد كده محتاجة هرتز
+٥
+Station 3: speed on the path
+المحطة 3: سرعة المسار
+- ١: One trip around the circle is the circumference C = 2πr
+اللفة الواحدة حول الدايرة هي المحيط = 2πr
+٢
+Distance
+time
+C
+T
+المسافة
+الزمن
+- ٣: r = 0.10 m and f = 8.0 Hz: v = 2 × π × 0.10 × 8.0 = 5.0265 m/s
+نصف القطر 0.10 متر والتردد 8.0 هرتز: السرعة = 5.0265 متر لكل ثانية
+- ٤: v ≈ 5.0 m/s along the tangent, and a bigger r means a longer path each turn
+السرعة ≈ 5.0 متر لكل ثانية على المماس، ونصف قطر أكبر يعني مسار أطول كل لفة
+- ٥: Keep the digits until the last line, then round
+سيب الأرقام لحد السطر الأخير وبعدها قرّب
+٦
+Station 4: turning velocity
+المحطة 4: السرعة المتجهة
+- ١: Speed is a scalar: a size only, and here it stays constant
+المقدار كمية قياسية: حجم بس وهنا بيفضل ثابت
+- ٢: Velocity is a vector: a size and a direction, tangent to the circle at every instant
+السرعة المتجهة متجهة: حجم واتجاه، ومماسية للدايرة في كل لحظة
+- ٣: The tangent turns, so the velocity changes, and any change of velocity is an acceleration
+المماس بيلف فالسرعة بتتغير، وأي تغير في السرعة المتجهة تسارع
+- ٤: The acceleration is perpendicular to the velocity, at 90°, and points at the axis
+التسارع عمودي على السرعة بزاوية 90 وبيشاور على المحور
+- ٥: It changes the direction only, so the object stays on the circle instead of flying off
+بيغير الاتجاه بس، فالجسم يفضل على الدايرة ومش يطير
+Centripetal acceleration
+التسارع الجاذب نحو المركز
+v²
+r
+السرعة
+نصف
+Passenger feeling pushed outward
+- إحساس الراكب بالدفع للخارج: Inertia: the body tries to keep going straight · the door and seat push it inward, and it resists that push · no outward force acts on it
+قصور ذاتي: الجسم بيحاول يكمل مستقيم · الباب والكرسي بيدفعوه للداخل وهو بيقاوم · مفيش قوة للخارج بتأثر عليه
+A 0.12 m radius at 10 Hz gives a = 4π² × 0.12 × 100 = 473.7 m/s² inward, almost 50 times g. Square the frequency, not the radius.
+نصف قطر 0.12 متر بتردد 10 هرتز بيدي تسارع = 473.7 متر لكل ثانية تربيع للداخل، حوالي 50 ضعف g. ربّع التردد مش نصف القطر.
+٧
+Station 5: the inward force
+- المحطة 5: القوة للداخل: At a fixed radius a ∝ v²: 2v gives 4a, 3v gives 9a and 4v gives 16a.
+عند نصف قطر ثابت التسارع ∝ مربع السرعة: ضعف السرعة يعطي 4 أضعاف، وتلاتة 9، وأربعة 16.
+Centripetal force Fc
+القوة الجاذبة المركزية
+v²
+- r: القوة = الكتلة × التسارع، بالنيوتن، واتجاهها نحو المحور · دي المحصلة نحو الداخل ومش نوع جديد من القوى
+The real interaction
+- التفاعل الحقيقي: The tube holder wall pushes the sample inward (contact) · a whirling string pulls it inward (tension) · the road pushes the tyres inward (static friction)
+جدار حامل الأنبوب بيدفع العينة للداخل (تلامس) · الخيط بيشدها (شد) · الطريق بيدفع الكاوتش (احتكاك سكوني)
+- ١: Draw the real forces first, then find the inward resultant
+ارسم القوى الحقيقية الأول وبعدها أوجد المحصلة للداخل
+٢
+m = 0.020 kg, v = 5.0 m/s, r = 0.10 m
+الكتلة 0.020 كجم والسرعة 5.0 متر لكل ثانية ونصف القطر 0.10 متر
+٣
+(0.020 × 25)
+0.10
+(0.020 × 25)
+0.10
+- ٤: 1,800 rpm gives f = 30 Hz, v = 18.85 m/s, a = 3.55×10³ m/s² and Fc = 88.8 N inward
+1800 لفة كل دقيقة تعطي تردد 30 هرتز وسرعة 18.85 متر لكل ثانية وتسارع 3.55×10³ وقوة 88.8 نيوتن للداخل
+٥
+Square the speed first: 5.0² = 25
+ربّع السرعة الأول: 5.0 تربيع = 25
+Rotor balancing is not cosmetic: a 25 g imbalance at 30 revolutions every second gives about 89 N unopposed, 30 times a second, and that vibration ends in bearing failure and shattered tubes.
+موازنة الروتور مش شكل: اختلال 25 جرام عند 30 لفة كل ثانية بيدي حوالي 89 نيوتن بدون مقاوم، 30 مرة كل ثانية، والاهتزاز ده بينتهي بتلف المحامل وتكسير الأنابيب.
+٨
+Station 6: the exam room
+المحطة 6: غرفة الامتحان
+1
+T
+1
+f
+1
+- الدورة: The two are inverses, in hertz and seconds
+الاتنين معكوسين، بالهرتز والثواني
+rpm
+60
+دقيقة
+60
+Convert revolutions per minute first
+حوّل لفة كل دقيقة الأول
+v = 2πrf
+السرعة = 2π × نصف القطر × التردد
+Path speed, with C = 2πr for one trip
+سرعة المسار، والمحيط = 2πr للفة واحدة
+v²
+r
+السرعة
+نصف
+The inward acceleration in m/s²
+التسارع للداخل بالمتر لكل ثانية تربيع
+v²
+r
+القوة = الكتلة × التسارع
+The inward resultant force in newtons
+القوة المحصلة للداخل بالنيوتن
+٩
+
+### ملخص المحاضرة
+- ١: Lecture 7 is circular motion: the circle, period and frequency, speed on the path, the changing velocity, and the inward force, then the exam room.
+المحاضرة ٧ عن الحركة الدائرية: الدايرة، والدورة والتردد، وسرعة المسار، والسرعة المتجهة المتغيرة، والقوة للداخل، وبعدين غرفة الامتحان.
+- ٢: The period T is the time of one complete revolution and the frequency f is the number of revolutions per second, with f = 1 / T and the unit hertz.
+T
+f
+f = 1 / T
+- ٣: The speed on the path is v = 2 π r / T, so the same period gives a bigger speed on a bigger radius.
+v = 2 π r / T
+- ٤: In circular motion the speed is constant but the velocity changes every instant, because its direction changes; that change in direction is the centripetal acceleration a = v² / r.
+a = v² / r.
+- ٥: The centripetal force is always directed towards the centre, F = m v² / r, and it is the net inward force (tension, friction or gravity) — not a new kind of force.
+F = m v² / r

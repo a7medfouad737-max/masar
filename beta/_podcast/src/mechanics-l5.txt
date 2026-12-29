@@ -1,0 +1,196 @@
+مسار — Lecture 5: Mechanics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Lecture 5 in six stations: what a moment is, the perpendicular distance, the force behind a moment, the couple, and the pivot and the lever, then the exam room. One formula, M = F d⊥, carries the whole lecture, and every station shows where the mark is lost before the six exam questions close it.
+المحاضرة الخامسة في ست محطات: إيه هو العزم، والمسافة العمودية، والقوة من العزم، والزوجان، والارتكاز والعتلة، وبعدها غرفة الامتحان. قانون واحد، العزم = القوة × المسافة العمودية، شايل المحاضرة كلها، وكل محطة بتوضح فين بتضيع الدرجة قبل ما الست أسئلة يقفلوا المحاضرة.
+١
+The route: six stations
+خريطة المحاضرة: ست محطات
+١
+Station 1 — what a moment is
+المحطة 1 — ما هو العزم
+٢
+Station 2 — the perpendicular distance
+المحطة 2 — المسافة العمودية
+٣
+Station 3 — force from a moment
+المحطة 3 — القوة من العزم
+٤
+Station 4 — the couple
+المحطة 4 — الزوجان
+٥
+Station 5 — the pivot and the lever
+المحطة 5 — الارتكاز والعتلة
+٦
+Station 6 — the exam room
+المحطة 6 — غرفة الامتحان
+٢
+What the exam asks first
+الأهم للامتحان
+Weight
+الوزن
+The point it tests
+النقطة اللي بيختبرها
+★★★
+- ★★★: M = F d⊥, with d⊥ perpendicular to the line of action
+العزم = القوة × المسافة العمودية على خط العمل
+★★★
+- ★★★: Counterclockwise is positive, clockwise is negative
+عكس عقارب الساعة موجب، ومعها سالب
+★★☆
+- ★★☆: An angled force: d⊥ = r sin θ or F⊥ = F sin θ
+القوة المائلة: r sin θ أو F sin θ
+★★☆
+- ★★☆: A couple: C = F d with a zero resultant force
+الزوجان: عزم = قوة × مسافة ومحصلة صفر
+★★★
+- ★★★: At equilibrium take moments about the pivot: ΣM = 0
+في الاتزان خد العزوم حول الارتكاز
+★☆☆
+- ★☆☆: ΣF = 0 alone is not equilibrium — the couple must vanish too
+المحصلة صفر لوحدها مش اتزان، لازم العزم كمان يكون صفر
+٣
+Station 1: what a moment is
+- المحطة 1: ما هو العزم: A 30.0 N force perpendicular to a 0.500 m handle: M = +(30.0)(0.500) = +15.0 N·m, counterclockwise.
+قوة 30.0 نيوتن عمودية على ذراع 0.500 متر: العزم = +15.0 نيوتن·متر عكس عقارب الساعة.
+Moment M
+- العزم: M = F × d⊥: the force times the perpendicular distance · the unit is the newton metre, N·m · it is a moment, not work, so never write J
+العزم = القوة × المسافة العمودية · الوحدة نيوتن·متر · عزم مش شغل، فمينفعش نكتب جول
+Perpendicular distance d⊥
+- المسافة العمودية: From the pivot O to the line of action, not along the handle · it is the shortest distance, so it never exceeds r
+من نقطة الارتكاز O لخط عمل القوة، مش على طول الذراع · أقصر مسافة، فمش بتزيد عن r
+Sign convention
+- اتفاقية الإشارة: Counterclockwise is positive and clockwise is negative · the sign comes from the sense of turning, not from the arrow
+عكس عقارب الساعة موجب ومعها سالب · الإشارة من اتجاه الدوران مش من شكل السهم
+- ١: F = 30.0 N upward, acting 0.500 m right of O
+قوة 30.0 نيوتن لفوق على 0.500 متر يمين O
+- ٢: The force is perpendicular to the handle, so d⊥ is the full 0.500 m
+القوة عمودية على الذراع، فالمسافة العمودية = 0.500 متر كاملة
+- ٣: It turns the handle counterclockwise, so the moment is positive
+بتلف الذراع عكس عقارب الساعة، فالعزم موجب
+٤
+MO = +(30.0)(0.500) = +15.0 N·m
+العزم = +15.0 نيوتن·متر
+Quantity
+الكمية
+Unit and conversion
+الوحدة والتحويل
+Distance d
+- المسافة d: metre · 200 mm = 0.200 m, 35.0 cm = 0.350 m
+متر · 200 مم = 0.200 متر، و35.0 سم = 0.350 متر
+Force F
+القوة F
+newton · 1.20 kN = 1200 N
+نيوتن · 1.20 ك.نيوتن = 1200 نيوتن
+Moment M
+العزم M
+newton metre · moment = force × arm
+نيوتن·متر · العزم = قوة × ذراع
+٤
+Station 2: the perpendicular distance
+- المحطة 2: المسافة العمودية: 80.0 N at 30° to a 0.500 m handle: d⊥ = 0.500 sin 30 = 0.250 m, so M = +(80.0)(0.250) = +20.0 N·m.
+قوة 80.0 نيوتن بزاوية 30 على ذراع 0.500 متر: المسافة العمودية = 0.250 متر، فالعزم = +20.0 نيوتن·متر.
+- ١: Drop a perpendicular from O onto the line of action: d⊥ = r sin 30° = (0.500)(0.500) = 0.250 m
+نزّل عمودي من O على خط عمل القوة: المسافة العمودية = 0.250 متر
+- ٢: Or take the perpendicular component F⊥ = 80.0 sin 30° = 40.0 N
+أو خد المركبة العمودية = 40.0 نيوتن
+٣
+M = (80.0)(0.250) = +20.0 N·m either way
+العزم = +20.0 نيوتن·متر في الحالتين
+- ٤: The other component passes through O, so it makes no moment at all
+المركبة التانية بتعدي من O فمبتعملش عزم
+٥
+Station 3: force from a moment
+المحطة 3: القوة من العزم
+١
+M
+d⊥
+العزم
+المسافة
+- ٢: Convert every length to metres first: 200 mm = 0.200 m, 35.0 cm = 0.350 m
+حوّل كل الأطوال للمتر الأول: 200 مم = 0.200 متر، و35.0 سم = 0.350 متر
+- ٣: Write the moment with its sign, then divide
+اكتب العزم بإشارته وبعدها اقسم
+٤
++24.0
+0.400
+24.0
+- 0.400: A downward force on the right of a wrench turns it clockwise, so a 75.0 N force on a 200 mm arm gives MO = −(75.0)(0.200) = −15.0 N·m, that is 15.0 N·m clockwise.
+قوة لتحت على يمين المفتاح بتلفه مع عقارب الساعة، فقوة 75.0 نيوتن على ذراع 200 مم بتدي عزم = −15.0 نيوتن·متر، أي 15.0 مع عقارب الساعة.
+٦
+Station 4: the couple
+المحطة 4: الزوجان
+Couple C
+- الزوجان: Two forces equal in size, opposite in direction, on parallel lines a distance d apart · C = F × d, and its moment is the same about every point
+قوتين متساويتين ومتعاكستين على خطين متوازيين بينهم مسافة d · العزم = القوة × المسافة، وهو واحد حول أي نقطة
+Rotational equilibrium
+- الاتزان الدوراني: ΣM about O = 0 as well as ΣF = 0 · a zero resultant alone is necessary, not sufficient
+مجموع العزوم = صفر بالإضافة للمحصلة = صفر · المحصلة الصفر شرط لازم ومش كافي
+- ١: Two 20.0 N forces, equal and opposite, 0.500 m apart
+قوتين 20.0 نيوتن متساويتين ومتعاكستين والمسافة بينهم 0.500 متر
+- ٢: ΣFy = +20.0 − 20.0 = 0 N, so the resultant is zero
+مجموع القوى الرأسية = صفر، فالمحصلة صفر
+- ٣: C = −(20.0)(0.500) = −10.0 N·m, that is 10.0 N·m clockwise
+عزم الزوجين = −10.0 نيوتن·متر، أي 10.0 مع عقارب الساعة
+- ٤: ΣF = 0 but ΣM ≠ 0, so the body spins in place and is not in equilibrium
+المحصلة صفر لكن العزوم مش صفر، فالجسم بيلف في مكانه ومش في اتزان
+Couples you already use: a steering wheel with two hands, a screwdriver turned by the wrist, and a tap handle where a small force on a small distance still turns it.
+أزواج بتستخدمها كل يوم: طارة العربية بإيدين، والمفك اللي بيلفه رسغك، وحنفية المية اللي قوة صغيرة على مسافة صغيرة بتلفها.
+٧
+Station 5: the pivot and the lever
+- المحطة 5: الارتكاز والعتلة: Moments about the pivot: 0.900 E = 120 × 0.300 = 36.0, so E = 40.0 N, and then ΣFy gives R = 160 N.
+العزوم حول الارتكاز: 0.900 × E = 36.0، فالمجهود = 40.0 نيوتن، وبعدها مجموع القوى بيدي رد الفعل = 160 نيوتن.
+- ١: Pick the pivot: the reaction R acts at O, so its moment arm is zero and it drops out
+اختار نقطة الارتكاز: رد الفعل R بيأثر عند O فذراعه صفر وبيختفي
+٢
+ΣMO = +(0.900)E − (120)(0.300) = 0
+مجموع العزوم حول O = 0.900 × E − 120 × 0.300 = 0
+٣
+- 0.900E = 36.0, so E = 40.0 N: 0.900 × E = 36.0، إذن المجهود = 40.0 نيوتن
+- ٤: Then ΣFy = 0 gives R − 120 − 40.0 = 0, so R = 160 N upward
+وبعدها مجموع القوى يعطي رد الفعل = 160 نيوتن لفوق
+- ٥: Moment equation first, force equation second
+معادلة العزم الأول، وبعدها معادلة القوى
+٨
+Station 6: the exam room
+المحطة 6: غرفة الامتحان
+M = F d⊥
+العزم = القوة × المسافة العمودية
+The moment of a perpendicular force
+عزم قوة عمودية
+M = F r sin θ
+العزم = القوة × الذراع × sin θ
+The moment of an angled force
+عزم قوة مائلة
+M
+d⊥
+العزم
+المسافة
+The force needed for a stated moment
+القوة اللازمة لعزم معين
+C = F d
+عزم الزوجين = القوة × المسافة
+The moment of a couple
+عزم الزوجين
+ΣM about O = 0
+مجموع العزوم = صفر
+Rotational equilibrium
+اتزان العزوم
+ΣF = 0 and ΣM = 0
+المحصلة = صفر والعزوم = صفر
+Full static equilibrium
+الاتزان الكامل
+٩
+
+### ملخص المحاضرة
+- ١: Lecture 5 is moments: what a moment is, the perpendicular distance, finding a force from a moment, the couple, the pivot and the lever, then the exam room.
+المحاضرة ٥ عن العزم: إيه هو العزم، والمسافة العمودية، وإيجاد القوة من العزم، والزوجان، والارتكاز والعتلة، وبعدين غرفة الامتحان.
+- ٢: The moment of a force about a point is the force times the perpendicular distance from the point to the line of action (M = F d), and it is measured in newton metres.
+M = F d)
+- ٣: Use the perpendicular distance, not the distance along the force: if the force is at an angle, take the perpendicular component or the perpendicular distance.
+استخدم المسافة العمودية مش المسافة على امتداد القوة: لو القوة مايلة، خد المركبة العمودية أو المسافة العمودية.
+- ٤: A couple is two equal, opposite and parallel forces whose lines of action are apart; its moment is one force times the distance between them, and it produces rotation without translation.
+الزوجان قوتان متساويتان ومتعاكستان ومتوازيتان وخطي عملهما متباعدين؛ عزمهما = قوة × المسافة بينهما، وبيدوّروا الجسم من غير إزاحة.
+- ٥: The lever: equilibrium of moments means the sum of clockwise moments equals the sum of anticlockwise moments about the pivot.
+العتلة: اتزان العزوم معناه مجموع العزوم في اتجاه عقارب الساعة = مجموع العزوم في الاتجاه المضاد حول نقطة الارتكاز.

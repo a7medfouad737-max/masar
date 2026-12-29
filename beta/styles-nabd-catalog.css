@@ -1,0 +1,31 @@
+/* مسار · «نبض» — شاشة المواد */
+html[data-look="nabd"] body[data-page="catalog"] { background:#F6F5FB !important; font-family:'Tajawal','IBM Plex Sans Arabic',system-ui,sans-serif; }
+html[data-look="nabd"] body[data-page="catalog"] #chrome .hdr,
+html[data-look="nabd"] body[data-page="catalog"] #dock { display:none !important; }
+html[data-look="nabd"] body[data-page="catalog"] .wrap { padding:0 20px 100px !important; max-width:none !important; }
+html[data-look="nabd"] body[data-page="catalog"] .ask-fab { bottom:96px !important; }
+html[data-look="nabd"] .nc{padding-top:20px}
+html[data-look="nabd"] .nc-head{display:flex;align-items:baseline;justify-content:space-between;margin:0 2px 12px}
+html[data-look="nabd"] .nc-head h2{font-size:27px;font-weight:700;letter-spacing:-.02em;margin:0;color:#14142B}
+html[data-look="nabd"] .nc-head span{font-size:12px;color:#2C3790;font-weight:600}
+html[data-look="nabd"] .nc-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+html[data-look="nabd"] .nc-card{background:#fff;border:1px solid #E7E5F2;border-radius:19px;padding:14px;box-shadow:0 8px 18px rgba(30,20,80,.05);text-decoration:none;color:inherit;display:block}
+html[data-look="nabd"] .nc-top{display:flex;align-items:center;gap:7px;margin-bottom:6px}
+html[data-look="nabd"] .nc-dot{width:9px;height:9px;border-radius:50%;flex:none}
+html[data-look="nabd"] .nc-top b{font-size:13px;font-weight:600;line-height:1.4;color:#14142B}
+html[data-look="nabd"] .nc-st{margin-inline-start:auto;font-size:10px;font-weight:600;color:#9A6B00;background:#FFF6E0;border-radius:999px;padding:4px 8px;flex:none}
+html[data-look="nabd"] .nc-st.ok{color:#0A8F6B;background:#E8F9F3}
+html[data-look="nabd"] .nc-st.go{color:#2C3790;background:#F2F0FF}
+html[data-look="nabd"] .nc-meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+html[data-look="nabd"] .nc-meta span{font-size:10.5px;color:#74748F;background:#F6F5FB;border-radius:7px;padding:3px 7px}
+html[data-look="nabd"] .nc-bar{height:5px;border-radius:99px;background:#F0EFF8;overflow:hidden}
+html[data-look="nabd"] .nc-bar i{display:block;height:100%;border-radius:99px}
+html[data-look="nabd"] .nc-pct{font-size:10.5px;color:#74748F;margin-top:7px}
+html[data-look="nabd"] .nc-all{margin:16px 0 0;text-align:center}
+html[data-look="nabd"] .nc-all a{font-size:12.5px;font-weight:600;color:#2C3790;text-decoration:none}
+
+html[data-look="nabd"] .nc-pct{direction:rtl}
+html[data-look="nabd"] .nc-pct span{display:inline-block;direction:ltr;unicode-bidi:isolate}
+html[data-look="nabd"] .nc-meta .nc-done{color:#3E9B5A;font-weight:800}
+html[data-look="nabd"] .nc-all{margin-bottom:0!important}
+html[data-look="nabd"] .wrap{min-height:0!important;padding-bottom:104px!important}

@@ -1,0 +1,142 @@
+مسار — Lecture 8: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Immunity Fest: occupational health and vaccination for healthcare workers. What occupational health protects, how safety differs from health, the five hazard types, why vaccinate and the vaccination program steps, hepatitis B and COVID-19, tetanus with its clean-ten dirty-five rule, influenza, and hepatitis A with typhoid.
+مهرجان المناعة: الصحة المهنية والتطعيم للعاملين الصحيين. الصحة المهنية بتحمي إيه، والفرق بين السلامة والصحة، وأنواع المخاطر الخمسة، وليه نطعّم وخطوات برنامج التطعيم، والتهاب الكبد ب وكوفيد، والتيتانوس بقاعدة النظيف عشرة والملوث خمسة، والإنفلونزا، والتهاب الكبد أ والتيفويد.
+- ١: Stage 1: occupational health and its hazards
+المسرح 1: الصحة المهنية ومخاطرها
+Occupational safety prevents accidents and injuries through PPE, guards and safe procedures, while occupational health protects against diseases and hazards; safety protects you today and health protects your future.
+السلامة المهنية بتمنع الحوادث والإصابات عن طريق مهمات الوقاية والحواجز والإجراءات الآمنة، أما الصحة المهنية فبتحمي من الأمراض والمخاطر؛ السلامة بتحميك النهاردة والصحة بتحمي مستقبلك.
+Occupational health
+- الصحة المهنية: Protecting healthcare workers from work-related injuries, infections and health risks
+حماية العاملين الصحيين من الإصابات والعدوى والمخاطر الصحية المرتبطة بالعمل
+The main objectives
+- الأهداف الرئيسية: Prevent occupational diseases and work-related injuries, identify and control workplace hazards, and ensure safe working conditions
+منع الأمراض المهنية والإصابات المرتبطة بالعمل، وتحديد مخاطر مكان العمل والسيطرة عليها، وضمان ظروف عمل آمنة
+Occupational safety
+السلامة المهنية
+Occupational health
+الصحة المهنية
+Prevents accidents and injuries
+تمنع الحوادث والإصابات
+Protects from diseases and hazards
+تحمي من الأمراض والمخاطر
+PPE, guards, safe procedures
+معدات الوقاية والحواجز والإجراءات الآمنة
+Vaccination, screening, health surveillance
+التطعيم والفحص والمراقبة الصحية
+Protects you today
+تحميك اليوم
+Protects your future
+تحمي مستقبلك
+1. Biological
+- 1. حيوية: Bloodborne pathogens such as HIV, hepatitis B and C; airborne and droplet infections such as TB and influenza; needlestick and sharps injuries
+مسببات أمراض الدم زي HIV والتهاب الكبد ب وسي؛ والعدوى الهوائية والرذاذية زي السل والإنفلونزا؛ وإصابات الإبر والأدوات الحادة
+2. Chemical
+- 2. كيميائية: Disinfectants and cleaning agents, antineoplastic drugs, anaesthetic gases, latex allergens
+المطهرات ومواد التنظيف، وأدوية الأورام، وغازات التخدير، ومسببات حساسية اللاتكس
+3. Physical
+- 3. فيزيائية: Radiation from imaging equipment, noise from alarms, temperature extremes, slips, trips and falls, poor lighting, confined spaces
+الإشعاع من أجهزة التصوير، وضجيج الأجهزة والإنذارات، والحرارة الشديدة، والانزلاق والتعثر والسقوط، وضعف الإضاءة، والأماكن الضيقة
+4. Ergonomic
+- 4. بيئة العمل والحركة: Patient handling, repositioning and transfers, repetitive tasks, and musculoskeletal injuries of the back, neck and shoulders
+التعامل مع المرضى وتغيير أوضاعهم ونقلهم، والمهام المتكررة، وإصابات العضلات والعظام في الظهر والرقبة والكتفين
+5. Psychosocial
+- 5. نفسية اجتماعية: Workplace violence from patients and visitors, bullying and harassment, moral distress, burnout and vicarious trauma
+العنف في العمل من المرضى والزوار، والتنمر والمضايقة، والضيق الأخلاقي، والاحتراق الوظيفي، والصدمة بالنيابة
+٢
+Stage 2: why vaccinate
+المسرح 2: ليه نطعّم
+The goals
+- الأهداف: Prevent occupationally acquired infections, reduce disease transmission among workers, protect susceptible workers and the public, reduce absence and healthcare costs, and improve workplace safety
+منع العدوى المكتسبة من العمل، وتقليل انتقال المرض بين العاملين، وحماية العاملين المعرضين والجمهور، وتقليل الغياب والتكاليف، وتحسين سلامة مكان العمل
+The proof
+- الدليل: Polio fell from 234,240 cases to 0, measles from 1,004,272 to 20,241, and in the U.S. diphtheria, measles, mumps and polio dropped more than 99 percent
+شلل الأطفال نزل من 234,240 حالة لصفر، والحصبة من 1,004,272 لـ20,241، وفي أمريكا الدفتيريا والحصبة والنكاف وشلل الأطفال انخفضوا أكتر من 99 بالمئة
+The program, steps 1 to 4
+- البرنامج، من 1 لـ4: Assess occupational exposure risks, review workers' vaccination history, identify the required vaccines, and give them on the recommended schedule
+تقييم مخاطر التعرض المهنية، ومراجعة سجل تطعيم العاملين، وتحديد اللقاحات المطلوبة، وإعطاؤها وفق الجدول الموصى به
+The program, steps 5 to 7
+- البرنامج، من 5 لـ7: Keep vaccination records, monitor adverse reactions, and give follow-up doses and boosters when needed
+توثيق السجلات، ومراقبة الآثار الجانبية، وإعطاء جرعات المتابعة والمنشطة عند الحاجة
+Recommended vaccines
+- اللقاحات الموصى بها: Hepatitis B for blood and body fluid exposure, tetanus for wounds and soil, influenza for healthcare workers, COVID-19 by national recommendations, plus hepatitis A and typhoid for some workers
+التهاب الكبد ب للتعرض للدم وسوائل الجسم، والتيتانوس للجروح والتربة، والإنفلونزا للعاملين الصحيين، وكوفيد حسب التوصيات الوطنية، وأيضا التهاب الكبد أ والتيفويد لبعض العاملين
+٣
+Stage 3: hepatitis B and COVID-19
+المسرح 3: التهاب الكبد ب وكوفيد
+Injectable hepatitis B vaccine
+- لقاح التهاب الكبد ب بالحقن: Intramuscular or subcutaneous injection with no delivery carrier, needing trained personnel; the aluminium hydroxide adjuvant may cause swelling or an abscess, and it gives a systemic response
+حقن في العضل أو تحت الجلد بدون ناقل ويحتاج كوادر مدربة؛ ومساعد هيدروكسيد الألومنيوم قد يسبب تورماً أو خراجاً، وبيعطي استجابة جهازية
+Nasal mucosal vaccine
+- اللقاح الأنفي المخاطي: Given as a nasal spray, so it needs no needle and is easier to give
+بيتعطى كبخاخ أنفي، فمش محتاج إبرة وأسهل في الإعطاء
+Intestinal mucosal vaccine
+اللقاح المعوي المخاطي
+Targets the mucosa of the gut
+بيستهدف الغشاء المخاطي للأمعاء
+COVID-19 side effects
+- أعراض كوفيد الجانبية: Pain where you got the injection, fatigue, headache, muscle aches and fever
+ألم مكان الحقن، وتعب، وصداع، وألم عضلي، وحمى
+٤
+Stage 4: tetanus
+المسرح 4: التيتانوس
+What it is
+- إيه هو: A serious bacterial infection caused by Clostridium tetani, whose toxin affects the nervous system and causes painful muscle stiffness and spasms
+عدوى بكتيرية خطيرة تسببها كلوستريديوم تيتاني، وسمها بيأثر على الجهاز العصبي ويسبب تيبساً وتشنجات مؤلمة
+Risk factors
+- عوامل الخطر: Not fully vaccinated, older age, a contaminated wound, poor hygiene, a weak immune system
+عدم اكتمال التطعيم، وكبر السن، وجرح ملوث، وسوء النظافة، وضعف المناعة
+When to seek care
+- امتى تطلب رعاية: A wound with no up-to-date vaccine, or jaw stiffness and muscle spasms
+جرح بدون تطعيم محدث، أو تيبس في الفك وتشنجات عضلية
+Clean ten, dirty five
+- النظيف عشرة والملوث خمسة: Fully immunized with a clean minor wound: no vaccine if the last dose was within 10 years. A dirty or major tetanus-prone wound: no vaccine if the last dose was within 5 years
+محصن بالكامل وجرح نظيف صغير: لا لقاح لو آخر جرعة خلال 10 سنين. جرح ملوث أو كبير: لا لقاح لو آخر جرعة خلال 5 سنين
+Not immunized or unknown
+- غير محصن أو غير معروف: Under three doses or unknown status: the vaccine is needed for all wounds, clean or dirty
+أقل من تلات جرعات أو الحالة غير معروفة: اللقاح مطلوب لكل الجروح نظيفة أو ملوثة
+- ٥: Stage 5: influenza, hepatitis A and typhoid
+المسرح 5: الإنفلونزا والتهاب الكبد أ والتيفويد
+Who gets the flu vaccine
+- مين ياخد لقاح الإنفلونزا: Everyone aged 6 months and above, older adults 65 and over, pregnant women, people with chronic diseases, healthcare workers and caregivers, children and the immunocompromised
+كل من عمره 6 شهور فأكثر، وكبار السن 65 وأكثر، والحوامل، وأصحاب الأمراض المزمنة، والعاملون الصحيون ومقدمو الرعاية، والأطفال وضعاف المناعة
+When and why
+- امتى وليه: Once every year, ideally before the season, with about two weeks for protection to build; it lowers the chance of influenza and severe disease and reduces spread in families
+مرة كل سنة، ويفضل قبل الموسم، والحماية بتتكون في نحو أسبوعين؛ بيقلل فرصة الإصابة والمرض الشديد والانتشار في العائلات
+A flu shot fact
+- حقيقة عن لقاح الإنفلونزا: It cannot cause influenza, but mild fever or soreness can happen
+مش بيسبب الإنفلونزا، لكن ممكن تحصل حمى خفيفة أو ألم
+Hepatitis A and typhoid
+- التهاب الكبد أ والتيفويد: Hepatitis A for workers exposed to contaminated food or sewage, and typhoid for workers with specific occupational or environmental exposure
+التهاب الكبد أ للعاملين المعرضين لطعام ملوث أو مياه صرف، والتيفويد لمن عنده تعرض مهني أو بيئي معين
+Eight ways to prevent hepatitis A
+تمان طرق للوقاية من التهاب الكبد أ
+Vaccine, washing fruits and vegetables, cooked food, care with prescription drugs, clean dishes, short nails, hand washing, and clean drinking water
+اللقاح، وغسل الفواكه والخضروات، والطعام المطبوخ، والانتباه للأدوية الموصوفة، وأطباق نظيفة، وقص الأظافر، وغسل اليدين، وماء شرب نظيف
+Two immune paths after typhoid vaccine
+مساران مناعيان بعد لقاح التيفويد
+Adaptive immune cells proliferate and give specific memory, while innate immune cells trained by epigenetic changes give non-specific memory that defends against many pathogens
+خلايا المناعة التكيفية بتتكاثر وبتدي ذاكرة نوعية، وخلايا المناعة الفطرية المدربة بتغيرات فوق جينية بتدي ذاكرة غير نوعية بتدافع ضد مسببات كتير
+٦
+
+### ملخص المحاضرة
+- ١: Occupational health protects healthcare workers from work-related injuries, infections and health hazards.
+الصحة المهنية بتحمي العاملين الصحيين من الإصابات والعدوى والمخاطر المرتبطة بالشغل.
+- ٢: Five hazard groups: biological, chemical, physical, ergonomic and psychosocial.
+خمس مجموعات: بيولوجية، وكيميائية، وفيزيائية، وهندسية، ونفسية-اجتماعية.
+- ٣: Biological: bloodborne pathogens (HIV, hepatitis B and C), airborne and droplet infections (TB, influenza), and needlestick injuries.
+HIV
+B
+C
+- ٤: Chemical: disinfectants and cleaning agents, cytotoxic drugs, anaesthetic gases and latex allergy.
+الكيميائية: المطهرات ومواد التنظيف، وأدوية الأورام، وغازات التخدير، وحساسية اللاتكس.
+- ٥: Physical: radiation, noise, heat, slips and falls, poor lighting; ergonomic: patient handling, repetitive tasks and back, neck and shoulder injuries.
+الفيزيائية: إشعاع وضجيج وحرارة وانزلاق وسقوط وإضاءة ضعيفة؛ والهندسية: التعامل مع المرضى والمهام المتكررة وإصابات الظهر والرقبة.
+- ٦: Psychosocial: workplace violence from patients and visitors, bullying, moral distress and burnout.
+النفسية-اجتماعية: عنف المرضى والزوار، والتنمر، والضيق الأخلاقي، والاحتراق الوظيفي.
+- ٧: Vaccination prevents work-acquired infection, reduces transmission, protects workers and the public and cuts absenteeism; the programme runs from risk assessment to records, side-effect monitoring and boosters.
+التطعيم بيمنع العدوى المكتسبة من العمل، وبيقلل الانتقال، وبيحمي العاملين والجمهور، وبيقلل الغياب؛ والبرنامج من تقييم المخاطر للسجلات ومتابعة الآثار والجرعات المنشطة.
+- ٨: Recommended vaccines for healthcare workers: hepatitis B, tetanus, influenza and COVID-19 per national guidance.
+B

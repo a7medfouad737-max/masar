@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script src="looks.js?v=4"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<meta name="color-scheme" content="light only">
+<title>نقاط ضعفك · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="exams.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<link rel="stylesheet" href="nabd-chrome.css?v=1">
+<link rel="stylesheet" href="styles-nabd-shell.css?v=1">
+<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
+<style>
+  :root{--line:#E7E5F2;--ink:#1B1B33;--muted:#8C8CA8;--brand:#2C3790}
+  body[data-page="weak"]{background:#F6F5FB}
+  .wk-head{padding:4px 2px 8px}
+  .wk-back{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);text-decoration:none;margin-bottom:8px}
+  .wk-h1{font-size:22px;font-weight:800;margin:2px 0 6px;color:var(--ink)}
+  .wk-sub{font-size:12px;color:var(--muted);line-height:1.8;margin:0 0 12px}
+  .wk-h2{display:flex;align-items:baseline;justify-content:space-between;margin:16px 2px 8px}
+  .wk-h2 b{font-size:14.5px;font-weight:800;color:var(--ink)}
+  .wk-h2 span{font-size:11px;color:var(--brand);font-weight:700}
+  .wk-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:13px 14px;margin-bottom:10px;box-shadow:0 8px 18px rgba(30,20,80,.05)}
+  .wk-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #F3F1FA}
+  .wk-row:first-of-type{border-top:0}
+  .wk-n{flex:none;width:24px;height:24px;border-radius:9px;background:#FDEDEB;color:#C0442F;font-size:11.5px;font-weight:800;display:grid;place-items:center}
+  .wk-t{flex:1;min-width:0}
+  .wk-t b{display:block;font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .wk-t span{display:block;font-size:10.5px;color:var(--muted);margin-top:2px}
+  .wk-go{flex:none;font-size:11px;font-weight:800;color:#2C3790;text-decoration:none;background:#F1EFFF;border-radius:999px;padding:6px 10px}
+  .wk-bar{height:5px;border-radius:99px;background:#F0EFF8;overflow:hidden;margin-top:6px}
+  .wk-bar i{display:block;height:100%;border-radius:99px;background:#E2574C}
+  .wk-top{background:#23235B;color:#fff;border-radius:20px;padding:14px;margin-bottom:10px}
+  .wk-top h3{margin:0 0 8px;font-size:13px;font-weight:800;opacity:.9}
+  .wk-top a{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:12.5px;font-weight:700;padding:7px 0;border-top:1px solid rgba(255,255,255,.14)}
+  .wk-top a:first-of-type{border-top:0}
+  .wk-top a span{opacity:.75;font-size:11px;font-weight:600;margin-inline-start:auto}
+  .wk-empty{background:#fff;border:1px dashed var(--line);border-radius:18px;padding:18px;text-align:center;font-size:12px;color:var(--muted);line-height:1.9}
+
+  /* مساحة تحت المحتوى للبار السفلي، وزنار «اسأل مسار» صغير على الجنب زي باقي الموقع */
+  html[data-look="nabd"] .wrap{padding-bottom:220px}
+  html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;width:54px!important;height:54px!important;padding:0!important;border-radius:50%!important;font-size:0!important;overflow:hidden!important;justify-content:center!important;background:#fff!important;border:1px solid #E6E1F7!important;box-shadow:0 8px 20px rgba(30,20,80,.14)!important}
+  html[data-look="nabd"] .ask-fab svg{width:20px!important;height:20px!important}
+  html[data-look="nabd"] .ask-fab::after{content:"؟";font-size:24px!important;font-weight:800;color:#2C3790}
+  html[data-look="nabd"] .ask-fab b{display:none!important}
+
+</style>
+<link rel="stylesheet" href="silk-fonts.css?v=1">
+<link rel="stylesheet" href="silk.css?v=55">
+<script src="silk.js?v=34" defer></script>
+</head>
+<body data-page="weak">
+<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
+<div class="wrap">
+  <section id="whead"></section>
+  <section id="wbody"></section>
+</div>
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=99"></script>
+<script src="qbank.js?v=1"></script>
+<script src="suborder.js?v=1"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=12"></script>
+<script src="ask-key.js?v=1"></script>
+<script src="app-c.js?v=89"></script>
+<script src="nabd-chrome.js?v=11"></script>
+<script src="nabd-shell.js?v=1"></script>
+<script src="weak.js?v=3"></script>
+</body>
+</html>

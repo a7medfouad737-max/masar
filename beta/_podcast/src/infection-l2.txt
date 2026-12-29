@@ -1,0 +1,131 @@
+مسار — Lecture 2: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Deep dive into standard precautions: the measures that apply to every patient whether or not infection is known. Hand hygiene and its moments, PPE and its principles, respiratory hygiene and safe injections, the cleaning-disinfection-sterilisation ladder with its sterilisation chart, and blood, body fluids and waste.
+غوص في الاحتياطات القياسية: الإجراءات اللي بتتطبق على كل مريض سواء العدوى معروفة أو مش معروفة. نظافة اليدين ولحظاتها، ومعدات الوقاية ومبادئها، ونظافة التنفس والحقن الآمن، وسلّم التنظيف والتطهير والتعقيم بجدول التعقيم، والدم وسوائل الجسم والمخلفات.
+- ١: Stop 1: standard precautions and hand hygiene
+المحطة 1: الاحتياطات القياسية ونظافة اليدين
+Standard precautions: hand hygiene, personal protective equipment, safe handling of medical equipment and sharps, and environmental cleaning.
+الاحتياطات القياسية: نظافة الإيدين، ومهمات الوقاية الشخصية، والتعامل الآمن مع الأدوات والأدوات الحادة، وتنظيف البيئة.
+Standard precautions
+- الاحتياطات القياسية: The basic infection prevention measures that apply to ALL patients, whether or not infection is known or suspected
+إجراءات منع العدوى الأساسية اللي بتتطبق على كل المرضى، سواء العدوى معروفة أو مشتبه بها أو لا
+The four pillars
+- الأعمدة الأربعة: Hand hygiene · PPE · safe handling of medical equipment · environmental cleaning
+نظافة اليدين · معدات الوقاية · التعامل الآمن مع الأدوات · نظافة البيئة
+The main components
+- المكونات الرئيسية: Hand hygiene, PPE, respiratory hygiene, safe injection practices and sharps safety, cleaning and disinfection, and waste management
+نظافة اليدين، ومعدات الوقاية، ونظافة التنفس، والحقن الآمن والأدوات الحادة، والتنظيف والتطهير، وإدارة المخلفات
+Hand hygiene
+- نظافة اليدين: Cleaning the hands to remove or kill microorganisms: one of the most important measures against spread
+تنظيف اليدين لإزالة أو قتل الميكروبات: من أهم الإجراءات ضد الانتشار
+١
+Before and after contact with a patient
+قبل وبعد ملامسة المريض
+٢
+Before a clean or aseptic procedure
+قبل إجراء نظيف أو معقم
+٣
+After contact with blood or body fluids
+بعد ملامسة الدم أو سوائل الجسم
+- ٤: After contact with the patient's surroundings
+بعد ملامسة محيط المريض
+Alcohol-based hand rub
+- معقم اليدين الكحولي: Preferred when the hands are not visibly dirty
+الأفضل لما اليدين مش متسختين بشكل واضح
+Soap and water
+- الماء والصابون: Wet, soap, rub palms, backs, between fingers and under nails, then rinse and dry
+بلل، وصابون، وافرك الراحتين والظهر وبين الأصابع وتحت الأظافر، ثم اشطف وجفف
+٢
+Stop 2: PPE
+المحطة 2: معدات الوقاية
+PPE
+- معدات الوقاية الشخصية: Clothing or equipment worn to protect healthcare workers, laboratory staff and patients from exposure
+ملابس أو معدات بتُلبس لحماية العاملين بالرعاية والمختبرات والمرضى من التعرض
+Gloves and masks
+- القفازات والكمامات: Gloves protect the hands from blood, body fluids, microorganisms and contaminated material; masks protect the mouth and nose
+القفازات بتحمي اليدين من الدم والسوائل والميكروبات والمواد الملوثة، والكمامة بتحمي الفم والأنف
+Eye and face protection
+- حماية العين والوجه: Safety glasses or goggles protect the eyes from splashes and droplets; face shields protect the face and eyes together
+النظارات الواقية بتحمي العين من التناثر والرذاذ، وواقي الوجه بيحمي الوجه والعينين مع بعض
+The full kit
+- الطقم الكامل: Cap, eye protection, mask or respirator, gown or apron, gloves, and boots or shoe covers
+غطاء رأس، وحماية عين، وكمامة أو كمامة تنفسية، ومعطف أو مريلة، وقفازات، وحذاء أو أغطية حذاء
+- ١: Select the PPE according to the risk of exposure
+اختر المعدات حسب خطر التعرض
+٢
+Put it on correctly before exposure
+ارتدها بشكل صحيح قبل التعرض
+- ٣: Avoid touching the outer surface while removing it
+تجنب لمس السطح الخارجي أثناء الخلع
+- ٤: Remove it carefully and perform hand hygiene after
+اخلعها بعناية ونظّف يديك بعدها
+- ٣: Stop 3: respiratory hygiene and safe injections
+المحطة 3: نظافة التنفس والحقن الآمن
+Respiratory hygiene
+- نظافة الجهاز التنفسي: Cover the mouth and nose when coughing or sneezing, with a tissue or the bent elbow, put the tissue in the bin, then decontaminate the hands
+غطِّ الفم والأنف عند الكحة أو العطس بمنديل أو بثنية الكوع، وارمِ المنديل في السلة، ثم نظّف يديك
+Safe injection: do
+- الحقن الآمن: افعل: Prepare each injection in a clean dedicated area, and use a new sterile syringe and needle for every injection
+جهّز كل حقنة في منطقة نظيفة مخصصة، واستخدم سرنجة وإبرة معقمتين جديدتين لكل حقنة
+Safe injection: do not
+- الحقن الآمن: لا تفعل: Do not give an injection when the oral route is appropriate, and never re-use syringes or needles
+متعطيش حقنة لما الفموي مناسب، ومتعد استخدام السرنجات أو الإبر
+- ٤: Stop 4: cleaning, disinfection, sterilisation
+المحطة 4: التنظيف والتطهير والتعقيم
+Cleaning
+- التنظيف: Removes dirt and organic matter from equipment and surfaces
+بيزيل الأوساخ والمواد العضوية من الأدوات والأسطح
+Sanitisation
+- التطهير الصحي: Reduces the number of bacteria in a specific period of time
+بيقلل عدد البكتيريا في مدة محددة
+Disinfection
+- التطهير: Kills many or most pathogenic microorganisms, but not always all of them and not the spores
+بيقتل معظم الميكروبات الممرضة، لكن مش دايماً كلها ولا الجراثيم المتبوغة
+Sterilisation
+- التعقيم: Destroys or eliminates ALL forms of microbial life, including bacterial spores: the deepest clean
+بيدمّر أو بيزيل كل أشكال الحياة الميكروبية، بما فيها الجراثيم المتبوغة: أعمق نظافة
+Method
+الطريقة
+Conditions
+الشروط
+Moist heat (autoclave)
+حرارة رطبة (أوتوكلاف)
+121 °C for 15 minutes, kills spores
+121 درجة لمدة 15 دقيقة، بتقتل الجراثيم المتبوغة
+Dry heat (hot air oven)
+حرارة جافة (فرن هوائي)
+160 to 170 °C for 2 hours
+160 لـ170 درجة لمدة ساعتين
+٥
+Stop 5: blood, body fluids and waste
+المحطة 5: الدم والسوائل والمخلفات
+The rule
+- القاعدة: Treat blood and certain body fluids as potentially infectious, and gear up before contact
+تعامل مع الدم وسوائل معينة كأنها معدية محتملة، وارتدِ معداتك قبل التعامل
+Body fluids
+- سوائل الجسم: Blood, saliva, sweat, tears, urine, stool and others
+الدم واللعاب والعرق والدموع والبول والبراز وغيرها
+Waste management
+- إدارة المخلفات: Healthcare and laboratory waste must be segregated, handled, transported, treated and disposed of properly to prevent infection and environmental contamination
+مخلفات الرعاية والمعامل لازم تتفرز وتُتعامل وتُنقل وتُعالج وتُتخلص منها بشكل صحيح لمنع العدوى والتلوث البيئي
+٦
+
+### ملخص المحاضرة
+- ١: Standard precautions apply to every patient, whether the infection is known, suspected or neither.
+الاحتياطات القياسية بتتطبق على كل مريض، سواء العدوى معروفة أو مشتبه فيها أو لا.
+- ٢: The four pillars: hand hygiene, PPE, safe handling of equipment, and environmental cleanliness.
+الأربع ركائز: نظافة اليدين، ومعدات الوقاية، والتعامل الآمن مع الأدوات، ونظافة البيئة.
+- ٣: Alcohol-based hand rub is preferred when hands are not visibly soiled; soap and water when they are.
+فرك اليدين بالكحول أفضل لما الإيد مش متسخة بوضوح، والصابون والمية لما تكون متسخة.
+- ٤: PPE: gloves, mask, eye and face protection, gown or apron, head cover, and shoes or shoe covers.
+معدات الوقاية: قفازات وكمامة وحماية للعين والوجه، ومعطف أو مريلة، وغطاء رأس، وحذاء أو أغطية حذاء.
+- ٥: Respiratory hygiene: cover the mouth and nose with a tissue or the elbow, discard the tissue, then clean your hands.
+نظافة التنفس: غطّ الفم والأنف بمنديل أو بثنية الكوع، وارمِ المنديل، وبعدها نظّف يديك.
+- ٦: Safe injection: a sterile needle and syringe for every injection, and never reuse them.
+الحقن الآمن: سرنجة وإبرة معقمة جديدة لكل حقنة، وممنوع إعادة الاستخدام.
+- ٧: Cleaning removes soil and organic matter, disinfection kills most pathogens, and sterilisation destroys all microbial life including spores.
+التنظيف بيشيل الأوساخ، والتطهير بيقتل معظم الميكروبات الممرضة، والتعقيم بيدمّر كل أشكال الحياة الميكروبية بما فيها الجراثيم المتبوغة.
+- ٨: Rule: treat blood and body fluids as potentially infectious, and put on your PPE before handling them.
+القاعدة: تعامل مع الدم وسوائل الجسم كأنها معدية محتملة، وارتدِ معداتك قبل التعامل.

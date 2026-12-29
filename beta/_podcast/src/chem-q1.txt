@@ -1,0 +1,801 @@
+مسار — Answer Reef
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+The Answer Reef: every question of the sheet solved from the four section decks. 34 multiple choice, 9 “how do you distinguish between” pairs and 2 calculation problems. Each card keeps its options and hides the answer until you tap it, so you can try first and compare after.
+شعاب الحلول: كل أسئلة الشيت محلولة من شرح الأربع سكاشن. 34 سؤال اختيار و9 أسئلة تفرقة ومسألتين حساب. كل كارت فيه اختياراته والإجابة مخفية لحد ما تضغط عليه، فجرّب الأول وقارن بعدها.
+١
+How this sheet works
+الشيت بيشتغل إزاي
+- ١: Read the question and choose your answer before tapping
+اقرأ السؤال واختار إجابتك قبل ما تضغط
+- ٢: Tap the card to open the answer with its reason
+اضغط على الكارت تفتح الإجابة وسببها
+- ٣: The green option is the correct one in the source deck
+الاختيار الأخضر هو الصح في الملف
+- ٤: Work through the calculation problems with a pen, step by step
+حل المسائل بالقلم خطوة خطوة
+- ٢: Part 1 · MCQ: carbohydrates and their tests
+الجزء 1 · اختيار: الكربوهيدرات واختباراتها
+- Q1: All disaccharides are reducing agents except
+كل السكريات الثنائية عوامل مختزلة ما عدا
+A
+Lactose
+لاكتوز
+B
+Maltose
+مالتوز
+C
+Sucrose
+- سكروز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Sucrose: Sucrose is the only non-reducing sugar: it is not oxidised, so no coloured precipitate.
+السكروز هو السكر الوحيد غير المختزل، مبيتأكسدش فمش بيدّي راسب ملوّن.
+Q2
+Sucrose is made up of
+السكروز بيتكوّن من
+A
+Glucose + fructose
+جلوكوز + فركتوز
+B
+Galactose + glucose
+جالاكتوز + جلوكوز
+C
+Glucose + glucose
+- جلوكوز + جلوكوز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+A · Glucose + fructose
+Sucrose = glucose + fructose.
+سكروز = جلوكوز + فركتوز.
+Q3
+Lactose is made up of
+اللاكتوز بيتكوّن من
+A
+Glucose + fructose
+جلوكوز + فركتوز
+B
+Galactose + glucose
+جالاكتوز + جلوكوز
+C
+Glucose + glucose
+- جلوكوز + جلوكوز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Galactose + glucose
+Lactose = glucose + galactose.
+لاكتوز = جلوكوز + جالاكتوز.
+Q4
+Maltose is made up of
+المالتوز بيتكوّن من
+A
+Glucose + fructose
+جلوكوز + فركتوز
+B
+Galactose + glucose
+جالاكتوز + جلوكوز
+C
+Glucose + glucose
+- جلوكوز + جلوكوز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · Glucose + glucose
+Maltose is two glucose units.
+مالتوز = وحدتين جلوكوز.
+- Q5: Molish test is used as an identification test for
+اختبار موليش بيستخدم كاختبار تعرّف على
+A
+Carbohydrates
+كربوهيدرات
+B
+Proteins
+بروتينات
+C
+Lipids
+- دهون: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Carbohydrates: Molish is the general test for carbohydrates; a violet ring is positive.
+موليش هو الاختبار العام للكربوهيدرات، والحلقة البنفسجية معناها موجب.
+- Q6: In Molish test a violet ring appears. This indicates the presence of
+في اختبار موليش ظهرت حلقة بنفسجية. ده معناه وجود
+A
+Carbohydrates
+كربوهيدرات
+B
+Proteins
+بروتينات
+C
+Lipids
+- دهون: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Carbohydrates: The violet ring is the positive stamp of Molish.
+الحلقة البنفسجية علامة موجب في موليش.
+- Q7: In Molish test the result is negative. This indicates that the unknown is
+نتيجة موليش سالبة. ده معناه إن المجهول
+A
+Carbohydrates
+كربوهيدرات
+B
+Proteins
+بروتينات
+C
+Sucrose
+- سكروز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Proteins: No violet ring = not a carbohydrate, and sucrose is a carbohydrate.
+مفيش حلقة = مش كربوهيدرات، والسكروز كربوهيدرات.
+- Q8: If the result of the iodine test is blue, the unknown is
+لو نتيجة اختبار اليود أزرق، يبقى المجهول
+A
+Starch
+نشا
+B
+Glucose
+جلوكوز
+C
+Fructose
+- فركتوز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Starch: Iodine turns blue or violet with starch only.
+اليود بيبقى أزرق أو بنفسجي مع النشا بس.
+Q9
+Iodine test is a general test for
+اختبار اليود هو اختبار عام لـ
+A
+Starch
+نشا
+B
+Glucose
+جلوكوز
+C
+Fructose
+- فركتوز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Starch: Mono and disaccharides stay yellow with iodine.
+الأحادي والثنائي بيفضلوا أصفر مع اليود.
+Q10
+Fehling test is used for
+اختبار فهلنج بيستخدم عشان
+- A: Distinguish between reducing and non-reducing sugar
+تفرّق بين السكر المختزل وغير المختزل
+- B: Distinguish between carbohydrates and protein
+تفرّق بين الكربوهيدرات والبروتين
+C
+Distinguish between fructose and glucose
+- تفرّق بين الفركتوز والجلوكوز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+A · Reducing against non-reducing
+A coloured precipitate means reducing; blue that stays blue means non-reducing.
+راسب ملوّن = مختزل، والأزرق الثابت = غير مختزل.
+Q11
+The components of Fehling test are
+مكوّنات اختبار فهلنج هي
+A
+Unknown solution + F.A + F.B
+محلول المجهول + F.A + F.B
+B
+Unknown solution + F.A + HCl
+محلول المجهول + F.A + حمض هيدروكلوريك
+C
+Unknown solution + F.B + HCl
+محلول المجهول + F.B + حمض هيدروكلوريك
+اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Unknown + F.A + F.B: 2 mL of sugar solution + 1 mL F.A + 1 mL F.B, then heat 2 to 3 minutes.
+٢ مل محلول سكر + ١ مل F.A + ١ مل F.B، وتسخين ٢ لـ٣ دقايق.
+- Q12: If the result is negative in Fehling test, the unknown is
+لو نتيجة فهلنج سالبة، يبقى المجهول
+A
+Glucose
+جلوكوز
+B
+Lactose
+لاكتوز
+C
+Sucrose
+- سكروز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Sucrose: No colour change means a non-reducing sugar, which is sucrose.
+مفيش تغيير في اللون = سكر غير مختزل = سكروز.
+- Q13: If the result is reddish-brown in Benedict test, the unknown is
+لو النتيجة في بندكت راسب بني محمر، يبقى المجهول
+A
+Glucose
+جلوكوز
+B
+Sucrose
+سكروز
+C
+Albumin
+- ألبومين: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Glucose: A coloured precipitate means a reducing sugar such as glucose.
+راسب ملوّن = سكر مختزل زي الجلوكوز.
+- Q14: In Barfoed's test a red precipitate appears within 2 to 5 minutes. That result is
+في بارفويد ظهر راسب أحمر في ٢ لـ٥ دقايق. النتيجة دي
+A
+Reducing monosaccharides
+سكريات أحادية مختزلة
+B
+Reducing disaccharide
+سكر ثنائي مختزل
+C
+Starch
+- نشا: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Reducing monosaccharides: Disaccharides need more than 5 minutes in Barfoed's test.
+الثنائي محتاج أكتر من ٥ دقايق في بارفويد.
+- Q15: If the observation in Seliwanoff test is faint pink, the result is
+لو الملاحظة في سيليوانوف وردي باهت، النتيجة
+A
+Fructose
+فركتوز
+B
+Glucose
+جلوكوز
+C
+Sucrose
+- سكروز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Glucose: Faint pink = glucose; cherry red = fructose.
+وردي باهت = جلوكوز، وأحمر كرزي = فركتوز.
+- Q16: If the observation in Seliwanoff test is cherry red, the result is
+لو الملاحظة في سيليوانوف أحمر كرزي، النتيجة
+A
+Fructose
+فركتوز
+B
+Glucose
+جلوكوز
+C
+Sucrose
+- سكروز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Fructose: Cherry red means fructose, because fructose is a ketose.
+أحمر كرزي = فركتوز، لأنه كيتوز.
+- Q17: An unknown gives a positive Molish test and a positive iodine test. The unknown is
+مجهول طلّع موليش موجب ويود موجب. المجهول ده
+A
+Fructose
+فركتوز
+B
+Glucose
+جلوكوز
+C
+Starch
+- نشا: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Starch: Molish positive means carbohydrate, iodine positive means starch, and starch is a carbohydrate.
+موليش موجب = كربوهيدرات، ويود موجب = نشا، والنشا كربوهيدرات.
+- ٣: Part 1 · MCQ: acids, salts and organic unknowns
+الجزء 1 · اختيار: أحماض وأملاح ومجاهيل عضوية
+- Q18: The main test for identification of carboxylic acids is
+الاختبار الأساسي للتعرف على الأحماض الكربوكسيلية هو
+A
+Molish test
+اختبار موليش
+B
+Acidity test
+اختبار الحموضة
+C
+Sodium hydroxide test
+- اختبار هيدروكسيد الصوديوم: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Acidity test: Sodium carbonate gives effervescence, and that is the entry test for carboxylic acids.
+كربونات الصوديوم بتدي فوران، وده الاختبار الأساسي للأحماض.
+- Q19: Acidity test gives effervescence, then potassium permanganate stays violet. The unknown is
+الحموضة طلّعت فوران، والبرمنجنات فضل بنفسجي. المجهول
+A
+Ethanol
+إيثانول
+B
+Acetic acid
+حمض أسيتيك
+C
+Acetone
+- أسيتون: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Acetic acid: Purple persists means acetic acid; formic acid would fade with a brown precipitate.
+البنفسجي بيفضل = أسيتيك، والفورميك كان هيبهت ويطلّع راسب بني.
+- Q20: Acidity test gives effervescence, then potassium permanganate gives a brown precipitate. The unknown is
+الحموضة طلّعت فوران، والبرمنجنات طلّعت راسب بني. المجهول
+A
+Ethanol
+إيثانول
+B
+Acetic acid
+حمض أسيتيك
+C
+Formic acid
+- حمض فورميك: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Formic acid: The purple fades and a brown precipitate forms, which is formic acid.
+البنفسجي بيبهت وراسب بني بيتكوّن = فورميك.
+- Q21: Acidity is positive, permanganate is negative, then calcium chloride gives a white precipitate. The unknown is
+الحموضة موجبة، والبرمنجنات سالبة، وكلوريد الكالسيوم طلّع راسب أبيض. المجهول
+A
+Oxalic acid
+حمض أوكساليك
+B
+Acetic acid
+حمض أسيتيك
+C
+Formic acid
+- حمض فورميك: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Oxalic acid: A white precipitate with CaCl2 in the cold means oxalic acid.
+راسب أبيض مع كلوريد الكالسيوم على البارد = أوكساليك.
+- Q22: The identification route gives positive acidity and positive ferric chloride tests. The unknown is
+المسار طلع موجب في الحموضة وموجب في كلوريد الحديديك. المجهول
+A
+Oxalic acid
+حمض أوكساليك
+B
+Acetic acid
+حمض أسيتيك
+C
+Salicylic acid
+- حمض ساليسيليك: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Salicylic acid: Violet with FeCl3 means salicylic acid, confirmed by the crimson formaldehyde test.
+بنفسجي مع الحديديك = ساليسيليك، ويتأكد بقرمزي الفورمالدهيد.
+- Q23: The identification route of ammonium oxalate is
+مسار التعرف على أوكسالات الأمونيوم هو
+- A: Sodium carbonate negative, ammonium with NaOH, calcium chloride positive
+كربونات سالبة، أمونيوم مع الصوديوم، كالسيوم موجب
+- B: Sodium carbonate positive, ammonium with NaOH, calcium chloride positive
+كربونات موجبة، أمونيوم مع الصوديوم، كالسيوم موجب
+- C: Sodium carbonate positive, ammonium with NaOH, calcium chloride negative
+كربونات موجبة، أمونيوم مع الصوديوم، كالسيوم سالب
+اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer A · الإجابة A: A · Carbonate negative, ammonium positive, calcium positive
+The carboxylate is already neutralised, so Na2CO3 is negative; NaOH releases ammonia; CaCl2 gives a white precipitate.
+الكربوكسيلات متعادلة فالكربونات سالبة، والصوديوم بيطلّع أمونيا، والكالسيوم راسب أبيض.
+- Q24: The test for identification of benzaldehyde is
+اختبار التعرف على البنزالدهيد هو
+A
+Auto-oxidation
+أوتوأكسدة
+B
+Formaldehyde test
+اختبار الفورمالدهيد
+C
+Iodoform test
+- اختبار الأيودوفورم: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Auto-oxidation: A drop left in air oxidises slowly to white crystals of benzoic acid.
+نقطة في الهوا بتتأكسد ببطء وتدي بلورات بيضاء من حمض البنزويك.
+٤
+Part 1 · MCQ: concentration units
+الجزء 1 · اختيار: وحدات التركيز
+Q25
+What is Molarity (M)?
+يعني إيه المولارية؟
+A
+Moles of solute per kilogram of solvent
+مولات المذاب لكل كيلوجرام مذيب
+B
+Moles of solute per litre of solution
+مولات المذاب لكل لتر محلول
+- C: Equivalents of solute per litre of solution
+- مكافئات المذاب لكل لتر محلول: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Moles per litre of solution
+Molarity counts moles of solute in one litre of solution; unit mol/L.
+المولارية مولات المذاب في لتر محلول، وحدتها مول/لتر.
+Q26
+What is Molality (m)?
+يعني إيه المولالية؟
+A
+Moles of solute per litre of solution
+مولات المذاب لكل لتر محلول
+- B: Equivalents of solute per litre of solution
+مكافئات لكل لتر محلول
+C
+Moles of solute per kilogram of solvent
+- مولات المذاب لكل كيلوجرام مذيب: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · Moles per kilogram of solvent
+Molality counts moles of solute per kilogram of solvent; unit mol/kg.
+المولالية مولات المذاب لكل كيلوجرام مذيب.
+Q27
+What is Normality (N)?
+يعني إيه النورمالية؟
+A
+Moles of solute per litre of solution
+مولات المذاب لكل لتر محلول
+- B: Equivalents of solute per litre of solution
+مكافئات المذاب لكل لتر محلول
+C
+Moles of solute per kilogram of solvent
+- مولات المذاب لكل كيلوجرام مذيب: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Equivalents per litre of solution
+Normality counts gram-equivalents per litre; unit eq/L.
+النورمالية عدد المكافئات الجرامية في لتر محلول.
+- Q28: Which concentration unit depends on the volume of the solution?
+أنهي وحدة تركيز بتعتمد على حجم المحلول؟
+A
+Molality
+مولالية
+B
+Molarity
+مولارية
+C
+Both A and B
+- الاتنين: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Molarity: Molarity divides by the volume of solution, so it changes with temperature.
+المولارية بتقسم على حجم المحلول، فبتتغير مع درجة الحرارة.
+- Q29: Which concentration unit depends on the mass of the solvent?
+أنهي وحدة تركيز بتعتمد على كتلة المذيب؟
+A
+Normality
+نورمالية
+B
+Molarity
+مولارية
+C
+Molality
+- مولالية: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Molality: Molality divides by the mass of solvent, so temperature does not change it.
+المولالية بتقسم على كتلة المذيب، فدرجة الحرارة مش بتغيّرها.
+- Q30: Which concentration unit is expressed in equivalents per litre?
+أنهي وحدة بتتعبّر بالمكافئ لكل لتر؟
+A
+Molarity
+مولارية
+B
+Molality
+مولالية
+C
+Normality
+- نورمالية: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Normality: Equivalents per litre is the definition of normality.
+المكافئ لكل لتر هو تعريف النورمالية.
+Q31
+The unit of Molarity is
+وحدة المولارية هي
+A
+mol/kg
+مول/كجم
+B
+eq/L
+مكافئ/لتر
+C
+mol/L
+- مول/لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · mol/L
+Molarity is moles per litre.
+المولارية مولات على لتر.
+Q32
+The unit of Molality is
+وحدة المولالية هي
+A
+mol/L
+مول/لتر
+B
+mol/kg
+مول/كجم
+C
+eq/L
+- مكافئ/لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · mol/kg: Molality is moles per kilogram of solvent. The source deck printed no options for this one; the three units were added.
+المولالية مولات على كيلوجرام مذيب. الملف مفيهوش اختيارات للسؤال ده، فالاختيارات اتضافت.
+Q33
+The unit of Normality is
+وحدة النورمالية هي
+A
+mol/kg
+مول/كجم
+B
+eq/L
+مكافئ/لتر
+C
+mol/L
+- مول/لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · eq/L
+Normality is equivalents per litre.
+النورمالية مكافئات على لتر.
+Q34
+1 ppm = 1 …
+١ جزء في المليون = ١ …
+A
+mg/mL
+مجم/مل
+B
+mg/dL
+مجم/دسل
+C
+mg/L
+- مجم/لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · mg/L: 1 ppm is 1 mg of solute per litre of solution.
+واحد ppm = واحد مللي جرام مذاب في لتر محلول.
+- ٥: Part 2 · How can you distinguish between…
+الجزء 2 · إزاي تفرّق بين…
+QD1
+Carbohydrates and the other groups
+الكربوهيدرات والمجموعات التانية
+اضغط لعرض الحل · tap to reveal the answer
+- ١: Molish test: 2 mL of the unknown + 1 mL alpha-naphthol, then conc. H2SO4 dropwise on the tube wall
+اختبار موليش: ٢ مل مجهول + ١ مل ألفا نفثول، ثم حمض كبريتيك مركز على حيطة الأنبوبة
+- ٢: Violet ring at the junction = carbohydrate · no ring = not a carbohydrate
+حلقة بنفسجية عند السطح الفاصل = كربوهيدرات · مفيش حلقة = مش كربوهيدرات
+✓
+Answer · الإجابة
+- Violet ring = carbohydrate: The Molish test is the general test for carbohydrates.
+موليش هو الاختبار العام للكربوهيدرات.
+QD2
+Starch and the simple sugars
+- النشا والسكريات البسيطة: اضغط لعرض الحل · tap to reveal the answer
+- ١: Iodine test: 2 mL of the unknown + 2 drops of iodine solution
+اختبار اليود: ٢ مل مجهول + نقطتين محلول يود
+- ٢: Blue or violet = starch · stays yellow = mono or disaccharide
+أزرق أو بنفسجي = نشا · يفضل أصفر = أحادي أو ثنائي
+✓
+Answer · الإجابة
+Blue = starch
+Iodine is the general test for starch.
+اليود هو الاختبار العام للنشا.
+QD3
+Reducing sugar and sucrose
+- السكر المختزل والسكروز: اضغط لعرض الحل · tap to reveal the answer
+- ١: Fehling (or Benedict): 2 mL sugar solution + 1 mL F.A + 1 mL F.B, heat 2 to 3 minutes
+فهلنج أو بندكت: ٢ مل محلول سكر + ١ مل F.A + ١ مل F.B، وتسخين ٢ لـ٣ دقايق
+- ٢: Coloured precipitate = reducing sugar · blue stays = sucrose
+راسب ملوّن = سكر مختزل · الأزرق بيفضل = سكروز
+✓
+Answer · الإجابة
+Coloured precipitate = reducing
+Sucrose is the only non-reducing sugar of the three.
+السكروز هو السكر غير المختزل الوحيد بين التلاتة.
+QD4
+Fructose and glucose
+- الفركتوز والجلوكوز: اضغط لعرض الحل · tap to reveal the answer
+- ١: Seliwanoff: unknown solid + resorcinol + 0.5 mL HCl, heat 2 to 3 minutes
+سيليوانوف: المجهول الصلب + ريزورسينول + ٠٫٥ مل حمض، وتسخين ٢ لـ٣ دقايق
+- ٢: Cherry red = fructose (ketose) · faint pink = glucose (aldose)
+أحمر كرزي = فركتوز (كيتوز) · وردي باهت = جلوكوز (ألدوز)
+✓
+Answer · الإجابة
+- Cherry red = fructose: Fructose is a ketose, so it gives the cherry red faster.
+الفركتوز كيتوز فبيدي الأحمر الكرزي أسرع.
+QD5
+Acetic acid and formic acid
+- حمض الأسيتيك والفورميك: اضغط لعرض الحل · tap to reveal the answer
+- ١: First sodium carbonate to prove the acid: 1 mL unknown + 3 mL sodium carbonate
+كربونات الصوديوم الأول لإثبات الحمض: ١ مل مجهول + ٣ مل كربونات
+- ٢: Then alkaline KMnO4 dropwise: brown precipitate = formic · purple persists = acetic
+بعدها برمنجنات قلوية: راسب بني = فورميك · البنفسجي بيفضل = أسيتيك
+✓
+Answer · الإجابة
+Brown precipitate = formic acid
+Only formic acid reduces the permanganate.
+الفورميك وحده اللي بيختزل البرمنجنات.
+QD6
+Oxalic acid and salicylic acid
+- الأوكساليك والساليسيليك: اضغط لعرض الحل · tap to reveal the answer
+- ١: Calcium chloride in the cold: 3 mL of the unknown solution + CaCl2
+كلوريد الكالسيوم على البارد: ٣ مل محلول + كالسيوم
+- ٢: White precipitate = oxalic · no precipitate = salicylic, confirmed by FeCl3 violet and the crimson formaldehyde test
+راسب أبيض = أوكساليك · مفيش راسب = ساليسيليك، ويتأكد ببنفسجي الحديديك وقرمزي الفورمالدهيد
+✓
+Answer · الإجابة
+White precipitate = oxalic acid
+Oxalate gives the white precipitate in the cold.
+الأوكسالات بتدي الراسب الأبيض على البارد.
+QD7
+Formaldehyde and acetone
+- الفورمالدهيد والأسيتون: اضغط لعرض الحل · tap to reveal the answer
+- ١: Sodium nitroprusside: 1 mL unknown + 1 mL nitroprusside + 10% NaOH until alkaline
+نيتروبروسيد: ١ مل مجهول + ١ مل نيتروبروسيد + صوديوم ١٠٪ لحد القلوية
+- ٢: Red = acetone (ketone) · no red = formaldehyde
+أحمر = أسيتون (كيتون) · مفيش أحمر = فورمالدهيد
+✓
+Answer · الإجابة
+Red = acetone
+Nitroprusside is the ketone test.
+النيتروبروسيد هو اختبار الكيتونات.
+QD8
+Ethanol and methanol
+- الإيثانول والميثانول: اضغط لعرض الحل · tap to reveal the answer
+- ١: Iodoform, after the first three tests are negative: 1 mL unknown + 3 mL iodine reagent + 10% NaOH dropwise, warm gently
+أيودوفورم بعد ما أول تلات اختبارات تطلع سالبة: ١ مل مجهول + ٣ مل كاشف يود + صوديوم نقطة نقطة، وتسخين برفق
+- ٢: Yellow turbidity then precipitate = ethanol · no turbidity = methanol
+عكارة صفراء ثم راسب = إيثانول · مفيش عكارة = ميثانول
+✓
+Answer · الإجابة
+- Yellow turbidity = ethanol: Ethanol oxidises to ethanal, and ethanal gives the iodoform.
+الإيثانول بيتأكسد لإيثانال، والإيثانال بيدي الأيودوفورم.
+QD9
+Aldehyde and ketone
+- الألدهيد والكيتون: اضغط لعرض الحل · tap to reveal the answer
+- ١: Sodium nitroprusside: 1 mL unknown + 1 mL nitroprusside + 10% NaOH until alkaline
+نيتروبروسيد: ١ مل مجهول + ١ مل نيتروبروسيد + صوديوم ١٠٪ لحد القلوية
+- ٢: Red = ketone (acetone) · no red = aldehyde (formaldehyde), and iodoform supports it
+أحمر = كيتون (أسيتون) · مفيش أحمر = ألدهيد (فورمالدهيد)، والأيودوفورم بيدعم
+✓
+Answer · الإجابة
+- Red = ketone: Nitroprusside is positive for acetone and negative for formaldehyde.
+النيتروبروسيد موجب للأسيتون وسالب للفورمالدهيد.
+٦
+Part 3 · Calculation problems
+الجزء 3 · المسائل الحسابية
+- Q35: Problem 1 · an H2SO4 solution: find molarity, molality, normality, PPM and strength
+مسألة 1 · محلول حمض كبريتيك: احسب المولارية والمولالية والنورمالية والـ PPM والقوة
+9.8 g H2SO4 · 500 mL solution · 490 g water · MW 98 · Eq.Wt 49 · n-factor 2
+اضغط لعرض الحل · tap to reveal the answer
+١
+9.8
+98
+0.1
+0.5
+9.8
+98
+0.1
+0.5
+٢
+0.1
+0.490
+0.1
+0.490
+٣
+9.8
+49
+0.2
+- 0.5: المكافئات = 0.2، والنورمالية = 0.4، أو المولارية × n-factor = 0.4
+- ٤: PPM = M × molecular weight × 1000 = 0.2 × 98 × 1000 = 19 600 ppm
+الـ PPM = 0.2 × 98 × 1000 = 19 600
+٥
+9.8
+0.5
+9.8
+0.5
+✓
+- Answer · الإجابة: M = 0.2 · m = 0.204 · N = 0.4 · 19 600 ppm · 19.6 g/L
+Given: 9.8 g of H2SO4, final volume 500 mL = 0.5 L, water 490 g = 0.490 kg, molecular weight 98, Eq.Wt 49, n-factor 2.
+المعطيات: 9.8 جم حمض، حجم نهائي 500 مل = 0.5 لتر، ماء 490 جم = 0.490 كجم، الوزن الجزيئي 98، الوزن المكافئ 49، n-factor 2.
+- Q36: Problem 2 · an HCl sample titrated with NaOH: find molarity, normality, PPM and strength
+مسألة 2 · معايرة عينة حمض هيدروكلوريك بهيدروكسيد الصوديوم: احسب المولارية والنورمالية والـ PPM والقوة
+25 mL HCl · NaOH 0.1 M · 20 mL NaOH · MW 36.5 · Eq.Wt 36.5
+اضغط لعرض الحل · tap to reveal the answer
+١
+(0.1 × 20)
+25
+(0.1 × 20)
+25
+- ٢: n-factor of HCl is 1, so N = 0.08 × 1 = 0.08 eq/L
+n-factor للحمض 1، فالنورمالية = 0.08
+٣
+PPM = 0.08 × 36.5 × 1000 = 2 920 ppm
+الـ PPM = 0.08 × 36.5 × 1000 = 2 920
+- ٤: Strength = M × molecular weight = 0.08 × 36.5 = 2.92 g/L, which is also the PPM divided by 1000
+القوة = 0.08 × 36.5 = 2.92 جم/لتر، وهي كمان الـ PPM على ألف
+✓
+- Answer · الإجابة: M = 0.08 · N = 0.08 · 2 920 ppm · 2.92 g/L
+Given: 25 mL of HCl, NaOH 0.1 M, 20 mL of NaOH at the end point, molecular weight of HCl 36.5, Eq.Wt 36.5.
+المعطيات: 25 مل حمض، صوديوم 0.1 مولار، 20 مل عند نقطة النهاية، الوزن الجزيئي 36.5، الوزن المكافئ 36.5.
+٧
+Every test in one page
+كل الاختبارات في صفحة واحدة
+Molish
+موليش
+Violet ring · carbohydrate
+حلقة بنفسجية · كربوهيدرات
+Iodine
+اليود
+Blue or violet · starch
+أزرق أو بنفسجي · نشا
+Fehling and Benedict
+- فهلنج وبندكت: Coloured precipitate · reducing sugar · blue stays · sucrose
+راسب ملوّن · سكر مختزل · الأزرق ثابت · سكروز
+Barfoed
+- بارفويد: Red precipitate in 2 to 5 min · monosaccharide · after 5 min · disaccharide
+راسب أحمر في ٢ لـ٥ دقايق · أحادي · بعد ٥ دقايق · ثنائي
+Seliwanoff
+- سيليوانوف: Cherry red · fructose · faint pink · glucose
+أحمر كرزي · فركتوز · وردي باهت · جلوكوز
+Sodium carbonate
+كربونات الصوديوم
+Effervescence · carboxylic acid
+فوران · حمض كربوكسيلي
+Alkaline KMnO4
+- برمنجنات قلوية: Fades with brown precipitate · formic · purple persists · acetic
+يختفي مع راسب بني · فورميك · البنفسجي ثابت · أسيتيك
+Calcium chloride
+- كلوريد الكالسيوم: White precipitate in the cold · oxalic acid
+راسب أبيض على البارد · أوكساليك
+Ferric chloride
+كلوريد الحديديك
+Violet colour · salicylic acid
+لون بنفسجي · ساليسيليك
+Formaldehyde test
+اختبار الفورمالدهيد
+Crimson red · salicylic acid
+قرمزي · ساليسيليك
+Nitroprusside
+نيتروبروسيد
+Red colour · acetone
+لون أحمر · أسيتون
+Iodoform
+أيودوفورم
+Yellow turbidity · acetone or ethanol
+عكارة صفراء · أسيتون أو إيثانول
+NaOH with heat
+صوديوم مع حرارة
+Ammonia gas · ammonium ion
+غاز أمونيا · أيون الأمونيوم
+Auto-oxidation
+أوتوأكسدة
+White crystals in air · benzaldehyde
+بلورات بيضاء في الهوا · بنزالدهيد
+٨
+Laws and traps
+القوانين والتحذيرات
+Moles
+المولات
+weight
+molecular
+الوزن
+الوزن
+Molarity
+المولارية
+n
+volume
+المولات
+الحجم
+Molality
+المولالية
+n
+mass
+المولات
+كتلة
+Normality
+النورمالية
+equivalents
+volume
+المكافئات
+الحجم
+Strength
+القوة
+grams
+volume
+بالجرام
+الحجم

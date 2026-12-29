@@ -1,0 +1,29 @@
+/* مسار · «نبض» — المتصدرين */
+html[data-look="nabd"] body[data-page="board"]{padding-top:0!important}
+html[data-look="nabd"] body[data-page="board"] .wrap{padding:0 18px 130px!important}
+html[data-look="nabd"] .lb-top{display:flex;align-items:center;gap:10px;padding:16px 0 6px}
+html[data-look="nabd"] .lb-back{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--n-line);display:grid;place-items:center;text-decoration:none}
+html[data-look="nabd"] .lb-chip{background:#EDE9FF;color:#2C3790;font-size:13px;font-weight:700;border-radius:99px;padding:8px 15px}
+html[data-look="nabd"] .lb-sp{flex:1}
+html[data-look="nabd"] .lb-hero{margin-top:10px;border-radius:22px;padding:20px 20px 22px;color:#fff;background:linear-gradient(140deg,#2C3790,#2C3790 58%,#2C3790);position:relative;overflow:hidden}
+html[data-look="nabd"] .lb-hero::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.14);top:-64px;left:-46px}
+html[data-look="nabd"] .lb-k{font-size:12px;font-weight:600;color:rgba(255,255,255,.88)}
+html[data-look="nabd"] .lb-big{font-family:'Rubik';font-size:34px;font-weight:600;margin-top:6px;line-height:1.45;padding-bottom:4px;overflow:visible}
+html[data-look="nabd"] .lb-big small{font-size:14px;font-weight:500;margin-inline-start:7px;color:rgba(255,255,255,.85)}
+html[data-look="nabd"] .lb-sub{font-size:11.5px;color:rgba(255,255,255,.86);margin-top:6px;line-height:1.7}
+html[data-look="nabd"] .lb-list{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+html[data-look="nabd"] .lb-row{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--n-line);border-radius:16px;padding:12px 14px}
+html[data-look="nabd"] .lb-row.me{border-color:#C9BEFF;background:#FBFAFF}
+html[data-look="nabd"] .lb-r{flex:none;width:30px;height:30px;border-radius:10px;background:#F3F1FB;color:#6E6E8C;display:grid;place-items:center;font-size:12px;font-weight:700}
+html[data-look="nabd"] .lb-r.g{background:#FFF4D6;color:#B98A16}
+html[data-look="nabd"] .lb-r.s{background:#F0F1F6;color:#6E6E8C}
+html[data-look="nabd"] .lb-r.b{background:#FBEDE3;color:#B4703A}
+html[data-look="nabd"] .lb-n{flex:1;min-width:0;font-size:13px;font-weight:600;color:var(--n-ink);line-height:1.5}
+html[data-look="nabd"] .lb-n small{display:block;font-size:10.5px;font-weight:500;color:var(--n-soft);margin-top:2px}
+html[data-look="nabd"] .lb-p{flex:none;font-family:'Rubik';font-size:15px;font-weight:600;color:#2C3790;text-align:center}
+html[data-look="nabd"] .lb-p i{display:block;font-style:normal;font-size:9.5px;font-weight:500;color:#9A9AB4;font-family:'IBM Plex Sans Arabic',sans-serif}
+html[data-look="nabd"] .lb-empty{margin-top:16px;background:#fff;border:1px solid var(--n-line);border-radius:18px;padding:20px;text-align:center}
+html[data-look="nabd"] .lb-empty b{font-size:14px;color:var(--n-ink)}
+html[data-look="nabd"] .lb-empty p{font-size:12px;color:#6E6E8C;margin:6px 0 0;line-height:1.8}
+html[data-look="nabd"] .lb-note{font-size:11px;color:#8A8AA6;line-height:1.8;margin:14px 4px 0}
+.lb-row.zero{opacity:.55}

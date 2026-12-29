@@ -1,0 +1,158 @@
+مسار — Lecture 1: The Urinary System (Kidneys & Nephron)
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+The urinary system is the body's filter: two kidneys clean the blood, and the rest of the tract carries the waste out as urine.
+الجهاز البولي فلتر الجسم: الكليتين بتنضّف الدم، وباقي الجهاز بيوصّل الفضلات برّه في شكل بول.
+١
+The tract, in order
+- الجهاز بالترتيب: The excretory system: kidneys, ureters, bladder, urethra.
+الجهاز الإخراجي: الكلى والحالبين والمثانة ومجرى البول.
+١
+Renal artery
+الدم داخل للكلية
+٢
+Kidney
+الترشيح
+٣
+Renal vein
+الدم النضيف راجع
+٤
+Ureter
+البول نازل
+٥
+Bladder
+التخزين
+٦
+Urethra
+الخروج
+٢
+Inside the kidney
+- جوه الكلية: Kidney anatomy: capsule, cortex, medulla, pyramids, calyces, pelvis.
+تشريح الكلية: الكبسولة، القشرة، اللب، الأهرامات، الكأسات وحوض الكلية.
+Two bean-shaped organs in the lumbar region, one on each side of the spine. Cut one open and the layers read from outside in.
+كليتين على شكل حبة الفاصوليا في المنطقة القطنية، واحدة على كل جنب من العمود الفقري.
+Renal capsule
+الكبسولة
+A thin protective cover.
+غطاء رقيق بيحمي الكلية من بره.
+Renal cortex
+القشرة
+Outer layer, rich in blood vessels.
+الطبقة الخارجية، فيها أوعية دموية كتير.
+Renal medulla
+اللب
+Inner layer, holds the renal pyramids.
+الطبقة الداخلية، فيها الأهرامات الكلوية.
+Renal pelvis
+حوض الكلية
+Funnel that pours urine into the ureter.
+قمع بيلم البول ويصبه في الحالب.
+Urine leaves by one route only: pyramids → papillae → calyces → pelvis → ureter.
+البول بيخرج من طريق واحد: الأهرامات ← الحلمات ← الكأسات ← الحوض ← الحالب.
+٣
+The nephron: the working unit
+- النيفرون: وحدة الشغل: The nephron with its blood supply, labelled.
+النيفرون بالأوعية الدموية المغذية، بالمسميات.
+One kidney holds about a million nephrons. Each nephron is a filter followed by a long tube that decides what goes back into the blood.
+كل كلية فيها حوالي مليون نيفرون: فلتر وراه أنبوب طويل بيقرر إيه اللي يرجع للدم.
+Glomerulus
+- الجلوميرولس: Capillary tuft where the blood is filtered.
+شعيرات دقيقة بيتفلتر منها الدم.
+Bowman's capsule
+- كبسولة بومان: Cup around the glomerulus that collects the filtrate.
+كوب حوالين الجلوميرولس بيلم الرشاحة.
+PCT
+- الأنبوب الملتف القريب: Reabsorbs water, glucose, amino acids and salts.
+بيرجّع الماء والجلوكوز والأملاح للدم.
+Loop of Henle
+حلقة هنلي
+Builds the salt gradient of the medulla.
+بتبني تدرج الملح اللي في اللب.
+DCT
+الأنبوب الملتف البعيد
+Fine-tunes salts and pH.
+بيظبط الأملاح وحموضة الدم.
+Collecting duct
+القناة الجامعة
+Last stop for water, under ADH.
+آخر محطة للماء، تحت تحكم ADH.
+٤
+One job per segment
+كل جزء ووظيفته
+Segment
+الجزء
+What it does
+وظيفته
+Glomerulus + Bowman's capsule
+- الترشيح: Filters the blood and collects the filtrate
+بيفلتر الدم ويلم الرشاحة في الكبسولة.
+PCT
+- إعادة امتصاص: Takes back water, glucose, amino acids and electrolytes
+بيرجّع معظم الماء والجلوكوز والأملاح.
+Descending limb
+ماء
+Permeable to water: water leaves
+الماء بيخرج منه للنسيج حواليه.
+Ascending limb
+- أيونات: Impermeable to water: ions leave (Na+, Cl-, K+)
+مش بينفّذ ماء، لكن الأيونات بتخرج منه.
+DCT
+توازن
+Balances salts and pH under aldosterone
+بيوازن الأملاح والحموضة تحت الألدوستيرون.
+Collecting duct
+- الماء الأخير: Final water reabsorption, controlled by ADH
+آخر شفط للماء، وبيتحكم فيه ADH.
+٥
+Under the microscope
+- تحت الميكروسكوب: Renal cortex: renal corpuscle, PCT and DCT.
+قشرة الكلية: الكرية الكلوية والأنابيب الملتفة.
+PCT
+الأنبوب القريب
+DCT
+- الأنبوب البعيد: Simple cuboidal with a brush border of microvilli
+خلايا مكعبة + فرشاة
+Simple cuboidal, no brush border
+خلايا مكعبة بدون فرشاة
+Denser, pinker cytoplasm
+سيتوبلازم غامق ووردي
+Clearer nuclei, paler cytoplasm
+سيتوبلازم فاتح ونواة واضحة
+٦
+Keeping blood pressure steady
+- تثبيت ضغط الدم: The renin–angiotensin–aldosterone system.
+نظام الرينين والأنجيوتنسين والألدوستيرون.
+١
+Blood pressure drops
+الضغط بيوطى
+٢
+Kidney releases renin
+الكلية بتفرز رينين
+٣
+Angiotensin II forms
+يتكوّن أنجيوتنسين II
+٤
+Vessels narrow, aldosterone rises
+الأوعية بتضيق، والألدوستيرون بيعلى
+- ٥: Na+ and water stay in: pressure comes back
+صوديوم وماء بيتحفظوا، فالضغط يرجع
+ADH is the second switch. When the body is short of water, the collecting duct takes more of it back.
+ADH هو المفتاح التاني: لما الماء يقل، القناة الجامعة بترجّع ماء أكتر للدم.
+٧
+
+### ملخص المحاضرة
+- ١: The kidney is a bean-shaped organ; there are two, one on each side in the lumbar region behind the peritoneum. Its layers are the renal capsule, the cortex, and the medulla with the renal pyramids.
+cortex)
+medulla)
+- ٢: The path of urine: renal pyramids, then papillae, then the calyces, then the renal pelvis, then the ureter, then the bladder.
+papillae)
+calyces)
+- ٣: The nephron is the basic filtering unit: the glomerulus filters the blood, the tubules reabsorb what the body needs, and the collecting duct is controlled by ADH.
+ADH.
+- ٤: In the loop of Henle the descending limb is permeable to water, while the ascending limb is impermeable to water. Mixing the two up is the most common mistake.
+في حلقة هنلي: الجزء النازل بيسمح بمرور الماء، والجزء الصاعد لا يسمح بمرور الماء. الخلط بينهم هو أشهر غلط.
+- ٥: ADH acts on the collecting ducts: more water goes back to the blood and less urine is made. RAAS (renin, angiotensin II, aldosterone) raises blood pressure. The kidney also makes erythropoietin and activates vitamin D.
+ADH
+RAAS (
+D.

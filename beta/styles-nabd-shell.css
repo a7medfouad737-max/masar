@@ -1,0 +1,39 @@
+/* مسار · «نبض» — شِل موحّد: البار السفلي + إخفاء العناوين القديمة اللي كانت بتطلع شبح ورا الهيدر */
+html[data-look="nabd"] body:has(#nh-dock){padding-bottom:96px}
+
+/* عنوان الصفحة القديم كان بيبان تحت الهيدر الجديد */
+html[data-look="nabd"] body[data-page="account"] .acc-head,
+html[data-look="nabd"] body[data-page="board"] .lb-top,
+html[data-look="nabd"] body[data-page="exams"] .ex-head,
+html[data-look="nabd"] body[data-page="mist"] .lh-head{display:none!important}
+html[data-look="nabd"] body[data-page="account"] .wrap,
+html[data-look="nabd"] body[data-page="board"] .wrap{padding-top:6px}
+
+/* أزرار المتصدرين */
+.lb-cta{display:inline-block;margin-top:12px;margin-inline-end:8px;background:#2C3790;color:#fff;text-decoration:none;
+  border:0;border-radius:13px;padding:11px 18px;font:800 13px 'Tajawal',sans-serif;cursor:pointer}
+.lb-cta.ghost{background:#F4F2FF;color:#2C3790;border:1px solid #DDD6FF}
+.lb-empty{background:#fff;border:1px dashed #DCD7F0;border-radius:18px;padding:20px 16px;text-align:center}
+.lb-empty b{display:block;font-size:14px;font-weight:800;color:#221F3B;margin-bottom:6px}
+.lb-empty p{font-size:12.5px;color:#6B6784;line-height:1.9;margin:0}
+
+.acc-login{display:inline-block;margin-top:12px;background:#2C3790;color:#fff;text-decoration:none;border-radius:13px;padding:11px 18px;font:800 13px Tajawal,sans-serif}
+
+/* البار السفلي — نفس شكل الرئيسية بالظبط (بيتحمّل على الصفحات القديمة كمان) */
+html[data-look="nabd"] #nh-dock{position:fixed;bottom:14px;right:14px;left:14px;height:70px;border-radius:24px;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border:1px solid #E7E5F2;
+  box-shadow:0 18px 34px rgba(30,20,80,.14);display:flex;align-items:center;justify-content:space-around;
+  z-index:60;font-family:'Tajawal','IBM Plex Sans Arabic',system-ui,sans-serif}
+html[data-look="nabd"] #nh-dock a,html[data-look="nabd"] #nh-dock button{display:flex;flex-direction:column;align-items:center;gap:3px;
+  font-size:10px;color:#9C9CB8;font-weight:600;text-decoration:none;background:none;border:0;font-family:inherit;cursor:pointer;padding:0}
+html[data-look="nabd"] #nh-dock .on{color:#2C3790}
+
+/* الهيدر الجديد فوق، فالصفحات دي محتاجة مسافة تحته (قواعدها القديمة بتصفّرها) */
+html[data-look="nabd"] body[data-page="board"],
+html[data-look="nabd"] body[data-page="account"]{padding-top:calc(58px + env(safe-area-inset-top))!important}
+html[data-look="nabd"] body[data-page="account"] .wrap,
+html[data-look="nabd"] body[data-page="board"] .wrap{padding-top:12px!important}
+
+/* الهيدر القديم والبار القديم بيتشالوا — الجديد مكانهم */
+html[data-look="nabd"] #chrome .hdr,
+html[data-look="nabd"] #dock{display:none!important}

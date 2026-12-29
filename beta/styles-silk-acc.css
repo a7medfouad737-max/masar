@@ -1,0 +1,221 @@
+/* ==========================================================================
+   مسار · الإعدادات والبروفايل — «لوحة ملوّنة»
+   صفحتين مستقلتين: settings.html و profile.html
+   فاتح دايمًا، نفس توكنز «الحرير»: بنفسجي #2C3790 على خلفية #F8F7FF.
+   ========================================================================== */
+html[data-look] body[data-page="settings"],html[data-look] body[data-page="profile"],
+html body[data-page="settings"],html body[data-page="profile"]{
+  background-color:#F8F7FF!important;
+  background-image:
+    repeating-linear-gradient(115deg,rgba(44,55,144,.028) 0 2px,transparent 2px 9px),
+    radial-gradient(120% 60% at 100% 0%,rgba(183,168,255,.22) 0%,rgba(183,168,255,0) 60%)!important;
+  background-attachment:fixed;background-repeat:no-repeat;
+  padding-top:calc(58px + env(safe-area-inset-top))!important;
+  color:#221D4D;
+}
+.sa-wrap{max-width:520px;margin:0 auto;padding:6px 16px 116px}
+/* مسافة تحت أكبر من البار السفلي (70px + 14px) + منطقة الأمان، عشان آخر عنصر مايتغطاش */
+html body[data-page="settings"] .sa-wrap,html body[data-page="profile"] .sa-wrap,
+html[data-look="nabd"] body[data-page="settings"] .wrap.sa-wrap,
+html[data-look="nabd"] body[data-page="profile"] .wrap.sa-wrap{
+  padding:6px 16px calc(112px + env(safe-area-inset-bottom))!important}
+
+.sa-wrap *{box-sizing:border-box}
+
+/* ---------- الهيدر العلوي الصغير داخل الصفحة ---------- */
+.sa-top{display:flex;align-items:center;gap:10px;margin:6px 2px 12px}
+.sa-top a.sa-back{width:34px;height:34px;border-radius:12px;border:1px solid #E6E3F1;background:#fff;
+  display:grid;place-items:center;color:#4A4470;text-decoration:none;flex:none}
+.sa-top b{font-family:'Alexandria','IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;flex:1}
+.sa-top .sa-mini{width:32px;height:32px;border-radius:50%;overflow:hidden;flex:none;
+  background:linear-gradient(140deg,#2C3790,#2C3790);color:#fff;display:grid;place-items:center;
+  font-size:13px;font-weight:700;text-decoration:none}
+.sa-top .sa-mini img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ---------- الكارت العلوي ---------- */
+.sa-hero{display:flex;align-items:center;gap:12px;padding:13px;border-radius:20px;position:relative;overflow:hidden;
+  text-decoration:none;color:inherit;
+  background:linear-gradient(135deg,#EFEAFF 0%,#F7F5FF 55%,#FFFFFF 100%);
+  border:1px solid #E4DEFF;box-shadow:0 16px 32px -22px rgba(44,55,144,.45)}
+.sa-hero::before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;left:-70px;top:-90px;
+  background:radial-gradient(circle,rgba(155,120,255,.28),rgba(155,120,255,0) 70%)}
+.sa-hero .av{width:52px;height:52px;border-radius:17px;flex:none;overflow:hidden;
+  background:linear-gradient(145deg,#2C3790,#2C3790);color:#fff;display:grid;place-items:center;
+  font-family:'Alexandria',sans-serif;font-size:19px;font-weight:800;box-shadow:0 10px 22px -12px rgba(44,55,144,.8)}
+.sa-hero .av img{width:100%;height:100%;object-fit:cover;display:block}
+.sa-hero .who{flex:1;min-width:0;position:relative}
+.sa-hero .who b{display:block;font-family:'Alexandria',sans-serif;font-size:15px;font-weight:700;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sa-hero .who span{display:block;font-size:11.5px;color:#6D6890;direction:ltr;text-align:start}
+.sa-hero .lv{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;flex:none}
+.sa-hero .lv .ring{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,#2C3790,#2C3790);color:#fff;flex:none;
+  box-shadow:0 10px 20px -12px rgba(44,55,144,.95)}
+.sa-hero .lv .ring b{font-family:'Alexandria',sans-serif;font-size:15px;font-weight:800;color:#fff;line-height:1}
+.sa-hero .lv small{font-size:9px;font-weight:600;color:#7A759C}
+
+/* ---------- الأقسام ---------- */
+.sa-sec{margin-top:14px}
+.sa-sec-h{display:flex;align-items:center;gap:8px;margin:0 4px 9px}
+.sa-sec-h b{font-family:'Alexandria',sans-serif;font-size:13px;font-weight:700;color:#3B3568}
+.sa-sec-h i{flex:1;height:1px;background:linear-gradient(90deg,rgba(44,55,144,.18),rgba(44,55,144,0))}
+
+/* ---------- المربعات ---------- */
+.sa-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.sa-tile{background:#fff;border:1px solid #E6E3F1;border-radius:14px;padding:9px 5px;display:flex;flex-direction:column;
+  align-items:center;gap:6px;text-align:center;box-shadow:0 1px 2px rgba(45,35,110,.06);cursor:pointer;
+  font-family:inherit;color:inherit;transition:border-color .15s,background .15s}
+.sa-tile .ic{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.sa-tile .k{font-size:10.5px;font-weight:700;color:#2E2A5C;line-height:1.3}
+.sa-tile .v{font-size:9.5px;font-weight:500;color:#7A759C;line-height:1.3;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.sa-tile.on{border-color:#C9BEFF;background:#FBFAFF}
+.sa-panel{margin-top:8px;background:#fff;border:1px solid #E4DEFF;border-radius:16px;padding:12px;
+  box-shadow:0 1px 2px rgba(45,35,110,.06)}
+.sa-panel h4{margin:0 0 9px;font-size:11.5px;font-weight:700;color:#4A4470}
+.sa-panel .hint{margin:8px 0 0;font-size:10.5px;color:#8A86A8;line-height:1.7}
+
+/* ---------- الصفوف ---------- */
+.sa-card{background:#fff;border:1px solid #E6E3F1;border-radius:16px;box-shadow:0 1px 2px rgba(45,35,110,.06);
+  padding:0 13px;overflow:hidden}
+.sa-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #F1EFF8}
+.sa-row:last-child{border-bottom:0}
+.sa-row .ic{width:30px;height:30px;border-radius:10px;flex:none;display:grid;place-items:center;
+  background:#F3F0FF;color:#2C3790}
+.sa-row .tx{flex:1;min-width:0}
+.sa-row .tx b{display:block;font-size:12px;font-weight:600;color:#2E2A5C}
+.sa-row .tx span{display:block;font-size:10px;font-weight:500;color:#8A86A8;margin-top:1px}
+.sa-row .val{font-size:10.5px;font-weight:600;color:#2C3790;background:#F3F0FF;border-radius:999px;
+  padding:4px 9px;flex:none;border:0;font-family:inherit;cursor:pointer}
+.sa-row.red .ic{background:#FFF0EC;color:#C4422A}
+.sa-row.red .tx b{color:#C4422A}
+
+/* ---------- السويتش ---------- */
+.sa-sw{width:44px;height:26px;border-radius:99px;background:#E4E1F0;position:relative;flex:none;border:0;
+  padding:0;cursor:pointer;transition:background .18s}
+.sa-sw i{position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff;
+  transition:left .18s,right .18s;box-shadow:0 1px 3px rgba(30,20,80,.25)}
+.sa-sw.on{background:linear-gradient(120deg,#2C3790,#2C3790)}
+.sa-sw.on i{right:auto;left:3px}
+
+/* ---------- الأزرار المقسّمة ---------- */
+.sa-seg{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+.sa-seg.c4{grid-template-columns:repeat(4,1fr)}
+.sa-seg button{border:1px solid #E6E3F1;background:#fff;border-radius:11px;padding:9px 4px;font-family:inherit;
+  font-size:11px;font-weight:600;color:#4A4470;cursor:pointer;transition:.15s}
+.sa-seg button.on{background:#EFEDFF;border-color:#D6CDFF;color:#2C3790}
+.sa-select{width:100%;background:#F8F7FD;border:1px solid #E6E3F1;border-radius:11px;padding:10px 11px;
+  font-family:inherit;font-size:12px;font-weight:600;color:#2E2A5C}
+
+/* ---------- حقول ---------- */
+.sa-fld{margin-bottom:9px}
+.sa-fld label{display:block;font-size:10.5px;font-weight:600;color:#7A759C;margin-bottom:4px}
+.sa-fld input{width:100%;background:#F8F7FD;border:1px solid #E6E3F1;border-radius:11px;padding:10px 11px;
+  font-family:inherit;font-size:12.5px;font-weight:600;color:#2E2A5C}
+.sa-fld input:focus{outline:2px solid #D9D3FF;outline-offset:1px}
+.sa-btn{width:100%;border:0;border-radius:13px;padding:12px;font-family:'Alexandria',sans-serif;font-size:12.5px;
+  font-weight:700;color:#fff;background:linear-gradient(120deg,#2C3790,#2C3790);cursor:pointer;
+  box-shadow:0 12px 24px -16px rgba(44,55,144,.9)}
+.sa-btn[disabled]{opacity:.55}
+.sa-btn.ghost{background:#fff;color:#3A3A5E;border:1px solid #E6E3F1;box-shadow:none}
+.sa-btn.danger{background:#FFF0EC;color:#C4422A;border:1px solid #FBD6CB;box-shadow:none}
+.sa-msg{font-size:11px;margin-top:8px;min-height:14px;color:#1E8E5A;font-weight:600}
+.sa-msg.bad{color:#C4422A}
+.sa-foot{text-align:center;font-size:10px;font-weight:500;color:#A3A0BE;margin:16px 0 0}
+
+/* ==========================================================================
+   البروفايل
+   ========================================================================== */
+.sa-phero{border-radius:22px;overflow:hidden;position:relative;border:1px solid #E4DEFF;
+  box-shadow:0 16px 32px -22px rgba(44,55,144,.45);background:#fff;margin-top:6px}
+.sa-phero .band{height:86px;position:relative;
+  background:radial-gradient(120% 120% at 85% 10%,rgba(255,255,255,.55),rgba(255,255,255,0) 55%),
+  linear-gradient(120deg,#2C3790,#2C3790 60%,#C9B8FF)}
+.sa-phero .band .dots{position:absolute;inset:0;opacity:.35;
+  background-image:radial-gradient(rgba(255,255,255,.7) 1px,transparent 1px);background-size:14px 14px}
+.sa-phero .band .edit{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:#2C3790;
+  border-radius:999px;padding:6px 12px;font-size:10.5px;font-weight:700;display:flex;align-items:center;gap:5px;
+  text-decoration:none}
+.sa-phero .pbody{padding:0 15px 13px;position:relative}
+.sa-phero .pav{width:80px;height:80px;border-radius:25px;margin-top:-42px;overflow:hidden;
+  background:linear-gradient(145deg,#2C3790,#2C3790);color:#fff;display:grid;place-items:center;
+  font-family:'Alexandria',sans-serif;font-size:28px;font-weight:800;border:4px solid #fff;position:relative;
+  box-shadow:0 14px 26px -16px rgba(60,40,150,.7)}
+.sa-phero .pav img{width:100%;height:100%;object-fit:cover;display:block}
+.sa-phero h2{font-family:'Alexandria',sans-serif;font-size:17px;font-weight:700;margin:8px 0 1px;color:#221D4D}
+.sa-phero .user{font-size:11.5px;font-weight:500;color:#7A759C;direction:ltr;text-align:start}
+.sa-chips{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
+.sa-chip{display:inline-flex;align-items:center;gap:4px;background:#EDE9FF;color:#2C3790;border-radius:999px;
+  padding:5px 10px;font-size:10.5px;font-weight:600}
+.sa-chip.g{background:#EAF7F1;color:#1E8E5A}
+.sa-chip.w{background:#FFF6E0;color:#9A6B00}
+
+.sa-pstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.sa-stat{background:#fff;border:1px solid #E6E3F1;border-radius:14px;padding:9px 10px;
+  box-shadow:0 1px 2px rgba(45,35,110,.06)}
+.sa-stat .k{font-size:9.5px;font-weight:600;color:#8A86A8}
+.sa-stat b{display:block;font-family:'Alexandria',sans-serif;font-size:16px;font-weight:800;margin-top:1px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sa-stat small{font-size:9.5px;font-weight:600;color:#8A86A8}
+.sa-stat .bar{height:4px;border-radius:99px;background:#F0EFF8;margin-top:6px;overflow:hidden}
+.sa-stat .bar em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#2C3790)}
+
+.sa-lvl{margin-top:10px;padding:12px;border-radius:16px;border:1px solid #E4DEFF;
+  background:linear-gradient(120deg,#F7F5FF,#fff)}
+.sa-lvl .r{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:7px}
+.sa-lvl .r b{font-family:'Alexandria',sans-serif;font-size:12.5px;font-weight:700;color:#221D4D}
+.sa-lvl .r span{font-size:10.5px;font-weight:600;color:#2C3790}
+.sa-lvl .bar{height:8px;border-radius:99px;background:#E9E4FF;overflow:hidden}
+.sa-lvl .bar em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#2C3790,#2C3790)}
+.sa-lvl small{display:block;margin-top:6px;font-size:10px;font-weight:500;color:#7A759C}
+
+.sa-badges{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.sa-badge{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid #E6E3F1;border-radius:999px;
+  padding:5px 10px 5px 8px;box-shadow:0 1px 2px rgba(45,35,110,.06);font-size:10px;font-weight:600;color:#2E2A5C}
+.sa-badge .e{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:#F3F0FF;
+  color:#2C3790;font-size:10px;font-weight:800;flex:none}
+.sa-badge.off{opacity:.45;filter:grayscale(.6)}
+
+.sa-subj{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #F1EFF8}
+.sa-subj:last-child{border-bottom:0}
+.sa-subj .dot{width:9px;height:9px;border-radius:50%;flex:none}
+.sa-subj .nm{flex:1;min-width:0;font-size:11.5px;font-weight:600;color:#2E2A5C;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sa-subj .bar{width:74px;height:5px;border-radius:99px;background:#F0EFF8;overflow:hidden;flex:none}
+.sa-subj .bar em{display:block;height:100%;border-radius:99px}
+.sa-subj .pc{font-size:10px;font-weight:700;color:#8A86A8;width:34px;text-align:start;flex:none}
+
+.sa-empty{background:#fff;border:1px dashed #DCD7F0;border-radius:18px;padding:22px 16px;text-align:center}
+.sa-empty b{display:block;font-family:'Alexandria',sans-serif;font-size:14px;font-weight:700;color:#221D4D;margin-bottom:6px}
+.sa-empty p{font-size:12px;color:#6B6784;line-height:1.9;margin:0 0 12px}
+
+/* ---------- البار السفلي (نفس شكل باقي الصفحات) ---------- */
+#nh-dock{position:fixed;bottom:14px;right:14px;left:14px;height:70px;border-radius:24px;
+  background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border:1px solid #E7E5F2;
+  box-shadow:0 18px 34px rgba(30,20,80,.14);display:flex;align-items:center;justify-content:space-around;
+  z-index:60;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;max-width:520px;margin:0 auto}
+#nh-dock a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;color:#9C9CB8;
+  font-weight:600;text-decoration:none;background:none;border:0;font-family:inherit;padding:0}
+#nh-dock a.on{color:#2C3790}
+#nh-dock svg{width:20px;height:20px}
+
+/* ---------- تصحيح تعارضات silk.css على الأزرار والحقول ---------- */
+.sa-tile,.sa-seg button,.sa-btn,.sa-row .val,.sa-row a.val,.sa-sw,#nh-dock a{min-height:0!important}
+.sa-sw{height:26px!important;width:44px!important;padding:0!important;line-height:0;flex:none}
+.sa-tile{padding:9px 5px!important}
+.sa-seg button{padding:9px 4px!important;min-height:38px!important}
+.sa-btn{padding:12px!important;min-height:44px!important}
+.sa-row .val,.sa-row a.val{padding:5px 10px!important;line-height:1.5}
+.sa-fld input,.sa-select{min-height:0!important}
+.sa-hero,.sa-phero,.sa-card,.sa-panel,.sa-stat,.sa-lvl{border-radius:16px}
+.sa-hero{border-radius:20px}
+.sa-fld input,.sa-select{min-height:0!important;height:auto!important;font-size:12.5px!important;
+  padding:9px 11px!important;background:#F8F7FD!important;border:1px solid #E6E3F1!important;
+  border-radius:11px!important;color:#2E2A5C!important;font-weight:600!important}
+.sa-row .sa-select{padding:7px 9px!important;font-size:11px!important;width:auto!important}
+
+/* ---------- منع تلوين كروت البروفايل بلون مادة (silk.js بيضيف sk-subj) ---------- */
+html .sa-card.sk-subj,html .sa-card{background:#fff!important;border-color:#E6E3F1!important}
+html .sa-hero.sk-subj,html .sa-hero{background:linear-gradient(135deg,#EFEAFF 0%,#F7F5FF 55%,#FFFFFF 100%)!important;border-color:#E4DEFF!important}
+html .sa-phero.sk-subj,html .sa-phero{background:#fff!important;border-color:#E4DEFF!important}
+html .sa-panel.sk-subj,html .sa-panel{background:#fff!important;border-color:#E4DEFF!important}

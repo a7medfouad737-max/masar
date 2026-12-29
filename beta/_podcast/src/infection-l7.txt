@@ -1,0 +1,156 @@
+مسار — Lecture 7: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Superbug seas: antimicrobial resistance across five islands. How microorganisms learn to resist the drugs designed to kill them, the selective pressure that picks the survivors, the causes behind it and what the patient should do, the food chain and the farms, the wastewater cycle that carries resistance back to people, and the beta-lactams with the penicillin and cephalosporin families.
+بحار الجراثيم المقاومة: مقاومة مضادات الميكروبات عبر خمس جزر. إزاي الميكروبات بتتعلم تقاوم الأدوية المصممة لقتلها، والضغط الانتقائي اللي بيكسب الناجين، والأسباب اللي وراها واللي المفروض يعمله المريض، وسلسلة الغذاء والمزارع، ودورة مياه الصرف اللي بترجع المقاومة للناس، والبيتا لاكتام بعائلتي البنسلينات والسيفالوسبورينات.
+١
+Island 1: what AMR is
+- الجزيرة 1: يعني إيه مقاومة: How resistance works: a mutation changes the penicillin-binding protein, the beta-lactam can no longer bind it, cell wall synthesis is not inhibited, and the bacterium survives the antibiotic.
+إزاي المقاومة بتحصل: طفرة بتغيّر بروتين ربط البنسلين، فالبكتيريا بقت مش بتتأثر بالبيتالاكتام، وتصنيع جدار الخلية مش بيتوقف، والبكتيريا بتعيش رغم المضاد الحيوي.
+AMR
+- مقاومة مضادات الميكروبات: Microorganisms such as bacteria, viruses, fungi and parasites develop the ability to resist the drugs designed to kill them or stop their growth
+الميكروبات زي البكتيريا والفيروسات والفطريات والطفيليات بتكتسب القدرة على مقاومة الأدوية المصممة لقتلها أو إيقاف نموها
+The consequence
+- النتيجة: The resistant microorganisms survive, multiply and spread, so infections become harder to treat
+الميكروبات المقاومة بتنجو وتتكاثر وتنتشر، فتصعب معالجة العدوى
+How it happens
+- إزاي بيحصل: Antimicrobials are used to treat infections, some microorganisms develop genetic changes that help them survive, the resistant ones survive while the others die, and they multiply and spread
+المضادات بتستخدم لعلاج العدوى، وبعض الميكروبات بتطور تغيرات جينية تساعدها على البقاء، فالمقاومة تنجو والباقي يموت، وبعدها تتكاثر وتنتشر
+1. A harmful colony
+1. مستعمرة ضارة
+A colony of harmful bacteria is growing
+مستعمرة بكتيريا ضارة بتنمو
+2. A mutation
+- 2. طفرة: A mutation creates one antibiotic-resistant cell
+طفرة بتصنع خلية واحدة مقاومة للمضاد
+3. Selective pressure
+- 3. ضغط انتقائي: The antibiotic kills the non-resistant cells
+المضاد بيقتل الخلايا غير المقاومة
+4. Survival and spread
+- 4. النجاة والانتشار: The resistant cells survive and proliferate
+الخلايا المقاومة بتنجو وتتكاثر
+Beta-lactam resistance
+- مقاومة البيتا لاكتام: A resistance gene in the bacterium mutates the gene that encodes the penicillin-binding protein, so the protein is altered and the beta-lactam cannot bind
+جين مقاومة في البكتيريا بيعمل طفرة في الجين المشفر لبروتين الارتباط بالبنسلين، فيتغير البروتين وميقدرش البيتا لاكتام يرتبط بيه
+Why that matters
+- ليه ده مهم: The cell wall is still built normally, so the antibiotic has nothing to block
+الجدار الخلوي بيتكون عادي، فالمضاد ملقاش حاجة يمنعها
+٢
+Island 2: causes and advice
+الجزيرة 2: الأسباب والنصيحة
+The main causes
+- الأسباب الرئيسية: Overuse and misuse of antibiotics, taking them without medical advice, not using them correctly, and excessive use in agriculture and animal production
+الإفراط في المضادات وسوء استخدامها، وتناولها بدون استشارة طبية، وعدم استخدامها صح، والإفراط في الزراعة والإنتاج الحيواني
+The five in the chart
+- الخمسة في الرسم: Over-prescription, patients not finishing treatment, overuse in livestock and fish farms, poor infection control in hospitals and clinics, and misdiagnosis of viral infections
+وصف مفرط، ومرضى ميكملوش العلاج، وإفراط في الماشية ومزارع الأسماك، وضعف مكافحة العدوى في المستشفيات والعيادات، وتشخيص خاطئ للعدوى الفيروسية
+What the WHO poster says
+- ملصق منظمة الصحة بيقول إيه: Taking antibiotics when they are not needed speeds up resistance, one of the biggest threats to global health, and overuse can make bacteria resistant so current treatments no longer work
+تناول المضاد بدون حاجة بيسرّع المقاومة، وهي من أكبر تهديدات الصحة العالمية، والإفراط بيخلي البكتيريا مقاومة فالعلاجات الحالية متبقاش تنفع
+If you stop early
+- لو وقفت بدري: Some bacteria stay alive and become stronger and harder to treat, which is antibiotic resistance
+بعض البكتيريا تفضل حية وتبقى أقوى وأصعب في العلاج، ودي المقاومة
+Take as prescribed
+- خد زي ما اتوصف: Take your antibiotics exactly as prescribed
+خد مضاداتك تماماً زي ما اتوصفت
+Finish the course
+- كمّل الكورس: Complete the full course, even if you feel better
+كمّل الكورس كامل حتى لو حسيت بتحسن
+Never share
+- ماتشاركش: Never share antibiotics with friends or family
+ماتشاركش المضادات مع الأصدقاء أو العائلة
+Never self-medicate
+- ماتعالجش نفسك: Do not buy or use antibiotics without proper medical advice
+ماتشتريش أو تستخدم مضادات بدون استشارة طبية مناسبة
+٣
+Island 3: the food chain
+الجزيرة 3: سلسلة الغذاء
+The chain in six steps
+- السلسلة في ست خطوات: Antimicrobials are given to food-producing animals, drug-resistant bacteria develop in them, they spread to the environment and to food, they are transferred to people by eating that food, and the infections can be more severe and harder to treat
+المضادات بتدي للحيوانات المنتجة للغذاء، فتتكون بكتيريا مقاومة فيها، وتنتشر للبيئة وللطعام، وتنتقل للناس بأكل الطعام، والعدوى تبقى أشد وأصعب علاجاً
+One Health
+- الصحة الواحدة: The WHO supports optimizing antimicrobial use in humans and animals through a One Health approach
+منظمة الصحة بتدعم ترشيد استخدام المضادات في الإنسان والحيوان بنهج الصحة الواحدة
+Veterinary use, 2020 to 2030
+الاستخدام البيطري 2020 إلى 2030
+China uses the most in farming, and Pakistan is set for the highest growth at 44 percent, then Australia 16 percent, Brazil, Mexico and Russia 13 percent each, and Thailand 12 percent
+الصين الأكثر استخداماً في المزارع، وباكستان الأعلى نمواً بـ44 بالمئة، ثم أستراليا 16 بالمئة، والبرازيل والمكسيك وروسيا 13 بالمئة لكل منها، وتايلاند 12 بالمئة
+٤
+Island 4: the environment
+الجزيرة 4: البيئة
+Environmental impact
+- الأثر البيئي: Wastewater from hospitals and pharmaceutical industries may contain antimicrobial residues and resistant microorganisms, which enter rivers and water bodies, and the environment becomes a reservoir for resistant bacteria
+مياه صرف المستشفيات وصناعة الأدوية قد تحتوي بقايا مضادات وميكروبات مقاومة، فتدخل الأنهار والمياه، والبيئة تبقى مستودع للبكتيريا المقاومة
+Six sources in wastewater
+- ستة مصادر في مياه الصرف: Agricultural waste, hospital waste, domestic waste, animal farm waste, aquaculture waste and the pharmaceutical industry
+مخلفات زراعية، ومخلفات مستشفيات، ومخلفات منزلية، ومخلفات مزارع الحيوان، ومخلفات الاستزراع السمكي، وصناعة الأدوية
+Four treatments
+- أربع معالجات: Adsorption, photocatalysis, filtration and oxidation
+الامتزاز، والتحفيز الضوئي، والترشيح، والأكسدة
+The cycle, steps 1 to 4
+- الدورة، من 1 لـ4: Antibiotics discharged from hospital wastewater into treatment plants, effluents released into watersheds, surface water carrying resistant bacteria used for irrigation, and activated sludge used as fertilizer
+مضادات بتصرف من مياه المستشفى لمحطات المعالجة، والمياه المعالجة بتطلق في المجاري المائية، ومياه سطحية ببكتيريا مقاومة تستخدم للري، والحمأة المنشطة تستخدم سماداً
+The cycle, steps 5 to 8
+- الدورة، من 5 لـ8: Resistant bacteria on food crops are eaten by people, contaminated water is used for domestic purposes, human faeces carrying resistant bacteria return to the plant, and overuse of antibiotics creates resistant bacteria in the gut
+البكتيريا المقاومة على المحاصيل بيأكلها الإنسان، والمياه الملوثة تستخدم منزلياً، والبراز البشري بالبكتيريا المقاومة بيرجع للمحطة، والإفراط في المضادات بيكوّن بكتيريا مقاومة في الأمعاء
+٥
+Island 5: antibiotics and control
+الجزيرة 5: المضادات والمكافحة
+Beta-lactams
+- البيتا لاكتام: A highly used family worldwide including penicillins, amoxicillin, ampicillin and flucloxacillin, acting by killing bacteria through inhibiting cell wall formation
+عائلة كثيرة الاستخدام عالمياً وتشمل البنسلينات والأموكسيسيلين والأمبيسيلين والفلوكلوكساسيلين، وبتقتل البكتيريا بمنع تكوين الجدار الخلوي
+Penicillins and their use
+- البنسلينات واستخدامها: Amoxicillin for respiratory, ampicillin for systemic, flucloxacillin for skin, penicillin V for throat, piperacillin for severe, cloxacillin for staphylococcal
+أموكسيسيللين للتنفسي، وأمبيسيللين للجهازي، وفلوكلوكساسيللين للجلد، وبنسلين في للحلق، وبيبراسيللين للشديدة، وكلوكساسيللين للعنقودية
+Cephalosporins and their use
+- السيفالوسبورينات واستخدامها: Ceftriaxone for severe, cefixime for typhoid, cefuroxime for respiratory, ceftazidime for pseudomonal, cefotaxime for meningitis, cefpodoxime for respiratory
+سيفترياكسون للشديدة، وسيفكسيم للتيفويد، وسيفوروكسيم للتنفسي، وسيفتازيديم للزائفة، وسيفوتاكسيم للسحايا، وسيفبودوكسيم للتنفسي
+Penicillins
+البنسلينات
+Cephalosporins
+السيفالوسبورينات
+Spectrum: narrow to broad
+الطيف: من ضيق إلى واسع
+Spectrum: broad
+الطيف: واسع
+Allergy: more
+الحساسية: أكثر
+Allergy: less
+الحساسية: أقل
+Cross allergy: common
+الحساسية المتقاطعة: شائعة
+Cross allergy: possible
+الحساسية المتقاطعة: ممكنة
+Example: amoxicillin
+مثال: أموكسيسيللين
+Example: ceftriaxone
+مثال: سيفترياكسون
+1. Stops the spread
+- 1. بيوقف الانتشار: Prevents resistant microorganisms spreading between patients, healthcare workers and the environment
+بيمنع انتشار الميكروبات المقاومة بين المرضى والعاملين والبيئة
+2. Fewer HAIs
+- 2. عدوى أقل: Reduces healthcare-associated infections that patients get while receiving care
+بيقلل العدوى المكتسبة من الرعاية الصحية أثناء تلقي الرعاية
+3. Keeps drugs working
+- 3. بيحافظ على فعالية الأدوية: Preserves the effectiveness of antimicrobials by reducing unnecessary use and resistance
+بيحافظ على فعالية المضادات بتقليل الاستخدام غير الضروري والمقاومة
+٦
+
+### ملخص المحاضرة
+- ١: Antimicrobial resistance (AMR): microorganisms gain the ability to resist drugs designed to kill them, so they survive, multiply and spread, and the infection becomes harder to treat.
+مقاومة المضادات: الميكروبات بتكتسب القدرة على مقاومة الأدوية المصممة لقتلها، فبتنجو وتتكاثر وتنتشر، والعدوى تصعب معالجتها.
+- ٢: Steps: a harmful colony grows, a mutation creates one resistant cell, selective pressure kills the non-resistant cells, and the resistant ones survive and spread.
+الخطوات: مستعمرة بكتيريا ضارة، فطفرة بتصنع خلية مقاومة، فالضغط الانتخابي بيقتل غير المقاومة، فالمقاومة تنجو وتنتشر.
+- ٣: Beta-lactam resistance: a resistance gene mutates the penicillin-binding protein, so the beta-lactam cannot bind and the cell wall is built normally.
+مقاومة البيتا لاكتام: طفرة في بروتين الارتباط بالبنسلين، فالمضاد مبيقدرش يرتبط، والجدار الخلوي بيتكون عادي.
+- ٤: Causes: overuse and misuse, use without medical advice, incomplete courses, overuse in farming and animal production, weak infection control, and wrong diagnosis of viral infections.
+الأسباب: وصف مفرط، ومرضى ميكملوش الكورس، واستخدام بدون استشارة، وإفراط في الزراعة والإنتاج الحيواني، وضعف مكافحة العدوى، وتشخيص خاطئ للعدوى الفيروسية.
+- ٥: Rules: take antibiotics exactly as prescribed, finish the course, never share them, and never self-medicate.
+القواعد: خد المضاد زي ما اتوصف، وكمّل الكورس، وماتشاركش المضاد، وماتعالجش نفسك.
+- ٦: Food chain: antibiotics given to food animals create resistant bacteria that spread to the environment and food and reach people; One Health guides prudent use in humans and animals.
+سلسلة الغذاء: مضادات للحيوانات، فبكتيريا مقاومة، فبيئة وطعام، فإنسان؛ ونهج الصحة الواحدة بيرشّد الاستخدام في الإنسان والحيوان.
+- ٧: The environment is a reservoir: hospital and pharmaceutical wastewater carry antibiotics and resistant bacteria, and treatment includes adsorption, photocatalysis, filtration and oxidation.
+البيئة مستودع للمقاومة: صرف المستشفيات وصناعة الأدوية؛ والمعالجة (امتزاز، وتحفيز ضوئي، وترشيح، وأكسدة) بتقلل الخطر.
+- ٨: Beta-lactams kill bacteria by blocking cell wall synthesis (penicillins and cephalosporins), while infection control prevents spread, reduces HAIs and keeps antibiotics working.
+البيتا لاكتام بتقتل البكتيريا بمنع تكوين الجدار الخلوي، ومكافحة العدوى بتمنع الانتشار وبتقلل العدوى المكتسبة وبتخلي المضادات تفضل شغالة.

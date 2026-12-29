@@ -1,0 +1,313 @@
+مسار — Lecture 3: Mechanics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Lecture 3 in five camps: what mechanics is, units and conversions, mass against weight, scalars against vectors, and the components of a force. Every camp carries its law, solved examples and the mistake that loses the mark, and the lecture closes with three practice problems and a ten-question exam.
+المحاضرة التالتة في خمس مخيمات: إيه هي الميكانيكا، والوحدات والتحويل، والكتلة والوزن، والقياسي والمتجه، ومركبات القوة. كل مخيم فيه القانون، وأمثلة محلولة، والخطأ اللي بيضيع الدرجة، والمحاضرة بتقفل بتلات مسائل وامتحان عشرة أسئلة.
+١
+The route: five camps
+خريطة المحاضرة: خمس مخيمات
+١
+Camp 1 — what mechanics is
+المخيم 1 — إيه هي الميكانيكا
+٢
+Camp 2 — units and conversions
+المخيم 2 — الوحدات والتحويل
+٣
+Camp 3 — mass and weight
+المخيم 3 — الكتلة والوزن
+٤
+Camp 4 — scalars and vectors
+المخيم 4 — القياسي والمتجه
+٥
+Camp 5 — components of a force
+المخيم 5 — مركبات القوة
+٦
+Banks and the final exam
+البنوك والامتحان النهائي
+٢
+What the exam asks first
+الأهم للامتحان
+Weight
+الوزن
+The point it tests
+النقطة اللي بيختبرها
+★★★
+★★★
+SI base units and derived units
+الوحدات الأساسية والمشتقة
+★★★
+★★★
+Converting length, mass, speed and area
+تحويل الطول والكتلة والسرعة والمساحة
+★★★
+★★★
+Mass and weight, W = m·g
+الكتلة والوزن
+★★★
+- ★★★: Scalars and vectors, distance and displacement
+القياسي والمتجه، والمسافة والإزاحة
+★★★
+★★★
+Components, Fx and Fy
+المركبات الأفقية والرأسية
+★★
+- ★★: Magnitude and direction back from the components
+المقدار والاتجاه من المركبتين
+٣
+Camp 1: what mechanics is
+المخيم 1: إيه هي الميكانيكا
+Mechanics
+- الميكانيكا: The study of motion and the effects of forces on objects
+دراسة الحركة وتأثير القوى على الأجسام
+Statics
+- الاستاتيكا: Objects that stay in equilibrium, where the forces on them cancel out
+أجسام بتفضل في اتزان، والقوى عليها بيلغي بعضها
+Dynamics
+- الديناميكا: Motion and the forces related to it, where the forces do not cancel
+الحركة والقوى المرتبطة بيها، والقوى ما بتلاغيش
+Every measurement is a value with a unit, like 2.50 m. A number without a unit is not a measurement, and one wrong unit makes the whole plan wrong.
+كل قياس قيمة معاها وحدة، زي 2.50 متر. رقم من غير وحدة مش قياس، ووحدة واحدة غلط بتخلي الخطة كلها غلط.
+٤
+Camp 2: units and conversions
+- المخيم 2: الوحدات والتحويل: Three base units — metre, kilogram, second — build every derived unit: area, volume, speed, acceleration and the newton.
+تلات وحدات أساسية — المتر والكيلوجرام والثانية — بيبنوا كل الوحدات المشتقة: المساحة والحجم والسرعة والعجلة والنيوتن.
+Quantity
+الكمية
+Unit and symbol
+الوحدة والرمز
+Length
+الطول
+metre · m (base)
+المتر · m (أساسية)
+Mass
+الكتلة
+kilogram · kg (base)
+الكيلوجرام · kg (أساسية)
+Time
+الزمن
+second · s (base)
+الثانية · s (أساسية)
+Area and volume
+المساحة والحجم
+m² and m³ (derived)
+م² و م³ (مشتقة)
+Speed and acceleration
+السرعة والعجلة
+m/s and m/s² (derived)
+م/ث و م/ث² (مشتقة)
+Force
+القوة
+newton · N, and 1 N = 1 kg·m/s²
+النيوتن · N، و1 نيوتن = 1 كجم·م/ث²
+١
+250 cm × (1 m / 100 cm) = 2.50 m
+250 سم × (1 متر / 100 سم) = 2.50 متر
+٢
+1800 g × (1 kg / 1000 g) = 1.80 kg
+1800 جرام × (1 كجم / 1000 جرام) = 1.80 كجم
+٣
+km/h
+3.6
+كم/ساعة
+3.6
+- ٤: A board 30.0 cm by 10.0 cm becomes 0.300 m by 0.100 m, so A = 0.0300 m²
+لوح 30.0 سم × 10.0 سم بيبقى 0.300 متر × 0.100 متر، فالمساحة = 0.0300 متر مربع
+- ٥: Multiply by a ratio equal to one, so the length itself never changes — only the number and the unit
+بنضرب في نسبة بتساوي واحد، فالطول ما بيتغيرش، اللي بيتغير الرقم والوحدة
+٥
+Camp 3: mass and weight
+- المخيم 3: الكتلة والوزن: The same bag: 3.20 kg of mass, and a weight of 31.4 N pointing straight down.
+نفس الشنطة: كتلتها 3.20 كجم، ووزنها 31.4 نيوتن رأسيًا لتحت.
+Mass m
+- الكتلة: The inertia of the object · a scalar: a value and a unit, no direction · measured in kilograms · never changes with place
+قصور الجسم · كمية قياسية: قيمة ووحدة من غير اتجاه · بتتقاس بالكيلوجرام · ما بتتغيرش بالمكان
+Weight W
+- الوزن: The gravitational force on the object · a vector: magnitude and direction, downward · measured in newtons
+قوة جذب الأرض للجسم · كمية متجهة: مقدار واتجاه، لتحت · بيتقاس بالنيوتن
+W = m·g
+- الوزن = الكتلة × g: g = 9.81 N/kg near the Earth, and to go back divide the weight by g
+g = 9.81 نيوتن/كجم قرب الأرض، وللعكس اقسم الوزن على g
+- ١: m = 3.20 kg: W = 3.20 × 9.81 = 31.392, which rounds to 31.4 N downward
+كتلة 3.20 كجم: الوزن = 3.20 × 9.81 = 31.392، وبنقرّبها لـ31.4 نيوتن لتحت
+٢
+147
+9.81
+147
+9.81
+- ٣: Round the final answer to three significant figures, as the lecture does
+قرّب الإجابة النهائية لتلات أرقام معنوية زي ما المحاضرة بتعمل
+٦
+Camp 4: scalars and vectors
+المخيم 4: القياسي والمتجه
+Scalar
+- كمية قياسية: A magnitude with no spatial direction: mass, time, distance, speed · it adds and subtracts like an ordinary number
+مقدار من غير اتجاه: الكتلة والزمن والمسافة والسرعة · بتتجمع وتتطرح زي الأرقام العادية
+Vector
+- كمية متجهة: A magnitude with a direction: force, displacement, velocity, weight · the direction is part of the answer
+مقدار مع اتجاه: القوة والإزاحة والسرعة المتجهة والوزن · والاتجاه جزء من الإجابة
+Scalars
+كميات قياسية
+Vectors
+كميات متجهة
+mass 2.00 kg
+الكتلة 2.00 كجم
+force 20.0 N to the right
+قوة 20.0 نيوتن لليمين
+time 5.00 s
+الزمن 5.00 ثانية
+displacement 4.00 m east
+إزاحة 4.00 متر شرقًا
+distance 12.0 m
+المسافة 12.0 متر
+velocity 3.00 m/s north
+سرعة 3.00 متر/ثانية شمالًا
+speed 3.00 m/s
+السرعة 3.00 متر/ثانية
+weight 19.6 N downward
+وزن 19.6 نيوتن لتحت
+- ١: Walk 30.0 m east, then 20.0 m west: distance = 30.0 + 20.0 = 50.0 m
+امشي 30.0 متر شرق وبعدين 20.0 متر غرب: المسافة = 50.0 متر
+- ٢: The same walk gives displacement = +30.0 − 20.0 = +10.0 m east
+نفس المشية بتدي إزاحة = +30.0 − 20.0 = +10.0 متر شرقًا
+- ٣: Walk 4.00 m east, then 3.00 m north: distance = 7.00 m, displacement = √(4² + 3²) = 5.00 m
+امشي 4.00 متر شرق وبعدين 3.00 متر شمال: المسافة 7.00 متر، والإزاحة = 5.00 متر بفيثاغورس
+- ٤: The two paths are perpendicular, which is why Pythagoras works here
+المسارين متعامدين، وعشان كده فيثاغورس بينفع هنا
+Signs on the axes
+- الإشارات على المحاور: Take +x to the right and +y upward, so 40.0 N to the left gives Fx = −40.0 N and Fy = 0
+خد +x يمين و +y لفوق، فقوة 40.0 نيوتن لليسار معناها المركبة الأفقية −40.0 والرأسية صفر
+The sign is the direction
+- الإشارة هي الاتجاه: A force to the left is not a smaller force, it is a force the other way, so never drop the sign
+قوة لليسار مش قوة أصغر، دي قوة في الاتجاه التاني، فماتسيبهاش
+٧
+Camp 5: components of a force
+- المخيم 5: مركبات القوة: The same 30° gives different components depending on the reference: 50 N at 30° from the horizontal splits as 43.3 and 25.0, while 80 N at 30° from the vertical splits as 40.0 and 69.3.
+نفس الـ30 درجة بتدي مركبات مختلفة حسب المرجع: 50 نيوتن بزاوية 30 من الأفقي بتتقسم 43.3 و25.0، و80 نيوتن بزاوية 30 من الرأسي بتتقسم 40.0 و69.3.
+From the horizontal
+- من الزاوية الأفقية: Fx = F cos θ and Fy = F sin θ, with θ measured from the positive x axis
+المركبة الأفقية بالقانون مع جيب التمام، والرأسية بالجيب، والزاوية من المحور الأفقي الموجب
+From the vertical
+- من الزاوية الرأسية: The two swap: Fx = F sin α and Fy = F cos α
+الاتنين بيتعكسوا: الأفقية بالجيب والرأسية بجيب التمام
+The triangle tools
+أدوات المثلث
+opposite
+hypotenuse
+adjacent
+hypotenuse
+opposite
+adjacent
+المقابل
+الوتر
+المجاور
+الوتر
+المقابل
+المجاور
+- ١: 50.0 N at 30° above +x: Fx = 43.3 N and Fy = +25.0 N, both positive
+50.0 نيوتن بزاوية 30 فوق المحور الموجب: الأفقية 43.3 والرأسية +25.0، والاتنين موجبين
+- ٢: 80.0 N at 30° from +y: Fx = 80.0 sin 30° = 40.0 N and Fy = 80.0 cos 30° = 69.3 N
+80.0 نيوتن بزاوية 30 من المحور الرأسي: الأفقية 40.0 والرأسية 69.3
+- ٣: 60.0 N at 150°: Fx = 60.0 cos 150° = −52.0 N and Fy = 60.0 sin 150° = +30.0 N
+60.0 نيوتن بزاوية 150: الأفقية −52.0 والرأسية +30.0
+- ٤: Back from the components: Fx = −30.0 and Fy = +40.0 give F = √(30² + 40²) = 50.0 N
+والعكس: من المركبتين −30.0 و+40.0 المقدار = 50.0 نيوتن
+٥
+40.0
+- 30.0: والزاوية = 53.1 درجة فوق المحور السالب، أو 126.9 درجة من الموجب
+٨
+The practice problems, solved
+مسائل التدريب محلولة
+١
+450
+1000
+450
+1000
+- ٢: A 4.50 kg bag: W = 4.50 × 9.81 = 44.1 N, vertically downward
+شنطة 4.50 كجم: الوزن = 4.50 × 9.81 = 44.1 نيوتن، رأسيًا لتحت
+- ٣: 20.0 N at 60° below +x: Fx = 20.0 cos 60° = 10.0 N and Fy = −20.0 sin 60° = −17.3 N
+20.0 نيوتن بزاوية 60 تحت الأفقي: الأفقية 10.0 والرأسية −17.3
+٩
+Definitions bank
+بنك التعريفات
+Mechanics
+- الميكانيكا: Studies motion and the effects of forces on objects
+بتدرس الحركة وتأثير القوى على الأجسام
+Statics
+الاستاتيكا
+Objects in equilibrium
+الأجسام في حالة اتزان
+Dynamics
+الديناميكا
+Motion and the forces related to it
+الحركة والقوى المرتبطة بيها
+Base unit
+- الوحدة الأساسية: The metre, the kilogram and the second here
+المتر والكيلوجرام والثانية
+Derived unit
+- الوحدة المشتقة: Built from the base units, like the newton
+مبنية من الأساسية، زي النيوتن
+Mass
+- الكتلة: The inertia of the object, a scalar in kilograms
+قصور الجسم، كمية قياسية بالكيلوجرام
+Weight
+- الوزن: The gravitational force, a vector in newtons
+قوة الجذب، كمية متجهة بالنيوتن
+Scalar and vector
+- القياسي والمتجه: Magnitude only, or magnitude and direction
+مقدار بس، أو مقدار واتجاه
+١٠
+Formulas bank
+بنك القوانين
+Law
+القانون
+What it gives
+بيدي إيه
+1 N = 1 kg·m/s²
+النيوتن
+the newton in base units
+النيوتن بالوحدات الأساسية
+length × (1 m / 100 cm)
+الطول
+centimetres to metres
+من سم لمتر
+mass × (1 kg / 1000 g)
+الكتلة
+grams to kilograms
+من جرام لكجم
+km/h
+3.6
+السرعة
+kilometres per hour to m/s
+من كم/ساعة لمتر/ثانية
+W = m·g
+الوزن
+the weight, with g = 9.81 N/kg
+الوزن، و g = 9.81
+Fx = F cos θ , Fy = F sin θ
+المركبات
+the components, θ from the horizontal
+المركبتين، والزاوية من الأفقي
+F = √(Fx² + Fy²)
+المقدار
+the magnitude back from the components
+المقدار من المركبتين
+α = tan⁻¹(Fy / Fx)
+الزاوية
+the angle back from the components
+الزاوية من المركبتين
+١١
+
+### ملخص المحاضرة
+- ١: Lecture 3 lays the base: what mechanics is, units and conversion, mass versus weight, scalars versus vectors, and the components of a force.
+المحاضرة ٣ بتحط الأساس: إيه هي الميكانيكا، والوحدات والتحويل، والكتلة والوزن، والقياسي والمتجه، ومركبات القوة.
+- ٢: Mechanics splits into kinematics (motion without asking why) and dynamics (motion and its causes); statics studies bodies at rest.
+الميكانيكا بتنقسم لكينماتيكا (الحركة من غير سؤال ليه) وديناميكا (الحركة وأسبابها)؛ والاستاتيكا بتدرس الأجسام الساكنة.
+- ٣: Mass is the amount of matter in the body and stays the same everywhere (kg); weight is the pull of gravity on that mass (W = m g) and changes with g, so it is measured in newtons.
+W = m g)
+g
+- ٤: A scalar has magnitude only (distance, speed, mass, time); a vector has magnitude and direction (displacement, velocity, acceleration, force).
+الكمية القياسية ليها مقدار بس (المسافة، السرعة، الكتلة، الزمن)؛ والمتجهة ليها مقدار واتجاه (الإزاحة، السرعة المتجهة، العجلة، القوة).
+- ٥: A force at an angle is replaced by two perpendicular components, F cos θ and F sin θ; this is how you handle every angled force in the exam.
+F cos θ
+F sin θ

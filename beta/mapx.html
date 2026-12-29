@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script src="looks.js?v=4"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<meta name="color-scheme" content="light only">
+<title>خرايط تفاعلية · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=87">
+<link rel="stylesheet" href="styles-c.css?v=25">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="exams.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<link rel="stylesheet" href="nabd-chrome.css?v=1">
+<link rel="stylesheet" href="styles-nabd-shell.css?v=1">
+<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
+<style>
+  :root{--line:#E7E5F2;--ink:#1B1B33;--muted:#8C8CA8;--brand:#2C3790}
+  body[data-page="mapx"]{background:#F6F5FB}
+  .mx-head{padding:4px 2px 6px}
+  .mx-back{display:inline-block;font-size:12px;font-weight:700;color:var(--brand);text-decoration:none;margin-bottom:8px}
+  .mx-h1{font-size:22px;font-weight:800;margin:2px 0 6px;color:var(--ink)}
+  .mx-sub{font-size:12px;color:var(--muted);line-height:1.8;margin:0 0 10px}
+  .mx-chips{display:flex;gap:7px;overflow-x:auto;padding-bottom:4px;margin-bottom:8px}
+  .mx-chip{flex:none;font-family:inherit;font-size:11.5px;font-weight:800;border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:8px 12px}
+  .mx-chip.on{background:#23235B;border-color:#23235B;color:#fff}
+  .mx-pick{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 12px;margin-bottom:10px;max-width:100%;overflow:hidden}
+  .mx-pick select{flex:1;min-width:0;border:0;outline:0;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--ink);background:transparent;text-align:right;direction:rtl;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+  .mx-stage{position:relative;height:44vh;min-height:300px;border-radius:20px;border:1px solid var(--line);background:radial-gradient(circle at 50% 40%,#fff 0%,#F3F1FB 70%);box-shadow:0 10px 24px rgba(30,20,80,.06);overflow:hidden;touch-action:none}
+  .mx-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .mx-zoom{position:absolute;left:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;z-index:3}
+  .mx-zoom button{width:36px;height:36px;border-radius:12px;border:1px solid var(--line);background:#fff;color:#23235B;font-size:17px;font-weight:800;font-family:inherit;box-shadow:0 6px 14px rgba(30,20,80,.10)}
+  .mx-hint{position:absolute;right:10px;top:10px;font-size:10px;color:var(--muted);background:rgba(255,255,255,.85);border-radius:999px;padding:4px 9px;z-index:3}
+  .mx-sheet{position:fixed;left:9px;right:9px;bottom:calc(104px + env(safe-area-inset-bottom));z-index:90;background:#fff;border-radius:22px;box-shadow:0 -14px 34px rgba(30,20,80,.18);padding:16px;transform:translateY(130%);transition:transform .22s ease;max-height:60vh;overflow:auto;opacity:0;pointer-events:none}
+  .mx-sheet.on{transform:translateY(0);opacity:1;pointer-events:auto}
+  .mx-sheet h3{font-size:16px;font-weight:800;margin:0 0 4px;color:var(--ink)}
+  .mx-sheet .mx-src{font-size:10.5px;color:var(--muted);margin:0 0 10px}
+  .mx-sheet ul{margin:0;padding:0;list-style:none}
+  .mx-sheet li{font-size:12.5px;line-height:1.85;color:var(--ink);padding:8px 0;border-top:1px solid #F3F1FA}
+  .mx-sheet li:first-child{border-top:0}
+  .mx-sheet .mx-act{display:flex;gap:9px;margin-top:12px}
+  .mx-sheet .mx-act a,.mx-sheet .mx-act button{flex:1;text-align:center;text-decoration:none;border:0;font-family:inherit;font-size:13px;font-weight:800;border-radius:14px;padding:13px}
+  .mx-sheet .mx-act a{background:#23235B;color:#fff}
+  .mx-sheet .mx-act button{background:#fff;color:#2C3790;border:1px solid #DED8FF}
+  html[data-look] > .ask-fab.ask-fab{display:none!important}
+  .wrap{padding-bottom:200px}
+</style>
+<link rel="stylesheet" href="silk-fonts.css?v=1">
+<link rel="stylesheet" href="silk.css?v=55">
+</head>
+<body data-page="mapx">
+<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
+<div class="wrap">
+  <section id="mxhead"></section>
+  <section id="mxbody"></section>
+</div>
+<div class="mx-sheet" id="mxSheet"></div>
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=99"></script>
+<script src="qbank.js?v=1"></script>
+<script src="mindmaps-data.js?v=5"></script>
+<script src="suborder.js?v=1"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=12"></script>
+<script src="ask-key.js?v=1"></script>
+<script src="app-c.js?v=89"></script>
+<script src="nabd-chrome.js?v=12"></script>
+<script src="nabd-shell.js?v=1"></script>
+<script src="mapx.js?v=3"></script>
+</body>
+</html>

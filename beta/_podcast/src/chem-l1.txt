@@ -1,0 +1,190 @@
+مسار — Lecture 1: General Chemistry
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Carbohydrates in five laps: the fuel and the formula, the rings of monosaccharides, the isomer family, the reactions and tests, then the three disaccharides. Every lap ends with the sentence the exam asks for.
+الكربوهيدرات في خمس لفات: الوقود والصيغة، وحلقات السكريات الأحادية، وعائلة المتماكبات، والتفاعلات والاختبارات، وبعدها السكريات الثنائية الثلاثة. كل لفة بتخلص بالجملة اللي بيسألها الامتحان.
+١
+Lap 1: the fuel and the formula
+اللفة 1: الوقود والصيغة
+Carbohydrate
+- الكربوهيدرات: Made of carbon, hydrogen and oxygen · general form Cn(H2O)n · the empirical formula is (CH2O)n
+من الكربون والهيدروجين والأكسجين · الصيغة العامة Cn(H2O)n · والصيغة الأولية (CH2O)n
+Saccharide
+- ساكاريد: From the Latin for sugar, literally sweet sand · the word used for every sugar unit
+من اللاتينية بمعنى سكر أي رمل حلو · الكلمة المستخدمة لكل وحدة سكر
+Where they come from
+- من أين تأتي: Plants build them by photosynthesis · respiration releases the energy back
+النباتات بتبنيها بالبناء الضوئي · والتنفس بيحرر الطاقة
+- ١: Photosynthesis: 6CO2 + 6H2O + energy gives C6H12O6 + 6O2
+البناء الضوئي: 6CO2 + 6H2O + طاقة تعطي C6H12O6 + 6O2
+- ٢: Count the atoms on both sides: C 6 = 6, H 12 = 12, O 18 = 18
+عد الذرات على الجانبين: كربون 6 = 6، هيدروجين 12 = 12، أكسجين 18 = 18
+- ٣: Respiration runs the equation backwards and releases the energy
+التنفس بيمشي المعادلة بالعكس ويحرر الطاقة
+Class
+القسم
+Size
+الحجم
+Simple: monosaccharides
+بسيطة: أحادية
+One sugar unit, e.g. glucose
+وحدة سكر واحدة مثل الجلوكوز
+Complex: disaccharides
+- معقدة: ثنائية: Two sugar units, e.g. lactose and maltose
+وحدتين مثل اللاكتوز والمالتوز
+Complex: oligosaccharides
+معقدة: قليلة التعدد
+Up to 9 sugar units
+حتى 9 وحدات
+Complex: polysaccharides
+معقدة: متعددة
+Up to 10,000 sugar units
+حتى 10,000 وحدة
+٢
+Lap 2: rings of monosaccharides
+اللفة 2: حلقات السكريات الأحادية
+Glucose closes into a six-membered pyranose ring; fructose into a five-membered furanose ring.
+الجلوكوز بيقفل على حلقة سداسية بيرانوز، والفركتوز على حلقة خماسية فيورانوز.
+Hemiacetal
+- هيمي أسيتال: An OH and an OR on the same carbon · made from an aldehyde plus an alcohol · unstable on its own
+هيدروكسيل وألكوكسي على نفس الكربون · من ألدهيد مع كحول · وغير ثابت لوحده
+Hemiketal
+- هيمي كيتال: The same arrangement starting from a ketone instead of an aldehyde
+نفس الترتيب لكن من كيتون بدل الألدهيد
+Cyclic hemiacetal
+- هيمي أسيتال حلقي: Forms readily when the OH and the carbonyl sit in the same molecule, as in 4-hydroxypentanal
+بيتكون بسهولة لما الهيدروكسيل والكربونيل في نفس الجزيء، زي 4-هيدروكسي بنتانال
+Pyranose
+- بيرانوز: The six-membered Haworth ring, as in glucose
+الحلقة السداسية في تركيب هاورث، زي الجلوكوز
+Furanose
+- فيورانوز: The five-membered Haworth ring, as in fructose
+الحلقة الخماسية في تركيب هاورث، زي الفركتوز
+Anomeric carbon
+- الكربون الأنوميري: C1 in an aldose · the carbon that carries the two options alpha and beta
+الكربون الأول في الألدوز · الكربون اللي بيحمل الاختيارين ألفا وبيتا
+Chair and boat
+- الكرسي والقارب: Two shapes of the same ring · the chair is the more stable one
+شكلين لنفس الحلقة · والكرسي هو الأكثر ثباتًا
+Same ring, only the OH on C1 moves: down is alpha, up is beta.
+نفس الحلقة، اللي بيتغير هو الهيدروكسيل على الكربون الأول: لتحت ألفا ولفوق بيتا.
+٣
+Lap 3: the isomer family
+اللفة 3: عائلة المتماكبات
+- ١: Structural isomers: aldose against ketose, the C=O at the end or inside
+متماكبات بنائية: ألدوز مقابل كيتوز، الكربونيل في الطرف أو في الداخل
+- ٢: Stereoisomers: D and L, the OH on the right or on the left
+متماكبات فراغية: دي وإل، الهيدروكسيل يمين أو يسار
+- ٣: Optical: d(+) turns light right, l(-) turns it left, dl is a racemic tie
+ضوئي: d(+) بيلف الضوء يمين، l(-) شمال، و dl مزيج راسيمي متعادل
+- ٤: Epimers: one carbon differs, galactose at C-4 and mannose at C-2
+متناظرات فوقية: كربون واحد مختلف، الجالاكتوز عند الرابع والمانوز عند الثاني
+- ٥: Anomers: they differ at the anomeric carbon, C-1
+أنوميرات: بيختلفوا عند الكربون الأنوميري الأول
+Aldose and ketose
+- ألدوز وكيتوز: Glucose carries the C=O at the end, fructose carries it inside · same formula, different arrangement
+الجلوكوز كربونيله في الطرف والفركتوز في الداخل · نفس الصيغة وترتيب مختلف
+Polarimeter
+- البولاريميتر: Light passes through the sugar solution and its plane turns right or left
+الضوء بيعدي في محلول السكر فيلف مستواه يمين أو شمال
+Epimer
+- متناظر فوقي: Two sugars that differ at exactly one carbon · galactose is the C-4 epimer of glucose, mannose the C-2 epimer
+سكرين بيختلفوا في كربون واحد بس · الجالاكتوز عند الرابع والمانوز عند الثاني
+٤
+Lap 4: reactions and tests
+اللفة 4: التفاعلات والاختبارات
+Test
+الاختبار
+What happens
+بيحصل إيه
+Molisch and Seliwanoff
+- موليش وسيليوانوف: Strong acid removes 3 H2O and gives a furfural derivative, which colours with a phenolic compound
+حمض قوي بينزع 3 ماء ويعطي مشتق فورفورال، وبيتلون مع مركب فينولي
+Benedict and Fehling
+- بنديكت وفهلنج: In alkali the sugar forms an enediol, Cu2+ is reduced and red Cu2O precipitates
+في القلوي بيتكون إينديول، النحاس بيختزل وراسب أحمر
+Osazone
+- الأوزازون: Phenylhydrazine gives yellow crystals, but only with reducing sugars
+فينيل هيدرازين بيدي بلورات صفراء، مع السكريات المختزلة بس
+Enediol switch
+- مفتاح الإينديول: In alkali glucose, fructose and mannose interconvert through an enediol · shifting hydrogen is tautomerization
+في القلوي الجلوكوز والفركتوز والمانوز بيتحولوا لبعض عبر إينديول · وانتقال الهيدروجين تحول توتومري
+Oxidation products
+- نواتج الأكسدة: Aldonic acid with hydrobromous reagent (gluconic), saccharic or aldaric with HNO3 (glucosaccharic), uronic with enzymes (glucuronic)
+ألدونيك بالهيدروبروموس (جلوكونيك)، وساكاريك أو ألداريك بحمض النيتريك، ويورونيك بالإنزيمات (جلوكورونيك)
+Sugar alcohols
+- كحولات سكرية: Sorbitol, mannitol, dulcitol and ribitol come from reduction
+السوربيتول والمانيتول والدولسيتول والريبيتول من الاختزال
+Osazone crystals
+- بلورات الأوزازون: Glucosazone gives needles, maltosazone sunflower petals, lactosazone a cotton ball
+جلوكوزازون إبر، ومالتوزازون بتلات عباد الشمس، ولاكتوزازون كرة قطنية
+Glycoside bond
+- رابطة الجليكوسيد: O- or N-glycosidic · alpha points down and beta points up
+أكسجينية أو نيتروجينية · ألفا لتحت وبيتا لفوق
+Glucose, fructose and mannose give the same osazone because the lower four carbons are identical; sucrose gives none, because it has no free anomeric carbon.
+الجلوكوز والفركتوز والمانوز بيدّوا نفس الأوزازون لأن الأربع كربونات السفلية متطابقة، والسكروز مش بيدي حاجة لأنه مفيهوش كربون أنوميري حر.
+٥
+Lap 5: the three disaccharides
+اللفة 5: السكريات الثنائية الثلاثة
+١
+Monosaccharide plus monosaccharide
+سكر أحادي مع سكر أحادي
+- ٢: Dehydration loses one H2O between two hydroxyls
+نزع الماء بين مجموعتي هيدروكسيل
+- ٣: A glycosidic bond forms, and hydrolysis breaks it back
+تتكون رابطة جليكوسيدية والتحلل المائي بيكسرها
+- ٤: The anomeric carbon carries the most reactive OH, C1 in an aldose
+الكربون الأنوميري فيه أنشط هيدروكسيل، وهو الأول في الألدوز
+Four bonds side by side: maltose alpha(1-4), cellobiose beta(1-4), lactose beta(1-4), sucrose alpha,beta-1,2.
+أربع روابط جنب بعض: مالتوز ألفا 1-4، وسيلوبيوز بيتا 1-4، ولاكتوز بيتا 1-4، وسكروز ألفا وبيتا 1-2.
+Sugar
+السكر
+What it is
+إيه هو
+Maltose
+- المالتوز: Malt sugar from starch breakdown · glucose + glucose · alpha(1-4) · reducing
+سكر الشعير من تكسير النشا · جلوكوز + جلوكوز · ألفا 1-4 · مختزل
+Lactose
+- اللاكتوز: Milk sugar · glucose + galactose · beta(1-4) · reducing · hydrolysed by lactase
+سكر الحليب · جلوكوز + جالاكتوز · بيتا 1-4 · مختزل · بيتحلل باللاكتيز
+Sucrose
+- السكروز: Table sugar · glucose + fructose · alpha,beta-1,2 · non-reducing · hydrolysed by sucrase or invertase
+سكر المائدة · جلوكوز + فركتوز · ألفا وبيتا 1-2 · غير مختزل · بيتحلل بالسكراز أو الإنفرتيز
+Reducing sugar
+- سكر مختزل: Has a free anomeric carbon, so it opens, forms an enediol and gives the red Cu2O with Benedict's
+عنده كربون أنوميري حر، فبيفتح ويعطي إينديول وراسب أحمر مع بنديكت
+Non-reducing sugar
+- سكر غير مختزل: Both anomeric carbons are tied in the glycosidic bond, as in sucrose, so nothing opens and no red appears
+الكربونين الأنوميريين مربوطين في الرابطة الجليكوسيدية زي السكروز، فمفيش فتح ومفيش أحمر
+Sugar cane and beet
+- قصب السكر والبنجر: Table sugar comes from cane at about 20% by mass, or from beets at about 15%
+سكر المائدة من القصب حوالي 20% بالكتلة أو من البنجر حوالي 15%
+٦
+Exam must-know
+الأهم للامتحان
+- ١: Empirical formula (CH2O)n, made by photosynthesis
+الصيغة الأولية (CH2O)n، وبتتكون بالبناء الضوئي
+- ٢: Aldehyde + alcohol gives hemiacetal; ketone + alcohol gives hemiketal
+ألدهيد + كحول = هيمي أسيتال، وكيتون + كحول = هيمي كيتال
+- ٣: The anomeric carbon is C1 in an aldose, and alpha and beta are anomers
+الكربون الأنوميري هو الأول في الألدوز، وألفا وبيتا أنوميران
+- ٤: Epimers of glucose: galactose at C-4, mannose at C-2
+متناظرات الجلوكوز: الجالاكتوز عند الرابع والمانوز عند الثاني
+- ٥: Maltose glucose+glucose alpha(1-4) reducing · lactose glucose+galactose beta(1-4) reducing · sucrose glucose+fructose alpha,beta-1,2 non-reducing
+مالتوز ولاكتوز مختزلين، والسكروز غير مختزل
+٧
+
+### ملخص المحاضرة
+- ١: Carbohydrates are the body's first fuel and follow the formula (CH2O)n; they are classified by the number of sugar units into mono-, di- and polysaccharides.
+CH2O)n
+- ٢: Monosaccharides are classified by the number of carbons (triose to hexose) and by the functional group, so an aldose has an aldehyde group and a ketose has a ketone group.
+السكريات الأحادية بتتصنف بعدد ذرات الكربون (من ثلاثي لسداسي) وبالمجموعة الفعالة، فالألدوز فيه مجموعة ألدهيد والكيتوز فيه مجموعة كيتون.
+- ٣: In solution the straight chain closes into a ring (pyranose with six members or furanose with five), and the new carbon created at the closure is the anomeric carbon that gives the alpha and beta forms.
+في المحلول السلسلة المفتوحة بتقفل حلقة (بايرانونس سداسية أو فيورانوس خماسية)، والكربون الجديد اللي بيتكوّن عند القفل هو الكربون الأنومري اللي بيدي الشكلين ألفا وبيتا.
+- ٤: The isomer family: structural isomers, stereoisomers, enantiomers (mirror images), epimers (differ at one carbon) and anomers (differ only at the anomeric carbon).
+enantiomers)
+- ٥: The reactions and tests: oxidation to acids, reduction to sugar alcohols, osazone formation, and the colour tests that identify reducing sugars.
+التفاعلات والاختبارات: الأكسدة لأحماض، والاختزال لكحولات السكر، وتكوين الأوسازون، والاختبارات اللونية اللي بتتعرف بيها السكريات المختزلة.
+- ٦: The three disaccharides: sucrose (glucose + fructose), lactose (glucose + galactose) and maltose (glucose + glucose), each with its own glycosidic bond.
+السكريات الثنائية التلاتة: السكروز (جلوكوز + فركتوز)، واللاكتوز (جلوكوز + جالاكتوز)، والمالتوز (جلوكوز + جلوكوز)، وكل واحد ليه رابطة جليكوسيدية مختلفة.

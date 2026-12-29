@@ -1,0 +1,190 @@
+مسار — Lecture 2: General Chemistry
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Chain Works: alkanes from the factory floor. Foundations and carbon classes, then the IUPAC name factory, the eight naming rules on the assembly line, the alkyl parts shop, and the three ways to build an alkane.
+مصنع السلاسل: الألكانات من أرض المصنع. الأساسيات وأنواع الكربون، وبعدها مصنع أسماء أيوباك، والقواعد الثمانية على خط التجميع، ومتجر مجموعات الألكيل، والطرق الثلاثة لبناء ألكان.
+- ١: Foundations: hydrocarbons and carbon classes
+الأساسيات: الهيدروكربونات وأنواع الكربون
+Hydrocarbon
+هيدروكربون
+A compound of carbon and hydrogen only
+مركب من الكربون والهيدروجين بس
+Alkane
+- ألكان: A saturated hydrocarbon: every C—C bond is single · formula CnH2n+2 · each extra carbon adds CH2
+هيدروكربون مشبع كل روابط الكربون أحادية · صيغته CnH2n+2 · وكل كربون إضافي بيضيف CH2
+Primary carbon 1°
+- كربون أولي: Touches exactly one other carbon · its hydrogens are 1° hydrogens
+بيلمس كربون واحد بس · وهيدروجيناته أولية
+Secondary carbon 2°
+كربون ثانوي
+Touches two carbons
+بيلمس كربونين
+Tertiary carbon 3°
+- كربون ثالثي: Touches three carbons · its one hydrogen is a 3° hydrogen
+بيلمس تلات كربونات · وهيدروجينه الوحيد ثالثي
+Alkyl group
+- مجموعة ألكيل: An alkane minus one hydrogen · formula CnH2n+1 · R stands for any alkyl group
+ألكان ناقص هيدروجين · صيغتها CnH2n+1 · والرمز R لأي مجموعة ألكيل
+- ١: Count the carbons each carbon touches, never the hydrogens
+عد الكربونات اللي كل كربون بيلمسها، مش الهيدروجينات
+- ٢: One carbon attached: 1°, two: 2°, three: 3°
+كربون واحد متصل: أولي، واتنين: ثانوي، وتلاتة: ثالثي
+- ٣: The hydrogens take the class of the carbon they sit on
+الهيدروجينات بتاخد نوع الكربون اللي هي عليه
+- ٤: Alkyl name: drop -ane from the alkane and add -yl
+اسم الألكيل: احذف ane من الألكان وأضف yl
+٥
+C2H6 is ethane, so C2H5 is ethyl
+C2H6 إيثان فـ C2H5 إيثيل
+٢
+The name factory: IUPAC
+مصنع الأسماء: أيوباك
+Common name
+- اسم شائع: The older, unsystematic name · the n- prefix belongs here only
+الاسم القديم غير المنتظم · وبادئة n تخصه هو بس
+IUPAC name
+- اسم أيوباك: The systematic name from the International Union of Pure and Applied Chemistry · n-butane is common, butane is IUPAC
+الاسم المنتظم من المنظمة الدولية للكيمياء البحتة والتطبيقية · n-butane شائع و butane أيوباك
+Root and suffix
+- الجذر والنهاية: A Greek or Latin root for the carbon count plus -ane: hex + ane gives hexane
+جذر يوناني أو لاتيني لعدد الكربونات مع ane: هكس + ane = هكسان
+Carbons
+عدد الكربونات
+Name
+الاسم
+5
+5
+pentane · CH3(CH2)3CH3
+بنتان
+6
+6
+hexane · CH3(CH2)4CH3
+هكسان
+7
+7
+heptane · CH3(CH2)5CH3
+هبتان
+8
+8
+octane · CH3(CH2)6CH3
+أوكتان
+9
+9
+nonane · CH3(CH2)7CH3
+نونان
+10
+10
+decane · CH3(CH2)8CH3
+- ديكان: Worked example: a methyl on carbon 3 of a six-carbon chain gives 3-methylhexane.
+مثال محلول: ميثيل على الكربون الثالث لسلسلة ستة كربونات يعطي 3-ميثيل هكسان.
+C6H14 has more than one skeleton: the same formula can be a straight hexane chain or a branched one, and each skeleton gets its own IUPAC name.
+C6H14 ليه أكتر من هيكل: نفس الصيغة ممكن تكون سلسلة هكسان مستقيمة أو متفرعة، وكل هيكل له اسم أيوباك خاص.
+٣
+The assembly line: the eight rules
+خط التجميع: القواعد الثمانية
+- ١: 1 — Find the longest continuous chain: it is the parent, and it may bend
+1 — أطول سلسلة متصلة هي الأصل، وممكن تكون منحنية
+- ٢: 2 — Number from the end nearer the substituent
+2 — رقّم من الطرف الأقرب للمتفرع
+- ٣: 3 — Give every substituent its number, then the parent name last
+3 — كل متفرع بياخد رقمه، واسم الأصل في الآخر
+- ٤: 4 — List substituents alphabetically, whatever their position in the molecule
+4 — رتب المتفرعات أبجديًا مهما كان موقعها
+- ٥: 5 — Identical groups take di-, tri-, tetra-, and these prefixes are ignored in alphabetizing
+5 — المتكرر بياخد ثنائي وثلاثي ورباعي، والبادئات دي بتتجاهل في الترتيب الأبجدي
+- ٦: 6 — Two substituents on one carbon: repeat the number twice
+6 — متفرعين على كربون واحد: كرر الرقم مرتين
+- ٧: 7 — Equal-length chains: take the one with more substituents
+7 — سلاسل متساوية الطول: خد الأكتر متفرعات
+- ٨: 8 — Branching at equal distance from both ends: take the lower number at the first difference
+8 — تعادل المسافة من الطرفين: خد الرقم الأقل عند أول اختلاف
+Substituent names
+- أسماء المتفرعات: Cl is chloro, Br bromo, I iodo, NO2 nitro, CN cyano, NH2 amino
+الكلور كلورو، والبروم برومو، واليود يودو، وNO2 نيترو، وCN سيانو، وNH2 أمينو
+Alphabetical order
+الترتيب الأبجدي
+Amino, bromo, chloro, cyano, iodo, nitro
+أمينو ثم برومو ثم كلورو ثم سيانو ثم يودو ثم نيترو
+Halo plus alkyl
+- هالوجين مع ألكيل: Number from the end nearer the first substituent, then alphabetize everything
+رقّم من الطرف الأقرب لأول متفرع، وبعدها رتب الكل أبجديًا
+٤
+The parts shop: propyl and butyl
+متجر القطع: بروبيل وبيوتيل
+Propyl
+- بروبيل: Propane minus a terminal hydrogen · a straight three-carbon piece
+البروبان ناقص هيدروجين طرفي · قطعة مستقيمة من تلات كربونات
+Isopropyl
+- أيزوبروبيل: Propane minus the central hydrogen · attached at the middle carbon · also called 1-methylethyl
+البروبان ناقص الهيدروجين المركزي · الاتصال بالكربون الأوسط · ويسمى ميثيل إيثيل
+Four butyl groups: butyl and sec-butyl from n-butane, isobutyl and tert-butyl from isobutane.
+أربع مجموعات بيوتيل: البيوتيل والثانوي من البيوتان العادي، والأيزو والثالثي من الأيزوبيوتان.
+Group
+المجموعة
+Structure
+التركيب
+butyl
+بيوتيل
+CH3CH2CH2CH2–
+من البيوتان العادي
+sec-butyl
+بيوتيل ثانوي
+CH3CH(–)CH2CH3, also 1-methylpropyl
+الاتصال عند الكربون الثاني، ويسمى ميثيل بروبيل
+isobutyl
+أيزوبيوتيل
+(CH3)2CHCH2–, also 2-methylpropyl
+من الأيزوبيوتان، ويسمى ميثيل بروبيل
+tert-butyl
+بيوتيل ثالثي
+(CH3)3C–, also 1,1-dimethylethyl
+من الأيزوبيوتان، ويسمى ثنائي ميثيل إيثيل
+٥
+Build an alkane: three preparations
+بناء ألكان: ثلاث طرق تحضير
+- ١: Hydrogenation over Pt: propene + H2 gives propane, and propyne + 2H2 also gives propane
+هدرجة على البلاتين: بروبين + هيدروجين يعطي بروبان، وبروباين + 2 هيدروجين كذلك
+- ٢: Grignard then hydrolysis: CH3CH2Br + Mg in dry ether gives CH3CH2MgBr, and H3O+ releases ethane
+جرينيار ثم تحلل: بروميد الإيثيل + مغنيسيوم في إيثر جاف يعطي الكاشف، و H3O+ بيحرر الإيثان
+- ٣: Cuprate coupling: (CH3CH2)2CuLi + CH3Br gives propane, so the pieces join into a longer alkane
+اقتران الكوبرات: كوبرات الإيثيل + بروميد الميثيل يعطي بروبان، فالقطع بتتحد في ألكان أطول
+٤
+Keep each reagent with its own method
+احفظ كل كاشف مع طريقته
+٦
+Exam must-know
+الأهم للامتحان
+Alkanes are saturated
+- الألكانات مشبعة: All C—C bonds are single, formula CnH2n+2
+كل روابط الكربون أحادية، والصيغة CnH2n+2
+Carbon classes
+- أنواع الكربون: 1°, 2° or 3° by how many carbons they touch, and hydrogens follow the carbon
+أولي أو ثانوي أو ثالثي بعدد الكربونات الملموسة، والهيدروجينات بتتبع الكربون
+Parent chain
+- السلسلة الأصلية: The longest continuous chain, even when it bends
+أطول سلسلة متصلة حتى لو انحنت
+Numbering
+- الترقيم: From the end nearer the substituent, or the lower number at the first difference
+من الطرف الأقرب للمتفرع، أو الرقم الأقل عند أول اختلاف
+Multiplying prefixes
+- بادئات التكرار: di-, tri-, tetra- count the groups but never count alphabetically
+دي وتري وتترا بتعد المجموعات ومش بتتحسب أبجديًا
+Propane and butane groups
+- مجموعات البروبان والبيوتان: Propane gives propyl and isopropyl; butane skeletons give four butyls
+البروبان بيدي بروبيل وأيزوبروبيل، وهياكل البيوتان بتدي أربع بيوتيل
+٧
+
+### ملخص المحاضرة
+- ١: Alkanes are saturated hydrocarbons: every carbon holds four single bonds, and the family is split into straight chains and branched chains.
+الألكانات هيدروكربونات مشبعة: كل كربون بيعمل أربع روابط فردية، والعيلة بتنقسم لسلاسل مستقيمة وسلاسل متفرعة.
+- ٢: The IUPAC name is built from a prefix for the number of carbons plus the suffix -ane, and the eight rules decide the parent chain, the numbering direction and the substituent names.
+IUPAC
+ane
+- ٣: Number the parent chain from the end that gives the substituents the lowest locants, not from the end nearest the nearest substituent.
+رقّم السلسلة الأم من الطرف اللي بيدي أقل أرقام للمجموعات البديلة، مش من الطرف الأقرب لأقرب مجموعة.
+- ٤: The alkyl parts shop: propyl has two forms (n-propyl and isopropyl) and butyl has four, and the branch shape changes the name.
+n-propyl
+isopropyl)
+- ٥: Building an alkane happens in three ways: from an alkyl halide, by hydrogenation of an alkene, or by coupling — each with its own conditions.
+تحضير الألكان بيتم بتلات طرق: من هاليد ألكيل، أو هدرجة ألكين، أو اقتران — وكل طريقة ليها ظروفها.

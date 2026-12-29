@@ -1,0 +1,1342 @@
+مسار — Oasis Trek: 67 MCQ Solutions
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Oasis Trek: all 67 multiple-choice questions of the quiz file, solved in six legs — the solution and its parts, electrolytes, solubility and its factors, concentration units, dilution and calculations, then choosing the right unit. The answer stays hidden until you tap the card.
+درب الأسئلة: ٦٧ سؤال اختيار من ملف الكويز، محلولين على ست مراحل — المحلول ومكوناته، والإلكتروليتات، والذوبانية وعواملها، ووحدات التركيز، والتخفيف والحسابات، وبعدها اختيار الوحدة المناسبة. الإجابة مخفية لحد ما تضغط على الكارت.
+١
+How the trail works
+الدرب بيشتغل إزاي
+- ١: Answer in your head first, the key stays hidden
+جاوب في دماغك الأول، الإجابة مستخبية
+- ٢: Tap the card: the correct option and the reason open
+اضغط الكارت: الاختيار الصح والسبب يفتحوا
+- ٣: Six legs, then the formula sheet at the end
+ست مراحل، وفي الآخر ورقة القوانين
+- ٤: Come back tomorrow and answer without tapping
+ارجع بكرة وجاوب من غير ما تضغط
+٢
+Leg 1 · The solution: solute and solvent
+المرحلة 1 · المحلول: مذاب ومذيب
+Q1
+A solution is best defined as:
+أفضل تعريف للمحلول:
+A
+A heterogeneous mixture
+خليط غير متجانس
+- B: A homogeneous mixture of solute and solvent
+خليط متجانس من مذاب ومذيب
+C
+A pure substance
+مادة نقية
+D
+A suspension
+- معلّق: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · A homogeneous mixture of solute and solvent
+A solution is homogeneous: its parts are evenly mixed and cannot be separated by filtration.
+المحلول خليط متجانس لأن مكوناته موزعة بانتظام، ومش بنقدر نفصلها بالترشيح.
+- Q2: The substance present in the lesser amount and being dissolved is the:
+المادة الموجودة بكمية أقل والتي تذوب هي:
+A
+Solvent
+المذيب
+B
+Solute
+المذاب
+C
+Precipitate
+الراسب
+D
+Catalyst
+- الحفّاز: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Solute: The solute is what dissolves, usually in the smaller amount.
+المذاب هو اللي بيذوب، وبيبقى عادةً الكمية الأقل.
+- Q3: The substance that does the dissolving and is usually in the larger amount is the:
+المادة التي تُذيب وتكون عادةً بكمية أكبر هي:
+A
+Solute
+المذاب
+B
+Solvent
+المذيب
+C
+Electrolyte
+الإلكتروليت
+D
+Ion
+- الأيون: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Solvent: The solvent dissolves the solute and is usually the larger amount.
+المذيب هو اللي بيذيب المذاب، وموجود بكمية أكبر.
+Q4
+In an aqueous solution, the solvent is:
+في المحلول المائي يكون المذيب:
+A
+Ethanol
+الإيثانول
+B
+Water
+الماء
+C
+Oil
+الزيت
+D
+Kerosene
+- الكيروسين: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Water: Aqueous means water, so water is the solvent.
+كلمة aqueous معناها مائي، يعني الماء هو المذيب.
+- Q5: In soda water, the solute identified in the lecture is:
+في المياه الغازية، المذاب المذكور في المحاضرة هو:
+A
+Oxygen
+الأكسجين
+B
+Nitrogen
+النيتروجين
+C
+Carbon dioxide
+ثاني أكسيد الكربون
+D
+Sodium chloride
+- كلوريد الصوديوم: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Carbon dioxide: The dissolved gas is CO2, trapped under high pressure.
+الغاز المذاب هو ثاني أكسيد الكربون، وبيتحبس تحت ضغط عالي.
+Q6
+In vinegar, the solute is:
+في الخل، المذاب هو:
+A
+Water
+الماء
+B
+Acetic acid
+حمض الأسيتيك
+C
+Sodium chloride
+كلوريد الصوديوم
+D
+Isopropyl alcohol
+- كحول الأيزوبروبيل: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Acetic acid: Vinegar is an aqueous solution of acetic acid.
+الخل محلول مائي فيه حمض الأسيتيك مذاب في الماء.
+- Q7: The principle 'like dissolves like' means that:
+مبدأ «الشبيه يذيب الشبيه» معناه:
+- A: Polar substances tend to dissolve in polar solvents
+المواد القطبية تميل للذوبان في مذيبات قطبية
+B
+All substances dissolve in water
+كل المواد تذوب في الماء
+- C: Nonpolar substances dissolve only in water
+المواد غير القطبية تذوب في الماء فقط
+D
+Solubility is independent of polarity
+- الذوبانية لا تعتمد على القطبية: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer A · الإجابة A: A · Polar substances tend to dissolve in polar solvents
+Polar dissolves in polar, nonpolar in nonpolar.
+القطبي يذوب في القطبي، وغير القطبي يذوب في غير القطبي.
+- Q8: Oil and grease are described as dissolving in:
+الزيوت والشحوم تذوب في:
+A
+Water
+الماء
+B
+Polar solvents only
+مذيبات قطبية فقط
+C
+Nonpolar solvents such as kerosene
+مذيبات غير قطبية زي الكيروسين
+D
+Aqueous salt solutions
+- محاليل ملحية مائية: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · Nonpolar solvents such as kerosene
+Oils are nonpolar, so they dissolve in a nonpolar solvent such as kerosene.
+الزيوت غير قطبية، فبتذوب في مذيب غير قطبي زي الكيروسين.
+- Q9: A solution that contains ions and can conduct electric current is a(n):
+المحلول اللي فيه أيونات ويوصّل التيار الكهربي هو:
+A
+Nonelectrolyte
+غير إلكتروليت
+B
+Electrolyte
+إلكتروليت
+C
+Suspension
+معلّق
+D
+Colloid
+- غروي: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Electrolyte: Free ions are what let the solution conduct.
+وجود الأيونات الحرة هو اللي بيخلي المحلول يوصّل الكهرباء.
+٣
+Leg 2 · Electrolytes and conduction
+المرحلة 2 · الإلكتروليتات والتوصيل
+- Q10: A strong electrolyte such as NaCl in water undergoes:
+الإلكتروليت القوي زي NaCl في الماء بيعمل:
+A
+No dissociation
+من غير تفكك
+B
+Partial dissociation only
+تفكك جزئي بس
+C
+Complete dissociation
+تفكك كامل
+D
+Crystallization only
+- تبلور بس: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Complete dissociation: A strong electrolyte dissociates completely into ions, so it conducts strongly.
+القوي بيتفكك كليًا لأيونات، فبيوصّل الكهرباء بقوة.
+- Q11: After NaCl dissolves in water, the particles shown in the lecture are:
+بعد ذوبان NaCl في الماء، الجزيئات المذكورة هي:
+A
+NaCl molecules only
+جزيئات NaCl بس
+B
+Na+ and Cl- ions
+أيونات Na+ و Cl-
+C
+Electrons only
+إلكترونات بس
+D
+Neutral sodium atoms
+- ذرات صوديوم متعادلة: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Na+ and Cl- ions: Dissociation gives separate Na+ and Cl- ions.
+التفكك بيدّينا أيونات Na+ و Cl- منفصلة.
+Q12
+A weak electrolyte is characterized by:
+الإلكتروليت الضعيف يتميز بـ:
+A
+Only a few ions in solution
+أيونات قليلة بس في المحلول
+B
+Complete ionization
+تأين كامل
+C
+No ions at all
+مفيش أيونات خالص
+D
+Only solid particles
+- جزيئات صلبة بس: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+A · Only a few ions in solution
+It ionizes partially, so few ions and weak conduction.
+بيتأين جزئيًا، فبيدّي أيونات قليلة وتوصيل ضعيف.
+- Q13: Which is given as an example of a weak electrolyte?
+إيه المذكور كمثال على إلكتروليت ضعيف؟
+A
+NaCl
+NaCl
+B
+HF
+HF
+C
+Sucrose
+السكروز
+D
+Brass
+- النحاس الأصفر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · HF: HF is a weak acid and ionizes partially in water.
+HF حمض ضعيف بيتأين جزئيًا في الماء.
+Q14
+A nonelectrolyte:
+غير الإلكتروليت:
+A
+Forms many ions
+بيكوّن أيونات كتير
+B
+Conducts electricity strongly
+بيوصّل الكهرباء بقوة
+C
+Does not form ions in solution
+مش بيكوّن أيونات في المحلول
+D
+Must be an ionic solid
+- لازم يكون صلب أيوني: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · Does not form ions in solution
+No ions means no conduction.
+من غير أيونات مفيش توصيل كهربي.
+- Q15: Which substance is listed as a nonelectrolyte?
+إيه المادة المذكورة كغير إلكتروليت؟
+A
+HCl
+HCl
+B
+KOH
+KOH
+C
+Sucrose
+السكروز
+D
+MgCl2
+- MgCl2: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · Sucrose: Sucrose dissolves as molecules, with no ions.
+السكروز سكر جزيئي بيذوب كجزيئات من غير أيونات.
+٤
+Leg 3 · Solubility and its factors
+المرحلة 3 · الذوبانية وعواملها
+- Q16: Solubility is defined in the lecture as the amount of substance dissolved in:
+الذوبانية في المحاضرة هي كمية المادة المذابة في:
+A
+1 g of solvent at any temperature
+١ جم مذيب عند أي درجة حرارة
+B
+100 g of solvent at a given temperature
+١٠٠ جم مذيب عند درجة حرارة معينة
+C
+1 L of solution at room temperature only
+١ لتر محلول عند حرارة الغرفة بس
+D
+100 mL of solute
+- ١٠٠ مل مذاب: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · 100 g of solvent at a given temperature
+Grams of solute per 100 g of solvent at a given temperature.
+عدد جرامات المذاب في ١٠٠ جم مذيب عند درجة حرارة معينة.
+- Q17: The stated solubility of NaCl at 20 °C is:
+ذوبانية NaCl عند ٢٠°م المذكورة هي:
+A
+18 g per 100 g water
+١٨ جم لكل ١٠٠ جم ماء
+B
+28 g per 100 g water
+٢٨ جم لكل ١٠٠ جم ماء
+C
+36 g per 100 g water
+٣٦ جم لكل ١٠٠ جم ماء
+D
+50 g per 100 g water
+- ٥٠ جم لكل ١٠٠ جم ماء: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · 36 g per 100 g water: 36 g of NaCl per 100 g of water at 20 °C.
+٣٦ جم NaCl لكل ١٠٠ جم ماء عند ٢٠°م.
+Q18
+A saturated solution contains:
+المحلول المشبع يحتوي على:
+A
+No dissolved solute
+مفيش مذاب
+B
+Less than the maximum amount of solute
+أقل من أقصى كمية مذاب
+- C: The maximum amount of dissolved solute at a given temperature
+أقصى كمية مذابة عند درجة حرارة معينة
+D
+More solute than any possible limit
+- أكتر من أي حد ممكن: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer C · الإجابة C: C · The maximum amount of dissolved solute at a given temperature
+A saturated solution sits at the solubility limit for that temperature.
+المشبع واقف عند حد الذوبانية لدرجة الحرارة دي.
+- Q19: At 20 °C, 28 g NaCl in 100 g water is described as:
+عند ٢٠°م، ٢٨ جم NaCl في ١٠٠ جم ماء توصف بأنها:
+A
+Saturated
+مشبع
+B
+Unsaturated
+غير مشبع
+C
+Supersaturated
+فوق مشبع
+D
+A pure solvent
+- مذيب نقي: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Unsaturated: The limit is 36 g, so 28 g can still dissolve more.
+الحد ٣٦ جم، و٢٨ أقل منه، فالمحلول لسه يقدر يذيب أكتر.
+Q20
+A supersaturated solution contains:
+المحلول فوق المشبع يحتوي على:
+A
+Less solute than a saturated solution
+مذاب أقل من المشبع
+- B: More dissolved solute than a saturated solution at a definite temperature
+مذاب أكتر من المشبع عند درجة حرارة محددة
+C
+No solute
+مفيش مذاب
+D
+Only undissolved crystals
+- بلورات غير مذابة بس: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · More dissolved solute than a saturated solution at a definite temperature
+It holds more than the solubility limit, and any disturbance precipitates it.
+فيه مذاب أكتر من حد الذوبانية، وأي اضطراب بيرسّبه.
+- Q21: At equilibrium in a saturated solution, the rate of dissolving is:
+عند الاتزان في محلول مشبع، سرعة الذوبان:
+A
+Greater than the crystallization rate
+أكبر من التبلور
+B
+Less than the crystallization rate
+أقل من التبلور
+C
+Equal to the rate of crystallization
+مساوية لسرعة التبلور
+D
+Always zero
+- دايمًا صفر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · Equal to the rate of crystallization
+Equilibrium means dissolving rate = crystallization rate.
+الاتزان معناه معدل الذوبان = معدل التبلور.
+- Q22: Which tendency favors the dissolving process?
+أي ميل يشجّع عملية الذوبان؟
+A
+Tendency toward disorder
+الميل للعشوائية
+B
+Tendency toward crystallization only
+الميل للتبلور بس
+C
+Decrease in solvent amount
+نقص كمية المذيب
+D
+Increase in particle size
+- زيادة حجم الجزيئات: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Tendency toward disorder: The system tends toward greater disorder, which drives dissolving.
+النظام بيميل لزيادة العشوائية، وده بيدفع عملية الذوبان.
+Q23
+Which interaction favors dissolving?
+أي تفاعل بين الجزيئات يشجّع الذوبان؟
+A
+Solute-solute attraction only
+تجاذب مذاب-مذاب بس
+B
+Solvent-solvent attraction only
+تجاذب مذيب-مذيب بس
+- C: Attraction between solute and solvent particles
+التجاذب بين جزيئات المذاب والمذيب
+D
+No intermolecular attraction
+- مفيش تجاذب: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer C · الإجابة C: C · Attraction between solute and solvent particles
+Solute-solvent attraction breaks the separate bonds and allows mixing.
+التجاذب بين المذاب والمذيب بيكسر روابط كل منهما ويسمح بالانتشار.
+- Q24: The solubility of most solids in water generally:
+ذوبانية معظم المواد الصلبة في الماء عمومًا:
+A
+Decreases as temperature increases
+بتقل مع زيادة الحرارة
+B
+Increases as temperature increases
+بتزيد مع زيادة الحرارة
+C
+Is always unchanged by temperature
+مش بتتغير بالحرارة
+D
+Becomes zero at high temperature
+- بتبقى صفر عند الحرارة العالية: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Increases as temperature increases
+Most solid salts dissolve more as the temperature rises.
+أغلب الأملاح الصلبة ذوبانيتها بتزيد بالحرارة.
+- Q25: The solubility of gases in water generally:
+ذوبانية الغازات في الماء عمومًا:
+A
+Increases as temperature increases
+بتزيد مع الحرارة
+B
+Decreases as temperature increases
+بتقل مع الحرارة
+C
+Is independent of temperature
+مستقلة عن الحرارة
+D
+Always equals that of solids
+- دايمًا زي المواد الصلبة: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Decreases as temperature increases
+Heat drives the dissolved gas out, which is why a cold fizzy drink holds its gas.
+الحرارة بتطرد الغاز المذاب، وعشان كده المشروب الساقع بيحتفظ بالغاز.
+- Q26: Pressure changes have little effect on the solubility of:
+تغيرات الضغط تأثيرها ضعيف على ذوبانية:
+A
+Gases in water
+الغازات في الماء
+B
+Ionic substances in water
+المواد الأيونية في الماء
+C
+All liquids
+كل السوائل
+D
+All gases
+- كل الغازات: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Ionic substances in water: Henry's law covers gases; pressure barely affects ionic solids.
+قانون هنري للغازات، والضغط مش بيأثر في ذوبانية الأملاح الأيونية.
+- Q27: Henry's law in the lecture is expressed as:
+قانون هنري في المحاضرة مكتوب كالتالي:
+A
+S = KH / P
+KH
+P
+B
+S = KH × P
+S = KH × P
+C
+S = P / KH
+P
+KH
+D
+S = KH + P
+- S = KH + P: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · S = KH × P: Solubility is directly proportional to the partial pressure of the gas.
+الذوبانية تتناسب طرديًا مع الضغط الجزئي للغاز.
+- Q28: According to Henry's law, gas solubility increases when:
+حسب قانون هنري، ذوبانية الغاز بتزيد لما:
+A
+Pressure above the liquid increases
+الضغط فوق السائل يزيد
+B
+Pressure above the liquid decreases
+الضغط فوق السائل يقل
+C
+Temperature always increases
+الحرارة تزيد دايمًا
+D
+The liquid is removed
+- السائل يتشال: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+A · Pressure above the liquid increases
+More pressure means more dissolved gas.
+ضغط أعلى = غاز مذاب أكتر.
+- Q29: Soda is carbonated at high pressure to increase the solubility of:
+المياه الغازية بتتشبع بضغط عالي لزيادة ذوبانية:
+A
+NaCl
+NaCl
+B
+O2
+O2
+C
+CO2
+CO2
+D
+N2
+- N2: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · CO2: High pressure dissolves more CO2, and it escapes when the can is opened.
+الضغط العالي بيحل CO2 أكتر، ولما تفتح العلبة الضغط يقل والغاز يطلع.
+٥
+Leg 4 · Concentration units
+المرحلة 4 · وحدات التركيز
+- Q30: Concentration expresses the relative amount of:
+التركيز يعبّر عن الكمية النسبية لـ:
+A
+Solvent in the container
+المذيب في الإناء
+- B: Solute dissolved in a given amount of solution
+المذاب في كمية معينة من المحلول
+C
+Vessel material
+مادة الإناء
+D
+Undissolved solid only
+- الصلب غير المذاب بس: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · Solute dissolved in a given amount of solution
+Concentration is the ratio of solute to solution.
+التركيز = نسبة المذاب إلى المحلول.
+- Q31: The terms concentrated and dilute are described as:
+مصطلحَي «مركّز» و«مخفف»:
+A
+Absolute terms
+مصطلحات مطلقة
+B
+Relative qualitative terms
+مصطلحات نسبية وصفية
+C
+Units of molarity
+وحدات مولارية
+D
+Measures of density
+- قياسات للكثافة: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Relative qualitative terms: They carry no number; they compare two solutions qualitatively.
+مفيش رقم محدد؛ نسبة وصفية للمقارنة بين محلولين.
+Q32
+Mass percentage (% w/w) is based on:
+النسبة الوزنية (% w/w) مبنية على:
+A
+Grams of solute per 100 g of solution
+جرامات مذاب لكل ١٠٠ جم محلول
+B
+mL of solute per 100 mL solution
+مل مذاب لكل ١٠٠ مل محلول
+C
+Moles per litre
+مولات لكل لتر
+D
+Moles per kg solvent
+- مولات لكل كجم مذيب: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer A · الإجابة A: A · Grams of solute per 100 g of solution
+solute
+mass
+المذاب
+كتلة
+Q33
+Volume percentage (% v/v) is based on:
+النسبة الحجمية (% v/v) مبنية على:
+A
+Grams of solute per 100 g solution
+جرامات مذاب لكل ١٠٠ جم محلول
+B
+mL of solute per 100 mL final solution
+مل مذاب لكل ١٠٠ مل محلول نهائي
+C
+Moles of solute per litre
+مولات مذاب لكل لتر
+D
+Equivalents per litre
+- مكافئات لكل لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · mL of solute per 100 mL final solution
+% v/v compares the solute volume with the final solution volume.
+النسبة الحجمية بين حجم المذاب والمحلول النهائي.
+- Q34: Mass/volume percentage (% w/v) is based on:
+النسبة الوزنية/الحجمية (% w/v) مبنية على:
+- A: Grams of solute per 100 mL final solution
+جرامات مذاب لكل ١٠٠ مل محلول نهائي
+B
+mL of solute per 100 g solvent
+مل مذاب لكل ١٠٠ جم مذيب
+C
+Moles per kg solvent
+مولات لكل كجم مذيب
+D
+Grams of solvent per litre
+- جرامات مذيب لكل لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer A · الإجابة A: A · Grams of solute per 100 mL final solution
+% w/v = grams of solute in 100 mL of the final solution.
+وزن/حجم = جرامات المذاب في ١٠٠ مل من المحلول النهائي.
+- Q35: Molarity is the number of moles of solute per:
+المولارية هي عدد مولات المذاب لكل:
+A
+Kilogram of solvent
+كيلوجرام مذيب
+B
+Litre of solution
+لتر محلول
+C
+100 g of solution
+١٠٠ جم محلول
+D
+Litre of solvent only
+- لتر مذيب بس: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Litre of solution: Molarity divides by the final solution volume in litres.
+المولارية بتقسم على حجم المحلول النهائي باللتر.
+Q36
+The unit commonly used for molarity is:
+الوحدة المستخدمة للمولارية هي:
+A
+mol kg-1
+مول/كجم
+B
+mol L-1
+مول/لتر
+C
+g mol-1
+جم/مول
+D
+eq kg-1
+- مكافئ/كجم: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · mol L-1
+Moles per litre is M.
+مول لكل لتر = مولارية.
+- Q37: Molality is the number of moles of solute per:
+المولالية هي عدد مولات المذاب لكل:
+A
+Litre of solution
+لتر محلول
+B
+Kilogram of solvent
+كيلوجرام مذيب
+C
+100 mL of solution
+١٠٠ مل محلول
+D
+Kilogram of solution
+- كيلوجرام محلول: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Kilogram of solvent: Molality divides by the mass of solvent in kilograms, not the solution volume.
+المولالية بتقسم على كتلة المذيب بالكيلوجرام، مش على حجم المحلول.
+- Q38: Molality is useful in colligative-property studies because it is:
+المولالية مفيدة في الخصائص التجميعية لأنها:
+A
+Dependent on solution volume expansion
+بتعتمد على تمدد الحجم
+- B: Independent of temperature-related volume changes
+مستقلة عن تغيرات الحجم الناتجة عن الحرارة
+C
+Always equal to molarity
+دايمًا مساوية للمولارية
+D
+Measured in equivalents per litre
+- بتقاس بالمكافئات لكل لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · Independent of temperature-related volume changes
+Mass does not change with temperature the way volume does.
+الكتلة مش بتتغير بالحرارة زي الحجم، فالنتيجة تفضل ثابتة.
+Q39
+Normality is defined as:
+العيارية تُعرَّف بأنها:
+A
+Moles per kilogram of solvent
+مولات لكل كجم مذيب
+B
+Equivalents per litre of solution
+مكافئات لكل لتر محلول
+C
+Grams per 100 mL solution
+جرامات لكل ١٠٠ مل محلول
+D
+Moles of component over total moles
+المكوّن
+- مجموع: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Equivalents per litre of solution
+Normality is the number of equivalents in one litre of solution.
+العيارية = عدد المكافئات في لتر المحلول.
+- Q40: The relationship between normality and molarity in the lecture is:
+العلاقة بين العيارية والمولارية في المحاضرة هي:
+A
+N = M / n-factor
+M
+n
+B
+N = M × n-factor
+N = M × n
+C
+N = M + n-factor
+N = M + n
+D
+N = M squared
+- N = M²: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · N = M × n-factor
+Multiply the molarity by the n-factor.
+بتضرب المولارية في معامل التكافؤ n.
+- Q41: The n-factor may represent the number of reactive H+ or OH- units, or:
+معامل n ممكن يمثل عدد وحدات H+ أو OH- التفاعلية، أو:
+A
+The number of solvent molecules
+عدد جزيئات المذيب
+- B: The number of electrons transferred per formula unit in redox
+عدد الإلكترونات المنقولة لكل وحدة صيغة في الأكسدة والاختزال
+C
+The solution density
+كثافة المحلول
+D
+The molar mass
+- الكتلة المولية: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · The number of electrons transferred per formula unit in redox
+In redox reactions n is the number of electrons exchanged.
+في تفاعلات الأكسدة والاختزال n = عدد الإلكترونات المتبادلة.
+- Q42: Normality is reaction-dependent, so one should always state the:
+العيارية تعتمد على التفاعل، فلازم تحدد دائمًا:
+A
+Colour of the solution
+لون المحلول
+B
+Reaction or equivalence basis
+أساس التفاعل أو التكافؤ
+C
+Container volume only
+حجم الإناء بس
+D
+Solvent brand
+- نوع المذيب: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Reaction or equivalence basis
+The same solution can have a different normality in a different reaction.
+نفس المحلول ممكن تكون له عيارية مختلفة حسب التفاعل.
+- Q43: The normality of 0.10 M H2SO4, using n-factor 2, is:
+عيارية محلول 0.10 M من H2SO4 بمعامل n = 2 هي:
+A
+0.05 N
+0.05 N
+B
+0.10 N
+0.10 N
+C
+0.20 N
+0.20 N
+D
+2.0 N
+- 2.0 N: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · 0.20 N: N = 0.10 × 2 = 0.20 N, because each mole of H2SO4 gives 2 H+.
+N = 0.10 × 2 = 0.20، لأن كل مول بيدّي 2H+.
+Q44
+Mole fraction of component i is:
+الكسر المولي للمكوّن i هو:
+A
+i
+المكوّن
+مجموع
+B
+Mass of solute divided by volume
+المذاب
+الحجم
+C
+Moles per litre
+مولات لكل لتر
+D
+Equivalents per litre
+- مكافئات لكل لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- i: Mole fraction = moles of the component over the total moles.
+المكوّن
+مجموع
+- Q45: The sum of mole fractions of all components in a mixture is:
+مجموع الكسور المولية لكل المكونات يساوي:
+A
+0
+صفر
+B
+0.5
+٠٫٥
+C
+1
+١
+D
+100
+- ١٠٠: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · 1
+Mole fractions always add up to 1.
+مجموع الكسور المولية دايمًا = ١.
+Q46
+The mass-basis expression for ppm is:
+صيغة ppm على أساس الكتلة هي:
+A
+3
+النسبة × ١٠³
+B
+6
+النسبة × ١٠⁶
+C
+9
+النسبة × ١٠⁹
+D
+mass solute × volume
+- كتلة المذاب × الحجم: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+6
+6
+جزء في المليون = النسبة × ١٠⁶.
+Q47
+The mass-basis expression for ppb is:
+صيغة ppb على أساس الكتلة هي:
+A
+6
+النسبة × ١٠⁶
+B
+9
+النسبة × ١٠⁹
+C
+moles / volume
+مولات
+حجم
+D
+mass / 100 g
+كتلة
+- ١٠٠: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+9
+9
+جزء في البليون = النسبة × ١٠⁹.
+- Q48: For dilute aqueous solutions of density near 1.00 kg/L, 1 ppm is approximately:
+في المحاليل المخففة بكثافة قريبة من ١ كجم/لتر، الـ1 ppm تساوي تقريبًا:
+A
+1 g/L
+١ جم/لتر
+B
+1 mg/L
+١ مجم/لتر
+C
+1 microgram/L
+١ ميكروجرام/لتر
+D
+1 ng/L
+- ١ نانوجرام/لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · 1 mg/L: With density near 1 kg/L, 1 mg/L is about 1 ppm.
+لما الكثافة ≈ ١ كجم/لتر، ١ مجم/لتر = ١ ppm تقريبًا.
+- Q49: For the same dilute solutions, 1 ppb is approximately:
+في نفس المحاليل المخففة، الـ1 ppb تساوي تقريبًا:
+A
+1 mg/L
+١ مجم/لتر
+B
+1 g/L
+١ جم/لتر
+C
+1 microgram/L
+١ ميكروجرام/لتر
+D
+1 mol/L
+- ١ مول/لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+- C · 1 microgram/L: ppb is a thousand times smaller than ppm, so it is micrograms per litre.
+ppb أصغر من ppm بألف مرة، يعني ميكروجرام لكل لتر.
+Q50
+Formality (F) is based on:
+الفورماليتي مبنية على:
+- A: Formula moles of solute added per litre of final solution
+مولات الصيغة المضافة لكل لتر محلول نهائي
+- B: Moles of ions only per kilogram of solvent
+مولات الأيونات بس لكل كجم مذيب
+C
+Grams of solute per 100 mL
+جرامات مذاب لكل ١٠٠ مل
+D
+Equivalents per litre
+- مكافئات لكل لتر: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer A · الإجابة A: A · Formula moles of solute added per litre of final solution
+Formality counts the formula moles added, not the moles left after dissociation.
+الفورماليتي بتحسب مولات الصيغة اللي اتضافت، مش المولات الفعلية بعد التفكك.
+Q51
+Formality is useful particularly for:
+الفورماليتي مفيدة بشكل خاص مع:
+A
+Nonpolar gases only
+الغازات غير القطبية بس
+- B: Ionic compounds that dissociate in solution
+المركبات الأيونية اللي بتتفكك
+C
+Pure solvents
+المذيبات النقية
+D
+Suspensions
+- المعلّقات: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · Ionic compounds that dissociate in solution
+The particle count changes after dissociation, so we count the formula added.
+عدد الجزيئات بيختلف بعد التفكك، فبنحسب على الصيغة المضافة.
+- Q52: In the molarity formula M = n/L, L represents:
+في قانون المولارية، الرمز L يعني:
+A
+Mass of solvent in kg
+كتلة المذيب بالكجم
+B
+Volume of final solution in litres
+حجم المحلول النهائي باللتر
+C
+Molar mass
+الكتلة المولية
+D
+Number of ions
+- عدد الأيونات: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Volume of final solution in litres
+Always the final solution volume, not the solvent volume.
+دايمًا حجم المحلول النهائي، مش حجم المذيب.
+٦
+Leg 5 · Dilution and calculations
+المرحلة 5 · التخفيف والحسابات
+- Q53: A solution contains 0.25 mol solute in 500 mL final solution. Its molarity is:
+محلول فيه 0.25 مول في 500 مل محلول نهائي. المولارية:
+A
+0.125 M
+0.125
+B
+0.25 M
+0.25
+C
+0.50 M
+0.50
+D
+2.0 M
+- 2.0: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · 0.50 M
+0.25
+0.5
+0.25
+0.5
+- Q54: A solution contains 0.30 mol solute in 0.75 kg solvent. Its molality is:
+محلول فيه 0.30 مول في 0.75 كجم مذيب. المولالية:
+A
+0.225 m
+0.225
+B
+0.40 m
+0.40
+C
+0.75 m
+0.75
+D
+2.50 m
+- 2.50: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · 0.40 m
+0.30
+0.75
+0.30
+0.75
+- Q55: A mixture contains 12 g solute and 188 g solvent. Its mass percentage is:
+خليط فيه ١٢ جم مذاب و١٨٨ جم مذيب. النسبة الوزنية:
+A
+4% w/w
+٤٪
+B
+6.38% w/w
+٦٫٣٨٪
+C
+12% w/w
+١٢٪
+D
+18% w/w
+- ١٨٪: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · 6.38% w/w: The deck's answer, 6.38%, divides by the solvent mass alone. By the definition the denominator is the solution mass (12 + 188 = 200 g), which gives 6.00% w/w. Watch this one in the exam.
+إجابة الملف ٦٫٣٨٪ جاية من القسمة على كتلة المذيب لوحدها. والتعريف بيقسم على كتلة المحلول (١٢ + ١٨٨ = ٢٠٠ جم) فتطلع ٦٫٠٠٪. خد بالك منها في الامتحان.
+- Q56: A solution contains 3 g solute in 150 mL final solution. Its % w/v is:
+محلول فيه ٣ جم مذاب في ١٥٠ مل محلول نهائي. النسبة w/v:
+A
+1% w/v
+١٪
+B
+2% w/v
+٢٪
+C
+3% w/v
+٣٪
+D
+5% w/v
+- ٥٪: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · 2% w/v
+3
+150
+3
+150
+- Q57: A mixture contains 3 mol A and 7 mol B. The mole fraction of A is:
+خليط فيه ٣ مول A و٧ مول B. الكسر المولي لـ A:
+A
+0.30
+0.30
+B
+0.43
+0.43
+C
+0.70
+0.70
+D
+3.0
+- 3.0: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+A · 0.30
+3
+(3 + 7)
+3
+(3 + 7)
+- Q58: The dilution equation given in the lecture is:
+قانون التخفيف في المحاضرة هو:
+A
+C1 + V1 = C2 + V2
+C1 + V1 = C2 + V2
+B
+C1V1 = C2V2
+C1V1 = C2V2
+C
+C1/C2 = V1V2
+C1
+C2
+D
+C1V2 = C2V1 squared
+- C1V2 = C2V1²: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · C1V1 = C2V2: The moles stay the same before and after dilution, so concentration times volume is constant.
+عدد المولات ثابت قبل وبعد التخفيف، فالتركيز × الحجم ثابت.
+- Q59: To prepare 100 mL of 0.10 M from a 1.0 M stock, the required stock volume is:
+لتحضير ١٠٠ مل 0.10 M من مخزون 1.0 M، حجم المخزون المطلوب:
+A
+1 mL
+١ مل
+B
+5 mL
+٥ مل
+C
+10 mL
+١٠ مل
+D
+100 mL
+- ١٠٠ مل: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer C · الإجابة C
+C · 10 mL
+(0.10 × 100)
+1.0
+(0.10 × 100)
+1.0
+- Q60: When preparing a solution to a specified final volume, the correct procedure is to:
+عند تحضير محلول بحجم نهائي محدد، الخطوات الصح:
+- A: Measure the solvent volume first and add solute without adjustment
+نقيس حجم المذيب ونضيف المذاب من غير تعديل
+- B: Dissolve the solute first, then make up to the calibration mark
+نذيب المذاب الأول وبعدين نكمّل لحد علامة المعايرة
+C
+Add solute after reaching the final mark
+نضيف المذاب بعد العلامة
+- D: Use the initial solvent volume as the final solution volume
+نعتبر حجم المذيب هو الحجم النهائي
+اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · Dissolve the solute first, then make up to the calibration mark
+The volume changes on dissolving, so dissolve in less water and then make up to the mark.
+الحجم بيتغير بعد الذوبان، فبنذيب في ماء أقل وبعدين نكمّل للعلامة.
+- Q61: Molarity can be calculated from mass concentration using:
+المولارية تتحسب من التركيز الكتلي بـ:
+A
+M = molar mass / concentration
+المولية
+التركيز
+- B: M = concentration (g/L) / molar mass (g/mol)
+(جم/لتر)
+الكتلة
+C
+M = concentration × molar mass
+M = التركيز × الكتلة المولية
+D
+M = density / molar mass
+الكثافة
+- الكتلة: اضغط لعرض الحل · tap to reveal the answer
+✓
+- Answer B · الإجابة B: B · M = concentration (g/L) / molar mass (g/mol)
+Divide the mass concentration by the molar mass.
+اقسم التركيز الكتلي على الكتلة المولية تطلع المولارية.
+- Q62: A NaCl solution has mass concentration 5.85 g/L and molar mass 58.44 g/mol. Its molarity is about:
+محلول NaCl تركيزه 5.85 جم/لتر وكتلته المولية 58.44. المولارية تقريبًا:
+A
+0.0100 M
+0.0100
+B
+0.100 M
+0.100
+C
+1.00 M
+1.00
+D
+10.0 M
+- 10.0: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · 0.100 M
+5.85
+58.44
+5.85
+58.44
+٧
+Leg 6 · Choosing the right unit
+المرحلة 6 · اختيار الوحدة المناسبة
+- Q63: Which volume should be used when calculating molarity?
+أي حجم نستخدمه في حساب المولارية؟
+A
+Initial volume of solvent
+حجم المذيب الابتدائي
+B
+Final volume of solution
+الحجم النهائي للمحلول
+C
+Volume of solute before mixing only
+حجم المذاب قبل الخلط بس
+D
+Volume of the container
+- حجم الإناء: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Final volume of solution: Molarity divides by the final volume after mixing and making up.
+المولارية بتقسم على الحجم النهائي بعد الخلط والتكميل.
+- Q64: For molality calculations, the mass of solvent should be in:
+في حساب المولالية، كتلة المذيب لازم تكون بـ:
+A
+Grams only
+جرامات بس
+B
+Kilograms
+كيلوجرامات
+C
+Milligrams
+مليجرامات
+D
+Litres
+- لترات: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+B · Kilograms
+moles
+kg
+مول
+كجم
+- Q65: Which concentration unit is most directly suited to preparing a reagent for a reaction?
+أي وحدة تركيز أنسب لتحضير كاشف لتفاعل كيميائي؟
+A
+Molarity
+المولارية
+B
+Mole fraction
+الكسر المولي
+C
+% v/v
+حجم/حجم
+D
+ppb
+- جزء في البليون: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · Molarity: Reactions need moles per litre of solution, which is molarity.
+في التفاعلات بنحتاج مولات لكل لتر محلول، وده المولارية.
+- Q66: Which unit is suggested for mass-based commercial formulations?
+أي وحدة مقترحة للتركيبات التجارية على أساس الكتلة؟
+A
+% w/w
+وزن/وزن
+B
+Molarity
+المولارية
+C
+Normality
+العيارية
+D
+Mole fraction
+- الكسر المولي: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer A · الإجابة A
+- A · % w/w: Commercial formulations are written by mass, so % w/w fits.
+التركيبات التجارية بتتكتب بالكتلة، فوزن/وزن هي المناسبة.
+- Q67: Which quantity is described as a dimensionless composition variable for thermodynamics?
+أي كمية توصف كمتغير تركيب بلا وحدة للديناميكا الحرارية؟
+A
+Normality
+العيارية
+B
+Mole fraction
+الكسر المولي
+C
+Molality
+المولالية
+D
+Formality
+- الفورماليتي: اضغط لعرض الحل · tap to reveal the answer
+✓
+Answer B · الإجابة B
+- B · Mole fraction: The mole fraction is a pure number, which suits thermodynamics.
+الكسر المولي عدد بلا وحدة، وده اللي بيناسب الديناميكا الحرارية.
+٨
+Formula sheet
+ورقة القوانين
+Molarity
+المولارية
+n
+V
+مول
+لتر
+Molality
+المولالية
+n
+kg
+مول
+كجم
+Normality
+العيارية
+N = M × n-factor · eq/L
+المولارية × معامل n
+Percentages
+النسب
+g
+100
+g
+100
+mL
+- 100: الوزنية على كتلة المحلول، والحجمية والوزنية الحجمية على الحجم النهائي
+ppm and ppb
+المليوني والبليوني
+1 ppm ≈ 1 mg/L · 1 ppb ≈ 1 microgram/L
+١ مجم/لتر و١ ميكروجرام/لتر
+Mole fraction
+الكسر المولي
+component
+total
+المكوّن
+مجموع
+Dilution
+التخفيف
+C1V1 = C2V2
+التركيز × الحجم ثابت
+Henry's law
+قانون هنري
+S = KH × P
+الذوبانية تتناسب طرديًا مع الضغط
+Solubility of NaCl
+ذوبانية ملح الطعام
+36 g per 100 g water at 20 °C
+٣٦ جم لكل ١٠٠ جم ماء عند ٢٠°م

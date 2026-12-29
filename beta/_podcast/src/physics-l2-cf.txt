@@ -1,0 +1,141 @@
+مسار — Lecture 2: Thermodynamics
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Thermodynamics studies energy and how it changes form. To study anything you first draw a boundary: what is inside is the system, what is outside is the surroundings, and the laws then describe how energy and entropy move across that line.
+الديناميكا الحرارية بتدرس الطاقة وإزاي بتتحول من شكل لشكل. وعشان تدرس أي حاجة، الأول ترسم حدود: اللي جوه هو النظام، واللي بره هو المحيط، وبعدها القوانين بتوصف إزاي الطاقة والإنتروبيا بيتحركوا عبر الخط ده.
+١
+System, surroundings and boundary
+- النظام والمحيط والحدود: The tape is the boundary: inside it is the system, everything outside is the surroundings.
+الشريط هو الحدود: اللي جواه هو النظام، وكل اللي بره هو المحيط.
+System
+- النظام: A region containing energy and/or matter, separated from its surroundings by arbitrarily imposed walls or boundaries.
+منطقة فيها طاقة و/أو مادة، منفصلة عن محيطها بجدران أو حدود مفروضة.
+Surroundings
+- المحيط: The part of the universe that is not within the thermodynamic system of interest.
+الجزء من الكون اللي مش واقع جوه النظام الحراري محل الاهتمام.
+Boundary
+- الحدود: The real or imaginary surface that separates the system from its surroundings. It can be fixed or movable.
+السطح الحقيقي أو الوهمي اللي بيفصل النظام عن محيطه، وممكن يكون ثابت أو متحرك.
+٢
+What thermodynamics studies
+- الديناميكا الحرارية بتدرس إيه: A heat engine: the fire heats water, the steam pushes the piston, heat becomes work.
+محرك حراري: النار بتسخّن المية، والبخار بيزق المكبس، والحرارة بقت شغل.
+Thermodynamics
+- الديناميكا الحرارية: The study of the laws that govern the transformation of heat energy to and from other forms of energy, through the design and working of heat engines such as gas and steam engines.
+دراسة القوانين اللي بتحكم تحويل الطاقة الحرارية من وإلى أشكال تانية من الطاقة، من خلال تصميم وتشغيل المحركات الحرارية زي محركات الغاز والبخار.
+Entropy
+- الإنتروبيا: A thermodynamic quantity that represents the unavailability of a system's thermal energy for conversion into mechanical work.
+كمية ديناميكية حرارية بتمثّل عدم توفر الطاقة الحرارية للنظام للتحويل لشغل ميكانيكي.
+Equilibrium
+- التوازن: A state in which opposing forces or influences are balanced.
+حالة بتتوازن فيها القوى أو التأثيرات المتعارضة.
+٣
+Types of systems
+أنواع الأنظمة
+Open system
+نظام مفتوح
+Closed system
+- نظام مغلق: Matter and energy both cross the boundary
+الحدود
+Only energy crosses; matter stays inside
+الطاقة بس بتعدي، والمادة بتفضل جوه.
+A pot of water boiling with no lid
+مثال
+- A sealed syringe: حلة مية بتغلي من غير غطا، مقابل سرنجة مقفولة.
+Mass can change
+- الكتلة: Mass stays fixed: also called a control mass
+الكتلة ثابتة، وبيتسمى كتلة تحكم.
+Control volume in engineering
+الاسم
+No mass flow in or out
+حجم تحكم في الهندسة.
+A third type closes both doors: an isolated system exchanges neither matter nor energy with its surroundings.
+وفي نوع تالت بيقفل البابين: النظام المعزول ما بيتبادلش مادة ولا طاقة مع محيطه.
+٤
+The four laws
+القوانين الأربعة
+Zeroth law
+- القانون الصفري: If two systems are each in thermal equilibrium with a third, all three are in thermal equilibrium with each other.
+لو نظامين كل واحد في اتزان حراري مع نظام تالت، يبقى التلاتة في اتزان حراري مع بعض.
+First law
+- القانون الأول: The law of conservation of energy: no form of energy can be created or destroyed, only transformed.
+قانون حفظ الطاقة: مفيش شكل طاقة بيتخلق أو بيفنى، بس بيتحول.
+Second law
+- القانون الثاني: The entropy of any isolated system not in thermal equilibrium almost always increases.
+إنتروبيا أي نظام معزول غير متوازن حراريًا بتزيد في الغالب.
+Third law
+- القانون الثالث: The entropy of a system approaches a constant value as the temperature approaches zero.
+إنتروبيا النظام بتقرب من قيمة ثابتة لما درجة الحرارة تقرب من الصفر.
+٥
+Classical and statistical
+الكلاسيكية والإحصائية
+Classical thermodynamics
+الكلاسيكية
+Statistical thermodynamics
+الإحصائية
+A macroscopic study
+المستوى
+A microscopic study
+دراسة ماكروسكوبية، مقابل ميكروسكوبية.
+Does not need the behaviour of individual particles
+- الجسيمات: Based on the average behaviour of large groups of particles
+مش محتاجة سلوك الجسيمات الفردية، مقابل السلوك المتوسط لمجموعات كبيرة.
+Look at the whole machine
+الطريقة
+- Look at the crowd of particles: بص على الماكينة كلها، مقابل بص على مجموع الجزيئات.
+٦
+Properties
+- الخصائص: Intensive properties do not depend on mass; extensive ones do.
+الخصائص المكثفة مش بتعتمد على الكتلة، والشاملة بتعتمد عليها.
+Property
+- الخاصية: Any characteristic of a system, such as pressure P, temperature T, volume V and mass m.
+أي صفة للنظام، زي الضغط P والحرارة T والحجم V والكتلة m.
+Intensive property
+- خاصية مكثفة: Independent of the mass of the system, such as temperature, pressure and density.
+مش بتعتمد على كتلة النظام، زي الحرارة والضغط والكثافة.
+Extensive property
+- خاصية شاملة: Its value depends on the size, or extent, of the system.
+قيمتها بتعتمد على حجم النظام أو مداه.
+٧
+Density and specific gravity
+- الكثافة والثقل النوعي: More mass in the same box means a higher density.
+كتلة أكبر في نفس الصندوق معناها كثافة أعلى.
+Density
+الكثافة
+Mass per unit volume.
+الكتلة لكل وحدة حجم.
+Specific volume
+- الحجم النوعي: Volume per unit mass: the inverse of density.
+الحجم لكل وحدة كتلة، وهو مقلوب الكثافة.
+Specific gravity
+- الثقل النوعي: The ratio of a substance's density to the density of a standard substance, usually water at 4 °C.
+نسبة كثافة المادة لكثافة مادة قياسية، غالبًا الماء عند 4 درجات.
+٨
+State and equilibrium
+الحالة والتوازن
+- ١: Thermal equilibrium: the temperature is the same throughout the system, so no heat flows.
+اتزان حراري: الحرارة واحدة في النظام كله، فمفيش حرارة بتتدفق.
+- ٢: Mechanical equilibrium: no change in pressure at any point with time.
+اتزان ميكانيكي: مفيش تغير في الضغط عند أي نقطة مع الزمن.
+- ٣: Phase equilibrium: two phases, and the mass of each phase stays steady.
+اتزان طوري: طورين، وكتلة كل طور ثابتة.
+- ٤: Chemical equilibrium: the chemical composition does not change, so no reactions occur.
+اتزان كيميائي: التركيب الكيميائي مش بيتغير، يعني مفيش تفاعلات.
+Thermodynamics deals with equilibrium states: in an equilibrium state there are no unbalanced potentials, or driving forces, inside the system.
+الديناميكا الحرارية بتتعامل مع حالات التوازن: في حالة التوازن مفيش قوى دافعة غير متزنة جوه النظام.
+٩
+
+### ملخص المحاضرة
+- ١: A system is a region of energy and/or matter separated from its surroundings by a boundary, which may be real or imaginary, fixed or movable.
+النظام منطقة فيها طاقة أو مادة، مفصولة عن محيطها بحدود حقيقية أو وهمية، ثابتة أو متحركة.
+- ٢: Thermodynamics studies the laws governing the conversion of heat into other forms of energy, through heat engines such as gas and steam engines.
+الديناميكا الحرارية بتدرس القوانين اللي بتحكم تحويل الحرارة لأشكال تانية من الطاقة، من خلال المحركات الحرارية زي محركات الغاز والبخار.
+- ٣: The zeroth law: if two systems are each in thermal equilibrium with a third, all three are in equilibrium with each other.
+القانون الصفري: لو نظامين كل واحد في اتزان حراري مع نظام تالت، يبقى التلاتة في اتزان مع بعض.
+- ٤: The first law is conservation of energy; the second says entropy of an isolated non-equilibrium system increases; the third says entropy approaches a constant as temperature approaches zero.
+القانون الأول حفظ الطاقة، والتاني إن الإنتروبيا بتزيد في النظام المعزول، والتالت إن الإنتروبيا بتقرب من قيمة ثابتة عند الصفر المطلق.
+- ٥: Intensive properties (temperature, pressure, density) do not depend on mass, while extensive properties do.
+الخصائص المكثفة (الحرارة والضغط والكثافة) مش بتعتمد على الكتلة، والشاملة بتعتمد عليها.
+- ٦: Density is mass per unit volume, specific volume is its reciprocal, and specific gravity is the ratio of a substance's density to a standard, usually water at 4 °C.
+الكثافة كتلة على حجم، والحجم النوعي مقلوبها، والكثافة النسبية نسبة كثافة المادة لكثافة الماء عند ٤ درجات.

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#23235B">
+<meta name="color-scheme" content="light only">
+<title>مادة · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="styles.css?v=75">
+<link rel="stylesheet" href="styles-c.css?v=36">
+<link rel="stylesheet" href="phase56.css?v=1">
+<link rel="stylesheet" href="exams.css?v=1">
+<link rel="stylesheet" href="auth.css?v=4">
+<link rel="stylesheet" href="styles-nabd-auth.css?v=3">
+<script src="looks.js?v=4"></script>
+<script src="prefs.js?v=2"></script>
+<link rel="stylesheet" href="styles-nabd.css?v=21">
+<link rel="stylesheet" href="styles-nabd-subject.css?v=9">
+<link rel="stylesheet" href="nabd-chrome.css?v=2">
+<link rel="stylesheet" href="styles-ask-label.css?v=3">
+<link rel="stylesheet" href="silk-fonts.css?v=1">
+<link rel="stylesheet" href="silk.css?v=55">
+<script src="silk.js?v=34" defer></script>
+</head>
+<body data-page="subject">
+<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
+<div class="wrap">
+
+  <div id="shead"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="list"></div>
+  <div id="pboard"></div>
+  <div id="sfoot"></div>
+
+</div>
+<script src="exams.js?v=1"></script>
+<script src="data.js?v=102"></script>
+<script src="suborder.js?v=1"></script>
+<script src="rights-quiz.js?v=2"></script>
+<script src="anatomy-quiz.js?v=1"></script>
+<script src="chem-quiz.js?v=3"></script>
+<script src="physics-quiz.js?v=3"></script>
+<script src="quality-quiz.js?v=2"></script>
+<script src="mechanics-review.js?v=2"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js?v=12"></script>
+<script src="recent.js?v=2"></script>
+<script src="summaries-data.js?v=9"></script>
+<script src="glossary-data.js?v=1"></script>
+<script src="quality-final.js?v=4"></script>
+<script src="app-c.js?v=89"></script>
+<script src="notify.js?v=2"></script>
+<script src="phase4.js?v=2"></script>
+<script src="phase5.js?v=3"></script>
+<script src="phase6.js?v=3"></script>
+<script src="study-extras.js?v=7"></script>
+<script>
+  /* لينك «مراجعة 5 دقايق» على صفحة المادة */
+  (function () {
+    var tries = 0;
+    function put() {
+      var head = document.getElementById('shead');
+      if (!head || !head.querySelector('.summ-link')) { if (tries++ < 40) return setTimeout(put, 150); }
+      if (!head || document.getElementById('rv5Link')) return;
+      var m = location.search.match(/[?&]subject=([^&]+)/);
+      var sub = m ? decodeURIComponent(m[1]) : '';
+      if (!sub) return;
+      var a = document.createElement('a');
+      a.id = 'rv5Link';
+      a.className = 'summ-link';
+      a.href = 'review5.html?subject=' + sub;
+      a.innerHTML = '<b>مراجعة 5 دقايق</b><span>أهم النقط والمصطلحات وخمس أسئلة</span>';
+      var last = head.querySelectorAll('.summ-link');
+      var anchor = last.length ? last[last.length - 1] : head.lastElementChild;
+      if (anchor && anchor.parentNode) anchor.insertAdjacentElement('afterend', a);
+      else head.appendChild(a);
+    }
+    put();
+  })();
+</script>
+
+<script src="subject-nabd.js?v=22"></script>
+<script src="nabd-chrome.js?v=11"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ed1b167e53724531872f8c891c8a215e"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

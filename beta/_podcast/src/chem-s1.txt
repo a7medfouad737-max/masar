@@ -1,0 +1,186 @@
+مسار — Section 1: General Chemistry
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Section 1 in four parts: the classification of carbohydrates, their physical properties, the six chemical tests with their exact observations, and how to write the practical answer sheet. The tests are the part the exam and the lab both lean on.
+السكشن الأول في أربع أجزاء: تصنيف الكربوهيدرات، وخواصها الفيزيائية، والاختبارات الكيميائية الستة بملاحظاتها بالظبط، وطريقة كتابة ورقة العملي. الاختبارات هي الجزء اللي الامتحان والمعمل بيعتمدوا عليه.
+١
+Part 1: classification
+الجزء 1: التصنيف
+Carbohydrate
+- الكربوهيدرات: An organic compound of carbon, hydrogen and oxygen · classified as polyhydroxy aldehydes or ketones
+مركب عضوي من الكربون والهيدروجين والأكسجين · بيتصنف ألدهيدات أو كيتونات عديدة الهيدروكسيل
+Monosaccharide
+- سكر أحادي: One sugar unit · every monosaccharide is a reducing agent · glucose, fructose (fruit sugar), galactose
+وحدة سكر واحدة · كل الأحادية عامل مختزل · جلوكوز وفركتوز وجالاكتوز
+Disaccharide
+- سكر ثنائي: Two sugar units · all reducing except sucrose
+وحدتين سكر · كلهم مختزلين ما عدا السكروز
+Polysaccharide
+- سكر متعدد: Many monosaccharide units linked into long chains · starch is the example
+وحدات أحادية كتير متصلة في سلاسل طويلة · والنشا هو المثال
+Reducing sugar
+- سكر مختزل: It gets oxidised, so Fehling and Benedict give a coloured precipitate
+بيحصلوه أكسدة، ففهلنج وبندكت بيدّوا راسب ملوّن
+Non-reducing sugar
+- سكر غير مختزل: No oxidation, so the blue colour never changes · sucrose is the only one
+مبيتأكسدش فالأزرق مبيتغيرش · والسكروز هو الوحيد
+Sugar
+السكر
+Built from
+بيتبني من
+Sucrose
+السكروز
+glucose + fructose · non-reducing
+جلوكوز + فركتوز · غير مختزل
+Lactose
+اللاكتوز
+glucose + galactose · reducing
+جلوكوز + جالاكتوز · مختزل
+Maltose
+المالتوز
+glucose + glucose · reducing
+جلوكوز + جلوكوز · مختزل
+Starch
+النشا
+a long chain of many sugar units
+سلسلة طويلة من وحدات كتير
+٢
+Part 2: physical properties
+الجزء 2: الخواص الفيزيائية
+١
+Shape: crystals, powder, or pieces
+الشكل: بلورات أو بودرة أو قطع
+- ٢: Colour: yellow, brown, white, yellowish white
+اللون: أصفر أو بني أو أبيض أو أبيض مصفر
+- ٣: Solubility in cold water: mono and disaccharides dissolve
+الذوبان في الماء البارد: الأحادية والثنائية بتدوب
+- ٤: Starch is insoluble in cold water or only partly soluble
+النشا مبيدوبش في الماء البارد أو بيدوب جزئيًا
+٣
+Part 3: the six chemical tests
+الجزء 3: الاختبارات الكيميائية الستة
+Test
+الاختبار
+It answers
+بيجاوب على
+Molish
+موليش
+Is it a carbohydrate at all?
+هل هو كربوهيدرات أصلًا؟
+Iodine
+اليود
+Is it starch?
+هل هو نشا؟
+Fehling and Benedict
+فهلنج وبندكت
+Is it reducing or non-reducing?
+مختزل ولا غير مختزل؟
+Barfoed
+بارفويد
+Is it a mono or a disaccharide?
+أحادي ولا ثنائي؟
+Seliwanoff
+سيليوانوف
+Is it fructose or glucose?
+فركتوز ولا جلوكوز؟
+- ١: Molish: 2 mL of the unknown + 1 mL alpha naphthol, then conc. H2SO4 drop by drop on the wall of the tube
+موليش: 2 مل محلول + 1 مل ألفا نفثول، وبعدها حمض كبريتيك مركز قطرة قطرة على جدار الأنبوبة
+- ٢: Iodine: 2 mL of the unknown + 2 drops of I2
+اليود: 2 مل محلول + نقطتين يود
+- ٣: Fehling: 2 mL sugar solution + 1 mL F.A and 1 mL F.B, heat in a water bath 2 to 3 minutes
+فهلنج: 2 مل محلول + 1 مل F.A و1 مل F.B، وسخّن في حمام مائي 2 لـ3 دقايق
+- ٤: Benedict: 2 mL sugar solution + 1 mL Benedict's reagent, heat 2 to 3 minutes
+بندكت: 2 مل محلول + 1 مل كاشف بندكت، وسخّن 2 لـ3 دقايق
+- ٥: Barfoed: 2 mL Barfoed's reagent + 1 mL sample, heat 2 to 5 minutes
+بارفويد: 2 مل كاشف + 1 مل عينة، وسخّن 2 لـ5 دقايق
+- ٦: Seliwanoff: the solid unknown + resorcinol + 0.5 mL HCl, heat 2 to 3 minutes
+سيليوانوف: المجهول الصلب + ريزورسينول + 0.5 مل حمض هيدروكلوريك، وسخّن 2 لـ3 دقايق
+Molish in real tubes: the violet ring at the junction is the positive result for a carbohydrate.
+موليش في أنابيب حقيقية: الحلقة البنفسجية عند السطح الفاصل هي النتيجة الموجبة للكربوهيدرات.
+Test
+الاختبار
+Positive result
+النتيجة الموجبة
+Molish
+- موليش: Violet ring: carbohydrate · no ring is negative, so not a carbohydrate
+حلقة بنفسجية: كربوهيدرات · ومفيش حلقة يعني سالب مش كربوهيدرات
+Iodine
+- اليود: Blue or violet: starch · yellow is negative, so mono or disaccharide
+أزرق أو بنفسجي: نشا · وأصفر سالب يعني أحادي أو ثنائي
+Fehling and Benedict
+- فهلنج وبندكت: Brown, orange, red or green precipitate: reducing sugar · blue unchanged: sucrose
+راسب بني أو برتقالي أو أحمر أو أخضر: مختزل · والأزرق زي ما هو: سكروز
+Barfoed
+- بارفويد: Red precipitate within 2 to 5 minutes: reducing monosaccharide · only after more than 5 minutes: reducing disaccharide · no change: non-reducing
+راسب أحمر في 2 لـ5 دقايق: أحادي مختزل · بعد أكتر من 5: ثنائي مختزل · مفيش تغيير: غير مختزل
+Seliwanoff
+- سيليوانوف: Cherry-red: fructose · faint pink: glucose
+أحمر كرزي: فركتوز · وردي باهت: جلوكوز
+Fehling and Benedict side by side: blue stays blue for sucrose, and the red-orange precipitate means a reducing sugar.
+فهلنج وبندكت جنب بعض: الأزرق يفضل أزرق مع السكروز، والراسب الأحمر البرتقالي يعني سكر مختزل.
+٤
+Part 4: writing the practical sheet
+الجزء 4: كتابة ورقة العملي
+- ١: Physical properties: shape, colour, solubility
+الخواص الفيزيائية: الشكل واللون والذوبان
+- ٢: A table of the chemical tests: test name, observation, result
+جدول الاختبارات: اسم الاختبار والملاحظة والنتيجة
+- ٣: The conclusion in one line: the unknown is ...
+الخلاصة في سطر: المجهول هو ...
+- ٤: Write the observation as you saw it, then the conclusion it proves
+اكتب الملاحظة زي ما شفتها، وبعدها النتيجة اللي بتثبتها
+Unknown 1
+المجهول 1
+Unknown 2
+المجهول 2
+Powder, white, insoluble in cold water
+بودرة بيضاء مبيدوبش في الماء البارد
+Powder, white, soluble in cold water
+بودرة بيضاء بتدوب في الماء البارد
+Molish: violet ring, a carbohydrate
+موليش: حلقة بنفسجية، كربوهيدرات
+Molish: violet ring, a carbohydrate
+موليش: حلقة بنفسجية، كربوهيدرات
+Iodine: blue, so starch
+- اليود: أزرق، يعني نشا: Iodine: negative, so mono or disaccharide
+اليود: سالب، يعني أحادي أو ثنائي
+Conclusion: the unknown is starch
+- الخلاصة: المجهول نشا: Fehling reddish brown and Benedict orange ppt: reducing · Seliwanoff cherry-red: fructose
+فهلنج بني محمر وبندكت راسب برتقالي: مختزل · سيليوانوف أحمر كرزي: فركتوز
+Conclusion: the unknown is fructose
+الخلاصة: المجهول فركتوز
+٥
+Exam must-know
+الأهم للامتحان
+Molish
+- موليش: Violet ring means carbohydrate · the general test
+حلقة بنفسجية معناها كربوهيدرات · الاختبار العام
+Iodine
+- اليود: Blue or violet means starch · yellow means mono or disaccharide
+أزرق أو بنفسجي معناه نشا · وأصفر معناه أحادي أو ثنائي
+Sucrose
+السكروز
+The only non-reducing sugar in the file
+السكر الوحيد غير المختزل في الملف
+Barfoed
+- بارفويد: 2 to 5 minutes means monosaccharide, more than 5 minutes means disaccharide
+2 لـ5 دقايق أحادي، وأكتر من 5 ثنائي
+Seliwanoff
+- سيليوانوف: Cherry-red is fructose, faint pink is glucose
+أحمر كرزي فركتوز، ووردي باهت جلوكوز
+Starch in cold water
+النشا في الماء البارد
+Insoluble or only partially soluble
+مبيدوبش أو بيدوب جزئيًا
+٦
+
+### ملخص المحاضرة
+- ١: Carbohydrates are classified by the number of sugar units (mono-, di-, poly-) and by the number of carbons in the monosaccharide unit.
+الكربوهيدرات بتتصنف بعدد وحدات السكر (أحادية وثنائية ومتعددة) وبعدد الكربونات في الوحدة الأحادية.
+- ٢: Physical properties: most are white crystalline solids, sweet in taste, soluble in water and insoluble in non-polar solvents, and they rotate plane-polarised light.
+الخواص الفيزيائية: معظمها مواد صلبة بلورية بيضاء، حلوة الطعم، بتذوب في الماء ومش بتذوب في المذيبات غير القطبية، وبتدير الضوء المستقطب.
+- ٣: The six chemical tests each have an exact observation to memorise: the reagent, the condition and the colour change.
+الاختبارات الكيميائية الستة كل واحد ليه مشاهدة محددة تتحفظ: الكاشف، والظروف، وتغير اللون.
+- ٤: When writing the practical sheet: name the test, the reagent, the observation and then the conclusion, in that order.
+في ورقة العملي: اكتب اسم الاختبار، والكاشف، والمشاهدة، وبعدين الاستنتاج، بالترتيب ده.

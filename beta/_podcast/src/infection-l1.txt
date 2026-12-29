@@ -1,0 +1,96 @@
+مسار — Lecture 1: Infection Control
+
+شرح الدرس وملخص المحاضرة من منصة مسار، مبنيين على محاضرة المقرر.
+
+Defend the Castle: six gates stand between the germ and the host, and locking one gate stops the attack. What infection prevention and control is, what an infection is, why IPC matters, the basic measures, then the six links of the chain of infection and the malaria cycle that runs through them.
+دافع عن القلعة: ست بوابات بين الجرثومة والعائل، وقفل بوابة واحدة بيوقف الهجوم. يعني إيه منع العدوى ومكافحتها، وإيه هي العدوى، وليه IPC مهم، والإجراءات الأساسية، وبعدها حلقات سلسلة العدوى الستة ودورة الملاريا اللي بتعدي عليها.
+١
+Gate 1: the basics
+البوابة 1: الأساسيات
+IPC
+- منع العدوى ومكافحتها: The systematic approach used to prevent and reduce the transmission of infectious microorganisms
+النهج المنظم لمنع وتقليل انتقال الميكروبات المعدية
+Infection
+- العدوى: A microorganism enters the body, multiplies, and may cause disease
+ميكروب بيدخل الجسم ويتكاثر وقد يسبب مرضاً
+Where it enters
+- منافذ الدخول: The nose, the mouth, the eye, the skin, the blood and the genital tract
+الأنف والفم والعين والجلد والدم والجهاز التناسلي
+The course
+- المقرر: Ten chapters: this introduction and the chain, standard precautions, transmission-based precautions, preventing hospital-acquired infections, and the rest
+عشرة فصول: المقدمة والسلسلة، والاحتياطات القياسية، واحتياطات الانتقال، ومنع عدوى المستشفيات، والباقي
+٢
+What IPC measures aim to do
+- إجراءات منع العدوى بتعمل إيه: IPC includes measures designed to prevent infections before they occur, break the chain of infection, reduce the spread of infectious diseases, protect healthcare workers and patients, and prevent healthcare-associated infections.
+مكافحة العدوى فيها إجراءات هدفها: منع العدوى قبل ما تحصل، وكسر سلسلة العدوى، وتقليل انتشار الأمراض المعدية، وحماية الفريق الطبي والمرضى، ومنع العدوى المرتبطة بالرعاية الصحية.
+Why IPC matters: it lowers death and complication rates, prevents outbreaks, cuts healthcare costs, protects staff, and controls antimicrobial-resistant organisms.
+ليه مكافحة العدوى مهمة: بتقلل الوفيات والمضاعفات، وبتمنع الأوبئة، وبتقلل تكلفة العلاج، وبتحمي الفريق، وبتتحكم في الميكروبات المقاومة للمضادات الحيوية.
+١
+Prevent infections before they occur
+منع العدوى قبل حدوثها
+٢
+Break the chain of infection
+كسر سلسلة العدوى
+٣
+Reduce the spread of infectious diseases
+تقليل انتشار الأمراض المعدية
+- ٤: Protect healthcare and laboratory personnel
+حماية العاملين بالرعاية والمختبرات
+Why it matters
+- ليه مهم: It reduces morbidity and mortality, prevents outbreaks, lowers healthcare costs, and protects staff
+بيقلل المرض والوفيات، وبيمنع الفاشيات، وبيقلل التكاليف، وبيحمي العاملين
+The basic measures
+- الإجراءات الأساسية: Hand hygiene · personal protective equipment · cleaning, disinfection and sterilisation · safe handling of sharps
+نظافة اليدين · معدات الوقاية الشخصية · التنظيف والتطهير والتعقيم · التعامل الآمن مع الأدوات الحادة
+٣
+Gate 2: the six links
+- البوابة 2: الحلقات الستة: The chain of infection has six links: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host. Breaking any one link prevents the infection.
+سلسلة العدوى ستة حلقات: الميكروب، والمخزن، ومخرج الميكروب، وطريقة الانتقال، ومدخل الميكروب، والشخص القابل للإصابة. وكسر أي حلقة منهم بيمنع العدوى.
+- ١: Infectious agent: the microorganism that causes the infection, such as bacteria, viruses, fungi or parasites
+العامل المعدي: الميكروب المسبب، زي البكتيريا والفيروسات والفطريات والطفيليات
+- ٢: Reservoir: where the germ normally lives and multiplies, such as humans, animals, water, soil, food, plants and surfaces
+المستودع: مكان معيشة الجرثومة وتكاثرها، زي الإنسان والحيوان والماء والتربة والغذاء والنبات والأسطح
+- ٣: Portal of exit: how it leaves the reservoir, such as respiratory secretions, blood, saliva, urine and skin
+منفذ الخروج: خروجها من المستودع، زي إفرازات الجهاز التنفسي والدم واللعاب والبول والجلد
+- ٤: Mode of transmission: how it moves from the source to another person, directly or indirectly
+طريقة الانتقال: من المصدر لشخص تاني، مباشرة أو غير مباشرة
+- ٥: Portal of entry: how it enters a new host, such as the respiratory tract, mouth, nose, eyes, broken skin and the genitourinary tract
+منفذ الدخول: دخولها لعائل جديد، زي الجهاز التنفسي والفم والأنف والعين والجلد المتشقق والجهاز البولي التناسلي
+- ٦: Susceptible host: the person at risk of infection
+العائل القابل للعدوى: الشخص المعرض للإصابة
+٤
+Transmission, direct and indirect
+- الانتقال المباشر وغير المباشر: Portals of entry include the respiratory tract, the mouth, broken skin, the eye, the urinary tract and the intestine.
+مداخل الميكروب بتشمل الجهاز التنفسي، والفم، والجلد المجروح، والعين، والجهاز البولي، والأمعاء.
+Direct
+مباشر
+Indirect
+- غير مباشر: Skin contact, kissing, sexual intercourse
+ملامسة الجلد والتقبيل والجماع
+Airborne, vehicle-borne and vector-borne
+محمول بالهواء أو بوسيط أو بناقل
+Droplets over a short distance from talking, coughing or sneezing: influenza, pneumonia
+رشاشات لمسافة قصيرة من الكلام أو الكحة أو العطس: الإنفلونزا والالتهاب الرئوي
+Through contaminated objects, water, food or insects
+عن طريق أشياء ملوثة أو ماء أو غذاء أو حشرات
+Who is susceptible
+- مين القابل للعدوى: Susceptibility is affected by age, immunity, underlying conditions, nutrition and vaccination status
+القابلية بتتأثر بالعمر والمناعة والأمراض المزمنة والتغذية وحالة التطعيم
+The malaria cycle
+- دورة الملاريا: An infected mosquito bites, an infected person, infected liver cells, infected red blood cells, then a second mosquito takes it on
+بعوضة مصابة تلسع، وشخص مصاب، وخلايا كبد مصابة، وخلايا دم حمراء مصابة، ثم بعوضة تانية تاخدها
+٥
+
+### ملخص المحاضرة
+- ١: Infection prevention and control (IPC) is the organised approach to preventing and reducing the transmission of infectious microorganisms.
+IPC)
+- ٢: Infection happens when a microorganism enters the body and multiplies; entry sites include the nose, mouth, eyes, skin, blood and genital tract.
+العدوى بتحصل لما ميكروب يدخل الجسم ويتكاثر؛ والمداخل: الأنف والفم والعين والجلد والدم والجهاز التناسلي.
+- ٣: IPC measures reduce illness and mortality, prevent outbreaks, lower costs and protect healthcare workers.
+الإجراءات بتقلل المرض والوفيات، وبتمنع الفاشيات، وبتقلل التكاليف، وبتحمي العاملين.
+- ٤: Basic measures: hand hygiene, personal protective equipment, cleaning, disinfection and sterilisation, and safe handling of sharps.
+الإجراءات الأساسية: نظافة اليدين، ومعدات الوقاية الشخصية، والتنظيف والتطهير والتعقيم، والتعامل الآمن مع الأدوات الحادة.
+- ٥: The chain of infection has six links; you do not need to break every link, because one locked gate stops the chain, which is why hand hygiene alone prevents so much.
+سلسلة العدوى ست حلقات؛ مش لازم تكسرها كلها، لأن حلقة واحدة مقفولة كفاية، وعشان كده نظافة اليدين لوحدها بتوقف كتير.
+- ٦: Susceptibility is affected by age, immunity, chronic disease, nutrition and vaccination status.
+القابلية للعدوى بتتأثر بالعمر والمناعة والأمراض المزمنة والتغذية وحالة التطعيم.
