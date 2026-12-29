@@ -535,3 +535,8 @@ html[data-look="nabd"] .lh-tabs > *{
   font-size:11.5px!important;font-weight:600!important;line-height:1.25!important;
   border-radius:var(--silk-r-sm)!important;white-space:nowrap!important;
 }
+html[data-look="nabd"] .lh-sum h4 .lh-sum-n{
+  display:inline-block;min-width:26px;text-align:center;padding:1px 7px;margin:0 2px;
+  border-radius:8px;background:var(--silk-lilac);color:var(--silk-primary);
+  font-family:var(--silk-font-head);font-size:15px;font-weight:800;vertical-align:-2px;
+}

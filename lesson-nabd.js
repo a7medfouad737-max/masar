@@ -104,7 +104,7 @@
         var isEn = /^[\x00-\x7F\s]*$/.test(txt) && /[A-Za-z]/.test(txt);
         return '<span class="' + (isEn ? 'pt-en' : 'pt-ar') + '" dir="' + (isEn ? 'ltr' : 'rtl') + '">' + esc2(txt) + '</span>';
       }
-      card.innerHTML = '<h4>خلاصة المحاضرة في ' + ar(pts.length) + ' نقطة</h4><ul>'
+      card.innerHTML = '<h4>خلاصة المحاضرة في <b class="lh-sum-n">' + ar(pts.length) + '</b> نقطة</h4><ul>'
         + pts.map(function (t) { return '<li>' + ptHtml(t) + '</li>'; }).join('')
         + '</ul>';
       tb.insertAdjacentElement('afterend', card);
@@ -135,7 +135,7 @@
     bar.innerHTML =
       '<a class="ghost" href="summaries.html?subject=' + encodeURIComponent(f.subject) + '">الملخص الصوتي</a>'
       + '<a class="solid" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز'
-      + (qn ? ' · ' + ar(qn) + ' سؤال' : '') + '</a>';
+      + (qn ? ' · ' + ar(qn) + ' ' + (qn === 1 ? 'سؤال' : qn === 2 ? 'سؤالان' : 'أسئلة') : '') + '</a>';
     document.documentElement.appendChild(bar);
 
     /* ترتيب الشاشة زي الموك أب: العنوان ← التابات ← المحتوى ← الصوت/الخريطة */
