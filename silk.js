@@ -255,3 +255,10 @@
   [800, 2000, 4000].forEach(function (t) { setTimeout(row, t); });
   document.addEventListener('click', function () { setTimeout(row, 500); }, true);
 })();
+
+/* الخلفية الحية: وقف الحركة لما التاب يختفي */
+(function () {
+  function sync() { document.documentElement.classList.toggle('bg-paused', document.hidden); }
+  document.addEventListener('visibilitychange', sync);
+  sync();
+})();
