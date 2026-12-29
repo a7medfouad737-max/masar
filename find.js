@@ -13,6 +13,32 @@
     if (Array.isArray(v)) { v.forEach(function (x) { collect(x, out); }); return; }
     if (typeof v === 'object') { Object.keys(v).forEach(function (k) { if (k === 't' || k === 'k') return; collect(v[k], out); }); }
   }
+  function walk(v, out, lang) {
+    if (v == null) return;
+    if (typeof v === 'string') { var t = plain(v); if (t) out.push(t); return; }
+    if (typeof v === 'number') return;
+    if (Array.isArray(v)) {
+      v.forEach(function (x) {
+        if (Array.isArray(x) && x.length >= 2 && typeof x[0] === 'string' && typeof x[1] === 'string') {
+          var t = plain(lang === 'ar' ? x[1] : x[0]); if (t) out.push(t); return;
+        }
+        walk(x, out, lang);
+      });
+      return;
+    }
+    if (typeof v === 'object') {
+      Object.keys(v).forEach(function (k) {
+        if (k === 't' || k === 'k') return;
+        if (k === 'ar' || k === 'en') { if (k === lang) { var t = plain(v[k]); if (t) out.push(t); } return; }
+        walk(v[k], out, lang);
+      });
+    }
+  }
+  function langText(v) {
+    var a = [], e = [];
+    walk(v, a, 'ar'); walk(v, e, 'en');
+    return { ar: a.join(' ').replace(/\s+/g, ' ').trim(), en: e.join(' ').replace(/\s+/g, ' ').trim() };
+  }
   function plain(s) { var d = document.createElement('div'); d.innerHTML = String(s == null ? '' : s); return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
 
   var FILES = window.FILES || [], LES = window.LESSONS || {}, QB = window.MASAR_QBANK || {}, MM = window.MASAR_MM || {};
@@ -25,18 +51,22 @@
   FILES.forEach(function (f) {
     var L = LES[f.id];
     if (L) {
-      var parts = [];
-      collect(L.blocks || [], parts);
-      var txt = parts.join(' ').replace(/\s+/g, ' ').trim();
-      IDX.push({ kind: 'شرح', cls: '', txt: txt, f: f, href: 'lesson.html?subject=' + f.subject + '&id=' + f.id, label: f.title });
+      var tx = langText(L.blocks || []);
+      IDX.push({ kind: 'شرح', cls: '', txtAr: tx.ar, txtEn: tx.en, f: f, href: 'lesson.html?subject=' + f.subject + '&id=' + f.id, label: f.title });
     }
     (QB[f.id] || []).forEach(function (q) {
-      IDX.push({ kind: 'سؤال', cls: 'q', txt: plain(q.qAr || q.q) + ' — ' + plain((q.optAr || q.opts || []).join(' · ')), f: f, href: 'exam.html?subject=' + f.subject, label: f.title });
+      IDX.push({
+        kind: 'سؤال', cls: 'q',
+        txtAr: plain(q.qAr || '') + ' — ' + plain((q.optAr || []).join(' · ')),
+        txtEn: plain(q.q || '') + ' — ' + plain((q.opts || []).join(' · ')),
+        f: f, href: 'exam.html?subject=' + f.subject, label: f.title
+      });
     });
     var m = MM[f.id];
     if (m) {
       (m.branches || []).forEach(function (b) {
-        IDX.push({ kind: 'خريطة', cls: 'm', txt: plain(b.title || '') + ' — ' + plain((b.items || []).join(' · ')), f: f, href: 'mindmap.html?subject=' + f.subject, label: f.title });
+        var tx = langText([b.title || '', b.items || []]);
+        IDX.push({ kind: 'خريطة', cls: 'm', txtAr: tx.ar, txtEn: tx.en, f: f, href: 'mindmap.html?subject=' + f.subject, label: f.title });
       });
     }
   });
@@ -76,41 +106,16 @@
     while (st > 0 && D.indexOf(txt[st - 1]) < 0) st--;
     while (en < txt.length && D.indexOf(txt[en]) < 0) en++;
     if (en < txt.length) en++;
-    var sent = txt.slice(st, en).trim();
-    var mAt = sent.indexOf(txt.substr(at, q.length));
-    if (mAt < 0) mAt = 0;
-    var segs0 = segsOf(sent), offs = [], o = 0;
-    segs0.forEach(function (g) { offs.push(o); o += g.s.length; });
-    var merged = [], moff = [];
-    segs0.forEach(function (g, i) {
-      var s0 = offs[i], hasM = mAt >= s0 && mAt < s0 + g.s.length;
-      var last = merged.length - 1;
-      var prevHasM = last >= 0 && mAt >= moff[last] && mAt < moff[last] + merged[last].s.length;
-      var n = g.s.replace(/\s/g, '').length;
-      if (n < 12 && last >= 0 && !hasM && !prevHasM) { merged[last].s += g.s; return; }
-      merged.push({ t: g.t, s: g.s }); moff.push(s0);
-    });
-    var k = 0;
-    for (var i = 0; i < merged.length; i++) {
-      if (mAt >= moff[i] && mAt < moff[i] + merged[i].s.length) { k = i; break; }
+    var sent = txt.slice(st, en).replace(/\s+/g, ' ').trim();
+    if (sent.length > 240) {
+      var loc = sent.indexOf(txt.substr(at, q.length));
+      if (loc < 0) loc = 0;
+      var f = Math.max(0, loc - 90), t2 = Math.min(sent.length, loc + q.length + 130);
+      var sp = sent.indexOf(' ', f); if (sp > 0 && sp < loc) f = sp + 1;
+      var sp2 = sent.lastIndexOf(' ', t2); if (sp2 > loc) t2 = sp2;
+      sent = (f ? '\u2026' : '') + sent.slice(f, t2).trim() + '\u2026';
     }
-    var want = merged[k].t;
-    var startIdx = k;
-    if (merged[k].s.replace(/\s/g, '').length < 25 && k > 0 && merged[k - 1].t === want) startIdx = k - 1;
-    var total = 0, out = [];
-    for (var z = startIdx; z < merged.length; z++) {
-      total += merged[z].s.length;
-      if (total > 210 && out.length) break;
-      out.push(merged[z]);
-    }
-    var mine = [], other = [];
-    out.forEach(function (g) { (g.t === want ? mine : other).push(g.s.replace(/\s+/g, ' ').trim()); });
-    var grp = [];
-    if (mine.length) grp.push({ t: want, s: mine.join(' ') });
-    if (other.length) grp.push({ t: (want === 'ar' ? 'en' : 'ar'), s: other.join(' ') });
-    if (grp.length) grp[grp.length - 1].s = grp[grp.length - 1].s.replace(/[\s.\u060C,]+$/, '') + '\u2026';
-    if (grp.length && startIdx > 0) grp[0].s = '\u2026' + grp[0].s;
-    return { segs: grp, lead: false, tail: false };
+    return sent;
   }
 
   function run() {
@@ -123,9 +128,11 @@
     for (var i = 0; i < IDX.length && hits.length < 120; i++) {
       var it = IDX[i];
       if (tab !== 'الكل' && it.kind !== tab) continue;
-      var at = it.txt.toLowerCase().indexOf(q);
-      if (at < 0) continue;
-      hits.push({ it: it, snip: mkSnip(it.txt, q, at) });
+      var txt = null, lang = 'ar';
+      if (it.txtAr && it.txtAr.toLowerCase().indexOf(q) >= 0) { txt = it.txtAr; lang = 'ar'; }
+      else if (it.txtEn && it.txtEn.toLowerCase().indexOf(q) >= 0) { txt = it.txtEn; lang = 'en'; }
+      if (!txt) continue;
+      hits.push({ it: it, lang: lang, snip: mkSnip(txt, q, txt.toLowerCase().indexOf(q)) });
     }
     if (!hits.length) {
       body.innerHTML = '<div class="fd-empty">مفيش نتيجة لـ«' + esc(q) + '».<br>جرّب كلمة تانية أو بالإنجليزي.</div>';
@@ -139,12 +146,7 @@
         return '<div class="fd-g">' + byKind[k].slice(0, 12).map(function (h) {
           return '<a class="fd-r" href="' + h.it.href + '">'
             + '<span class="fd-k ' + h.it.cls + '">' + h.it.kind + '</span>'
-            + '<p class="fd-t">' + (h.snip.lead ? '<span class="fd-l">…</span>' : '')
-            + h.snip.segs.map(function (g) {
-              var d = g.t === 'ar' ? 'rtl' : (g.t === 'en' ? 'ltr' : 'auto');
-              return '<span class="fd-l ' + g.t + '" dir="' + d + '">' + esc(g.s.replace(/\s+/g, ' ').trim()) + '</span>';
-            }).join('')
-            + '</p>'
+            + '<p class="fd-t" dir="' + (h.lang === 'en' ? 'ltr' : 'rtl') + '">' + esc(h.snip) + '</p>'
             + '<span class="fd-s">' + esc(h.it.label || '') + ' · ' + esc(subjName(h.it.f.subject)) + '</span>'
             + '</a>';
         }).join('') + '</div>';
