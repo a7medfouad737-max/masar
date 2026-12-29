@@ -121,6 +121,6 @@
 (function () {
   try {
     var h = new URLSearchParams(location.search).get('hero');
-    if (h === '1' || h === '2' || h === '3') document.documentElement.setAttribute('data-hero', h);
+    document.documentElement.setAttribute('data-hero', (h === '2' || h === '3') ? h : '1');
   } catch (e) {}
 })();
