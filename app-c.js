@@ -601,7 +601,7 @@
     $('#lhead').innerHTML = `
       <a class="back" href="subject.html?subject=${f.subject}">→ ${s.name}</a>
       <div class="lhead">
-        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} <bdi dir="ltr">${ar(pos + 1)}/${ar(siblings.length)}</bdi> ${newBadge(f)}</div>
+        <div class="kicker">${f.part === 'questions' ? 'أسئلة' : f.part === 'section' ? 'سكشن' : 'محاضرة'} <bdi dir="rtl">${ar(pos + 1)} من ${ar(siblings.length)}</bdi> ${newBadge(f)}</div>
         <h1>${f.title}</h1>
         <div class="meta">
           <span class="chip">${s.name}</span>

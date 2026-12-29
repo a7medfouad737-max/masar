@@ -540,3 +540,21 @@ html[data-look="nabd"] .lh-sum h4 .lh-sum-n{
   border-radius:8px;background:var(--silk-lilac);color:var(--silk-primary);
   font-family:var(--silk-font-head);font-size:17px;font-weight:800;vertical-align:-3px;letter-spacing:0;
 }
+
+/* ---------- ٢١) إشعار «فيه إصدار جديد»: شريط رفيع تحت الهيدر، مش فوق الكروت ---------- */
+#swToast.sw-toast,.sw-toast{
+  position:fixed!important;top:calc(env(safe-area-inset-top) + 58px)!important;bottom:auto!important;
+  left:12px!important;right:12px!important;transform:none!important;width:auto!important;
+  display:flex!important;align-items:center!important;gap:8px!important;
+  padding:7px 10px!important;border-radius:12px!important;
+  background:var(--silk-surface)!important;color:var(--silk-ink)!important;
+  border:1px solid #DFD8FF!important;box-shadow:var(--silk-sh1)!important;
+  font-size:11.5px!important;font-weight:600!important;z-index:60!important;
+}
+#swToast.sw-toast span,.sw-toast span{flex:1!important;min-width:0!important;text-align:start!important}
+#swToast.sw-toast button,.sw-toast button{
+  min-height:30px!important;padding:0 10px!important;border-radius:9px!important;
+  font-size:11px!important;font-weight:700!important;border:1px solid #DFD8FF!important;
+  background:var(--silk-lilac)!important;color:var(--silk-primary)!important;
+}
+html[data-look="nabd"] .kicker bdi{display:inline!important;white-space:nowrap!important}
