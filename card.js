@@ -7,6 +7,16 @@
   function ar(n) { return String(n); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
+  /* صفحة الكارت للمشاركة: من غير زر «اسأل مسار» العايم */
+  (function () {
+    var kill = function () {
+      var f = document.querySelector('.ask-fab');
+      if (f) f.style.setProperty('display', 'none', 'important');
+    };
+    kill(); document.addEventListener('DOMContentLoaded', kill);
+    setTimeout(kill, 600); setTimeout(kill, 1800); setTimeout(kill, 3500);
+  })();
+
   var FILES = window.FILES || [], LESSONS = window.LESSONS || {};
   var S = {};
   try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}') || {}; } catch (e) { S = {}; }
