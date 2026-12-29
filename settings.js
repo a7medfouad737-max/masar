@@ -40,6 +40,9 @@
   function timerVal() { return prefs('timer', '0'); }
   function shuffleOn() { return prefs('shuffle', '1') !== '0'; }
   function notifOn() { return prefs('notif', '1') !== '0'; }
+  /* الخصوصية: '1' = مقفول (مخفي). الافتراضي ظاهر. */
+  function hideOn() { return prefs('hide', '0') === '1'; }
+  function hideSubjOn() { return prefs('hideSubjects', '0') === '1'; }
   function browserState() {
     if (!('Notification' in window)) return { t: 'مش مدعوم', on: false, can: false };
     if (Notification.permission === 'granted') return { t: 'مفعّلة', on: true, can: false };
@@ -57,6 +60,8 @@
     bell: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 15V9a6 6 0 10-12 0v6l-2 3h16z"/><path d="M10 21h4"/></svg>',
     device: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16v12H4z"/><path d="M8 21h8"/></svg>',
     lock: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>',
+    eye: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.6"/></svg>',
+    chart: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
     out: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 4h3a2 2 0 012 2v12a2 2 0 01-2 2h-3"/><path d="M10 8l-4 4 4 4M6 12h9"/></svg>',
     user: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20a7 7 0 0114 0"/></svg>'
   };
@@ -136,6 +141,14 @@
       + '</div>'
       + '</div></div>'
 
+      + '<div class="sa-sec"><div class="sa-sec-h"><b>الخصوصية</b><i></i></div>'
+      + '<div class="sa-card">'
+      + '<div class="sa-row"><div class="ic">' + IC.eye + '</div>'
+      + '<div class="tx"><b>ظهور للطلبة</b><span>بروفايلك واسمك في المتصدرين</span></div>' + sw('hide', !hideOn()) + '</div>'
+      + '<div class="sa-row"><div class="ic">' + IC.chart + '</div>'
+      + '<div class="tx"><b>إظهار تقدّم المواد</b><span>قسم «المواد» في بروفايلك</span></div>' + sw('hideSubjects', !hideSubjOn()) + '</div>'
+      + '</div></div>'
+
       + '<div class="sa-sec"><div class="sa-sec-h"><b>الحساب</b><i></i></div>'
       + '<div class="sa-card">'
       + '<div class="sa-row"><div class="ic">' + IC.user + '</div>'
@@ -184,6 +197,15 @@
     if (v === '1') w.style.zoom = ''; else w.style.zoom = v;
   }
 
+  /* بنكتب القرار في مستند board العام — dot-path عشان مايمسحش باقي pub */
+  function pushPriv(k, val) {
+    try {
+      if (!db || !S.uid) return;
+      var o = {}; o['pub.' + k] = !!val;
+      db.collection('board').doc(S.uid).set(o, { merge: true })['catch'](function () { });
+    } catch (e) { }
+  }
+
   function wire() {
     var tiles = host.querySelectorAll('[data-tile]');
     for (var i = 0; i < tiles.length; i++) {
@@ -221,6 +243,9 @@
           document.documentElement.setAttribute('data-motion', on ? '' : 'off');
         } else if (key === 'shuffle') {
           setPref('shuffle', on ? '1' : '0');
+        } else if (key === 'hide' || key === 'hideSubjects') {
+          setPref(key, on ? '0' : '1');
+          pushPriv(key, !on);
         } else if (key === 'notif') {
           setPref('notif', on ? '1' : '0');
           if (on && 'Notification' in window && Notification.permission === 'default') {

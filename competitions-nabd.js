@@ -99,6 +99,7 @@
         var rows = [];
         snap.forEach(function (d) {
           var u = d.data() || {};
+          if ((u.pub || {}).hide === true) return;   /* الطالب قافل الظهور */
           if (u.weekKey !== WKEY) return;
           var w = { lec: u.weekLec || 0, quiz: u.weekQuiz || 0, qn: u.weekQuizN || (u.weekQuiz ? 1 : 0), days: u.weekDays || 0, pts: u.points || 0 };
           if (!w[TH.k] && !w.pts) return;

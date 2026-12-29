@@ -95,6 +95,7 @@
         var rows = [];
         snap.forEach(function (d) {
           var u = d.data() || {};
+          if ((u.pub || {}).hide === true) return;   /* الطالب قافل الظهور */
           var pts = u.points || 0;
           rows.push({ uid: d.id, name: u.name || 'طالب', pts: pts, done: u.lectures || 0, quizzes: u.quizzes || 0, zero: !pts });
         });

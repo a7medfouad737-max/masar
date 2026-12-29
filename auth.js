@@ -252,7 +252,9 @@
         /* حقول البروفايل العامة — لو القواعد ما اتحدّثتش بعد، الكتابة دي بترجع مرفوضة وبنكمل عادي */
         db.collection('board').doc(uid).set({
           username: String(sess.username || '').toLowerCase(), photo: String(PUBPHOTO || ''),
-          pub: { done: dn, subj: bySubj, full: fullSubs, perfect: perfect, streak: streak }
+          pub: { done: dn, subj: bySubj, full: fullSubs, perfect: perfect, streak: streak,
+            hide: (function(){ try { return localStorage.getItem('masar.prefs.hide') === '1'; } catch (e) { return false; } })(),
+            hideSubjects: (function(){ try { return localStorage.getItem('masar.prefs.hideSubjects') === '1'; } catch (e) { return false; } })() }
         }, { merge: true }).catch(function () { });
       } catch (e3) { }
     }, 1800);

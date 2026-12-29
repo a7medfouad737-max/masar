@@ -145,7 +145,8 @@
   function render() {
     var c = P.C;
     P.level = Math.floor(c.done / 8) + 1;
-    host.innerHTML = heroHTML() + statsHTML(c) + levelHTML(c) + badgesHTML(c) + subjHTML(c)
+    host.innerHTML = heroHTML() + statsHTML(c) + levelHTML(c) + badgesHTML(c)
+      + (P.noSubjects ? '' : subjHTML(c))
       + '<div class="sa-foot">مسار · الإعدادات والبروفايل</div>';
   }
 
@@ -198,10 +199,17 @@
 
   function fromBoard(doc) {
     var d = doc.data() || {};
+    var pub = d.pub || {};
+    /* صاحب البروفايل قافل الظهور للطلبة */
+    if (pub.hide === true) {
+      empty('البروفايل ده مش متاح', 'صاحبه قافل الظهور للطلبة من الإعدادات.');
+      return;
+    }
     P.uid = doc.id;
     P.name = d.name || 'طالب';
     P.username = d.username || '';
     P.photo = d.photo || '';
+    P.noSubjects = pub.hideSubjects === true;
     P.C = ctxFromBoard(d);
     render();
     rankOf(P.uid);
