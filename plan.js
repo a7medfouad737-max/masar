@@ -79,7 +79,7 @@
     var days = [];
     for (var i = 0; i < horizon; i++) {
       var d = new Date(Date.now() + i * DAY);
-      days.push({ iso: ymd(d), label: AR_D[d.getDay()] + (i === 0 ? ' (النهاردة)' : ''), date: ar(d.getDate()) + '/' + ar(d.getMonth() + 1), items: [] });
+      days.push({ iso: ymd(d), label: AR_D[d.getDay()] + (i === 0 ? ' (النهاردة)' : ''), date: ar(d.getDate()) + ' ' + AR_M[d.getMonth()], items: [] });
     }
     var perDay = Math.max(1, Math.ceil(queue.length / horizon));
     if (perDay > 3) perDay = 3;
@@ -127,7 +127,7 @@
         + '</a>';
     }).join('') : '<div class="pl-rest">يوم راحة — مفيش حاجة مطلوبة</div>';
     return '<div class="pl-day' + (d.iso === todayISO() ? ' now' : '') + '">'
-      + '<div class="pl-dh"><b>' + esc(d.label) + '</b><span>' + esc(d.date) + '</span></div>'
+      + '<div class="pl-dh"><b>' + esc(d.label) + '</b><span style="white-space:nowrap;flex:none">' + esc(d.date) + '</span></div>'
       + items + '</div>';
   }).join('');
 
