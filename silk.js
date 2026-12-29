@@ -269,7 +269,7 @@
     if (document.querySelector('.msk-t')) return;
     var t = document.createElement('div'); t.className = 'msk-t'; t.setAttribute('aria-hidden', 'true');
     var b = document.createElement('div'); b.className = 'msk-b'; b.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(t); document.body.appendChild(b);
+    document.documentElement.appendChild(t); document.documentElement.appendChild(b);
   }
   scrims();
 
