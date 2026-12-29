@@ -328,6 +328,14 @@
       +   '<a class="a-cta" href="' + heroHref + '">افتح المحاضرة</a></div>'
       + '</div>'
 
+      + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل المواد</a></div>'
+      + '<div class="a-grid">'
+      +   '<a class="a-tile" href="exam.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + '<bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span></a>'
+      +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + '<bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت</span></a>'
+      +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + '<bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></a>'
+      +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
+      + '</div>'
+
       + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
       + '<div class="a-subs">' + subsHTML + '</div>'
 
@@ -338,14 +346,6 @@
       + dueCard(S)
 
       + badgesStrip(S, done)
-
-      + '<div class="a-h"><b>روح على طول</b><a href="catalog.html">كل المواد</a></div>'
-      + '<div class="a-grid">'
-      +   '<a class="a-tile" href="exam.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + '<bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span></a>'
-      +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + '<bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت</span></a>'
-      +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + '<bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></a>'
-      +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
-      + '</div>'
 
       + toolsGrid()
 
