@@ -36,6 +36,8 @@
     </div>
   </header>
 
+  <div class="pad" style="padding-inline:var(--pad);margin-top:10px;font-size:10.5px;color:var(--c-ink-soft);line-height:1.7" id="ptsNote"></div>
+
   <div class="soft">
     <div class="sh"><b>ملخصك</b><span>الترم الأول</span></div>
     <div class="sgrid">
@@ -99,9 +101,11 @@
   document.getElementById('nm').textContent = nm;
   document.getElementById('avt').textContent = nm.trim().charAt(0);
   document.getElementById('cl').textContent = 'كلية العلوم الصحية التطبيقية · جامعة بورسعيد الأهلية';
-  document.getElementById('streak').innerHTML = MasarIcons.get('flame', 13) + ' ' + AR(streak) + ' يوم';
+  document.getElementById('streak').innerHTML = MasarIcons.get('flame', 13) + ' سلسلة ' + AR(streak) + ' يوم';
 
   document.getElementById('sPts').textContent = AR(pts);
+  document.getElementById('ptsNote').textContent =
+    'النقاط = محاضرات خلصتها × ١٠ + مجموع أفضل نتائج الكويزات ÷ ١٠ + أيام الزيارة × ٢';
   document.getElementById('sQuiz').textContent = AR(Object.keys(QZ).length);
   document.getElementById('sLec').textContent = AR(Object.keys(DONE).length);
   document.getElementById('mLec').textContent = AR(Object.keys(DONE).length);
