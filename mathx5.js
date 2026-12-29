@@ -39,7 +39,7 @@
   var GATE = /[=\u221a\u00f7\u00d7\u00b7\u2212\u2264\u2265\u00b1\u00b0\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a]/;
   var UNITS = {};
   ('g,kg,mg,µg,ug,ng,mol,mmol,kmol,L,l,mL,ml,dL,cL,cc,m,cm,mm,km,µm,um,nm,s,ms,min,h,hr,d,' +
-    'J,kJ,cal,kcal,W,kW,N,kN,Pa,kPa,MPa,V,mV,A,mA,Hz,kHz,MHz,ppm,ppb,IU,rpm,bpm')
+    'J,kJ,cal,kcal,W,kW,N,kN,Pa,kPa,MPa,V,mV,A,mA,Hz,kHz,MHz,ppm,ppb,IU,rpm,bpm,eq')
     .split(',').forEach(function (u) { UNITS[u] = 1; });
   var STOP = {};
   ('the,a,an,and,or,of,to,in,on,at,by,for,from,with,is,are,was,were,be,it,this,that,these,those,' +
@@ -223,11 +223,27 @@
 
   /* تعبير وحدة: 1 g/L، 5 mg/mL، 3 m/s */
   function unitRatio(lt, rt) {
-    if (!UNITS[rt]) return false;
+    var rb = rt.replace(/[\u00b2\u00b3\u00b9\u2070-\u2079\u207b]+$/, '');   // m/s² → m/s
+    if (!UNITS[rt] && !UNITS[rb]) return false;
     if (/^[\d.\s]*$/.test(lt)) return true;                 // 1 / L
+    if (UNITS[lt]) return true;                              // m / s · N / kg · km / h
     var m = /^([\d.]+)\s*(\S+)$/.exec(lt);
-    return !!(m && UNITS[m[2]]);                            // 1 g / L
+    if (m && (UNITS[m[2]] || UNITS[m[2].replace(/[\u00b2\u00b3\u00b9\u2070-\u2079]+$/, '')])) return true;   // 5 m / s
+    return false;
   }
+
+
+  function matchBracketBack(s, i) {
+    var d = 0;
+    for (var j = i; j >= 0; j--) { if (s[j] === ']') d++; else if (s[j] === '[') { d--; if (!d) return j; } }
+    return -1;
+  }
+  function matchBracketFwd(s, i) {
+    var d = 0;
+    for (var j = i; j < s.length; j++) { if (s[j] === '[') d++; else if (s[j] === ']') { d--; if (!d) return j; } }
+    return -1;
+  }
+  function exprLike(t) { return /[()\u00d7\u00b7\u00f7+\-\u2212=\d]/.test(t) && t.length > 5; }
 
   function buildText(s) {
     var gate = GATE.test(s);
@@ -242,6 +258,20 @@
       if (p > 0 && s[p - 1] === '/') continue;
       var l = scanLeft(s, p), r = scanRight(s, p);
       var arDiv = false;
+      /* طرفين بين أقواس مربعة: [mw cw (Tmix − Tw)] ÷ [mm (Tm − T)] */
+      try {
+        var bi = p - 1; while (bi >= 0 && /\s/.test(s[bi])) bi--;
+        var bj = p + 1; while (bj < s.length && /\s/.test(s[bj])) bj++;
+        if (bi >= 0 && s[bi] === ']' && s[bj] === '[') {
+          var qb = matchBracketBack(s, bi), qc = matchBracketFwd(s, bj);
+          if (qb >= 0 && qc >= 0) {
+            var bt1 = trimSp(s.slice(qb + 1, bi)), bt2 = trimSp(s.slice(bj + 1, qc));
+            if (exprLike(bt1) && exprLike(bt2) && bt1.length <= 40 && bt2.length <= 40) {
+              l = { start: qb, text: bt1 }; r = { end: qc + 1, text: bt2 };
+            }
+          }
+        }
+      } catch (e) { }
       if (m[0] === '\u00f7') {
         var la = scanLeftAr(s, p) || l, ra = scanRightAr(s, p) || r;
         var anyAr = (la && AR.test(la.text || '')) || (ra && AR.test(ra.text || ''));
@@ -257,7 +287,8 @@
       if (!arDiv && s.charAt(r.end - 1) === ')' &&
           /^[\d.\s]*[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\u00b7\s]*$/.test(lt) &&
           /^[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\u00b7\s]{0,12}$/.test(rt)) continue;
-      if (s.charAt(l.start - 1) === '[' || s.charAt(r.end) === ']') continue;   /* وحدات بين أقواس: [L]/[T²] */
+      var unitish = function (t) { return /^[A-Za-z\u00b5\u00b0\u00b2\u00b3\u00b7\s]{1,8}$/.test(t); };
+      if ((s.charAt(l.start - 1) === '[' || s.charAt(r.end) === ']') && unitish(lt) && unitish(rt)) continue;   /* وحدات بين أقواس: [L]/[T²] */
       if (arDiv) {
         lt = lt.replace(/[.\u060C\u061B\u061F\s]+$/, ''); rt = rt.replace(/[.\u060C\u061B\u061F\s]+$/, '');
         if (!lt || !rt) continue;
