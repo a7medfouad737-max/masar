@@ -27,6 +27,29 @@
       { anchor: 'Transmission, direct and indirect', src: 'img/infection-l1-routes.webp',
         cap: 'The body\'s entry points: where the organism actually gets in.',
         capAr: 'منافذ الدخول في الجسم: الميكروب بيدخل منين بالظبط.' }
+    ],
+    'infection-l2': [
+      { anchor: 'Stop 1: standard precautions and hand hygiene', src: 'img/infection-l2-6-4.webp',
+        cap: 'The four standard precautions that apply to every patient, every time.',
+        capAr: 'الاحتياطات القياسية الأربعة اللي بتتطبّق مع كل مريض، في كل مرة.' },
+      { anchor: 'Stop 1: standard precautions and hand hygiene', src: 'img/infection-l2-11-4.webp',
+        cap: 'How to wash your hands: the six steps, in order.',
+        capAr: 'إزاي تغسل إيديك: الست خطوات بالترتيب.' },
+      { anchor: 'Stop 3: respiratory hygiene and safe injections', src: 'img/infection-l2-19-4.webp',
+        cap: 'Cough etiquette: what to do when you cough or sneeze, and what to do with the tissue.',
+        capAr: 'آداب الكحة: تعمل إيه لما تكح أو تعطس، وبعدين تعمل إيه في المنديل.' },
+      { anchor: 'Stop 3: respiratory hygiene and safe injections', src: 'img/infection-l2-23-4.webp',
+        cap: 'Safe injection practice: what to do and what never to do.',
+        capAr: 'الحقن الآمن: اللي لازم تعمله واللي ممنوع تعمله خالص.' },
+      { anchor: 'Stop 4: cleaning, disinfection, sterilisation', src: 'img/infection-l2-29-4.webp',
+        cap: 'The methods of sterilisation, and what each one kills.',
+        capAr: 'طرق التعقيم، وكل طريقة بتقضي على إيه.' },
+      { anchor: 'Stop 5: blood, body fluids and waste', src: 'img/infection-l2-31-4.webp',
+        cap: 'The body fluids that count as infectious, all in one circle.',
+        capAr: 'سوائل الجسم اللي بتُعتبر معدية، كلها في دايرة واحدة.' },
+      { anchor: 'Stop 5: blood, body fluids and waste', src: 'img/infection-l2-33-4.webp',
+        cap: 'How each kind of waste is segregated, by colour, and where it ends up.',
+        capAr: 'كل نوع نفايات بيتفرز إزاي، باللون، وبيوصل فين في الآخر.' }
     ]
   };
   var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
