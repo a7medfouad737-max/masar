@@ -17,8 +17,8 @@ body[data-page="lesson"] .lhead{
   box-shadow:var(--sh-clay);position:relative;overflow:hidden;
 }
 body[data-page="lesson"] .lhead .kicker{
-  display:inline-block;background:rgba(255,255,255,.17);border-radius:var(--r-pill);
-  padding:4px 10px;font-size:10.5px;font-weight:600;color:#fff;letter-spacing:.2px;
+  display:inline-block;background:#fff;border-radius:var(--r-pill);
+  padding:5px 11px;font-size:11px;font-weight:700;color:var(--c-primary);letter-spacing:.2px;
 }
 body[data-page="lesson"] .lhead h1{
   color:#fff;font-family:var(--f-head);font-size:20px;font-weight:600;
@@ -26,8 +26,8 @@ body[data-page="lesson"] .lhead h1{
 }
 body[data-page="lesson"] .lhead .meta{display:flex;flex-wrap:wrap;gap:6px}
 body[data-page="lesson"] .lhead .meta .chip{
-  background:rgba(255,255,255,.16)!important;border:0!important;color:#fff!important;
-  border-radius:var(--r-pill);padding:5px 10px;font-size:11px;font-weight:600;
+  background:#fff!important;border:0!important;color:var(--c-primary)!important;
+  border-radius:var(--r-pill);padding:6px 11px;font-size:11.5px;font-weight:700;
 }
 
 /* ---- زر «خلصت المحاضرة» ---- */
