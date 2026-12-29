@@ -31,3 +31,21 @@
   setTimeout(dedupe, 5000);
   window.addEventListener('load', function () { setTimeout(dedupe, 200); setTimeout(dedupe, 1200); });
 })();
+
+/* ---- أرقام لاتينية في كل الموقع: تحويل أي رقم عربي-هندي في نص الصفحة ---- */
+(function () {
+  var MAP = {'٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9'};
+  function conv(s) { return s.replace(/[\u0660-\u0669]/g, function (c) { return MAP[c]; }); }
+  function walk(root) {
+    var it = document.createNodeIterator(root, NodeFilter.SHOW_TEXT, null), n;
+    while ((n = it.nextNode())) {
+      if (n.nodeValue && /[\u0660-\u0669]/.test(n.nodeValue)) n.nodeValue = conv(n.nodeValue);
+    }
+  }
+  function run() { try { walk(document.body); } catch (e) {} }
+  [200, 600, 1200, 2000, 3200, 5000].forEach(function (t) { setTimeout(run, t); });
+  window.addEventListener('load', run);
+  try {
+    new MutationObserver(run).observe(document.body, { childList: true, subtree: true, characterData: true });
+  } catch (e) {}
+})();
