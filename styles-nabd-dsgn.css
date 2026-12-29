@@ -156,10 +156,9 @@
 .ask-fab{transition:opacity .18s ease, transform .18s ease}
 html.dsgn-move .ask-fab{opacity:0!important;visibility:hidden!important;transform:translateY(18px) scale(.9)!important;pointer-events:none!important}
 
-/* كروت المفاهيم: السطور بقت فقرة واحدة متراصة بدل بلوكات متباعدة */
-#lbody .dcard .dbd p.dp{display:inline;margin:0;padding:0}
-#lbody .dcard .dbd p.dp + p.dp{margin-left:.3em}
-#lbody .dcard .dbd .dar2{display:inline;margin:0}
-#lbody .dcard .dbd .dar2 + .dar2{margin-left:.28em}
-#lbody .dcard .dbd .dar2:first-of-type{display:block;margin-top:.5em}
-#lbody .dcard .dbd .mxf{vertical-align:middle;line-height:1.06;font-size:.92em}
+/* كروت المفاهيم: بلوكات التعريف قريبة من بعضها بدل فراغات كبيرة */
+#lbody .dcard .dbd p.dp{margin:0 0 .12em;line-height:1.62}
+#lbody .dcard .dbd p.dp:last-of-type{margin-bottom:0}
+#lbody .dcard .dbd .dar2{margin:0;line-height:1.62}
+#lbody .dcard .dbd .dar2:first-of-type{margin-top:.42em}
+#lbody .dcard .dbd .mxf{vertical-align:middle;line-height:1.05;font-size:.92em}
