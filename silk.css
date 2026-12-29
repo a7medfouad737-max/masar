@@ -596,3 +596,13 @@ html[data-look="nabd"] .sm-h .sm-n{display:none!important}
 html[data-look="nabd"] li:empty,
 html[data-look="nabd"] .lh-sum li:empty{display:none!important}
 html[data-look="nabd"] li:not(:has(*)):not(:has(*)){}
+
+/* ---------- ٢٧) mock-exam: مفيش خلفيات غامقة ---------- */
+html[data-look="nabd"] .mx-top a{background:#EDE9FF!important;color:#5B45F0!important;border:1px solid #E6E3F1!important}
+html[data-look="nabd"] .chip.on{background:#EDE9FF!important;color:#5B45F0!important;border-color:#CFC4FF!important;font-weight:800!important}
+html[data-look="nabd"] .opt.on{border-color:#5B45F0!important;background:#F4F1FF!important}
+html[data-look="nabd"] .opt.on .k{background:#5B45F0!important;color:#fff!important}
+/* ---------- ٢٨) مساحة تحت كروت الفهرس ---------- */
+html[data-look="nabd"] body[data-page="catalog"] .wrap,
+html[data-look="nabd"] body[data-page="catalog"] #grid{padding-bottom:calc(140px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body[data-page="mock-exam"] .wrap{padding-bottom:calc(130px + env(safe-area-inset-bottom))!important}
