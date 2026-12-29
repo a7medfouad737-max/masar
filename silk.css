@@ -1121,3 +1121,17 @@ html[data-look] body .ask-fab.ask-fab,html body[data-page] .ask-fab.ask-fab{
   width:auto!important;max-width:max-content!important;
   box-shadow:0 6px 16px -6px rgba(74,54,224,.45)!important;
 }
+
+/* ---------- ٤٧) خلفية «وهج حبر هادي» ---------- */
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict}
+.bgfx i{position:absolute;display:block;border-radius:50%;filter:blur(34px);will-change:transform}
+.bgfx i:nth-child(1){width:340px;height:340px;right:-90px;top:-70px;opacity:.42;background:radial-gradient(circle at 50% 50%,#B7A8FF 0%,rgba(183,168,255,0) 70%);animation:bgA 26s ease-in-out infinite alternate}
+.bgfx i:nth-child(2){width:420px;height:420px;left:-140px;top:38%;opacity:.26;background:radial-gradient(circle at 50% 50%,#A9D8FF 0%,rgba(169,216,255,0) 72%);animation:bgB 34s ease-in-out infinite alternate}
+@keyframes bgA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-26px,34px,0) scale(1.08)}}
+@keyframes bgB{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(30px,-30px,0) scale(1.06)}}
+@media (prefers-reduced-motion: reduce){.bgfx{animation:none}.bgfx i{animation:none!important}}
+body.bg-off .bgfx{display:none}
+
+/* شريط «وضع التجربة»: عنصرين منفصلين بمسافة 5px بدل سطر ملزوق */
+#guestBar{gap:5px!important;flex-wrap:wrap!important}
+#guestBar span,#guestBar a{margin:0!important;display:inline-block}

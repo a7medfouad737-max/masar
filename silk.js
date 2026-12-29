@@ -216,3 +216,42 @@
   window.addEventListener('load', sizeFab);
   [700, 1800, 3500].forEach(function (t) { setTimeout(sizeFab, t); });
 })();
+
+/* ---------- الخلفية الحية: تفضيل محفوظ + صف في إعدادات الحساب ---------- */
+(function () {
+  var K = 'masar.bgfx';
+  function isOff() { try { return localStorage.getItem(K) === '0'; } catch (e) { return false; } }
+  function apply() { if (document.body) document.body.classList.toggle('bg-off', isOff()); }
+  apply();
+  window.addEventListener('load', apply);
+  [400, 1200, 2500].forEach(function (t) { setTimeout(apply, t); });
+
+  function row() {
+    if (!/account\.html/.test(location.pathname)) return;
+    var host = document.getElementById('accBody');
+    if (!host || host.querySelector('#bgfxRow')) return;
+    var txt = host.textContent || '';
+    if (txt.indexOf('الإعدادات') < 0 && txt.indexOf('الحساب') < 0) return;
+    var d = document.createElement('div');
+    d.id = 'bgfxRow';
+    d.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 4px;border-top:1px solid #EFECFB;margin-top:8px';
+    var off = isOff();
+    d.innerHTML = '<div><b style="font-size:13.5px">الخلفية الحية</b>'
+      + '<div style="font-size:11.5px;color:#6F6A8E;margin-top:2px">وهج لوني خفيف في خلفية الصفحات</div></div>'
+      + '<button id="bgfxToggle" type="button" aria-pressed="' + (off ? 'false' : 'true') + '" style="min-width:66px;height:34px;border-radius:999px;border:1px solid #DED3FF;background:' + (off ? '#fff' : '#5B45F0') + ';color:' + (off ? '#5B45F0' : '#fff') + ';font-family:inherit;font-weight:800;font-size:12px">' + (off ? 'مقفولة' : 'مفعّلة') + '</button>';
+    host.appendChild(d);
+    d.querySelector('#bgfxToggle').addEventListener('click', function () {
+      var nowOff = !isOff();
+      try { localStorage.setItem(K, nowOff ? '0' : '1'); } catch (e) { }
+      apply();
+      this.textContent = nowOff ? 'مقفولة' : 'مفعّلة';
+      this.setAttribute('aria-pressed', nowOff ? 'false' : 'true');
+      this.style.background = nowOff ? '#fff' : '#5B45F0';
+      this.style.color = nowOff ? '#5B45F0' : '#fff';
+    });
+  }
+  document.addEventListener('DOMContentLoaded', row);
+  window.addEventListener('load', row);
+  [800, 2000, 4000].forEach(function (t) { setTimeout(row, t); });
+  document.addEventListener('click', function () { setTimeout(row, 500); }, true);
+})();
