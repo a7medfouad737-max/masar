@@ -5,6 +5,7 @@
     var m = location.search.match(/[?&]id=([^&]+)/);
     return m ? decodeURIComponent(m[1]) : '';
   }
+  function fpath(s){ s=String(s||''); return /^(https?:|\/|img\/)/.test(s) ? s : 'img/' + s; }
   function mount() {
     var key = id();
     if (!key) return;
@@ -28,12 +29,12 @@
     d.className = 'fig-card';
     if (f.vid) {
       var vid = document.createElement('video');
-      vid.src = f.vid; vid.poster = f.src; vid.controls = true; vid.playsInline = true;
+      vid.src = fpath(f.vid); vid.poster = fpath(f.src); vid.controls = true; vid.playsInline = true;
       vid.muted = true; vid.loop = true; vid.preload = 'metadata';
       d.appendChild(vid);
     }
     var img = document.createElement('img');
-    img.src = f.src; img.alt = f.en || 'concept figure'; img.loading = 'lazy';
+    img.src = fpath(f.src); img.alt = f.en || 'concept figure'; img.loading = 'lazy';
     if (!f.vid) d.appendChild(img);
     var tag = document.createElement('div');
     tag.className = 'fig-tag'; tag.textContent = '🖼 الصورة توضّح المفهوم';

@@ -118,3 +118,12 @@ body[data-page="lesson"] .qfoot a{
   border-radius:var(--r-btn);background:var(--c-surface);border:1px solid var(--c-line);
   color:var(--c-ink);font-weight:600;font-size:13px;text-decoration:none;
 }
+
+/* ---- عنوان الصفحة: الباندة الكلاي هي العنوان، مفيش هيدر مكرر ---- */
+body[data-page="lesson"] #clayBand{display:none!important}
+body[data-page="lesson"] .lhead{text-align:start}
+body[data-page="lesson"] .lhead h1{direction:ltr;text-align:start;unicode-bidi:isolate}
+body[data-page="lesson"] .lhead .meta{direction:rtl}
+
+/* ---- زرار «اسأل المدرّس» العايم: كارت المدرّس فوق بيغطّي نفس الوظيفة ---- */
+body[data-page="lesson"] .ask-fab{display:none!important}
