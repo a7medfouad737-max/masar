@@ -142,12 +142,12 @@
   function parse(v){var m=v&&v.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);return m?[+m[1],+m[2],+m[3]]:null;}
   function kind(rgb){
     var r=rgb[0],g=rgb[1],b=rgb[2];
-    if(b<110) return 0;
-    if(b-g<25) return 0;
+    if(b<190) return 0;
+    if(b-g<12) return 0;
     if(r>g+12) return 0;
     var l=(r+g+b)/3;
-    if(l>233) return 1;
-    if(l<160) return 2;
+    if(l>225) return 1;
+    if(b-g>50 && l<180) return 2;
     return 0;
   }
   function sweep(){
