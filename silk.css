@@ -1104,3 +1104,11 @@ html[data-look="nabd"] body[data-page="home"],.nh{background:#F8F9FA!important}
 /* ١٠) انتقالات .15s على الأزرار والكروت */
 a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:background-color .15s ease,color .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease!important}
 @media (prefers-reduced-motion: reduce){a,button,.a-tile,.card,.lec,.a-cta,.a-ico,.tabs button{transition:none!important}}
+
+/* ٥) شارة تاريخ الامتحان: «10 يناير» بخط أعرض */
+.nh .a-ex,.a-ex{font-weight:800!important;letter-spacing:0!important;font-size:11.5px!important}
+
+/* ٧) التبويبات في سطر واحد بتمرير أفقي بدل ما تتكسر */
+.tabs,.sh-tabs,.lh-tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-ms-overflow-style:none!important;gap:8px!important}
+.tabs::-webkit-scrollbar,.sh-tabs::-webkit-scrollbar,.lh-tabs::-webkit-scrollbar{display:none!important}
+.tabs button,.tabs a,.sh-tabs button,.sh-tabs a,.lh-tabs a{flex:0 0 auto!important;white-space:nowrap!important}
