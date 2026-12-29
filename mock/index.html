@@ -253,6 +253,14 @@
 </section>
 
 <script>
+  /* أرقام لاتينية زي الموقع */
+  (function () {
+    var map = {'\u0660':'0','\u0661':'1','\u0662':'2','\u0663':'3','\u0664':'4','\u0665':'5','\u0666':'6','\u0667':'7','\u0668':'8','\u0669':'9'};
+    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var n, list = [];
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(function (t) { t.nodeValue = t.nodeValue.replace(/[\u0660-\u0669]/g, function (d) { return map[d]; }); });
+  })();
   var i = new URLSearchParams(location.search).get('i') || '2';
   var el = document.getElementById('i' + i);
   if (el) el.classList.add('on'); else document.getElementById('i2').classList.add('on');
