@@ -50,6 +50,17 @@
       { anchor: 'Stop 5: blood, body fluids and waste', src: 'img/infection-l2-33-4.webp',
         cap: 'How each kind of waste is segregated, by colour, and where it ends up.',
         capAr: 'كل نوع نفايات بيتفرز إزاي، باللون، وبيوصل فين في الآخر.' }
+    ],
+    'infection-l3': [
+      { anchor: 'Gate 2: droplet precautions', src: 'img/infection-l3-11-4.webp',
+        cap: 'Droplet precautions: what a patient with a droplet infection needs, and who must wear what on entry.',
+        capAr: 'احتياطات الرذاذ: المريض محتاج إيه، ومين لازم يلبس إيه وقت الدخول.' },
+      { anchor: 'Gate 3: airborne precautions', src: 'img/infection-l3-14-4.webp',
+        cap: 'Airborne precautions: the extra measures that go with an airborne infection.',
+        capAr: 'احتياطات الهواء: الإجراءات الزيادة اللي بتيجي مع العدوى اللي بتنتقل بالهوا.' },
+      { anchor: 'Compare the three gates', src: 'img/infection-l3-6-4.webp',
+        cap: 'The three precautions side by side: contact, droplet and airborne, and the PPE each one needs.',
+        capAr: 'التلات احتياطات جنب بعض: التلامس والرذاذ والهوا، والمعدات المطلوبة في كل واحدة.' }
     ]
   };
   var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
