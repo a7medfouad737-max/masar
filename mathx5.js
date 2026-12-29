@@ -35,7 +35,7 @@
 
   /* ------------------------------------------------------------- helpers */
   var AR = /[\u0600-\u06FF]/;
-  var OCH = /[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\u2080-\u2089\u2032]/;
+  var OCH = /[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a\u2080-\u2089\u2032\uE000]/;
   var GATE = /[=\u221a\u00f7\u00d7\u00b7\u2212\u2264\u2265\u00b1\u00b0\u00b2\u00b3\u00b9\u2070\u2074-\u2079\u207b\u207a]/;
   var UNITS = {};
   ('g,kg,mg,µg,ug,ng,mol,mmol,kmol,L,l,mL,ml,dL,cL,cc,m,cm,mm,km,µm,um,nm,s,ms,min,h,hr,d,' +
@@ -245,12 +245,28 @@
   }
   function exprLike(t) { return /[()\u00d7\u00b7\u00f7+\-\u2212=\d]/.test(t) && t.length > 5; }
 
+  var MASK = '\uE000';
+  var TAGSRC = /<\s*\/?\s*(?:sub|sup|b|i|br)\s*\/?\s*>/gi;
+  function escKeepTags(t) {
+    var parts = String(t).split(TAGSRC);
+    var out = '';
+    for (var i = 0; i < parts.length; i++) out += (i % 2 ? parts[i] : esc(parts[i]));
+    return out;
+  }
+
   function buildText(s) {
     var gate = GATE.test(s);
     var pure = /^[\s\u00a0]*[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070-\u2079]{1,3}\s*[\/\u00f7]\s*[A-Za-z0-9.\u00b2\u00b3\u00b9\u2070-\u2079]{1,3}[\s\u00a0]*$/.test(s);
     if (!gate && !pure) return { html: null };
     if (/https?:|www\.|@[\w-]+\.|\.(?:js|html?|png|jpe?g|pdf|pptx|webp|gif|svg|json|css)\b/i.test(s)) return { html: null };
     if (/&lt;|&gt;|style=|class=|&amp;/.test(s)) return { html: null };
+    if (RAW_TAG.test(s)) return { html: null };   /* فيها وسوم HTML نص: نسيبها للباس الوسوم */
+    var TAGS = [];
+    var masked = s.replace(TAGSRC, function (m0) { TAGS.push(m0); return MASK; });
+    function unmaskFrom(pos, str) {
+      var base = masked.slice(0, pos).split(MASK).length - 1, k = base;
+      return String(str).replace(/\uE000/g, function () { return TAGS[k++] || ''; });
+    }
     var dateLike = /\d{1,2}\s*\/\s*\d{1,2}\s*\/\s*\d{2,4}/;
     var re = /[\/\u00f7]/g, m, pos = 0, hits = [];
     while ((m = re.exec(s))) {
@@ -282,19 +298,19 @@
       if (!lt || !rt) continue;
       if (l.start < pos) continue;
       if (dateLike.test(s.slice(Math.max(0, p - 6), Math.min(s.length, p + 7)))) continue;
-      if (unitRatio(lt, rt)) continue;
+      if (unitRatio(lt.replace(TAGSRC, ''), rt.replace(TAGSRC, ''))) continue;
       /* وحدة مركّبة بين قوسين: 150 J/(g·°C) أو 385 J/(kg·K) — تفضل وحدة مش كسر */
       if (!arDiv && s.charAt(r.end - 1) === ')' &&
-          /^[\d.\s]*[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\u00b7\s]*$/.test(lt) &&
-          /^[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\u00b7\s]{0,12}$/.test(rt)) continue;
+          /^[\d.\s]*[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\s]*$/.test(lt.replace(TAGSRC, '')) &&
+          /^[A-Za-z\u00b5\u00b0][A-Za-z\u00b5\u00b0\u00b2\u00b3\u2070-\u2079\u00b7\s]{0,12}$/.test(rt.replace(TAGSRC, ''))) continue;
       var unitish = function (t) { return /^[A-Za-z\u00b5\u00b0\u00b2\u00b3\u00b7\s]{1,8}$/.test(t); };
-      if ((s.charAt(l.start - 1) === '[' || s.charAt(r.end) === ']') && unitish(lt) && unitish(rt)) continue;   /* وحدات بين أقواس: [L]/[T²] */
+      if ((s.charAt(l.start - 1) === '[' || s.charAt(r.end) === ']') && unitish(lt.replace(TAGSRC, '')) && unitish(rt.replace(TAGSRC, ''))) continue;   /* وحدات بين أقواس: [L]/[T²] */
       if (arDiv) {
         lt = lt.replace(/[.\u060C\u061B\u061F\s]+$/, ''); rt = rt.replace(/[.\u060C\u061B\u061F\s]+$/, '');
         if (!lt || !rt) continue;
         if (lt.length > 30 || rt.length > 30) continue;
       } else {
-        if (!okOperand(lt) || !okOperand(rt)) continue;
+        if (!okOperand(lt.replace(TAGSRC, '')) || !okOperand(rt.replace(TAGSRC, ''))) continue;
         if (lt.length > 34 || rt.length > 34) continue;
       }
       if (!gate && /^[\d.]+$/.test(lt) && /^[\d.]+$/.test(rt)) continue;   // 24/7
@@ -317,23 +333,23 @@
       for (var i = 0; i < hits.length; i++) {
         var h = hits[i];
         if (h.a < from || h.b > to) continue;
-        out += esc(s.slice(cur, h.a));
+        out += escKeepTags(s.slice(cur, h.a));
         if (h.ar) {
           /* قسمة عربية: التعبير كله جوّه عزل LTR عشان الجملة ما تتقلبش */
-          out += '\u2066<span class="mxf" style="display:inline-grid;white-space:nowrap"><i>' + esc(h.lt) + '</i><i>' + esc(h.rt) + '</i></span>\u2069';
+          out += '\u2066<span class="mxf" style="display:inline-grid;white-space:nowrap"><i>' + escKeepTags(h.lt) + '</i><i>' + escKeepTags(h.rt) + '</i></span>\u2069';
         } else {
-          out += '<span class="mxf" style="display:inline-grid;white-space:nowrap"><i>' + esc(h.lt) + '</i><i>' + esc(h.rt) + '</i></span>\u200e';
+          out += '<span class="mxf" style="display:inline-grid;white-space:nowrap"><i>' + escKeepTags(h.lt) + '</i><i>' + escKeepTags(h.rt) + '</i></span>\u200e';
         }
         cur = h.b;
       }
-      return out + esc(s.slice(cur, to));
+      return out + escKeepTags(s.slice(cur, to));
     }
 
     var wrap = (segB - segA) <= 44;
-    var html = esc(s.slice(0, segA));
+    var html = escKeepTags(s.slice(0, segA));
     if (wrap) html += '<span class="mxw">' + render(segA, segB) + '</span>';
     else html += render(segA, segB);
-    html += esc(s.slice(segB));
+    html += escKeepTags(s.slice(segB));
     return { html: html };
   }
 
@@ -440,6 +456,8 @@
     for (var i = 0; i < nodes.length; i++) {
       var n = nodes[i], s = n.data;
       if (!s || s.length < 3) continue;
+      if (n.parentNode && n.parentNode.closest && n.parentNode.closest('[data-raw-tags]')) { applySubSup(n); continue; }
+      if (RAW_TAG.test(s)) { try { n.parentNode.setAttribute('data-raw-tags', '1'); } catch (e) { } continue; }
       var wrapped = true;
       if (false) {
         var w = wrapArabicMath(s);
@@ -678,6 +696,49 @@
     }
   }
 
+
+  /* وسوم HTML مكتوبة نص في الداتا (c<sub>m</sub>) — تترندر كخط سفلي/علوي حقيقي */
+  var RAW_TAG = /(<\s*\/?\s*(sub|sup|b|i|br)\s*\/?\s*>)|(&lt;\s*\/?\s*(sub|sup|b|i|br)\s*&gt;)/i;
+  function passInlineTags(root) {
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false), t, jobs = [];
+    while ((t = w.nextNode())) {
+      if (!RAW_TAG.test(t.data)) continue;
+      if (t.data.indexOf('&lt;') >= 0 && /&lt;\s*\/?\s*(sub|sup|b|i|br)/i.test(t.data)) {
+        t.data = t.data.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+      }
+      var el = t.parentNode;
+      if (!el || el.nodeType !== 1) continue;
+      var pn = el.nodeName;
+      if (pn === 'SCRIPT' || pn === 'STYLE' || pn === 'CODE' || pn === 'PRE' || pn === 'TEXTAREA') continue;
+      jobs.push(t);
+    }
+    for (var i = 0; i < jobs.length; i++) {
+      var node = jobs[i], rest = node.data;
+      var re = /<\s*(\/?)\s*(sub|sup|b|i|br)\s*\/?\s*>/gi, m, last = 0, stack = [];
+      var frag = document.createDocumentFragment(), cur = frag;
+      while ((m = re.exec(rest))) {
+        if (m.index > last) cur.appendChild(document.createTextNode(rest.slice(last, m.index)));
+        var closing = !!m[1], name = m[2].toLowerCase();
+        if (closing) {
+          for (var k = stack.length - 1; k >= 0; k--) {
+            if (stack[k].name === name) { stack.length = k; cur = stack.length ? stack[stack.length - 1].el : frag; break; }
+          }
+        } else if (name === 'br') {
+          cur.appendChild(document.createElement('br'));
+        } else {
+          var e = document.createElement(name);
+          cur.appendChild(e); stack.push({ name: name, el: e }); cur = e;
+        }
+        last = re.lastIndex;
+      }
+      if (last < rest.length) cur.appendChild(document.createTextNode(rest.slice(last)));
+      if (frag.childNodes.length && node.parentNode) {
+        try { node.parentNode.setAttribute('data-raw-tags', '1'); } catch (e) { }
+        node.parentNode.replaceChild(frag, node);
+      }
+    }
+  }
+
   /* ------------------------------------------------------------- runner */
   function run(root) {
     if (!root || !root.nodeType) return;
@@ -685,6 +746,7 @@
     passText(root);
     passRadicals(root);
     try { passCrossDiv(root); } catch (e) { }
+    try { passInlineTags(root); } catch (e) { }
     try { fitBoxes(root); } catch (e) { }
   }
 
