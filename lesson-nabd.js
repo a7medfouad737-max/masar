@@ -141,6 +141,24 @@
       + '<a class="solid" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز'
       + (qn ? ' · ' + ar(qn) + ' ' + (qn === 1 ? 'سؤال' : qn === 2 ? 'سؤالان' : 'أسئلة') : '') + '</a>';
     document.documentElement.appendChild(bar);
+    /* كمّل من حيث وقفت: نحفظ موضع القراءة لكل محاضرة ونرجعه لما يرجع */
+    (function () {
+      var pkey = 'masar_pos_' + f.id;
+      setTimeout(function () {
+        var y = 0;
+        try { y = parseInt(localStorage.getItem(pkey) || '0', 10) || 0; } catch (e) { y = 0; }
+        if (y > 240) window.scrollTo(0, y);
+      }, 1600);
+      var tmr = null;
+      window.addEventListener('scroll', function () {
+        if (tmr) return;
+        tmr = setTimeout(function () {
+          tmr = null;
+          try { localStorage.setItem(pkey, String(Math.round(window.scrollY))); } catch (e) {}
+        }, 400);
+      }, { passive: true });
+    })();
+
     var lhDone = bar.querySelector('#lh-done');
     if (lhDone) {
       var toggleDone = function () {
