@@ -267,14 +267,16 @@
 (function () {
   function scrims() {
     if (document.querySelector('.msk-t')) return;
+    if (!document.querySelector('.nh .a-top') && !document.querySelector('.hdr')) return;
     var t = document.createElement('div'); t.className = 'msk-t'; t.setAttribute('aria-hidden', 'true');
     var b = document.createElement('div'); b.className = 'msk-b'; b.setAttribute('aria-hidden', 'true');
-    document.documentElement.appendChild(t); document.documentElement.appendChild(b);
+    if (document.querySelector('.nh .a-top')) document.documentElement.appendChild(t);
+    document.documentElement.appendChild(b);
   }
   scrims();
 
-  var h = document.querySelector('.hdr');
-  if (!h) return;
+  var h = document.querySelector('.nh .a-top') || document.querySelector('.hdr');
+  if (!h || getComputedStyle(h).display === 'none') return;
   var last = window.scrollY || 0;
   window.addEventListener('scroll', function () {
     var y = window.scrollY || 0;
