@@ -1,0 +1,54 @@
+/* مسار — صور مكافحة العدوى من عروضه الأصلية (المحاضرة 1)
+   بيحط بلوك «شكل» بعد عنوان معيّن جوه الدرس، مع تعليق إنجليزي وعربي.
+   مبيلمسش data.js ومبيغيّرش أي نص. */
+(function () {
+  'use strict';
+  if (typeof LESSONS === 'undefined') return;
+  var FIGS = {
+    'infection-l1': [
+      { anchor: 'Gate 1: the basics', src: 'img/infection-l1-microbes.webp',
+        cap: 'The organisms this whole lecture is about, seen through a microscope.',
+        capAr: 'الكائنات اللي المحاضرة كلها عنها، زي ما بتظهر تحت الميكروسكوب.' },
+      { anchor: 'Gate 1: the basics', src: 'img/infection-l1-risk.webp',
+        cap: 'Who is more likely to catch an infection: the factors that raise a person\'s risk.',
+        capAr: 'مين أكتر عرضة للإصابة: العوامل اللي بتزود خطر الشخص.' },
+      { anchor: 'What IPC measures aim to do', src: 'img/infection-l1-aims.webp',
+        cap: 'The four things IPC measures are designed to do, side by side.',
+        capAr: 'الأربع حاجات اللي إجراءات مكافحة العدوى معمولة عشانها، جنب بعض.' },
+      { anchor: 'What IPC measures aim to do', src: 'img/infection-l1-why.webp',
+        cap: 'Why IPC matters: what spreads when nothing is done, and what prevention protects.',
+        capAr: 'ليه مكافحة العدوى مهمة: إيه اللي بينتشر لما مفيش إجراءات، وإيه اللي الوقاية بتحميه.' },
+      { anchor: 'Gate 2: the six links', src: 'img/infection-l1-chain.webp',
+        cap: 'The chain of infection: the six links in order. Breaking any one of them stops the chain.',
+        capAr: 'سلسلة العدوى: الحلقات الستة بالترتيب. كسر أي حلقة منهم بيوقف السلسلة.' },
+      { anchor: 'Transmission, direct and indirect', src: 'img/infection-l1-entry.webp',
+        cap: 'The way a microorganism enters a new host, route by route.',
+        capAr: 'طريقة دخول الميكروب لجسم جديد، طريق طريق.' },
+      { anchor: 'Transmission, direct and indirect', src: 'img/infection-l1-routes.webp',
+        cap: 'The body\'s entry points: where the organism actually gets in.',
+        capAr: 'منافذ الدخول في الجسم: الميكروب بيدخل منين بالظبط.' }
+    ]
+  };
+  var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
+  Object.keys(FIGS).forEach(function (id) {
+    var L = LESSONS[id];
+    if (!L || !L.blocks) return;
+    var LEG = ['infection-l1-ipc-aims.jpg', 'infection-l1-ipc-why.jpg',
+      'infection-l1-chain.jpg', 'infection-l1-portals.jpg'];
+    L.blocks = L.blocks.filter(function (b) {
+      if (!b || b.t !== 'fig' || !b.src) return true;
+      return LEG.indexOf(String(b.src).split('/').pop()) < 0;
+    });
+    FIGS[id].slice().reverse().forEach(function (f) {
+      var at = -1;
+      for (var i = 0; i < L.blocks.length; i++) {
+        var b = L.blocks[i];
+        if (b && b.t === 'h' && plain(b.en).indexOf(f.anchor) === 0) { at = i; break; }
+      }
+      if (at < 0) return;
+      var dup = L.blocks.some(function (b) { return b && b.src === f.src; });
+      if (dup) return;
+      L.blocks.splice(at + 1, 0, { t: 'fig', src: f.src, cap: f.cap, capAr: f.capAr });
+    });
+  });
+})();
