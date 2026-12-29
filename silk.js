@@ -283,24 +283,30 @@
     if (bar) bind();
   })();
   function bind() {
-  var last = window.scrollY || 0;
-  window.addEventListener('scroll', function () {
-    var y = window.scrollY || 0;
-    if (y <= 24) { bar.classList.remove('nbc-hide'); last = y; return; }
-    if (y < last - 6) bar.classList.add('nbc-hide');
-    else if (y > last + 6) bar.classList.remove('nbc-hide');
-    last = y;
-  }, { passive: true });
+    var lastY = window.scrollY || 0, hidden = false, ticking = false, stopTimer = null;
+    bar.style.transform = 'translate3d(0,0,0)';
+    function apply() {
+      ticking = false;
+      var y = lastY;
+      var next = hidden;
+      if (y <= 24) next = false;
+      else if (y < lastYRef - 6) next = true;
+      else if (y > lastYRef + 6) next = false;
+      if (next !== hidden) {
+        hidden = next;
+        bar.style.transform = hidden ? 'translate3d(0,-88px,0)' : 'translate3d(0,0,0)';
+      }
+    }
+    var lastYRef = lastY;
+    window.addEventListener('scroll', function () {
+      lastYRef = lastY;
+      lastY = window.scrollY || 0;
+      document.documentElement.classList.add('bg-scrolling');
+      if (stopTimer) clearTimeout(stopTimer);
+      stopTimer = setTimeout(function () { document.documentElement.classList.remove('bg-scrolling'); }, 160);
+      if (!ticking) { ticking = true; requestAnimationFrame(apply); }
+    }, { passive: true });
   }
 })();
 
-/* مساحة محجوزة لزر «اسأل مسار» في نص المحاضرة */
-(function () {
-  function pad() {
-    if (!document.querySelector('.ask-fab')) return;
-    var els = document.querySelectorAll('.lh-sum li, #lbody p, #lbody .blk');
-    for (var i = 0; i < els.length; i++) els[i].style.paddingRight = '82px';
-  }
-  document.addEventListener('DOMContentLoaded', pad);
-  setTimeout(pad, 700); setTimeout(pad, 1600);
-})();
+

@@ -132,7 +132,7 @@ button,.btn,.solid{min-height:48px}
 /* ---------- ٤) عنصر التوقيع: خيط الحرير ---------- */
 /* شريط رفيع متدرّج أسفل الهيدر العلوي — علامة المنصة */
 html[data-look="nabd"] .nbc-bar::after{
-  content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;
+  content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;animation:none!important;
   background:linear-gradient(90deg,var(--silk-primary) 0%,var(--silk-grad) 38%,#E9E4FF 50%,var(--silk-grad) 62%,var(--silk-primary) 100%);
   background-size:220% 100%;
   animation:silk-flow 9s linear infinite;
@@ -1128,14 +1128,16 @@ html body{background:transparent!important}
 .nh{background:transparent!important}
 
 .bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;-webkit-mask-image:radial-gradient(ellipse 74% 58% at 50% 46%,transparent 0 46%,#000 92%);mask-image:radial-gradient(ellipse 74% 58% at 50% 46%,transparent 0 46%,#000 92%)}
-.bgfx>*{position:absolute;inset:0;display:block;pointer-events:none;will-change:transform,opacity}
+.bgfx>*{position:absolute;inset:0;display:block;pointer-events:none}
 
 .bgfx>i:nth-child(1){background:radial-gradient(circle at 78% 6%,rgba(44,55,144,.18) 0%,rgba(44,55,144,0) 58%);animation:bgA 30s ease-in-out infinite alternate}
 .bgfx>i:nth-child(2){background:radial-gradient(circle at 10% 64%,rgba(47,168,160,.10) 0%,rgba(47,168,160,0) 56%);animation:bgB 38s ease-in-out infinite alternate}
 
-.bgfx>b{background-image:radial-gradient(circle,currentColor 1px,transparent 1.2px);background-size:22px 22px;opacity:.09;animation:bgDot 9s ease-in-out infinite alternate}
-.bgfx>b:nth-child(3){color:#2C3790;-webkit-mask-image:radial-gradient(circle at 92% 3%,#000 0%,rgba(0,0,0,0) 34%);mask-image:radial-gradient(circle at 92% 3%,#000 0%,rgba(0,0,0,0) 34%);animation-delay:0s}
-.bgfx>b:nth-child(4){color:#2FA8A0;-webkit-mask-image:radial-gradient(circle at 3% 92%,#000 0%,rgba(0,0,0,0) 36%);mask-image:radial-gradient(circle at 3% 92%,#000 0%,rgba(0,0,0,0) 36%);animation-delay:-2.2s}
+.bgfx>b{background-image:radial-gradient(circle,currentColor 1px,transparent 1.2px),radial-gradient(circle,var(--d2,currentColor) 1px,transparent 1.2px);background-size:22px 22px,34px 34px;background-position:0 0,11px 17px;opacity:.09;animation:bgDot 9s ease-in-out infinite alternate}
+.bgfx>b:nth-child(5),.bgfx>b:nth-child(6){display:none!important}
+.bg-scrolling .bgfx>*{animation-play-state:paused!important}
+.bgfx>b:nth-child(3){--d2:#C9A227;color:#2C3790;-webkit-mask-image:radial-gradient(circle at 92% 3%,#000 0%,rgba(0,0,0,0) 34%);mask-image:radial-gradient(circle at 92% 3%,#000 0%,rgba(0,0,0,0) 34%);animation-delay:0s}
+.bgfx>b:nth-child(4){--d2:#7C6BE8;color:#2FA8A0;-webkit-mask-image:radial-gradient(circle at 3% 92%,#000 0%,rgba(0,0,0,0) 36%);mask-image:radial-gradient(circle at 3% 92%,#000 0%,rgba(0,0,0,0) 36%);animation-delay:-2.2s}
 .bgfx>b:nth-child(5){color:#7C6BE8;-webkit-mask-image:radial-gradient(circle at 95% 95%,#000 0%,rgba(0,0,0,0) 34%);mask-image:radial-gradient(circle at 95% 95%,#000 0%,rgba(0,0,0,0) 34%);animation-delay:-4.4s}
 .bgfx>b:nth-child(6){color:#C9A227;-webkit-mask-image:radial-gradient(circle at 4% 6%,#000 0%,rgba(0,0,0,0) 32%);mask-image:radial-gradient(circle at 4% 6%,#000 0%,rgba(0,0,0,0) 32%);animation-delay:-6.6s}
 
@@ -1158,7 +1160,7 @@ body.bg-off .bgfx{display:none}
 html[data-look="nabd"] .hdr{
   top:12px!important;min-height:56px!important;left:12px!important;right:12px!important;height:56px!important;
   border-radius:18px!important;border:1px solid #E7E5F2!important;
-  background:rgba(255,255,255,.88)!important;-webkit-backdrop-filter:blur(16px)!important;backdrop-filter:blur(16px)!important;
+  background:rgba(255,255,255,.88)!important;-webkit-backdrop-filter:blur(9px)!important;backdrop-filter:blur(9px)!important;
   box-shadow:0 10px 26px -14px rgba(30,20,80,.26)!important;padding:10px 14px!important;
   transition:transform .22s cubic-bezier(.2,.8,.2,1)!important;
 }
@@ -1185,7 +1187,7 @@ html[data-look="nabd"] body{padding-top:calc(74px + env(safe-area-inset-top))!im
   height:56px!important;padding:0 10px!important;
   border-radius:20px!important;border:1px solid #E6E3F1!important;
   background:rgba(255,255,255,.86)!important;
-  -webkit-backdrop-filter:blur(18px) saturate(1.25);backdrop-filter:blur(18px) saturate(1.25);
+  -webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);
   box-shadow:0 10px 26px rgba(34,29,77,.10)!important;
   transition:transform 220ms cubic-bezier(.2,.8,.2,1);
 }
