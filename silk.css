@@ -671,3 +671,17 @@ html[data-look="nabd"] .ask-fab::after{
   display:block!important;
 }
 html[data-subject] .ask-fab::after{color:var(--s-ac,#5B45F0)!important}
+
+/* ---------- ٣٥) زر «اسأل مسار»: بيضاوي بنص مقروء (إلغاء الدايرة) ---------- */
+html[data-look="nabd"] .ask-fab{
+  width:auto!important;min-width:0!important;height:48px!important;padding:0 20px!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  font-size:14.5px!important;font-weight:800!important;line-height:1!important;
+  background:#fff!important;border:1px solid #CFC4FF!important;border-radius:999px!important;
+  color:#5B45F0!important;box-shadow:0 16px 32px -20px rgba(74,54,224,.35)!important;
+  font-family:"Alexandria","IBM Plex Sans Arabic",system-ui,sans-serif!important;
+  white-space:nowrap!important;
+}
+html[data-look="nabd"] .ask-fab::after{content:none!important;display:none!important}
+html[data-look="nabd"] .ask-fab b{display:none!important}
+html[data-subject] .ask-fab{border-color:var(--s-bd,#CFC4FF)!important;color:var(--s-ac,#5B45F0)!important}
