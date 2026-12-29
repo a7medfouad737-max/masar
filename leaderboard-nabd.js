@@ -128,10 +128,10 @@
         + '<div class="lb-list">' + rows.map(function (r, i) {
           var rk = i + 1;
           var cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
-          return '<div class="lb-row' + (r.uid === me ? ' me' : '') + (r.pts ? '' : ' zero') + '">'
+          return '<a class="lb-row' + (r.uid === me ? ' me' : '') + (r.pts ? '' : ' zero') + '" href="profile.html?u=' + encodeURIComponent(r.uid) + '" style="text-decoration:none;color:inherit">'
             + '<span class="lb-r ' + cls + '">' + ar(rk) + '</span>'
             + '<span class="lb-n">' + esc(r.name) + '<small>' + ar(r.done) + ' محاضرة · ' + ar(r.quizzes) + ' كويز</small></span>'
-            + '<span class="lb-p">' + ar(r.pts) + '<i>نقطة</i></span></div>';
+            + '<span class="lb-p">' + ar(r.pts) + '<i>نقطة</i></span></a>';
         }).join('') + '</div>'
         + '<p class="lb-note">النقاط: ١٠ لكل محاضرة مخلّصة، وأفضل نسبة كويز ÷ ١٠، ويومين لكل يوم مذاكرة.</p>';
     })['catch'](function () {

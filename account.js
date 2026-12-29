@@ -42,6 +42,12 @@
   function profileHTML() {
     var initial = (S.name || S.username || '؟').trim().charAt(0);
     return '' +
+      '<a class="acc-card" href="profile.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit">' +
+        '<span style="width:30px;height:30px;border-radius:10px;background:#F3F0FF;color:#5B45F0;display:grid;place-items:center;flex:none">' +
+        '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20a7 7 0 0114 0"/></svg></span>' +
+        '<span style="flex:1"><b style="display:block;font-size:12.5px">بروفايلي العام</b>' +
+        '<span style="display:block;font-size:10.5px;color:#8A86A8;margin-top:2px">زي ما الطلبة التانية بتشوفه</span></span>' +
+        '<span style="font-size:10.5px;font-weight:600;color:#5B45F0;background:#F3F0FF;border-radius:999px;padding:5px 10px">افتح</span></a>' +
       '<div class="acc-card">' +
         '<div class="avatar-row">' +
           '<div class="avatar" id="av">' + (S.photo ? '<img src="' + esc(S.photo) + '" alt="">' : esc(initial)) + '</div>' +
@@ -345,6 +351,7 @@
   $('#accTabs').querySelectorAll('button').forEach(function (b) {
     if (b.dataset.t === S.tab) { document.querySelectorAll('#accTabs button').forEach(function (x) { x.classList.remove('on'); }); b.classList.add('on'); }
     b.onclick = function () {
+      if (b.dataset.t === 'settings') { location.href = 'settings.html'; return; }
       document.querySelectorAll('#accTabs button').forEach(function (x) { x.classList.remove('on'); });
       b.classList.add('on'); S.tab = b.dataset.t; render();
     };
