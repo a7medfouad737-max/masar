@@ -86,7 +86,18 @@
     return many;
   }
 
+  /* العبارة كاملة: الرقم جزء منها، ومفيش رقم مع ١ أو ٢ */
+  function countPhrase(n, w) {
+    n = Math.abs(Number(n) || 0);
+    var m = n % 100;
+    if (n === 1) return w.one;
+    if (n === 2) return w.two;
+    if (m >= 3 && m <= 10) return n + ' ' + w.few;
+    return n + ' ' + w.many;
+  }
+
   window.MasarProgress = { done: done, refresh: refresh, localDone: localDone, count: count };
   window.MasarAr = window.MasarAr || {};
   window.MasarAr.plural = plural;
+  window.MasarAr.count = countPhrase;
 })();

@@ -21,7 +21,13 @@
     if (m >= 3 && m <= 10) return few;
     return many;
   }
-  function lecWord(n) { return plural(n, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة'); }
+  /* العبارة كاملة من غير رقم مع ١ أو ٢ */
+  function lecPhrase(n) {
+    if (window.MasarAr && window.MasarAr.count) return window.MasarAr.count(n, { one: 'محاضرة واحدة', two: 'محاضرتين', few: 'محاضرات', many: 'محاضرة' });
+    n = Math.abs(Number(n) || 0); var m = n % 100;
+    if (n === 1) return 'محاضرة واحدة'; if (n === 2) return 'محاضرتين';
+    if (m >= 3 && m <= 10) return ar(n) + ' محاضرات'; return ar(n) + ' محاضرة';
+  }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function load(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }
   function save(k, o) { try { localStorage.setItem(k, JSON.stringify(o)); } catch (e) { } }
@@ -131,7 +137,7 @@
       +   '<span class="pl-name">' + esc(r.s.name) + '</span>'
       +   '<span class="pl-chip ' + lb.c + '">' + lb.t + '</span>'
       + '</div>'
-      + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + (r.all === 1 ? ' من محاضرة واحدة' : ' من ' + ar(r.all) + ' ' + lecWord(r.all)) + '</div>'
+      + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + ' من ' + lecPhrase(r.all) + '</div>'
       + '<div class="pl-bar"><i style="width:' + pct + '%;background:' + esc(r.s.color || '#2C3790') + '"></i></div>'
       + '</div>';
   }).join('');
