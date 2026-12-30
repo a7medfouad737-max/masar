@@ -614,6 +614,11 @@
     '.push-sheet .pm-x{position:absolute;inset-inline-end:8px;top:8px;width:44px;height:44px;border:0;',
     'background:transparent;color:#6B6B85;font-size:22px;line-height:1;cursor:pointer;border-radius:999px}',
     '.push-sheet .pm-x:active{background:rgba(35,30,90,.06)}',
+    '.push-sheet .pm-card{padding:12px 14px 10px}',
+    '.push-sheet .pm-ico{width:34px;height:34px;font-size:17px;margin:0 auto 4px}',
+    '.push-sheet h3{font-size:15px;margin:0 0 4px}',
+    '.push-sheet p{font-size:12.5px;line-height:1.55;margin:0 0 10px}',
+    '.push-sheet .pm-yes,.push-sheet .pm-no{min-height:44px}',
     '@keyframes pmUp{from{transform:translateY(28px);opacity:0}to{transform:translateY(0);opacity:1}}',
     '@media (prefers-reduced-motion:reduce){.push-modal.push-sheet{animation:none}}'
   ].join('');
