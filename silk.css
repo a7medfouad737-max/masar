@@ -1252,3 +1252,12 @@ html:has(#nh-dock) .wrap{
    ده كان عنصر ديكور (linear-gradient) بس بيقف ثابت عند ~٦٥٪ من العرض،
    فبيتقري كأنه شريط تحميل أو تقدّم سكرول — وهو مش الاتنين. اتشال. */
 html[data-look="nabd"] .nbc-bar::after{display:none!important;content:none!important}
+
+/* ---------- ٢٣) التوست ينزل تحت شريط «وضع التجربة» ----------
+   الاتنين في أعلى الشاشة: الشريط عند ~٨٢px والتوست كان عند ٦٤px فبيغطيه. */
+html:has(#guestBar) .s6-toast,
+html:has(#guestBar) #toast,
+html:has(#guestBar) .toast,
+body:has(#guestBar) .s6-toast{
+  top:calc(env(safe-area-inset-top) + 112px)!important;
+}
