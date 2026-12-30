@@ -101,9 +101,38 @@ function masarCount(n, one, two, few, many, fmt) {
     dock();
     if (typeof firebase === 'undefined' || !firebase.firestore) { gate('التحدي محتاج إنترنت'); return; }
     var auth = firebase.auth ? firebase.auth() : null;
-    var me = auth && auth.currentUser ? auth.currentUser.uid : null;
+
+    /* بنستنى أول حالة تسجيل دخول قبل أي قراءة:
+       قاعدة board بتسمح بالقراءة للمسجّلين بس، فقراءة قبل ما الجلسة ترجع = permission-denied
+       وكانت بتطلع رسالة «اتأكد من النت» وهي مش مشكلة نت. */
+    var started = false;
+    function start(uid) {
+      if (started) return;
+      started = true;
+      run(uid || null);
+    }
+    if (auth && typeof auth.onAuthStateChanged === 'function') {
+      var off = null;
+      try { off = auth.onAuthStateChanged(function (u) { if (off) { try { off(); } catch (e) { } off = null; } start(u ? u.uid : null); }); } catch (e) { }
+      /* لو الحالة ما وصلتش في ٤ ثواني، بنكمّل باللي عندنا بدل ما الصفحة تفضل فاضية */
+      setTimeout(function () { start(auth.currentUser ? auth.currentUser.uid : null); }, 4000);
+    } else {
+      start(auth && auth.currentUser ? auth.currentUser.uid : null);
+    }
+  }
+
+  function run(me) {
     var db;
     try { db = firebase.firestore(); } catch (e) { gate('التحدي محتاج إنترنت'); return; }
+
+    /* مش داخل بحساب: مفيش قراءة أصلاً — بنقوله يسجّل دخول بدل رسالة نت كدّابة */
+    if (!me) {
+      host.innerHTML = hero(0, null, 0)
+        + '<div class="cp-join"><b>سجّل دخولك عشان تدخل التحدي</b>'
+        + '<p>الترتيب بيتحسب من نشاطك انت على الموقع، فمحتاج حسابك الأول.</p>'
+        + '<a class="cp-btn" href="index.html#login">سجّل دخولك</a></div>' + note();
+      return;
+    }
 
     function loadRows() {
       /* بنقرا من board؛ ولو القواعد لسه مش منشورة بنرجع لـusers مؤقتًا */
@@ -111,14 +140,16 @@ function masarCount(n, one, two, few, many, fmt) {
         var rows = [];
         snap.forEach(function (d) {
           var u = d.data() || {};
-          if ((u.pub || {}).hide === true) return;   /* الطالب قافل الظهور */
+          if ((u.pub || {}).hide === true) return;
           if (u.weekKey !== WKEY) return;
           var w = { lec: u.weekLec || 0, quiz: u.weekQuiz || 0, qn: u.weekQuizN || (u.weekQuiz ? 1 : 0), days: u.weekDays || 0, pts: u.points || 0 };
           if (!w[TH.k] && !w.pts) return;
           rows.push({ uid: d.id, name: u.name || 'طالب', w: w });
         });
         return rows;
-      })['catch'](function () {
+      })['catch'](function (err) {
+        var code = (err && (err.code || err.message)) || '';
+        if (/permission|insufficient/i.test(code)) return [];
         return db.collection('users').limit(200).get().then(function (snap) {
           var rows = [];
           snap.forEach(function (d) {
@@ -168,8 +199,13 @@ function masarCount(n, one, two, few, many, fmt) {
         + meCard
         + '<div class="cp-list-h">الترتيب — الأسبوع ده</div>'
         + '<div class="cp-list">' + list + '</div>' + note();
-    })['catch'](function () {
-      gate('مش قادر أجيب التحدي', '<p>اتأكد من النت وارجع تاني.</p>');
+    })['catch'](function (err) {
+      var code = (err && (err.code || err.message)) || '';
+      if (/permission|insufficient/i.test(code)) {
+        gate('محتاج تسجيل دخول', '<p>سجّل دخولك بحسابك عشان تشوف ترتيب التحدي.</p><a class="cp-btn" href="index.html#login">سجّل دخولك</a>');
+      } else {
+        gate('مش قادر أجيب التحدي', '<p>اتأكد من النت وارجع تاني.</p>');
+      }
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(boot, 700); });
