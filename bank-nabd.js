@@ -1,5 +1,17 @@
 /* مسار · «نبض» — بنك الأسئلة (exam.html): مواد → محاضرات → كويز كامل من MASAR_QBANK */
 (function () {
+
+/* عبارة العدد كاملة بالعربي: ١ و٢ من غير رقم، ٣–١٠ جمع، ١١+ مفرد */
+function masarCount(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
+
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   var AR = '٠١٢٣٤٥٦٧٨٩';
@@ -51,7 +63,7 @@
     hero.className = 'bn-hero';
     hero.innerHTML = '<div class="bn-k">كل أسئلة محاضراتك في مكان واحد</div>'
       + '<div class="bn-big">' + ar(totalQ) + '<small>سؤال</small></div>'
-      + '<div class="bn-sub"><bdi dir="ltr">' + ar(ids.length) + '</bdi> محاضرة · <bdi dir="ltr">' + ar(Object.keys(bySub).length) + '</bdi> مواد</div>';
+      + '<div class="bn-sub">' + masarCount(ids.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(Object.keys(bySub).length, 'مادة واحدة', 'مادتين', 'مواد', 'مادة', ar) + '</div>';
     wrap.insertBefore(hero, top.nextSibling);
 
     var foot = document.createElement('div');
@@ -82,7 +94,7 @@
           return '<button type="button" class="bn-sub-card' + (s.id === cur ? ' on' : '') + '" data-s="' + s.id + '">'
             + '<span class="bn-sd" style="background:' + esc(s.color || '#2C3790') + '"></span>'
             + '<b>' + esc(s.name) + '</b>'
-            + '<span class="bn-sm">' + ar(rows.length) + ' محاضرة · ' + ar(n) + ' سؤال</span>'
+            + '<span class="bn-sm">' + masarCount(rows.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(n, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar) + '</span>'
             + '</button>';
         }).join('') + '</div>';
       [].forEach.call(allBox.querySelectorAll('.bn-sub-card'), function (b) {

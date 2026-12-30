@@ -1,5 +1,17 @@
 /* مسار · «نبض» — المسابقات: تحدي أسبوعي حقيقي من نشاط الأسبوع في Firestore */
 (function () {
+
+/* عبارة العدد كاملة بالعربي: ١ و٢ من غير رقم، ٣–١٠ جمع، ١١+ مفرد */
+function masarCount(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
+
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   var AR = '٠١٢٣٤٥٦٧٨٩';
@@ -136,7 +148,7 @@
         var rk = i + 1, cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
         return '<div class="cp-row' + (r.uid === me ? ' me' : '') + '">'
           + '<span class="cp-r ' + cls + '">' + ar(rk) + '</span>'
-          + '<span class="cp-n">' + esc(r.name) + '<small><bdi dir="ltr">' + ar(r.w.lec || 0) + '</bdi> محاضرة · <bdi dir="ltr">' + ar(r.w.qn || 0) + '</bdi> كويز · <bdi dir="ltr">' + ar(r.w.days || 0) + '</bdi> يوم</small></span>'
+          + '<span class="cp-n">' + esc(r.name) + '<small>' + masarCount(r.w.lec || 0, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(r.w.qn || 0, 'كويز واحد', 'كويزين', 'كويزات', 'كويز', ar) + ' · ' + masarCount(r.w.days || 0, 'يوم واحد', 'يومين', 'أيام', 'يوم', ar) + '</small>'
           + '<span class="cp-v"><bdi dir="ltr">' + ar(r.w[TH.k]) + '</bdi><i>' + TH.u + '</i></span></div>';
       }).join('');
 

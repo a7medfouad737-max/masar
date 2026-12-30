@@ -1,5 +1,17 @@
 /* مسار · «نبض» — المتصدرين: ترتيب حقيقي من progress المستخدمين في Firestore */
 (function () {
+
+/* عبارة العدد كاملة بالعربي: ١ و٢ من غير رقم، ٣–١٠ جمع، ١١+ مفرد */
+function masarCount(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
+
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   var AR = '٠١٢٣٤٥٦٧٨٩';
@@ -131,7 +143,7 @@
           var cls = rk === 1 ? 'g' : rk === 2 ? 's' : rk === 3 ? 'b' : '';
           return '<a class="lb-row' + (r.uid === me ? ' me' : '') + (r.pts ? '' : ' zero') + '" href="profile.html?u=' + encodeURIComponent(r.uid) + '" style="text-decoration:none;color:inherit">'
             + '<span class="lb-r ' + cls + '">' + ar(rk) + '</span>'
-            + '<span class="lb-n">' + esc(r.name) + '<small>' + ar(r.done) + ' محاضرة · ' + ar(r.quizzes) + ' كويز</small></span>'
+            + '<span class="lb-n">' + esc(r.name) + '<small>' + masarCount(r.done, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(r.quizzes, 'كويز واحد', 'كويزين', 'كويزات', 'كويز', ar) + '</small>'
             + '<span class="lb-p">' + ar(r.pts) + '<i>نقطة</i></span></a>';
         }).join('') + '</div>'
         + '<p class="lb-note">النقاط: ١٠ لكل محاضرة مخلّصة، وأفضل نسبة كويز ÷ ١٠، ويومين لكل يوم مذاكرة.</p>';
