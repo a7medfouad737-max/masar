@@ -228,15 +228,15 @@
     var items = [
       ['index.html', 'الرئيسية', '<path d="M4 11l8-7 8 7v8a2 2 0 01-2 2H6a2 2 0 01-2-2z"/>'],
       ['catalog.html', 'المواد', '<path d="M4 5h7v15H4zM13 5h7v15h-7z"/>'],
-      ['messages.html', 'الشات', '<path d="M20 14a3 3 0 01-3 3H8l-4 3V6a3 3 0 013-3h10a3 3 0 013 3z"/>'],
-      ['levels.html', 'مسابقات', '<path d="M7 4h10v4a5 5 0 01-10 0z"/><path d="M17 5h2a2 2 0 010 4h-1M7 5H5a2 2 0 000 4h1M9 17h6M12 13v4M8 21h8"/>'],
+      ['chat.html', 'الشات', '<path d="M20 14a3 3 0 01-3 3H8l-4 3V6a3 3 0 013-3h10a3 3 0 013 3z"/>'],
+      ['competitions.html', 'مسابقات', '<path d="M7 4h10v4a5 5 0 01-10 0z"/><path d="M17 5h2a2 2 0 010 4h-1M7 5H5a2 2 0 000 4h1M9 17h6M12 13v4M8 21h8"/>'],
       ['profile.html', 'حسابي', '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>']
     ];
     var page = document.body.getAttribute('data-page');
     d.innerHTML = items.map(function (it) {
       var on = (page === 'settings' || page === 'profile') && it[0] === 'profile.html';
-      on = on || (page === 'messages' && it[0] === 'messages.html');
-      on = on || (page === 'levels' && it[0] === 'levels.html');
+      on = on || (page === 'chat' && it[0] === 'chat.html');
+      on = on || (page === 'competitions' && it[0] === 'competitions.html');
       return '<a href="' + it[0] + '" class="' + (on ? 'on' : '') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + it[2] + '</svg>' + it[1] + '</a>';
     }).join('');
   }
