@@ -18,6 +18,22 @@
   }
 
   function count(o) { return Object.keys(o || {}).length; }
+  /* ids معروفة في المنهج بس — أي id غريب بيتجاهل في العدّ */
+  function clean(ids) {
+    var F = window.FILES || [];
+    var keys = Array.isArray(ids) ? ids : Object.keys(ids || {});
+    if (!F.length) { var raw = {}; keys.forEach(function (k) { raw[k] = 1; }); return raw; }
+    var set = {}, out = {};
+    F.forEach(function (f) { set[f.id] = 1; });
+    keys.forEach(function (k) { if (set[k]) out[k] = 1; });
+    return out;
+  }
+  function union(a, b) {
+    var o = {};
+    (Array.isArray(a) ? a : Object.keys(a || {})).forEach(function (k) { o[k] = 1; });
+    (Array.isArray(b) ? b : Object.keys(b || {})).forEach(function (k) { o[k] = 1; });
+    return o;
+  }
 
   /* التقسيم لكل مادة — من FILES لو متاحة */
   function bySubject(ids) {
@@ -65,15 +81,17 @@
 
       /* الـboard هو الحقيقة، بس مستند قديم مايمسحش محاضرة لسه معلّمة على الجهاز:
          بناخد الأكبر من الاتنين. */
-      var n = Math.max(boardN, locN);
-      var boardIds = (pub.doneIds && typeof pub.doneIds === 'object') ? pub.doneIds : null;
+      var boardIds = (pub.doneIds && (Array.isArray(pub.doneIds) || typeof pub.doneIds === 'object')) ? pub.doneIds : null;
 
-      if (boardIds && count(boardIds) >= locN) {
-        cb(snapshot(boardIds, 'board'));          /* عندنا ids من السيرفر: نستخدمها زي ما هي */
+      if (boardIds) {
+        /* عندنا ids من السيرفر: العدد = اتحاد المحلي والسيرفر (بس للمحاضرات المعروفة).
+           كده العدد بيتولّد من العلامات نفسها، وينزل وينزل صح. */
+        var u = clean(union(loc, boardIds));
+        cb({ ids: u, n: count(u), bySubj: bySubject(u), source: 'board', ready: true });
         return;
       }
-      /* الـboard فيه عدد بس (نسخة قديمة): بنرجّع العدد والتوزيع، والـids من المحلي */
-      cb({ n: n, bySubj: pub.subj || bySubject(loc), ids: loc, source: 'board', ready: true, partial: true });
+      /* نسخة قديمة من غير ids: العدد الأكبر من الاتنين، والـids من المحلي */
+      cb({ n: Math.max(boardN, locN), bySubj: pub.subj || bySubject(loc), ids: loc, source: 'board', ready: true, partial: true });
     })['catch'](function () { /* الشبكة وقعت: المحلي شغال */ });
   }
 

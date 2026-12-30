@@ -253,6 +253,8 @@
         db.collection('board').doc(uid).set({
           username: String(sess.username || '').toLowerCase(), photo: String(PUBPHOTO || ''),
           pub: { done: dn, subj: bySubj, full: fullSubs, perfect: perfect, streak: streak,
+            /* ids المحاضرات المخلّصة — تتكتب مع العدد مش بدله، وأي نسخة قديمة بتتجاهلها */
+            doneIds: (function () { try { return Object.keys(v1.done || {}); } catch (e) { return []; } })(),
             hide: (function(){ try { return localStorage.getItem('masar.prefs.hide') === '1'; } catch (e) { return false; } })(),
             hideSubjects: (function(){ try { return localStorage.getItem('masar.prefs.hideSubjects') === '1'; } catch (e) { return false; } })() }
         }, { merge: true }).catch(function () { });
