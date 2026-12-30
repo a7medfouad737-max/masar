@@ -12,6 +12,16 @@
   var AR_M = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
 
   function ar(n) { return String(n); }
+  /* جمع عربي صحيح: ١ مفرد، ٢ مثنى، ٣–١٠ جمع، ١١+ مفرد */
+  function plural(n, one, two, few, many) {
+    n = Math.abs(Number(n) || 0);
+    var m = n % 100;
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (m >= 3 && m <= 10) return few;
+    return many;
+  }
+  function lecWord(n) { return plural(n, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة'); }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function load(k) { try { return JSON.parse(localStorage.getItem(k) || '{}'); } catch (e) { return {}; } }
   function save(k, o) { try { localStorage.setItem(k, JSON.stringify(o)); } catch (e) { } }
@@ -112,7 +122,7 @@
       +   '<span class="pl-name">' + esc(r.s.name) + '</span>'
       +   '<span class="pl-chip ' + lb.c + '">' + lb.t + '</span>'
       + '</div>'
-      + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + ' من ' + ar(r.all) + ' محاضرة</div>'
+      + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + ' من ' + ar(r.all) + ' ' + lecWord(r.all) + '</div>'
       + '<div class="pl-bar"><i style="width:' + pct + '%;background:' + esc(r.s.color || '#2C3790') + '"></i></div>'
       + '</div>';
   }).join('');
