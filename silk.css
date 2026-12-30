@@ -1247,3 +1247,8 @@ html:has(#nh-dock) .wrap{
 @media (max-width:760px),(pointer:coarse){
   .nh .a-search kbd{display:none!important}
 }
+
+/* ---------- ٢٢) شيل «خيط الحرير» تحت الهيدر ----------
+   ده كان عنصر ديكور (linear-gradient) بس بيقف ثابت عند ~٦٥٪ من العرض،
+   فبيتقري كأنه شريط تحميل أو تقدّم سكرول — وهو مش الاتنين. اتشال. */
+html[data-look="nabd"] .nbc-bar::after{display:none!important;content:none!important}
