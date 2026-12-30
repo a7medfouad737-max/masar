@@ -1259,5 +1259,5 @@ html:has(#guestBar) .s6-toast,
 html:has(#guestBar) #toast,
 html:has(#guestBar) .toast,
 body:has(#guestBar) .s6-toast{
-  top:calc(env(safe-area-inset-top) + 112px)!important;
+  top:calc(env(safe-area-inset-top) + 136px)!important;
 }
