@@ -55,7 +55,7 @@
     var h = d.getHours(), m = d.getMinutes();
     var ap = h < 12 ? 'ص' : 'م';
     var hh = h % 12; if (!hh) hh = 12;
-    return ar(d.getDate()) + ' ' + AR_M[d.getMonth()] + ' · ' + ar(hh) + ':' + (m < 10 ? '٠' + ar(m) : ar(m)) + ' ' + ap;
+    return ar(d.getDate()) + ' ' + AR_M[d.getMonth()] + ' · ' + ar(hh) + ':' + (m < 10 ? '0' + m : ar(m)) + ' ' + ap;
   }
 
   /* ---------- الخطة اليومية ---------- */

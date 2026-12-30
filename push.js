@@ -319,15 +319,16 @@
     style();
 
     var iosHint = isIOS() && !isStandalone();
-    var canDialog = (typeof HTMLDialogElement !== 'undefined') && !!document.createElement('dialog').showModal;
-    var m = document.createElement(canDialog ? 'dialog' : 'div');
-    m.className = canDialog ? 'push-modal' : 'push-modal push-fallback';
+    /* كارت بينزلق من تحت — مش مودال: الصفحة تفضل مقروءة ومستخدمة وراه */
+    var m = document.createElement('div');
+    m.className = 'push-modal push-sheet';
     m.id = 'pushModal';
     m.setAttribute('role', 'dialog');
-    m.setAttribute('aria-modal', 'true');
+    m.setAttribute('aria-modal', 'false');
     m.setAttribute('aria-labelledby', 'pmTitle');
     m.innerHTML =
       '<div class="pm-card">' +
+        '<button type="button" class="pm-x" id="pmX" aria-label="إغلاق">×</button>' +
         '<div class="pm-ico">🔔</div>' +
         '<h3 id="pmTitle">خلّي مسار يفتكرك</h3>' +
         (iosHint
@@ -339,7 +340,6 @@
       '</div>';
     /* بنحطه تحت <html> مباشرة: الـ<body> فيه transform فبيكسر position:fixed */
     document.documentElement.appendChild(m);
-    if (canDialog) { try { m.showModal(); } catch (e) { } }
 
     var yes = m.querySelector('#pmYes');
     yes.addEventListener('click', function () {
@@ -353,8 +353,8 @@
     });
     var no = m.querySelector('#pmNo');
     if (no) no.addEventListener('click', function () { snooze(); closeModal(); });
-    /* الضغط على الخلفية = مش دلوقتي */
-    m.addEventListener('click', function (e) { if (e.target === m) { snooze(); closeModal(); } });
+    var x = m.querySelector('#pmX');
+    if (x) x.addEventListener('click', function () { snooze(); closeModal(); });
     m.addEventListener('cancel', function (ev) { ev.preventDefault(); snooze(); closeModal(); });
     document.addEventListener('keydown', function esc(ev) {
       if (ev.key === 'Escape') { snooze(); closeModal(); document.removeEventListener('keydown', esc); }
@@ -598,4 +598,24 @@
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
+})();
+
+/* ===== كارت الإشعارات: بينزلق من تحت، مش بيقفل الشاشة ===== */
+(function () {
+  if (document.getElementById('push-sheet-css')) return;
+  var st = document.createElement('style');
+  st.id = 'push-sheet-css';
+  st.textContent = [
+    '.push-modal.push-sheet{position:fixed;inset-inline:0;bottom:calc(76px + env(safe-area-inset-bottom,0px));',
+    'z-index:400;display:flex;justify-content:center;background:transparent!important;padding:0 12px;',
+    'pointer-events:none;animation:pmUp .34s cubic-bezier(.2,.8,.2,1) both}',
+    '.push-sheet .pm-card{pointer-events:auto;position:relative;width:100%;max-width:460px;',
+    'box-shadow:0 -8px 30px -12px rgba(35,30,90,.28),0 1px 2px rgba(35,30,90,.06)}',
+    '.push-sheet .pm-x{position:absolute;inset-inline-end:8px;top:8px;width:44px;height:44px;border:0;',
+    'background:transparent;color:#6B6B85;font-size:22px;line-height:1;cursor:pointer;border-radius:999px}',
+    '.push-sheet .pm-x:active{background:rgba(35,30,90,.06)}',
+    '@keyframes pmUp{from{transform:translateY(28px);opacity:0}to{transform:translateY(0);opacity:1}}',
+    '@media (prefers-reduced-motion:reduce){.push-modal.push-sheet{animation:none}}'
+  ].join('');
+  document.head.appendChild(st);
 })();
