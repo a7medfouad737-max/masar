@@ -86,8 +86,7 @@
       + '<div class="ui-tx"><b>حجم الخط</b></div>'
       + '<span class="ui-val" id="fsVal">' + fsLabel(fs) + IC.chev + '</span></div>'
       + '<div class="ui-row"><div class="ui-ic">' + IC.screen + '</div>'
-      + '<div class="ui-tx"><b>وضع العرض</b></div>'
-      + '<span class="ui-val">فاتح دايمًا</span></div>'
+      + '<div class="ui-tx"><b>وضع العرض</b><span>فاتح دايمًا — مفيش وضع ليلي</span></div></div>'
       + '</div>'
 
       + '<div class="ui-sec"><b>الحساب</b><i></i></div>'
