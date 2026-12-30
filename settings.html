@@ -13,14 +13,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="silk-fonts.css?v=1">
-<link rel="stylesheet" href="auth.css?v=4">
 <link rel="stylesheet" href="styles-ui.css?v=1">
 <script src="errlog.js?v=1"></script>
 </head>
 <body data-ui data-page="settings">
 <header class="ui-head">
   <b>الإعدادات</b>
-  <button class="ui-hbtn left" type="button" onclick="history.length>1?history.back():location.href='index.html'" aria-label="رجوع">
+  <button class="ui-hbtn left" type="button" id="uiBack" aria-label="رجوع">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
   </button>
 </header>
@@ -29,7 +28,6 @@
 <nav id="ui-dock"></nav>
 
 <script src="firebase-config.js"></script>
-<script src="auth.js?v=15"></script>
-<script src="settings-ui.js?v=1"></script>
+<script src="settings-ui.js?v=2"></script>
 </body>
 </html>

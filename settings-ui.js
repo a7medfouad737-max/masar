@@ -23,9 +23,21 @@
     lock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>',
     down: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 4v11M8 11l4 4 4-4M5 20h14"/></svg>',
     chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>',
+    eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg>',
+    chart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
     user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>'
   };
 
+  /* الخصوصية: '1' = مقفول (مخفي) */
+  function hideOn() { return prefs('hide', '0') === '1'; }
+  function hideSubjOn() { return prefs('hideSubjects', '0') === '1'; }
+  function pushPriv(k, val) {
+    try {
+      if (!db || !S.uid) return;
+      var o = {}; o['pub.' + k] = !!val;
+      db.collection('board').doc(S.uid).set(o, { merge: true })['catch'](function () { });
+    } catch (e) { }
+  }
   function fsLabel(v) {
     return v === '0.9' ? 'أصغر' : v === '1.15' ? 'أكبر' : v === '1.3' ? 'أكبر كتير' : 'عادي';
   }
@@ -83,6 +95,10 @@
       + '<div class="ui-row"><div class="ui-ic">' + IC.globe + '</div>'
       + '<div class="ui-tx"><b>اللغة</b></div>'
       + '<span class="ui-val">العربية' + IC.chev + '</span></div>'
+      + '<div class="ui-row"><div class="ui-ic">' + IC.eye + '</div>'
+      + '<div class="ui-tx"><b>ظهور للطلبة</b><span>بروفايلك واسمك في المتصدرين</span></div>' + sw('hide', !hideOn()) + '</div>'
+      + '<div class="ui-row"><div class="ui-ic">' + IC.chart + '</div>'
+      + '<div class="ui-tx"><b>إظهار تقدّم المواد</b><span>قسم «المواد» في بروفايلك</span></div>' + sw('hideSubjects', !hideSubjOn()) + '</div>'
       + '<div class="ui-row tap" data-act="pw"><div class="ui-ic">' + IC.lock + '</div>'
       + '<div class="ui-tx"><b>تغيير الباسورد</b></div>'
       + '<span class="ui-val">' + IC.chev + '</span></div>'
@@ -108,7 +124,7 @@
     if (!S.uid) {
       host.innerHTML = '<div class="ui-empty"><b>محتاج تسجل دخول الأول</b>'
         + '<p>الإعدادات بتتحفظ على حسابك عشان تفضل معاك على أي جهاز.</p>'
-        + '<a class="ui-btn" href="start.html">سجّل دخولك</a></div>';
+        + '<a class="ui-btn" href="login.html?next=settings.html">سجّل دخولك</a></div>';
       return;
     }
     host.innerHTML = bodyHTML();
@@ -125,6 +141,10 @@
         this.classList.toggle('on', on);
         this.setAttribute('aria-pressed', on ? 'true' : 'false');
         setPref(k, on ? '1' : '0');
+        if (k === 'hide' || k === 'hideSubjects') {
+          setPref(k, on ? '0' : '1');
+          pushPriv(k, !on);
+        }
         if (k === 'notif' && on && 'Notification' in window && Notification.permission === 'default') {
           try { Notification.requestPermission(); } catch (e) { }
         }
@@ -229,8 +249,35 @@
     S.username = s.username || '';
     dock();
     render();
+    var b = document.getElementById('uiBack');
+    if (b) b.onclick = function () { if (history.length > 1) history.back(); else location.href = 'profile.html'; };
+
+    /* بنحمّل Firebase SDK هنا بنفسنا — الصفحة مالهاش علاقة بشاشة الدخول */
+    var CFG = window.MASAR_FB || {};
+    function loadScript(src) {
+      return new Promise(function (res, rej) {
+        var s = document.createElement('script');
+        s.src = src; s.onload = res; s.onerror = rej;
+        document.head.appendChild(s);
+      });
+    }
+    if (CFG.configured && !(window.firebase && firebase.apps && firebase.apps.length)) {
+      loadScript(CFG.sdk + 'firebase-app-compat.js')
+        .then(function () { return loadScript(CFG.sdk + 'firebase-auth-compat.js'); })
+        .then(function () { return loadScript(CFG.sdk + 'firebase-firestore-compat.js'); })
+        .then(function () {
+          try {
+            firebase.initializeApp({
+              apiKey: CFG.apiKey, authDomain: CFG.authDomain, projectId: CFG.projectId,
+              storageBucket: CFG.storageBucket, messagingSenderId: CFG.messagingSenderId, appId: CFG.appId
+            });
+          } catch (e) { }
+          waitFB();
+        })['catch'](function () { });
+    } else { waitFB(); }
+
     var tries = 0;
-    (function waitFB() {
+    function waitFB() {
       if (window.firebase && firebase.apps && firebase.apps.length) {
         try { auth = firebase.auth(); db = firebase.firestore(); } catch (e) { }
         if (db && S.uid) {
@@ -253,7 +300,7 @@
       }
       if (tries++ > 60) return;
       setTimeout(waitFB, 200);
-    })();
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
