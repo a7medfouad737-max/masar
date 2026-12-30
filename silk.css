@@ -1222,3 +1222,15 @@ html > .ask-fab.ask-fab,html[data-look] > .ask-fab.ask-fab,.ask-fab.ask-fab{
 .weak-row .again,.weak-row button,.wk-again{min-height:44px!important;display:inline-flex!important;align-items:center!important}
 /* صفحات بأزرارها الخاصة (weak/plan/five) — نفس قاعدة الـ٤٤ */
 .wk-back,.wk-go,.pl-back,.pv-back{display:inline-flex!important;align-items:center!important;min-height:44px!important}
+
+/* ---------- ٢٠) مساحة محجوزة للدوك السفلي على كل الصفحات ----------
+   الدوك (#nh-dock) بيتعمل في nabd-chrome.js وبيتضاف تحت <html> مش <body>،
+   فقاعدة `body:has(#nh-dock)` مكانتش بتشتغل وpadding-bottom كان بيفضل صفر —
+   يعني آخر كارت في الصفحة كان بيتغطى بالدوك. القاعدة دي بتغطي الحالتين. */
+html:has(#nh-dock) body,
+body:has(#nh-dock){
+  padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))!important;
+}
+html:has(#nh-dock) .wrap{
+  padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))!important;
+}
