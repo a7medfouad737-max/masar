@@ -254,7 +254,8 @@
     var d = new Date(e.start);
     var num = function (n) { return String(n).replace(/[0-9]/g, function (x) { return '٠١٢٣٤٥٦٧٨٩'[+x]; }); };
     var day = num(d.getDate()) + ' ' + AR_MONTHS[d.getMonth()];
-    var left = Math.ceil((d.getTime() - Date.now()) / 86400000);
+    var _t = new Date();
+    var left = Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(_t.getFullYear(), _t.getMonth(), _t.getDate())) / 86400000);
     var tail = left < 0 ? 'خلص' : left === 0 ? 'النهاردة' : left === 1 ? 'بكرة' : (left === 2 ? 'فاضل يومين' : 'فاضل ' + num(left) + ' أيام');
     return day + ' · ' + tail;
   }

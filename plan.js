@@ -39,11 +39,19 @@
     return s && s.exam ? { subject: subjectId, start: s.exam, name: s.name } : null;
   }
   function startMs(e) { return e ? new Date(e.start).getTime() : 0; }
+  /* فرق الأيام بالتقويم (مش بالكسور): ٣٠ ديسمبر → ٣ يناير = ٤ أيام */
+  function daysTo(start) {
+    var e = new Date(start), t = new Date();
+    if (isNaN(e.getTime())) return null;
+    var a = Date.UTC(e.getFullYear(), e.getMonth(), e.getDate());
+    var b = Date.UTC(t.getFullYear(), t.getMonth(), t.getDate());
+    return Math.round((a - b) / 86400000);
+  }
   function filesOf(id) { return FILES.filter(function (f) { return f.subject === id && f.part === 'lectures'; }); }
 
   var rows = SUBJ.map(function (s) {
     var e = examOf(s.id), all = filesOf(s.id), dn = all.filter(function (f) { return done[f.id]; }).length;
-    var ms = startMs(e), left = ms ? Math.ceil((ms - Date.now()) / DAY) : null;
+    var ms = startMs(e), left = ms ? daysTo(e.start) : null;
     return { s: s, e: e, ms: ms, left: left, all: all.length, dn: dn };
   }).filter(function (r) { return r.all > 0; }).sort(function (a, b) {
     var am = a.ms || 1e15, bm = b.ms || 1e15;
