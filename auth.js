@@ -338,7 +338,7 @@
   };
 
   function gate() {
-    var mode = location.hash === '#login' ? 'login' : 'signup';
+    var mode = location.hash === '#signup' ? 'signup' : 'login';
     var el = document.createElement('div');
     el.className = 'auth-gate';
     el.id = 'authGate';
