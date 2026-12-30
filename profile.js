@@ -182,8 +182,10 @@
     var local = {};
     try { local = { 'masar.v1': localStorage.getItem('masar.v1') || '{}' }; } catch (e) { }
     var a = j(local['masar.v1']).done || {}, b = j(P.prog['masar.v1']).done || {};
-    if (Object.keys(a).length >= Object.keys(b).length) return local;
-    return P.prog;
+    /* القاعدة: الـboard هو الحقيقة لما الحساب مسجّل (ومستند فيه بيانات)،
+       والمحلي fallback لما الـboard مفيهوش حاجة. نفس قاعدة MasarProgress. */
+    if (Object.keys(b).length) return P.prog;
+    return local;
   }
 
   function rankOf(uid) {
