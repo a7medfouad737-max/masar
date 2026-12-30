@@ -56,14 +56,17 @@
   }
   function filesOf(id) { return FILES.filter(function (f) { return f.subject === id && f.part === 'lectures'; }); }
 
-  var rows = SUBJ.map(function (s) {
+  function computeRows() {
+    return SUBJ.map(function (s) {
     var e = examOf(s.id), all = filesOf(s.id), dn = all.filter(function (f) { return done[f.id]; }).length;
     var ms = startMs(e), left = ms ? daysTo(e.start) : null;
     return { s: s, e: e, ms: ms, left: left, all: all.length, dn: dn };
-  }).filter(function (r) { return r.all > 0; }).sort(function (a, b) {
-    var am = a.ms || 1e15, bm = b.ms || 1e15;
-    return am - bm;
-  });
+    }).filter(function (r) { return r.all > 0; }).sort(function (a, b) {
+      var am = a.ms || 1e15, bm = b.ms || 1e15;
+      return am - bm;
+    });
+  }
+  var rows = computeRows();
 
   function daysLabel(left) {
     if (left === null) return { t: 'مفيش موعد', c: 'over' };
@@ -123,6 +126,7 @@
   }
 
   /* ---------- الرسم ---------- */
+  function paint() {
   head.innerHTML = '<div class="pl-head">'
     + '<a class="pl-back" href="index.html">→ الرئيسية</a>'
     + '<h1 class="pl-h1">تذاكر إيه لحد الامتحان</h1>'
@@ -180,4 +184,21 @@
     P = buildPlan(); P.ck = keep; save(PK, P);
     location.reload();
   });
+  }
+
+  paint();
+
+  /* بعد أول رسم: بنسأل المصدر الوحيد. لو الـboard فيه رقم مختلف بنعيد الرسم بيه،
+     ولو الـboard مش متاح أو مش مسجّل دخول بنفضل على المحلي (مفيش صفر غلط). */
+  if (window.MasarProgress && window.MasarProgress.refresh) {
+    try {
+      window.MasarProgress.refresh(function (snap) {
+        if (!snap || !snap.ids || !Object.keys(snap.ids).length) return;
+        if (Object.keys(snap.ids).length === Object.keys(done).length) return;
+        done = snap.ids;
+        rows = computeRows();
+        paint();
+      });
+    } catch (e) { }
+  }
 })();
