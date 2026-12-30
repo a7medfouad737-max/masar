@@ -68,9 +68,8 @@ function masarCount(n, one, two, few, many, fmt) {
 
     var foot = document.createElement('div');
     foot.className = 'bn-foot';
-    foot.innerHTML = '<a class="bn-timed" href="mock-exam.html">'
-      + '<b>امتحان بالوقت</b><span>اختار عدد الأسئلة والمدة، والنتيجة في الآخر</span></a>'
-      + '<div class="bn-tip">الأسئلة كلها من ملخصات محاضراتك — كل سؤال ليه إجابة صح واحدة وشرح.</div>';
+    /* كارت «امتحان بالوقت» اتشال بقرار أحمد — المصدر هنا، مش في الستايل بس */
+    foot.innerHTML = '<div class="bn-tip">الأسئلة كلها من ملخصات محاضراتك — كل سؤال ليه إجابة صح واحدة وشرح.</div>';
 
     var chips = document.createElement('div');
     chips.className = 'bn-chips';
