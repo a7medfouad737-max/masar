@@ -540,7 +540,7 @@
     if (document.getElementById('guestBar')) return;
     var b = document.createElement('div');
     b.id = 'guestBar';
-    b.innerHTML = '<span>وضع التجربة — تقدّمك مش بيتحفظ</span><a href="start.html">سجّل دخولك</a>';
+    b.innerHTML = '<span>وضع التجربة: تقدّمك مش محفوظ</span><a href="start.html">سجّل دخولك عشان يتحفظ</a>';
     /* في التدفّق فوق المحتوى (مش ثابت فوق البار السفلي) عشان ما يغطّيش أي كارت */
     var host = document.querySelector('.wrap');
     if (host && host.parentNode) host.parentNode.insertBefore(b, host);
