@@ -311,3 +311,29 @@
 })();
 
 
+
+/* ---------- شبكة أمان للعناصر اللي بتظهر بالتمرير (.reveal) ----------
+   الأنيميشن بيتفعّل من app.js، بس صفحات كتير (المحاضرة والرئيسية) مش بتحمّله،
+   فالعناصر كانت تفضل opacity:0 ومزحلقة 28px — يعني محتوى مش باين ومقطوع من الشمال.
+   هنا بنراقبها على كل صفحة، وبعد ٤ ثواني بنضمن ظهور أي حاجة لسه مخفية. */
+(function () {
+  function showAll() {
+    var left = document.querySelectorAll('.reveal:not(.in)');
+    for (var i = 0; i < left.length; i++) left[i].classList.add('in');
+  }
+  function boot() {
+    var els = document.querySelectorAll('.reveal:not(.in)');
+    if (!els.length) return;
+    if (!('IntersectionObserver' in window)) { showAll(); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+    for (var i = 0; i < els.length; i++) io.observe(els[i]);
+    setTimeout(showAll, 4000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+  window.addEventListener('load', function () { setTimeout(boot, 300); });
+})();
