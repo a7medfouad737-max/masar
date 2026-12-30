@@ -15,6 +15,11 @@
         cap: 'A free-body diagram in practice (the same figure as lecture 4): one object, and only the forces acting on it.',
         capAr: 'الـ free-body diagram على الحقيقة (نفس شكل محاضرة ٤): جسم واحد، وعليه القوى اللي بتأثر فيه بس.' }
     ],
+    'mechanics-l3': [
+      { anchor: 'Camp 4: scalars and vectors', fallback: 'scalars and vectors', src: 'img/mech-l3-scalars.webp',
+        cap: 'Designed diagram (not from the lecture slides): a scalar is a size and a unit, a vector is that same size with a direction attached, so only a vector can point.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: الكمية القياسية حجم ووحدة، والمتجهة نفس الحجم ومعاه اتجاه، فالمتجهة بس هي اللي بتشاور.' }
+    ],
     'mechanics-l5': [
       { anchor: 'Station 4: the couple', fallback: 'Couple C', src: 'img/mech-l5-couple.webp',
         cap: 'Designed diagram (not from the lecture slides): two equal, opposite forces a distance d apart turn the object, and the moment is F x d.',
