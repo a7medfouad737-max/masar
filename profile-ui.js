@@ -187,10 +187,23 @@
     rankOf(P.uid);
   }
 
+  /* القواعد بتطلب مستخدم مسجّل؛ Firebase بيرجّع الجلسة من الجهاز، فبنستناها */
+  function waitAuth() {
+    return new Promise(function (res) {
+      var done = false;
+      var fin = function () { if (!done) { done = true; res(true); } };
+      try {
+        if (firebase.auth().currentUser) return fin();
+        var un = firebase.auth().onAuthStateChanged(function (u) { if (u) { try { un(); } catch (e) { } fin(); } });
+        setTimeout(fin, 3000);
+      } catch (e) { fin(); }
+    });
+  }
+
   function loadSDK() {
     var CFG = window.MASAR_FB || {};
     function s(src) { return new Promise(function (res, rej) { var e = document.createElement('script'); e.src = src; e.onload = res; e.onerror = rej; document.head.appendChild(e); }); }
-    if (window.firebase && firebase.apps && firebase.apps.length) { db = firebase.firestore(); return Promise.resolve(true); }
+    if (window.firebase && firebase.apps && firebase.apps.length) { db = firebase.firestore(); return waitAuth().then(function () { return true; }); }
     if (!CFG.configured) return Promise.resolve(false);
     return s(CFG.sdk + 'firebase-app-compat.js')
       .then(function () { return s(CFG.sdk + 'firebase-auth-compat.js'); })
@@ -200,7 +213,7 @@
           firebase.initializeApp({ apiKey: CFG.apiKey, authDomain: CFG.authDomain, projectId: CFG.projectId, storageBucket: CFG.storageBucket, messagingSenderId: CFG.messagingSenderId, appId: CFG.appId });
         } catch (e) { }
         db = firebase.firestore();
-        return true;
+        return waitAuth().then(function () { return true; });
       })['catch'](function () { return false; });
   }
 
