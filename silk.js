@@ -204,8 +204,8 @@
   function sizeFab() {
     var f = document.querySelector('.ask-fab');
     if (!f) return;
-    f.style.setProperty('height', '40px', 'important');
-    f.style.setProperty('min-height', '40px', 'important');
+    f.style.setProperty('height', '48px', 'important');
+    f.style.setProperty('min-height', '48px', 'important');
     f.style.setProperty('padding', '0 14px', 'important');
     f.style.setProperty('font-size', '12px', 'important');
     f.style.setProperty('line-height', '1', 'important');

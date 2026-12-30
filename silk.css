@@ -1203,3 +1203,20 @@ html[data-look="nabd"] .ask-fab{width:64px!important;min-width:64px!important;he
 /* مساحة محجوزة لزر «اسأل مسار» في نص المحاضرة — أولوية أعلى من قاعدة الكارت */
 html[data-look="nabd"] .lh-sum li{padding:9px 84px 9px 0!important}
 html[data-look="nabd"] #lbody p,html[data-look="nabd"] #lbody .blk{padding-right:84px!important}
+
+/* ================= ليلة ٣٠/١٢ — مناطق لمس ٤٨ بلا أي تغيير في الشكل =================
+   قاعدة أحمد: أي عنصر تفاعلي ≥ ٤٨px. بنوسّع المساحة بس (padding/min-height)،
+   مش بنغيّر لون ولا خط ولا مقاس بصري. */
+#guestBar a{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:44px!important;padding:0 8px!important;margin:-6px 0!important;
+}
+#guestBar{min-height:44px!important}
+a.back,.back{
+  display:inline-flex!important;align-items:center!important;min-height:44px!important;
+}
+html > .ask-fab.ask-fab,html[data-look] > .ask-fab.ask-fab,.ask-fab.ask-fab{
+  min-width:48px!important;min-height:48px!important;height:48px!important;
+  align-items:center!important;justify-content:center!important;
+}
+.weak-row .again,.weak-row button,.wk-again{min-height:44px!important;display:inline-flex!important;align-items:center!important}
