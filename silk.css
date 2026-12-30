@@ -1220,3 +1220,5 @@ html > .ask-fab.ask-fab,html[data-look] > .ask-fab.ask-fab,.ask-fab.ask-fab{
   align-items:center!important;justify-content:center!important;
 }
 .weak-row .again,.weak-row button,.wk-again{min-height:44px!important;display:inline-flex!important;align-items:center!important}
+/* صفحات بأزرارها الخاصة (weak/plan/five) — نفس قاعدة الـ٤٤ */
+.wk-back,.wk-go,.pl-back,.pv-back{display:inline-flex!important;align-items:center!important;min-height:44px!important}
