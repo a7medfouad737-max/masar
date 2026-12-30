@@ -1261,3 +1261,18 @@ html:has(#guestBar) .toast,
 body:has(#guestBar) .s6-toast{
   top:calc(env(safe-area-inset-top) + 136px)!important;
 }
+
+/* ---------- ٢٤) الفشل الآمن للأنيميشن ----------
+   الأصل: .reveal مخفي في CSS، فلو السكريبت اللي بيظهره مش موجود (زي app.js على
+   صفحة المحاضرة والرئيسية) المحتوى بيفضل مخفي للأبد. دلوقتي العكس:
+   ظاهر افتراضيًا، والاختفاء بيتفعّل بس لما <html> ياخد js-reveal. */
+.reveal{opacity:1!important;transform:none!important;filter:none!important}
+html.js-reveal .reveal:not(.in){opacity:0!important}
+html.js-reveal .reveal.mv-up:not(.in){transform:translateY(24px)!important}
+html.js-reveal .reveal.mv-side:not(.in){transform:translateX(28px)!important}
+html.js-reveal .reveal.mv-zoom:not(.in){transform:scale(.965)!important}
+html.js-reveal .reveal.mv-soft:not(.in){transform:translateY(12px)!important;filter:blur(3px)!important}
+html.js-reveal .reveal.in{opacity:1!important;transform:none!important;filter:none!important}
+@media (prefers-reduced-motion:reduce){
+  html.js-reveal .reveal{opacity:1!important;transform:none!important;filter:none!important}
+}

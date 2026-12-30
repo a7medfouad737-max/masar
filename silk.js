@@ -317,6 +317,9 @@
    فالعناصر كانت تفضل opacity:0 ومزحلقة 28px — يعني محتوى مش باين ومقطوع من الشمال.
    هنا بنراقبها على كل صفحة، وبعد ٤ ثواني بنضمن ظهور أي حاجة لسه مخفية. */
 (function () {
+  /* الفشل الآمن: العناصر ظاهرة افتراضيًا في CSS، والاختفاء للأنيميشن بس.
+     بنعلّم <html> إن الجافاسكريبت شغال قبل أي حاجة. */
+  try { document.documentElement.classList.add('js-reveal'); } catch (e) { }
   function showAll() {
     var left = document.querySelectorAll('.reveal:not(.in)');
     for (var i = 0; i < left.length; i++) left[i].classList.add('in');
@@ -331,7 +334,22 @@
       });
     }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
     for (var i = 0; i < els.length; i++) io.observe(els[i]);
-    setTimeout(showAll, 4000);
+    /* عناصر بتتضاف بعدين (الداتا بتوصل متأخر) لازم تتسجل برضه */
+    if ('MutationObserver' in window) {
+      var mo = new MutationObserver(function (muts) {
+        muts.forEach(function (m) {
+          for (var k = 0; k < m.addedNodes.length; k++) {
+            var n = m.addedNodes[k];
+            if (!n.querySelectorAll) continue;
+            if (n.classList && n.classList.contains('reveal') && !n.classList.contains('in')) io.observe(n);
+            var inner = n.querySelectorAll('.reveal:not(.in)');
+            for (var j = 0; j < inner.length; j++) io.observe(inner[j]);
+          }
+        });
+      });
+      mo.observe(document.body || document.documentElement, { childList: true, subtree: true });
+    }
+    setTimeout(showAll, 4000);   /* احتياطي أخير لو حاجة فاتت المراقب */
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
