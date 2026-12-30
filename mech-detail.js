@@ -25,6 +25,11 @@
         cap: 'Designed diagram (not from the lecture slides): two equal, opposite forces a distance d apart turn the object, and the moment is F x d.',
         capAr: 'شكل مصمم — مش من ملف المحاضرة: قوتين متساويتين في اتجاهين متضادين بينهم مسافة d بيلفّوا الجسم، والعزم = F × d.' }
     ],
+    'mechanics-l6': [
+      { anchor: 'Station 3: which way does friction point', fallback: 'friction points', src: 'img/mech-l6-friction.webp',
+        cap: 'Designed diagram (not from the lecture slides): friction appears only when something tries to slide, and it always points the opposite way.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: الاحتكاك بيظهر بس لما حاجة بتحاول تنزلق، ودايمًا بيشاور في الاتجاه المعاكس.' }
+    ],
     'mechanics-l7': [
       { anchor: 'Station 4: turning velocity', src: 'img/mech-l7-turning.webp',
         cap: 'Designed diagram (not from the lecture slides): the speed stays the same, the direction changes, so the velocity changes towards the centre.',
