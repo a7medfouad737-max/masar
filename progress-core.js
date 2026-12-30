@@ -61,18 +61,19 @@
       var pub = d.pub || {};
       var boardN = typeof pub.done === 'number' ? pub.done : (typeof d.lectures === 'number' ? d.lectures : null);
       if (boardN === null) return;               /* الـboard مفيهوش رقم: نفضل على المحلي */
-      var loc = localDone();
-      /* لو المستند أحدث (أكبر) بنستخدمه؛ لو المحلي أحدث بنسيب المحلي */
-      if (boardN >= count(loc)) {
-        var ids = {};
-        if (pub.doneIds && typeof pub.doneIds === 'object') ids = pub.doneIds;
-        else if (pub.subj && typeof pub.subj === 'object') {
-          /* الـboard فيه تجميع لكل مادة بس: منعملش ids وهمية، بنرجّع الرقم بس */
-          cb({ n: boardN, bySubj: pub.subj, ids: loc, source: 'board', ready: true, partial: true });
-          return;
-        }
-        cb(snapshot(ids, 'board'));
+      var loc = localDone(), locN = count(loc);
+
+      /* الـboard هو الحقيقة، بس مستند قديم مايمسحش محاضرة لسه معلّمة على الجهاز:
+         بناخد الأكبر من الاتنين. */
+      var n = Math.max(boardN, locN);
+      var boardIds = (pub.doneIds && typeof pub.doneIds === 'object') ? pub.doneIds : null;
+
+      if (boardIds && count(boardIds) >= locN) {
+        cb(snapshot(boardIds, 'board'));          /* عندنا ids من السيرفر: نستخدمها زي ما هي */
+        return;
       }
+      /* الـboard فيه عدد بس (نسخة قديمة): بنرجّع العدد والتوزيع، والـids من المحلي */
+      cb({ n: n, bySubj: pub.subj || bySubject(loc), ids: loc, source: 'board', ready: true, partial: true });
     })['catch'](function () { /* الشبكة وقعت: المحلي شغال */ });
   }
 
