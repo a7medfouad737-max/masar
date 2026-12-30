@@ -131,7 +131,7 @@
       +   '<span class="pl-name">' + esc(r.s.name) + '</span>'
       +   '<span class="pl-chip ' + lb.c + '">' + lb.t + '</span>'
       + '</div>'
-      + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + ' من ' + ar(r.all) + ' ' + lecWord(r.all) + '</div>'
+      + '<div class="pl-meta">' + esc(examTxt(r.e)) + ' · ذاكرت ' + ar(r.dn) + (r.all === 1 ? ' من محاضرة واحدة' : ' من ' + ar(r.all) + ' ' + lecWord(r.all)) + '</div>'
       + '<div class="pl-bar"><i style="width:' + pct + '%;background:' + esc(r.s.color || '#2C3790') + '"></i></div>'
       + '</div>';
   }).join('');
