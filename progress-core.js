@@ -1,0 +1,92 @@
+/* مسار — مصدر واحد لعدد المحاضرات المخلّصة (وقاعدة الجمع العربي).
+   الفكرة: كل صفحة بتسأل الدالة دي، مفيش حساب تاني في أي مكان.
+   - الحساب مش مسجّل → البيانات المحلية (localStorage) فورًا.
+   - الحساب مسجّل → بنعرض المحلي فورًا وبعدين بنحدّثه من مستند الـboard لما يوصل،
+     عشان الصفحة ما تستناش الشبكة وما تطلعش صفر غلط. */
+(function () {
+  'use strict';
+  var V1 = 'masar.v1';
+
+  function readLocal() {
+    try { return JSON.parse(localStorage.getItem(V1) || '{}') || {}; } catch (e) { return {}; }
+  }
+
+  /* كام محاضرة مخلّصة على الجهاز ده (كائن ids) */
+  function localDone() {
+    var v = readLocal();
+    return v.done && typeof v.done === 'object' ? v.done : {};
+  }
+
+  function count(o) { return Object.keys(o || {}).length; }
+
+  /* التقسيم لكل مادة — من FILES لو متاحة */
+  function bySubject(ids) {
+    var out = {}, FILES = window.FILES || [];
+    Object.keys(ids || {}).forEach(function (id) {
+      var f = null;
+      for (var i = 0; i < FILES.length; i++) { if (FILES[i].id === id) { f = FILES[i]; break; } }
+      var s = f ? f.subject : String(id).split('-')[0];
+      out[s] = (out[s] || 0) + 1;
+    });
+    return out;
+  }
+
+  function snapshot(ids, source) {
+    return { ids: ids, n: count(ids), bySubj: bySubject(ids), source: source, ready: true };
+  }
+
+  /* القراءة الفورية: محلي دايمًا */
+  function done() { return snapshot(localDone(), 'local'); }
+
+  /* تحديث من الـboard لو مسجّل دخول. cb بيتنادى مرة واحدة على الأكثر. */
+  function refresh(cb, tries) {
+    cb = cb || function () { };
+    tries = tries || 0;
+    var fb = window.firebase;
+    if (!fb || !fb.apps || !fb.apps.length || !fb.auth || !fb.firestore) {
+      if (tries < 25) return setTimeout(function () { refresh(cb, tries + 1); }, 200);
+      return;                       /* مفيش فايربيز: نفضل على المحلي */
+    }
+    var user = null;
+    try { user = fb.auth().currentUser; } catch (e) { }
+    if (!user) {
+      /* ممكن تسجيل الدخول يخلص بعد شوية */
+      if (tries < 25) return setTimeout(function () { refresh(cb, tries + 1); }, 400);
+      return;
+    }
+    var db;
+    try { db = fb.firestore(); } catch (e) { return; }
+    db.collection('board').doc(user.uid).get().then(function (snap) {
+      var d = (snap && snap.exists) ? (snap.data() || {}) : {};
+      var pub = d.pub || {};
+      var boardN = typeof pub.done === 'number' ? pub.done : (typeof d.lectures === 'number' ? d.lectures : null);
+      if (boardN === null) return;               /* الـboard مفيهوش رقم: نفضل على المحلي */
+      var loc = localDone();
+      /* لو المستند أحدث (أكبر) بنستخدمه؛ لو المحلي أحدث بنسيب المحلي */
+      if (boardN >= count(loc)) {
+        var ids = {};
+        if (pub.doneIds && typeof pub.doneIds === 'object') ids = pub.doneIds;
+        else if (pub.subj && typeof pub.subj === 'object') {
+          /* الـboard فيه تجميع لكل مادة بس: منعملش ids وهمية، بنرجّع الرقم بس */
+          cb({ n: boardN, bySubj: pub.subj, ids: loc, source: 'board', ready: true, partial: true });
+          return;
+        }
+        cb(snapshot(ids, 'board'));
+      }
+    })['catch'](function () { /* الشبكة وقعت: المحلي شغال */ });
+  }
+
+  /* ---------- جمع عربي: ١ مفرد، ٢ مثنى، ٣–١٠ جمع، ١١+ مفرد ---------- */
+  function plural(n, one, two, few, many) {
+    n = Math.abs(Number(n) || 0);
+    var m = n % 100;
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (m >= 3 && m <= 10) return few;
+    return many;
+  }
+
+  window.MasarProgress = { done: done, refresh: refresh, localDone: localDone, count: count };
+  window.MasarAr = window.MasarAr || {};
+  window.MasarAr.plural = plural;
+})();

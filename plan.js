@@ -29,7 +29,8 @@
   function todayISO() { return ymd(new Date()); }
 
   var S = load(KEY), P = load(PK);
-  var done = S.done || {};
+  /* مصدر واحد للعدد: progress-core (محلي فورًا، وبيتحدّث من الـboard لو مسجّل دخول) */
+  var done = (window.MasarProgress && window.MasarProgress.done) ? window.MasarProgress.done().ids : (S.done || {});
   var SUBJ = window.SUBJECTS || [];
   var FILES = window.FILES || [];
 
