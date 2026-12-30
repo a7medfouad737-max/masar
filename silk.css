@@ -1234,3 +1234,16 @@ body:has(#nh-dock){
 html:has(#nh-dock) .wrap{
   padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))!important;
 }
+
+/* ---------- ٢١) صف البحث في الرئيسية: وحدة واحدة، وأهداف لمس ٤٤ ---------- */
+.nh .a-search{
+  min-height:56px!important;padding:6px 12px!important;gap:8px!important;align-items:center!important;
+}
+.nh .a-search > svg{flex:0 0 auto;width:18px;height:18px;opacity:.55}
+.nh .a-search input{min-height:44px!important;font-size:15px!important}
+/* المايك: هدف لمس ٤٤×٤٤ ومربّع بنفس ارتفاع الصف */
+.nh .a-mic{width:44px!important;height:44px!important;border-radius:14px!important;flex:0 0 44px!important}
+/* «بحث» تلميح كيبورد مش زرار — مالوش معنى على تليفون */
+@media (max-width:760px),(pointer:coarse){
+  .nh .a-search kbd{display:none!important}
+}
