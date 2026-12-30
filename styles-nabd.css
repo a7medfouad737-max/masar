@@ -2,7 +2,6 @@
    كل القواعد محصورة في html[data-look="nabd"]، فلو الشكل اتغيّر لـ«ورق مقصوص»
    الصفحة بترجع زي ما هي بالظبط. */
 
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Rubik:wght@500;600;700&display=swap');
 
 html[data-look="nabd"]{
   --n-bg:#F6F5FB;
