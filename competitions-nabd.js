@@ -99,7 +99,17 @@ function masarCount(n, one, two, few, many, fmt) {
 
   function boot() {
     dock();
-    if (typeof firebase === 'undefined' || !firebase.firestore) { gate('التحدي محتاج إنترنت'); return; }
+    /* auth.js بيحمّل SDK فايربيز بعد ما الصفحة تفتح، فالصفحة ممكن تسبقه.
+       بدل ما نطلع «محتاج إنترنت» على طول، بنستنى الـSDK لحد ١٢ ثانية. */
+    if (typeof firebase === 'undefined' || !firebase.firestore) {
+      if (boot._w) return;
+      var tries = 0;
+      boot._w = setInterval(function () {
+        if (typeof firebase !== 'undefined' && firebase.firestore) { clearInterval(boot._w); boot._w = 0; boot(); }
+        else if (++tries > 24) { clearInterval(boot._w); boot._w = 0; gate('التحدي محتاج إنترنت'); }
+      }, 500);
+      return;
+    }
     var auth = firebase.auth ? firebase.auth() : null;
 
     /* بنستنى أول حالة تسجيل دخول قبل أي قراءة:
