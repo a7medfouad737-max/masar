@@ -2,49 +2,111 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
+    /* ===== أدوات مشتركة ===== */
     function signedIn() { return request.auth != null; }
     function isSelf(uid) { return signedIn() && request.auth.uid == uid; }
 
-    // بيانات المستخدم: كل واحد بيقرا قائمة المستخدمين (صفحة «مين سجل»)
-    // بس مفيش حد بيكتب غير على مستنده هو، وبحقول محددة بس.
+    /* الأدمن بيتعرف من إيميل الحساب نفسه (فايربيز بيملكه، المستخدم مايقدرش يغيّره) */
+    function isAdmin() {
+      return signedIn() && request.auth.token.email == 'ahmedfouad@masar-students.web.app';
+    }
+    function myEmail() { return signedIn() ? request.auth.token.email : ''; }
+    function usernameFromEmail() {
+      return myEmail().replace('@masar-students.web.app', '');
+    }
+
+    /* ===== المستخدمون ===== */
     match /users/{uid} {
-      allow read: if signedIn();
+      /* كل مستند لصاحبه — والأدمن بس يقرا الكل (صفحة «مين سجل») */
+      allow read: if isSelf(uid) || isAdmin();
 
+      /* إنشاء: صاحب المستند بس، طالب، واسم الدخول لازم يطابق الإيميل */
       allow create: if isSelf(uid)
+        && request.resource.data.role == 'student'
+        && request.resource.data.username == usernameFromEmail()
         && request.resource.data.keys().hasOnly(
-             ['name','username','gender','role','createdAt','lastSeen','progress','photo','settings','updatedAt'])
-        && request.resource.data.role == 'student';
+             ['name','username','gender','role','createdAt','lastSeen','progress','photo','settings','updatedAt']);
 
+      /* تعديل: صاحب المستند بس، والحقول الحسّاسة مقفولة بعد الإنشاء */
       allow update: if isSelf(uid)
+        && request.resource.data.username == resource.data.username
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.gender == resource.data.gender
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly(
-             ['name','username','gender','lastSeen','progress','photo','settings','updatedAt']);
+             ['name','lastSeen','progress','photo','settings','updatedAt']);
 
       allow delete: if isSelf(uid);
     }
 
-    // أسماء المستخدمين: القراءة للكل (فحص التوفّر)، والكتابة لصاحب الاسم بس
+    /* ===== أسماء الدخول ===== */
     match /usernames/{name} {
       allow read: if signedIn();
-      allow create, update: if signedIn() && request.resource.data.uid == request.auth.uid;
+      /* محدش ياخد اسم حد تاني: الاسم لازم يطابق إيميل صاحبه */
+      allow create, update: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && name == usernameFromEmail();
       allow delete: if signedIn() && resource.data.uid == request.auth.uid;
     }
 
-
-    // ---------- الشات ----------
-    // رسالة الشات: قراءة لأي مستخدم مسجّل، كتابة لصاحب الرسالة بس،
-    // ومنع التعديل والحذف بعد الكتابة. مفيش حد يكتب باسم حد تاني.
-    match /chats/{chatId}/messages/{msgId} {
+    /* ===== الشات ===== */
+    /* رسالة الشات: قراءة لأي مستخدم مسجّل، كتابة لصاحب الرسالة بس،
+       والاسم لازم يطابق اسم صاحبه في users — مفيش حد يكتب باسم حد تاني. */
+    match /chats/{chatId} {
       allow read: if signedIn();
-      allow create: if signedIn()
-        && request.resource.data.uid == request.auth.uid
-        && request.resource.data.keys().hasOnly(['uid','name','text','ts','type'])
-        && request.resource.data.text is string
-        && request.resource.data.text.size() > 0
-        && request.resource.data.text.size() <= 1000
-        && request.resource.data.type in ['عام','مادة'];
-      allow update, delete: if false;
+
+      match /messages/{msgId} {
+        allow read: if signedIn();
+        allow create: if signedIn()
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.name == get(/databases/$(database)/documents/users/$(request.auth.uid)).data.name
+          && request.resource.data.keys().hasOnly(['uid','name','text','ts','type','replyTo','reactions','deleted','pinned'])
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 1000
+          && request.resource.data.type in ['عام','مادة'];
+
+        /* تعديل محدود: صاحب الرسالة يقدر يمسحها (soft delete)،
+           أي مسجّل يقدر يحط/يشيل تفاعله هو بس، والأدمن بس يثبّت. */
+        allow update: if signedIn() && (
+          (resource.data.uid == request.auth.uid
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['deleted'])
+            && request.resource.data.deleted == true)
+          ||
+          (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions']))
+          ||
+          (isAdmin()
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pinned'])
+            && request.resource.data.pinned is bool)
+        );
+
+        allow delete: if false;
+      }
     }
 
-    match /{document=**} { allow read, write: if false; }
+    /* ===== لوحة المتصدرين ===== */
+    /* كل مستخدم بيكتب سطره هو بس، والقراءة لكل مسجّل.
+       الحقول: name, points, lectures, quizzes, weekKey, weekLec, weekQuiz, weekQuizN, weekDays,
+       username, photo, pub, updatedAt بس — مفيش أي بيانات خاصة هنا.
+       pub = {done, subj, full, perfect, streak}: الشارات وتقدّم كل مادة لصفحة البروفايل العامة. */
+    match /board/{uid} {
+      allow read: if signedIn();
+      allow create, update: if (isSelf(uid) || isAdmin())
+        && request.resource.data.keys().hasOnly(
+             ['name','points','lectures','quizzes','weekKey','weekLec','weekQuiz','weekQuizN','weekDays',
+              'username','photo','pub','updatedAt'])
+        && request.resource.data.points is number
+        && request.resource.data.lectures is number
+        && request.resource.data.quizzes is number
+        && request.resource.data.weekLec is number
+        && request.resource.data.weekQuiz is number
+        && request.resource.data.weekQuizN is number
+        && request.resource.data.weekDays is number
+        && request.resource.data.weekKey is string
+        && (!('username' in request.resource.data) || request.resource.data.username is string)
+        && (!('photo' in request.resource.data) || request.resource.data.photo is string)
+        && (!('pub' in request.resource.data) || request.resource.data.pub is map);
+      allow delete: if isSelf(uid) || isAdmin();
+    }
   }
 }
