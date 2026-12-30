@@ -726,3 +726,7 @@ const FILES = [
 ];
 /* محتوى المحاضرات مش هنا — في data-lessons.js */
 var LESSONS = window.LESSONS = window.LESSONS || {};
+
+/* نفس تصدير data.js — عشان أي صفحة بتقرا window.SUBJECTS/FILES */
+window.SUBJECTS = SUBJECTS;
+window.FILES = FILES;
