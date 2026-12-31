@@ -13,6 +13,10 @@
   --v2-sh:0 1px 2px rgba(25,25,56,.05),0 16px 32px -22px rgba(43,46,143,.30);
   --v2-sh-hover:0 2px 4px rgba(25,25,56,.06),0 24px 40px -24px rgba(43,46,143,.42);
   --sc:var(--v2-brand);
+  /* تدرّج كارت الامتحان من التوكنز بدل لون مكتوب */
+  --v2-exam-angle:150deg;
+  --v2-exam-mix:#7C3AED;
+  --v2-exam-mix-stop:55%;
   --silk-bg:var(--v2-bg); --silk-ink:var(--v2-ink); --silk-ink-soft:var(--v2-ink-2);
   --silk-muted:var(--v2-muted); --silk-line:var(--v2-line); --muted:var(--v2-muted);
   --ink:var(--v2-ink); --ink-soft:var(--v2-ink-2); --line:var(--v2-line);
@@ -846,7 +850,7 @@ input,select,textarea{border-radius:999px!important}
   border-radius:999px!important}
 .v2-hero-meta span{background:#fff!important;border-color:#EDE9FE!important;border-radius:999px!important}
 .v2-exam-card{border-radius:30px!important;border:0!important;color:#fff!important;
-  background:linear-gradient(150deg,var(--sc),color-mix(in srgb,var(--sc) 55%,#7C3AED))!important;
+  background:linear-gradient(var(--v2-exam-angle),var(--sc),color-mix(in srgb,var(--sc) var(--v2-exam-mix-stop),var(--v2-exam-mix)))!important;
   box-shadow:0 30px 54px -30px var(--sc)!important;padding:24px!important}
 .v2-exam-card .v2-kicker{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.4);color:#fff}
 .v2-exam-days{color:#fff;font-size:38px}
