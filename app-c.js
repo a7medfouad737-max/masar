@@ -2770,7 +2770,7 @@ document.addEventListener('click', function (e) {
     var list = ['#nh-dock', '.v2-dock', '#dock'];
     for (var i = 0; i < list.length; i++) {
       var e = document.querySelector(list[i]);
-      if (e && e.offsetParent !== null && getComputedStyle(e).display !== 'none') return e;
+      if (e && getComputedStyle(e).display !== 'none') return e;
     }
     return null;
   }
