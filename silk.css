@@ -1317,3 +1317,18 @@ html[data-look="nabd"] .lv .dsteps li{
 /* أيقونة الزر جوه الشريط: SVG خطي زي باقي عناصر التنقل */
 .ask-fab.ask-fab.ask-fab.in-dock svg{display:inline-block!important;width:20px!important;height:20px!important;stroke-width:1.9!important;stroke:currentColor!important;fill:none!important}
 .ask-fab.ask-fab.ask-fab.in-dock{border-radius:16px!important}
+
+/* التوست/الإشعار: شريط في تدفق الصفحة، مش عايم فوق المحتوى */
+.s6-toast.in-flow{
+  position:static!important;inset:auto!important;transform:none!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;
+  width:100%!important;box-sizing:border-box!important;align-self:stretch!important;flex:0 0 auto!important;
+  margin:10px 0 0!important;padding:10px 14px!important;max-width:none!important;
+  border-radius:var(--silk-r-sm)!important;background:var(--silk-surface)!important;
+  border:1px solid #DFD8FF!important;box-shadow:none!important;color:var(--silk-ink)!important;
+  font-size:13px!important;line-height:1.6!important;
+}
+.s6-toast.in-flow .s6-toast-x{
+  flex:none;width:32px;height:32px;border:0;background:transparent;color:inherit;
+  font-size:20px;line-height:1;cursor:pointer;border-radius:10px;
+}

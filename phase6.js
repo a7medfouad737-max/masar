@@ -37,11 +37,17 @@
   const AR_DAYS = ['الأحد', 'الاتنين', 'التلاتا', 'الأربعا', 'الخميس', 'الجمعة', 'السبت'];
 
   function toast(msg) {
+    /* شريط في تدفق الصفحة تحت الهيدر — مش عايم فوق المحتوى، وبيتقفل */
     const d = document.createElement('div');
-    d.className = 's6-toast'; d.textContent = msg;
-    document.documentElement.appendChild(d);
-    setTimeout(() => d.classList.add('out'), 4000);
-    setTimeout(() => d.remove(), 5000);
+    d.className = 's6-toast in-flow';
+    const t = document.createElement('span'); t.textContent = msg;
+    const x = document.createElement('button');
+    x.type = 'button'; x.className = 's6-toast-x'; x.setAttribute('aria-label', 'إغلاق'); x.textContent = '×';
+    x.onclick = function () { d.remove(); };
+    d.appendChild(t); d.appendChild(x);
+    const host = document.querySelector('.v2-main, main, .wrap') || document.body;
+    host.insertBefore(d, host.firstChild);
+    setTimeout(function () { if (d.parentNode) d.remove(); }, 7000);
   }
 
   /* ---------- ١٤) لون المادة في كل الصفحات ---------- */
