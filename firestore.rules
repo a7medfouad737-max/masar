@@ -91,11 +91,6 @@ service cloud.firestore {
        pub = {done, subj, full, perfect, streak}: الشارات وتقدّم كل مادة لصفحة البروفايل العامة. */
     match /board/{uid} {
       allow read: if signedIn();
-      /* بيانات الأدمن بس (آخر ظهور وغيره): مقفولة على الأدمن.
-         المتصدرين والمسابقات مش بيقروا من هنا، فمفيش حاجة بتتكسر. */
-      match /private/{doc} {
-        allow read, write: if isAdmin();
-      }
       allow create, update: if (isSelf(uid) || isAdmin())
         && request.resource.data.keys().hasOnly(
              ['name','points','lectures','quizzes','weekKey','weekLec','weekQuiz','weekQuizN','weekDays',
