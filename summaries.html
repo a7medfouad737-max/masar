@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الملخصات الصوتية · مسار</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#F8F7FF">
+<meta name="color-scheme" content="light only">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=96">
+<link rel="stylesheet" href="styles-c.css?v=106">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap">
+<link rel="stylesheet" href="styles-nabd.css?v=24">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Rubik:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="nabd-chrome.css?v=2">
+<link rel="stylesheet" href="styles-nabd-shell.css?v=1">
+<link rel="stylesheet" href="styles-ask-label.css?v=3">
+<link rel="stylesheet" href="silk-fonts.css?v=1">
+<link rel="stylesheet" href="silk.css?v=84">
+<link rel="stylesheet" href="masar-redesign.css?v=12">
+<script src="errlog.js?v=1"></script>
+<script src="looks.js?v=4"></script>
+<script src="prefs.js?v=2"></script>
+<script src="silk.js?v=40" defer></script>
+<script src="masar-redesign.js?v=12" defer></script>
+<style>
+/* الملخصات الصوتية — «بنفسج حريري»: بنفسجي الموقع + تركوازي، مفيش ذهبي */
+body[data-page="summaries"]{background-color:#F8F7FF;background-image:
+  repeating-linear-gradient(115deg,rgba(44,55,144,.028) 0 2px,transparent 2px 9px),
+  radial-gradient(120% 60% at 100% 0%,rgba(183,168,255,.22) 0%,rgba(183,168,255,0) 60%)}
+.sm-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 12px}
+.sm-top b{font-size:17px;font-weight:900;color:#221D4D}
+.sm-top a{font-size:12.5px;font-weight:800;color:#2C3790;text-decoration:none;background:#fff;
+  border:1px solid #E7E5F2;border-radius:999px;padding:8px 14px;white-space:nowrap}
+.sm-subs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 20px),transparent 100%);
+          mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 20px),transparent 100%)}
+.sm-subs::-webkit-scrollbar{display:none}
+.sm-subs a{flex:none;text-decoration:none;font-size:12.5px;font-weight:800;color:#4A4470;background:#fff;
+  border:1px solid #E7E5F2;border-radius:999px;padding:9px 15px;white-space:nowrap}
+.sm-subs a.on{background:linear-gradient(140deg,#2C3790,#454BD1);color:#fff;border-color:transparent}
+.sm-row,.sm-card,.sm-row.sk-subj,.sm-card.sk-subj{
+  background:#fff!important;background-image:none!important;border:1px solid #E7E5F2!important}
+.sm-aulbl{font-size:11px;font-weight:900;color:#6B6784;margin:2px 2px 4px}
+.sm-sec{margin:0 0 18px}
+.sm-sech{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 8px}
+.sm-sech a{font-size:14px;font-weight:900;color:#221D4D;text-decoration:none}
+.sm-sech span{font-size:11px;font-weight:800;color:#6B6784;background:#fff;border:1px solid #E7E5F2;
+  border-radius:999px;padding:4px 10px}
+.sm-row{background:#fff;border:1px solid #E7E5F2;border-radius:16px;padding:11px 12px;margin:0 0 8px;
+  box-shadow:0 8px 20px -18px rgba(43,46,143,.5)}
+.sm-rowt{font-size:12.5px;font-weight:800;color:#3A3A5E;line-height:1.6;margin:0 0 6px}
+.sm-row .sm-au{margin:0;height:38px}
+.sm-none{background:#fff;border:1px dashed #DCD7F0;border-radius:18px;padding:22px 16px;text-align:center}
+.sm-none b{display:block;font-size:14px;font-weight:900;color:#221D4D;margin-bottom:6px}
+.sm-none p{font-size:12.5px;font-weight:700;color:#6B6784;line-height:1.9;margin:0}
+.sm-noau{font-size:12.5px;font-weight:700;color:#6B6784;background:#F4F2FF;border-radius:12px;
+  padding:10px 12px;margin:0 0 10px}
+.sm-lead{font-size:13px;font-weight:700;color:#6B6784;line-height:1.9;margin:0 2px 14px}
+.sm-card{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:16px 15px;
+  margin:0 0 14px;box-shadow:0 10px 26px -20px rgba(43,46,143,.45)}
+.sm-h{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sm-n{flex:none;width:30px;height:30px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#EEF0FF,#E7F5F0);color:#2C3790;font-size:13px;font-weight:900}
+.sm-t{font-size:15px;font-weight:900;color:#221D4D;margin:0;line-height:1.5}
+.sm-au{width:100%;height:40px;margin:2px 0 10px;border-radius:12px}
+.sm-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.sm-l li{font-size:13.5px;font-weight:600;color:#3A3A5E;line-height:1.95;padding-inline-start:14px;
+  position:relative}
+.sm-l li::before{content:"";position:absolute;inset-inline-start:0;top:11px;width:6px;height:6px;
+  border-radius:50%;background:#0B8A74}
+.sm-l b{display:block;font-weight:900;color:#221D4D;direction:ltr;text-align:start}
+.sm-l i{display:block;font-style:normal;font-weight:700;color:#6B6784;direction:rtl}
+.sm-go{display:inline-block;margin-top:12px;text-decoration:none;font-size:13px;font-weight:900;
+  color:#fff;background:linear-gradient(140deg,#2C3790,#454BD1);border-radius:13px;padding:11px 16px}
+</style>
+</head>
+<body data-page="summaries">
+<div class="bgfx" aria-hidden="true"><i></i><i></i><b></b><b></b><b></b><b></b></div>
+<main class="wrap">
+  <div class="sm-top">
+    <b id="smTitle">الملخصات الصوتية</b>
+    <a id="smBack" href="index.html">رجوع</a>
+  </div>
+  <div class="sm-subs" id="smSubs"></div>
+  <p class="sm-lead" id="smLead">…</p>
+  <div id="sumHost"></div>
+</main>
+<script src="data.js?v=104"></script>
+<script src="summaries-data.js?v=9"></script>
+<script src="summaries.js?v=8"></script>
+<script src="nabd-chrome.js?v=14" defer></script>
+</body>
+</html>

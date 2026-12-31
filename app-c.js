@@ -612,7 +612,7 @@
   function emptyHTML(msg, actions) {
     const acts = actions || [
       { href: 'index.html', label: 'ارجع للرئيسية' },
-      { href: 'subjects.html', label: 'شوف كل المواد' }
+      { href: 'catalog.html', label: 'شوف كل المواد' }
     ];
     return `<div class="empty-state">${msg}<div class="empty-acts">` +
       acts.map(a => `<a class="empty-btn" href="${a.href}">${a.label}</a>`).join('') + `</div></div>`;
