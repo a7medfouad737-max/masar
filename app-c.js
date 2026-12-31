@@ -2650,7 +2650,7 @@ document.addEventListener('click', function (e) {
     + 'background:transparent!important;color:#9A95BC!important;border:0!important;box-shadow:none!important;padding:0!important;'
     + 'border-radius:0!important;font:inherit!important;flex:1 1 0!important;min-width:0!important;display:flex!important;'
     + 'flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;'
-    + 'min-height:48px!important;font-size:10.5px!important;font-weight:600!important;line-height:1.1!important}'
+    + 'min-height:48px!important;font-size:11px!important;font-weight:800!important;line-height:1.1!important;color:var(--v2-muted,#9A95BC)!important;padding:7px 2px!important;border-radius:16px!important}'
     + '.ask-fab.in-dock b{font-size:18px!important;line-height:1!important}'
     + '.ask-sheet{position:fixed;inset:0;z-index:300;display:none;background:rgba(21,21,21,.45)}'
     + '.ask-sheet.on{display:block}'
@@ -2766,9 +2766,18 @@ document.addEventListener('click', function (e) {
   }
 
   // الزر «اسأل مسار» جوه البار السفلي — صفر تغطية للمحتوى
+  function dockEl() {
+    var list = ['#nh-dock', '.v2-dock', '#dock'];
+    for (var i = 0; i < list.length; i++) {
+      var e = document.querySelector(list[i]);
+      if (e && e.offsetParent !== null && getComputedStyle(e).display !== 'none') return e;
+    }
+    return null;
+  }
+
   function placeInDock() {
     var b = document.querySelector('.ask-fab');
-    var d = document.getElementById('nh-dock');
+    var d = dockEl();
     if (!b || !d) return false;
     if (b.parentNode === d) return true;
     var sp = document.getElementById('askSpacer'); if (sp) sp.remove();
