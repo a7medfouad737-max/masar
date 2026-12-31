@@ -15,7 +15,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
   ],
   stations: [
     {
-      id: 's1', title: 'Slope', titleAr: 'الميل', min: 4,
+      id: 's1', title: 'Slope', titleAr: 'الميل', min: 4, term: { en: 'Slope', ar: 'الميل' },
       fig: 'm = (y₂ − y₁) / (x₂ − x₁)',
       body: 'The slope is how much y changes for every one step of x. Rise over run, nothing more. A positive slope climbs, a negative slope falls, and a horizontal line has m = 0.',
       bodyAr: 'الميل هو مقدار تغيّر y مع كل خطوة في x. الارتفاع على المسافة، مش أكتر. الميل الموجب بيطلع، السالب بينزل، والخط الأفقي ميله صفر.',
@@ -35,7 +35,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
       exam: 'The exam usually gives the two points in Arabic order and expects the slope, then the equation in the next part. Write the fraction, never a decimal.'
     },
     {
-      id: 's2', title: 'Slope-intercept form', titleAr: 'صورة الميل والمقطع', min: 4,
+      id: 's2', title: 'Slope-intercept form', titleAr: 'صورة الميل والمقطع', min: 4, term: { en: 'Slope-intercept form', ar: 'صورة الميل والمقطع' },
       fig: 'y = m x + c',
       body: 'Here m is the slope and c is where the line cuts the y-axis. If you can see c, you already have one point: (0, c).',
       bodyAr: 'هنا m هو الميل و c هو مكان قطع الخط لمحور y. لو شفت c يبقى معاك نقطة جاهزة: (0, c).',
@@ -55,7 +55,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
       exam: 'A classic trap: the equation arrives as 3y = 6x + 9. Divide everything by 3 first, then read m.'
     },
     {
-      id: 's3', title: 'Point-slope form', titleAr: 'صورة النقطة والميل', min: 4,
+      id: 's3', title: 'Point-slope form', titleAr: 'صورة النقطة والميل', min: 4, term: { en: 'Point-slope form', ar: 'صورة النقطة والميل' },
       fig: 'y − y₁ = m (x − x₁)',
       body: 'Use this when you have one point and the slope. It is the fastest route from words to an equation, and you can always tidy it into y = mx + c afterwards.',
       bodyAr: 'استخدمها لما يكون معاك نقطة وميل. أسرع طريق من الكلام لمعادلة، وبعدها ترتبها لصورة الميل والمقطع.',
@@ -75,7 +75,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
       exam: 'Sign errors cost the whole mark. y − y₁ with a negative y₁ becomes plus.'
     },
     {
-      id: 's4', title: 'Intercept form', titleAr: 'صورة المقطعین', min: 3,
+      id: 's4', title: 'Intercept form', titleAr: 'صورة المقطعین', min: 3, term: { en: 'Intercept form', ar: 'صورة المقطعين' },
       fig: 'x / a + y / b = 1',
       body: 'a is where the line cuts x and b is where it cuts y. It is the quickest form when the question talks about intercepts or draws a triangle with the axes.',
       bodyAr: 'a مكان قطع الخط لمحور x و b مكان قطعه لمحور y. أسرع صيغة لما السؤال يتكلم عن المقاطع أو مثلث مع المحاور.',
@@ -95,7 +95,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
       exam: 'If the question asks for the area of the triangle with the axes, it is ½ · a · b. Memorise that once.'
     },
     {
-      id: 's5', title: 'Parallel and perpendicular', titleAr: 'المتوازي والمتعامد', min: 4,
+      id: 's5', title: 'Parallel and perpendicular', titleAr: 'المتوازي والمتعامد', min: 4, term: { en: 'Parallel / perpendicular', ar: 'المتوازي والمتعامد' },
       fig: 'm₁ = m₂   |   m₁ · m₂ = −1',
       body: 'Parallel lines share the slope. Perpendicular lines have slopes whose product is minus one, so the second slope is the negative reciprocal of the first.',
       bodyAr: 'المتوازي بيشارك نفس الميل. المتعامد ميله ضرب ميل الأول = سالب واحد، يعني مقلوب بإشارة معاكسة.',
@@ -115,7 +115,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
       exam: 'The exam loves: perpendicular to 2x − 3y = 6. Rearrange first, m = 2/3, then the answer slope is −3/2.'
     },
     {
-      id: 's6', title: 'Distance between two points', titleAr: 'المسافة بين نقطتين', min: 5,
+      id: 's6', title: 'Distance between two points', titleAr: 'المسافة بين نقطتين', min: 5, term: { en: 'Distance formula', ar: 'قانون المسافة' },
       fig: 'd = √((x₂ − x₁)² + (y₂ − y₁)²)',
       body: 'It is Pythagoras wearing a coordinate costume. Square the differences, add, then take the root. Keep the square root until the last step.',
       bodyAr: 'نظرية فيثاغورس في ثوب إحداثيات. ربّع الفروق، اجمع، وخد الجذر. سيب الجذر لآخر خطوة.',

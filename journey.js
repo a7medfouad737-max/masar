@@ -1,4 +1,5 @@
-/* مسار — «رحلة الدرس»: غلاف + محطات + خريطة + تقدّم محفوظ. */
+/* مسار — «رحلة الدرس»: غلاف + محطات + خريطة + تقدّم محفوظ.
+   المحتوى إنجليزي أساسي، وتحته بلوك ترجمة عربي قابل للفتح. */
 (function () {
   'use strict';
   var id = (location.search.match(/[?&]id=([^&]+)/) || [])[1];
@@ -10,6 +11,7 @@
   var MAPKEY = 'masar.journey.map.' + id;
   var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
   var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  var ORD = ['الأولى', 'التانية', 'التالتة', 'الرابعة', 'الخامسة', 'السادسة', 'السابعة', 'التامنة'];
 
   var state = { cur: -1, done: {} };
   try {
@@ -20,36 +22,60 @@
   var mapCollapsed = false;
   try {
     var storedMap = localStorage.getItem(MAPKEY);
-    /* على الموبايل مطويّة افتراضيًا — الخريطة المفتوحة كانت بتاخد الشاشة الأولى كلها */
     mapCollapsed = storedMap === 'closed' || (storedMap === null && isMobile());
   } catch (e) { mapCollapsed = isMobile(); }
+  /* الترجمة: مفتوحة على الديسكتوب، مقفولة على الموبايل */
+  var trOpen = !isMobile();
 
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   function doneCount() { return Object.keys(state.done).length; }
   function pct() {
     var total = J.stations.length + 1;
-    var n = doneCount() + (state.cur >= 0 ? 0 : 0);
-    return Math.min(100, Math.round(n / total * 100));
+    return Math.min(100, Math.round(doneCount() / total * 100));
   }
 
   var root = document.createElement('section');
   root.className = 'jr';
   root.id = 'jr';
 
+  function head() {
+    return '<div class="jr-head">'
+      + '<div class="jr-brand"><span class="jr-logo">م</span>'
+      + '<span class="jr-brand-t"><b>مسار</b><i>AHMED FOUAD</i></span></div>'
+      + '<div class="jr-headprog"><span>أنجزت <b>' + ar(pct()) + '٪</b> من الرحلة</span>'
+      + '<div class="jr-bar"><i style="width:' + pct() + '%"></i></div></div>'
+      + '</div>';
+  }
+
+  function tr(text) {
+    return '<div class="jr-tr' + (trOpen ? ' is-open' : '') + '" data-tr>'
+      + '<button type="button" class="jr-tr-b" data-trtoggle>'
+      + '<span class="jr-tr-i">ع</span><span class="jr-tr-t">ترجمة <i>— الترجمة بالعربي</i></span>'
+      + '<span class="jr-tr-x">▾</span></button>'
+      + '<div class="jr-tr-body"><p>' + esc(text) + '</p></div></div>';
+  }
+
   function cover() {
     return '<div class="jr-cover">'
-      + '<h1>' + esc(J.title) + '</h1>'
-      + '<div class="ar">' + esc(J.titleAr) + '</div>'
+      + '<div class="jr-kicker">رحلة درس · رياضيات ١</div>'
+      + '<h1>' + esc(J.titleAr) + '</h1>'
+      + '<div class="jr-en-title">' + esc(J.title) + '</div>'
       + '<p class="jr-p">' + esc(J.intro) + '</p>'
-      + '<p class="jr-p-ar">' + esc(J.introAr) + '</p>'
+      + tr(J.introAr)
       + '<div class="jr-chips">'
       + '<span class="jr-chip">⏱ ' + ar(J.minutes) + ' دقيقة</span>'
       + '<span class="jr-chip">🧭 ' + ar(J.stations.length) + ' محطات</span>'
       + '<span class="jr-chip">✓ ' + ar(J.stations.length + J.quiz.length) + ' سؤال تثبيت</span>'
+      + '<span class="jr-chip">🌐 الشرح إنجليزي + ترجمة عربي</span>'
       + '</div>'
       + '<div class="jr-outcomes"><b>بعد الرحلة دي هتقدر…</b><ul>'
       + J.outcomes.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('')
       + '</ul></div>'
+      + '<div class="jr-langkey"><b>مفتاح اللغة</b>'
+      + '<div class="row"><span class="k full">عربي كامل</span>'
+      + '<span class="d">العناوين، وأسئلة وقفة التثبيت، ونصيحة الامتحان.</span></div>'
+      + '<div class="row"><span class="k mix">إنجليزي + ترجمة عربي</span>'
+      + '<span class="d">الشرح والأمثلة إنجليزي، وتحته بلوك ترجمة تقدر تفتحه أو تقفله.</span></div></div>'
       + '<button type="button" class="jr-start" id="jrStart">يلا نبدأ الرحلة ←</button>'
       + '</div>';
   }
@@ -59,20 +85,23 @@
       var cls = (state.cur === i ? 'on ' : '') + (state.done[s.id] ? 'done' : '');
       return '<li class="' + cls.trim() + '"><button type="button" data-go="' + i + '">'
         + '<span class="n">' + (state.done[s.id] ? '✓' : ar(i + 1)) + '</span>'
-        + '<span class="nm">' + esc(s.title) + '</span>'
+        + '<span class="nm"><b>' + esc(s.titleAr) + '</b><i>' + esc(s.title) + '</i></span>'
         + '<span class="mn">' + ar(s.min) + 'د</span></button></li>';
     }).join('');
     var sumCls = state.cur === J.stations.length ? 'on' : '';
     items += '<li class="' + sumCls + '"><button type="button" data-go="' + J.stations.length + '">'
-      + '<span class="n">★</span><span class="nm">الخلاصة والمراجعة</span></button></li>';
+      + '<span class="n">★</span><span class="nm"><b>الخلاصة والمراجعة</b><i>Summary &amp; quiz</i></span></button></li>';
     return '<aside class="jr-map' + (mapCollapsed && isMobile() ? ' is-collapsed' : '') + '" id="jrMap">'
       + '<div class="jr-map-h"><span>خريطة الرحلة</span>'
       + '<span class="jr-map-sub" id="jrMapSub">' + ar(Math.max(1, state.cur + 1)) + ' من ' + ar(J.stations.length + 1) + ' · أنجزت ' + ar(pct()) + '٪</span>'
       + '<button type="button" id="jrMapToggle" aria-label="فتح أو قفل خريطة الرحلة">' + (mapCollapsed ? '▾' : '▴') + '</button></div>'
       + '<ul class="jr-map-list" id="jrMapList">' + items + '</ul>'
-      + '<div class="jr-key"><span><i style="background:#3B2EA8"></i>تعريف</span>'
+      + '<button type="button" class="jr-alltr" id="jrAllTr">' + (trOpen ? 'إخفاء كل الترجمات' : 'إظهار كل الترجمات') + '</button>'
+      + '<div class="jr-key">'
+      + '<span><i style="background:#4B3BD6"></i>تعريف</span>'
       + '<span><i style="background:#0A7A66"></i>مثال وتطبيق</span>'
-      + '<span><i style="background:#A63A1C"></i>فخ في الامتحان</span></div>'
+      + '<span><i style="background:#A63A1C"></i>فخ في الامتحان</span>'
+      + '<span><i style="background:#7A2E9E"></i>مصطلح إنجليزي مهم</span></div>'
       + '</aside>';
   }
 
@@ -82,21 +111,28 @@
       return '<button type="button" class="jr-opt" data-opt="' + k + '"><bdi>' + esc(o) + '</bdi></button>';
     }).join('');
     var steps = s.example.steps.map(function (st, k) {
-      return '<div class="jr-step"><button type="button" data-step="' + k + '">' + esc(st.q) + '</button>'
+      return '<div class="jr-step"><button type="button" data-step="' + k + '"><bdi dir="ltr">' + esc(st.q) + '</bdi></button>'
         + '<div class="sol"><bdi dir="ltr">' + esc(st.a) + '</bdi></div></div>';
     }).join('');
     return '<div class="jr-station">'
       + '<div class="jr-st-h"><span class="jr-st-n">' + ar(i + 1) + '</span>'
-      + '<div><h2>' + esc(s.title) + '</h2><div class="ar">' + esc(s.titleAr) + '</div></div></div>'
+      + '<div><div class="jr-st-k">المحطة ' + (ORD[i] || ar(i + 1)) + '</div>'
+      + '<h2>' + esc(s.titleAr) + '</h2><div class="jr-en">' + esc(s.title) + '</div></div>'
+      + '<span class="jr-min">' + ar(s.min) + ' د</span></div>'
       + '<div class="jr-fig"><bdi dir="ltr">' + esc(s.fig) + '</bdi></div>'
-      + '<span class="jr-tag def">تعريف</span>'
+      + '<div class="jr-tags"><span class="jr-tag def">تعريف</span>'
+      + '<span class="jr-tag term">مصطلح إنجليزي مهم</span></div>'
       + '<p class="jr-p">' + esc(s.body) + '</p>'
-      + '<p class="jr-p-ar">' + esc(s.bodyAr) + '</p>'
-      + '<div class="jr-check" data-ans="' + s.check.answer + '"><b>وقفة تثبيت · ' + esc(s.check.q) + '</b>'
+      + tr(s.bodyAr)
+      + (s.term ? '<div class="jr-term"><span class="q">مصطلح إنجليزي مهم</span>'
+        + '<bdi dir="ltr" class="en">' + esc(s.term.en) + '</bdi>'
+        + '<span class="ar">' + esc(s.term.ar) + '</span></div>' : '')
+      + '<div class="jr-check" data-ans="' + s.check.answer + '"><b>وقفة تثبيت</b>'
+      + '<div class="jr-q-en" dir="ltr">' + esc(s.check.q) + '</div>'
       + opts + '<div class="jr-why">' + esc(s.check.why) + '</div></div>'
-      + '<span class="jr-tag ex">مثال وتطبيق</span>'
+      + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
       + '<div class="jr-ex"><b>' + esc(s.example.title) + '</b>' + steps + '</div>'
-      + '<span class="jr-tag trap">فخ في الامتحان</span>'
+      + '<div class="jr-tags"><span class="jr-tag trap">فخ في الامتحان</span></div>'
       + '<div class="jr-exam"><b>خيالك في الامتحان</b>' + esc(s.exam) + '</div>'
       + '<div class="jr-nav"><button type="button" data-nav="prev">→ السابق</button>'
       + '<button type="button" class="pri" data-nav="next">' + (i === J.stations.length - 1 ? 'الخلاصة والمراجعة ←' : 'المحطة اللي بعدها ←') + '</button></div>'
@@ -121,10 +157,8 @@
     if (state.cur < 0) body = cover();
     else if (state.cur >= J.stations.length) body = summaryHTML();
     else body = stationHTML(state.cur);
-    var top = state.cur < 0 ? '' :
-      '<div class="jr-top"><div class="t"><span>رحلة: ' + esc(J.title) + '</span><b>أنجزت ' + ar(pct()) + '٪ من الرحلة</b></div>'
-      + '<div class="jr-bar"><i style="width:' + pct() + '%"></i></div></div>';
-    root.innerHTML = top + '<div class="jr-body' + (state.cur < 0 ? ' no-map' : '') + '">' + (state.cur < 0 ? '' : mapHTML()) + '<div class="jr-main">' + body + '</div></div>';
+    root.innerHTML = head() + '<div class="jr-body' + (state.cur < 0 ? ' no-map' : '') + '">'
+      + (state.cur < 0 ? '' : mapHTML()) + '<div class="jr-main">' + body + '</div></div>';
     wire();
     if (scroll) {
       var y = root.getBoundingClientRect().top + window.scrollY - 70;
@@ -145,11 +179,33 @@
       tg.textContent = col ? '▾' : '▴';
     };
 
+    var all = root.querySelector('#jrAllTr');
+    if (all) all.onclick = function () {
+      var boxes = root.querySelectorAll('[data-tr]');
+      var anyClosed = false;
+      boxes.forEach(function (b) { if (!b.classList.contains('is-open')) anyClosed = true; });
+      trOpen = anyClosed;
+      boxes.forEach(function (b) { b.classList.toggle('is-open', trOpen); });
+      all.textContent = trOpen ? 'إخفاء كل الترجمات' : 'إظهار كل الترجمات';
+    };
+
+    root.querySelectorAll('[data-trtoggle]').forEach(function (b) {
+      b.onclick = function () {
+        var box = b.closest('[data-tr]');
+        box.classList.toggle('is-open');
+        var allb = root.querySelector('#jrAllTr');
+        if (allb) {
+          var anyClosed = false;
+          root.querySelectorAll('[data-tr]').forEach(function (x) { if (!x.classList.contains('is-open')) anyClosed = true; });
+          allb.textContent = anyClosed ? 'إظهار كل الترجمات' : 'إخفاء كل الترجمات';
+        }
+      };
+    });
+
     root.querySelectorAll('[data-go]').forEach(function (b) {
       b.onclick = function () {
         var i = +b.getAttribute('data-go');
         state.cur = i;
-        /* كل المحطات اللي قبل اللي رحتها بتتحسب خلصت */
         for (var k = 0; k < Math.min(i, J.stations.length); k++) state.done[J.stations[k].id] = 1;
         save(); render(true);
       };

@@ -120,3 +120,88 @@ body.journey-on[data-page="lesson"] .wrap{grid-template-columns:minmax(0,1fr)!im
 body.journey-on #lside,body.journey-on #lsideOpen{display:none!important}
 .jr-body.no-map{grid-template-columns:minmax(0,1fr)!important}
 .jr-opt bdi,.jr-fig bdi{unicode-bidi:isolate}
+
+/* ===== v3 — نموذج Muse: هيدر مسار + ترجمة قابلة للفتح + خريطة عربي/إنجليزي ===== */
+.jr-head{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:rgba(251,250,255,.96);backdrop-filter:blur(8px);border:1px solid var(--jr-line);border-radius:16px;
+  padding:9px 12px;margin:0 0 14px}
+.jr-brand{display:flex;align-items:center;gap:9px;min-width:0}
+.jr-logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#8B7BF5,#4B3BD6);color:#fff;
+  display:grid;place-items:center;font-weight:900;font-size:16px;flex:none}
+.jr-brand-t{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.jr-brand-t b{font-size:14px;font-weight:900}
+.jr-brand-t i{font-style:normal;font-size:9.5px;letter-spacing:.08em;color:var(--jr-soft);font-weight:800}
+.jr-headprog{display:flex;flex-direction:column;gap:5px;flex:1;max-width:180px}
+.jr-headprog>span{font-size:11px;font-weight:800;color:var(--jr-soft);text-align:left}
+.jr-headprog>span b{color:var(--jr-brand)}
+.jr-head .jr-bar{height:6px}
+
+/* الغلاف */
+.jr-kicker{font-size:11px;font-weight:900;letter-spacing:.02em;color:#6B5CE0;margin:0 0 8px}
+.jr-cover h1{font-size:25px}
+.jr-en-title{font-size:15px;font-weight:800;color:#4A4468;direction:ltr;text-align:right;margin:0 0 12px}
+.jr-cover p.jr-p{color:#3A3560}
+
+/* بلوك الترجمة */
+.jr-tr{margin:8px 0 12px;border:1px dashed #DCD5F5;border-radius:12px;background:#FCFBFF;overflow:hidden}
+.jr-tr-b{width:100%;display:flex;align-items:center;gap:8px;background:transparent;border:0;padding:9px 12px;
+  font-family:'Cairo',sans-serif;font-size:12px;font-weight:800;color:#4B3BD6;cursor:pointer;text-align:right;min-height:40px}
+.jr-tr-i{width:20px;height:20px;border-radius:6px;background:#EEE9FF;display:grid;place-items:center;font-size:11px;flex:none}
+.jr-tr-t i{font-style:normal;color:var(--jr-soft);font-weight:700}
+.jr-tr-x{margin-inline-start:auto;transition:transform .2s;font-size:11px}
+.jr-tr.is-open .jr-tr-x{transform:rotate(180deg)}
+.jr-tr-body{display:none;padding:0 12px 11px}
+.jr-tr.is-open .jr-tr-body{display:block}
+.jr-tr-body p{margin:0;font-size:13.5px;line-height:1.9;color:#4A4468}
+
+/* مفتاح اللغة */
+.jr-langkey{background:#fff;border:1px solid var(--jr-line);border-radius:16px;padding:12px 14px;margin:0 0 16px}
+.jr-langkey>b{display:block;font-size:13px;margin-bottom:9px}
+.jr-langkey .row{display:flex;align-items:flex-start;gap:9px;padding:7px 0;border-top:1px dashed #EFEBFB}
+.jr-langkey .row:first-of-type{border-top:0}
+.jr-langkey .k{flex:none;font-size:11px;font-weight:900;border-radius:999px;padding:5px 9px}
+.jr-langkey .k.full{background:#EEE9FF;color:#4B3BD6}
+.jr-langkey .k.mix{background:#E6F6F1;color:#0A7A66}
+.jr-langkey .d{font-size:12.5px;line-height:1.7;color:var(--jr-soft)}
+
+/* المحطة */
+.jr-st-h{display:flex;align-items:flex-start;gap:10px;margin:0 0 12px}
+.jr-st-n{width:34px;height:34px;border-radius:11px;background:#EEE9FF;color:#4B3BD6;display:grid;place-items:center;
+  font-weight:900;font-size:14px;flex:none}
+.jr-st-k{font-size:11px;font-weight:900;color:#6B5CE0;margin:0 0 2px}
+.jr-st-h h2{font-size:21px;margin:0 0 3px}
+.jr-st-h .jr-en{font-size:12.5px;font-weight:800;color:var(--jr-soft);direction:ltr;text-align:right}
+.jr-min{margin-inline-start:auto;flex:none;font-size:11px;font-weight:900;color:#4B3BD6;background:#F4F1FF;
+  border-radius:999px;padding:5px 9px}
+
+/* وسوم */
+.jr-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.jr-tag{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:900;border-radius:999px;padding:5px 10px}
+.jr-tag.def{background:#EEE9FF;color:#4B3BD6}
+.jr-tag.ex{background:#E6F6F1;color:#0A7A66}
+.jr-tag.trap{background:#FDEDE7;color:#A63A1C}
+.jr-tag.term{background:#F4E8FA;color:#7A2E9E}
+
+/* صندوق المصطلح */
+.jr-term{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#FBF6FE;border:1px solid #EEDDF7;
+  border-radius:12px;padding:10px 12px;margin:0 0 12px}
+.jr-term .q{font-size:10.5px;font-weight:900;color:#7A2E9E;background:#F4E8FA;border-radius:999px;padding:4px 8px}
+.jr-term .en{font-size:14px;font-weight:900;color:#3A2A55}
+.jr-term .ar{font-size:12.5px;font-weight:800;color:#5B5578}
+
+/* الخريطة */
+.jr-map-list li .nm{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.jr-map-list li .nm b{font-size:12.5px;font-weight:900}
+.jr-map-list li .nm i{font-style:normal;font-size:10px;font-weight:700;color:#8C86A6;direction:ltr;text-align:right}
+.jr-map-list li.on .nm i{color:#6B5CE0}
+.jr-map-list li.on button{background:#F4F1FF}
+.jr-map-list li.done .n{background:#0A7A66;color:#fff}
+.jr-alltr{width:100%;margin:10px 0 0;background:#F4F1FF;border:1px solid #E2DBFB;color:#4B3BD6;
+  border-radius:10px;padding:9px 10px;font-family:'Cairo',sans-serif;font-size:12px;font-weight:900;cursor:pointer;min-height:40px}
+.jr-key{flex-wrap:wrap}
+/* الشرح الإنجليزي: سطر إنجليزي من الشمال، والترجمة تحته من اليمين */
+.jr .jr-p{direction:ltr;text-align:left}
+.jr-cover p.jr-p{margin:0 0 4px}
+.jr-q-en{direction:ltr;text-align:left;font-size:14px;font-weight:800;color:#221F3B;margin:0 0 8px}
+.jr-check>b{display:block;font-size:12px;font-weight:900;color:#4B3BD6;margin:0 0 4px}
+.jr-step>button{display:block;width:100%;text-align:left;direction:ltr}
