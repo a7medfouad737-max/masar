@@ -38,10 +38,12 @@ function shell(inner, { counter = '', crumb = '' } = {}) {
 /* صفحة الغلاف */
 pages.push(shell(`
   <div class="cover">
-    <span class="cv-k">الكيمياء · أسئلة</span>
-    <h1 class="cv-h">Answer Reef</h1>
-    <p class="cv-sub">كل أسئلة الشيت محلولة — سؤال في صفحة، الاختيارات إنجليزي وتحتها عربي، والإجابة والسبب على نفس الصفحة.</p>
-    <p class="cv-sub ar">كل أسئلة الشيت محلولة من شرح الأربع سكاشن — سؤال في صفحة، والاختيارات إنجليزي وتحتها عربي، والإجابة والسبب على نفس الصفحة.</p>
+    <div class="cv-top">
+      <span class="cv-k">الكيمياء · أسئلة</span>
+      <h1 class="cv-h">Answer Reef</h1>
+      <p class="cv-sub">كل أسئلة الشيت محلولة — سؤال في صفحة، الاختيارات إنجليزي وتحتها عربي، والإجابة والسبب على نفس الصفحة.</p>
+      <p class="cv-sub ar">كل أسئلة الشيت محلولة من شرح الأربع سكاشن — سؤال في صفحة، والاختيارات إنجليزي وتحتها عربي، والإجابة والسبب على نفس الصفحة.</p>
+    </div>
     <div class="cv-stats">
       <div class="st"><b>${quiz.length}</b><span>سؤال</span></div>
       <div class="st"><b>${SECTIONS.length}</b><span>أقسام</span></div>
@@ -81,11 +83,14 @@ quiz.forEach((q, i) => {
     </div>
     <div class="band a">
       <div class="lab"><span class="lb">ANSWER</span><span class="lb-ar">الإجابة الصحيحة</span><span class="ic ok">✓</span></div>
-      <p class="ans" dir="ltr">${correct}) ${esc(q.opts[q.a])}</p>
-      <p class="ans-ar">${correctAr}) ${esc((q.optAr || [])[q.a] || '')}</p>
+      <p class="ans"><bdi dir="ltr">${correct}) ${esc(q.opts[q.a])}</bdi> · ${correctAr}) ${esc((q.optAr || [])[q.a] || '')}</p>
+    </div>
+    <div class="band w">
+      <div class="lab"><span class="lb">WHY</span><span class="lb-ar">السبب</span><span class="ic">!</span></div>
       <p class="en why">${esc(q.ex)}</p>
       <p class="ar why">${esc(q.exAr)}</p>
-    </div>`, { counter: { n: n, text: `سؤال ${n} من ${quiz.length}` }, crumb: 'أسئلة الكيمياء · ' + sec.ar }));
+    </div>
+`, { counter: { n: n, text: `سؤال ${n} من ${quiz.length}` }, crumb: 'أسئلة الكيمياء · ' + sec.ar }));
 });
 
 const GLOSSARY = [
@@ -127,34 +132,34 @@ html,body{margin:0;padding:0;background:#FCFAF5;font-family:'Alexandria','Tajawa
 .dia{width:6px;height:6px;background:#C9962B;transform:rotate(45deg);display:inline-block;margin-inline-start:6px}
 .counter{position:absolute;top:21mm;inset-inline-start:12mm;display:flex;align-items:center;gap:7px;background:#FBF8F1;border:1px solid #EDE6D6;border-radius:999px;padding:3px 12px 3px 3px;font-size:10.5px;color:#5B5748}
 .cnum{width:7mm;height:7mm;border-radius:50%;background:#F3E4C4;border:1px solid #D9B96A;display:flex;align-items:center;justify-content:center;font-weight:800;color:#7A5A12;font-size:11px}
-.body{padding:26mm 12mm 13mm;height:calc(297mm - 17mm);display:flex;flex-direction:column}
-.band{background:#fff;border:1px solid #EDE6D6;border-radius:3px;padding:12px 14px 14px;margin-bottom:7mm;position:relative;display:flex;flex-direction:column;justify-content:center}
-.band.q{flex:1.05}
-.band.g{flex:1.15}
-.band.a{flex:1.35;margin-bottom:0}
+.body{padding:24mm 12mm 6mm;height:calc(297mm - 17mm - 11mm);display:flex;flex-direction:column;justify-content:space-evenly}
+.band{background:#fff;border:1px solid #EDE6D6;border-radius:3px;padding:24px 22px 26px;margin-bottom:7mm;position:relative;display:flex;flex-direction:column;justify-content:center;margin-bottom:0}
+
 .band:before{content:"";position:absolute;top:0;bottom:0;inset-inline-end:0;width:3px;background:#D9B96A}
 .band.a{background:#EDF4EE;border-color:#C6DCC9}
+.band.w{background:#FBF7EE;border-color:#E7DCC4}
+.band.w:before{background:#C9962B}
 .band.a:before{background:#3E7A4E}
 .lab{display:flex;align-items:center;gap:8px;margin-bottom:6px}
-.lb{font-size:8.5px;letter-spacing:1.6px;color:#9A9382;font-weight:700}
-.lb-ar{font-size:9.5px;color:#6B6656;margin-inline-start:auto;font-weight:700}
+.lb{font-size:9px;letter-spacing:1.6px;color:#9A9382;font-weight:700}
+.lb-ar{font-size:10.5px;color:#6B6656;margin-inline-start:auto;font-weight:700}
 .ic{width:5mm;height:5mm;border:1px solid #E2D9C4;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;color:#8A8271}
 .ic.ok{background:#fff;border-color:#3E7A4E;color:#3E7A4E}
-.en{font-size:15.5px;line-height:1.6;margin:0;font-weight:700;color:#1F1F2B;direction:ltr;text-align:left}
-.ar{font-size:13px;line-height:1.85;margin:7px 0 0;color:#4A4738;direction:rtl;text-align:right}
-.opts{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.op{display:flex;align-items:center;gap:10px;font-size:12px;color:#3A382C;padding:5px 0}
-.ol{width:6.5mm;height:6.5mm;border-radius:50%;border:1px solid #E2D9C4;display:flex;align-items:center;justify-content:center;font-size:9px;color:#7A7361;font-weight:700;flex:none}
-.ot b{display:block;font-size:13.5px;font-weight:700}
-.ot i{display:block;font-style:normal;color:#6B6656;font-size:11.5px;margin-top:2px}
-.ans{font-size:17px;font-weight:800;color:#245235;margin:0 0 6px;direction:rtl;text-align:right}
-.why{font-size:14px;margin-top:10px}
-.why.ar{font-size:12.5px;margin-top:4px}
-.cover{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:0}
+.en{font-size:21px;line-height:1.65;margin:0;font-weight:700;color:#1F1F2B;direction:ltr;text-align:left}
+.ar{font-size:16.5px;line-height:1.9;margin:9px 0 0;color:#4A4738;direction:rtl;text-align:right}
+.opts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.op{display:flex;align-items:center;gap:12px;font-size:14px;color:#3A382C;padding:11px 0}
+.ol{width:8mm;height:8mm;border-radius:50%;border:1px solid #E2D9C4;display:flex;align-items:center;justify-content:center;font-size:9px;color:#7A7361;font-weight:700;flex:none}
+.ot b{display:block;font-size:18px;font-weight:700}
+.ot i{display:block;font-style:normal;color:#6B6656;font-size:14.5px;margin-top:3px}
+.ans{font-size:24px;font-weight:800;color:#245235;margin:0 0 8px;direction:rtl;text-align:right}
+.why{font-size:19px;margin-top:12px}
+.why.ar{font-size:15.5px;margin-top:6px}
+.cover{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16mm;padding:0 0 4mm}
 .cv-k{font-size:10px;letter-spacing:2px;color:#9A9382;font-weight:700}
 .cv-h{font-size:34px;margin:6px 0 10px;color:#1B1C2F;font-weight:800}
 .cv-sub{font-size:11.5px;line-height:1.7;color:#4A4738;margin:0 0 4px;max-width:150mm}
-.cv-stats{display:flex;gap:8px;margin:9mm 0}
+.cv-stats{display:flex;gap:8px;margin:0}
 .st{flex:1;background:#fff;border:1px solid #EDE6D6;border-radius:4px;padding:8px 10px;text-align:center}
 .st b{display:block;font-size:20px;color:#1B1C2F}
 .st span{font-size:9.5px;color:#8A8271}
@@ -170,7 +175,7 @@ html,body{margin:0;padding:0;background:#FCFAF5;font-family:'Alexandria','Tajawa
 .dv-ar{font-size:16px;color:#4A4738;margin:0 0 14px}
 .dv-note{font-size:11px;color:#5B5748;margin:0 0 3px;max-width:140mm;margin-inline:auto;line-height:1.6}
 .dv-count{display:inline-flex;align-items:center;gap:8px;margin-top:12mm;background:#fff;border:1px solid #EDE6D6;border-radius:999px;padding:5px 14px;font-size:10.5px;color:#5B5748}
-.gloss{flex:1;display:flex;flex-direction:column;justify-content:center}
+.gloss{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:4mm 0}
 .gl-h{font-size:24px;margin:0 0 4px;color:#1B1C2F}
 .gl-sub{font-size:11px;color:#9A9382;margin:0 0 10px;letter-spacing:1px}
 .gl-note{font-size:11.5px;color:#4A4738;margin:0 0 10mm;line-height:1.7}
