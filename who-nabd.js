@@ -39,16 +39,9 @@
   }
   /* المحاضرات بس — نفس مصدر بيانات المنهج (window.FILES)،
      مش كل مفتاح مكتمل: السكاشن وملفات الأسئلة مش محاضرات. */
-  var LEC_IDS = (function () {
-    try {
-      var F = window.FILES || [], m = {};
-      for (var i = 0; i < F.length; i++) if (F[i].part === 'lectures') m[F[i].id] = 1;
-      return Object.keys(m).length ? m : null;
-    } catch (e) { return null; }
-  })();
   function metrics(prog) {
     var v1 = j(prog['masar.v1']);
-    var dn = v1.done ? Object.keys(v1.done).filter(function (k) { return !LEC_IDS || LEC_IDS[k]; }).length : 0;
+    var dn = window.masarLecturesDone ? window.masarLecturesDone(v1.done) : (v1.done ? Object.keys(v1.done).length : 0);
     var qz = v1.quiz || {}, bs = 0, qn = 0;
     Object.keys(qz).forEach(function (k) { var b = (qz[k] && qz[k].best) || 0; bs += b; if (b > 0) qn++; });
     var dv = v1.visits || v1.days || {};

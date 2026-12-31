@@ -26,7 +26,7 @@
   /* نفس معادلة النقاط اللي في المتصدرين */
   function points(prog) {
     var v1 = j(prog['masar.v1']);
-    var done = v1.done ? Object.keys(v1.done).length : 0;
+    var done = window.masarLecturesDone ? window.masarLecturesDone(v1.done) : (v1.done ? Object.keys(v1.done).length : 0);
     var qq = v1.quiz || {}, best = 0;
     Object.keys(qq).forEach(function (k) { best += (qq[k] && qq[k].best) || 0; });
     var dv = v1.visits || v1.days || {};
@@ -34,7 +34,7 @@
   }
   function counts(prog) {
     var v1 = j(prog['masar.v1']);
-    var done = v1.done ? Object.keys(v1.done) : [];
+    var done = (v1.done ? Object.keys(v1.done) : []).filter(function (k) { return !window.masarIsLecture || window.masarIsLecture(k); });
     var qq = v1.quiz || {};
     return { done: done.length, doneIds: done, quizzes: Object.keys(qq).length, quiz: qq, visits: (v1.visits || v1.days || {}), raw: v1 };
   }

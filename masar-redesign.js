@@ -47,6 +47,30 @@
     } catch (e) { return false; }
   }
 
+  /* مصدر واحد لعدّ المحاضرات المكتملة: المحاضرات بس، مش السكاشن ولا ملفات الأسئلة.
+     بيرجع العدد الخام لو بيانات المنهج مش محمّلة في الصفحة. */
+  var _lecMap = null;
+  function lecMap() {
+    if (_lecMap === null) {
+      _lecMap = {};
+      try {
+        (window.FILES || []).forEach(function (f) { if (f.part === 'lectures') _lecMap[f.id] = 1; });
+      } catch (e) {}
+      if (!Object.keys(_lecMap).length) _lecMap = false;
+    }
+    return _lecMap;
+  }
+  if (!window.masarIsLecture) window.masarIsLecture = function (id) {
+    var m = lecMap();
+    return m === false ? true : !!m[id];
+  };
+  if (!window.masarLecturesDone) window.masarLecturesDone = function (doneObj) {
+    var keys = doneObj ? Object.keys(doneObj) : [];
+    if (!keys.length) return 0;
+    var m = lecMap();
+    if (m === false) return keys.length;
+    return keys.filter(function (k) { return m[k]; }).length;
+  };
   var ICON = {
     home: ic('<path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9.5 21v-6h5v6"/>'),
     book: ic('<path d="M5 4h13a1 1 0 0 1 1 1v15H6a2 2 0 0 1-2-2Z"/><path d="M4 18a2 2 0 0 1 2-2h13"/>'),
@@ -695,9 +719,9 @@
         /* الصياغة بتقرأ «الباقي للمستوى اللي بعده» مش «إجمالي» — عشان ما تتصادمش مع ٤٣ محاضرة */
         var left = Math.max(0, need - done);
         var leftTxt = left === 0 ? 'خلّصت المستوى'
-          : (left === 1 ? 'باقي ملف واحد'
-            : (left === 2 ? 'باقي ملفين'
-              : 'باقي ' + ar(left) + (left <= 10 ? ' ملفات' : ' ملف')));
+          : (left === 1 ? 'باقي محاضرة'
+            : (left === 2 ? 'باقي محاضرتين'
+              : 'باقي ' + ar(left) + (left <= 10 ? ' محاضرات' : ' محاضرة')));
         ava.classList.add('v32-lv');
         /* على الموبايل نص قصير عشان الحبّة ما تلفّش سطرين وتزنق التاريخ */
         var narrow = window.matchMedia && window.matchMedia('(max-width:560px)').matches;
