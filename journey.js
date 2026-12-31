@@ -47,13 +47,14 @@
       + '</div>';
   }
 
-  function tr(text) {
+  function trBox(inner) {
     return '<div class="jr-tr' + (trOpen ? ' is-open' : '') + '" data-tr>'
       + '<button type="button" class="jr-tr-b" data-trtoggle>'
       + '<span class="jr-tr-i">ع</span><span class="jr-tr-t">ترجمة <i>— الترجمة بالعربي</i></span>'
       + '<span class="jr-tr-x">▾</span></button>'
-      + '<div class="jr-tr-body"><p>' + esc(text) + '</p></div></div>';
+      + '<div class="jr-tr-body">' + inner + '</div></div>';
   }
+  function tr(text) { return trBox('<p>' + esc(text) + '</p>'); }
 
   function cover() {
     return '<div class="jr-cover">'
@@ -68,14 +69,18 @@
       + '<span class="jr-chip">✓ ' + ar(J.stations.length + J.quiz.length) + ' سؤال تثبيت</span>'
       + '<span class="jr-chip">🌐 الشرح إنجليزي + ترجمة عربي</span>'
       + '</div>'
-      + '<div class="jr-outcomes"><b>بعد الرحلة دي هتقدر…</b><ul>'
-      + J.outcomes.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('')
+      + '<div class="jr-outcomes"><b>بعد الرحلة دي هتقدر…</b><ul dir="ltr">'
+      + J.outcomes.map(function (o, k) {
+        var a2 = (J.outcomesAr || [])[k];
+        return '<li><span class="jr-li-en">' + esc(o) + '</span>'
+          + (a2 ? '<span class="jr-li-ar">' + esc(a2) + '</span>' : '') + '</li>';
+      }).join('')
       + '</ul></div>'
       + '<div class="jr-langkey"><b>مفتاح اللغة</b>'
-      + '<div class="row"><span class="k full">عربي كامل</span>'
-      + '<span class="d">العناوين، وأسئلة وقفة التثبيت، ونصيحة الامتحان.</span></div>'
       + '<div class="row"><span class="k mix">إنجليزي + ترجمة عربي</span>'
-      + '<span class="d">الشرح والأمثلة إنجليزي، وتحته بلوك ترجمة تقدر تفتحه أو تقفله.</span></div></div>'
+      + '<span class="d">كل حاجة في الرحلة: الشرح، الأمثلة، الأهداف، تنبيهات الامتحان، أسئلة وقفة التثبيت والكويز — إنجليزي أساسي وتحته العربي.</span></div>'
+      + '<div class="row"><span class="k full">عربي كامل</span>'
+      + '<span class="d">الاستثناء الوحيد: مادة الجودة ومادة حقوق الإنسان.</span></div></div>'
       + '<button type="button" class="jr-start" id="jrStart">يلا نبدأ الرحلة ←</button>'
       + '</div>';
   }
@@ -111,15 +116,18 @@
       return '<button type="button" class="jr-opt" data-opt="' + k + '"><bdi>' + esc(o) + '</bdi></button>';
     }).join('');
     var steps = s.example.steps.map(function (st, k) {
-      return '<div class="jr-step"><button type="button" data-step="' + k + '"><bdi dir="ltr">' + esc(st.q) + '</bdi></button>'
-        + '<div class="sol"><bdi dir="ltr">' + esc(st.a) + '</bdi></div></div>';
+      return '<div class="jr-step"><button type="button" data-step="' + k + '">'
+        + '<bdi dir="ltr" class="jr-st-q">' + esc(st.q) + '</bdi>'
+        + (st.qAr ? '<i class="jr-ar">' + esc(st.qAr) + '</i>' : '') + '</button>'
+        + '<div class="sol"><bdi dir="ltr" class="jr-st-a">' + esc(st.a) + '</bdi>'
+        + (st.aAr ? '<i class="jr-ar">' + esc(st.aAr) + '</i>' : '') + '</div></div>';
     }).join('');
     return '<div class="jr-station">'
       + '<div class="jr-st-h"><span class="jr-st-n">' + ar(i + 1) + '</span>'
       + '<div><div class="jr-st-k">المحطة ' + (ORD[i] || ar(i + 1)) + '</div>'
       + '<h2>' + esc(s.titleAr) + '</h2><div class="jr-en">' + esc(s.title) + '</div></div>'
-      + '<span class="jr-min">' + ar(s.min) + ' د</span></div>'
-      + '<div class="jr-fig"><bdi dir="ltr">' + esc(s.fig) + '</bdi></div>'
+      + '</div>'
+      + figureHTML(s)
       + '<div class="jr-tags"><span class="jr-tag def">تعريف</span>'
       + '<span class="jr-tag term">مصطلح إنجليزي مهم</span></div>'
       + '<p class="jr-p">' + esc(s.body) + '</p>'
@@ -131,22 +139,97 @@
       + '<div class="jr-q-en" dir="ltr">' + esc(s.check.q) + '</div>'
       + opts + '<div class="jr-why">' + esc(s.check.why) + '</div></div>'
       + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
-      + '<div class="jr-ex"><b>' + esc(s.example.title) + '</b>' + steps + '</div>'
+      + '<div class="jr-ex"><b><bdi dir="ltr">' + esc(s.example.title) + '</bdi>'
+      + (s.example.titleAr ? '<i class="jr-ar">' + esc(s.example.titleAr) + '</i>' : '') + '</b>' + steps + '</div>'
       + '<div class="jr-tags"><span class="jr-tag trap">فخ في الامتحان</span></div>'
-      + '<div class="jr-exam"><b>خيالك في الامتحان</b>' + esc(s.exam) + '</div>'
+      + '<div class="jr-exam"><b>خيالك في الامتحان</b>'
+      + '<p class="jr-p" dir="ltr">' + esc(s.exam) + '</p>'
+      + (s.examAr ? tr(s.examAr) : '') + '</div>'
       + '<div class="jr-nav"><button type="button" data-nav="prev">→ السابق</button>'
       + '<button type="button" class="pri" data-nav="next">' + (i === J.stations.length - 1 ? 'الخلاصة والمراجعة ←' : 'المحطة اللي بعدها ←') + '</button></div>'
       + '</div>';
   }
 
+
+  /* ---------- صور توضيحية SVG (بدون أي أصل خارجي) ---------- */
+  function grid() {
+    var g = '', i;
+    for (i = 90; i <= 330; i += 30) g += '<line x1="' + i + '" y1="20" x2="' + i + '" y2="170"/>';
+    for (i = 20; i <= 170; i += 30) g += '<line x1="60" y1="' + i + '" x2="340" y2="' + i + '"/>';
+    return g;
+  }
+  function axes() {
+    return '<g stroke="#B9B2D6" stroke-width="1.6" fill="none">'
+      + '<line x1="40" y1="170" x2="344" y2="170" marker-end="url(#jrAh)"/>'
+      + '<line x1="60" y1="192" x2="60" y2="18" marker-end="url(#jrAh)"/></g>'
+      + '<text x="348" y="174" class="jrs-l">x</text>'
+      + '<text x="52" y="16" class="jrs-l">y</text>';
+  }
+  function figureHTML(s) {
+    var k = s.kind || 'slope';
+    var body = '';
+    if (k === 'slope') {
+      body = '<line x1="80" y1="164" x2="320" y2="40" class="jrs-line"/>'
+        + '<path d="M110 150 L290 150 L290 60" class="jrs-dash" fill="none"/>'
+        + '<circle cx="110" cy="150" r="4.5" class="jrs-pt"/><circle cx="290" cy="60" r="4.5" class="jrs-pt"/>'
+        + '<text x="112" y="144" class="jrs-t">A</text><text x="296" y="58" class="jrs-t">B</text>'
+        + '<text x="196" y="166" class="jrs-l">run = x₂ − x₁</text>'
+        + '<text x="296" y="108" class="jrs-l">rise = y₂ − y₁</text>';
+    } else if (k === 'intercept') {
+      body = '<line x1="60" y1="66" x2="330" y2="152" class="jrs-line"/>'
+        + '<circle cx="60" cy="66" r="4.5" class="jrs-pt"/>'
+        + '<text x="40" y="62" class="jrs-t">c</text>'
+        + '<text x="200" y="104" class="jrs-l">y = m x + c</text>'
+        + '<path d="M60 66 L120 66 L120 82" class="jrs-dash" fill="none"/>'
+        + '<text x="126" y="78" class="jrs-l">1 step</text>';
+    } else if (k === 'pointslope') {
+      body = '<line x1="80" y1="158" x2="326" y2="46" class="jrs-line"/>'
+        + '<circle cx="176" cy="118" r="5" class="jrs-pt"/>'
+        + '<text x="184" y="112" class="jrs-t">(x₁, y₁)</text>'
+        + '<path d="M176 118 L266 118 L266 82" class="jrs-dash" fill="none"/>'
+        + '<text x="190" y="134" class="jrs-l">m = rise / run</text>';
+    } else if (k === 'interceptform') {
+      body = '<line x1="60" y1="56" x2="286" y2="170" class="jrs-line"/>'
+        + '<circle cx="60" cy="56" r="4.5" class="jrs-pt"/><circle cx="286" cy="170" r="4.5" class="jrs-pt"/>'
+        + '<text x="42" y="52" class="jrs-t">b</text><text x="290" y="186" class="jrs-t">a</text>'
+        + '<text x="150" y="96" class="jrs-l">x / a + y / b = 1</text>';
+    } else if (k === 'parallel') {
+      body = '<line x1="86" y1="132" x2="330" y2="52" class="jrs-line"/>'
+        + '<line x1="86" y1="170" x2="330" y2="90" class="jrs-line"/>'
+        + '<line x1="196" y1="34" x2="228" y2="126" class="jrs-line jrs-alt"/>'
+        + '<path d="M204 90 L216 86 L220 98" class="jrs-dash" fill="none"/>'
+        + '<text x="240" y="70" class="jrs-l">m₁ = m₂</text>'
+        + '<text x="240" y="112" class="jrs-l">m₁ · m₂ = −1</text>';
+    } else {
+      body = '<line x1="110" y1="140" x2="260" y2="70" class="jrs-line"/>'
+        + '<path d="M110 140 L260 140 L260 70" class="jrs-dash" fill="none"/>'
+        + '<circle cx="110" cy="140" r="4.5" class="jrs-pt"/><circle cx="260" cy="70" r="4.5" class="jrs-pt"/>'
+        + '<text x="96" y="156" class="jrs-t">A</text><text x="266" y="66" class="jrs-t">B</text>'
+        + '<text x="170" y="156" class="jrs-l">run</text><text x="266" y="110" class="jrs-l">rise</text>'
+        + '<text x="168" y="96" class="jrs-l">d</text>';
+    }
+    return '<figure class="jr-fig"><svg class="jr-svg" viewBox="0 0 360 200" role="img" aria-label="'
+      + esc(s.title) + '">'
+      + '<defs><marker id="jrAh" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">'
+      + '<path d="M0,0 L6,3 L0,6 z" fill="#B9B2D6"/></marker></defs>'
+      + '<g stroke="#EFEBFB" stroke-width="1">' + grid() + '</g>'
+      + axes() + body + '</svg></figure>';
+  }
+
   function summaryHTML() {
     var q = J.quiz.map(function (x, k) {
       var o = x.options.map(function (v, j) { return '<button type="button" class="jr-opt" data-q="' + k + '" data-opt="' + j + '"><bdi>' + esc(v) + '</bdi></button>'; }).join('');
-      return '<div class="jr-quiz" data-ans="' + x.answer + '"><b>' + ar(k + 1) + '. ' + esc(x.q) + '</b>' + o + '<div class="jr-why">' + esc(x.why || '') + '</div></div>';
+      return '<div class="jr-quiz" data-ans="' + x.answer + '">'
+        + '<div class="jr-q-en" dir="ltr">' + ar(k + 1) + '. ' + esc(x.q) + '</div>'
+        + (x.qAr ? tr(x.qAr) : '') + o
+        + '<div class="jr-why">' + esc(x.why || '') + '</div></div>';
     }).join('');
     return '<div class="jr-sum"><h2>الخلاصة والمراجعة</h2>'
-      + '<ol>' + J.summary.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol>'
-      + '<b style="display:block;font-size:14px;margin:0 0 8px">كويز سريع — الإجابة مخفية لحد ما تدوس</b>'
+      + '<div class="jr-tags"><span class="jr-tag def">تعريف</span></div>'
+      + '<ul class="jr-sum-en" dir="ltr">' + J.summary.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>'
+      + (J.summaryAr ? trBox('<ul class="jr-ar-list" dir="rtl">' + J.summaryAr.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>') : '')
+      + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
+      + '<b class="jr-quiz-lbl">كويز سريع — الإجابة مخفية لحد ما تدوس</b>'
       + q
       + '<div class="jr-nav"><button type="button" data-nav="prev">→ رجوع للمحطة الأخيرة</button>'
       + '<button type="button" class="pri" data-nav="restart">ابدأ الرحلة من الأول</button></div></div>';
@@ -248,6 +331,12 @@
     var wrap = document.querySelector('.wrap');
     if (!wrap) return;
     document.body.classList.add('journey-on');
+    /* في صفحات الرحلات الهيدر القديم بيتشال خالص — هيدر الرحلة هو الهيدر */
+    function dropOldTop() {
+      var t = document.querySelector('.lh-top');
+      if (t && t.parentNode) t.parentNode.removeChild(t);
+    }
+    dropOldTop(); setTimeout(dropOldTop, 500); setTimeout(dropOldTop, 1600); setTimeout(dropOldTop, 3200);
     var first = wrap.firstElementChild;
     if (first) wrap.insertBefore(root, first); else wrap.appendChild(root);
     render(false);
