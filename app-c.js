@@ -564,7 +564,7 @@
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
           ${pdfBtnHTML(f)}
         </div>`).join('')
-        : emptyHTML('لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.');
+        : emptyHTML('لسه مفيش حاجة في القسم ده.<br>أول ما ينزل جديد، هيتضاف هنا.');
     }
     paint();
     const _on = tabs.querySelector('.on');
@@ -832,7 +832,7 @@
     const side = document.createElement('nav');
     side.id = 'lside';
     side.className = 'lside';
-    side.innerHTML = '<div class="lh"><span>فهرس الدرس</span>'
+    side.innerHTML = '<div class="lh"><span>فهرس المحاضرة</span>'
       + '<button type="button" class="lside-x" id="lsideX" aria-label="إغلاق الفهرس" title="إغلاق الفهرس">×</button></div>'
       + heads.map((h, i) => {
       const en = h.querySelector('bdi[dir="ltr"]');
@@ -854,7 +854,7 @@
       openBtn = document.createElement('button');
       openBtn.id = 'lsideOpen';
       openBtn.type = 'button';
-      openBtn.setAttribute('aria-label', 'افتح فهرس الدرس');
+      openBtn.setAttribute('aria-label', 'افتح فهرس المحاضرة');
       openBtn.textContent = 'فهرس';
       document.body.appendChild(openBtn);
     }
@@ -1415,7 +1415,7 @@
       <div class="meta"><span class="chip">${ar(items.length)} عنصر</span></div></div>`;
     if (!body) return;
     if (!items.length) {
-      body.innerHTML = emptyHTML('لسه مفيش حاجة معلّمة. افتح أي درس واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.');
+      body.innerHTML = emptyHTML('لسه مفيش حاجة معلّمة. افتح أي محاضرة واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.');
     } else {
       const byId = {};
       items.forEach(it => { const k = it.id || 'other'; (byId[k] = byId[k] || []).push(it); });
@@ -2153,7 +2153,7 @@
         <div class="so-t">${uniqT.slice(0, 12).map(t => `<a class="term" href="lesson.html?subject=${s.id}&id=${t[2]}"><b><bdi dir="ltr">${t[0]}</bdi></b>${t[1] ? `<i><bdi dir="rtl">${t[1]}</bdi></i>` : ''}</a>`).join('') || '<span class="so-none">—</span>'}</div>
         <div class="so-sec">أكتر الأخطاء</div>
         <div class="so-w">${warns.slice(0, 6).map(w => mistRow(w)).join('') || '<span class="so-none">—</span>'}</div>
-        <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل ملفات ${s.name}</a>
+        <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل محاضرات ${s.name}</a>
       </div>`;
     }).join('');
     body.innerHTML = (typeof window.MASAR_EXAMS_BLOCK === 'function' ? window.MASAR_EXAMS_BLOCK() : '') + `<div class="soonwrap">${cards}</div>`;
