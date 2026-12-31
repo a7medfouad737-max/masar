@@ -187,6 +187,39 @@
     }).join('');
     document.documentElement.appendChild(dock);
     document.body.classList.add('v2-shell'); document.body.classList.add('v3-shell');
+    buildDrawerToggle(side);
+  }
+
+  /* زرار ٣ شرط عايم فوق يمين + درج القائمة على الموبايل.
+     القائمة نفسها (.v2-side) هي اللي بتتحرك — مش نسخة تانية، عشان تفضل مصدر واحد. */
+  function buildDrawerToggle(side) {
+    if (!side || document.getElementById('mdrBtn')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.id = 'mdrBtn'; btn.className = 'mdr-btn';
+    btn.setAttribute('aria-label', 'القائمة'); btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = '<span></span><span></span><span></span>';
+    var scrim = document.createElement('div');
+    scrim.className = 'mdr-scrim'; scrim.id = 'mdrScrim';
+    document.body.appendChild(btn); document.body.appendChild(scrim);
+    function open() {
+      side.classList.add('open'); scrim.classList.add('on');
+      btn.setAttribute('aria-expanded', 'true');
+      document.body.classList.add('mdr-lock');
+    }
+    function close() {
+      side.classList.remove('open'); scrim.classList.remove('on');
+      btn.setAttribute('aria-expanded', 'false');
+      document.body.classList.remove('mdr-lock');
+    }
+    btn.addEventListener('click', function () {
+      if (side.classList.contains('open')) close(); else open();
+    });
+    scrim.addEventListener('click', close);
+    side.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (a) close();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   }
 
   /* ---------------- ألوان المواد على البطاقات ---------------- */
