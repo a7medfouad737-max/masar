@@ -1332,3 +1332,8 @@ html[data-look="nabd"] .lv .dsteps li{
   flex:none;width:32px;height:32px;border:0;background:transparent;color:inherit;
   font-size:20px;line-height:1;cursor:pointer;border-radius:10px;
 }
+
+/* شرايط «موادك» في الرئيسية: نفس استدارة الكروت ومسافاتها */
+html[data-subject] .sh-top,html[data-subject] .sh-board{
+  border-radius:16px!important;padding:12px 14px!important;margin-bottom:12px!important;
+}
