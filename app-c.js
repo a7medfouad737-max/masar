@@ -2786,13 +2786,26 @@ document.addEventListener('click', function (e) {
     return true;
   }
 
+  // البار السفلي بيتبني بعد الزر في كل الصفحات — نستناه وننقل الزر جواه
+  function watchDock() {
+    if (placeInDock()) return;
+    var tries = 0;
+    var iv = setInterval(function () { if (placeInDock() || ++tries > 40) clearInterval(iv); }, 200);
+    if (window.MutationObserver) {
+      var mo = new MutationObserver(function () { if (placeInDock()) mo.disconnect(); });
+      mo.observe(document.documentElement, { childList: true, subtree: true });
+      setTimeout(function () { mo.disconnect(); }, 12000);
+    }
+    window.addEventListener('load', function () { placeInDock(); });
+  }
+
   function mount() {
     if (!document.getElementById('askImgScript')) {
       var ai = document.createElement('script');
       ai.id = 'askImgScript'; ai.src = 'ask-image.js?v=2';
       document.documentElement.appendChild(ai);
     }
-    if (document.querySelector('.ask-fab')) { placeInDock(); return; }
+    if (document.querySelector('.ask-fab')) { watchDock(); return; }
     inject();
     var b = document.createElement('button');
     b.className = 'ask-fab'; b.type = 'button';
@@ -2807,13 +2820,7 @@ document.addEventListener('click', function (e) {
         sp.style.cssText = 'height:58px;width:100%;pointer-events:none';
         (document.body || document.documentElement).appendChild(sp);
       }
-      // البار السفلي بيتبني بعدنا في بعض الصفحات — نستناه وننقل الزر جواه
-      var tries = 0;
-      var iv = setInterval(function () { if (placeInDock() || ++tries > 25) clearInterval(iv); }, 240);
-      if (window.MutationObserver) {
-        var mo = new MutationObserver(function () { if (placeInDock()) mo.disconnect(); });
-        mo.observe(document.documentElement, { childList: true, subtree: true });
-      }
+      watchDock();
     }
   }
 
