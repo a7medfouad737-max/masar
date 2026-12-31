@@ -1,7 +1,7 @@
 /* KEEP: OneSignal Web Push — لازم يفضل في نفس الملف ده */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* مسار — service worker (offline) */
-const VER = 'masar-v34-clay';
+const VER = 'masar-v40-redesign-v3r2';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
@@ -45,7 +45,7 @@ const CORE = [
   './styles-nabd-legacy.css',
   /* الشكل «بنفسج حريري» — عشان يشتغل أوفلاين من أول زيارة */
   './silk.css', './silk.js', './silk-fonts.css', './styles-silk-acc.css',
-  './nabd-chrome.css',
+  './nabd-chrome.css', './masar-redesign.css', './masar-redesign.js', './whats-new.html',
   './nabd-chrome.js',
   './styles-nabd-who.css',
   './who-nabd.js',
