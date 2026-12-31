@@ -245,7 +245,7 @@ html > .ask-fab.ask-fab{
 .sw-toast button{background:var(--silk-primary)!important;color:#fff!important}
 
 /* ---------- ٦) المساحات: محتوى مش بيتغطّى ---------- */
-html[data-look="nabd"] body:has(#nh-dock){padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+html[data-look="nabd"] body:has(#nh-dock){padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
 html[data-look="nabd"] .wrap{padding-bottom:calc(120px + env(safe-area-inset-bottom))!important;padding-inline:var(--silk-page)!important;max-width:720px}
 /* صفحات الخطة/المراجعة كانت بتتقطع تحت البار */
 html[data-look="nabd"] body[data-page="plan"] .wrap,
@@ -1167,7 +1167,7 @@ html[data-look="nabd"] .hdr{
 html[data-look="nabd"] .hdr.hdr-hide{transform:translateY(calc(-100% - 18px))!important}
 html[data-look="nabd"] #nh-dock{bottom:12px!important;left:12px!important;right:12px!important}
 
-html body .wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+html body .wrap{padding-bottom:calc(132px + env(safe-area-inset-bottom))!important}
 html[data-look="nabd"] body[data-page="home"] .wrap{padding-bottom:calc(116px + env(safe-area-inset-bottom))!important}
 
 .msk-t,.msk-b{position:fixed!important;left:0!important;right:0!important;top:auto;pointer-events:none!important;z-index:50!important;opacity:1!important;display:block!important}
@@ -1229,7 +1229,7 @@ html > .ask-fab.ask-fab,html[data-look] > .ask-fab.ask-fab,.ask-fab.ask-fab{
    يعني آخر كارت في الصفحة كان بيتغطى بالدوك. القاعدة دي بتغطي الحالتين. */
 html:has(#nh-dock) body,
 body:has(#nh-dock){
-  padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))!important;
+  padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important;
 }
 html:has(#nh-dock) .wrap{
   padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))!important;
@@ -1302,3 +1302,15 @@ html[data-look="nabd"] .lv .dsteps li{
   background:transparent!important;border:0!important;border-radius:0!important;
   padding:10px 0!important;margin-top:4px!important;box-shadow:none!important;
 }
+
+/* الزر «اسأل مسار» جوه البار السفلي: عنصر تنقل عادي، صفر تغطية للمحتوى */
+.ask-fab.ask-fab.in-dock,html > .ask-fab.ask-fab.in-dock{
+  position:static!important;inset:auto!important;width:auto!important;height:auto!important;
+  min-width:0!important;min-height:48px!important;flex:1 1 0!important;display:flex!important;
+  flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;
+  padding:7px 2px!important;border:0!important;border-radius:16px!important;background:transparent!important;
+  box-shadow:none!important;color:var(--v2-muted,#9A95BC)!important;font-size:11px!important;font-weight:800!important;
+  font-family:var(--silk-font-body)!important;line-height:1.1!important;
+}
+.ask-fab.ask-fab.in-dock::after{content:none!important;display:none!important}
+.ask-fab.ask-fab.in-dock b{display:inline!important;font-size:18px!important;line-height:1!important}
