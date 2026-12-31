@@ -37,6 +37,7 @@
     }
   };
 
+  /* 1) نثبّت الصورة على بيانات السؤال نفسها */
   function apply() {
     Object.keys(IMG).forEach(function (id) {
       var L = LESSONS[id];
@@ -48,30 +49,60 @@
       });
     });
   }
-
   apply();
 
-  /* لو الصفحة اتعرضت قبل السكربت، نضيف الشكل في الكارت الظاهر */
-  function injectNow() {
-    if (!/quiz/.test(document.body.getAttribute('data-page') || '')) return;
-    var qs = new URLSearchParams(location.search);
-    var id = qs.get('id');
-    if (!id || !IMG[id]) return;
-    var card = document.querySelector('.qcard');
+  /* 2) كارت الكويز ما بيرسمش q.img، فنحقن الشكل جوه الكارت الظاهر */
+  function currentId() {
+    var m = /[?&]id=([^&]+)/.exec(location.search);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+
+  function norm(t) {
+    return (t || '').replace(/\s+/g, ' ').trim();
+  }
+
+  function attach(card) {
     if (!card || card.querySelector('.qfig')) return;
+    var id = currentId();
+    if (!id || !IMG[id]) return;
+    var L = LESSONS[id];
+    if (!L || !L.quiz) return;
     var h2 = card.querySelector('h2');
     if (!h2) return;
-    var q = (LESSONS[id].quiz || []).filter(function (x) { return x.q === h2.textContent.trim(); })[0];
+    var t = norm(h2.textContent);
+    var q = null;
+    for (var i = 0; i < L.quiz.length; i++) {
+      if (norm(L.quiz[i].q) === t) { q = L.quiz[i]; break; }
+    }
     if (!q || !q.img) return;
     var fig = document.createElement('figure');
     fig.className = 'qfig';
     var im = document.createElement('img');
     im.src = q.img;
+    im.alt = '';
     im.loading = 'lazy';
     im.decoding = 'async';
     fig.appendChild(im);
     h2.parentNode.insertBefore(fig, h2.nextSibling);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectNow);
-  else injectNow();
+
+  function sweep() {
+    var cards = document.querySelectorAll('#qbody .qcard, .qcard');
+    for (var i = 0; i < cards.length; i++) attach(cards[i]);
+  }
+
+  function boot() {
+    sweep();
+    var host = document.getElementById('qbody') || document.body;
+    if (!host || !window.MutationObserver) return;
+    var pending = false;
+    new MutationObserver(function () {
+      if (pending) return;
+      pending = true;
+      setTimeout(function () { pending = false; sweep(); }, 30);
+    }).observe(host, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();
