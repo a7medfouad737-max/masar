@@ -3,7 +3,7 @@
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'features') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   var host = document.getElementById('ftHost');
 
@@ -44,7 +44,7 @@
   var F = [
     { i: I.q, t: 'بنك الأسئلة', d: ar(q) + ' سؤال على المحاضرات كلها، مع الإجابة الصح والشرح.', l: 'exam.html' },
     { i: I.clock, t: 'الكويز بالمؤقت', d: 'كويز بمؤقت اختياري، تصحيح فوري ودرجة آخر المحاولة.', l: 'quiz.html' },
-    { i: I.cards, t: 'فلاش كارد', d: ar(cd) + ' كارت تتقلب على المصطلحات، لكل مادة.', l: 'flashcards.html' },
+    { i: I.cards, t: 'فلاش كارد', d: ar((C.terms || 0)) + ' مصطلح في القاموس، لكل مادة على حدة.', l: 'flashcards.html' },
     { i: I.map, t: 'الخرايط الذهنية', d: ar(mp) + ' خريطة تربط المحاضرة كلها في صورة واحدة.', l: 'mind-map.html' },
     { i: I.spark, t: 'اسأل مسار', d: 'مساعد بيجاوب من شرح المحاضرات اللي عندك، مش من الإنترنت.', l: 'explain.html' },
     { i: I.audio, t: 'الملخصات الصوتية', d: 'ملخص المحاضرة يتسمع بدل ما يتقرا.', l: 'summaries.html' },

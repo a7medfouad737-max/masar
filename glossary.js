@@ -7,7 +7,7 @@
   var q = location.search.match(/[?&]subject=([^&]+)/);
   var sid = q ? decodeURIComponent(q[1]) : '';
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   var subj = sid ? SUBJECTS.filter(function (s) { return s.id === sid; })[0] : null;
   var pool = subj ? ALL.filter(function (t) { return t.s === subj.id; }) : ALL;

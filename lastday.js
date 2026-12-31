@@ -21,7 +21,7 @@
       return (L.blocks && L.blocks.length) || (L.quiz && L.quiz.length);
     });
   }
-  function num(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function num(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   /* ---- build the outline of one lecture from its own blocks ---- */
   function outline(fid) {

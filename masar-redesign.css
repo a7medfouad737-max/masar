@@ -68,6 +68,9 @@ bdi{unicode-bidi:isolate}
   .v2-brand-tx b{font-size:26px;font-weight:900;letter-spacing:-.01em}
   .v2-brand-tx span{font-size:11.5px;font-weight:700;color:var(--v2-muted)}
   .v2-nav-g{display:flex;flex-direction:column;gap:2px;margin-top:14px}
+  /* أول عنوان جروب («مذاكرتك») ياخد مسافة أوضح تحت اللوجو عشان يبان عنوان جروب مش سطر زيادة */
+  .v2-brand + .v2-nav-g{margin-top:46px}
+  .v2-brand + .v2-nav-g .v2-nav-h{margin-top:0}
   .v2-nav-h{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--v2-muted);
     padding:0 12px 5px}
   .v2-side nav a,.v2-nav-g a{display:flex;align-items:center;gap:11px;padding:10px 12px;

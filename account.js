@@ -39,6 +39,12 @@
   }
 
   /* ---------- الملف الشخصي ---------- */
+  function logout() {
+    try { localStorage.removeItem('masar.session'); } catch (e) { }
+    if (window.auth) window.auth.signOut().then(function () { location.reload(); }).catch(function () { location.reload(); });
+    else location.reload();
+  }
+
   function profileHTML() {
     var initial = (S.name || S.username || '؟').trim().charAt(0);
     return '' +
@@ -76,6 +82,9 @@
         '<div class="field2"><label>الباسورد الجديد تاني</label><input id="pwNew2" type="password" autocomplete="new-password"></div>' +
         '<button class="acc-btn ghost" id="savePw" type="button">تغيير الباسورد</button>' +
         '<div class="acc-msg" id="pwMsg"></div>' +
+      '</div>' +
+      '<div class="acc-card">' +
+        '<button class="acc-btn ghost" id="btnOutP" type="button">الخروج من الحساب</button>' +
       '</div>';
   }
 
@@ -90,6 +99,7 @@
         av.innerHTML = '<img src="' + data + '" alt="">';
       });
     };
+    var op = $('#btnOutP'); if (op) op.onclick = logout;
     var g = $('#fGender');
     g.querySelectorAll('button').forEach(function (b) {
       b.onclick = function () {
@@ -313,11 +323,7 @@
     };
     $('#selSubj').onchange = function () { setPref('subject', this.value); };
     $('#selTimer').onchange = function () { setPref('timer', this.value); };
-    $('#btnOut').onclick = function () {
-      try { localStorage.removeItem('masar.session'); } catch (e) { }
-      if (auth) auth.signOut().then(function () { location.reload(); }).catch(function () { location.reload(); });
-      else location.reload();
-    };
+    $('#btnOut').onclick = logout;
     $('#btnDel').onclick = function () {
       var btn = this, msg = $('#delMsg'), pw = $('#delPw').value;
       if (!pw) { msg.className = 'acc-msg bad'; msg.textContent = 'اكتب الباسورد الأول.'; return; }

@@ -377,7 +377,7 @@
     var up = SUBJECTS.filter(function (s) { return s.exam && new Date(s.exam) > now; })
       .sort(function (a, b) { return new Date(a.exam) - new Date(b.exam); })[0];
     if (!up) return null;
-    var days = Math.ceil((new Date(up.exam) - now) / 864e5);
+    var days = window.masarDaysLeft ? window.masarDaysLeft(up.exam) : Math.ceil((new Date(up.exam) - now) / 864e5);
     var el = document.createElement('a');
     el.className = 'v2-exam-card';
     el.href = 'subject.html?subject=' + up.id;
@@ -646,7 +646,7 @@
     if (!sub) return;
     document.body.style.setProperty('--sc', subjColor(sub.id));
     if (!sub.exam) return;
-    var days = Math.ceil((new Date(sub.exam) - Date.now()) / 864e5);
+    var days = window.masarDaysLeft ? window.masarDaysLeft(sub.exam) : Math.ceil((new Date(sub.exam) - Date.now()) / 864e5);
     var el = document.createElement('div');
     el.className = 'v2-sh-exam';
     el.innerHTML = '<span class="v2-kicker">الامتحان</span><b>'
@@ -681,10 +681,19 @@
       }), 10);
       if (nums && lvl) {
         var done = parseInt(nums[0], 10), need = lvl * 8;
+        /* الصياغة بتقرأ «الباقي للمستوى اللي بعده» مش «إجمالي» — عشان ما تتصادمش مع ٤٣ محاضرة */
+        var left = Math.max(0, need - done);
+        var leftTxt = left === 0 ? 'خلّصت المستوى'
+          : (left === 1 ? 'باقي ملف واحد'
+            : (left === 2 ? 'باقي ملفين'
+              : 'باقي ' + ar(left) + (left <= 10 ? ' ملفات' : ' ملف')));
         ava.classList.add('v32-lv');
-        ava.textContent = '★ المستوى ' + ar(lvl) + ' · ' + ar(done) + ' من ' + ar(need) + ' ملفات';
-        ava.setAttribute('aria-label', 'المستوى ' + ar(lvl) + '، خلصت ' + ar(done) +
-          ' من ' + ar(need) + ' ملفات للمستوى اللي بعده');
+        /* على الموبايل نص قصير عشان الحبّة ما تلفّش سطرين وتزنق التاريخ */
+        var narrow = window.matchMedia && window.matchMedia('(max-width:560px)').matches;
+        var shortTxt = left === 0 ? 'خلّصت المستوى' : 'باقي ' + ar(left);
+        var fullTxt = leftTxt + (left ? ' للمستوى ' + ar(lvl + 1) : '');
+        ava.textContent = '★ المستوى ' + ar(lvl) + ' · ' + (narrow ? shortTxt : fullTxt);
+        ava.setAttribute('aria-label', 'المستوى ' + ar(lvl) + '، ' + fullTxt);
         ava.title = ava.getAttribute('aria-label');
       }
     }

@@ -1,6 +1,6 @@
 /* مسار — منطق الموقع */
 (function () {
-  const ar = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
+  const ar = n => String(n).replace(/[0-9]/g, d => '0123456789'[+d]);
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
   const qs = k => new URLSearchParams(location.search).get(k);
@@ -56,6 +56,12 @@
   function wkQuiz(id, p) { const r = wkRec(); r.q[id] = Math.max(r.q[id] || 0, p || 0); }
 
   const subj = id => SUBJECTS.find(s => s.id === id) || SUBJECTS[0];
+  /* المادة الافتراضية لما مفيش ?subject= — مصدر واحد للهيرو والقايمة */
+  const defaultSubject = () => {
+    const withFiles = sortByExam(SUBJECTS.filter(s => filesOf(s.id).length));
+    return (withFiles[0] || SUBJECTS[0] || {}).id;
+  };
+  window.MASAR_DEFAULT_SUBJECT = defaultSubject;
   const filesOf = id => FILES.filter(f => f.subject === id);
   const fileById = id => FILES.find(f => f.id === id);
   const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
@@ -64,7 +70,10 @@
     const fs = filesOf(id);
     return pct(fs.filter(f => S.done[f.id]).length, fs.length);
   }
-  function termPct() { return pct(Object.keys(S.done).length, FILES.length); }
+  /* التقدّم بيتحسب بالمحاضرات بس — 64 ملف فيها سكاشن وملفات أسئلة، مش محاضرات */
+  const LECF = FILES.filter(f => f.part === 'lectures');
+  function lecDone() { return LECF.filter(f => S.done && S.done[f.id]).length; }
+  function termPct() { return pct(lecDone(), LECF.length); }
   function quizCount() { return Object.keys(S.quiz || {}).length; }
   function cardTotal() {
     let t = 0; Object.keys(LESSONS).forEach(id => { t += (LESSONS[id].flash || []).length; }); return t;
@@ -250,12 +259,21 @@
   /* ---------------- الرئيسية (مرحلة ب٢) ---------------- */
   /* تاريخ الامتحان في شارة المادة: «٣ يناير · فاضل ٥ أيام» — اسم الشهر وكام يوم فاضل */
   var AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  /* مصدر واحد لعدّاد الأيام في الموقع كله. Math.ceil على الأيام التقويمية:
+     العداد ما يقلّلش الوقت المتبقي أبدًا، والنهاردة = 0 مش 1. */
+  window.masarDaysLeft = function (dateStr) {
+    var d = new Date(dateStr);
+    if (!dateStr || isNaN(d.getTime())) return 0;
+    var a = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+    var n = new Date();
+    var b = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.ceil((a - b) / 86400000);
+  };
   function examDateShort(e) {
     var d = new Date(e.start);
-    var num = function (n) { return String(n).replace(/[0-9]/g, function (x) { return '٠١٢٣٤٥٦٧٨٩'[+x]; }); };
+    var num = function (n) { return String(n).replace(/[0-9]/g, function (x) { return '0123456789'[+x]; }); };
     var day = num(d.getDate()) + ' ' + AR_MONTHS[d.getMonth()];
-    var _t = new Date();
-    var left = Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(_t.getFullYear(), _t.getMonth(), _t.getDate())) / 86400000);
+    var left = window.masarDaysLeft(e.start);
     var tail = left < 0 ? 'خلص' : left === 0 ? 'النهاردة' : left === 1 ? 'بكرة' : (left === 2 ? 'فاضل يومين' : 'فاضل ' + num(left) + ' أيام');
     return day + ' · ' + tail;
   }
@@ -282,7 +300,7 @@
         ${thumbHTML(f, i)}
         <span class="body">
           <span class="t">${f.title}${newBadge(f)}</span>
-          <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}</span>
+          <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}</span>
         </span>
       </a>`;
     }).join('');
@@ -332,7 +350,7 @@
           ${ringHTML(term, 84)}
         </div>
         <div class="tbar"><i style="width:${term}%"></i></div>
-        <div class="tmeta">خلصت <b>${ar(Object.keys(S.done).length)}</b> من <b>${ar(FILES.length)}</b> ملف · ${ar(term)}%</div>
+        <div class="tmeta">خلصت <b>${ar(lecDone())}</b> من <b>${ar(LECF.length)}</b> محاضرة · ${ar(term)}%</div>
         ${examStripHTML()}
         <a class="resume" href="${resumeHref()}">تابع من حيث وقفت ←</a>
       </div>`;
@@ -442,7 +460,7 @@
 
   /* ---------------- subject ---------------- */
   function renderSubject() {
-    const s = subj(qs('subject') || 'mechanics');
+    const s = subj(qs('subject') || defaultSubject());
     const fs = filesOf(s.id);
     document.title = s.name + ' · مسار';
     document.body.dataset.subject = s.id;
@@ -499,7 +517,11 @@
     const tabs = $('#tabs');
     const list = $('#list');
     const pbHost = document.getElementById('pboard');
-    if (pbHost) pbHost.innerHTML = progressBoard(fs);
+    if (pbHost) {
+      /* لوحة تقدم المادة بالمحاضرات بس — نفس رقم كارت المادة */
+      const lecs = fs.filter(f => f.part === 'lectures');
+      pbHost.innerHTML = progressBoard(lecs.length ? lecs : fs);
+    }
     let active = parts.length ? parts[0][0] : 'lectures';
     let mapMode = false;
 
@@ -522,7 +544,7 @@
             <div class="mh-t"><b>خريطة المادة</b><span>${ar(doneN)} من ${ar(fs.length)} خلصتها</span></div>
             <div class="mh-bar"><i style="width:${pct}%;--c:${s.color}"></i></div>
           </div>` + groups.map(g => `<div class="mgroup">
-            <div class="mgt"><span>${g.label}</span><i><bdi dir="ltr">${ar(g.rows.filter(f => S.done[f.id]).length)}/${ar(g.rows.length)}</bdi></i></div>
+            <div class="mgt"><span>${g.label}</span><i><bdi dir="ltr">${ar(g.rows.filter(f => S.done[f.id]).length)} من ${ar(g.rows.length)}</bdi></i></div>
             <div class="map">${g.rows.map(f => {
               const st = S.done[f.id] ? 'done' : (S.opened[f.id] ? 'open' : '');
               const lbl = st === 'done' ? '✓ خلصتها' : st === 'open' ? 'بدأتها' : 'لسه';
@@ -537,7 +559,7 @@
           ${thumbHTML(f, i)}
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
             <span class="t">${f.title}${newBadge(f)}</span>
-            <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
+            <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
           ${pdfBtnHTML(f)}
@@ -843,7 +865,7 @@
       if (i >= idx.length) return finish();
       const q = R[idx[i]];
       host.innerHTML = `
-        <div class="qtop"><span>مسألة <bdi dir="ltr">${ar(i + 1)}/${ar(idx.length)}</bdi></span><span>حليتها صح ${ar(okCount)}</span></div>
+        <div class="qtop"><span>مسألة <bdi dir="ltr">${ar(i + 1)} من ${ar(idx.length)}</bdi></span><span>حليتها صح ${ar(okCount)}</span></div>
         <div class="qbar"><i style="width:${(i / idx.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
@@ -956,7 +978,7 @@
       if (i >= idx.length) return finish(false);
       const q = Q[idx[i]];
       host.innerHTML = `
-        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(idx.length)}</bdi></span><span>النتيجة ${ar(score)}</span>${tick ? `<span class="rq-t" id="rqT">${fmtT(left)}</span>` : ''}</div>
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)} من ${ar(idx.length)}</bdi></span><span>النتيجة ${ar(score)}</span>${tick ? `<span class="rq-t" id="rqT">${fmtT(left)}</span>` : ''}</div>
         <div class="qbar"><i style="width:${(i / idx.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
@@ -1208,13 +1230,13 @@
         const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
         rec.quick = Math.max(rec.quick || 0, p);
         S.quiz[f.id] = rec; wkQuiz(f.id, rec.best || rec.quick || 0); save();
-        host.innerHTML = `<div class="qk-score"><b><bdi dir="ltr">${ar(score)}/${ar(Q.length)}</bdi></b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
+        host.innerHTML = `<div class="qk-score"><b><bdi dir="ltr">${ar(score)} من ${ar(Q.length)}</bdi></b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
           <button class="btn ghost" id="qkAgain" style="width:100%;margin-top:10px">أعِد الكويز السريع</button>`;
         document.getElementById('qkAgain').onclick = () => { i = 0; score = 0; paint(); };
         return;
       }
       const q = Q[i];
-      host.innerHTML = `<div class="qk-q"><span class="qk-n"><bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
+      host.innerHTML = `<div class="qk-q"><span class="qk-n"><bdi dir="ltr">${ar(i + 1)} من ${ar(Q.length)}</bdi></span>
         <b><bdi dir="ltr">${q.q}</bdi></b><i><bdi dir="rtl">${q.qAr || ''}</bdi></i></div>
         <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l"${LST}>${LET[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
       host.querySelectorAll('.qk-opt').forEach(b => b.onclick = () => {
@@ -1458,7 +1480,7 @@
       const box = document.createElement('div');
       box.id = 'extraStats';
       box.className = 'xstats';
-      box.innerHTML = `<div class="xs"><b>${ar(Object.keys(S.done).length)}</b><span>درس خلصته من ${ar(FILES.length)}</span></div>
+      box.innerHTML = `<div class="xs"><b>${ar(lecDone())}</b><span>محاضرة خلصتها من ${ar(LECF.length)}</span></div>
         <div class="xs"><b>${ar(quizCount())}</b><span>كويز حليته</span></div>`;
       st.insertAdjacentElement('afterend', box);
     }
@@ -1637,7 +1659,7 @@
         <a class="pb-t" href="lesson.html?subject=${f.subject}&id=${f.id}">${f.title}</a>
         <div class="pb-cells">
           <span class="pb-c"><b><bdi dir="ltr">${ar(pct)}%</bdi></b><i>فهمت</i></span>
-          <span class="pb-c"><b><bdi dir="ltr">${ar(c.n)}/${ar(c.total)}</bdi></b><i>بطاقات</i></span>
+          <span class="pb-c"><b><bdi dir="ltr">${ar(c.n)} من ${ar(c.total)}</bdi></b><i>بطاقات</i></span>
           <span class="pb-c"><b>${ar(m)}</b><i>أخطاء</i></span>
           <span class="pb-c"><b>${S.opened[f.id] ? agoText(S.opened[f.id]) : 'لسه'}</b><i>آخر فتح</i></span>
         </div>
@@ -1648,10 +1670,10 @@
     const totBlocks = fs.reduce((a, f) => a + gotCount(f.id).total, 0);
     const totMist = fs.reduce((a, f) => a + mistOf(f.id).length, 0);
     const openedN = fs.filter(f => S.opened[f.id]).length;
-    return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} ملف</span></div>
+    return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} محاضرة</span></div>
       <div class="pb-total">
         <div><b><bdi dir="ltr">${ar(totBlocks ? Math.round(totGot / totBlocks * 100) : 0)}%</bdi></b><span>بلوكات فهمتها</span></div>
-        <div><b><bdi dir="ltr">${ar(openedN)}/${ar(fs.length)}</bdi></b><span>ملفات فتحتها</span></div>
+        <div><b><bdi dir="ltr">${ar(openedN)} من ${ar(fs.length)}</bdi></b><span>محاضرة فتحتها</span></div>
         <div><b>${ar(totMist)}</b><span>أخطاء في الدفتر</span></div>
       </div>
       <div class="pb">${rows}</div>`;
@@ -1700,7 +1722,7 @@
       if (i >= Q.length) return finish();
       const it = Q[i], q = it.q, LET = LETTERS(it.id);
       host.innerHTML = `<div class="qcard run">
-        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)} من ${ar(Q.length)}</bdi></span>
           <span>النتيجة ${ar(score)}</span>
           ${opts.timer ? `<span class="rq-t" id="rqT">${fmtTime(left)}</span>` : ''}</div>
         <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
@@ -1753,7 +1775,7 @@
           rows.map(r => '<div style="display:flex;align-items:center;gap:9px;margin:7px 0;font-size:13px">' +
             '<span style="flex:0 0 34%;font-weight:700;color:var(--ink)">' + subj(r.sid).name + '</span>' +
             '<span style="flex:1;height:9px;border-radius:9px;background:rgba(35,35,91,.09);overflow:hidden"><i style="display:block;height:100%;width:' + r.pct + '%;background:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '"></i></span>' +
-            '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + '/' + ar(r.n) + '</span></div>').join('') +
+            '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + ' من ' + ar(r.n) + '</span></div>').join('') +
           (weakFiles.length ? '<div style="margin-top:12px;font-size:13px;line-height:1.9;color:var(--ink-soft)">ارجع لـ: ' +
             weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (<bdi dir="ltr">' + ar(byFile[w.id].ok) + '</bdi> من <bdi dir="ltr">' + ar(byFile[w.id].n) + '</bdi>)</a>').join(' · ') + '</div>' : '') +
           '</div>';
@@ -1977,7 +1999,7 @@
         const pctv = x.n ? Math.round(x.score / x.n * 100) : 0;
         return `<div class="sess-r"><span class="sess-k">${KIND_AR[x.kind] || 'جلسة'}</span>
           <span class="sess-t">${f ? f.title : (x.id === 'all' ? 'كل المواد' : '')}</span>
-          <span class="sess-s"><bdi dir="ltr">${ar(x.score)}/${ar(x.n)}</bdi> · ${ar(pctv)}%</span>
+          <span class="sess-s"><bdi dir="ltr">${ar(x.score)} من ${ar(x.n)}</bdi> · ${ar(pctv)}%</span>
           <span class="sess-d">${agoText(x.ts)}</span></div>`;
       }).join('')}</div>`;
   }
@@ -2027,7 +2049,7 @@
     const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
     head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
       <div class="lhead"><div class="kicker">بحث</div><h1>دوّر جوه المحتوى كله</h1>
-      <div class="meta"><span class="chip">${ar(FILES.length)} ملف</span><span class="chip">شرح · بطاقات · أسئلة</span></div></div>
+      <div class="meta"><span class="chip">${ar(FILES.length)} ملف في البحث</span><span class="chip">شرح · بطاقات · أسئلة</span></div></div>
       <div class="sbox"><input id="sq" class="sinput" type="search" placeholder="اكتب كلمة… مثال: nephron" autocomplete="off"></div>`;
     const run = q => {
       const query = (q || '').trim().toLowerCase();

@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
 
   var SUBJ = [
@@ -99,7 +99,7 @@
           var q = el('button', 'mb-l');
           q.type = 'button';
           q.appendChild(document.createTextNode(p[1] + ' — ' + label(id)));
-          var s = el('small', null, ar(B[id].length) + ' سؤال');
+          var s = el('small', null, masarPlural(B[id].length, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar));
           q.appendChild(s);
           q.onclick = function () { start(id); };
           les.appendChild(q);

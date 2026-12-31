@@ -4,7 +4,7 @@
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'lesson') return;
 
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function qs(k) { return new URLSearchParams(location.search).get(k) || ''; }
 

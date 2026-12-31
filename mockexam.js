@@ -11,7 +11,7 @@
   var MINS = [15, 30, 45, 60, 90];
   var KEY = 'masar.mock.attempts';
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function mmss(s) { s = Math.max(0, s); return ar(pad(Math.floor(s / 60))) + ':' + ar(pad(s % 60)); }
   function isLatin(t) { return /[A-Za-z]/.test(String(t || '')); }
@@ -87,7 +87,7 @@
     if (total > 0 && total < COUNTS[0] && list.indexOf(total) < 0) list.unshift(total);
     list.forEach(function (n) {
       var off = n > total;
-      var b = el('button', 'chip' + (state.count === n ? ' on' : ''), ar(n) + ' سؤال');
+      var b = el('button', 'chip' + (state.count === n ? ' on' : ''), masarPlural(n, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar));
       if (off) {
         b.disabled = true;
         b.style.opacity = '.4';

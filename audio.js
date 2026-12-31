@@ -23,7 +23,7 @@
   }
 
   function ar(n) {
-    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+    return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; });
   }
 
   function mount(id) {

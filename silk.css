@@ -1,5 +1,4 @@
-/* ==========================================================================
-   مسار · «بنفسج حريري» — نظام التصميم الموحّد (Silk)
+/* ===================================================================   مسار · «بنفسج حريري» — نظام التصميم الموحّد (Silk)
    يُحمَّل آخر ملف في كل صفحة: يعيد ضبط الألوان والخطوط والزوايا والظلال،
    ويصلّح المساحات والتوابات والشرائط، ويضيف عنصر التوقيع: «خيط الحرير».
    فاتح دايمًا — ممنوع أي خلفية غامقة.
@@ -195,7 +194,7 @@ html[data-look="nabd"] .nbc-back{
   width:44px!important;height:44px!important;border-radius:var(--silk-r-sm)!important;color:var(--silk-primary)!important;
 }
 html[data-look="nabd"] .nbc-burger{inset-inline-start:14px!important;top:calc(env(safe-area-inset-top) + 5px)!important}
-html[data-look="nabd"] .nbc-bar{padding-inline-start:68px!important}
+html[data-look="nabd"] .nbc-bar{padding-inline-start:10px!important}
 
 html[data-look="nabd"] #nh-dock{
   border-radius:var(--silk-r-lg)!important;
@@ -634,8 +633,15 @@ html[data-subject] .sh-hero *{color:#221D4D}
 html[data-subject] .sh-hero .kicker,
 html[data-subject] .sh-hero .chip,
 html[data-subject] .sh-hero b{color:var(--s-ac)!important}
+/* ٣١/١٢ — كان لون المادة بيتحط خلفية على كل ليبل في صف الإحصائيات، فالنص الغامق
+   كان بيقعد على كحلي/غامق ومش مقروء. الخلفية رجعت شفافة. */
 html[data-subject] .lec-prog i,
-html[data-subject] .lec-prog span{background:var(--s-ac)!important}
+html[data-subject] .lec-prog span{background:transparent!important;color:inherit}
+html[data-subject] .lec-prog .lp-c{background:#FAF9FE!important;border-radius:10px;padding:4px 2px}
+html[data-subject] .lec-prog .lp-c b,
+html[data-subject] .lec-prog .lp-c i{background:transparent!important}
+/* «0 من 56» — كتلة واحدة باتجاه عربي ومسافة واحدة، مش كسر */
+.lec-prog .lp-c bdi,.sh-board .sb-c bdi{white-space:nowrap;unicode-bidi:isolate}
 html[data-subject] .tabs .on{background:var(--s-ac)!important;border-color:var(--s-ac)!important;color:#fff!important}
 /* الكروت اللي silk.js بيلوّنها */
 .sk-subj{background:var(--sk-bg)!important;border-color:var(--sk-bd)!important}
@@ -1266,13 +1272,10 @@ body:has(#guestBar) .s6-toast{
    الأصل: .reveal مخفي في CSS، فلو السكريبت اللي بيظهره مش موجود (زي app.js على
    صفحة المحاضرة والرئيسية) المحتوى بيفضل مخفي للأبد. دلوقتي العكس:
    ظاهر افتراضيًا، والاختفاء بيتفعّل بس لما <html> ياخد js-reveal. */
-.reveal{opacity:1!important;transform:none!important;filter:none!important}
-html.js-reveal .reveal:not(.in){opacity:0!important}
-html.js-reveal .reveal.mv-up:not(.in){transform:translateY(24px)!important}
-html.js-reveal .reveal.mv-side:not(.in){transform:translateX(28px)!important}
-html.js-reveal .reveal.mv-zoom:not(.in){transform:scale(.965)!important}
-html.js-reveal .reveal.mv-soft:not(.in){transform:translateY(12px)!important;filter:blur(3px)!important}
-html.js-reveal .reveal.in{opacity:1!important;transform:none!important;filter:none!important}
+/* ٣٠/١٢ — أحمد طلب شيل الظهور/الاختفاء مع السكرول خالص:
+   مفيش opacity ولا transform ولا filter على أي .reveal، في أي حال. */
+.reveal,.reveal.mv-up,.reveal.mv-side,.reveal.mv-zoom,.reveal.mv-soft{
+  opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){
   html.js-reveal .reveal{opacity:1!important;transform:none!important;filter:none!important}
 }
@@ -1337,3 +1340,46 @@ html[data-look="nabd"] .lv .dsteps li{
 html[data-subject] .sh-top,html[data-subject] .sh-board{
   border-radius:16px!important;padding:12px 14px!important;margin-bottom:12px!important;
 }
+=======
+
+/* ---------- ٢٥) إصلاحات ٣٠/١٢ — الشكل اللايف ----------
+   أكواد المواد والأسماء الإنجليزية: عزل اتجاه عشان «AHST 104» ما تطلعش «104 AHST». */
+.x-code,.sh-code,.lh-chip,.bn-code,.x-n small,.xh-code,.lh-code{
+  unicode-bidi:isolate!important;direction:ltr!important;display:inline-block;
+}
+/* عناوين المحاضرات الإنجليزية في «الجديد»: تلف بدل ما تتقطع بـ… */
+.nw-tx b,.nw-tx .nw-s{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;unicode-bidi:isolate!important}
+.nw-chips button{white-space:nowrap!important}
+/* أقواس إنجليزية في نص عربي: عزل عشان ما تتقلبش */
+.sm-t,.nw-tx b,.lec .t,.lh-chip{unicode-bidi:isolate}
+
+/* ---------- ٢٦) مشغل الصوت في صفحة الملخصات + الفوتر الموحّد ---------- */
+.sm-au{display:block;width:100%;height:44px;margin:2px 0 10px;border-radius:14px;background:#F6F4FF}
+.nbc-foot{display:flex;justify-content:center;padding:26px 16px calc(28px + env(safe-area-inset-bottom,0px))}
+.nbc-foot .made{font:800 10.5px 'IBM Plex Sans Arabic',system-ui,sans-serif;letter-spacing:.18em;color:#8A87A6}
+
+/* ---------- 27) exams page: navy-on-navy + codes glued to names ---------- */
+html[data-look="nabd"] .x-hero,html[data-look="nabd"] .x-hero h1,html[data-look="nabd"] .x-hero *{color:#fff!important}
+html[data-look="nabd"] .x-hero .x-sub{color:rgba(255,255,255,.78)!important}
+html[data-look="nabd"] .x-hero .x-unit span{color:rgba(255,255,255,.7)!important}
+html[data-look="nabd"] .x-hero .x-code{background:rgba(255,255,255,.16)!important;color:#fff!important}
+.x-n small{margin-inline-start:7px!important}
+.x-item .x-n{unicode-bidi:isolate}
+.x-n small{display:block!important;margin-top:4px!important;margin-inline-start:0!important;font-size:11.5px!important;opacity:.85;text-align:right!important}
+/* «X من Y» — كتلات منفصلة بترتيب عربي ثابت، مفيش كسر ومفيش قلب اتجاه */
+.cnt{display:inline-flex;gap:4px;align-items:baseline;unicode-bidi:isolate}
+.cnt b,.cnt i{font-style:normal;font-weight:inherit;white-space:nowrap}
+/* «X من Y» جوه خلية إحصائيات: سطر واحد، مش كتل فوق بعض */
+.cnt{display:inline-flex!important;flex-wrap:nowrap!important;gap:3px!important;align-items:baseline!important}
+.cnt b,.cnt i{display:inline!important;margin:0!important;font-size:inherit!important;line-height:1.2!important}
+.sh-board .sb-c .cnt{font-size:12px!important}
+.lec-prog .lp-c .cnt{font-size:10.5px!important}
+
+.cnt{direction:rtl!important}
+
+/* ---------- ٢٨) إصلاحات المراجعة البصرية (٣١/١٢) ---------- */
+/* ١) أشرطة التقدّم: المسار فاتح والتعبئة هي الغامقة — كان العكس فالعين تشوف الشريط مليان */
+html[data-look="nabd"] .pc-barline .pc-bar{background:#EDE9FB!important;border-color:#E2DCF7!important}
+html[data-look="nabd"] .pc-barline .pc-bar i{border-inline-end:0!important}
+/* ٦) التواريخ والأكواد ما تتكسرش رأسي ولا تنزل سطرين */
+.x-when,.x-when span,.x-time,.cp-ex,.cp-done,.v2-exam-days,.sh-hero .sh-ex,.ex-chip,.x-code{white-space:nowrap!important}

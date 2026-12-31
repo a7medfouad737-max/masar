@@ -1,9 +1,23 @@
+/* عدّ عربي صح: 1 «محاضرة واحدة» · 2 «محاضرتين» · 3-10 «محاضرات» · 11+ «محاضرة» */
+/* «X من Y» كتلات منفصلة — كل رقم في سبان لوحده عشان الترتيب ما يتقلبش */
+function cntHTML(a, b) {
+  return '<span class="cnt" dir="rtl"><b>' + String(a) + '</b><i>من</i><b>' + String(b) + '</b></span>';
+}
+function masarPlural(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
 /* مسار · «نبض» — صفحة المادة: هيدر + هيرو + تابات + كروت المحاضرات + البار السفلي */
 (function () {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'subject') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
@@ -16,7 +30,9 @@
     var head = document.getElementById('shead');
     if (!wrap || !head) return;
     var id = sid();
-    var s = SUBJECTS.filter(function (x) { return x.id === id; })[0] || SUBJECTS[0];
+    var dflt = (typeof window.MASAR_DEFAULT_SUBJECT === 'function') ? window.MASAR_DEFAULT_SUBJECT() : '';
+    var s = SUBJECTS.filter(function (x) { return x.id === id; })[0]
+      || SUBJECTS.filter(function (x) { return x.id === dflt; })[0] || SUBJECTS[0];
     var fs = FILES.filter(function (f) { return f.subject === s.id; });
     var lec = fs.filter(function (f) { return f.part === 'lectures'; });
     var sec = fs.filter(function (f) { return f.part === 'section'; });
@@ -40,7 +56,7 @@
     hero.innerHTML = '<div class="sh-code">' + esc(s.code || '') + '</div>'
       + '<h1>' + esc(s.name) + '</h1>'
       + '<div class="sh-meta">'
-      + '<span>' + ar(lec.length) + ' محاضرة</span>'
+      + '<span>' + masarPlural(lec.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + '</span>'
       + (sec.length ? '<span>' + ar(sec.length) + ' سكشن</span>' : '')
       + (qf.length ? '<span>' + ar(qf.length) + ' ملف أسئلة</span>' : '')
       + '</div>'
@@ -65,7 +81,7 @@
     var board = document.createElement('div');
     board.className = 'sh-board';
     board.innerHTML = '<div class="sb-c"><b>' + ar(totB ? Math.round(totG / totB * 100) : 0) + '٪</b><span>بلوكات فهمتها</span></div>'
-      + '<div class="sb-c"><b><bdi dir="ltr">' + (totC ? ar(totCD) + '/' + ar(totC) : '—') + '</bdi></b><span>بطاقات</span></div>'
+      + '<div class="sb-c"><b>' + (totC ? cntHTML(totCD, totC) : '—') + '</b><span>كارت</span></div>'
       + '<div class="sb-c"><b>' + ar(qzN) + '</b><span>كويزات</span></div>'
       + '<div class="sb-c"><b>' + ar(totM) + '</b><span>أخطاء</span></div>';
     wrap.insertBefore(board, hero.nextSibling);
@@ -123,8 +139,8 @@
       var pct = blocks ? Math.round(gotN / blocks * 100) : 0;
       var box = document.createElement('div');
       box.className = 'lec-prog';
-      box.innerHTML = '<span class="lp-c"><b>' + ar(pct) + '٪</b><i>فهمت <bdi dir="ltr">' + ar(gotN) + '/' + ar(blocks) + '</bdi></i></span>'
-        + '<span class="lp-c"><b><bdi dir="ltr">' + (cardsT ? ar(cardsD) + '/' + ar(cardsT) : '—') + '</bdi></b><i>بطاقات</i></span>'
+      box.innerHTML = '<span class="lp-c"><b>' + ar(pct) + '٪</b><i>فهمت ' + cntHTML(gotN, blocks) + '</i></span>'
+        + '<span class="lp-c"><b>' + (cardsT ? cntHTML(cardsD, cardsT) : '—') + '</b><i>كارت</i></span>'
         + '<span class="lp-c' + (mistN ? ' bad' : '') + '"><b>' + ar(mistN) + '</b><i>أخطاء</i></span>'
         + '<span class="lp-c"><b>' + agoText(op) + '</b><i>آخر فتح</i></span>'
         + '<span class="lp-bar"><em style="width:' + pct + '%"></em></span>';

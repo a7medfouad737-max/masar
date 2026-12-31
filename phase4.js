@@ -256,7 +256,7 @@
         return;
       }
       const p = pick[i];
-      body.innerHTML = `<div class="sleep-top"><span>بطاقة <bdi dir="ltr">${ar(i + 1)}/${ar(pick.length)}</bdi></span><span>${p.f.title}</span></div>
+      body.innerHTML = `<div class="sleep-top"><span>بطاقة <bdi dir="ltr">${ar(i + 1)} من ${ar(pick.length)}</bdi></span><span>${p.f.title}</span></div>
         <div class="sleep-card" id="sc">
           <div class="sc-q"><bdi dir="ltr">${p.c[0]}</bdi>${p.c[2] ? `<i><bdi dir="rtl">${p.c[2]}</bdi></i>` : ''}</div>
           <div class="sc-a"><bdi dir="ltr">${p.c[1]}</bdi>${p.c[3] ? `<i><bdi dir="rtl">${p.c[3]}</bdi></i>` : ''}</div>
@@ -366,7 +366,7 @@
         return;
       }
       const q = data.q[i];
-      body.innerHTML = `<div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(data.q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
+      body.innerHTML = `<div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)} من ${ar(data.q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
         <div class="qbar"><i style="width:${(i / data.q.length) * 100}%"></i></div>
         <div class="qcard">
           <h2><bdi dir="ltr">${q.q}</bdi></h2>

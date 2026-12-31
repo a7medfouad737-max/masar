@@ -9,7 +9,7 @@
 
   function plain(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); }
   function cut(s, n) { s = plain(s); return s.length > n ? s.slice(0, n - 1).trim() + '…' : s; }
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   function model(key) {
     var L = LESSONS[key];

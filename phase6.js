@@ -153,8 +153,13 @@
   }
 
   /* ---------- ١٣ + ١٥) صورة التقدم والشارات ---------- */
+  /* التقدّم بالمحاضرات بس — نفس الرقم اللي في الرئيسية وصفحة المادة والرسم البياني */
+  function LEC() { return (window.FILES || []).filter(f => f.part === 'lectures'); }
+  function LECN() { return LEC().length; }
+  function lecDone(S) { return LEC().filter(f => S && S.done && S.done[f.id]).length; }
+
   function badgeList(S) {
-    const done = Object.keys(S.done || {}).length;
+    const done = lecDone(S);
     const anySubj = (window.SUBJECTS || []).some(s => { const fs = filesOf(s.id); return fs.length && fs.every(f => S.done && S.done[f.id]); });
     const perfect = Object.keys(S.quiz || {}).some(k => (S.quiz[k].best || 0) >= 100);
     const visits = (S.visits || []).slice().sort();
@@ -164,15 +169,15 @@
     const notes = Object.keys(S.notes || {}).length;
     return [
       { icon: ic('book'), name: 'أول درس خلصته', got: done >= 1, now: done, need: 1 },
-      { icon: ic('hash'), name: '١٠ دروس خلصتها', got: done >= 10, now: done, need: 10 },
+      { icon: ic('hash'), name: '10 دروس خلصتها', got: done >= 10, now: done, need: 10 },
       { icon: ic('trophy'), name: 'مادة كاملة خلصتها', got: anySubj, now: 0, need: 0 },
       { icon: ic('target'), name: 'جبت ١٠٠٪ في كويز', got: perfect, now: 0, need: 0 },
-      { icon: ic('flame'), name: '٧ أيام متتالية', got: run >= 7, now: run, need: 7 },
+      { icon: ic('flame'), name: '7 أيام متتالية', got: run >= 7, now: run, need: 7 },
       { icon: ic('pen'), name: 'أول ملاحظة كتبتها', got: notes >= 1, now: notes, need: 1 },
       { icon: ic('check'), name: 'دفتر أخطاء فاضي', got: mist === 0 && done > 0, now: mist, need: 0 },
-      { icon: ic('bulb'), name: 'علّمت ٥ حاجات «مش فاهم»', got: Object.keys(S.unsure || {}).length >= 5, now: Object.keys(S.unsure || {}).length, need: 5 },
-      { icon: ic('folder'), name: 'فتحت ٢٠ درس', got: Object.keys(S.opened || {}).length >= 20, now: Object.keys(S.opened || {}).length, need: 20 },
-      { icon: ic('stack'), name: 'كل دروس الترم', got: done >= (window.FILES || []).length && (window.FILES || []).length > 0, now: done, need: (window.FILES || []).length }
+      { icon: ic('bulb'), name: 'علّمت 5 حاجات «مش فاهم»', got: Object.keys(S.unsure || {}).length >= 5, now: Object.keys(S.unsure || {}).length, need: 5 },
+      { icon: ic('folder'), name: 'فتحت 20 درس', got: Object.keys(S.opened || {}).length >= 20, now: Object.keys(S.opened || {}).length, need: 20 },
+      { icon: ic('stack'), name: 'كل دروس الترم', got: done >= LECN() && LECN() > 0, now: done, need: LECN() }
     ];
   }
 
@@ -188,20 +193,20 @@
     c.fillText('مسار', W / 2, 130);
     c.font = '500 34px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
     c.fillText('CREATED BY AHMED FOUAD', W / 2, 190);
-    const done = Object.keys(S.done || {}).length, total = (window.FILES || []).length || 0;
+    const done = lecDone(S), total = LECN() || 0;
     const p = pctv(done, total);
     c.fillStyle = '#151515'; c.font = '900 190px Tajawal, sans-serif';
     c.fillText(ar(p) + '%', W / 2, 400);
     c.font = '500 40px Tajawal, sans-serif'; c.fillStyle = '#4A453F';
-    c.fillText(`${ar(done)} من ${ar(total)} ملف خلصتهم`, W / 2, 460);
+    c.fillText(`${ar(done)} من ${ar(total)} محاضرة خلصتهم`, W / 2, 460);
     let y = 560;
-    (window.SUBJECTS || []).filter(s => filesOf(s.id).length).forEach(s => {
-      const fs = filesOf(s.id), d2 = fs.filter(f => S.done && S.done[f.id]).length;
+    (window.SUBJECTS || []).filter(s => LEC().some(f => f.subject === s.id)).forEach(s => {
+      const fs = LEC().filter(f => f.subject === s.id), d2 = fs.filter(f => S.done && S.done[f.id]).length;
       const pc = pctv(d2, fs.length);
       c.textAlign = 'right'; c.fillStyle = '#151515'; c.font = '700 36px Tajawal, sans-serif';
       c.fillText(s.name, W - 110, y);
       c.textAlign = 'left'; c.fillStyle = '#4A453F'; c.font = '500 32px Tajawal, sans-serif';
-      c.fillText(ar(d2) + '/' + ar(fs.length), 110, y);
+      c.fillText(ar(d2) + ' من ' + ar(fs.length), 110, y);
       c.fillStyle = 'rgba(21,21,21,.12)'; c.fillRect(110, y + 18, W - 220, 18);
       c.fillStyle = s.color; c.fillRect(W - 110 - (W - 220) * pc / 100, y + 18, (W - 220) * pc / 100, 18);
       y += 78;
@@ -218,19 +223,19 @@
   function progress() {
     const host = $('#pbody'); if (!host) return;
     const S = load();
-    const done = Object.keys(S.done || {}).length, total = (window.FILES || []).length;
+    const done = lecDone(S), total = LECN();
     const badges = badgeList(S);
     const got = badges.filter(b => b.got).length;
     $('#phead').innerHTML = `<div class="s5-head"><a class="s5-back" href="index.html">→ كل المواد</a>
       <div class="s5-kicker">تقدّمك</div><h1>صورة تقدّمك وشاراتك</h1>
       <p class="s5-sub">الصورة بتتولد من بياناتك الحقيقية على الجهاز ده.</p></div>`;
-    host.innerHTML = `<div class="s5-row"><span class="s5-chip">${ar(done)} من ${ar(total)} ملف</span><span class="s5-chip">${ar(got)} شارة من ${ar(badges.length)}</span></div>
+    host.innerHTML = `<div class="s5-row"><span class="s5-chip">${ar(done)} من ${ar(total)} محاضرة</span><span class="s5-chip">${ar(got)} شارة من ${ar(badges.length)}</span></div>
       <div class="s5-share"><canvas id="pcard" width="1080" height="1350"></canvas></div>
       <div class="s5-row"><button class="btn" id="pdl">حمّل الصورة</button><button class="btn ghost" id="pshare">شاركها</button><span id="pnotify"></span></div>
       <h3 class="s5-h3">الشارات</h3>
       <div class="s5-badges">${badges.map(b => `<div class="s5-badge${b.got ? ' got' : ''}">
         <span class="s5-bi">${b.icon}</span><span class="s5-bn">${esc(b.name)}</span>
-        <span class="s5-bs">${b.got ? 'واخدها ✓' : (b.need ? `<bdi dir="ltr">${ar(b.now)} / ${ar(b.need)}</bdi>` : 'لسه')}</span></div>`).join('')}</div>`;
+        <span class="s5-bs">${b.got ? 'واخدها ✓' : (b.need ? `<bdi dir="ltr">${ar(b.now)} من ${ar(b.need)}</bdi>` : 'لسه')}</span></div>`).join('')}</div>`;
     const cv = $('#pcard'); drawCard(cv, S);
     const name = 'masar-progress.png';
     $('#pdl').onclick = () => {

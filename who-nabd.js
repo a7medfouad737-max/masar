@@ -1,7 +1,7 @@
 /* مسار · «نبض» — صفحة «الطلاب» للأدمن: كروت، بحث، ترتيب، ملخص */
 (function () {
   'use strict';
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n == null ? '' : n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   var ADMIN_MAIL = 'ahmedfouad@masar-students.web.app';

@@ -2,7 +2,7 @@
 (function () {
   if (!document.body || document.body.dataset.page !== 'subject') return;
 
-  var AR = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var AR = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); };
   var LBL = { lectures: 'المحاضرات', section: 'السكاشن', questions: 'الأسئلة' };
   var ARX = /[\u0600-\u06FF]/;
   var cur = 'lectures';

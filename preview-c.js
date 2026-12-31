@@ -2,7 +2,7 @@ const THUMB = {"anatomy": "◍", "chem": "⚗", "physics": "⌁", "mechanics": "
 
 const S = JSON.parse(localStorage.getItem('masar.preview.done') || 'null') || {};
 function isDone(id) { return !!S[id]; }
-function arNum(n) { return String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]); }
+function arNum(n) { return String(n).replace(/\d/g, d => '0123456789'[+d]); }
 function subjectOf(f) { return SUBJECTS.find(s => s.id === f.subject); }
 function pct(subjectId) {
   const all = FILES.filter(f => f.subject === subjectId);
