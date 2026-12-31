@@ -1276,3 +1276,22 @@ html.js-reveal .reveal.in{opacity:1!important;transform:none!important;filter:no
 @media (prefers-reduced-motion:reduce){
   html.js-reveal .reveal{opacity:1!important;transform:none!important;filter:none!important}
 }
+
+/* ---------- ٢٥) عمود الشرح أوسع ----------
+   كان فيه حشو ٧٨/٨٤px على يمين كل فقرة وبلوك عشان يوسّع للزر العايم،
+   فعمود النص كان ضيق. الزر بقى في الركن السفلي، والنص بياخد عرض الصفحة. */
+#lbody .blk,#lbody p,#lbody li,.lh-sum li{padding-right:0!important}
+html[data-look="nabd"] #lbody p,html[data-look="nabd"] #lbody .blk{padding-right:0!important}
+html[data-look="nabd"] .lh-sum li{padding:9px 0!important}
+
+/* ---------- ٢٦) إطارات البلوكات العادية تتشال ----------
+   القاعدة: إطار للحاجات المهمة بس. التعريفات/المقارنات/الخطوات/الأسئلة = بلوكات
+   عادية، بتفضل من غير إطار. اللي بيفضل بإطار: التنبيه (.warn) والصورة (.fig). */
+html[data-look="nabd"] .defs,
+html[data-look="nabd"] .cmp,
+html[data-look="nabd"] .dsteps,
+html[data-look="nabd"] .qa,
+html[data-look="nabd"] .qk-body{
+  background:transparent!important;border:0!important;border-radius:0!important;
+  padding:0!important;box-shadow:none!important;
+}
