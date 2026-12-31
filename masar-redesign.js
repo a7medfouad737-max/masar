@@ -25,6 +25,17 @@
       return localStorage.getItem('masar.guest') === '1';
     } catch (e) { return false; }
   }
+  /* مصدر واحد لعدّاد الأيام المتبقية في الموقع كله.
+     Math.ceil على الأيام التقويمية: النهاردة = 0، والعربية ما تقلّلش الوقت المتبقي. */
+  if (!window.masarDaysLeft) window.masarDaysLeft = function (dateStr) {
+    var d = new Date(dateStr);
+    if (!dateStr || isNaN(d.getTime())) return 0;
+    var a = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+    var n = new Date();
+    var b = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.ceil((a - b) / 86400000);
+  };
+
   var SV = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
   function ic(p) { return '<svg ' + SV + '>' + p + '</svg>'; }
   /* نفس تعريف الأدمن اللي في nabd-chrome.js — عشان رابط «الطلاب» يفضل ظاهر */
@@ -377,7 +388,7 @@
     var up = SUBJECTS.filter(function (s) { return s.exam && new Date(s.exam) > now; })
       .sort(function (a, b) { return new Date(a.exam) - new Date(b.exam); })[0];
     if (!up) return null;
-    var days = window.masarDaysLeft ? window.masarDaysLeft(up.exam) : Math.ceil((new Date(up.exam) - now) / 864e5);
+    var days = window.masarDaysLeft(up.exam);
     var el = document.createElement('a');
     el.className = 'v2-exam-card';
     el.href = 'subject.html?subject=' + up.id;
@@ -646,7 +657,7 @@
     if (!sub) return;
     document.body.style.setProperty('--sc', subjColor(sub.id));
     if (!sub.exam) return;
-    var days = window.masarDaysLeft ? window.masarDaysLeft(sub.exam) : Math.ceil((new Date(sub.exam) - Date.now()) / 864e5);
+    var days = window.masarDaysLeft(sub.exam);
     var el = document.createElement('div');
     el.className = 'v2-sh-exam';
     el.innerHTML = '<span class="v2-kicker">الامتحان</span><b>'

@@ -136,9 +136,10 @@
       var d = document.getElementById('doneBtn');
       return (d && d.classList.contains('on')) ? '✓ خلصت المحاضرة' : 'خلصت المحاضرة';
     };
+    /* زرار «خلصت المحاضرة» بقى واحد بس: #doneBtn جوه نص المحاضرة.
+       البار السفلي فيه «ابدأ الكويز» بس عشان مفيش زرارين لنفس الحاجة. */
     bar.innerHTML =
-      '<a class="ghost" id="lh-done" role="button" tabindex="0">' + doneLbl() + '</a>'
-      + '<a class="solid" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز'
+      '<a class="solid" href="quiz.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">ابدأ الكويز'
       + (qn ? ' · ' + ar(qn) + ' ' + (qn === 1 ? 'سؤال' : qn === 2 ? 'سؤالان' : 'أسئلة') : '') + '</a>';
     document.documentElement.appendChild(bar);
     /* كمّل من حيث وقفت: نحفظ موضع القراءة لكل محاضرة ونرجعه لما يرجع */

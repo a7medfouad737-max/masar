@@ -261,7 +261,7 @@
   var AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   /* مصدر واحد لعدّاد الأيام في الموقع كله. Math.ceil على الأيام التقويمية:
      العداد ما يقلّلش الوقت المتبقي أبدًا، والنهاردة = 0 مش 1. */
-  window.masarDaysLeft = function (dateStr) {
+  if (!window.masarDaysLeft) window.masarDaysLeft = function (dateStr) {
     var d = new Date(dateStr);
     if (!dateStr || isNaN(d.getTime())) return 0;
     var a = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());

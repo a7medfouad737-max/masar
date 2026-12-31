@@ -48,6 +48,7 @@
   function startMs(e) { return e ? new Date(e.start).getTime() : 0; }
   /* فرق الأيام بالتقويم (مش بالكسور): ٣٠ ديسمبر → ٣ يناير = ٤ أيام */
   function daysTo(start) {
+    if (window.masarDaysLeft) return window.masarDaysLeft(start);
     var e = new Date(start), t = new Date();
     if (isNaN(e.getTime())) return null;
     var a = Date.UTC(e.getFullYear(), e.getMonth(), e.getDate());
