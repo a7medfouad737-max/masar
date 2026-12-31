@@ -43,7 +43,7 @@
       + '<div class="jr-brand"><span class="jr-logo">م</span>'
       + '<span class="jr-brand-t"><b>مسار</b><i>AHMED FOUAD</i></span></div>'
       + '<div class="jr-headprog"><span>أنجزت <b>' + ar(pct()) + '٪</b> من الرحلة</span>'
-      + '<div class="jr-bar"><i style="width:' + pct() + '%"></i></div></div>'
+      + (pct() > 0 ? '<div class="jr-bar"><i style="width:' + pct() + '%"></i></div>' : '') + '</div>'
       + '</div>';
   }
 
@@ -158,8 +158,8 @@
       + '<div class="jr-exam"><b>خيالك في الامتحان</b>'
       + '<p class="jr-p" dir="ltr">' + esc(s.exam) + '</p>'
       + (s.examAr ? tr(s.examAr) : '') + '</div>'
-      + '<div class="jr-nav"><button type="button" data-nav="prev">→ السابق</button>'
-      + '<button type="button" class="pri" data-nav="next">' + (i === J.stations.length - 1 ? 'الخلاصة والمراجعة ←' : 'المحطة اللي بعدها ←') + '</button></div>'
+      + '<div class="jr-nav"><button type="button" data-nav="prev">السابق</button>'
+      + '<button type="button" class="pri" data-nav="next">' + (i === J.stations.length - 1 ? 'الخلاصة والمراجعة' : 'المحطة اللي بعدها') + '</button></div>'
       + '</div>';
   }
 
@@ -244,7 +244,7 @@
       + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
       + '<b class="jr-quiz-lbl">كويز سريع — الإجابة مخفية لحد ما تدوس</b>'
       + q
-      + '<div class="jr-nav"><button type="button" data-nav="prev">→ رجوع للمحطة الأخيرة</button>'
+      + '<div class="jr-nav"><button type="button" data-nav="prev">رجوع للمحطة الأخيرة</button>'
       + '<button type="button" class="pri" data-nav="restart">ابدأ الرحلة من الأول</button></div></div>';
   }
 

@@ -256,3 +256,13 @@ body.journey-on #lside,body.journey-on #lsideOpen{display:none!important}
   .jr-headprog{max-width:none;flex:1}
   .jr-headprog>span{text-align:right;font-size:10.5px}
 }
+
+/* ===== v9 — بادج «ع» مش مقطوع + شريط تقدّم أنضف + أزرار تنقل من غير أسهم ===== */
+.jr-tr-i{width:22px;height:22px;font-size:11.5px;line-height:1;padding:0 0 1px;overflow:visible;align-self:center}
+.jr-headprog{gap:6px}
+.jr-head .jr-bar{height:5px}
+.jr-nav button{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:900px){
+  .jr-nav{gap:8px}
+  .jr-nav button{font-size:12.5px;padding:11px 8px;min-width:0;flex:1}
+}
