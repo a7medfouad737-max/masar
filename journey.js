@@ -81,8 +81,9 @@
       + '</div>'
       + '<div class="jr-outcomes"><b>بعد الرحلة دي هتقدر…</b><ul dir="ltr">'
       + J.outcomes.map(function (o, k) {
-        var a2 = (J.outcomesAr || [])[k];
-        return '<li><span class="jr-li-en">' + esc(o) + '</span>'
+        var en = Array.isArray(o) ? o[0] : o;
+        var a2 = Array.isArray(o) ? o[1] : (J.outcomesAr || [])[k];
+        return '<li><span class="jr-li-en"><b class="jr-tick">✓</b>' + esc(en) + '</span>'
           + (a2 ? '<span class="jr-li-ar">' + ar(a2) + '</span>' : '') + '</li>';
       }).join('')
       + '</ul></div>'
@@ -123,9 +124,13 @@
   function stationHTML(i) {
     var s = J.stations[i];
     var opts = s.check.options.map(function (o, k) {
-      return '<button type="button" class="jr-opt" data-opt="' + k + '"><bdi>' + esc(o) + '</bdi></button>';
+      var en = typeof o === 'string' ? o : o.en;
+      var a2 = typeof o === 'string' ? '' : (o.ar || '');
+      return '<button type="button" class="jr-opt" data-opt="' + k + '">'
+        + '<bdi dir="ltr" class="o-en">' + esc(en) + '</bdi>'
+        + (a2 ? '<i class="o-ar">' + ar(a2) + '</i>' : '') + '</button>';
     }).join('');
-    var steps = s.example.steps.map(function (st, k) {
+    var steps = (s.example ? s.example.steps : []).map(function (st, k) {
       return '<div class="jr-step"><button type="button" data-step="' + k + '">'
         + '<bdi dir="ltr" class="jr-st-q">' + esc(st.q) + '</bdi>'
         + (st.qAr ? '<i class="jr-ar">' + ar(st.qAr) + '</i>' : '') + '</button>'
@@ -149,15 +154,20 @@
       + '<div class="jr-q-en" dir="ltr">' + esc(s.check.q) + '</div>'
       + (s.check.qAr ? '<div class="jr-q-ar">' + ar(s.check.qAr) + '</div>' : '')
       + opts
+      + '<div class="jr-chk-btns">'
+      + (s.check.hint ? '<button type="button" class="jr-hint-b" data-hint>تلميح</button>' : '')
+      + '<button type="button" class="jr-reveal" data-reveal>شوف الإجابة</button></div>'
+      + (s.check.hint ? '<div class="jr-hint"><p class="jr-p" dir="ltr">' + esc(s.check.hint) + '</p>'
+        + (s.check.hintAr ? '<p class="jr-why-ar">' + ar(s.check.hintAr) + '</p>' : '') + '</div>' : '')
       + '<div class="jr-why"><p class="jr-p" dir="ltr">' + esc(s.check.why) + '</p>'
       + (s.check.whyAr ? '<p class="jr-why-ar">' + ar(s.check.whyAr) + '</p>' : '') + '</div></div>'
-      + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
-      + '<div class="jr-ex"><b><bdi dir="ltr">' + esc(s.example.title) + '</bdi>'
-      + (s.example.titleAr ? '<i class="jr-ar">' + ar(s.example.titleAr) + '</i>' : '') + '</b>' + steps + '</div>'
-      + '<div class="jr-tags"><span class="jr-tag trap">فخ في الامتحان</span></div>'
-      + '<div class="jr-exam"><b>خيالك في الامتحان</b>'
-      + '<p class="jr-p" dir="ltr">' + esc(s.exam) + '</p>'
-      + (s.examAr ? tr(s.examAr) : '') + '</div>'
+      + (s.example ? '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
+        + '<div class="jr-ex"><b><bdi dir="ltr">' + esc(s.example.title) + '</bdi>'
+        + (s.example.titleAr ? '<i class="jr-ar">' + ar(s.example.titleAr) + '</i>' : '') + '</b>' + steps + '</div>' : '')
+      + (s.exam ? '<div class="jr-tags"><span class="jr-tag trap">فخ في الامتحان</span></div>'
+        + '<div class="jr-exam"><b>خيالك في الامتحان</b>'
+        + '<p class="jr-p" dir="ltr">' + esc(s.exam) + '</p>'
+        + (s.examAr ? tr(s.examAr) : '') + '</div>' : '')
       + '<div class="jr-nav"><button type="button" data-nav="prev">السابق</button>'
       + '<button type="button" class="pri" data-nav="next">' + (i === J.stations.length - 1 ? 'الخلاصة والمراجعة' : 'المحطة اللي بعدها') + '</button></div>'
       + '</div>';
@@ -177,6 +187,12 @@
       + '<line x1="60" y1="192" x2="60" y2="18" marker-end="url(#jrAh)"/></g>'
       + '<text x="348" y="174" class="jrs-l">x</text>'
       + '<text x="52" y="16" class="jrs-l">y</text>';
+  }
+  function axes0(k) {
+    if (k === 'slope' || k === 'intercept' || k === 'pointslope' || k === 'interceptform' || k === 'parallel' || k === 'distance') {
+      return '<g stroke="#EFEBFB" stroke-width="1">' + grid() + '</g>' + axes();
+    }
+    return '';
   }
   function figureHTML(s) {
     var k = s.kind || 'slope';
@@ -213,6 +229,58 @@
         + '<path d="M204 90 L216 86 L220 98" class="jrs-dash" fill="none"/>'
         + '<text x="240" y="70" class="jrs-l">m₁ = m₂</text>'
         + '<text x="240" y="112" class="jrs-l">m₁ · m₂ = −1</text>';
+    } else if (k === 'gates') {
+      body = '<rect x="52" y="74" width="256" height="98" rx="10" class="jrs-wall"/>';
+      for (var gi = 0; gi < 6; gi++) {
+        var gx = 66 + gi * 40;
+        body += '<path d="M' + gx + ' 172 L' + gx + ' 126 A14 14 0 0 1 ' + (gx + 28) + ' 126 L' + (gx + 28) + ' 172 Z" class="jrs-gate"/>'
+          + '<text x="' + (gx + 10) + '" y="66" class="jrs-l">' + (gi + 1) + '</text>';
+      }
+      body += '<text x="150" y="192" class="jrs-l">lock one gate = chain stops</text>';
+    } else if (k === 'shield') {
+      body = '<path d="M150 34 L232 62 V118 C232 152 196 174 150 184 C104 174 68 152 68 118 V62 Z" class="jrs-shield"/>';
+      for (var si = 0; si < 4; si++) {
+        body += '<path d="M' + (100 + (si % 2) * 46) + ' ' + (86 + Math.floor(si / 2) * 34) + ' l7 8 l13 -16" class="jrs-tick"/>';
+      }
+      body += '<text x="248" y="86" class="jrs-l">prevent</text><text x="248" y="110" class="jrs-l">break</text>'
+        + '<text x="248" y="134" class="jrs-l">reduce</text><text x="248" y="158" class="jrs-l">protect</text>';
+    } else if (k === 'chain') {
+      var lbl = ['Agent', 'Reservoir', 'Exit', 'Transmit', 'Entry', 'Host'];
+      body = '';
+      for (var ci = 0; ci < 6; ci++) {
+        var cx = 52 + ci * 51;
+        if (ci < 5) body += '<line x1="' + (cx + 18) + '" y1="100" x2="' + (cx + 33) + '" y2="100" class="jrs-dash"/>';
+        body += '<circle cx="' + cx + '" cy="100" r="17" class="jrs-node"/>'
+          + '<text x="' + (cx - 3) + '" y="104" class="jrs-t" fill="#fff">' + (ci + 1) + '</text>'
+          + '<text x="' + (cx - 24) + '" y="134" class="jrs-l">' + lbl[ci] + '</text>';
+      }
+      body += '<text x="88" y="170" class="jrs-l">six links, one chain</text>';
+    } else if (k === 'transmit') {
+      body = '<circle cx="80" cy="62" r="14" class="jrs-node"/><circle cx="200" cy="62" r="14" class="jrs-node"/>'
+        + '<line x1="98" y1="62" x2="180" y2="62" class="jrs-line" marker-end="url(#jrAh)"/>'
+        + '<text x="96" y="40" class="jrs-l">direct · droplets, contact</text>'
+        + '<circle cx="80" cy="140" r="14" class="jrs-node"/>'
+        + '<rect x="152" y="120" width="40" height="40" rx="8" class="jrs-box"/>'
+        + '<circle cx="264" cy="140" r="14" class="jrs-node"/>'
+        + '<line x1="98" y1="140" x2="146" y2="140" class="jrs-line"/><line x1="196" y1="140" x2="246" y2="140" class="jrs-line"/>'
+        + '<text x="212" y="112" class="jrs-l">vehicle</text>'
+        + '<text x="96" y="182" class="jrs-l">indirect · air, water, food, insects</text>';
+    } else if (k === 'host') {
+      body = '<circle cx="96" cy="72" r="20" class="jrs-node"/><path d="M66 170 C66 126 126 126 126 170" class="jrs-body"/>';
+      var fac = ['age', 'immunity', 'chronic disease', 'nutrition', 'vaccination'];
+      for (var fi = 0; fi < 5; fi++) {
+        body += '<rect x="168" y="' + (40 + fi * 26) + '" width="150" height="20" rx="10" class="jrs-box"/>'
+          + '<text x="176" y="' + (54 + fi * 26) + '" class="jrs-l">' + fac[fi] + '</text>';
+      }
+    } else if (k === 'cycle') {
+      body = '<circle cx="104" cy="66" r="16" class="jrs-node"/><text x="84" y="42" class="jrs-l">mosquito</text>'
+        + '<circle cx="248" cy="66" r="16" class="jrs-node"/><text x="238" y="42" class="jrs-l">person</text>'
+        + '<circle cx="248" cy="150" r="16" class="jrs-node"/><text x="238" y="182" class="jrs-l">liver</text>'
+        + '<circle cx="104" cy="150" r="16" class="jrs-node"/><text x="76" y="182" class="jrs-l">red cells</text>'
+        + '<line x1="122" y1="66" x2="228" y2="66" class="jrs-line"/>'
+        + '<line x1="248" y1="84" x2="248" y2="130" class="jrs-line"/>'
+        + '<line x1="230" y1="150" x2="124" y2="150" class="jrs-line"/>'
+        + '<line x1="104" y1="132" x2="104" y2="84" class="jrs-line"/>';
     } else {
       body = '<line x1="110" y1="140" x2="260" y2="70" class="jrs-line"/>'
         + '<path d="M110 140 L260 140 L260 70" class="jrs-dash" fill="none"/>'
@@ -226,16 +294,26 @@
       + '<defs><marker id="jrAh" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">'
       + '<path d="M0,0 L6,3 L0,6 z" fill="#B9B2D6"/></marker></defs>'
       + '<g stroke="#EFEBFB" stroke-width="1">' + grid() + '</g>'
-      + axes() + body + '</svg></figure>';
+      + axes0(k) + body + '</svg>'
+      + (s.cap ? '<figcaption><bdi dir="ltr" class="cap-en">' + esc(s.cap) + '</bdi>'
+        + (s.capAr ? '<i class="cap-ar">' + ar(s.capAr) + '</i>' : '') + '</figcaption>' : '')
+      + '</figure>';
   }
 
   function summaryHTML() {
     var q = J.quiz.map(function (x, k) {
-      var o = x.options.map(function (v, j) { return '<button type="button" class="jr-opt" data-q="' + k + '" data-opt="' + j + '"><bdi>' + esc(v) + '</bdi></button>'; }).join('');
+      var o = x.options.map(function (v, j) {
+        var en = typeof v === 'string' ? v : v.en;
+        var a2 = typeof v === 'string' ? '' : (v.ar || '');
+        return '<button type="button" class="jr-opt" data-q="' + k + '" data-opt="' + j + '">'
+          + '<bdi dir="ltr" class="o-en">' + esc(en) + '</bdi>'
+          + (a2 ? '<i class="o-ar">' + ar(a2) + '</i>' : '') + '</button>';
+      }).join('');
       return '<div class="jr-quiz" data-ans="' + x.answer + '">'
         + '<div class="jr-q-en" dir="ltr">' + ar(k + 1) + '. ' + esc(x.q) + '</div>'
         + (x.qAr ? tr(x.qAr) : '') + o
-        + '<div class="jr-why">' + esc(x.why || '') + '</div></div>';
+        + '<div class="jr-why"><p class="jr-p" dir="ltr">' + esc(x.why || '') + '</p>'
+        + (x.whyAr ? '<p class="jr-why-ar">' + ar(x.whyAr) + '</p>' : '') + '</div></div>';
     }).join('');
     return '<div class="jr-sum"><h2>الخلاصة والمراجعة</h2>'
       + '<div class="jr-tags"><span class="jr-tag def">تعريف</span></div>'
@@ -323,6 +401,24 @@
       b.onclick = function () { b.parentElement.classList.toggle('open'); };
     });
 
+    root.querySelectorAll('[data-hint]').forEach(function (b) {
+      b.onclick = function () {
+        var box = b.closest('.jr-check');
+        var h = box && box.querySelector('.jr-hint');
+        if (h) h.classList.toggle('on');
+      };
+    });
+    root.querySelectorAll('[data-reveal]').forEach(function (b) {
+      b.onclick = function () {
+        var box = b.closest('.jr-check');
+        if (!box) return;
+        var ans = +box.getAttribute('data-ans');
+        box.dataset.locked = '1';
+        box.querySelectorAll('.jr-opt').forEach(function (x, j) { if (j === ans) x.classList.add('ok'); });
+        var why = box.querySelector('.jr-why');
+        if (why) why.classList.add('on');
+      };
+    });
     root.querySelectorAll('.jr-opt').forEach(function (b) {
       b.onclick = function () {
         var box = b.closest('[data-ans]');

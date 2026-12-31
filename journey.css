@@ -266,3 +266,30 @@ body.journey-on #lside,body.journey-on #lsideOpen{display:none!important}
   .jr-nav{gap:8px}
   .jr-nav button{font-size:12.5px;padding:11px 8px;min-width:0;flex:1}
 }
+
+/* ===== v10 — نموذج Muse لمحاضرة العدوى: كابشن + اختيارات مترجمة + تلميح/إجابة ===== */
+.jr-fig figcaption{padding:8px 10px 2px;text-align:left}
+.jr-fig .cap-en{display:block;direction:ltr;text-align:left;font-size:11.5px;font-weight:800;color:#3A3560;line-height:1.6}
+.jr-fig .cap-ar{display:block;font-style:normal;direction:rtl;text-align:right;font-size:11.5px;font-weight:700;color:#6E6890;line-height:1.7;margin-top:2px}
+.jr-svg .jrs-wall{fill:#F1EDFF;stroke:#C9BEF5;stroke-width:1.6}
+.jr-svg .jrs-gate{fill:#fff;stroke:#7C6CF0;stroke-width:1.6}
+.jr-svg .jrs-node{fill:#4B3BD6;stroke:#fff;stroke-width:1.5}
+.jr-svg .jrs-box{fill:#fff;stroke:#C9BEF5;stroke-width:1.5}
+.jr-svg .jrs-shield{fill:#F1EDFF;stroke:#4B3BD6;stroke-width:2}
+.jr-svg .jrs-tick{fill:none;stroke:#0A7A66;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.jr-svg .jrs-body{fill:#EEE9FF;stroke:#4B3BD6;stroke-width:1.8}
+.jr-opt{flex-direction:column;align-items:flex-start;gap:2px}
+.jr-opt .o-en{direction:ltr;text-align:left;font-weight:800}
+.jr-opt .o-ar{font-style:normal;font-size:11.5px;font-weight:700;color:#6E6890;direction:rtl;text-align:right;align-self:stretch}
+.jr-chk-btns{display:flex;gap:8px;margin:10px 0 0}
+.jr-hint-b,.jr-reveal{flex:1;border-radius:11px;padding:10px 12px;font-family:'Cairo',sans-serif;font-size:12.5px;font-weight:900;
+  cursor:pointer;min-height:44px;border:1px solid #DCD5F5;background:#fff;color:#4B3BD6}
+.jr-reveal{background:#4B3BD6;border-color:#4B3BD6;color:#fff}
+.jr-hint{display:none;margin:10px 0 0;padding:10px 12px;border-radius:11px;background:#FFFBEF;border:1px solid #F2E3B8}
+.jr-hint.on{display:block}
+.jr-hint .jr-p{font-size:12.5px;line-height:1.75;margin:0 0 4px;color:#4A4468}
+.jr-li-en .jr-tick{display:inline-block;color:#0A7A66;margin-inline-end:6px;font-weight:900}
+.jr-check .jr-opt{display:flex;flex-direction:column;align-items:stretch;gap:3px;text-align:left}
+.jr-check .jr-opt .o-en{display:block;direction:ltr;text-align:left}
+.jr-check .jr-opt .o-ar{display:block;direction:rtl;text-align:right;align-self:stretch;margin-top:2px}
+.jr-quiz .jr-opt{display:flex;flex-direction:column;align-items:stretch;gap:3px}

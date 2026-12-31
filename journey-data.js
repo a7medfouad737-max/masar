@@ -162,3 +162,193 @@ window.MASAR_JOURNEYS['math-l1'] = {
     { q: 'Perpendicular to y = x/2 + 1 has slope:', options: ['−2', '2', '1/2'], answer: 0, qAr: 'الخط العمودي على y = x/2 + 1 ميله:' }
   ]
 };
+
+/* ===== مكافحة العدوى — المحاضرة ١ — «دافع عن القلعة» ===== */
+window.MASAR_JOURNEYS['infection-l1'] = {
+  title: 'Defend the Castle',
+  titleAr: 'مكافحة العدوى — المحاضرة ١',
+  intro: 'Six gates stand between the germ and the host, and locking one gate stops the attack. What infection prevention and control is, what an infection is, why it matters, the basic measures, then the six links of the chain and the malaria cycle that runs through them.',
+  introAr: 'ست بوابات بين الجرثومة والعائل، وقفل بوابة واحدة بيوقف الهجوم. يعني إيه منع العدوى ومكافحتها، وإيه هي العدوى، وليه مهمة، والإجراءات الأساسية، وبعدها حلقات السلسلة الستة ودورة الملاريا اللي بتعدي عليها.',
+  minutes: 26,
+  outcomes: [
+    ['Define infection prevention and control, and say what an infection is.', 'تعريف منع العدوى ومكافحتها، وتعريف العدوى.'],
+    ['Name the four aims of IPC and the four basic measures.', 'أربع أهداف لمنع العدوى وأربع إجراءات أساسية.'],
+    ['List the six links of the chain of infection in order.', 'حلقات سلسلة العدوى الستة بالترتيب.'],
+    ['Tell direct transmission from indirect, and say who is a susceptible host.', 'تفرّق بين الانتقال المباشر وغير المباشر، وتعرف مين العائل القابل للعدوى.'],
+    ['Walk the malaria cycle through the six links.', 'تمشي دورة الملاريا على الحلقات الستة.']
+  ],
+  stations: [
+    {
+      id: 'i1', kind: 'gates', min: 5,
+      title: 'Gate 1: the basics',
+      titleAr: 'البوابة ١: الأساسيات',
+      cap: 'Six gates stand between the germ and the host. Lock one and the chain stops.',
+      capAr: 'ست بوابات بين الجرثومة والعائل. اقفل واحدة والسلسلة بتقف.',
+      body: 'Infection prevention and control (IPC) is the systematic approach used to prevent and reduce the transmission of infectious microorganisms. An infection happens when a microorganism enters the body, multiplies, and may cause disease. It enters through the nose, the mouth, the eye, the skin, the blood or the genital tract — and the course runs over ten chapters, starting with this introduction and the chain.',
+      bodyAr: 'منع العدوى ومكافحتها (IPC) هو النهج المنظم لمنع وتقليل انتقال الميكروبات المعدية. والعدوى بتحصل لما ميكروب يدخل الجسم ويتكاثر وقد يسبب مرضاً. بيدخل من الأنف أو الفم أو العين أو الجلد أو الدم أو الجهاز التناسلي — والمقرر عشرة فصول، بيبدأ بالمقدمة والسلسلة.',
+      check: {
+        q: 'What is an infection?',
+        qAr: 'إيه هي العدوى؟',
+        options: [
+          { en: 'A microorganism enters the body, multiplies, and may cause disease', ar: 'ميكروب يدخل الجسم ويتكاثر وقد يسبب مرضاً' },
+          { en: 'A room that is not cleaned', ar: 'غرفة مش نضيفة' },
+          { en: 'A type of antibiotic', ar: 'نوع من المضادات الحيوية' },
+          { en: 'A laboratory test', ar: 'تحليل معملي' }
+        ],
+        answer: 0,
+        hint: 'It happens inside the body, not in the room around it.',
+        hintAr: 'بتحصل جوّه الجسم، مش في الغرفة اللي حواليه.',
+        why: 'Entry, then multiplication, then possible disease — the three parts together.',
+        whyAr: 'دخول، وبعدها تكاثر، وبعدها احتمال مرض — التلاتة مع بعض.'
+      }
+    },
+    {
+      id: 'i2', kind: 'shield', min: 4,
+      title: 'What IPC measures aim to do',
+      titleAr: 'إجراءات منع العدوى بتعمل إيه',
+      cap: 'Four aims on the shield, and the four basic measures behind it.',
+      capAr: 'أربع أهداف على الدرع، وأربع إجراءات أساسية وراها.',
+      body: 'IPC measures aim to prevent infections before they occur, break the chain of infection, reduce the spread of infectious diseases, and protect healthcare and laboratory personnel. They matter because they reduce morbidity and mortality, prevent outbreaks, lower healthcare costs and protect staff. The basic measures are hand hygiene, personal protective equipment, cleaning, disinfection and sterilisation, and safe handling of sharps.',
+      bodyAr: 'إجراءات منع العدوى بتهدف لمنع العدوى قبل حدوثها، وكسر سلسلة العدوى، وتقليل انتشار الأمراض المعدية، وحماية العاملين بالرعاية والمختبرات. ومهمة لأنها بتقلل المرض والوفيات، وبتمنع الفاشيات، وبتقلل التكاليف، وبتحمي العاملين. والإجراءات الأساسية هي نظافة اليدين، ومعدات الوقاية الشخصية، والتنظيف والتطهير والتعقيم، والتعامل الآمن مع الأدوات الحادة.',
+      check: {
+        q: 'Which of these is a basic IPC measure?',
+        qAr: 'أنهي واحد إجراء أساسي لمنع العدوى؟',
+        options: [
+          { en: 'Hand hygiene', ar: 'نظافة اليدين' },
+          { en: 'Surgery', ar: 'الجراحة' },
+          { en: 'Prescribing antibiotics', ar: 'وصف المضادات الحيوية' },
+          { en: 'Radiography', ar: 'الأشعة' }
+        ],
+        answer: 0,
+        hint: 'The cheapest thing every worker does between patients.',
+        hintAr: 'أرخص حاجة كل عامل بيعملها بين مريض ومريض.',
+        why: 'Hands are the first defence — hygiene, PPE, cleaning and sharps safety are the four basic measures.',
+        whyAr: 'اليدين أول دفاع — نظافة اليدين والمعدات والتطهير والأدوات الحادة هما الأربع إجراءات.'
+      }
+    },
+    {
+      id: 'i3', kind: 'chain', min: 6,
+      title: 'Gate 2: the six links',
+      titleAr: 'البوابة ٢: الحلقات الستة',
+      cap: 'Agent → reservoir → exit → transmission → entry → susceptible host.',
+      capAr: 'العامل ← المستودع ← الخروج ← الانتقال ← الدخول ← العائل القابل للعدوى.',
+      body: 'The chain of infection has six links: the infectious agent (bacteria, viruses, fungi or parasites), the reservoir where it lives and multiplies (humans, animals, water, soil, food, plants, surfaces), the portal of exit (respiratory secretions, blood, saliva, urine, skin), the mode of transmission, the portal of entry (respiratory tract, mouth, nose, eyes, broken skin, genitourinary tract), and the susceptible host.',
+      bodyAr: 'سلسلة العدوى فيها ست حلقات: العامل المعدي (بكتيريا أو فيروسات أو فطريات أو طفيليات)، والمستودع اللي بيعيش ويتكاثر فيه (إنسان، حيوان، ماء، تربة، غذاء، نبات، أسطح)، ومنفذ الخروج (إفرازات تنفسية، دم، لعاب، بول، جلد)، وطريقة الانتقال، ومنفذ الدخول (الجهاز التنفسي، الفم، الأنف، العين، الجلد المتشقق، الجهاز البولي التناسلي)، والعائل القابل للعدوى.',
+      check: {
+        q: 'How many links are in the chain of infection?',
+        qAr: 'كام حلقة في سلسلة العدوى؟',
+        options: [
+          { en: 'Five links', ar: 'خمس حلقات' },
+          { en: 'Eight links', ar: 'تمان حلقات' },
+          { en: 'Six links', ar: 'ست حلقات' },
+          { en: 'Four links', ar: 'أربع حلقات' }
+        ],
+        answer: 2,
+        hint: 'Count the gates in the title of the lecture.',
+        hintAr: 'عدّ البوابات اللي في عنوان المحاضرة.',
+        why: 'Agent, reservoir, exit, transmission, entry, host — six.',
+        whyAr: 'العامل، المستودع، الخروج، الانتقال، الدخول، العائل — ستة.'
+      }
+    },
+    {
+      id: 'i4', kind: 'transmit', min: 4,
+      title: 'Direct and indirect transmission',
+      titleAr: 'الانتقال المباشر وغير المباشر',
+      cap: 'Direct jumps person to person; indirect takes a vehicle or a vector.',
+      capAr: 'المباشر بينتقل من شخص لشخص؛ وغير المباشر بيمرّ بوسيط أو ناقل.',
+      body: 'Direct transmission is skin contact, kissing, sexual intercourse, or droplets travelling a short distance from talking, coughing or sneezing — influenza and pneumonia spread this way. Indirect transmission is airborne, vehicle-borne or vector-borne: through contaminated objects, water, food or insects.',
+      bodyAr: 'الانتقال المباشر هو ملامسة الجلد أو التقبيل أو الجماع، أو رشاشات بتقطع مسافة قصيرة من الكلام أو الكحة أو العطس — الإنفلونزا والالتهاب الرئوي بينتقلوا كده. وغير المباشر محمول بالهواء أو بوسيط أو بناقل: عن طريق أشياء ملوثة أو ماء أو غذاء أو حشرات.',
+      check: {
+        q: 'Droplets from a cough travel…',
+        qAr: 'الرشاشات من الكحة بتنتقل…',
+        options: [
+          { en: 'Through the air indirectly', ar: 'بالهواء بشكل غير مباشر' },
+          { en: 'By insects', ar: 'بالحشرات' },
+          { en: 'By food', ar: 'بالغذاء' },
+          { en: 'A short distance, directly', ar: 'مسافة قصيرة، بشكل مباشر' }
+        ],
+        answer: 3,
+        hint: 'Droplets are heavy — they do not float across a room.',
+        hintAr: 'الرشاشات تقيلة — مش بتطفو عبر الغرفة.',
+        why: 'Droplet spread is direct and short-range; airborne is the indirect one.',
+        whyAr: 'انتقال الرشاشات مباشر ومسافته قصيرة؛ المحمول بالهواء هو غير المباشر.'
+      }
+    },
+    {
+      id: 'i5', kind: 'host', min: 4,
+      title: 'The susceptible host',
+      titleAr: 'العائل القابل للعدوى',
+      cap: 'Five factors decide how easily a host gives way.',
+      capAr: 'خمس عوامل بتحدد سهولة استسلام العائل.',
+      body: 'The susceptible host is the person at risk of infection. Susceptibility is affected by age, immunity, underlying conditions, nutrition and vaccination status. The same germ meets a different host and ends differently.',
+      bodyAr: 'العائل القابل للعدوى هو الشخص المعرض للإصابة. والقابلية بتتأثر بالعمر والمناعة والأمراض المزمنة والتغذية وحالة التطعيم. نفس الجرثومة بتقابل عائل مختلف وتنتهي نهاية مختلفة.',
+      check: {
+        q: 'Susceptibility is affected by…',
+        qAr: 'القابلية للعدوى بتتأثر بـ…',
+        options: [
+          { en: 'The hospital name', ar: 'اسم المستشفى' },
+          { en: 'Age, immunity, chronic disease, nutrition and vaccination', ar: 'العمر والمناعة والأمراض المزمنة والتغذية والتطعيم' },
+          { en: 'The colour of the room', ar: 'لون الغرفة' },
+          { en: 'The day of the week', ar: 'يوم الأسبوع' }
+        ],
+        answer: 1,
+        hint: 'It is about the person, not the place.',
+        hintAr: 'الموضوع عن الشخص، مش عن المكان.',
+        why: 'Age, immunity, chronic disease, nutrition and vaccination — five host factors.',
+        whyAr: 'العمر والمناعة والأمراض المزمنة والتغذية والتطعيم — خمس عوامل تخص العائل.'
+      }
+    },
+    {
+      id: 'i6', kind: 'cycle', min: 4,
+      title: 'The malaria cycle',
+      titleAr: 'دورة الملاريا',
+      cap: 'Mosquito → person → liver → red cells → the next mosquito.',
+      capAr: 'بعوضة ← شخص ← كبد ← خلايا دم حمراء ← البعوضة اللي بعدها.',
+      body: 'An infected mosquito bites, an infected person, infected liver cells, infected red blood cells, then a second mosquito takes it on. The whole cycle runs on the same six links: the mosquito is the vector, the person is the reservoir, and the blood is the portal of exit and entry at once. You do not need to break every link — one locked gate is enough to stop the chain, and that is why hand hygiene alone prevents so much.',
+      bodyAr: 'بعوضة مصابة بتلسع، وشخص مصاب، وخلايا كبد مصابة، وخلايا دم حمراء مصابة، وبعدها بعوضة تانية بتاخدها. الدورة كلها ماشية على نفس الحلقات الستة: البعوضة هي الناقل، والشخص هو المستودع، والدم منفذ خروج ودخول في نفس الوقت. ومش محتاج تكسر كل حلقة — بوابة واحدة مقفولة كفاية لإيقاف السلسلة، وعشان كده نظافة اليدين لوحدها بتمنع كتير.',
+      check: {
+        q: 'In the malaria cycle, what carries the parasite to a new person?',
+        qAr: 'في دورة الملاريا، إيه اللي بينقل الطفيل لشخص جديد؟',
+        options: [
+          { en: 'An infected mosquito', ar: 'بعوضة مصابة' },
+          { en: 'A tick', ar: 'قرادة' },
+          { en: 'A house fly', ar: 'ذبابة منزلية' },
+          { en: 'A louse', ar: 'قملة' }
+        ],
+        answer: 0,
+        hint: 'The vector flies and bites at night.',
+        hintAr: 'الناقل بيطير وبيلسع بالليل.',
+        why: 'The mosquito is the vector: it takes the parasite from one person and gives it to the next.',
+        whyAr: 'البعوضة هي الناقل: بتاخد الطفيل من شخص وتديه للتاني.'
+      }
+    }
+  ],
+  summary: [
+    'IPC prevents and reduces transmission of infectious microorganisms; an infection is entry, multiplication, possible disease.',
+    'Four aims: prevent, break the chain, reduce spread, protect staff. Four measures: hands, PPE, cleaning, sharps.',
+    'The chain has six links: agent, reservoir, exit, transmission, entry, susceptible host.',
+    'Direct is person to person and short-range droplets; indirect is airborne, vehicle or vector.',
+    'One locked gate stops the chain — you do not need to break all six.'
+  ],
+  summaryAr: [
+    'منع العدوى بيقلل انتقال الميكروبات المعدية؛ والعدوى دخول وتكاثر واحتمال مرض.',
+    'أربع أهداف: منع، كسر السلسلة، تقليل الانتشار، حماية العاملين. وأربع إجراءات: اليدين، المعدات، التطهير، الأدوات الحادة.',
+    'السلسلة ست حلقات: العامل، المستودع، الخروج، الانتقال، الدخول، العائل القابل للعدوى.',
+    'المباشر شخص لشخص ورشاشات قصيرة المدى؛ وغير المباشر بالهواء أو بوسيط أو بناقل.',
+    'بوابة واحدة مقفولة بتوقف السلسلة — مش محتاج تكسر الستة.'
+  ],
+  quiz: [
+    { q: 'Where the germ lives and multiplies is the', qAr: 'مكان معيشة الجرثومة وتكاثرها هو',
+      options: [{ en: 'Susceptible host', ar: 'العائل القابل' }, { en: 'Mode of transmission', ar: 'طريقة الانتقال' }, { en: 'Portal of entry', ar: 'منفذ الدخول' }, { en: 'Reservoir', ar: 'المستودع' }],
+      answer: 3, why: 'The second link: the reservoir is where it lives and multiplies.', whyAr: 'الحلقة التانية: المستودع هو مكان المعيشة والتكاثر.' },
+    { q: 'Which is a basic IPC measure?', qAr: 'أنهي واحد إجراء أساسي؟',
+      options: [{ en: 'Hand hygiene', ar: 'نظافة اليدين' }, { en: 'Surgery', ar: 'الجراحة' }, { en: 'Prescribing antibiotics', ar: 'وصف المضادات' }, { en: 'Radiography', ar: 'الأشعة' }],
+      answer: 0, why: 'Hands are the first defence.', whyAr: 'اليدين أول دفاع.' },
+    { q: 'IPC reduces', qAr: 'منع العدوى بيقلل',
+      options: [{ en: 'Staff numbers', ar: 'عدد العاملين' }, { en: 'Morbidity, mortality, outbreaks and costs', ar: 'المرض والوفيات والفاشيات والتكاليف' }, { en: 'Laboratory tests only', ar: 'تحاليل المختبر فقط' }, { en: 'Hospital beds', ar: 'الأسرّة' }],
+      answer: 1, why: 'It lowers illness, deaths, outbreaks and cost.', whyAr: 'بيقلل المرض والوفيات والفاشيات والتكلفة.' },
+    { q: 'Susceptibility is affected by', qAr: 'القابلية للعدوى بتتأثر بـ',
+      options: [{ en: 'The hospital name', ar: 'اسم المستشفى' }, { en: 'The colour of the room', ar: 'لون الغرفة' }, { en: 'The day of the week', ar: 'يوم الأسبوع' }, { en: 'Age, immunity, chronic disease, nutrition and vaccination', ar: 'العمر والمناعة والأمراض المزمنة والتغذية والتطعيم' }],
+      answer: 3, why: 'Five host factors, none of them about the place.', whyAr: 'خمس عوامل تخص العائل، ولا واحدة عن المكان.' }
+  ]
+};
