@@ -17,7 +17,13 @@
         capAr: 'شكل مصمم — مش من ملف المحاضرة: الخطين بيميلوا بنفس المعدل m = -2، فمتوازيين وعمرهم ما يتقاطعوا.' },
       { anchor: 'Q15. Find the distance between A(3, 4)', src: 'img/math-l1-q15.webp',
         cap: 'Designed diagram (not from the lecture slides): the distance is the straight segment between the two points, not the path along the axes.',
-        capAr: 'شكل مصمم — مش من ملف المحاضرة: المسافة هي القطعة المستقيمة بين النقطتين، مش الطريق على المحورين.' }
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: المسافة هي القطعة المستقيمة بين النقطتين، مش الطريق على المحورين.' },
+      { anchor: 'Q7. If the line joining (-5, 7)', src: 'img/math-l1-q7.webp',
+        cap: 'Designed diagram (not from the lecture slides): the second line is drawn at a right angle to the first, so its slope is minus the reciprocal.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: الخط التاني مرسوم عمودي على الأول، فميله سالب مقلوب ميله.' },
+      { anchor: 'Q16. Find the length of PQ', src: 'img/math-l1-q16.webp',
+        cap: 'Designed diagram (not from the lecture slides): PQ is the straight segment between the two points, and its slope is the drop over the run.',
+        capAr: 'شكل مصمم — مش من ملف المحاضرة: PQ هي القطعة المستقيمة بين النقطتين، وميلها هو الهبوط على المسافة الأفقية.' },
     ]
   };
   var plain = function (s) { return String(s || '').replace(/<[^>]+>/g, '').trim(); };
