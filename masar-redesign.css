@@ -1453,7 +1453,9 @@ html[data-look] body .a-ava,body .a-ava{height:auto!important;min-height:40px;
 
 /* ===== موبايل: هيدر واحد بس + مساحة تحت البار السفلي ===== */
 @media (max-width:1023.5px){
-  html[data-look="nabd"] body:has(header.v2-top){padding-top:0!important}
-  body .wrap{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
-  body[data-page="lesson"] .wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))!important}
+  html[data-look="nabd"] body{padding-top:0!important}
+  header.v2-top{background:#fff!important;border-bottom:1px solid #EFEAF7!important;z-index:900!important}
+  html[data-look="nabd"] body .wrap{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))!important}
+  html[data-look="nabd"] body[data-page="lesson"] .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))!important}
+  html[data-look="nabd"] body[data-page="lesson"] .wrap > *:last-child{margin-bottom:0!important}
 }
