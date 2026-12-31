@@ -38,7 +38,26 @@ function masarPlural(n, one, two, few, many, fmt) {
     : 'لسه مفيش ملخصات للمادة دي.';
 
   var host = document.getElementById('sumHost');
-  if (!files.length) return;
+
+  /* شريط المواد: الطالب يختار المادة من غير ما يرجع للمواد */
+  var subsHost = document.getElementById('smSubs');
+  if (subsHost) {
+    var withSumm = SUBJECTS.filter(function (x) {
+      return FILES.some(function (f) { return f.subject === x.id && SUMM[f.id] && SUMM[f.id].length; });
+    });
+    /* المادة اللي إحنا فيها تيجي الأول عشان ما تحتاجش سكرول عشان تشوفها */
+    withSumm.sort(function (a, b) { return (b.id === sid) - (a.id === sid); });
+    subsHost.innerHTML = withSumm.map(function (x) {
+      var on = x.id === sid ? ' class="on" aria-current="page"' : '';
+      return '<a href="summaries.html?subject=' + encodeURIComponent(x.id) + '"' + on + '>' + x.name + '</a>';
+    }).join('');
+  }
+
+  if (!files.length) {
+    host.innerHTML = '<div class="sm-none"><b>لسه مفيش ملخصات للمادة دي</b>'
+      + '<p>الملخصات بتتولد من بلوك «ملخص المحاضرة» اللي في آخر كل درس.</p></div>';
+    return;
+  }
 
   files.forEach(function (f, i) {
     var art = document.createElement('article');
@@ -62,9 +81,15 @@ function masarPlural(n, one, two, few, many, fmt) {
 
     /* مشغل الصوت: الملخص الصوتي للمحاضرة لو موجود في audio/<id>.mp3 */
     var au = document.createElement('audio');
-    au.controls = true; au.preload = 'none'; au.className = 'sm-au';
+    au.controls = true; au.preload = 'metadata'; au.className = 'sm-au';
     au.src = 'audio/' + f.id + '.mp3';
-    au.onerror = function () { if (au.parentNode) au.parentNode.removeChild(au); };
+    au.onerror = function () {
+      if (!au.parentNode) return;
+      var note = document.createElement('p');
+      note.className = 'sm-noau';
+      note.textContent = 'الملخص الصوتي مش متاح للمحاضرة دي — الملخص النصي تحت.';
+      au.parentNode.replaceChild(note, au);
+    };
     art.appendChild(au);
 
     var ul = document.createElement('ul');

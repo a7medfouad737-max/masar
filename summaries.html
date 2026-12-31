@@ -35,6 +35,18 @@ body[data-page="summaries"]{background-color:#F8F7FF;background-image:
 .sm-top b{font-size:17px;font-weight:900;color:#221D4D}
 .sm-top a{font-size:12.5px;font-weight:800;color:#2C3790;text-decoration:none;background:#fff;
   border:1px solid #E7E5F2;border-radius:999px;padding:8px 14px;white-space:nowrap}
+.sm-subs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 20px),transparent 100%);
+          mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 20px),transparent 100%)}
+.sm-subs::-webkit-scrollbar{display:none}
+.sm-subs a{flex:none;text-decoration:none;font-size:12.5px;font-weight:800;color:#4A4470;background:#fff;
+  border:1px solid #E7E5F2;border-radius:999px;padding:9px 15px;white-space:nowrap}
+.sm-subs a.on{background:linear-gradient(140deg,#2C3790,#454BD1);color:#fff;border-color:transparent}
+.sm-none{background:#fff;border:1px dashed #DCD7F0;border-radius:18px;padding:22px 16px;text-align:center}
+.sm-none b{display:block;font-size:14px;font-weight:900;color:#221D4D;margin-bottom:6px}
+.sm-none p{font-size:12.5px;font-weight:700;color:#6B6784;line-height:1.9;margin:0}
+.sm-noau{font-size:12.5px;font-weight:700;color:#6B6784;background:#F4F2FF;border-radius:12px;
+  padding:10px 12px;margin:0 0 10px}
 .sm-lead{font-size:13px;font-weight:700;color:#6B6784;line-height:1.9;margin:0 2px 14px}
 .sm-card{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:16px 15px;
   margin:0 0 14px;box-shadow:0 10px 26px -20px rgba(43,46,143,.45)}
@@ -61,12 +73,13 @@ body[data-page="summaries"]{background-color:#F8F7FF;background-image:
     <b id="smTitle">الملخصات الصوتية</b>
     <a id="smBack" href="index.html">رجوع</a>
   </div>
+  <div class="sm-subs" id="smSubs"></div>
   <p class="sm-lead" id="smLead">…</p>
   <div id="sumHost"></div>
 </main>
 <script src="data.js?v=104"></script>
 <script src="summaries-data.js?v=9"></script>
-<script src="summaries.js?v=1"></script>
+<script src="summaries.js?v=3"></script>
 <script src="nabd-chrome.js?v=14" defer></script>
 </body>
 </html>
