@@ -89,7 +89,8 @@
 
   function head() {
     var initial = (S.name || S.username || '؟').trim().charAt(0);
-    return '<div class="sa-hero" data-hero="1">'
+    return '<div class="lhead"><div class="kicker">حسابك</div><h1>الإعدادات</h1></div>'
+      + '<div class="sa-hero" data-hero="1">'
       + '<div class="av">' + (S.photo ? '<img src="' + esc(S.photo) + '" alt="">' : esc(initial)) + '</div>'
       + '<div class="who"><b>' + esc(S.name || 'من غير اسم') + '</b><span>@' + esc(S.username || '') + '</span></div>'
       + '<div class="lv"><div class="ring"><b>' + ar(S.level) + '</b></div><small>مستواك</small></div>'
