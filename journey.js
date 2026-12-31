@@ -289,6 +289,12 @@
         + '<text x="170" y="156" class="jrs-l">run</text><text x="266" y="110" class="jrs-l">rise</text>'
         + '<text x="168" y="96" class="jrs-l">d</text>';
     }
+    if (s.img) {
+      return '<figure class="jr-fig"><img class="jr-img" src="' + esc(s.img) + '" alt="' + esc(s.cap || s.title) + '" loading="lazy">'
+        + (s.cap ? '<figcaption><bdi dir="ltr" class="cap-en">' + esc(s.cap) + '</bdi>'
+          + (s.capAr ? '<i class="cap-ar">' + ar(s.capAr) + '</i>' : '') + '</figcaption>' : '')
+        + '</figure>';
+    }
     return '<figure class="jr-fig"><svg class="jr-svg" viewBox="0 0 360 200" role="img" aria-label="'
       + esc(s.title) + '">'
       + '<defs><marker id="jrAh" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">'

@@ -227,7 +227,7 @@ window.MASAR_JOURNEYS['infection-l1'] = {
       }
     },
     {
-      id: 'i3', kind: 'chain', min: 6,
+      id: 'i3', kind: 'chain', img: 'infection-l1-chain.jpg', min: 6,
       title: 'Gate 2: the six links',
       titleAr: 'البوابة ٢: الحلقات الستة',
       cap: 'Agent → reservoir → exit → transmission → entry → susceptible host.',
