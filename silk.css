@@ -1304,7 +1304,7 @@ html[data-look="nabd"] .lv .dsteps li{
 }
 
 /* الزر «اسأل مسار» جوه البار السفلي: عنصر تنقل عادي، صفر تغطية للمحتوى */
-.ask-fab.ask-fab.in-dock,html > .ask-fab.ask-fab.in-dock{
+.ask-fab.ask-fab.ask-fab.in-dock,html > .ask-fab.ask-fab.ask-fab.in-dock{
   position:static!important;inset:auto!important;width:auto!important;height:auto!important;
   min-width:0!important;min-height:48px!important;flex:1 1 0!important;display:flex!important;
   flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;
@@ -1312,5 +1312,5 @@ html[data-look="nabd"] .lv .dsteps li{
   box-shadow:none!important;color:var(--v2-muted,#9A95BC)!important;font-size:11px!important;font-weight:800!important;
   font-family:var(--silk-font-body)!important;line-height:1.1!important;
 }
-.ask-fab.ask-fab.in-dock::after{content:none!important;display:none!important}
-.ask-fab.ask-fab.in-dock b{display:inline!important;font-size:18px!important;line-height:1!important}
+.ask-fab.ask-fab.ask-fab.in-dock::after{content:none!important;display:none!important}
+.ask-fab.ask-fab.ask-fab.in-dock b{display:inline!important;font-size:18px!important;line-height:1!important}
