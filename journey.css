@@ -306,3 +306,16 @@ body.journey-on #lside,body.journey-on #lsideOpen{display:none!important}
 .jr-outcomes ul{line-height:1.55}
 .jr-outcomes li{margin:0 0 8px}
 .jr-li-ar{margin-top:-1px}
+
+/* ===== v16 — مسافة الهدف/الترجمة + كابشن الموبايل ===== */
+.jr-outcomes li{margin:0 0 6px;line-height:1.4}
+.jr-li-en{line-height:1.45}
+.jr-li-ar{margin-top:0;line-height:1.5;font-size:12px}
+.jr-fig figcaption{padding:8px 10px 4px}
+.jr-fig .cap-en{font-size:11.5px;line-height:1.5}
+.jr-fig .cap-ar{display:block;font-size:11.5px;line-height:1.6;margin-top:1px}
+@media (max-width:900px){
+  .jr-fig figcaption{padding:8px 10px 6px}
+  .jr-fig .cap-en{font-size:11px}
+  .jr-fig .cap-ar{font-size:11px}
+}

@@ -74,7 +74,7 @@
       + '<p class="jr-p">' + esc(J.intro) + '</p>'
       + tr(J.introAr)
       + '<div class="jr-chips">'
-      + '<span class="jr-chip">' + ar(J.minutes) + ' دقيقة</span>'
+      + '<span class="jr-chip">' + ar(J.stations.reduce(function (a, x) { return a + (x.min || 0); }, 0) || J.minutes) + ' دقيقة</span>'
       + '<span class="jr-chip">' + ar(J.stations.length) + ' محطات</span>'
       + '<span class="jr-chip">' + ar(J.stations.length + J.quiz.length) + ' سؤال تثبيت</span>'
       + '<span class="jr-chip">الشرح إنجليزي + ترجمة عربي</span>'
