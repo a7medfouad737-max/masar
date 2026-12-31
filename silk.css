@@ -1383,13 +1383,6 @@ html[data-look="nabd"] .pc-barline .pc-bar i{border-inline-end:0!important}
 /* ٦) التواريخ والأكواد ما تتكسرش رأسي ولا تنزل سطرين */
 .x-when,.x-when span,.x-time,.cp-ex,.cp-done,.v2-exam-days,.sh-hero .sh-ex,.ex-chip,.x-code{white-space:nowrap!important}
 
-/* فهرس الدرس على الديسكتوب: عمود ضيق على أقصى الشمال، بعيد عن عمود النص
-   (كان ١٩٠px من left:16px فكان بيغطي أول ٣٠px من نص المحاضرة) */
-@media (min-width:1181px){
-  .lside{width:150px!important;left:8px!important;padding:8px!important;
-    max-height:calc(100vh - 120px)!important;overflow:auto!important}
-  .lside a{font-size:11px!important}
-}
 
 /* «خلاصة المحاضرة» على الديسكتوب: كانت سكشن بعرض الصفحة كلها (٠..١١٢٨)
    فكانت بتعدي تحت فهرس الدرس والنص الإنجليزي بيتقطع. بتقف على نفس عمود النص. */
@@ -1397,3 +1390,38 @@ html[data-look="nabd"] .pc-barline .pc-bar i{border-inline-end:0!important}
   html[data-look] .lh-sum,.lh-sum{max-width:796px!important;margin-left:auto!important;margin-right:auto!important;width:auto!important}
   .lh-sum ul,.lh-sum li{max-width:100%!important}
 }
+
+/* ---------- فهرس الدرس على الديسكتوب: عمودين حقيقيين (مش overlay) ---------- */
+@media (min-width:1181px){
+  body[data-page="lesson"] .wrap{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) 232px;
+    column-gap:18px;
+    align-items:start;
+  }
+  body[data-page="lesson"] .wrap > *{grid-column:1;min-width:0}
+  body[data-page="lesson"] .wrap > #lside{
+    grid-column:2;grid-row:1 / span 200;
+    position:sticky!important;top:calc(var(--hdr,70px) + 12px)!important;
+    left:auto!important;right:auto!important;width:auto!important;
+    max-height:calc(100vh - var(--hdr,70px) - 28px);overflow:auto;
+    margin:0!important;
+  }
+  body.lside-off[data-page="lesson"] .wrap{grid-template-columns:minmax(0,1fr)!important}
+  body.lside-off #lside{display:none!important}
+  #lsideOpen{
+    display:none;align-items:center;
+    position:fixed;left:0;top:45%;transform:translateY(-50%);z-index:41;
+    padding:12px 6px;border-radius:0 12px 12px 0;border:1px solid #E4E1F5;border-left:0;
+    background:#fff;color:#3A3560;font-family:'Cairo',sans-serif;font-weight:800;font-size:12px;
+    writing-mode:vertical-rl;letter-spacing:1px;
+    box-shadow:4px 6px 18px rgba(60,45,120,.12);cursor:pointer;
+  }
+  body.lside-off #lsideOpen{display:inline-flex}
+  .lside .lh{display:flex;align-items:center;justify-content:space-between;gap:6px}
+  .lside .lside-x{
+    width:24px;height:24px;border-radius:8px;border:0;background:#F1EEFB;color:#4B4570;
+    font-size:15px;line-height:1;cursor:pointer;flex:none;
+  }
+}
+@media (max-width:1180px){#lsideOpen{display:none!important}}

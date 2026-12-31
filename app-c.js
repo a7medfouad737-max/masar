@@ -821,13 +821,42 @@
     const side = document.createElement('nav');
     side.id = 'lside';
     side.className = 'lside';
-    side.innerHTML = '<div class="lh">فهرس الدرس</div>' + heads.map((h, i) => {
+    side.innerHTML = '<div class="lh"><span>فهرس الدرس</span>'
+      + '<button type="button" class="lside-x" id="lsideX" aria-label="إغلاق الفهرس" title="إغلاق الفهرس">×</button></div>'
+      + heads.map((h, i) => {
       const en = h.querySelector('bdi[dir="ltr"]');
       const arEl = h.querySelector('small bdi');
       const label = ((arEl && arEl.textContent) || (en && en.textContent) || '').trim().slice(0, 34);
       return `<a href="#s${i}" data-i="${i}">${label}</a>`;
     }).join('');
-    document.body.appendChild(side);
+    /* العمود بيتحط جوه حاوية الصفحة (مش على body) عشان يبقى عمود حقيقي
+       في الـgrid على الديسكتوب، مش overlay فوق المحتوى. */
+    var host = document.querySelector('.wrap') || document.body;
+    host.appendChild(side);
+
+    /* فتح/قفل الفهرس — الحالة محفوظة */
+    var isClosed = false;
+    try { isClosed = localStorage.getItem('masar.lside') === 'off'; } catch (e) {}
+    document.body.classList.toggle('lside-off', isClosed);
+    var openBtn = document.getElementById('lsideOpen');
+    if (!openBtn) {
+      openBtn = document.createElement('button');
+      openBtn.id = 'lsideOpen';
+      openBtn.type = 'button';
+      openBtn.setAttribute('aria-label', 'افتح فهرس الدرس');
+      openBtn.textContent = 'فهرس';
+      document.body.appendChild(openBtn);
+    }
+    openBtn.onclick = function () {
+      document.body.classList.remove('lside-off');
+      try { localStorage.setItem('masar.lside', 'on'); } catch (e) {}
+    };
+    var xBtn = side.querySelector('#lsideX');
+    if (xBtn) xBtn.onclick = function () {
+      document.body.classList.add('lside-off');
+      try { localStorage.setItem('masar.lside', 'off'); } catch (e) {}
+    };
+
     side.querySelectorAll('a').forEach(a => a.onclick = ev => {
       ev.preventDefault();
       const h = heads[+a.dataset.i];
