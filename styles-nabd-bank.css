@@ -82,6 +82,12 @@ html[data-look="nabd"] .bn-again{width:100%;margin-top:16px;background:#2C3790;c
 html[data-look="nabd"] .bn-back2{width:100%;margin-top:9px;background:#fff;color:#3B3B60;border:1px solid var(--n-line);
   border-radius:16px;padding:14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 html[data-look="nabd"] .bn-chips{margin-inline:-18px;padding-inline:18px}
+/* شريط المواد سكرول أفقي مقصود — تدرّج خفيف على الطرف بيمشي مع اتجاه القراءة (RTL)
+   عشان الكارت المقطوع يبان «فيه كمان» مش باين إنه اتقص */
+html[data-look="nabd"] .bn-chips{
+  -webkit-mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 22px),transparent 100%);
+          mask-image:linear-gradient(to left,#000 0,#000 calc(100% - 22px),transparent 100%);
+}
 html[data-look="nabd"] body[data-page="exam"] #dock{display:none!important}
 html[data-look="nabd"] .ask-fab{bottom:96px!important;left:14px!important;width:54px!important;height:54px!important;padding:0!important;border-radius:50%!important;font-size:0!important;overflow:hidden!important;justify-content:center!important;background:#fff!important;border:1px solid #E6E1F7!important}
 html[data-look="nabd"] .ask-fab b{display:none!important}
