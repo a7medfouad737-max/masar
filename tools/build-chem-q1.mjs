@@ -83,7 +83,8 @@ quiz.forEach((q, i) => {
     </div>
     <div class="band a">
       <div class="lab"><span class="lb">ANSWER</span><span class="lb-ar">الإجابة الصحيحة</span><span class="ic ok">✓</span></div>
-      <p class="ans"><bdi dir="ltr">${correct}) ${esc(q.opts[q.a])}</bdi> · ${correctAr}) ${esc((q.optAr || [])[q.a] || '')}</p>
+      <p class="ans" dir="ltr">${correct}) ${esc(q.opts[q.a])}</p>
+      <p class="ans-ar">${correctAr}) ${esc((q.optAr || [])[q.a] || '')}</p>
     </div>
     <div class="band w">
       <div class="lab"><span class="lb">WHY</span><span class="lb-ar">السبب</span><span class="ic">!</span></div>
@@ -152,14 +153,15 @@ html,body{margin:0;padding:0;background:#FCFAF5;font-family:'Alexandria','Tajawa
 .ol{width:8mm;height:8mm;border-radius:50%;border:1px solid #E2D9C4;display:flex;align-items:center;justify-content:center;font-size:9px;color:#7A7361;font-weight:700;flex:none}
 .ot b{display:block;font-size:18px;font-weight:700}
 .ot i{display:block;font-style:normal;color:#6B6656;font-size:14.5px;margin-top:3px}
-.ans{font-size:24px;font-weight:800;color:#245235;margin:0 0 8px;direction:rtl;text-align:right}
+.ans{font-size:24px;font-weight:800;color:#245235;margin:0;direction:ltr;text-align:left}
+.ans-ar{font-size:18px;font-weight:800;color:#245235;margin:7px 0 0;direction:rtl;text-align:right}
 .why{font-size:19px;margin-top:12px}
 .why.ar{font-size:15.5px;margin-top:6px}
-.cover{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16mm;padding:0 0 4mm}
+.cover{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:12mm 0 4mm}
 .cv-k{font-size:10px;letter-spacing:2px;color:#9A9382;font-weight:700}
 .cv-h{font-size:34px;margin:6px 0 10px;color:#1B1C2F;font-weight:800}
 .cv-sub{font-size:11.5px;line-height:1.7;color:#4A4738;margin:0 0 4px;max-width:150mm}
-.cv-stats{display:flex;gap:8px;margin:0}
+.cv-stats{display:flex;gap:8px;margin:auto 0}
 .st{flex:1;background:#fff;border:1px solid #EDE6D6;border-radius:4px;padding:8px 10px;text-align:center}
 .st b{display:block;font-size:20px;color:#1B1C2F}
 .st span{font-size:9.5px;color:#8A8271}
