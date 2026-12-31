@@ -2646,6 +2646,12 @@ document.addEventListener('click', function (e) {
     + 'background:#23235B;color:#fff;border:3px solid #151515;border-radius:99px;padding:9px 15px;font:800 13px Tajawal,sans-serif;'
     + 'box-shadow:4px 4px 0 #151515;cursor:pointer}'
     + '.ask-fab b{font-size:15px;line-height:1}'
+    + '.ask-fab.in-dock{position:static!important;inset:auto!important;bottom:auto!important;left:auto!important;right:auto!important;'
+    + 'background:transparent!important;color:#9A95BC!important;border:0!important;box-shadow:none!important;padding:0!important;'
+    + 'border-radius:0!important;font:inherit!important;flex:1 1 0!important;min-width:0!important;display:flex!important;'
+    + 'flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;'
+    + 'min-height:48px!important;font-size:10.5px!important;font-weight:600!important;line-height:1.1!important}'
+    + '.ask-fab.in-dock b{font-size:18px!important;line-height:1!important}'
     + '.ask-sheet{position:fixed;inset:0;z-index:300;display:none;background:rgba(21,21,21,.45)}'
     + '.ask-sheet.on{display:block}'
     + '.ask-panel{position:absolute;inset-inline:0;bottom:0;max-height:86vh;padding-bottom:78px;box-sizing:border-box;background:#FFFDF8;border-top:4px solid #151515;'
@@ -2759,25 +2765,46 @@ document.addEventListener('click', function (e) {
     setTimeout(function () { var i = document.getElementById('askInput'); if (i) i.focus(); }, 60);
   }
 
+  // الزر «اسأل مسار» جوه البار السفلي — صفر تغطية للمحتوى
+  function placeInDock() {
+    var b = document.querySelector('.ask-fab');
+    var d = document.getElementById('nh-dock');
+    if (!b || !d) return false;
+    if (b.parentNode === d) return true;
+    var sp = document.getElementById('askSpacer'); if (sp) sp.remove();
+    b.classList.add('in-dock');
+    d.appendChild(b);
+    return true;
+  }
+
   function mount() {
     if (!document.getElementById('askImgScript')) {
       var ai = document.createElement('script');
       ai.id = 'askImgScript'; ai.src = 'ask-image.js?v=2';
       document.documentElement.appendChild(ai);
     }
-    if (document.querySelector('.ask-fab')) return;
+    if (document.querySelector('.ask-fab')) { placeInDock(); return; }
     inject();
     var b = document.createElement('button');
     b.className = 'ask-fab'; b.type = 'button';
     b.innerHTML = '<b>💬</b> اسأل مسار';
     b.onclick = open;
     document.documentElement.appendChild(b);
-    if (!document.getElementById('askSpacer')) {
-      var sp = document.createElement('div');
-      sp.id = 'askSpacer';
-      sp.setAttribute('aria-hidden', 'true');
-      sp.style.cssText = 'height:58px;width:100%;pointer-events:none';
-      (document.body || document.documentElement).appendChild(sp);
+    if (!placeInDock()) {
+      if (!document.getElementById('askSpacer')) {
+        var sp = document.createElement('div');
+        sp.id = 'askSpacer';
+        sp.setAttribute('aria-hidden', 'true');
+        sp.style.cssText = 'height:58px;width:100%;pointer-events:none';
+        (document.body || document.documentElement).appendChild(sp);
+      }
+      // البار السفلي بيتبني بعدنا في بعض الصفحات — نستناه وننقل الزر جواه
+      var tries = 0;
+      var iv = setInterval(function () { if (placeInDock() || ++tries > 25) clearInterval(iv); }, 240);
+      if (window.MutationObserver) {
+        var mo = new MutationObserver(function () { if (placeInDock()) mo.disconnect(); });
+        mo.observe(document.documentElement, { childList: true, subtree: true });
+      }
     }
   }
 
