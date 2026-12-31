@@ -326,7 +326,7 @@
   }
   function additionsHTML(n) {
     var list = FILES.filter(addedOf).slice().sort(function (a, b) { return addedOf(b).localeCompare(addedOf(a)); }).slice(0, n);
-    if (!list.length) return '<div class="empty-state">لسه مفيش إضافات مسجلة.</div>';
+    if (!list.length) return emptyHTML('لسه مفيش إضافات مسجلة.');
     return list.map(function (f) {
       var s = subj(f.subject);
       return '<a class="addrow' + (isNew(f) ? ' fresh' : '') + '" style="--c:' + s.color + '" href="lesson.html?subject=' + f.subject + '&id=' + f.id + '">' +
@@ -564,7 +564,7 @@
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
           ${pdfBtnHTML(f)}
         </div>`).join('')
-        : `<div class="empty-state">لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.</div>`;
+        : emptyHTML('لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.');
     }
     paint();
     const _on = tabs.querySelector('.on');
@@ -605,6 +605,17 @@
       if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span><bdi dir="ltr">${b.head[0]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[0]}</bdi></i>` : ''}</span><span><bdi dir="ltr">${b.head[1]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[1]}</bdi></i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k"><bdi dir="ltr">${r[0]}</bdi>${r[2] ? `<i><bdi dir="rtl">${r[2]}</bdi></i>` : ''}</span><span class="v"><bdi dir="ltr">${r[1]}</bdi>${r[3] ? `<i><bdi dir="rtl">${r[3]}</bdi></i>` : ''}</span></div>`).join('')}</div>`;
       return '';
     }).join('')}</div>`;
+  }
+
+
+  /* شاشة فاضية بزر — الزر بيرجّع المستخدم لخطوة مفيدة بدل ما يقف */
+  function emptyHTML(msg, actions) {
+    const acts = actions || [
+      { href: 'index.html', label: 'ارجع للرئيسية' },
+      { href: 'subjects.html', label: 'شوف كل المواد' }
+    ];
+    return `<div class="empty-state">${msg}<div class="empty-acts">` +
+      acts.map(a => `<a class="empty-btn" href="${a.href}">${a.label}</a>`).join('') + `</div></div>`;
   }
 
   /* ---------------- lesson ---------------- */
@@ -955,7 +966,7 @@
     const host = $('#qbody');
     if (L && L.review) { renderSelfCheck(f, L, host, s); $('#qfoot').innerHTML = footerHTML(); return; }
     if (!L || !L.quiz) {
-      host.innerHTML = `<div class="empty-state">الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.</div>`;
+      host.innerHTML = emptyHTML('الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.', [{ href: 'subject.html?subject=' + f.subject, label: 'ارجع للمحاضرة' }]);
       $('#qfoot').innerHTML = footerHTML(); return;
     }
     const Q = L.quiz;
@@ -1404,7 +1415,7 @@
       <div class="meta"><span class="chip">${ar(items.length)} عنصر</span></div></div>`;
     if (!body) return;
     if (!items.length) {
-      body.innerHTML = `<div class="empty-state">لسه مفيش حاجة معلّمة. افتح أي درس واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.</div>`;
+      body.innerHTML = emptyHTML('لسه مفيش حاجة معلّمة. افتح أي درس واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.');
     } else {
       const byId = {};
       items.forEach(it => { const k = it.id || 'other'; (byId[k] = byId[k] || []).push(it); });
@@ -1604,9 +1615,9 @@
       <div class="meta"><span class="chip">${ar(due.length)} مستحق</span><span class="chip">${ar(all)} درس بدأته</span></div></div>`;
     if (!body) return;
     if (!all) {
-      body.innerHTML = `<div class="empty-state">لسه مفتحتش أي درس. أول ما تفتح درس، هيتحسب له موعد مراجعة بعد يوم، وبعدها ٣ أيام، وبعدها أسبوع، وبعدها شهر.</div>`;
+      body.innerHTML = emptyHTML('لسه مفتحتش أي درس. أول ما تفتح درس، هيتحسب له موعد مراجعة بعد يوم، وبعدها ٣ أيام، وبعدها أسبوع، وبعدها شهر.');
     } else if (!due.length) {
-      body.innerHTML = `<div class="empty-state">مفيش دروس مستحقة النهاردة. مواعيد المراجعة بتظهر لوحدها لما يحين وقتها.</div>`;
+      body.innerHTML = emptyHTML('مفيش دروس مستحقة النهاردة. مواعيد المراجعة بتظهر لوحدها لما يحين وقتها.');
     } else {
       body.innerHTML = due.map(({ f, due: d }) => {
         const s = subj(f.subject);
@@ -1642,7 +1653,7 @@
       <div class="meta"><span class="chip">${ar(list.length)} سؤال</span></div></div>`;
     if (!body) return;
     if (!list.length) {
-      body.innerHTML = `<div class="empty-state">لسه مغلطتش في أي سؤال. أي غلط في أي كويز هيتجمع هنا لوحده عشان تراجعه قبل الامتحان.</div>`;
+      body.innerHTML = emptyHTML('لسه مغلطتش في أي سؤال. أي غلط في أي كويز هيتجمع هنا لوحده عشان تراجعه قبل الامتحان.');
     } else {
       const byLesson = {};
       list.forEach(m => { byLesson[m.id] = (byLesson[m.id] || 0) + 1; });
@@ -1969,7 +1980,7 @@
     if (head) head.innerHTML = `<div class="lhead"><div class="kicker">١٠ دقايق</div><h1>مراجعة يومية</h1>
       <div class="meta"><span class="chip">${ar(qs.length)} سؤال</span>${S.last && fileById(S.last) ? `<span class="chip">آخر درس: ${fileById(S.last).title}</span>` : ''}</div></div>`;
     if (!body) return;
-    if (!qs.length) { body.innerHTML = `<div class="empty-state">لسه مفيش أسئلة كفاية. افتح درس فيه كويز الأول.</div>`; }
+    if (!qs.length) { body.innerHTML = emptyHTML('لسه مفيش أسئلة كفاية. افتح درس فيه كويز الأول.'); }
     else {
       const host = document.createElement('div');
       body.appendChild(host);
@@ -1996,7 +2007,7 @@
       const qs = shuffle(pool).slice(0, 20);
       body.querySelector('.ex-pick').style.display = 'none';
       const host = document.getElementById('exHost');
-      if (!qs.length) { host.innerHTML = `<div class="empty-state">مفيش أسئلة في القسم ده.</div>`; return; }
+      if (!qs.length) { host.innerHTML = emptyHTML('مفيش أسئلة في القسم ده.'); return; }
       quizRunner(host, qs, { timer: 20 * 60, analysis: true, onDone: (sc, n) => logSession('exam', sid, n, sc) });
     });
     if (foot) foot.innerHTML = footerHTML();
@@ -2042,7 +2053,7 @@
       <div class="lhead"><div class="kicker">ملاحظاتي</div><h1>ملاحظاتي على المحتوى</h1>
       <div class="meta"><span class="chip">${ar(keys.length)} ملاحظة</span></div></div>`;
     if (!keys.length) {
-      body.innerHTML = `<div class="empty-state">لسه مفيش ملاحظات.<br>افتح أي محاضرة واضغط «✎ ملاحظة» على الجزء اللي عايز تعلّق عليه، وهتلاقيها هنا كلها.</div>`;
+      body.innerHTML = emptyHTML('لسه مفيش ملاحظات.<br>افتح أي محاضرة واضغط «✎ ملاحظة» على الجزء اللي عايز تعلّق عليه، وهتلاقيها هنا كلها.');
     } else {
       const byL = {};
       keys.forEach(k => { const [lid, bi] = k.split(':'); (byL[lid] = byL[lid] || []).push([+bi, S.notes[k], k]); });
