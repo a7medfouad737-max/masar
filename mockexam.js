@@ -1,3 +1,14 @@
+/* masarPlural ممكن تكون معرّفة في صفحة تانية — دي نسخة احتياطية عشان الصفحة ما تقعش */
+if (typeof window.masarPlural !== 'function') {
+  window.masarPlural = function (n, one, two, few, many, fmt) {
+    var f = fmt || function (x) { return String(x); };
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (n >= 3 && n <= 10) return f(n) + ' ' + few;
+    return f(n) + ' ' + many;
+  };
+  var masarPlural = window.masarPlural;
+}
 /* مسار — امتحان محاكي كامل بالوقت: اختيار عدد الأسئلة والوقت، مؤقت، درجة ومراجعة الغلط */
 (function () {
   'use strict';

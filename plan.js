@@ -165,7 +165,7 @@
   var lecIds = {};
   FILES.forEach(function (f) { if (f.part === 'lectures') lecIds[f.id] = 1; });
   var lecInPlan = 0;
-  days.forEach(function (d) { d.items.forEach(function (it) { if (lecIds[it.id]) lecInPlan++; }); });
+  P.days.forEach(function (d) { d.items.forEach(function (it) { if (lecIds[it.id]) lecInPlan++; }); });
 
   body.innerHTML = '<div class="pl-h2"><b>موادك وامتحاناتها</b><span>' + ar(rows.length) + ' مواد</span></div>'
     + (cards || '<div class="pl-empty">مفيش مواد متسجلة.</div>')
