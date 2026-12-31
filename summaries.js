@@ -94,6 +94,14 @@ function masarPlural(n, one, two, few, many, fmt) {
 
   document.title = 'ملخصات مادة ' + subj.name + ' · مسار';
   document.getElementById('smTitle').textContent = 'ملخصات مادة ' + subj.name;
+  /* تاب الهيدر فوق كان ثابت على «الملخصات الصوتية» في الحالتين.
+     الهيدر بيتبني بعدنا (masar-redesign.js متأخر)، فبنستنى لحد ما يظهر. */
+  (function chip() {
+    var c = document.querySelector('.v2-top-title');
+    if (c) { c.textContent = 'ملخصات المادة'; return; }
+    if ((chip.n = (chip.n || 0) + 1) > 40) return;
+    setTimeout(chip, 120);
+  })();
   var back = document.getElementById('smBack');
   back.href = 'subject.html?subject=' + sid;
   back.textContent = 'رجوع لـ' + subj.name;
