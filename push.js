@@ -302,6 +302,10 @@
     } catch (e) { return false; }
   }
   function snooze() { try { localStorage.setItem(SNOOZE_KEY, String(Date.now())); } catch (e) { } }
+  /* قفل نهائي: لو المستخدم قفل الشريط، ما يتعرضش تاني */
+  var DISMISS_KEY = 'masar.push.dismissed';
+  function dismissed() { try { return localStorage.getItem(DISMISS_KEY) === '1'; } catch (e) { return false; } }
+  function dismiss() { try { localStorage.setItem(DISMISS_KEY, '1'); } catch (e) { } }
 
   function closeModal() {
     var m = document.getElementById('pushModal');
@@ -315,6 +319,7 @@
     var page = document.body && document.body.dataset ? document.body.dataset.page : '';
     if (page !== 'home') return;                 /* المودال في الرئيسية بس */
     if (permission() !== 'default') return;      /* متسمح بيه خلاص أو مرفوض */
+    if (dismissed()) return;
     if (snoozed()) return;
     style();
 
@@ -338,8 +343,11 @@
             '<button type="button" class="pm-yes" id="pmYes">فعّل الإشعارات</button>' +
             '<button type="button" class="pm-no" id="pmNo">مش دلوقتي</button>') +
       '</div>';
-    /* بنحطه تحت <html> مباشرة: الـ<body> فيه transform فبيكسر position:fixed */
-    document.documentElement.appendChild(m);
+    /* كارت في تدفق الصفحة بعد الهيرو — مش طبقة فوق المحتوى، عشان ما يغطّيش كارت الامتحان */
+    var hero = document.querySelector('.v2-hero, .a-hero, #hero, .hero');
+    var wrap = document.querySelector('.wrap') || document.body;
+    if (hero && hero.parentNode) hero.parentNode.insertBefore(m, hero.nextSibling);
+    else wrap.insertBefore(m, wrap.firstChild);
 
     var yes = m.querySelector('#pmYes');
     yes.addEventListener('click', function () {
@@ -352,12 +360,12 @@
       });
     });
     var no = m.querySelector('#pmNo');
-    if (no) no.addEventListener('click', function () { snooze(); closeModal(); });
+    if (no) no.addEventListener('click', function () { dismiss(); closeModal(); });
     var x = m.querySelector('#pmX');
-    if (x) x.addEventListener('click', function () { snooze(); closeModal(); });
-    m.addEventListener('cancel', function (ev) { ev.preventDefault(); snooze(); closeModal(); });
+    if (x) x.addEventListener('click', function () { dismiss(); closeModal(); });
+    m.addEventListener('cancel', function (ev) { ev.preventDefault(); dismiss(); closeModal(); });
     document.addEventListener('keydown', function esc(ev) {
-      if (ev.key === 'Escape') { snooze(); closeModal(); document.removeEventListener('keydown', esc); }
+      if (ev.key === 'Escape') { dismiss(); closeModal(); document.removeEventListener('keydown', esc); }
     });
   }
 
@@ -573,7 +581,15 @@
       lastErr = lastErr || 'init علّق' + (T.cb ? ' (الكولباك اشتغل)' : ' (الكولباك ما اشتغلش)');
       render();
     }, 15000);
-    setTimeout(function () { try { openModal(); } catch (e) { } }, 1500);
+    /* الشريط ما يفتحش فورًا: بعد تمرير بسيط، أو في الزيارة التانية بعد ٤ ثواني */
+    (function () {
+      var opened = false;
+      var open = function () { if (opened) return; opened = true; try { openModal(); } catch (e) { } };
+      var seen = false;
+      try { seen = localStorage.getItem('masar.home.seen') === '1'; localStorage.setItem('masar.home.seen', '1'); } catch (e) { }
+      window.addEventListener('scroll', function () { if ((window.scrollY || 0) > 120) open(); }, { passive: true });
+      if (seen) setTimeout(open, 4000);
+    })();
     /* لو المستخدم سمح من بره (إعدادات المتصفح) */
     document.addEventListener('visibilitychange', function () { if (!document.hidden) render(); });
   }
@@ -606,15 +622,23 @@
   var st = document.createElement('style');
   st.id = 'push-sheet-css';
   st.textContent = [
-    '.push-modal.push-sheet{position:fixed;inset-inline:0;bottom:calc(76px + env(safe-area-inset-bottom,0px));',
-    'z-index:400;display:flex;justify-content:center;background:transparent!important;padding:0 12px;',
-    'pointer-events:none;animation:pmUp .34s cubic-bezier(.2,.8,.2,1) both}',
-    '.push-sheet .pm-card{pointer-events:auto;position:relative;width:100%;max-width:460px;',
-    'box-shadow:0 -8px 30px -12px rgba(35,30,90,.28),0 1px 2px rgba(35,30,90,.06)}',
-    '.push-sheet .pm-x{position:absolute;inset-inline-end:8px;top:8px;width:44px;height:44px;border:0;',
-    'background:transparent;color:#6B6B85;font-size:22px;line-height:1;cursor:pointer;border-radius:999px}',
-    '.push-sheet .pm-x:active{background:rgba(35,30,90,.06)}',
-    '.push-sheet .pm-card{padding:12px 14px 10px}',
+    /* كارت صغير في تدفق الصفحة، مش طبقة فوقها */
+    '.push-modal.push-sheet{position:static!important;inset:auto!important;bottom:auto!important;display:block!important;',
+    'background:transparent!important;padding:0 12px!important;margin:10px 0!important;',
+    'max-width:none!important;max-height:none!important;pointer-events:auto!important;z-index:auto!important;',
+    'animation:none!important;overflow:visible!important}',
+    '.push-sheet .pm-card{pointer-events:auto;position:relative;width:100%;max-width:none!important;',
+    'box-shadow:0 2px 10px -4px rgba(35,30,90,.16)!important;border-radius:18px!important;padding:10px 12px!important}',
+    '.push-sheet .pm-x{position:absolute!important;inset-inline-end:6px!important;top:2px!important;',
+    'width:36px!important;height:36px!important;border:0!important;background:transparent!important;color:#6B6B85!important;',
+    'font-size:20px!important;line-height:1!important;cursor:pointer!important;border-radius:999px!important}',
+    /* شريط رفيع: أيقونة مخفية، عنوان سطر واحد، أزرار جنب بعض */
+    '.push-sheet .pm-ico{display:none!important}',
+    '.push-sheet h3{font-size:13.5px!important;margin:0 0 7px!important;padding-inline-end:38px;text-align:start}',
+    '.push-sheet p{display:none!important}',
+    '.push-sheet .pm-yes,.push-sheet .pm-no{display:inline-block!important;width:auto!important;min-height:38px!important;',
+    'padding:0 16px!important;margin:0!important;border-radius:12px!important;font-size:13px!important;text-align:center}',
+    '.push-sheet .pm-yes{margin-inline-end:8px!important}',
     '.push-sheet .pm-ico{width:34px;height:34px;font-size:17px;margin:0 auto 4px}',
     '.push-sheet h3{font-size:15px;margin:0 0 4px}',
     '.push-sheet p{font-size:12.5px;line-height:1.55;margin:0 0 10px}',

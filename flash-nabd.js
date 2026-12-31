@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
 
@@ -27,7 +27,7 @@
     var top = document.querySelector('.fc-top b'); if (top) top.textContent = 'فلاش كارد';
     var total = T.length;
     host.innerHTML = '<div class="nf-hero"><div class="nf-k">مراجعة بالكروت</div>'
-      + '<div class="nf-big">' + ar(total) + '<small>كارت</small></div>'
+      + '<div class="nf-big">' + ar(total) + '<small>مصطلح</small></div>'
       + '<div class="nf-sub">اختار المادة وابدأ — الكارت اللي تنساه بيرجع بعد يوم.</div></div>'
       + '<div class="nf-list">' + S.filter(function (s) {
         return T.filter(function (t) { return t.s === s.id; }).length > 0;

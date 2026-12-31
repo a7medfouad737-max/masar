@@ -1,6 +1,6 @@
 /* مسار — أدوات مذاكرة لكل مادة: كروت التكرار المتباعد + ورقة مراجعة للطباعة */
 (function () {
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function link(id, href, title, sub) {
     var a = document.createElement('a');
     a.id = id;

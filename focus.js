@@ -6,7 +6,7 @@
 
   var FK = 'masar.focus.v1', WORK = 25 * 60, BREAK = 5 * 60, DAY = 86400000;
   var AR_D = ['حد', 'اتنين', 'تلاتا', 'أربعا', 'خميس', 'جمعة', 'سبت'];
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function load() { try { return JSON.parse(localStorage.getItem(FK) || '{}'); } catch (e) { return {}; } }
   function save(o) { try { localStorage.setItem(FK, JSON.stringify(o)); } catch (e) { } }
   function mmss(s) { var m = Math.floor(s / 60), r = s % 60; return (m < 10 ? '0' + m : m) + ':' + (r < 10 ? '0' + r : r); }

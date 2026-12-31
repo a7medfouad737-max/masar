@@ -8,7 +8,7 @@
     var m = location.search.match(new RegExp('[?&]' + k + '=([^&]+)'));
     return m ? decodeURIComponent(m[1]) : '';
   }
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function el(tag, cls, txt) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;

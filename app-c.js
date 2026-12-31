@@ -1,6 +1,6 @@
 /* مسار — منطق الموقع */
 (function () {
-  const ar = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
+  const ar = n => String(n).replace(/[0-9]/g, d => '0123456789'[+d]);
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
   const qs = k => new URLSearchParams(location.search).get(k);
@@ -56,6 +56,12 @@
   function wkQuiz(id, p) { const r = wkRec(); r.q[id] = Math.max(r.q[id] || 0, p || 0); }
 
   const subj = id => SUBJECTS.find(s => s.id === id) || SUBJECTS[0];
+  /* المادة الافتراضية لما مفيش ?subject= — مصدر واحد للهيرو والقايمة */
+  const defaultSubject = () => {
+    const withFiles = sortByExam(SUBJECTS.filter(s => filesOf(s.id).length));
+    return (withFiles[0] || SUBJECTS[0] || {}).id;
+  };
+  window.MASAR_DEFAULT_SUBJECT = defaultSubject;
   const filesOf = id => FILES.filter(f => f.subject === id);
   const fileById = id => FILES.find(f => f.id === id);
   const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
@@ -64,7 +70,10 @@
     const fs = filesOf(id);
     return pct(fs.filter(f => S.done[f.id]).length, fs.length);
   }
-  function termPct() { return pct(Object.keys(S.done).length, FILES.length); }
+  /* التقدّم بيتحسب بالمحاضرات بس — 64 ملف فيها سكاشن وملفات أسئلة، مش محاضرات */
+  const LECF = FILES.filter(f => f.part === 'lectures');
+  function lecDone() { return LECF.filter(f => S.done && S.done[f.id]).length; }
+  function termPct() { return pct(lecDone(), LECF.length); }
   function quizCount() { return Object.keys(S.quiz || {}).length; }
   function cardTotal() {
     let t = 0; Object.keys(LESSONS).forEach(id => { t += (LESSONS[id].flash || []).length; }); return t;
@@ -250,12 +259,21 @@
   /* ---------------- الرئيسية (مرحلة ب٢) ---------------- */
   /* تاريخ الامتحان في شارة المادة: «٣ يناير · فاضل ٥ أيام» — اسم الشهر وكام يوم فاضل */
   var AR_MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  /* مصدر واحد لعدّاد الأيام في الموقع كله. Math.ceil على الأيام التقويمية:
+     العداد ما يقلّلش الوقت المتبقي أبدًا، والنهاردة = 0 مش 1. */
+  if (!window.masarDaysLeft) window.masarDaysLeft = function (dateStr) {
+    var d = new Date(dateStr);
+    if (!dateStr || isNaN(d.getTime())) return 0;
+    var a = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+    var n = new Date();
+    var b = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.ceil((a - b) / 86400000);
+  };
   function examDateShort(e) {
     var d = new Date(e.start);
-    var num = function (n) { return String(n).replace(/[0-9]/g, function (x) { return '٠١٢٣٤٥٦٧٨٩'[+x]; }); };
+    var num = function (n) { return String(n).replace(/[0-9]/g, function (x) { return '0123456789'[+x]; }); };
     var day = num(d.getDate()) + ' ' + AR_MONTHS[d.getMonth()];
-    var _t = new Date();
-    var left = Math.round((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(_t.getFullYear(), _t.getMonth(), _t.getDate())) / 86400000);
+    var left = window.masarDaysLeft(e.start);
     var tail = left < 0 ? 'خلص' : left === 0 ? 'النهاردة' : left === 1 ? 'بكرة' : (left === 2 ? 'فاضل يومين' : 'فاضل ' + num(left) + ' أيام');
     return day + ' · ' + tail;
   }
@@ -282,7 +300,7 @@
         ${thumbHTML(f, i)}
         <span class="body">
           <span class="t">${f.title}${newBadge(f)}</span>
-          <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}</span>
+          <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}</span>
         </span>
       </a>`;
     }).join('');
@@ -308,7 +326,7 @@
   }
   function additionsHTML(n) {
     var list = FILES.filter(addedOf).slice().sort(function (a, b) { return addedOf(b).localeCompare(addedOf(a)); }).slice(0, n);
-    if (!list.length) return '<div class="empty-state">لسه مفيش إضافات مسجلة.</div>';
+    if (!list.length) return emptyHTML('لسه مفيش إضافات مسجلة.');
     return list.map(function (f) {
       var s = subj(f.subject);
       return '<a class="addrow' + (isNew(f) ? ' fresh' : '') + '" style="--c:' + s.color + '" href="lesson.html?subject=' + f.subject + '&id=' + f.id + '">' +
@@ -332,7 +350,7 @@
           ${ringHTML(term, 84)}
         </div>
         <div class="tbar"><i style="width:${term}%"></i></div>
-        <div class="tmeta">خلصت <b>${ar(Object.keys(S.done).length)}</b> من <b>${ar(FILES.length)}</b> ملف · ${ar(term)}%</div>
+        <div class="tmeta">خلصت <b>${ar(lecDone())}</b> من <b>${ar(LECF.length)}</b> محاضرة · ${ar(term)}%</div>
         ${examStripHTML()}
         <a class="resume" href="${resumeHref()}">تابع من حيث وقفت ←</a>
       </div>`;
@@ -442,7 +460,7 @@
 
   /* ---------------- subject ---------------- */
   function renderSubject() {
-    const s = subj(qs('subject') || 'mechanics');
+    const s = subj(qs('subject') || defaultSubject());
     const fs = filesOf(s.id);
     document.title = s.name + ' · مسار';
     document.body.dataset.subject = s.id;
@@ -481,7 +499,7 @@
         const a = document.createElement('a');
         a.className = 'summ-link';
         a.href = 'summaries.html?subject=' + s.id;
-        a.innerHTML = '<b>ملخصات المادة</b><span>' + ar(sms.length) + ' ملخص</span>';
+        a.innerHTML = '<b>ملخصات المادة</b><span>' + (sms.length===1?'ملخص واحد':sms.length===2?'ملخصين':ar(sms.length)+' ملخصات') + '</span>';
         head.appendChild(a);
       }
     }
@@ -499,7 +517,11 @@
     const tabs = $('#tabs');
     const list = $('#list');
     const pbHost = document.getElementById('pboard');
-    if (pbHost) pbHost.innerHTML = progressBoard(fs);
+    if (pbHost) {
+      /* لوحة تقدم المادة بالمحاضرات بس — نفس رقم كارت المادة */
+      const lecs = fs.filter(f => f.part === 'lectures');
+      pbHost.innerHTML = progressBoard(lecs.length ? lecs : fs);
+    }
     let active = parts.length ? parts[0][0] : 'lectures';
     let mapMode = false;
 
@@ -522,7 +544,7 @@
             <div class="mh-t"><b>خريطة المادة</b><span>${ar(doneN)} من ${ar(fs.length)} خلصتها</span></div>
             <div class="mh-bar"><i style="width:${pct}%;--c:${s.color}"></i></div>
           </div>` + groups.map(g => `<div class="mgroup">
-            <div class="mgt"><span>${g.label}</span><i><bdi dir="ltr">${ar(g.rows.filter(f => S.done[f.id]).length)}/${ar(g.rows.length)}</bdi></i></div>
+            <div class="mgt"><span>${g.label}</span><i><bdi dir="ltr">${ar(g.rows.filter(f => S.done[f.id]).length)} من ${ar(g.rows.length)}</bdi></i></div>
             <div class="map">${g.rows.map(f => {
               const st = S.done[f.id] ? 'done' : (S.opened[f.id] ? 'open' : '');
               const lbl = st === 'done' ? '✓ خلصتها' : st === 'open' ? 'بدأتها' : 'لسه';
@@ -537,12 +559,12 @@
           ${thumbHTML(f, i)}
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
             <span class="t">${f.title}${newBadge(f)}</span>
-            <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' سؤال' : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
+            <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
           ${pdfBtnHTML(f)}
         </div>`).join('')
-        : `<div class="empty-state">لسه مفيش ملفات في القسم ده.<br>أول ما ملف جديد ينزل، هيتضاف هنا.</div>`;
+        : emptyHTML('لسه مفيش حاجة في القسم ده.<br>أول ما ينزل جديد، هيتضاف هنا.');
     }
     paint();
     const _on = tabs.querySelector('.on');
@@ -583,6 +605,17 @@
       if (b.t === 'cmp') return `<div class="cmp a3 reveal"><div class="cmp-h"><span><bdi dir="ltr">${b.head[0]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[0]}</bdi></i>` : ''}</span><span><bdi dir="ltr">${b.head[1]}</bdi>${b.headAr ? `<i><bdi dir="rtl">${b.headAr[1]}</bdi></i>` : ''}</span></div>${b.rows.map(r => `<div class="cmp-r"><span class="k"><bdi dir="ltr">${r[0]}</bdi>${r[2] ? `<i><bdi dir="rtl">${r[2]}</bdi></i>` : ''}</span><span class="v"><bdi dir="ltr">${r[1]}</bdi>${r[3] ? `<i><bdi dir="rtl">${r[3]}</bdi></i>` : ''}</span></div>`).join('')}</div>`;
       return '';
     }).join('')}</div>`;
+  }
+
+
+  /* شاشة فاضية بزر — الزر بيرجّع المستخدم لخطوة مفيدة بدل ما يقف */
+  function emptyHTML(msg, actions) {
+    const acts = actions || [
+      { href: 'index.html', label: 'ارجع للرئيسية' },
+      { href: 'subjects.html', label: 'شوف كل المواد' }
+    ];
+    return `<div class="empty-state">${msg}<div class="empty-acts">` +
+      acts.map(a => `<a class="empty-btn" href="${a.href}">${a.label}</a>`).join('') + `</div></div>`;
   }
 
   /* ---------------- lesson ---------------- */
@@ -799,13 +832,42 @@
     const side = document.createElement('nav');
     side.id = 'lside';
     side.className = 'lside';
-    side.innerHTML = '<div class="lh">فهرس الدرس</div>' + heads.map((h, i) => {
+    side.innerHTML = '<div class="lh"><span>فهرس المحاضرة</span>'
+      + '<button type="button" class="lside-x" id="lsideX" aria-label="إغلاق الفهرس" title="إغلاق الفهرس">×</button></div>'
+      + heads.map((h, i) => {
       const en = h.querySelector('bdi[dir="ltr"]');
       const arEl = h.querySelector('small bdi');
       const label = ((arEl && arEl.textContent) || (en && en.textContent) || '').trim().slice(0, 34);
       return `<a href="#s${i}" data-i="${i}">${label}</a>`;
     }).join('');
-    document.body.appendChild(side);
+    /* العمود بيتحط جوه حاوية الصفحة (مش على body) عشان يبقى عمود حقيقي
+       في الـgrid على الديسكتوب، مش overlay فوق المحتوى. */
+    var host = document.querySelector('.wrap') || document.body;
+    host.appendChild(side);
+
+    /* فتح/قفل الفهرس — الحالة محفوظة */
+    var isClosed = false;
+    try { isClosed = localStorage.getItem('masar.lside') === 'off'; } catch (e) {}
+    document.body.classList.toggle('lside-off', isClosed);
+    var openBtn = document.getElementById('lsideOpen');
+    if (!openBtn) {
+      openBtn = document.createElement('button');
+      openBtn.id = 'lsideOpen';
+      openBtn.type = 'button';
+      openBtn.setAttribute('aria-label', 'افتح فهرس المحاضرة');
+      openBtn.textContent = 'فهرس';
+      document.body.appendChild(openBtn);
+    }
+    openBtn.onclick = function () {
+      document.body.classList.remove('lside-off');
+      try { localStorage.setItem('masar.lside', 'on'); } catch (e) {}
+    };
+    var xBtn = side.querySelector('#lsideX');
+    if (xBtn) xBtn.onclick = function () {
+      document.body.classList.add('lside-off');
+      try { localStorage.setItem('masar.lside', 'off'); } catch (e) {}
+    };
+
     side.querySelectorAll('a').forEach(a => a.onclick = ev => {
       ev.preventDefault();
       const h = heads[+a.dataset.i];
@@ -843,7 +905,7 @@
       if (i >= idx.length) return finish();
       const q = R[idx[i]];
       host.innerHTML = `
-        <div class="qtop"><span>مسألة <bdi dir="ltr">${ar(i + 1)}/${ar(idx.length)}</bdi></span><span>حليتها صح ${ar(okCount)}</span></div>
+        <div class="qtop"><span>مسألة <bdi dir="ltr">${ar(i + 1)} من ${ar(idx.length)}</bdi></span><span>حليتها صح ${ar(okCount)}</span></div>
         <div class="qbar"><i style="width:${(i / idx.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
@@ -904,7 +966,7 @@
     const host = $('#qbody');
     if (L && L.review) { renderSelfCheck(f, L, host, s); $('#qfoot').innerHTML = footerHTML(); return; }
     if (!L || !L.quiz) {
-      host.innerHTML = `<div class="empty-state">الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.</div>`;
+      host.innerHTML = emptyHTML('الكويز بيتضاف للمحاضرة دي أول ما محتواها يتظبّط.', [{ href: 'subject.html?subject=' + f.subject, label: 'ارجع للمحاضرة' }]);
       $('#qfoot').innerHTML = footerHTML(); return;
     }
     const Q = L.quiz;
@@ -956,7 +1018,7 @@
       if (i >= idx.length) return finish(false);
       const q = Q[idx[i]];
       host.innerHTML = `
-        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(idx.length)}</bdi></span><span>النتيجة ${ar(score)}</span>${tick ? `<span class="rq-t" id="rqT">${fmtT(left)}</span>` : ''}</div>
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)} من ${ar(idx.length)}</bdi></span><span>النتيجة ${ar(score)}</span>${tick ? `<span class="rq-t" id="rqT">${fmtT(left)}</span>` : ''}</div>
         <div class="qbar"><i style="width:${(i / idx.length) * 100}%"></i></div>
         <div class="qcard">
           <div class="qnum">${s.name}</div>
@@ -1208,13 +1270,13 @@
         const rec = S.quiz[f.id] || { best: 0, last: 0, n: 0 };
         rec.quick = Math.max(rec.quick || 0, p);
         S.quiz[f.id] = rec; wkQuiz(f.id, rec.best || rec.quick || 0); save();
-        host.innerHTML = `<div class="qk-score"><b><bdi dir="ltr">${ar(score)}/${ar(Q.length)}</bdi></b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
+        host.innerHTML = `<div class="qk-score"><b><bdi dir="ltr">${ar(score)} من ${ar(Q.length)}</bdi></b><span>${p === 100 ? 'كلهم صح — تمام' : p >= 50 ? 'حلو، راجع الغلط' : 'راجع الدرس تاني'}</span></div>
           <button class="btn ghost" id="qkAgain" style="width:100%;margin-top:10px">أعِد الكويز السريع</button>`;
         document.getElementById('qkAgain').onclick = () => { i = 0; score = 0; paint(); };
         return;
       }
       const q = Q[i];
-      host.innerHTML = `<div class="qk-q"><span class="qk-n"><bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
+      host.innerHTML = `<div class="qk-q"><span class="qk-n"><bdi dir="ltr">${ar(i + 1)} من ${ar(Q.length)}</bdi></span>
         <b><bdi dir="ltr">${q.q}</bdi></b><i><bdi dir="rtl">${q.qAr || ''}</bdi></i></div>
         <div class="qk-opts">${q.opts.map((o, k) => `<button class="qk-opt" data-k="${k}"><span class="l"${LST}>${LET[k]}</span><bdi dir="ltr">${o}</bdi></button>`).join('')}</div>`;
       host.querySelectorAll('.qk-opt').forEach(b => b.onclick = () => {
@@ -1353,7 +1415,7 @@
       <div class="meta"><span class="chip">${ar(items.length)} عنصر</span></div></div>`;
     if (!body) return;
     if (!items.length) {
-      body.innerHTML = `<div class="empty-state">لسه مفيش حاجة معلّمة. افتح أي درس واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.</div>`;
+      body.innerHTML = emptyHTML('لسه مفيش حاجة معلّمة. افتح أي محاضرة واضغط «مش فاهم» على البلوك اللي وقفت عنده، وهتلاقيه هنا.');
     } else {
       const byId = {};
       items.forEach(it => { const k = it.id || 'other'; (byId[k] = byId[k] || []).push(it); });
@@ -1458,7 +1520,7 @@
       const box = document.createElement('div');
       box.id = 'extraStats';
       box.className = 'xstats';
-      box.innerHTML = `<div class="xs"><b>${ar(Object.keys(S.done).length)}</b><span>درس خلصته من ${ar(FILES.length)}</span></div>
+      box.innerHTML = `<div class="xs"><b>${ar(lecDone())}</b><span>محاضرة خلصتها من ${ar(LECF.length)}</span></div>
         <div class="xs"><b>${ar(quizCount())}</b><span>كويز حليته</span></div>`;
       st.insertAdjacentElement('afterend', box);
     }
@@ -1553,9 +1615,9 @@
       <div class="meta"><span class="chip">${ar(due.length)} مستحق</span><span class="chip">${ar(all)} درس بدأته</span></div></div>`;
     if (!body) return;
     if (!all) {
-      body.innerHTML = `<div class="empty-state">لسه مفتحتش أي درس. أول ما تفتح درس، هيتحسب له موعد مراجعة بعد يوم، وبعدها ٣ أيام، وبعدها أسبوع، وبعدها شهر.</div>`;
+      body.innerHTML = emptyHTML('لسه مفتحتش أي درس. أول ما تفتح درس، هيتحسب له موعد مراجعة بعد يوم، وبعدها ٣ أيام، وبعدها أسبوع، وبعدها شهر.');
     } else if (!due.length) {
-      body.innerHTML = `<div class="empty-state">مفيش دروس مستحقة النهاردة. مواعيد المراجعة بتظهر لوحدها لما يحين وقتها.</div>`;
+      body.innerHTML = emptyHTML('مفيش دروس مستحقة النهاردة. مواعيد المراجعة بتظهر لوحدها لما يحين وقتها.');
     } else {
       body.innerHTML = due.map(({ f, due: d }) => {
         const s = subj(f.subject);
@@ -1591,7 +1653,7 @@
       <div class="meta"><span class="chip">${ar(list.length)} سؤال</span></div></div>`;
     if (!body) return;
     if (!list.length) {
-      body.innerHTML = `<div class="empty-state">لسه مغلطتش في أي سؤال. أي غلط في أي كويز هيتجمع هنا لوحده عشان تراجعه قبل الامتحان.</div>`;
+      body.innerHTML = emptyHTML('لسه مغلطتش في أي سؤال. أي غلط في أي كويز هيتجمع هنا لوحده عشان تراجعه قبل الامتحان.');
     } else {
       const byLesson = {};
       list.forEach(m => { byLesson[m.id] = (byLesson[m.id] || 0) + 1; });
@@ -1637,7 +1699,7 @@
         <a class="pb-t" href="lesson.html?subject=${f.subject}&id=${f.id}">${f.title}</a>
         <div class="pb-cells">
           <span class="pb-c"><b><bdi dir="ltr">${ar(pct)}%</bdi></b><i>فهمت</i></span>
-          <span class="pb-c"><b><bdi dir="ltr">${ar(c.n)}/${ar(c.total)}</bdi></b><i>بطاقات</i></span>
+          <span class="pb-c"><b><bdi dir="ltr">${ar(c.n)} من ${ar(c.total)}</bdi></b><i>بطاقات</i></span>
           <span class="pb-c"><b>${ar(m)}</b><i>أخطاء</i></span>
           <span class="pb-c"><b>${S.opened[f.id] ? agoText(S.opened[f.id]) : 'لسه'}</b><i>آخر فتح</i></span>
         </div>
@@ -1648,10 +1710,10 @@
     const totBlocks = fs.reduce((a, f) => a + gotCount(f.id).total, 0);
     const totMist = fs.reduce((a, f) => a + mistOf(f.id).length, 0);
     const openedN = fs.filter(f => S.opened[f.id]).length;
-    return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} ملف</span></div>
+    return `<div class="section-head v4"><h2>لوحة التقدم</h2><span>${ar(fs.length)} محاضرة</span></div>
       <div class="pb-total">
         <div><b><bdi dir="ltr">${ar(totBlocks ? Math.round(totGot / totBlocks * 100) : 0)}%</bdi></b><span>بلوكات فهمتها</span></div>
-        <div><b><bdi dir="ltr">${ar(openedN)}/${ar(fs.length)}</bdi></b><span>ملفات فتحتها</span></div>
+        <div><b><bdi dir="ltr">${ar(openedN)} من ${ar(fs.length)}</bdi></b><span>محاضرة فتحتها</span></div>
         <div><b>${ar(totMist)}</b><span>أخطاء في الدفتر</span></div>
       </div>
       <div class="pb">${rows}</div>`;
@@ -1700,7 +1762,7 @@
       if (i >= Q.length) return finish();
       const it = Q[i], q = it.q, LET = LETTERS(it.id);
       host.innerHTML = `<div class="qcard run">
-        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(Q.length)}</bdi></span>
+        <div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)} من ${ar(Q.length)}</bdi></span>
           <span>النتيجة ${ar(score)}</span>
           ${opts.timer ? `<span class="rq-t" id="rqT">${fmtTime(left)}</span>` : ''}</div>
         <div class="qbar"><i style="width:${(i / Q.length) * 100}%"></i></div>
@@ -1753,7 +1815,7 @@
           rows.map(r => '<div style="display:flex;align-items:center;gap:9px;margin:7px 0;font-size:13px">' +
             '<span style="flex:0 0 34%;font-weight:700;color:var(--ink)">' + subj(r.sid).name + '</span>' +
             '<span style="flex:1;height:9px;border-radius:9px;background:rgba(35,35,91,.09);overflow:hidden"><i style="display:block;height:100%;width:' + r.pct + '%;background:' + (r.pct >= 70 ? '#3E8E5A' : r.pct >= 40 ? '#C77D2E' : '#C8533A') + '"></i></span>' +
-            '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + '/' + ar(r.n) + '</span></div>').join('') +
+            '<span style="flex:0 0 auto;font-weight:800;color:var(--ink-soft)">' + ar(r.ok) + ' من ' + ar(r.n) + '</span></div>').join('') +
           (weakFiles.length ? '<div style="margin-top:12px;font-size:13px;line-height:1.9;color:var(--ink-soft)">ارجع لـ: ' +
             weakFiles.map(w => '<a style="color:var(--terra);font-weight:800;text-decoration:none" href="lesson.html?subject=' + (fileById(w.id) || {}).subject + '&id=' + w.id + '">' + (fileById(w.id) || {}).title + ' (<bdi dir="ltr">' + ar(byFile[w.id].ok) + '</bdi> من <bdi dir="ltr">' + ar(byFile[w.id].n) + '</bdi>)</a>').join(' · ') + '</div>' : '') +
           '</div>';
@@ -1918,7 +1980,7 @@
     if (head) head.innerHTML = `<div class="lhead"><div class="kicker">١٠ دقايق</div><h1>مراجعة يومية</h1>
       <div class="meta"><span class="chip">${ar(qs.length)} سؤال</span>${S.last && fileById(S.last) ? `<span class="chip">آخر درس: ${fileById(S.last).title}</span>` : ''}</div></div>`;
     if (!body) return;
-    if (!qs.length) { body.innerHTML = `<div class="empty-state">لسه مفيش أسئلة كفاية. افتح درس فيه كويز الأول.</div>`; }
+    if (!qs.length) { body.innerHTML = emptyHTML('لسه مفيش أسئلة كفاية. افتح درس فيه كويز الأول.'); }
     else {
       const host = document.createElement('div');
       body.appendChild(host);
@@ -1945,7 +2007,7 @@
       const qs = shuffle(pool).slice(0, 20);
       body.querySelector('.ex-pick').style.display = 'none';
       const host = document.getElementById('exHost');
-      if (!qs.length) { host.innerHTML = `<div class="empty-state">مفيش أسئلة في القسم ده.</div>`; return; }
+      if (!qs.length) { host.innerHTML = emptyHTML('مفيش أسئلة في القسم ده.'); return; }
       quizRunner(host, qs, { timer: 20 * 60, analysis: true, onDone: (sc, n) => logSession('exam', sid, n, sc) });
     });
     if (foot) foot.innerHTML = footerHTML();
@@ -1977,7 +2039,7 @@
         const pctv = x.n ? Math.round(x.score / x.n * 100) : 0;
         return `<div class="sess-r"><span class="sess-k">${KIND_AR[x.kind] || 'جلسة'}</span>
           <span class="sess-t">${f ? f.title : (x.id === 'all' ? 'كل المواد' : '')}</span>
-          <span class="sess-s"><bdi dir="ltr">${ar(x.score)}/${ar(x.n)}</bdi> · ${ar(pctv)}%</span>
+          <span class="sess-s"><bdi dir="ltr">${ar(x.score)} من ${ar(x.n)}</bdi> · ${ar(pctv)}%</span>
           <span class="sess-d">${agoText(x.ts)}</span></div>`;
       }).join('')}</div>`;
   }
@@ -1991,7 +2053,7 @@
       <div class="lhead"><div class="kicker">ملاحظاتي</div><h1>ملاحظاتي على المحتوى</h1>
       <div class="meta"><span class="chip">${ar(keys.length)} ملاحظة</span></div></div>`;
     if (!keys.length) {
-      body.innerHTML = `<div class="empty-state">لسه مفيش ملاحظات.<br>افتح أي محاضرة واضغط «✎ ملاحظة» على الجزء اللي عايز تعلّق عليه، وهتلاقيها هنا كلها.</div>`;
+      body.innerHTML = emptyHTML('لسه مفيش ملاحظات.<br>افتح أي محاضرة واضغط «✎ ملاحظة» على الجزء اللي عايز تعلّق عليه، وهتلاقيها هنا كلها.');
     } else {
       const byL = {};
       keys.forEach(k => { const [lid, bi] = k.split(':'); (byL[lid] = byL[lid] || []).push([+bi, S.notes[k], k]); });
@@ -2027,7 +2089,7 @@
     const head = $('#rhead'), body = $('#rbody'), foot = $('#rfoot');
     head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
       <div class="lhead"><div class="kicker">بحث</div><h1>دوّر جوه المحتوى كله</h1>
-      <div class="meta"><span class="chip">${ar(FILES.length)} ملف</span><span class="chip">شرح · بطاقات · أسئلة</span></div></div>
+      <div class="meta"><span class="chip">${ar(FILES.length)} ملف في البحث</span><span class="chip">شرح · بطاقات · أسئلة</span></div></div>
       <div class="sbox"><input id="sq" class="sinput" type="search" placeholder="اكتب كلمة… مثال: nephron" autocomplete="off"></div>`;
     const run = q => {
       const query = (q || '').trim().toLowerCase();
@@ -2091,7 +2153,7 @@
         <div class="so-t">${uniqT.slice(0, 12).map(t => `<a class="term" href="lesson.html?subject=${s.id}&id=${t[2]}"><b><bdi dir="ltr">${t[0]}</bdi></b>${t[1] ? `<i><bdi dir="rtl">${t[1]}</bdi></i>` : ''}</a>`).join('') || '<span class="so-none">—</span>'}</div>
         <div class="so-sec">أكتر الأخطاء</div>
         <div class="so-w">${warns.slice(0, 6).map(w => mistRow(w)).join('') || '<span class="so-none">—</span>'}</div>
-        <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل ملفات ${s.name}</a>
+        <a class="btn ghost so-btn" href="subject.html?subject=${s.id}">كل محاضرات ${s.name}</a>
       </div>`;
     }).join('');
     body.innerHTML = (typeof window.MASAR_EXAMS_BLOCK === 'function' ? window.MASAR_EXAMS_BLOCK() : '') + `<div class="soonwrap">${cards}</div>`;
@@ -2809,7 +2871,7 @@ document.addEventListener('click', function (e) {
     inject();
     var b = document.createElement('button');
     b.className = 'ask-fab'; b.type = 'button';
-    b.innerHTML = '<b>💬</b> اسأل مسار';
+    b.innerHTML = '<b aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/></svg></b> اسأل مسار';
     b.onclick = open;
     document.documentElement.appendChild(b);
     if (!placeInDock()) {

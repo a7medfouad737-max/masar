@@ -20,7 +20,7 @@
     return sub + (NUM[tail] ? ' — ' + NUM[tail] : '');
   }
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   var meas = document.createElement('canvas').getContext('2d');
   function wrap(text, font, maxW) {

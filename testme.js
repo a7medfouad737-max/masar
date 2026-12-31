@@ -34,7 +34,7 @@
   }
 
   function arDigits(str) {
-    return String(str == null ? '' : str).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+    return String(str == null ? '' : str).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; });
   }
 
   function el(tag, cls, txt) {
@@ -161,7 +161,7 @@
       localStorage.setItem(key, JSON.stringify(all));
     }
 
-    function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+    function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
     function startRun() {
       intro.style.display = 'none';

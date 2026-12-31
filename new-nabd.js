@@ -1,9 +1,19 @@
+/* عدّ عربي صح: 1 «محاضرة واحدة» · 2 «محاضرتين» · 3-10 «محاضرات» · 11+ «محاضرة» */
+function masarPlural(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
 /* مسار · «نبض» — صفحة الجديد: كل إضافة بتاريخها الحقيقي من الريبو */
 (function () {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'new') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   var MO = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
@@ -46,9 +56,9 @@
 
   function meta(it) {
     var p = [];
-    if (it.q) p.push('<bdi dir="ltr">' + ar(it.q) + '</bdi> سؤال');
+    if (it.q) p.push(masarPlural(it.q, '<bdi dir="ltr">سؤال واحد</bdi>', '<bdi dir="ltr">سؤالين</bdi>', '<bdi dir="ltr">' + ar(it.q) + '</bdi> أسئلة', '<bdi dir="ltr">' + ar(it.q) + '</bdi> سؤال'));
     if (it.c) p.push('<bdi dir="ltr">' + ar(it.c) + '</bdi> كارت');
-    if (it.m) p.push('خريطة');
+    if (it.m) p.push(masarPlural(it.m, 'خريطة واحدة', 'خريطتين', '<bdi dir="ltr">' + ar(it.m) + '</bdi> خرايط', '<bdi dir="ltr">' + ar(it.m) + '</bdi> خريطة'));
     return '<span class="nw-s">' + esc(it.sn) + '</span>'
       + (p.length ? '<span class="nw-c">' + p.join(' · ') + '</span>' : '');
   }
@@ -94,7 +104,7 @@
 
     host.innerHTML = '<div class="nw-hero"><div class="nw-k">كل اللي نزل على مسار</div>'
       + '<div class="nw-big"><bdi dir="ltr">' + ar(items.length) + '</bdi> محاضرة وسكشن</div>'
-      + '<div class="nw-sub"><bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال · <bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت · <bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة — الأحدث فوق.</div>'
+      + '<div class="nw-sub"><bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال · <bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> مصطلح · <bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة — الأحدث فوق.</div>'
       + '</div>' + chips + body;
 
     var chipsEl = host.querySelector('.nw-chips');

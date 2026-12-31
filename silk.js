@@ -89,6 +89,8 @@
       var e = els[i], r = e.getBoundingClientRect();
       if (r.width < 130 || r.width > 620 || r.height < 70 || r.height > 420) continue;
       if (e.classList.contains('sk-subj')) continue;
+      /* عناصر فيها قوائم/حقول ما تتلوّنش: نص الـselect فيه أسماء كل المواد فكان بياخد لون مادة غلط */
+      if (e.querySelector('select,input,textarea')) continue;
       var bg = getComputedStyle(e).backgroundColor;
       var m = bg.match(/rgba?\((\d+), (\d+), (\d+)/);
       if (!m || +m[1] < 240 || +m[2] < 240 || +m[3] < 240) continue;
@@ -230,16 +232,21 @@
     if (!/account\.html/.test(location.pathname)) return;
     var host = document.getElementById('accBody');
     if (!host || host.querySelector('#bgfxRow')) return;
-    var txt = host.textContent || '';
-    if (txt.indexOf('الإعدادات') < 0 && txt.indexOf('الحساب') < 0) return;
+    /* صف الخلفية الحية في تاب الإعدادات بس — مش في الملف الشخصي */
+    if (!host.querySelector('#lookPick') && !host.querySelector('#selSubj')) return;
+    var off = isOff();
     var d = document.createElement('div');
     d.id = 'bgfxRow';
-    d.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 4px;border-top:1px solid #EFECFB;margin-top:8px';
-    var off = isOff();
-    d.innerHTML = '<div><b style="font-size:13.5px">الخلفية الحية</b>'
-      + '<div style="font-size:11.5px;color:#6F6A8E;margin-top:2px">وهج لوني خفيف في خلفية الصفحات</div></div>'
-      + '<button id="bgfxToggle" type="button" aria-pressed="' + (off ? 'false' : 'true') + '" style="min-width:66px;height:34px;border-radius:999px;border:1px solid #DED3FF;background:' + (off ? '#fff' : '#2C3790') + ';color:' + (off ? '#2C3790' : '#fff') + ';font-family:inherit;font-weight:800;font-size:12px">' + (off ? 'مقفولة' : 'مفعّلة') + '</button>';
-    host.appendChild(d);
+    d.className = 'acc-card';
+    d.innerHTML = '<h2>الخلفية الحية</h2>'
+      + '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px">'
+      + '<div><b style="font-size:12.5px;font-weight:600">وهج لوني خفيف في خلفية الصفحات</b>'
+      + '<div style="font-size:11px;color:#6F6A8E;margin-top:2px">لو الصفحة بقت تقيلة أو مش واضحة اقفلها</div></div>'
+      + '<button id="bgfxToggle" type="button" aria-pressed="' + (off ? 'false' : 'true') + '" style="min-width:66px;height:34px;min-height:34px;border-radius:999px;border:1px solid #DED3FF;background:' + (off ? '#fff' : '#2C3790') + ';color:' + (off ? '#2C3790' : '#fff') + ';font-family:inherit;font-weight:800;font-size:12px;cursor:pointer;flex:none">' + (off ? 'مقفولة' : 'مفعّلة') + '</button></div>';
+    /* تتحط قبل كارت الخروج، جوه الصفحة ككارت زي باقي الإعدادات */
+    var outBtn = host.querySelector('#btnOut');
+    var anchor = outBtn ? outBtn.closest('.acc-card') : null;
+    if (anchor && anchor.parentNode === host) host.insertBefore(d, anchor); else host.appendChild(d);
     d.querySelector('#bgfxToggle').addEventListener('click', function () {
       var nowOff = !isOff();
       try { localStorage.setItem(K, nowOff ? '0' : '1'); } catch (e) { }
@@ -288,17 +295,11 @@
     var lastY = window.scrollY || 0, prevY = lastY, hidden = false, ticking = false, stopTimer = null;
     bar.style.transform = 'translate3d(0,0,0)';
     function apply() {
+      /* ٣٠/١٢ — أحمد: «حاجات بتظهر وتختفي لما بحرك الشاشة». الكبسولة تفضل ثابتة فوق. */
       ticking = false;
-      var dy = lastY - prevY;
-      var next = hidden;
-      if (lastY <= 24) next = false;
-      else if (dy > 6) next = true;
-      else if (dy < -6) next = false;
       prevY = lastY;
-      if (next !== hidden) {
-        hidden = next;
-        bar.style.transform = hidden ? 'translate3d(0,-88px,0)' : 'translate3d(0,0,0)';
-      }
+      if (hidden) { hidden = false; bar.style.transform = 'translate3d(0,0,0)'; }
+      bar.classList.remove('nbc-hide');
     }
     window.addEventListener('scroll', function () {
       lastY = window.scrollY || 0;
@@ -319,7 +320,7 @@
 (function () {
   /* الفشل الآمن: العناصر ظاهرة افتراضيًا في CSS، والاختفاء للأنيميشن بس.
      بنعلّم <html> إن الجافاسكريبت شغال قبل أي حاجة. */
-  try { document.documentElement.classList.add('js-reveal'); } catch (e) { }
+  /* ٣٠/١٢: مفيش js-reveal — المحتوى ظاهر من أول لحظة، مفيش أنيميشن سكرول */
   function showAll() {
     var left = document.querySelectorAll('.reveal:not(.in)');
     for (var i = 0; i < left.length; i++) left[i].classList.add('in');

@@ -14,7 +14,7 @@ function masarCount(n, one, two, few, many, fmt) {
 
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
 
@@ -63,7 +63,7 @@ function masarCount(n, one, two, few, many, fmt) {
     hero.className = 'bn-hero';
     hero.innerHTML = '<div class="bn-k">كل أسئلة محاضراتك في مكان واحد</div>'
       + '<div class="bn-big">' + ar(totalQ) + '<small>سؤال</small></div>'
-      + '<div class="bn-sub">' + masarCount(ids.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(Object.keys(bySub).length, 'مادة واحدة', 'مادتين', 'مواد', 'مادة', ar) + '</div>';
+      + '<div class="bn-sub">' + masarCount((window.MASAR_COUNTS || {}).lectures || ids.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(Object.keys(bySub).length, 'مادة واحدة', 'مادتين', 'مواد', 'مادة', ar) + '</div>';
     wrap.insertBefore(hero, top.nextSibling);
 
     var foot = document.createElement('div');
@@ -93,7 +93,7 @@ function masarCount(n, one, two, few, many, fmt) {
           return '<button type="button" class="bn-sub-card' + (s.id === cur ? ' on' : '') + '" data-s="' + s.id + '">'
             + '<span class="bn-sd" style="background:' + esc(s.color || '#2C3790') + '"></span>'
             + '<b>' + esc(s.name) + '</b>'
-            + '<span class="bn-sm">' + masarCount(rows.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' · ' + masarCount(n, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar) + '</span>'
+            + '<span class="bn-sm">' + masarCount(rows.length, 'ملف أسئلة واحد', 'ملفين أسئلة', 'ملفات أسئلة', 'ملف أسئلة', ar) + ' · ' + masarCount(n, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar) + '</span>'
             + '</button>';
         }).join('') + '</div>';
       [].forEach.call(allBox.querySelectorAll('.bn-sub-card'), function (b) {
@@ -154,7 +154,7 @@ function masarCount(n, one, two, few, many, fmt) {
         var q = qs[i];
         host.innerHTML = '<div class="bn-run">'
           + '<div class="bn-run-top"><button class="bn-x" type="button">×</button>'
-          + '<span class="bn-cnt"><bdi dir="ltr">' + ar(i + 1) + ' / ' + ar(qs.length) + '</bdi></span>'
+          + '<span class="bn-cnt"><bdi>' + ar(i + 1) + ' من ' + ar(qs.length) + '</bdi></span>'
           + '<span class="bn-sc">النتيجة ' + ar(score) + '</span></div>'
           + '<div class="bn-bar"><i style="width:' + Math.round(i / qs.length * 100) + '%"></i></div>'
           + '<div class="bn-card"><div class="bn-sub2">' + esc(f.title || '') + '</div>'

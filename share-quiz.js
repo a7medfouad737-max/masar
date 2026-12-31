@@ -5,7 +5,7 @@
   var SET = 'quality-final';
   var DEFAULT_N = 10;
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   function count() {
     if (window.Q && window.Q.length) return window.Q.length;

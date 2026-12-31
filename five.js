@@ -169,7 +169,7 @@
     }
     var n = Object.keys(state.answers).length;
     var pr = document.getElementById('fvProg');
-    if (pr) pr.textContent = ar(n) + ' / ' + ar(qs.length);
+    if (pr) pr.textContent = ar(n) + ' من ' + ar(qs.length);
     if (n === qs.length) setTimeout(finish, 600);
   }
 

@@ -25,8 +25,52 @@
       return localStorage.getItem('masar.guest') === '1';
     } catch (e) { return false; }
   }
+  /* مصدر واحد لعدّاد الأيام المتبقية في الموقع كله.
+     Math.ceil على الأيام التقويمية: النهاردة = 0، والعربية ما تقلّلش الوقت المتبقي. */
+  if (!window.masarDaysLeft) window.masarDaysLeft = function (dateStr) {
+    var d = new Date(dateStr);
+    if (!dateStr || isNaN(d.getTime())) return 0;
+    var a = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+    var n = new Date();
+    var b = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    return Math.ceil((a - b) / 86400000);
+  };
+
   var SV = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
   function ic(p) { return '<svg ' + SV + '>' + p + '</svg>'; }
+  /* نفس تعريف الأدمن اللي في nabd-chrome.js — عشان رابط «الطلاب» يفضل ظاهر */
+  function isAdmin() {
+    try {
+      var ss = JSON.parse(localStorage.getItem('masar.session') || 'null') || {};
+      return String(ss.username || '').toLowerCase() === 'ahmedfouad'
+        || String(ss.email || '').toLowerCase() === 'ahmedfouad@masar-students.web.app';
+    } catch (e) { return false; }
+  }
+
+  /* مصدر واحد لعدّ المحاضرات المكتملة: المحاضرات بس، مش السكاشن ولا ملفات الأسئلة.
+     بيرجع العدد الخام لو بيانات المنهج مش محمّلة في الصفحة. */
+  var _lecMap = null;
+  function lecMap() {
+    if (_lecMap === null) {
+      _lecMap = {};
+      try {
+        (window.FILES || []).forEach(function (f) { if (f.part === 'lectures') _lecMap[f.id] = 1; });
+      } catch (e) {}
+      if (!Object.keys(_lecMap).length) _lecMap = false;
+    }
+    return _lecMap;
+  }
+  if (!window.masarIsLecture) window.masarIsLecture = function (id) {
+    var m = lecMap();
+    return m === false ? true : !!m[id];
+  };
+  if (!window.masarLecturesDone) window.masarLecturesDone = function (doneObj) {
+    var keys = doneObj ? Object.keys(doneObj) : [];
+    if (!keys.length) return 0;
+    var m = lecMap();
+    if (m === false) return keys.length;
+    return keys.filter(function (k) { return m[k]; }).length;
+  };
   var ICON = {
     home: ic('<path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9.5 21v-6h5v6"/>'),
     book: ic('<path d="M5 4h13a1 1 0 0 1 1 1v15H6a2 2 0 0 1-2-2Z"/><path d="M4 18a2 2 0 0 1 2-2h13"/>'),
@@ -122,6 +166,8 @@
     top.className = 'v2-top';
     top.innerHTML = '<a class="v2-top-brand" href="index.html">' + LOGO + '<b>مسار</b></a>'
       + '<span class="v2-top-title">' + esc(TITLES[page] || 'مسار') + '</span>'
+      + (isAdmin() ? '<a class="v2-top-ico" href="who.html" aria-label="الطلاب" title="الطلاب اللي سجلوا">'
+          + ic('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M18 4l1 1M20 7l1 1"/>') + '</a>' : '')
       + '<a class="v2-top-ico" href="alerts.html" aria-label="الإشعارات">' + ICON.bell + '</a>'
       + '<a class="v2-top-ico" href="account.html" aria-label="حسابي">' + ICON.user + '</a>';
     document.body.insertBefore(top, document.body.firstChild);
@@ -366,7 +412,7 @@
     var up = SUBJECTS.filter(function (s) { return s.exam && new Date(s.exam) > now; })
       .sort(function (a, b) { return new Date(a.exam) - new Date(b.exam); })[0];
     if (!up) return null;
-    var days = Math.ceil((new Date(up.exam) - now) / 864e5);
+    var days = window.masarDaysLeft(up.exam);
     var el = document.createElement('a');
     el.className = 'v2-exam-card';
     el.href = 'subject.html?subject=' + up.id;
@@ -635,7 +681,7 @@
     if (!sub) return;
     document.body.style.setProperty('--sc', subjColor(sub.id));
     if (!sub.exam) return;
-    var days = Math.ceil((new Date(sub.exam) - Date.now()) / 864e5);
+    var days = window.masarDaysLeft(sub.exam);
     var el = document.createElement('div');
     el.className = 'v2-sh-exam';
     el.innerHTML = '<span class="v2-kicker">الامتحان</span><b>'
@@ -670,10 +716,19 @@
       }), 10);
       if (nums && lvl) {
         var done = parseInt(nums[0], 10), need = lvl * 8;
+        /* الصياغة بتقرأ «الباقي للمستوى اللي بعده» مش «إجمالي» — عشان ما تتصادمش مع ٤٣ محاضرة */
+        var left = Math.max(0, need - done);
+        var leftTxt = left === 0 ? 'خلّصت المستوى'
+          : (left === 1 ? 'باقي محاضرة'
+            : (left === 2 ? 'باقي محاضرتين'
+              : 'باقي ' + ar(left) + (left <= 10 ? ' محاضرات' : ' محاضرة')));
         ava.classList.add('v32-lv');
-        ava.textContent = '★ المستوى ' + ar(lvl) + ' · ' + ar(done) + ' من ' + ar(need) + ' ملفات';
-        ava.setAttribute('aria-label', 'المستوى ' + ar(lvl) + '، خلصت ' + ar(done) +
-          ' من ' + ar(need) + ' ملفات للمستوى اللي بعده');
+        /* على الموبايل نص قصير عشان الحبّة ما تلفّش سطرين وتزنق التاريخ */
+        var narrow = window.matchMedia && window.matchMedia('(max-width:560px)').matches;
+        var shortTxt = left === 0 ? 'خلّصت المستوى' : 'باقي ' + ar(left);
+        var fullTxt = leftTxt + (left ? ' للمستوى ' + ar(lvl + 1) : '');
+        ava.textContent = '★ المستوى ' + ar(lvl) + ' · ' + (narrow ? shortTxt : fullTxt);
+        ava.setAttribute('aria-label', 'المستوى ' + ar(lvl) + '، ' + fullTxt);
         ava.title = ava.getAttribute('aria-label');
       }
     }

@@ -5,7 +5,7 @@
 (function () {
   'use strict';
   var KEY = 'masar.v1';
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
   function save(S) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
@@ -57,7 +57,7 @@
       return '<div class="mmi-br" data-bi="' + bi + '">'
         + '<div class="mmi-h" role="button" tabindex="0"><span class="n">' + ar(bi + 1) + '</span>'
         + '<b>' + esc(b.title || '') + '</b>'
-        + '<span class="c"><bdi dir="ltr">' + ar(got) + '/' + ar(items.length) + '</bdi></span><span class="x">−</span></div>'
+        + '<span class="c"><bdi>' + ar(got) + ' من ' + ar(items.length) + '</bdi></span><span class="x">−</span></div>'
         + '<div class="mmi-items">' + items.map(function (t, i) {
           var on = !!seen[bi + ':' + i];
           return '<div class="mmi-it' + (on ? ' on' : '') + '" data-k="' + bi + ':' + i + '">'
@@ -105,7 +105,7 @@
         if (br) {
           var its = br.querySelectorAll('.mmi-it'), g = 0;
           its.forEach(function (x) { if (x.classList.contains('on')) g++; });
-          br.querySelector('.c').innerHTML = '<bdi dir="ltr">' + ar(g) + '/' + ar(its.length) + '</bdi>';
+          br.querySelector('.c').innerHTML = '<bdi>' + ar(g) + ' من ' + ar(its.length) + '</bdi>';
         }
         recount();
       };

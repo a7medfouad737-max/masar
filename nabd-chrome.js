@@ -34,7 +34,7 @@
   var T = {
     home: 'الرئيسية', catalog: 'المواد', subject: 'المادة', lesson: 'المحاضرة', exam: 'بنك الأسئلة',
     quiz: 'الكويز', flashcards: 'فلاش كارد', mmap: 'الخرايط الذهنية', 'mind-map': 'الخرايط الذهنية',
-    chat: 'الشات', competitions: 'المسابقات', leaderboard: 'المتصدرين', account: 'حسابي',
+    chat: 'الشات', competitions: 'المسابقات', comp: 'المسابقات', flash: 'فلاش كارد', leaderboard: 'المتصدرين', account: 'حسابي',
     settings: 'الإعدادات', profile: 'البروفايل',
     new: 'الجديد', features: 'المزايا', who: 'الطلاب', explain: 'اسأل مسار', alerts: 'التنبيهات',
     progress: 'المستوى والتقدم', summaries: 'الملخصات الصوتية', start: 'ابدأ من هنا', exams: 'جدول الامتحانات',
@@ -75,6 +75,8 @@
     var title = T[page] || 'مسار';
     var bar = document.createElement('header');
     bar.className = 'nbc-bar'; bar.id = 'nbc-bar';
+    document.body.classList.add('has-nbc');
+    document.documentElement.classList.add('has-nbc');
     bar.innerHTML = '<button class="nbc-burger" id="nbcOpen" type="button" aria-label="القايمة">'
       + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>'
       + '<b>' + title + '</b><span class="nbc-sp"></span>';
@@ -89,6 +91,22 @@
       }).join('') + '</nav>';
 
     document.body.appendChild(bar);
+
+    /* ٣٠/١٢ — الفوتر كان بيطلع في صفحتين وبس. هنا بيتحط في أي صفحة مفيهاش فوتر. */
+    function ensureFooter() {
+      try {
+        if (document.querySelector('.made')) return;
+        if (document.getElementById('rfoot') || document.getElementById('xfoot') || document.getElementById('smfoot')) {
+          var rf = document.getElementById('rfoot') || document.getElementById('xfoot');
+          if (rf && rf.innerHTML.trim()) return;
+        }
+        var f = document.createElement('footer');
+        f.className = 'nbc-foot';
+        f.innerHTML = '<div class="made">CREATED BY AHMED FOUAD</div>';
+        document.body.appendChild(f);
+      } catch (e) { }
+    }
+    setTimeout(ensureFooter, 900);
     document.documentElement.appendChild(scrim);
     document.documentElement.appendChild(dr);
 

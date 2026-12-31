@@ -1,7 +1,7 @@
 /* مسار · «نبض» — صفحة «الطلاب» للأدمن: كروت، بحث، ترتيب، ملخص */
 (function () {
   'use strict';
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n == null ? '' : n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   var ADMIN_MAIL = 'ahmedfouad@masar-students.web.app';
@@ -37,9 +37,11 @@
     if (dd < 7) return 'قبل ' + ar(dd) + ' أيام';
     return esc(dShort(ts));
   }
+  /* المحاضرات بس — نفس مصدر بيانات المنهج (window.FILES)،
+     مش كل مفتاح مكتمل: السكاشن وملفات الأسئلة مش محاضرات. */
   function metrics(prog) {
     var v1 = j(prog['masar.v1']);
-    var dn = v1.done ? Object.keys(v1.done).length : 0;
+    var dn = window.masarLecturesDone ? window.masarLecturesDone(v1.done) : (v1.done ? Object.keys(v1.done).length : 0);
     var qz = v1.quiz || {}, bs = 0, qn = 0;
     Object.keys(qz).forEach(function (k) { var b = (qz[k] && qz[k].best) || 0; bs += b; if (b > 0) qn++; });
     var dv = v1.visits || v1.days || {};

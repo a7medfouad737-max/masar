@@ -9,7 +9,7 @@
   var player = null;
   var currentBtn = null;
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   /* ملفات الصوت المتولّدة مقدماً (mp3) — بتتحمّل مرة واحدة لكل مادة */
   var bundle = null, bundleLoading = false, bundleWait = [];

@@ -24,7 +24,7 @@
     dock();
   }
   /* نسبة مئوية كبيرة تحت الدرجة في شاشة النتيجة */
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function num(t) { var v = ''; String(t).replace(/[٠-٩]/g, function (c) { v += AR.indexOf(c); return ''; }); return parseInt(v, 10); }
   function watchScore() {
     var host = document.getElementById('qbody');

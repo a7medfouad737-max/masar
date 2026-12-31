@@ -6,7 +6,7 @@
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'home') return;
 
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
@@ -42,8 +42,11 @@
       var f = FILES.filter(function (x) { return x.id === id; })[0];
       return !f || !isFin(f.subject);
     });
-    /* رقم واحد في كل الموقع: كل الملفات (٦٤) وكل اللي خلصته — نفس اللي في صفحة التقدّم */
-    var done = Object.keys(S.done).length, total = FILES.length;
+    /* رقم واحد في كل الموقع. المقام بقى المحاضرات بس (part=lectures) — مش كل الملفات،
+       لأن 64 فيها 10 سكاشن و11 ملف أسئلة. */
+    var lecFiles = FILES.filter(function (f) { return f.part === 'lectures'; });
+    var done = Object.keys(S.done).length, total = lecFiles.length;
+    var doneLec = lecFiles.filter(function (f) { return S.done[f.id]; }).length;
     var level = Math.floor(done / 8) + 1;
     /* الاسم الحقيقي بس — الزائر ميشوفش اسم حد تاني */
     var logged = !!(sess && (sess.uid || sess.username || sess.email));
@@ -180,9 +183,9 @@
       var cells = [
         ['نسبة الترم', ar(term) + '٪', term, '#2C3790'],
         ['متوسط الكويزات', qk.length ? ar(qavg) + '٪' : '—', qavg, '#0FB98A'],
-        ['بطاقات للمراجعة', cardsT ? ar(due) : '—', cardsT ? Math.round(due / cardsT * 100) : 0, '#F0A500'],
+        ['كارت للمراجعة', cardsT ? ar(due) : '—', cardsT ? Math.round(due / cardsT * 100) : 0, '#F0A500'],
         ['سلسلة الأيام', ar(stk) + ' يوم', Math.min(100, stk * 14), '#FF7A59'],
-        ['ملفات خلصتها', ar(doneN) + ' من ' + ar(totalN), term, '#2A2A55'],
+        ['محاضرات خلصتها', ar(doneN) + ' من ' + ar(totalN), term, '#2A2A55'],
         ['أخطاء في دفترك', ar(mist), Math.min(100, mist * 4), '#E4552F']
       ];
       return '<div class="a-h"><b>إحصائياتك</b><span>بتتحدّث لوحدها</span></div><div class="h-stats">'
@@ -303,6 +306,7 @@
       return '<a class="h-index" href="catalog.html"><div class="hi-t"><b>الفهرس الكامل</b><span>كل اللي على الموقع</span></div>'
         + '<div class="hi-n">'
         + '<span><bdi dir="ltr">' + ar(lec) + '</bdi> محاضرة</span>'
+        + '<span><bdi dir="ltr">' + ar(FILES.filter(function (f) { return f.part !== 'lectures' && f.part !== 'questions'; }).length) + '</bdi> سكشن</span>'
         + '<span><bdi dir="ltr">' + ar(qf) + '</bdi> ملف أسئلة</span>'
         + '<span><bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span>'
         + '<span><bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> بطاقة</span>'
@@ -349,7 +353,7 @@
 
       + indexCard(C)
 
-      + statsGrid(S, done, total)
+      + statsGrid(S, doneLec, total)
 
       + dueCard(S)
 

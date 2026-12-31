@@ -4,7 +4,7 @@
   var head = document.getElementById('dhead'), body = document.getElementById('dbody'), foot = document.getElementById('dfoot');
   if (!head || !body) return;
 
-  var num = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var num = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); };
   var clean = function (h) { return String(h || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); };
   var S = {};
   try { S = JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { S = {}; }

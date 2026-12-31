@@ -60,14 +60,15 @@ window.MASAR_EXAMS_BLOCK = function (limit) {
   var E = (window.MASAR_EXAMS || []).slice().sort(function (a, b) { return new Date(a.start) - new Date(b.start); });
   if (!E.length) return '';
   var AR = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
-  var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); };
+  var ar = function (n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); };
   var dayOf = function (iso) {
     var p = iso.slice(0, 10).split('-');
     return AR[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()];
   };
+  var MON = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
   var dateOf = function (iso) {
     var p = iso.slice(0, 10).split('-');
-    return dayOf(iso) + ' ' + ar(+p[2]) + '/' + ar(+p[1]);
+    return dayOf(iso) + ' ' + ar(+p[2]) + ' ' + MON[+p[1] - 1];
   };
   var now = Date.now();
   var next = window.MASAR_NEXT_EXAM ? window.MASAR_NEXT_EXAM(now) : null;
@@ -78,7 +79,7 @@ window.MASAR_EXAMS_BLOCK = function (limit) {
     var l = st <= now ? 'خلص' : (pp.d > 0 ? 'باقي ' + ar(pp.d) + ' يوم' : 'باقي ' + ar(pp.h) + ' ساعة');
     return '<div class="x-item"><span class="x-dot" style="background:#D9553A"></span><span class="x-b">' +
       '<p class="x-n">' + e.name + '<small>' + e.code + '</small></p>' +
-      '<span class="x-when"><span>' + dateOf(e.start) + '</span><span class="x-time">' + e.start.slice(11, 16) + ' – ' + e.end.slice(11, 16) + '</span></span>' +
+      '<span class="x-when"><span>' + dateOf(e.start) + '</span><span class="x-time" dir="ltr">' + e.start.slice(11, 16) + ' – ' + e.end.slice(11, 16) + '</span></span>' +
       '<span class="x-left">' + l + '</span></span></div>';
   }).join('');
   return '<div class="x-wrap" style="margin-bottom:16px">' +

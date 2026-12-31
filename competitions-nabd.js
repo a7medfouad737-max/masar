@@ -14,7 +14,7 @@ function masarCount(n, one, two, few, many, fmt) {
 
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   var host = document.getElementById('lbHost');

@@ -6,13 +6,17 @@
 :root{
   --v2-bg:#F6F5F1; --v2-surface:#FFFFFF; --v2-surface-2:#F1EFE9;
   --v2-ink:#191938; --v2-ink-2:#383A5E; --v2-muted:#41446A;
-  --v2-brand:#2B2E8F; --v2-brand-2:#454BD1; --v2-teal:#0B8A74; --v2-amber:#D98A16;
+  --v2-brand:#2B2E8F; --v2-brand-2:#454BD1; --v2-teal:#0A7A66; --v2-amber:#9A5F00;
   --v2-line:#E4E1D8; --v2-line-2:#ECE9E0;
   --v2-side:264px;
   --v2-r-xl:24px; --v2-r-lg:18px; --v2-r-md:13px; --v2-r-sm:9px;
   --v2-sh:0 1px 2px rgba(25,25,56,.05),0 16px 32px -22px rgba(43,46,143,.30);
   --v2-sh-hover:0 2px 4px rgba(25,25,56,.06),0 24px 40px -24px rgba(43,46,143,.42);
   --sc:var(--v2-brand);
+  /* تدرّج كارت الامتحان من التوكنز بدل لون مكتوب */
+  --v2-exam-angle:150deg;
+  --v2-exam-mix:#7C3AED;
+  --v2-exam-mix-stop:55%;
   --silk-bg:var(--v2-bg); --silk-ink:var(--v2-ink); --silk-ink-soft:var(--v2-ink-2);
   --silk-muted:var(--v2-muted); --silk-line:var(--v2-line); --muted:var(--v2-muted);
   --ink:var(--v2-ink); --ink-soft:var(--v2-ink-2); --line:var(--v2-line);
@@ -58,7 +62,7 @@ bdi{unicode-bidi:isolate}
 @media (min-width:1024px){
   body.v2-shell{padding-inline-start:var(--v2-side)!important}
   .v2-side{display:flex;flex-direction:column;gap:2px;position:fixed;inset-block:0;inset-inline-start:0;
-    width:var(--v2-side);z-index:290;overflow-y:auto;padding:22px 16px 16px;
+    width:var(--v2-side);z-index:290;overflow:visible;padding:22px 16px 16px;
     background:linear-gradient(180deg,#EFEEFB 0%,#F4F2EC 55%,#EDF5F1 100%);
     border-inline-end:1px solid var(--v2-line);
     box-shadow:18px 0 40px -32px rgba(43,46,143,.45)}
@@ -68,6 +72,9 @@ bdi{unicode-bidi:isolate}
   .v2-brand-tx b{font-size:26px;font-weight:900;letter-spacing:-.01em}
   .v2-brand-tx span{font-size:11.5px;font-weight:700;color:var(--v2-muted)}
   .v2-nav-g{display:flex;flex-direction:column;gap:2px;margin-top:14px}
+  /* أول عنوان جروب («مذاكرتك») ياخد مسافة أوضح تحت اللوجو عشان يبان عنوان جروب مش سطر زيادة */
+  .v2-brand + .v2-nav-g{margin-top:46px}
+  .v2-brand + .v2-nav-g .v2-nav-h{margin-top:0}
   .v2-nav-h{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--v2-muted);
     padding:0 12px 5px}
   .v2-side nav a,.v2-nav-g a{display:flex;align-items:center;gap:11px;padding:10px 12px;
@@ -843,7 +850,7 @@ input,select,textarea{border-radius:999px!important}
   border-radius:999px!important}
 .v2-hero-meta span{background:#fff!important;border-color:#EDE9FE!important;border-radius:999px!important}
 .v2-exam-card{border-radius:30px!important;border:0!important;color:#fff!important;
-  background:linear-gradient(150deg,var(--sc),color-mix(in srgb,var(--sc) 55%,#7C3AED))!important;
+  background:linear-gradient(var(--v2-exam-angle),var(--sc),color-mix(in srgb,var(--sc) var(--v2-exam-mix-stop),var(--v2-exam-mix)))!important;
   box-shadow:0 30px 54px -30px var(--sc)!important;padding:24px!important}
 .v2-exam-card .v2-kicker{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.4);color:#fff}
 .v2-exam-days{color:#fff;font-size:38px}
@@ -1437,4 +1444,18 @@ html[data-look] body .a-ava,body .a-ava{height:auto!important;min-height:40px;
   .a-top{align-items:flex-start;gap:10px}
   .a-hello{flex:1;min-width:0}
   .a-date{white-space:nowrap;font-size:12px!important}
+}
+
+/* بانر «وضع التجربة»: نفس محاذاة الكروت على الديسكتوب (كان خارج الحاوية ٩٠px) */
+@media (min-width:1024px){
+  #guestBar{width:100%!important;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box!important}
+}
+
+/* ===== موبايل: هيدر واحد بس + مساحة تحت البار السفلي ===== */
+@media (max-width:1023.5px){
+  html[data-look="nabd"] body{padding-top:0!important}
+  header.v2-top{background:#fff!important;border-bottom:1px solid #EFEAF7!important;z-index:900!important}
+  html[data-look="nabd"] body .wrap{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))!important}
+  html[data-look="nabd"] body[data-page="lesson"] .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))!important}
+  html[data-look="nabd"] body[data-page="lesson"] .wrap > *:last-child{margin-bottom:0!important}
 }

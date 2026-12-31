@@ -258,6 +258,14 @@
     const f = fileById(id) || FILES[0];
     const s = subj(f.subject);
     const L = LESSONS[f.id];
+    if (!id || !L) {
+      /* صفحة محاضرة مفتوحة بدون معرّف صالح: حالة فاضية واضحة بدل ما الصفحة تقع */
+      const home = 'subject.html?subject=' + f.subject;
+      document.title = 'محاضرة · مسار';
+      if ($('#lhead')) $('#lhead').innerHTML = '<a class="back" href="' + home + '">→ ' + s.name + '</a>';
+      if ($('#lbody')) $('#lbody').innerHTML = '<div class="empty-state"><h2>المحاضرة مش متاحة من غير رابط</h2><p>افتح المحاضرة من صفحة المادة عشان تلاقي الشرح والكويز.</p><div class="empty-acts"><a class="empty-btn" href="' + home + '">شوف مواد ' + s.name + '</a><a class="empty-btn" href="index.html">الرئيسية</a></div></div>';
+      return;
+    }
     document.title = f.title + ' · مسار';
 
     const siblings = filesOf(f.subject).filter(x => x.part === f.part);
@@ -289,7 +297,7 @@
     if (L) {
       body.innerHTML = `
         ${L.blocks ? renderBlocks(L) : `<div class="reading">
-          ${L.stops.map((st, i) => `
+          ${(L.stops||[]).map((st, i) => `
             <section class="stop-block">
               <div class="stop-head reveal">
                 <span class="n">${ar(i + 1)}</span>
@@ -308,7 +316,7 @@
 
         <div class="section-head reveal"><h2>فلاش كاردز</h2><span>${ar((L.flash || []).length)} بطاقة · اضغط على أي كارت تشوف إجابته</span></div>
         <div class="cards reveal" id="cards">
-          ${L.flash.map((c, i) => `<div class="card a${(i % 5) + 1}" data-i="${i}">
+          ${(L.flash||[]).map((c, i) => `<div class="card a${(i % 5) + 1}" data-i="${i}">
             <div class="q"><bdi dir="ltr">${c[0]}</bdi>${c[2] ? `<i><bdi dir="rtl">${c[2]}</bdi></i>` : ''}</div>
             <div class="a"><bdi dir="ltr">${c[1]}</bdi>${c[3] ? `<i><bdi dir="rtl">${c[3]}</bdi></i>` : ''}</div>
           </div>`).join('')}
@@ -316,7 +324,7 @@
 
         <div class="section-head reveal"><h2>غلط شائع</h2></div>
         <div class="reading mistakes reveal">
-          ${L.mistakes.map(m => `<div class="warn"><p class="en"><b><bdi dir="ltr">${m[0]}</bdi></b> — <bdi dir="ltr">${m[1]}</bdi></p>
+          ${(L.mistakes||[]).map(m => `<div class="warn"><p class="en"><b><bdi dir="ltr">${m[0]}</bdi></b> — <bdi dir="ltr">${m[1]}</bdi></p>
             <p class="ar"><bdi dir="rtl">${m[2]}</bdi></p></div>`).join('')}
         </div>
 

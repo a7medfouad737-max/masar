@@ -154,7 +154,7 @@
     let slot = blk.querySelector('.ex-slot');
     if (!slot) { slot = document.createElement('div'); slot.className = 'ex-slot'; blk.appendChild(slot); }
     slot.classList.add('show');
-    slot.innerHTML = `<div class="ex-head">اشرح الجزء ده بأسلوبك — هيرجعلك بعد أسبوع</div>
+    slot.innerHTML = `<div class="ex-head">اشرح الجزء ده بأسلوبك — وهتلاقيه في «شرحي» تراجعه قبل الامتحان</div>
       <textarea class="nta ex-ta" rows="3" placeholder="اكتب الشرح بكلامك…"></textarea>
       <div class="nrow"><button class="nb save">حفظ</button><button class="nb del">مسح</button><button class="nb cancel">إلغاء</button></div>`;
     const ta = slot.querySelector('textarea');
@@ -192,9 +192,9 @@
     const keys = Object.keys(ex);
     head.innerHTML = `<a class="back" href="index.html">→ كل المواد</a>
       <div class="lhead"><div class="kicker">اشرحه بكلامك</div><h1>اللي كتبته بأسلوبك</h1>
-      <div class="meta"><span class="chip">${ar(keys.length)} شرح</span><span class="chip">بيرجعلك بعد أسبوع</span></div></div>`;
+      <div class="meta"><span class="chip">${ar(keys.length)} شرح</span><span class="chip">مراجعة قبل الامتحان</span></div></div>`;
     if (!keys.length) {
-      body.innerHTML = `<div class="empty-state">لسه مفيش شرح.<br>افتح أي محاضرة واضغط «✍ اشرحه بكلامك» تحت أي جزء، واكتب الشرح بأسلوبك — هيرجعلك هنا بعد أسبوع.</div>`;
+      body.innerHTML = `<div class="empty-state">لسه مفيش شرح.<br>افتح أي محاضرة واضغط «✍ اشرحه بكلامك» تحت أي جزء، واكتب الشرح بأسلوبك — هتلاقيه هنا تراجعه قبل الامتحان.</div>`;
     } else {
       const rows = keys.map(k => {
         const [lid, bi] = k.split(':');
@@ -256,7 +256,7 @@
         return;
       }
       const p = pick[i];
-      body.innerHTML = `<div class="sleep-top"><span>بطاقة <bdi dir="ltr">${ar(i + 1)}/${ar(pick.length)}</bdi></span><span>${p.f.title}</span></div>
+      body.innerHTML = `<div class="sleep-top"><span>بطاقة <bdi dir="ltr">${ar(i + 1)} من ${ar(pick.length)}</bdi></span><span>${p.f.title}</span></div>
         <div class="sleep-card" id="sc">
           <div class="sc-q"><bdi dir="ltr">${p.c[0]}</bdi>${p.c[2] ? `<i><bdi dir="rtl">${p.c[2]}</bdi></i>` : ''}</div>
           <div class="sc-a"><bdi dir="ltr">${p.c[1]}</bdi>${p.c[3] ? `<i><bdi dir="rtl">${p.c[3]}</bdi></i>` : ''}</div>
@@ -366,7 +366,7 @@
         return;
       }
       const q = data.q[i];
-      body.innerHTML = `<div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)}/${ar(data.q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
+      body.innerHTML = `<div class="qtop"><span>سؤال <bdi dir="ltr">${ar(i + 1)} من ${ar(data.q.length)}</bdi></span><span>النتيجة ${ar(score)}</span></div>
         <div class="qbar"><i style="width:${(i / data.q.length) * 100}%"></i></div>
         <div class="qcard">
           <h2><bdi dir="ltr">${q.q}</bdi></h2>

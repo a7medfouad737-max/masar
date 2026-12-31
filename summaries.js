@@ -1,3 +1,13 @@
+/* عدّ عربي صح: 1 «محاضرة واحدة» · 2 «محاضرتين» · 3-10 «محاضرات» · 11+ «محاضرة» */
+function masarPlural(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
 /* مسار — صفحة «ملخصات المادة»
    بتجمع بلوك «ملخص المحاضرة» اللي في آخر كل درس في صفحة واحدة لكل مادة. */
 (function () {
@@ -12,7 +22,7 @@
   if (!subj) return;
   sid = subj.id;
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
 
   var files = FILES.filter(function (f) { return f.subject === sid && SUMM[f.id] && SUMM[f.id].length; });
 
@@ -24,7 +34,7 @@
 
   var lead = document.getElementById('smLead');
   lead.textContent = files.length
-    ? 'ملخصات ' + ar(files.length) + ' محاضرة في صفحة واحدة — نفس الملخص اللي في آخر كل درس.'
+    ? 'ملخصات ' + masarPlural(files.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + ' في صفحة واحدة — نفس الملخص اللي في آخر كل درس.'
     : 'لسه مفيش ملخصات للمادة دي.';
 
   var host = document.getElementById('sumHost');
@@ -49,6 +59,13 @@
     head.appendChild(num);
     head.appendChild(h);
     art.appendChild(head);
+
+    /* مشغل الصوت: الملخص الصوتي للمحاضرة لو موجود في audio/<id>.mp3 */
+    var au = document.createElement('audio');
+    au.controls = true; au.preload = 'none'; au.className = 'sm-au';
+    au.src = 'audio/' + f.id + '.mp3';
+    au.onerror = function () { if (au.parentNode) au.parentNode.removeChild(au); };
+    art.appendChild(au);
 
     var ul = document.createElement('ul');
     ul.className = 'sm-l';

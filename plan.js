@@ -48,6 +48,7 @@
   function startMs(e) { return e ? new Date(e.start).getTime() : 0; }
   /* فرق الأيام بالتقويم (مش بالكسور): ٣٠ ديسمبر → ٣ يناير = ٤ أيام */
   function daysTo(start) {
+    if (window.masarDaysLeft) return window.masarDaysLeft(start);
     var e = new Date(start), t = new Date();
     if (isNaN(e.getTime())) return null;
     var a = Date.UTC(e.getFullYear(), e.getMonth(), e.getDate());
@@ -160,9 +161,15 @@
       + items + '</div>';
   }).join('');
 
+  /* العدد في العنوان = محاضرات بس (الخطة نفسها فيها سكاشن وملفات أسئلة كمان) */
+  var lecIds = {};
+  FILES.forEach(function (f) { if (f.part === 'lectures') lecIds[f.id] = 1; });
+  var lecInPlan = 0;
+  P.days.forEach(function (d) { d.items.forEach(function (it) { if (lecIds[it.id]) lecInPlan++; }); });
+
   body.innerHTML = '<div class="pl-h2"><b>موادك وامتحاناتها</b><span>' + ar(rows.length) + ' مواد</span></div>'
     + (cards || '<div class="pl-empty">مفيش مواد متسجلة.</div>')
-    + '<div class="pl-h2"><b>خطة اليوم بيوم</b><span>' + ar(P.total) + ' محاضرة في الخطة</span></div>'
+    + '<div class="pl-h2"><b>خطة اليوم بيوم</b><span>' + ar(lecInPlan) + ' محاضرة في الخطة</span></div>'
     + dayHTML
     + '<button class="pl-btn ghost" id="plRegen" type="button">جدّد الخطة</button>'
     + '<p class="pl-sub" style="margin:10px 2px 24px">الخطة بتتحدّث لوحدها كل يوم، وبتوزّع اللي فاضل على الأيام اللي قبل أقرب امتحان. علّم على اللي خلصته وهوش يفضل يظهر.</p>';

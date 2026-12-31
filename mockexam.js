@@ -1,3 +1,14 @@
+/* masarPlural ممكن تكون معرّفة في صفحة تانية — دي نسخة احتياطية عشان الصفحة ما تقعش */
+if (typeof window.masarPlural !== 'function') {
+  window.masarPlural = function (n, one, two, few, many, fmt) {
+    var f = fmt || function (x) { return String(x); };
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (n >= 3 && n <= 10) return f(n) + ' ' + few;
+    return f(n) + ' ' + many;
+  };
+  var masarPlural = window.masarPlural;
+}
 /* مسار — امتحان محاكي كامل بالوقت: اختيار عدد الأسئلة والوقت، مؤقت، درجة ومراجعة الغلط */
 (function () {
   'use strict';
@@ -11,7 +22,7 @@
   var MINS = [15, 30, 45, 60, 90];
   var KEY = 'masar.mock.attempts';
 
-  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '0123456789'[+d]; }); }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function mmss(s) { s = Math.max(0, s); return ar(pad(Math.floor(s / 60))) + ':' + ar(pad(s % 60)); }
   function isLatin(t) { return /[A-Za-z]/.test(String(t || '')); }
@@ -87,7 +98,7 @@
     if (total > 0 && total < COUNTS[0] && list.indexOf(total) < 0) list.unshift(total);
     list.forEach(function (n) {
       var off = n > total;
-      var b = el('button', 'chip' + (state.count === n ? ' on' : ''), ar(n) + ' سؤال');
+      var b = el('button', 'chip' + (state.count === n ? ' on' : ''), masarPlural(n, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar));
       if (off) {
         b.disabled = true;
         b.style.opacity = '.4';

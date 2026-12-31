@@ -1,9 +1,19 @@
+/* عدّ عربي صح: 1 «محاضرة واحدة» · 2 «محاضرتين» · 3-10 «محاضرات» · 11+ «محاضرة» */
+function masarPlural(n, one, two, few, many, fmt) {
+  fmt = fmt || function (x) { return String(x); };
+  n = Math.abs(Number(n) || 0);
+  var m = n % 100;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (m >= 3 && m <= 10) return fmt(n) + ' ' + few;
+  return fmt(n) + ' ' + many;
+}
 /* مسار · «نبض» — شاشة المواد: كارت لكل مادة + البار السفلي */
 (function () {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'catalog') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
@@ -34,14 +44,14 @@
         if (e) {
           var endMs = (typeof window.MASAR_EXAM_END === 'function') ? window.MASAR_EXAM_END(e) : new Date(e.end).getTime();
           if (endMs && endMs < Date.now()) ex = 'الامتحان خلص';
-          else { var p = String(e.start).slice(0, 10).split('-'); ex = 'امتحان ' + ar(+p[2]) + '/' + ar(+p[1]); }
+          else { var p = String(e.start).slice(0, 10).split('-'); ex = 'امتحان ' + ar(+p[2]) + ' ' + (['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'][+p[1] - 1] || ''); }
         }
       }
       var st = dn === 0 ? 'لسه' : (dn === fs.length ? 'خلصتها' : 'شغّال');
       return '<a class="nc-card" href="subject.html?subject=' + encodeURIComponent(s.id) + '">'
         + '<div class="nc-top"><span class="nc-dot" style="background:' + esc(s.color) + '"></span>'
         + '<b>' + esc(s.name) + '</b><span class="nc-st ' + (st === 'خلصتها' ? 'ok' : st === 'شغّال' ? 'go' : '') + '">' + st + '</span></div>'
-        + '<div class="nc-meta"><span>' + ar(fs.length) + ' محاضرة</span>' + (qf ? '<span>' + ar(qf) + ' ملف أسئلة</span>' : '') + (qn ? '<span>' + ar(qn) + ' سؤال</span>' : '') + (ex ? '<span class="' + (ex === 'الامتحان خلص' ? 'nc-done' : '') + '">' + esc(ex) + '</span>' : '') + '</div>'
+        + '<div class="nc-meta"><span>' + masarPlural(fs.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + '</span>' + (qf ? '<span>' + ar(qf) + ' ملف أسئلة</span>' : '') + (qn ? '<span>' + masarPlural(qn, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar) + '</span>' : '') + (ex ? '<span class="' + (ex === 'الامتحان خلص' ? 'nc-done' : '') + '">' + esc(ex) + '</span>' : '') + '</div>'
         + '<div class="nc-bar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
         + '<div class="nc-pct"><bdi dir="ltr">' + ar(dn) + '</bdi> من <bdi dir="ltr">' + ar(fs.length) + '</bdi> محاضرة</div>'
         + '</a>';
