@@ -3,6 +3,10 @@
    بيلفّ الصفحة كلها بـ data-look، وكل ستايلات الشكل الجديد محصورة فيه. */
 (function () {
   'use strict';
+  /* فلاج التبديل بين الأشكال: مقفول — «بنفسج حريري» هو الشكل المعتمد الوحيد.
+     الكود القديم (ورق مقصوص) لسه موجود، بيتفتح بـ window.MASAR_SHOW_LOOK_SWITCH = true. */
+  var SHOW_LOOK_SWITCH = false;
+  window.MASAR_SHOW_LOOK_SWITCH = SHOW_LOOK_SWITCH;
   var KEY = 'masar.look', DEF = 'nabd', v = null;
 
   try {
@@ -25,6 +29,7 @@
       } catch (e) { }
     }
   }
+  if (!SHOW_LOOK_SWITCH) v = DEF;
   if (v !== 'paper') v = DEF;
   document.documentElement.setAttribute('data-look', v);
   window.MASAR_LOOK = v;

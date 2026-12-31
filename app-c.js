@@ -481,7 +481,7 @@
         const a = document.createElement('a');
         a.className = 'summ-link';
         a.href = 'summaries.html?subject=' + s.id;
-        a.innerHTML = '<b>ملخصات المادة</b><span>' + ar(sms.length) + ' ملخص</span>';
+        a.innerHTML = '<b>ملخصات المادة</b><span>' + (sms.length===1?'ملخص واحد':sms.length===2?'ملخصين':ar(sms.length)+' ملخصات') + '</span>';
         head.appendChild(a);
       }
     }
@@ -2809,7 +2809,7 @@ document.addEventListener('click', function (e) {
     inject();
     var b = document.createElement('button');
     b.className = 'ask-fab'; b.type = 'button';
-    b.innerHTML = '<b>💬</b> اسأل مسار';
+    b.innerHTML = '<b aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3Z"/></svg></b> اسأل مسار';
     b.onclick = open;
     document.documentElement.appendChild(b);
     if (!placeInDock()) {

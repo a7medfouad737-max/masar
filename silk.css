@@ -1314,3 +1314,6 @@ html[data-look="nabd"] .lv .dsteps li{
 }
 .ask-fab.ask-fab.ask-fab.in-dock::after{content:none!important;display:none!important}
 .ask-fab.ask-fab.ask-fab.in-dock b{display:inline!important;font-size:18px!important;line-height:1!important}
+/* أيقونة الزر جوه الشريط: SVG خطي زي باقي عناصر التنقل */
+.ask-fab.ask-fab.ask-fab.in-dock svg{display:inline-block!important;width:20px!important;height:20px!important;stroke-width:1.9!important;stroke:currentColor!important;fill:none!important}
+.ask-fab.ask-fab.ask-fab.in-dock{border-radius:16px!important}

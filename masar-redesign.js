@@ -27,6 +27,15 @@
   }
   var SV = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
   function ic(p) { return '<svg ' + SV + '>' + p + '</svg>'; }
+  /* نفس تعريف الأدمن اللي في nabd-chrome.js — عشان رابط «الطلاب» يفضل ظاهر */
+  function isAdmin() {
+    try {
+      var ss = JSON.parse(localStorage.getItem('masar.session') || 'null') || {};
+      return String(ss.username || '').toLowerCase() === 'ahmedfouad'
+        || String(ss.email || '').toLowerCase() === 'ahmedfouad@masar-students.web.app';
+    } catch (e) { return false; }
+  }
+
   var ICON = {
     home: ic('<path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M9.5 21v-6h5v6"/>'),
     book: ic('<path d="M5 4h13a1 1 0 0 1 1 1v15H6a2 2 0 0 1-2-2Z"/><path d="M4 18a2 2 0 0 1 2-2h13"/>'),
@@ -122,6 +131,8 @@
     top.className = 'v2-top';
     top.innerHTML = '<a class="v2-top-brand" href="index.html">' + LOGO + '<b>مسار</b></a>'
       + '<span class="v2-top-title">' + esc(TITLES[page] || 'مسار') + '</span>'
+      + (isAdmin() ? '<a class="v2-top-ico" href="who.html" aria-label="الطلاب" title="الطلاب اللي سجلوا">'
+          + ic('<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M18 4l1 1M20 7l1 1"/>') + '</a>' : '')
       + '<a class="v2-top-ico" href="alerts.html" aria-label="الإشعارات">' + ICON.bell + '</a>'
       + '<a class="v2-top-ico" href="account.html" aria-label="حسابي">' + ICON.user + '</a>';
     document.body.insertBefore(top, document.body.firstChild);

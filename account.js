@@ -222,7 +222,7 @@
       return '<option value="' + s.id + '"' + (subj === s.id ? ' selected' : '') + '>' + esc(s.name) + '</option>';
     }).join('');
     return '' +
-      '<div class="acc-card">' +
+      (window.MASAR_SHOW_LOOK_SWITCH ? '<div class="acc-card">' +
         '<h2>شكل الموقع</h2>' +
         '<div class="opt-cards" id="lookPick">' +
           '<button type="button" class="opt-card nabd ' + (look !== 'paper' ? 'on' : '') + '" data-v="nabd">'
@@ -232,7 +232,7 @@
             + '<div class="pv"><i class="m-h"></i><i class="m-r"><b></b><b></b></i></div>'
             + '<b>ورق مقصوص</b><em>الشكل القديم بإطارات سودا</em></button>' +
         '</div>' +
-      '</div>' +
+      '</div>' : '') +
       '<div class="acc-card">' +
         '<h2>القراية</h2>' +
         '<div class="field2"><label>حجم الخط</label><div class="seg" id="fsPick">' +
