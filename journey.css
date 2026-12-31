@@ -294,3 +294,15 @@ body.journey-on #lside,body.journey-on #lsideOpen{display:none!important}
 .jr-check .jr-opt .o-ar{display:block;direction:rtl;text-align:right;align-self:stretch;margin-top:2px}
 .jr-quiz .jr-opt{display:flex;flex-direction:column;align-items:stretch;gap:3px}
 .jr-img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain;border-radius:12px;background:#fff}
+
+/* ===== v13 — تشيبات بدون إيموجي + مخرجات تحت بعضها + صورة بخلفية بيضاء ===== */
+.jr-outcomes li{display:block;margin:0 0 9px}
+.jr-li-en{display:block;width:100%;direction:ltr;text-align:left}
+.jr-li-ar{display:block;width:100%;direction:rtl;text-align:right;margin-top:1px}
+.jr-fig{padding:10px}
+.jr-fig .jr-img{background:#fff;border-radius:10px}
+.jr-outcomes li{margin:0 0 10px;padding:0;line-height:1.55}
+.jr-li-ar{margin-top:0;line-height:1.6}
+.jr-outcomes ul{line-height:1.55}
+.jr-outcomes li{margin:0 0 8px}
+.jr-li-ar{margin-top:-1px}

@@ -68,16 +68,16 @@
 
   function cover() {
     return '<div class="jr-cover">'
-      + '<div class="jr-kicker">رحلة درس · رياضيات ١</div>'
+      + '<div class="jr-kicker">' + esc(J.kicker || 'رحلة درس') + '</div>'
       + '<h1>' + esc(J.titleAr) + '</h1>'
       + '<div class="jr-en-title">' + esc(J.title) + '</div>'
       + '<p class="jr-p">' + esc(J.intro) + '</p>'
       + tr(J.introAr)
       + '<div class="jr-chips">'
-      + '<span class="jr-chip">⏱ ' + ar(J.minutes) + ' دقيقة</span>'
-      + '<span class="jr-chip">🧭 ' + ar(J.stations.length) + ' محطات</span>'
-      + '<span class="jr-chip">✓ ' + ar(J.stations.length + J.quiz.length) + ' سؤال تثبيت</span>'
-      + '<span class="jr-chip">🌐 الشرح إنجليزي + ترجمة عربي</span>'
+      + '<span class="jr-chip">' + ar(J.minutes) + ' دقيقة</span>'
+      + '<span class="jr-chip">' + ar(J.stations.length) + ' محطات</span>'
+      + '<span class="jr-chip">' + ar(J.stations.length + J.quiz.length) + ' سؤال تثبيت</span>'
+      + '<span class="jr-chip">الشرح إنجليزي + ترجمة عربي</span>'
       + '</div>'
       + '<div class="jr-outcomes"><b>بعد الرحلة دي هتقدر…</b><ul dir="ltr">'
       + J.outcomes.map(function (o, k) {

@@ -3,6 +3,7 @@ window.MASAR_JOURNEYS = window.MASAR_JOURNEYS || {};
 
 window.MASAR_JOURNEYS['math-l1'] = {
   title: 'The Straight Line',
+  kicker: 'رحلة درس · رياضيات ١',
   titleAr: 'الرياضيات ١ — الخط المستقيم',
   intro: 'One line, five forms. By the end of this trip you will read any straight line in the exam and switch between its forms without thinking.',
   introAr: 'خط واحد بخمس صيغ. آخر الرحلة هتقرأ أي خط مستقيم في الامتحان وتتنقل بين صيغه من غير تفكير.',
@@ -166,6 +167,7 @@ window.MASAR_JOURNEYS['math-l1'] = {
 /* ===== مكافحة العدوى — المحاضرة ١ — «دافع عن القلعة» ===== */
 window.MASAR_JOURNEYS['infection-l1'] = {
   title: 'Defend the Castle',
+  kicker: 'رحلة درس · مكافحة العدوى',
   titleAr: 'مكافحة العدوى — المحاضرة ١',
   intro: 'Six gates stand between the germ and the host, and locking one gate stops the attack. What infection prevention and control is, what an infection is, why it matters, the basic measures, then the six links of the chain and the malaria cycle that runs through them.',
   introAr: 'ست بوابات بين الجرثومة والعائل، وقفل بوابة واحدة بيوقف الهجوم. يعني إيه منع العدوى ومكافحتها، وإيه هي العدوى، وليه مهمة، والإجراءات الأساسية، وبعدها حلقات السلسلة الستة ودورة الملاريا اللي بتعدي عليها.',
@@ -180,8 +182,8 @@ window.MASAR_JOURNEYS['infection-l1'] = {
   stations: [
     {
       id: 'i1', kind: 'gates', min: 5,
-      title: 'Gate 1: the basics',
-      titleAr: 'البوابة ١: الأساسيات',
+      title: 'The basics',
+      titleAr: 'الأساسيات',
       cap: 'Six gates stand between the germ and the host. Lock one and the chain stops.',
       capAr: 'ست بوابات بين الجرثومة والعائل. اقفل واحدة والسلسلة بتقف.',
       body: 'Infection prevention and control (IPC) is the systematic approach used to prevent and reduce the transmission of infectious microorganisms. An infection happens when a microorganism enters the body, multiplies, and may cause disease. It enters through the nose, the mouth, the eye, the skin, the blood or the genital tract — and the course runs over ten chapters, starting with this introduction and the chain.',
@@ -227,9 +229,9 @@ window.MASAR_JOURNEYS['infection-l1'] = {
       }
     },
     {
-      id: 'i3', kind: 'chain', img: 'infection-l1-chain.jpg', min: 6,
-      title: 'Gate 2: the six links',
-      titleAr: 'البوابة ٢: الحلقات الستة',
+      id: 'i3', kind: 'chain', img: 'infection-l1-chain.png', min: 6,
+      title: 'The six links',
+      titleAr: 'الحلقات الستة',
       cap: 'Agent → reservoir → exit → transmission → entry → susceptible host.',
       capAr: 'العامل ← المستودع ← الخروج ← الانتقال ← الدخول ← العائل القابل للعدوى.',
       body: 'The chain of infection has six links: the infectious agent (bacteria, viruses, fungi or parasites), the reservoir where it lives and multiplies (humans, animals, water, soil, food, plants, surfaces), the portal of exit (respiratory secretions, blood, saliva, urine, skin), the mode of transmission, the portal of entry (respiratory tract, mouth, nose, eyes, broken skin, genitourinary tract), and the susceptible host.',
