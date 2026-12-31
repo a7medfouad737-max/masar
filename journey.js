@@ -229,6 +229,21 @@
         + '<path d="M204 90 L216 86 L220 98" class="jrs-dash" fill="none"/>'
         + '<text x="240" y="70" class="jrs-l">m₁ = m₂</text>'
         + '<text x="240" y="112" class="jrs-l">m₁ · m₂ = −1</text>';
+    } else if (k === 'stages') {
+      var st = s.stages || [], n = st.length, cols = n <= 4 ? n : 3, rows = Math.ceil(n / cols);
+      var bw = n <= 4 ? 78 : 100, bh = 40, gapx = 14, gapy = 40;
+      var totalW = cols * bw + (cols - 1) * gapx, x0 = (360 - totalW) / 2, y0 = 46;
+      body = '';
+      for (var si2 = 0; si2 < n; si2++) {
+        var col = si2 % cols, row = Math.floor(si2 / cols);
+        var bx = x0 + col * (bw + gapx), by = y0 + row * (bh + gapy);
+        body += '<rect x="' + bx + '" y="' + by + '" width="' + bw + '" height="' + bh + '" rx="10" class="jrs-box"/>'
+          + '<text x="' + (bx + 8) + '" y="' + (by + 18) + '" class="jrs-l">' + (si2 + 1) + '</text>'
+          + '<text x="' + (bx + 6) + '" y="' + (by + 33) + '" class="jrs-t" style="font-size:9.5px">' + esc(st[si2]).slice(0, 22) + '</text>';
+        if (col < cols - 1 && si2 < n - 1) {
+          body += '<line x1="' + (bx + bw) + '" y1="' + (by + bh / 2) + '" x2="' + (bx + bw + gapx - 3) + '" y2="' + (by + bh / 2) + '" class="jrs-line"/>';
+        }
+      }
     } else if (k === 'gates') {
       body = '<rect x="52" y="74" width="256" height="98" rx="10" class="jrs-wall"/>';
       for (var gi = 0; gi < 6; gi++) {

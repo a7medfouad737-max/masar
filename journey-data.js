@@ -354,3 +354,197 @@ window.MASAR_JOURNEYS['infection-l1'] = {
       answer: 3, why: 'Five host factors, none of them about the place.', whyAr: 'خمس عوامل تخص العائل، ولا واحدة عن المكان.' }
   ]
 };
+
+/* ===== مكافحة العدوى — المحاضرة ٢ — «الاحتياطات القياسية» ===== */
+window.MASAR_JOURNEYS['infection-l2'] = {
+  title: 'Standard Precautions',
+  titleAr: 'مكافحة العدوى — المحاضرة ٢',
+  kicker: 'رحلة درس · مكافحة العدوى',
+  intro: 'The measures that apply to every patient, whether or not an infection is known: hand hygiene and its moments, PPE and its principles, respiratory hygiene and safe injections, the cleaning-to-sterilisation ladder, and blood, body fluids and waste.',
+  introAr: 'الإجراءات اللي بتتطبق على كل مريض، سواء العدوى معروفة أو مش معروفة: نظافة اليدين ولحظاتها، ومعدات الوقاية ومبادئها، ونظافة التنفس والحقن الآمن، وسلّم التنظيف للتعقيم، والدم وسوائل الجسم والمخلفات.',
+  minutes: 26,
+  outcomes: [
+    ['Say what standard precautions are and why they apply to every patient.', 'تقول يعني إيه احتياطات قياسية وليه بتتطبق على كل مريض.'],
+    ['Name the four moments of hand hygiene and choose rub or soap and water.', 'تعدّ لحظات نظافة اليدين الأربعة وتختار بين المعقم والماء والصابون.'],
+    ['Put on and take off PPE in the right order.', 'ترتدي وتخلع معدات الوقاية بالترتيب الصح.'],
+    ['Climb the ladder from cleaning to sterilisation and read the autoclave chart.', 'تطلع سلّم التنظيف للتعقيم وتقرأ جدول الأوتوكلاف.'],
+    ['Handle blood, body fluids and waste as potentially infectious.', 'تتعامل مع الدم والسوائل والمخلفات كأنها معدية محتملة.']
+  ],
+  stations: [
+    {
+      id: 'j1', kind: 'stages', min: 4,
+      title: 'Standard precautions',
+      titleAr: 'الاحتياطات القياسية',
+      stages: ['All patients', 'Every time', 'Risk assumed', 'Four pillars'],
+      cap: 'Standard precautions: every patient, every time, because the risk is assumed before it is known.',
+      capAr: 'الاحتياطات القياسية: كل مريض، كل مرة، لأن الخطر بيتفترض قبل ما يتعرف.',
+      body: 'Standard precautions are the basic infection prevention measures that apply to ALL patients, whether or not infection is known or suspected. Their four pillars are hand hygiene, PPE, safe handling of medical equipment, and environmental cleaning — and the main components run from hand hygiene through PPE and safe injections to cleaning, disinfection and waste.',
+      bodyAr: 'الاحتياطات القياسية هي إجراءات منع العدوى الأساسية اللي بتتطبق على كل المرضى، سواء العدوى معروفة أو مشتبه بها أو لا. أعمدةها الأربعة: نظافة اليدين، ومعدات الوقاية، والتعامل الآمن مع الأدوات الطبية، ونظافة البيئة — ومكوناتها الرئيسية من نظافة اليدين للمعدات والحقن الآمن للتنظيف والتطهير والمخلفات.',
+      check: {
+        q: 'Standard precautions apply to',
+        qAr: 'الاحتياطات القياسية بتتطبق على',
+        options: [
+          { en: 'All patients', ar: 'كل المرضى' },
+          { en: 'Suspected cases only', ar: 'الحالات المشتبه بها فقط' },
+          { en: 'Staff only', ar: 'العاملين فقط' },
+          { en: 'Known infections only', ar: 'العدوى المعروفة فقط' }
+        ],
+        answer: 0,
+        hint: 'The risk is assumed before it is known.',
+        hintAr: 'الخطر بيتفترض قبل ما يتعرف.',
+        why: 'Every patient, every time — that is the whole point of calling them standard.',
+        whyAr: 'كل مريض وكل مرة — وده سبب تسميتها قياسية.'
+      }
+    },
+    {
+      id: 'j2', kind: 'stages', min: 5,
+      title: 'Hand hygiene and its moments',
+      titleAr: 'نظافة اليدين ولحظاتها',
+      stages: ['Before patient', 'Before aseptic', 'After fluids', 'After surroundings'],
+      cap: 'Four moments: before the patient, before an aseptic task, after body fluids, after the surroundings.',
+      capAr: 'أربع لحظات: قبل المريض، وقبل الإجراء المعقم، وبعد السوائل، وبعد المحيط.',
+      body: 'Hand hygiene is needed before and after contact with a patient, before a clean or aseptic procedure, after contact with blood or body fluids, and after contact with the patient\'s surroundings. An alcohol-based hand rub is preferred when the hands are not visibly dirty; with soap and water you wet, soap, rub palms, backs, between the fingers and under the nails, then rinse and dry.',
+      bodyAr: 'نظافة اليدين مطلوبة قبل وبعد ملامسة المريض، وقبل إجراء نظيف أو معقم، وبعد ملامسة الدم أو سوائل الجسم، وبعد ملامسة محيط المريض. والمعقم الكحولي أفضل لما اليدين مش متسختين بشكل واضح؛ وبالماء والصابون: بلل، وصابون، وافرك الراحتين والظهر وبين الأصابع وتحت الأظافر، ثم اشطف وجفف.',
+      check: {
+        q: 'Alcohol-based hand rub is preferred when',
+        qAr: 'المعقم الكحولي أفضل لما',
+        options: [
+          { en: 'Hands are not visibly dirty', ar: 'اليدين مش متسختين بشكل واضح' },
+          { en: 'Hands are soiled with blood', ar: 'اليدين فيها دم' },
+          { en: 'There is no soap', ar: 'مفيش صابون' },
+          { en: 'Gloves are worn', ar: 'فيه قفازات' }
+        ],
+        answer: 0,
+        hint: 'Visible dirt needs water and soap first.',
+        hintAr: 'الوسخ الواضح محتاج ماء وصابون الأول.',
+        why: 'Rub when hands look clean; soap and water when they are visibly soiled.',
+        whyAr: 'المعقم لما اليدين نضيفة؛ والماء والصابون لما يبان عليها وسخ.'
+      }
+    },
+    {
+      id: 'j3', kind: 'stages', min: 4,
+      title: 'PPE and its principles',
+      titleAr: 'معدات الوقاية ومبادئها',
+      stages: ['Select by risk', 'Put on first', 'Do not touch outside', 'Remove then wash'],
+      cap: 'Choose by risk, wear before exposure, never touch the outer surface, remove and clean the hands.',
+      capAr: 'اختار حسب الخطر، والبس قبل التعرض، ومتلمسش السطح الخارجي، واخلع ونظّف يديك.',
+      body: 'PPE is clothing or equipment worn to protect healthcare workers, laboratory staff and patients from exposure. Gloves protect the hands from blood, body fluids, microorganisms and contaminated material; masks protect the mouth and nose; eye and face protection guard the mucous membranes. Select the PPE according to the risk of exposure, put it on correctly before exposure, avoid touching the outer surface while removing it, and perform hand hygiene afterwards.',
+      bodyAr: 'معدات الوقاية هي ملابس أو معدات بتُلبس لحماية العاملين بالرعاية والمختبرات والمرضى من التعرض. القفازات بتحمي اليدين من الدم والسوائل والميكروبات والمواد الملوثة، والكمامة بتحمي الفم والأنف، وواقي العين والوجه بيحمي الأغشية المخاطية. اختار المعدات حسب خطر التعرض، والبسها صح قبل التعرض، وتجنب لمس السطح الخارجي أثناء الخلع، ونظّف يديك بعدها.',
+      check: {
+        q: 'While removing PPE you must avoid',
+        qAr: 'وأنت بتخلع المعدات لازم تتجنب',
+        options: [
+          { en: 'Touching the outer surface', ar: 'لمس السطح الخارجي' },
+          { en: 'Washing your hands after', ar: 'تغسل يديك بعدها' },
+          { en: 'Selecting by risk', ar: 'الاختيار حسب الخطر' },
+          { en: 'Wearing gloves at all', ar: 'لبس القفازات أصلًا' }
+        ],
+        answer: 0,
+        hint: 'The outside is the part that met the patient.',
+        hintAr: 'السطح الخارجي هو اللي قابل المريض.',
+        why: 'The outer surface carries the contamination; touch it and the protection turns into a source.',
+        whyAr: 'السطح الخارجي هو الحامل للتلوث؛ تلمسه فيتحول الحاجز لمصدر عدوى.'
+      }
+    },
+    {
+      id: 'j4', kind: 'stages', min: 4,
+      title: 'Respiratory hygiene and safe injections',
+      titleAr: 'نظافة التنفس والحقن الآمن',
+      stages: ['Cover mouth', 'Tissue in bin', 'Clean hands', 'New needle'],
+      cap: 'Cover, bin, clean the hands — and a new sterile needle for every injection.',
+      capAr: 'غطِّ، وارمِ في السلة، ونظّف يديك — وإبرة معقمة جديدة لكل حقنة.',
+      body: 'Respiratory hygiene means covering the mouth and nose when coughing or sneezing, with a tissue or the bent elbow, putting the tissue in the bin, then decontaminating the hands. For safe injections, prepare each one in a clean dedicated area and use a new sterile syringe and needle every single time.',
+      bodyAr: 'نظافة الجهاز التنفسي معناها تغطية الفم والأنف عند الكحة أو العطس بمنديل أو بثنية الكوع، ورمي المنديل في السلة، وبعدها تنظيف اليدين. وللحقن الآمن: جهّز كل حقنة في منطقة نظيفة مخصصة، واستخدم سرنجة وإبرة معقمتين جديدتين كل مرة.',
+      check: {
+        q: 'For every injection you must use',
+        qAr: 'لكل حقنة لازم تستخدم',
+        options: [
+          { en: 'A new sterile needle and syringe', ar: 'إبرة وسرنجة معقمتين جديدتين' },
+          { en: 'A disinfected needle', ar: 'إبرة مطهرة' },
+          { en: 'Whichever is available', ar: 'اللي متاح' },
+          { en: 'The same syringe', ar: 'نفس السرنجة' }
+        ],
+        answer: 0,
+        hint: 'Disinfected is not sterile.',
+        hintAr: 'المطهر مش معقم.',
+        why: 'Never reuse — a new sterile needle and syringe for every injection.',
+        whyAr: 'ممنوع إعادة الاستخدام — إبرة وسرنجة معقمتين جديدتين لكل حقنة.'
+      }
+    },
+    {
+      id: 'j5', kind: 'stages', min: 5,
+      title: 'Cleaning, disinfection, sterilisation',
+      titleAr: 'التنظيف والتطهير والتعقيم',
+      stages: ['Cleaning', 'Sanitisation', 'Disinfection', 'Sterilisation'],
+      cap: 'Autoclave: 121 °C for 15 minutes. Dry heat: 160–170 °C for 2 hours.',
+      capAr: 'الأوتوكلاف: ١٢١ درجة لمدة ١٥ دقيقة. الحرارة الجافة: ١٦٠–١٧٠ درجة لمدة ساعتين.',
+      body: 'Cleaning removes dirt and organic matter from equipment and surfaces. Sanitisation reduces the number of bacteria in a specific period of time. Disinfection kills many or most pathogenic microorganisms, but not always all of them and not the spores. Sterilisation destroys or eliminates ALL forms of microbial life, including bacterial spores. Moist heat (autoclave) runs at 121 °C for 15 minutes and kills spores; dry heat (hot air oven) runs at 160 to 170 °C for two hours.',
+      bodyAr: 'التنظيف بيزيل الأوساخ والمواد العضوية من الأدوات والأسطح. والتطهير الصحي بيقلل عدد البكتيريا في مدة محددة. والتطهير بيقتل معظم الميكروبات الممرضة، لكن مش دايماً كلها ولا الجراثيم المتبوغة. والتعقيم بيدمّر أو بيزيل كل أشكال الحياة الميكروبية بما فيها الجراثيم المتبوغة. الحرارة الرطبة (الأوتوكلاف) ١٢١ درجة لمدة ١٥ دقيقة وبتقتل الجراثيم المتبوغة؛ والحرارة الجافة (فرن هوائي) ١٦٠ لـ١٧٠ درجة لمدة ساعتين.',
+      check: {
+        q: 'Sterilisation destroys',
+        qAr: 'التعقيم بيدمّر',
+        options: [
+          { en: 'All microbial life including spores', ar: 'كل الحياة الميكروبية حتى الجراثيم المتبوغة' },
+          { en: 'Most germs only', ar: 'معظم الجراثيم فقط' },
+          { en: 'Bacteria only', ar: 'البكتيريا فقط' },
+          { en: 'Dirt only', ar: 'الأوساخ فقط' }
+        ],
+        answer: 0,
+        hint: 'It is the top of the ladder, above disinfection.',
+        hintAr: 'ده أعلى السلّم، فوق التطهير.',
+        why: 'Nothing survives sterilisation, spores included.',
+        whyAr: 'مفيش حاجة بتنجو من التعقيم، حتى الجراثيم المتبوغة.'
+      }
+    },
+    {
+      id: 'j6', kind: 'stages', min: 4,
+      title: 'Blood, body fluids and waste',
+      titleAr: 'الدم والسوائل والمخلفات',
+      stages: ['Treat as infectious', 'Segregate', 'Transport safely', 'Treat and dispose'],
+      cap: 'Treat blood as infectious before you know anything, and segregate waste at the source.',
+      capAr: 'تعامل مع الدم كمعدي قبل ما تعرف أي حاجة، وافرز المخلفات من المصدر.',
+      body: 'Treat blood and certain body fluids as potentially infectious, and gear up before contact. Body fluids include blood, saliva, sweat, tears, urine and stool. Healthcare and laboratory waste must be segregated, handled, transported, treated and disposed of properly to prevent infection and environmental contamination. Standard precautions are not for suspected cases only: they apply to every patient, every time.',
+      bodyAr: 'تعامل مع الدم وسوائل معينة كأنها معدية محتملة، وارتدِ معداتك قبل التعامل. سوائل الجسم تشمل الدم واللعاب والعرق والدموع والبول والبراز. ومخلفات الرعاية والمعامل لازم تتفرز وتُتعامل وتُنقل وتُعالج وتُتخلص منها بشكل صحيح لمنع العدوى والتلوث البيئي. والاحتياطات القياسية مش للحالات المشتبه بها بس: بتتطبق على كل مريض وكل مرة.',
+      check: {
+        q: 'Healthcare waste must first be',
+        qAr: 'مخلفات الرعاية لازم أول حاجة تكون',
+        options: [
+          { en: 'Segregated at the source', ar: 'متفرزة من المصدر' },
+          { en: 'Stored for a week', ar: 'متخزنة أسبوع' },
+          { en: 'Mixed with normal waste', ar: 'متخلطة بالمخلفات العادية' },
+          { en: 'Burnt in the ward', ar: 'متحرقة في العنبر' }
+        ],
+        answer: 0,
+        hint: 'Sorting later means someone touches it twice.',
+        hintAr: 'الفرز بعد كده معناه حد هيلمسها مرتين.',
+        why: 'Segregation at the source is the first step; everything else follows from it.',
+        whyAr: 'الفرز من المصدر هو الخطوة الأولى؛ والباقي كله بيتبعها.'
+      }
+    }
+  ],
+  summary: [
+    'Standard precautions apply to every patient, every time; the risk is assumed before it is known.',
+    'Four pillars: hand hygiene, PPE, safe handling of equipment, environmental cleaning.',
+    'Four moments of hand hygiene; rub when hands look clean, soap and water when soiled.',
+    'Cleaning removes dirt, disinfection kills most germs, sterilisation destroys all life including spores.',
+    'Autoclave 121 °C for 15 minutes; dry heat 160–170 °C for two hours; never reuse a needle.'
+  ],
+  summaryAr: [
+    'الاحتياطات القياسية لكل مريض وكل مرة؛ والخطر بيتفترض قبل ما يتعرف.',
+    'أربعة أعمدة: نظافة اليدين، والمعدات، والتعامل الآمن مع الأدوات، ونظافة البيئة.',
+    'أربع لحظات لليدين؛ معقم لما تكون نضيفة، وماء وصابون لما يبان عليها وسخ.',
+    'التنظيف بيزيل الوسخ، والتطهير بيقتل معظم الميكروبات، والتعقيم بيدمّر كل حاجة حتى الجراثيم المتبوغة.',
+    'الأوتوكلاف ١٢١ لمدة ١٥ دقيقة؛ والحرارة الجافة ١٦٠–١٧٠ لساعتين؛ وممنوع إعادة استخدام الإبرة.'
+  ],
+  quiz: [
+    { q: 'Hand hygiene is needed', qAr: 'نظافة اليدين مطلوبة',
+      options: [{ en: 'After shifts only', ar: 'بعد الوردية فقط' }, { en: 'Before and after patient contact', ar: 'قبل وبعد ملامسة المريض' }, { en: 'Once a day', ar: 'مرة في اليوم' }, { en: 'When hands look dirty only', ar: 'لما اليدين يبانوا متسختين بس' }],
+      answer: 1, why: 'Before and after contact, before aseptic work, after fluids.', whyAr: 'قبل وبعد الملامسة، وقبل الإجراء المعقم، وبعد السوائل.' },
+    { q: 'The autoclave works at', qAr: 'الأوتوكلاف بيشتغل على',
+      options: [{ en: '100 °C for 5 minutes', ar: '١٠٠ درجة لمدة ٥ دقايق' }, { en: '60 °C for an hour', ar: '٦٠ درجة لمدة ساعة' }, { en: '160 °C for 2 hours', ar: '١٦٠ درجة لمدة ساعتين' }, { en: '121 °C for 15 minutes', ar: '١٢١ درجة لمدة ١٥ دقيقة' }],
+      answer: 3, why: 'Moist heat, 121 for 15 minutes.', whyAr: 'حرارة رطبة ١٢١ لمدة ١٥ دقيقة.' },
+    { q: 'Which one is a basic IPC measure?', qAr: 'أنهي واحد إجراء أساسي؟',
+      options: [{ en: 'Hand hygiene', ar: 'نظافة اليدين' }, { en: 'Surgery', ar: 'الجراحة' }, { en: 'Prescribing antibiotics', ar: 'وصف المضادات' }, { en: 'Radiography', ar: 'الأشعة' }],
+      answer: 0, why: 'Hands are the first defence.', whyAr: 'اليدين أول دفاع.' }
+  ]
+};
