@@ -1295,3 +1295,10 @@ html[data-look="nabd"] .qk-body{
   background:transparent!important;border:0!important;border-radius:0!important;
   padding:0!important;box-shadow:none!important;
 }
+
+/* كروت الخطوات المرقّمة: النص من غير كارت — الرقم لسه موجود.
+   (الإطار كان جاي من styles.css: .lv .dsteps li) */
+html[data-look="nabd"] .lv .dsteps li{
+  background:transparent!important;border:0!important;border-radius:0!important;
+  padding:10px 0!important;margin-top:4px!important;box-shadow:none!important;
+}
