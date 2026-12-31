@@ -1450,3 +1450,10 @@ html[data-look] body .a-ava,body .a-ava{height:auto!important;min-height:40px;
 @media (min-width:1024px){
   #guestBar{width:100%!important;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box!important}
 }
+
+/* ===== موبايل: هيدر واحد بس + مساحة تحت البار السفلي ===== */
+@media (max-width:1023.5px){
+  html[data-look="nabd"] body:has(header.v2-top){padding-top:0!important}
+  body .wrap{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+  body[data-page="lesson"] .wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))!important}
+}

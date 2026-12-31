@@ -891,3 +891,11 @@ body[data-page="lesson"] #askSpacer { height: 104px !important; }
 .empty-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;
   border-radius:13px;background:var(--brand,#2B2E8F);color:#fff;font-weight:900;font-size:14px;text-decoration:none}
 .empty-btn+.empty-btn{background:#fff;color:var(--brand,#2B2E8F);border:1px solid var(--line,#E4E1D8)}
+
+/* ===== موبايل: هيدر واحد بس + مساحة تحت البار السفلي ===== */
+@media (max-width:900px){
+  /* شريط نبض (.nbc-bar) فيه الزرار والقايمة، فمش محتاجين هيدر الموقع فوقه */
+  html[data-look="nabd"] body{padding-top:0!important}
+  body .wrap{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px))!important}
+  body[data-page="lesson"] .wrap{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))!important}
+}

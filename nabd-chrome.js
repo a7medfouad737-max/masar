@@ -75,6 +75,8 @@
     var title = T[page] || 'مسار';
     var bar = document.createElement('header');
     bar.className = 'nbc-bar'; bar.id = 'nbc-bar';
+    document.body.classList.add('has-nbc');
+    document.documentElement.classList.add('has-nbc');
     bar.innerHTML = '<button class="nbc-burger" id="nbcOpen" type="button" aria-label="القايمة">'
       + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>'
       + '<b>' + title + '</b><span class="nbc-sp"></span>';
