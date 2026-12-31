@@ -13,6 +13,9 @@ html body[data-page="settings"],html body[data-page="profile"]{
   padding-top:calc(58px + env(safe-area-inset-top))!important;
   color:#221D4D;
 }
+/* «نبض»: الترويسة القديمة بتتشال في styles-nabd-shell.css، والترويسة الجديدة في المسار العادي
+   فمفيش ترويسة عايمة محتاجة مسافة فوقها — لو سابنا الـ58px بتطلع فراغ أبيض فوق الهيدر */
+html[data-look="nabd"] body[data-page="settings"]{padding-top:0!important}
 .sa-wrap{max-width:520px;margin:0 auto;padding:6px 16px 116px}
 /* مسافة تحت أكبر من البار السفلي (70px + 14px) + منطقة الأمان، عشان آخر عنصر مايتغطاش */
 html body[data-page="settings"] .sa-wrap,html body[data-page="profile"] .sa-wrap,
