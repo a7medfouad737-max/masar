@@ -47,6 +47,16 @@
       + '</div>';
   }
 
+  /* النص العربي: نعزل أي مقطع لاتيني أو رياضي جواه عشان ترتيبه مايتلخبطش */
+  function ar(s) {
+    var t = esc(s);
+    var M = 'A-Za-z0-9\u2212\u00B2\u00B3\u2081\u2082\u221A\u00BD+=()\\/.,\u00B7\\-\u00D7\u00F7';
+    return t.replace(new RegExp('[' + M + '][' + M + '\\s]*', 'g'), function (m) {
+      if (!/[A-Za-z0-9\u2212\u221A=]/.test(m)) return m;
+      var cut = m.replace(/\s+$/, '');
+      return '<bdi dir="ltr">' + cut + '</bdi>' + m.slice(cut.length);
+    });
+  }
   function trBox(inner) {
     return '<div class="jr-tr' + (trOpen ? ' is-open' : '') + '" data-tr>'
       + '<button type="button" class="jr-tr-b" data-trtoggle>'
@@ -54,7 +64,7 @@
       + '<span class="jr-tr-x">▾</span></button>'
       + '<div class="jr-tr-body">' + inner + '</div></div>';
   }
-  function tr(text) { return trBox('<p>' + esc(text) + '</p>'); }
+  function tr(text) { return trBox('<p>' + ar(text) + '</p>'); }
 
   function cover() {
     return '<div class="jr-cover">'
@@ -73,7 +83,7 @@
       + J.outcomes.map(function (o, k) {
         var a2 = (J.outcomesAr || [])[k];
         return '<li><span class="jr-li-en">' + esc(o) + '</span>'
-          + (a2 ? '<span class="jr-li-ar">' + esc(a2) + '</span>' : '') + '</li>';
+          + (a2 ? '<span class="jr-li-ar">' + ar(a2) + '</span>' : '') + '</li>';
       }).join('')
       + '</ul></div>'
       + '<div class="jr-langkey"><b>مفتاح اللغة</b>'
@@ -118,9 +128,9 @@
     var steps = s.example.steps.map(function (st, k) {
       return '<div class="jr-step"><button type="button" data-step="' + k + '">'
         + '<bdi dir="ltr" class="jr-st-q">' + esc(st.q) + '</bdi>'
-        + (st.qAr ? '<i class="jr-ar">' + esc(st.qAr) + '</i>' : '') + '</button>'
+        + (st.qAr ? '<i class="jr-ar">' + ar(st.qAr) + '</i>' : '') + '</button>'
         + '<div class="sol"><bdi dir="ltr" class="jr-st-a">' + esc(st.a) + '</bdi>'
-        + (st.aAr ? '<i class="jr-ar">' + esc(st.aAr) + '</i>' : '') + '</div></div>';
+        + (st.aAr ? '<i class="jr-ar">' + ar(st.aAr) + '</i>' : '') + '</div></div>';
     }).join('');
     return '<div class="jr-station">'
       + '<div class="jr-st-h"><span class="jr-st-n">' + ar(i + 1) + '</span>'
@@ -137,10 +147,13 @@
         + '<span class="ar">' + esc(s.term.ar) + '</span></div>' : '')
       + '<div class="jr-check" data-ans="' + s.check.answer + '"><b>وقفة تثبيت</b>'
       + '<div class="jr-q-en" dir="ltr">' + esc(s.check.q) + '</div>'
-      + opts + '<div class="jr-why">' + esc(s.check.why) + '</div></div>'
+      + (s.check.qAr ? '<div class="jr-q-ar">' + ar(s.check.qAr) + '</div>' : '')
+      + opts
+      + '<div class="jr-why"><p class="jr-p" dir="ltr">' + esc(s.check.why) + '</p>'
+      + (s.check.whyAr ? '<p class="jr-why-ar">' + ar(s.check.whyAr) + '</p>' : '') + '</div></div>'
       + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
       + '<div class="jr-ex"><b><bdi dir="ltr">' + esc(s.example.title) + '</bdi>'
-      + (s.example.titleAr ? '<i class="jr-ar">' + esc(s.example.titleAr) + '</i>' : '') + '</b>' + steps + '</div>'
+      + (s.example.titleAr ? '<i class="jr-ar">' + ar(s.example.titleAr) + '</i>' : '') + '</b>' + steps + '</div>'
       + '<div class="jr-tags"><span class="jr-tag trap">فخ في الامتحان</span></div>'
       + '<div class="jr-exam"><b>خيالك في الامتحان</b>'
       + '<p class="jr-p" dir="ltr">' + esc(s.exam) + '</p>'
@@ -227,7 +240,7 @@
     return '<div class="jr-sum"><h2>الخلاصة والمراجعة</h2>'
       + '<div class="jr-tags"><span class="jr-tag def">تعريف</span></div>'
       + '<ul class="jr-sum-en" dir="ltr">' + J.summary.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul>'
-      + (J.summaryAr ? trBox('<ul class="jr-ar-list" dir="rtl">' + J.summaryAr.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>') : '')
+      + (J.summaryAr ? trBox('<ul class="jr-ar-list" dir="rtl">' + J.summaryAr.map(function (x) { return '<li>' + ar(x) + '</li>'; }).join('') + '</ul>') : '')
       + '<div class="jr-tags"><span class="jr-tag ex">مثال وتطبيق</span></div>'
       + '<b class="jr-quiz-lbl">كويز سريع — الإجابة مخفية لحد ما تدوس</b>'
       + q
@@ -337,6 +350,14 @@
       if (t && t.parentNode) t.parentNode.removeChild(t);
     }
     dropOldTop(); setTimeout(dropOldTop, 500); setTimeout(dropOldTop, 1600); setTimeout(dropOldTop, 3200);
+    /* مسافة سفلية بقدر البار الثابت «ابدأ الكويز» — وإلا بيغطي آخر سطر */
+    function padBottom() {
+      var b = document.querySelector('.lh-bar');
+      var h = b ? Math.round(b.getBoundingClientRect().height) : 0;
+      document.documentElement.style.setProperty('--jr-dock', (h || 68) + 'px');
+    }
+    padBottom(); setTimeout(padBottom, 700); setTimeout(padBottom, 2000);
+    window.addEventListener('resize', padBottom);
     var first = wrap.firstElementChild;
     if (first) wrap.insertBefore(root, first); else wrap.appendChild(root);
     render(false);

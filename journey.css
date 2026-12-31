@@ -236,3 +236,23 @@ body.journey-on #lside,body.journey-on #lsideOpen{display:none!important}
 .jr-step .sol .jr-ar{color:#4A4468}
 .jr-exam .jr-p{font-size:13.5px;line-height:1.8;margin:4px 0 2px}
 .jr-exam .jr-tr{margin:6px 0 0}
+
+/* ===== v8 — البار السفلي + هيدر موبايل مدمج + عزل العربي ===== */
+.journey-on .wrap{padding-bottom:calc(var(--jr-dock,68px) + 28px)}
+.journey-on{scroll-padding-bottom:calc(var(--jr-dock,68px) + 28px)}
+.jr-tr-body p,.jr-tr-body li{direction:rtl;text-align:right;unicode-bidi:isolate}
+.jr-ar-list{direction:rtl;text-align:right;padding:0 20px 0 0;list-style:disc}
+.jr-ar-list li{direction:rtl;text-align:right}
+.jr-q-ar{direction:rtl;text-align:right;font-size:13px;font-weight:800;color:#4A4468;margin:0 0 8px;unicode-bidi:isolate}
+.jr-why .jr-p{margin:0 0 4px;font-size:13px;line-height:1.8;color:#4A4468}
+.jr-why-ar{margin:0;font-size:12.5px;font-weight:700;line-height:1.8;color:#6E6890;direction:rtl;text-align:right;unicode-bidi:isolate}
+.jr-ex>b{display:block;text-align:left}
+.jr-ex>b>bdi{display:block;direction:ltr;text-align:left;font-size:13.5px;font-weight:900}
+.jr-ex>b .jr-ar{text-align:right;margin-top:2px;font-size:12px}
+.jr-li-ar,.jr-ar,.jr-exam .jr-p{unicode-bidi:isolate}
+@media (max-width:900px){
+  .jr-head{gap:8px;padding:8px 10px}
+  .jr-brand{display:none}
+  .jr-headprog{max-width:none;flex:1}
+  .jr-headprog>span{text-align:right;font-size:10.5px}
+}

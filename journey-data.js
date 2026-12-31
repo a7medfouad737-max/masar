@@ -33,10 +33,10 @@ window.MASAR_JOURNEYS['math-l1'] = {
         ]
       },
       check: {
-        q: 'What is the slope of the line through (2, 3) and (6, 11)?',
+        q: 'What is the slope of the line through (2, 3) and (6, 11)?', qAr: 'إيه ميل الخط المار بـ (2, 3) و (6, 11)؟',
         options: ['2', '1/2', '−2'],
         answer: 0,
-        why: '(11 − 3) / (6 − 2) = 8 / 4 = 2.'
+        why: '(11 − 3) / (6 − 2) = 8 / 4 = 2.', whyAr: 'نطرح الصادات ونقسم على فرق السينات — الناتج 2.'
       },
       exam: 'The exam usually gives the two points in Arabic order and expects the slope, then the equation in the next part. Write the fraction, never a decimal.', examAr: 'الامتحان غالبًا بيديك النقطتين ويطلب الميل، وفي الجزء اللي بعده المعادلة. اكتب الكسر، مش العشري.'
     },
@@ -53,10 +53,10 @@ window.MASAR_JOURNEYS['math-l1'] = {
         ]
       },
       check: {
-        q: 'Which line passes through (0, 5) with slope −2?',
+        q: 'Which line passes through (0, 5) with slope −2?', qAr: 'أنهي خط بيعدي على (0, 5) وميله −2؟',
         options: ['y = −2x + 5', 'y = 5x − 2', 'y = 2x + 5'],
         answer: 0,
-        why: 'c is the y-intercept, so c = 5 and m = −2.'
+        why: 'c is the y-intercept, so c = 5 and m = −2.', whyAr: 'c هو مقطع المحور الصادي، فالمقطع 5 والميل سالب 2.'
       },
       exam: 'A classic trap: the equation arrives as 3y = 6x + 9. Divide everything by 3 first, then read m.', examAr: 'فخ كلاسيكي: المعادلة تيجي 3y = 6x + 9. اقسم كل حاجة على ٣ الأول، وبعدين اقرأ الميل.'
     },
@@ -73,10 +73,10 @@ window.MASAR_JOURNEYS['math-l1'] = {
         ]
       },
       check: {
-        q: 'Slope 4 through (2, 1). Which form is correct?',
+        q: 'Slope 4 through (2, 1). Which form is correct?', qAr: 'ميل 4 وبيعدي على (2, 1). أنهي صورة صح؟',
         options: ['y − 1 = 4(x − 2)', 'y + 1 = 4(x + 2)', 'y = 4x + 1'],
         answer: 0,
-        why: 'Point-slope keeps the signs of the point: y − 1 and x − 2.'
+        why: 'Point-slope keeps the signs of the point: y − 1 and x − 2.', whyAr: 'صورة النقطة بتحافظ على إشارات النقطة نفسها.'
       },
       exam: 'Sign errors cost the whole mark. y − y₁ with a negative y₁ becomes plus.', examAr: 'غلطة الإشارة بتضيّع الدرجة كلها. y − y₁ لو y₁ سالبة بتبقى زائد.'
     },
@@ -93,10 +93,10 @@ window.MASAR_JOURNEYS['math-l1'] = {
         ]
       },
       check: {
-        q: 'The line x/2 + y/6 = 1 cuts the y-axis at:',
+        q: 'The line x/2 + y/6 = 1 cuts the y-axis at:', qAr: 'الخط x/2 + y/6 = 1 بيقطع المحور الصادي عند:',
         options: ['6', '2', '3'],
         answer: 0,
-        why: 'b is the y-intercept, so y = 6 when x = 0.'
+        why: 'b is the y-intercept, so y = 6 when x = 0.', whyAr: 'b هو مقطع المحور الصادي، فالمطلوب 6.'
       },
       exam: 'If the question asks for the area of the triangle with the axes, it is ½ · a · b. Memorise that once.', examAr: 'لو السؤال طالب مساحة المثلث مع المحورين، فهي ½ · a · b. احفظها مرة واحدة.'
     },
@@ -113,10 +113,10 @@ window.MASAR_JOURNEYS['math-l1'] = {
         ]
       },
       check: {
-        q: 'A line perpendicular to y = 3x + 1 has slope:',
+        q: 'A line perpendicular to y = 3x + 1 has slope:', qAr: 'الخط العمودي على y = 3x + 1 ميله:',
         options: ['−1/3', '3', '1/3'],
         answer: 0,
-        why: 'Negative reciprocal: 3 × (−1/3) = −1.'
+        why: 'Negative reciprocal: 3 × (−1/3) = −1.', whyAr: 'المقلوب بالإشارة المعاكسة: سالب ثلث.'
       },
       exam: 'The exam loves: perpendicular to 2x − 3y = 6. Rearrange first, m = 2/3, then the answer slope is −3/2.', examAr: 'الامتحان بيحب: عمودي على 2x − 3y = 6. رتّب المعادلة الأول، m = 2/3، وبعدها الميل المطلوب −3/2.'
     },
@@ -133,21 +133,22 @@ window.MASAR_JOURNEYS['math-l1'] = {
         ]
       },
       check: {
-        q: 'Distance between (2, 1) and (5, 5)?',
+        q: 'Distance between (2, 1) and (5, 5)?', qAr: 'المسافة بين (2, 1) و (5, 5)؟',
         options: ['5', '4', '7'],
         answer: 0,
-        why: '√(3² + 4²) = 5.'
+        why: '√(3² + 4²) = 5.', whyAr: 'فرق السينات 3 وفرق الصادات 4، والوتر 5.'
       },
       exam: 'When the answer is a root that does not simplify, leave it exact. The grader wants √13, not 3.6.', examAr: 'لو الناتج جذر مش بيتبسّط، سيبه بالجذر. المصحح عايز √13 مش 3.6.'
     }
   ],
   summaryAr: [
-    'الميل = الارتفاع على المسافة: m = (y₂ − y₁)/(x₂ − x₁).',
-    'صورة الميل والمقطع y = mx + c بتديك الميل ومقطع المحور الصادي من نظرة واحدة.',
-    'صورة النقطة والميل y − y₁ = m(x − x₁) بتبني الخط من نقطة واحدة وميل.',
-    'x/a + y/b = 1 أسرع صورة لأسئلة المقاطع.',
-    'المتوازي = ميلين متساويين، والمتعامد = حاصل ضرب ميلين = −1.'
+    'الميل هو الارتفاع على المسافة: فرق الصادات على فرق السينات.',
+    'صورة الميل والمقطع بتديك الميل ومقطع المحور الصادي من نظرة واحدة.',
+    'صورة النقطة والميل بتبني الخط من نقطة واحدة وميل.',
+    'صورة المقاطعين أسرع طريق لأسئلة المقاطعين.',
+    'المتوازي: ميلين متساويين. المتعامد: حاصل ضرب الميلين يساوي سالب واحد.'
   ],
+
   summary: [
     'Slope is rise over run: m = (y₂ − y₁)/(x₂ − x₁).',
     'y = mx + c gives the slope and the y-intercept in one look.',
