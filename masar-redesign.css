@@ -55,6 +55,7 @@ bdi{unicode-bidi:isolate}
   background:linear-gradient(140deg,#454BD1,#2B2E8F 58%,#0B8A74);
   box-shadow:0 10px 20px -10px rgba(43,46,143,.65)}
 .v2-logo svg{width:32px;height:32px}
+.v2-side::-webkit-scrollbar{width:0;height:0;display:none}
 .v2-side{display:none}
 .v2-top{display:none}
 .v2-dock{display:none}
@@ -63,6 +64,7 @@ bdi{unicode-bidi:isolate}
   body.v2-shell{padding-inline-start:var(--v2-side)!important}
   .v2-side{display:flex;flex-direction:column;gap:2px;position:fixed;inset-block:0;inset-inline-start:0;
     width:var(--v2-side);z-index:290;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
+    scrollbar-width:none;-ms-overflow-style:none;
     padding:22px 16px calc(16px + env(safe-area-inset-bottom,0px));
     background:linear-gradient(180deg,#EFEEFB 0%,#F4F2EC 55%,#EDF5F1 100%);
     border-inline-end:1px solid var(--v2-line);
