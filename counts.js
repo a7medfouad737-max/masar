@@ -1,13 +1,16 @@
-/* مسار · أعداد محسوبة من الداتا — متولّدة بـ tools-build-counts.js. متعدّلهاش بإيدك. */
+/* مسار · أعداد موحّدة (دمج تصليحات 757 مع جولة المراجعة التالتة) — مصدر عدّ واحد.
+   terms/cards (الإجمالي) = مصطلحات القاموس (كروت صفحة فلاش كاردز) ·
+   flash وperSubject.cards = بطاقات مراجعة الدروس · sections = السكاشن */
 window.MASAR_COUNTS = {
- "files": 64,
+ "files": 65,
  "lectures": 43,
  "sections": 10,
- "qfiles": 11,
+ "qfiles": 12,
  "questions": 534,
- "cards": 394,
- "terms": 685,
- "maps": 53,
+ "maps": 54,
+ "terms": 693,
+ "cards": 693,
+ "flash": 402,
  "perSubject": {
   "math": {
    "files": 1,
@@ -15,9 +18,10 @@ window.MASAR_COUNTS = {
    "sections": 0,
    "qfiles": 0,
    "questions": 9,
-   "cards": 0,
-   "terms": 0,
-   "maps": 1
+   "maps": 1,
+   "terms": 8,
+   "flash": 8,
+   "cards": 8
   },
   "infection": {
    "files": 7,
@@ -25,19 +29,21 @@ window.MASAR_COUNTS = {
    "sections": 0,
    "qfiles": 0,
    "questions": 70,
-   "cards": 42,
+   "maps": 7,
    "terms": 132,
-   "maps": 6
+   "flash": 42,
+   "cards": 42
   },
   "quality": {
-   "files": 8,
+   "files": 9,
    "lectures": 8,
    "sections": 0,
-   "qfiles": 0,
+   "qfiles": 1,
    "questions": 80,
-   "cards": 48,
+   "maps": 8,
    "terms": 148,
-   "maps": 8
+   "flash": 48,
+   "cards": 48
   },
   "chem": {
    "files": 9,
@@ -45,9 +51,10 @@ window.MASAR_COUNTS = {
    "sections": 4,
    "qfiles": 2,
    "questions": 70,
-   "cards": 54,
+   "maps": 7,
    "terms": 64,
-   "maps": 7
+   "flash": 54,
+   "cards": 54
   },
   "anatomy": {
    "files": 12,
@@ -55,9 +62,10 @@ window.MASAR_COUNTS = {
    "sections": 4,
    "qfiles": 2,
    "questions": 107,
-   "cards": 78,
+   "maps": 11,
    "terms": 82,
-   "maps": 11
+   "flash": 78,
+   "cards": 78
   },
   "physics": {
    "files": 9,
@@ -65,9 +73,10 @@ window.MASAR_COUNTS = {
    "sections": 2,
    "qfiles": 3,
    "questions": 58,
-   "cards": 74,
+   "maps": 6,
    "terms": 76,
-   "maps": 6
+   "flash": 74,
+   "cards": 74
   },
   "mechanics": {
    "files": 10,
@@ -75,9 +84,10 @@ window.MASAR_COUNTS = {
    "sections": 0,
    "qfiles": 3,
    "questions": 70,
-   "cards": 56,
+   "maps": 7,
    "terms": 92,
-   "maps": 7
+   "flash": 56,
+   "cards": 56
   },
   "rights": {
    "files": 8,
@@ -85,64 +95,85 @@ window.MASAR_COUNTS = {
    "sections": 0,
    "qfiles": 1,
    "questions": 70,
-   "cards": 42,
+   "maps": 7,
    "terms": 91,
-   "maps": 7
+   "flash": 42,
+   "cards": 42
   }
  }
 };
 
-/* إعادة حساب من الداتا المحمّلة على الصفحة — كل رقم بيتغيّر من مصدره هو بس.
-   مفيش «خد الأكبر»: لو المصدر مش محمّل على الصفحة، الرقم بيفضل زي ما counts.js ولّده. */
+/* إعادة حساب من البيانات الفعلية المحمّلة في الصفحة.
+   مصدر واحد للأرقام: كل رقم بيتحسب من مصدره بس، ولو المصدر مش محمّل
+   في الصفحة دي بنحتفظ بالرقم المحسوب فوق (من نفس البيانات) — مفيش
+   دمج «الأكبر» اللي كان بيخلي الرقم يختلف من صفحة لصفحة. */
 window.MASAR_RECOUNT = function () {
-  var base = window.MASAR_COUNTS || {};
-  var F = window.FILES || (function () { try { return typeof FILES !== 'undefined' ? FILES : null; } catch (e) { return null; } })() || [];
-  var SUB = window.SUBJECTS || (function () { try { return typeof SUBJECTS !== 'undefined' ? SUBJECTS : null; } catch (e) { return null; } })() || [];
-  var QB = window.MASAR_QBANK || {}, MM = window.MASAR_MM || {}, LESS = window.LESSONS || {};
-  var TERMS = window.MASAR_TERMS;
-  var hasF = F.length > 0, hasQ = Object.keys(QB).length > 0, hasM = Object.keys(MM).length > 0,
-      hasL = Object.keys(LESS).length > 0, hasT = Array.isArray(TERMS);
-  if (!hasF && !hasQ && !hasM && !hasL && !hasT) return base;
-  var per = {}, keys = ['files', 'lectures', 'sections', 'qfiles', 'questions', 'cards', 'terms', 'maps'];
-  function slot(id) { if (!per[id]) { per[id] = {}; keys.forEach(function (k) { per[id][k] = 0; }); } return per[id]; }
-  SUB.forEach(function (s) { slot(s.id); });
-  if (hasF) {
-    F.forEach(function (f) {
-      var p = slot(f.subject); p.files++;
-      if (f.part === 'lectures') p.lectures++;
-      else if (f.part === 'questions') p.qfiles++;
-      else p.sections++;
-      if (hasQ) p.questions += (QB[f.id] || []).length;
-      if (hasL) p.cards += ((LESS[f.id] && LESS[f.id].flash) || []).length;
-      if (hasM && MM[f.id]) p.maps++;
-    });
-  }
-  if (hasT) TERMS.forEach(function (t) { if (t && t.s && per[t.s]) per[t.s].terms++; });
-  /* الدمج: الرقم من مصدره لو المصدر محمّل، وإلا من counts.js */
-  var outPer = {}, basePer = base.perSubject || {};
-  Object.keys(per).forEach(function (id) {
-    var o = {}, b = basePer[id] || {}, c = per[id];
-    keys.forEach(function (k) {
-      if (k === 'files' || k === 'lectures' || k === 'sections' || k === 'qfiles') o[k] = hasF ? c[k] : (b[k] || 0);
-      else if (k === 'questions') o[k] = (hasF && hasQ) ? c[k] : (b[k] || 0);
-      else if (k === 'cards') o[k] = (hasF && hasL) ? c[k] : (b[k] || 0);
-      else if (k === 'maps') o[k] = (hasF && hasM) ? c[k] : (b[k] || 0);
-      else o[k] = hasT ? c[k] : (b[k] || 0);
-    });
-    outPer[id] = o;
-  });
-  function tot(k) {
-    if (k === 'terms') return hasT ? TERMS.length : (base.terms || 0);
-    if (k === 'maps') return hasM ? Object.keys(MM).length : (base.maps || 0);
-    if (k === 'questions') return (hasF && hasQ) ? Object.keys(QB).reduce(function (a, id) { return a + (QB[id] || []).length; }, 0) : (base.questions || 0);
-    if (k === 'cards') return (hasF && hasL) ? F.reduce(function (a, f) { return a + (((LESS[f.id] || {}).flash) || []).length; }, 0) : (base.cards || 0);
-    if (!hasF) return base[k] || 0;
-    if (k === 'files') return F.length;
-    return F.filter(function (f) { return (f.part === 'lectures' && k === 'lectures') || (f.part === 'questions' && k === 'qfiles') || (k === 'sections' && f.part !== 'lectures' && f.part !== 'questions'); }).length;
-  }
-  var out = {};
-  keys.forEach(function (k) { out[k] = tot(k); });
-  out.perSubject = Object.keys(outPer).length ? outPer : basePer;
-  window.MASAR_COUNTS = out;
-  return out;
+  try {
+    var F = window.FILES || (function () { try { return typeof FILES !== 'undefined' ? FILES : null; } catch (e) { return null; } })() || [];
+    var SUB = window.SUBJECTS || (function () { try { return typeof SUBJECTS !== 'undefined' ? SUBJECTS : null; } catch (e) { return null; } })() || [];
+    var LES = window.LESSONS || (function () { try { return typeof LESSONS !== 'undefined' ? LESSONS : null; } catch (e) { return null; } })() || {};
+    var QB = window.MASAR_QBANK || {}, MM = window.MASAR_MM || {}, terms = window.MASAR_TERMS;
+    var prev = window.MASAR_COUNTS || {}, prevPer = prev.perSubject || {};
+    var hasF = F.length > 0, hasQ = Object.keys(QB).length > 0, hasM = Object.keys(MM).length > 0;
+    var hasT = Array.isArray(terms) && terms.length > 0;
+    var lesIds = Object.keys(LES), hasL = lesIds.length > 0;
+    var per = {}, q = 0, m = 0, flash = 0;
+    function slot(id) {
+      if (!per[id]) {
+        var p = prevPer[id] || {};
+        per[id] = { files: p.files || 0, lectures: p.lectures || 0, sections: p.sections || 0, qfiles: p.qfiles || 0,
+          questions: p.questions || 0, maps: p.maps || 0, terms: p.terms || 0, flash: p.flash || 0 };
+      }
+      return per[id];
+    }
+    SUB.forEach(function (s) { slot(s.id); });
+    Object.keys(prevPer).forEach(slot);
+    function fileOf(id) { for (var i = 0; i < F.length; i++) if (F[i].id === id) return F[i]; return null; }
+    if (hasF) {
+      Object.keys(per).forEach(function (k) { per[k].files = 0; per[k].lectures = 0; per[k].sections = 0; per[k].qfiles = 0; });
+      F.forEach(function (f) {
+        var p = slot(f.subject); p.files++;
+        if (f.part === 'lectures') p.lectures++;
+        else if (f.part === 'questions') p.qfiles++;
+        else p.sections++;
+      });
+    }
+    if (hasQ) {
+      Object.keys(per).forEach(function (k) { per[k].questions = 0; });
+      Object.keys(QB).forEach(function (id) {
+        var n = (QB[id] || []).length; q += n;
+        var f = fileOf(id); if (f) slot(f.subject).questions += n;
+      });
+    }
+    if (hasM) {
+      Object.keys(per).forEach(function (k) { per[k].maps = 0; });
+      Object.keys(MM).forEach(function (id) {
+        m++; var f = fileOf(id); if (f) slot(f.subject).maps++;
+      });
+    }
+    if (hasT) {
+      Object.keys(per).forEach(function (k) { per[k].terms = 0; });
+      terms.forEach(function (t) { if (t && per[t.s]) per[t.s].terms++; });
+    }
+    if (hasL) {
+      Object.keys(per).forEach(function (k) { per[k].flash = 0; });
+      lesIds.forEach(function (id) {
+        var n = (LES[id].flash || []).length; flash += n;
+        var f = fileOf(id); if (f) slot(f.subject).flash += n;
+      });
+    }
+    window.MASAR_COUNTS = {
+      files: hasF ? F.length : (prev.files || 0),
+      lectures: hasF ? F.filter(function (f) { return f.part === 'lectures'; }).length : (prev.lectures || 0),
+      sections: hasF ? F.filter(function (f) { return f.part !== 'lectures' && f.part !== 'questions'; }).length : (prev.sections || 0),
+      qfiles: hasF ? F.filter(function (f) { return f.part === 'questions'; }).length : (prev.qfiles || 0),
+      questions: hasQ ? q : (prev.questions || 0),
+      maps: hasM ? m : (prev.maps || 0),
+      terms: hasT ? terms.length : (prev.terms || 0),
+      cards: hasT ? terms.length : (prev.cards || 0),
+      flash: hasL ? flash : (prev.flash || 0),
+      perSubject: per
+    };
+    return window.MASAR_COUNTS;
+  } catch (e) { return window.MASAR_COUNTS; }
 };

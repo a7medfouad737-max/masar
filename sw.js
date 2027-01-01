@@ -1,13 +1,13 @@
 /* KEEP: OneSignal Web Push — لازم يفضل في نفس الملف ده */
 importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");
 /* مسار — service worker (offline) */
-const VER = 'masar-v40-redesign-v3r2';
+const VER = 'masar-v41-publish762';
 const CORE = [
   './', './index.html', './subject.html', './lesson.html', './quiz.html', './review.html',
   './mistakes.html', './daily.html', './exam.html', './quickreview.html', './about.html',
   './notes.html', './search.html', './examsoon.html', './explain.html', './sleep.html', './share.html',
   './study.html', './catalog.html', './progress.html', './week.html', './sync.html',
-  './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './data.js', './rights-quiz.js', './anatomy-quiz.js', './chem-quiz.js', './physics-quiz.js', './mechanics-review.js', './exams.js', './exams.css', './notify.js', './exams.html', './alerts.html', './lastday.html', './lastday.js', './dash.html', './dash.js',
+  './styles.css', './styles-c.css', './phase56.css', './app-c.js', './phase4.js', './phase5.js', './phase6.js', './auth.js', './auth.css', './firebase-config.js', './data.js', './data-core.js', './data-lessons.js', './find.html', './find.js', './counts.js', './rights-quiz.js', './anatomy-quiz.js', './chem-quiz.js', './physics-quiz.js', './mechanics-review.js', './exams.js', './exams.css', './notify.js', './exams.html', './alerts.html', './lastday.html', './lastday.js', './dash.html', './dash.js',
   './manifest.json', './icon-192.png', './icon-512.png', './push.js',
   './summaries.html', './summaries.js', './summaries-data.js',
   './glossary.html', './glossary.js', './glossary-data.js',

@@ -148,7 +148,7 @@
         <span class="node">${ar(i + 1)}</span>
         <span class="txt">
           <span class="t">${f.title}</span>
-          <span class="s">${s.name} · ${ar(f.slides)} سلايد</span>
+          <span class="s">${s.name} · ${f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')}</span>
         </span>
         ${done || i === 0 ? `<span class="tag">${done ? 'خلصتها' : 'دلوقتي'}</span>` : ''}
       </a>`;
@@ -214,7 +214,7 @@
           <span class="idx">${ar(i + 1)}</span>
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
             <span class="t">${f.title}</span>
-            <span class="s">${ar(f.slides)} سلايد${S.done[f.id] ? ' · خلصتها' : ''}</span>
+            <span class="s">${f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
         </div>`).join('')
@@ -279,7 +279,7 @@
         <h1>${f.title}</h1>
         <div class="meta">
           <span class="chip">${s.name}</span>
-          <span class="chip">${ar(f.slides)} سلايد</span>
+          <span class="chip">${f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')}</span>
           ${L ? `<span class="chip">${ar((L.quiz || []).length)} سؤال</span>` : ''}
         </div>
       </div>
@@ -334,7 +334,7 @@
         <div class="section-head reveal"><h2>الملف الأصلي</h2></div>
         <a class="lec reveal" href="${f.url}" target="_blank" rel="noopener">
           <span class="idx">${ICON.dl}</span>
-          <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')} · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
         </a>`;
       $$('#cards .card').forEach(c => c.onclick = () => {
@@ -349,12 +349,12 @@
         <div class="reading">
           <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
           <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
-          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.</p>
+          <p class="ar">الشرح الكامل والمخططات جوه ملف المحاضرة (${f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')}). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.</p>
         </div>
         <div class="section-head"><h2>الملف الأصلي</h2></div>
         <a class="lec" href="${f.url}" target="_blank" rel="noopener">
           <span class="idx">${ICON.dl}</span>
-          <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')} · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
         </a>`;
     }

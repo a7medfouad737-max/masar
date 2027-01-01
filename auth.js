@@ -359,7 +359,8 @@
           '<div class="auth-err" id="auErr"></div>' +
         '</form>' +
         '<button type="button" class="auth-switch" id="auSwitch">عندك حساب؟ ادخل</button>' +
-        '<button type="button" class="auth-guest" id="auGuest">جرّب من غير حساب</button>' +
+        '<button type="button" class="auth-forgot" id="auForgot">نسيت الباسورد؟</button>' +
+        '<button type="button" class="auth-guest" id="auGuest">تصفّح كضيف من غير حساب</button>' +
         '<p class="auth-note">الباسورد محفوظ في خدمة الحسابات مش عندنا، والموقع مش بيشوفه.</p>' +
       '</div>';
     document.documentElement.appendChild(el);
@@ -376,8 +377,19 @@
 
     var gbtn = el.querySelector('#auGuest');
     if (gbtn) gbtn.addEventListener('click', function () {
+      /* الضيف بيكمّل في نفس الصفحة اللي فتحها — مش بيترمي على الرئيسية */
       try { localStorage.setItem('masar.guest', '1'); } catch (e) { }
-      location.href = 'index.html';
+      el.parentNode && el.parentNode.removeChild(el);
+      document.documentElement.classList.remove('auth-locked');
+      uid = null; onWrite = null;
+      guestBanner();
+    });
+    var fbtn = el.querySelector('#auForgot');
+    if (fbtn) fbtn.addEventListener('click', function () {
+      /* الحسابات باسم دخول بس (مفيش إيميل حقيقي متسجّل)، فمفيش استعادة
+         تلقائية ممكنة — بنقول ده بصراحة بدل ما نوعد بإيميل مش هيوصل. */
+      el.querySelector('#auErr').textContent =
+        'حسابك باسم دخول بس ومفيش إيميل متسجّل عليه، فالاستعادة التلقائية مش متاحة. كلّم أحمد فؤاد وهو يرجّعلك حسابك، أو اعمل حساب جديد وتقدّمك على الجهاز ده هيفضل زي ما هو.';
     });
 
     function setMode(m) {
@@ -391,6 +403,7 @@
       el.querySelector('#auGw').style.display = signup ? '' : 'none';
       el.querySelector('#auGo').textContent = signup ? 'اعمل الحساب' : 'دخول';
       el.querySelector('#auSwitch').textContent = signup ? 'عندك حساب؟ ادخل' : 'معندكش حساب؟ اعمل واحد';
+      el.querySelector('#auForgot').style.display = signup ? 'none' : '';
       el.querySelector('#auPass').setAttribute('autocomplete', signup ? 'new-password' : 'current-password');
       el.querySelector('#auErr').textContent = '';
     }
@@ -544,7 +557,13 @@
     if (document.getElementById('guestBar')) return;
     var b = document.createElement('div');
     b.id = 'guestBar';
-    b.innerHTML = '<span>وضع التجربة: تقدّمك مش محفوظ</span><a href="start.html">سجّل دخولك عشان يتحفظ</a>';
+    try { if (localStorage.getItem('masar.guestBarOff') === '1') return; } catch (e) { }
+    b.innerHTML = '<span>وضع الضيف: تقدّمك مش بيتحفظ</span><a href="start.html">اعمل حساب عشان يتحفظ</a>'
+      + '<button type="button" id="guestBarX" aria-label="اقفل الشريط">✕</button>';
+    b.querySelector('#guestBarX').addEventListener('click', function () {
+      try { localStorage.setItem('masar.guestBarOff', '1'); } catch (e) { }
+      b.parentNode && b.parentNode.removeChild(b);
+    });
     /* في التدفّق فوق المحتوى (مش ثابت فوق البار السفلي) عشان ما يغطّيش أي كارت */
     var host = document.querySelector('.wrap');
     if (host && host.parentNode) host.parentNode.insertBefore(b, host);

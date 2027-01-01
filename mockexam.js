@@ -245,7 +245,7 @@ if (typeof window.masarPlural !== 'function') {
     var total = state.qs.length;
     var used = state.mins * 60 - Math.max(0, state.left);
     var pct = Math.round((correct / total) * 100);
-    saveAttempt({ date: new Date().toLocaleDateString('ar-EG'), score: correct, total: total, pct: pct, subj: state.subj, mins: state.mins, used: used });
+    saveAttempt({ date: new Date().toLocaleDateString('ar-EG-u-nu-latn'), score: correct, total: total, pct: pct, subj: state.subj, mins: state.mins, used: used });
 
     var h = host(); h.innerHTML = '';
     var c = el('div', 'card');

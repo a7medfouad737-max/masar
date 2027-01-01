@@ -1429,3 +1429,15 @@ html[data-look="nabd"] .pc-barline .pc-bar i{border-inline-end:0!important}
 /* آخر سطر في المحاضرة ما يتغطاش بالبار السفلي الثابت */
 body[data-page="lesson"] .wrap{padding-bottom:96px!important}
 html{scroll-padding-bottom:104px}
+    /* arena-757: العربي تحت الإنجليزي أوضح وأكبر — الترتيب زي ما هو */
+    html[data-look="nabd"] .pt-ar,html[data-look="nabd"] #lbody .pt-ar{
+      font-size:14.5px!important;color:#26264A!important;font-weight:500!important;line-height:1.95!important}
+    html[data-look="nabd"] .reading p.ar,html[data-look="nabd"] .lv .tx p.ar,
+    html[data-look="nabd"] .lv .lead p.ar,html[data-look="nabd"] .lv p.ar{
+      font-size:15.5px!important;color:#26264A!important;font-weight:500!important;line-height:1.95!important}
+    html[data-look="nabd"] .lh-sum ul li:has(.pt-en) .pt-ar{
+      font-size:14px!important;color:#26264A!important;font-weight:500!important}
+    html[data-look="nabd"] .lv .def span.ar,html[data-look="nabd"] .lv .lead .ar{
+      font-size:14px!important;color:#26264A!important}
+    html[data-look="nabd"] .explain .ar{font-size:13.5px!important;color:#3A3A58!important}
+    

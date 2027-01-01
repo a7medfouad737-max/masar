@@ -72,3 +72,6 @@ html.auth-locked { overflow: hidden; }
   border: 2px solid var(--line, #151515); border-radius: 99px; padding: 4px 10px; background: #FFF6E9;
 }
 .acc-o { background: #fff; color: #C0392B; }
+
+.auth-forgot{display:block;margin:10px auto 0;background:none;border:0;color:#2C3790;font:inherit;font-size:13px;font-weight:700;text-decoration:underline;cursor:pointer;padding:8px}
+#guestBarX{background:none;border:0;color:inherit;font-size:13px;cursor:pointer;padding:6px 8px;min-height:44px}

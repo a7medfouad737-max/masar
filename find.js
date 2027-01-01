@@ -77,7 +77,7 @@
     if (m) {
       (m.branches || []).forEach(function (b) {
         var tx = langText([b.title || '', b.items || []]);
-        IDX.push({ kind: 'خريطة', cls: 'm', txtAr: tx.ar, txtEn: tx.en, f: f, href: 'mindmap.html?subject=' + f.subject, label: f.title });
+        IDX.push({ kind: 'خريطة', cls: 'm', txtAr: tx.ar, txtEn: tx.en, f: f, href: 'mind-map.html?id=' + encodeURIComponent(f.id), label: f.title });
       });
     }
   });

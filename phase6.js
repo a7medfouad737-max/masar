@@ -146,7 +146,7 @@
         return `<a class="s5-li s5-link" href="lesson.html?subject=${f.subject}&id=${f.id}">
           <span class="s5-li-s" style="--c:${subj(f.subject).color}">${esc(subj(f.subject).name)}</span>
           <span class="s5-li-q">${esc(f.title)}</span>
-          <span class="s5-li-d">${ar(f.slides || 0)} سلايد · ${ar(((L.quiz) || []).length)} سؤال · ${st}</span></a>`;
+          <span class="s5-li-d">${f.slides != null ? ar(f.slides) + ' سلايد · ' : ''}${ar(((L.quiz) || []).length)} سؤال · ${st}</span></a>`;
       }).join('')}</div>`).join('') : `<div class="s5-empty">${missing ? 'مفيش حاجة ناقصة — فتحت كل الدروس' : 'مفيش ملفات هنا.'}</div>`;
     $('#csub').onchange = e => { location.href = `catalog.html?${missing ? 'missing=1&' : ''}subject=${e.target.value}`; };
     $('#cmiss').onclick = () => { location.href = missing ? `catalog.html?subject=${sid}` : `catalog.html?missing=1&subject=${sid}`; };

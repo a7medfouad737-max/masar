@@ -42,7 +42,7 @@
 
     var au = document.createElement('audio');
     au.controls = true;
-    au.preload = 'metadata';
+    au.preload = 'none'; /* الصوت يتحمّل لما تدوس تشغيل بس */
     au.src = AUDIO[id];
     au.className = 'au-el';
     card.appendChild(au);

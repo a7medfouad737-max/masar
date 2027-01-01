@@ -454,7 +454,7 @@
       + '<b class="v2-exam-days">' + (days <= 0 ? 'النهاردة' : days === 1 ? 'بكرة' : 'بعد ' + ar(days) + ' أيام') + '</b>'
       + '<span class="v2-exam-name"><bdi dir="ltr">' + esc(up.name) + '</bdi></span>'
       + '<span class="v2-exam-meta">' + esc(up.code || '') + ' · '
-      + new Date(up.exam).toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' })
+      + new Date(up.exam).toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })
       + '</span><span class="v2-exam-go">ذاكر المادة ←</span>';
     return el;
   }
@@ -508,7 +508,7 @@
         var L = (typeof LESSONS !== 'undefined' && LESSONS[f.id]) || {};
         var meta = document.createElement('div');
         meta.className = 'v2-hero-meta';
-        meta.innerHTML = '<span>' + ar(f.slides || 0) + ' سلايد</span>'
+        meta.innerHTML = (f.slides != null ? '<span>' + ar(f.slides) + ' سلايد</span>' : '')
           + '<span>' + ar((L.quiz || []).length) + ' أسئلة</span>'
           + '<span>' + ar((L.flash || []).length) + ' فلاش كارد</span>'
           + '<span>شرح عربي وإنجليزي</span>';
@@ -719,7 +719,7 @@
     el.className = 'v2-sh-exam';
     el.innerHTML = '<span class="v2-kicker">الامتحان</span><b>'
       + (days < 0 ? 'خلص' : days === 0 ? 'النهاردة' : days === 1 ? 'بكرة' : 'بعد ' + ar(days) + ' أيام')
-      + '</b><span>' + new Date(sub.exam).toLocaleDateString('ar-EG',
+      + '</b><span>' + new Date(sub.exam).toLocaleDateString('ar-EG-u-nu-latn',
         { weekday: 'long', day: 'numeric', month: 'long' }) + '</span>';
     hero.appendChild(el);
   }
