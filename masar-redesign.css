@@ -162,6 +162,49 @@ bdi{unicode-bidi:isolate}
 }
 @media (prefers-reduced-motion:reduce){.v2-side{transition:none}.mdr-scrim{transition:none}}
 
+/* ==========================================================================
+   إصلاحات تداخل العناصر الثابتة (مراجعة ١ يناير)
+   ========================================================================== */
+
+/* «اسأل مسار» كان متزرّر عايم (fixed 48px دايرة) حتى وهو جوه الشريط السفلي،
+   فكان بيطلع برة الحاوية البيضا كعنصر سادس مش متساوي. هنا بيبقى زي باقي عناصر الشريط. */
+.v2-dock .ask-fab.ask-fab{
+  position:static!important;inset:auto!important;top:auto!important;bottom:auto!important;
+  width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;
+  flex:1 1 0!important;display:flex!important;flex-direction:column!important;align-items:center!important;
+  gap:2px!important;padding:7px 2px!important;border-radius:16px!important;
+  background:none!important;border:0!important;box-shadow:none!important;
+  color:var(--v2-muted)!important;font-size:11px!important;font-weight:800!important;
+  font-family:inherit!important;line-height:1.2!important;
+}
+.v2-dock .ask-fab.ask-fab::after{display:none!important;content:none!important}
+.v2-dock .ask-fab.ask-fab b{display:grid!important;place-items:center!important;background:none!important;
+  width:auto!important;height:auto!important;border:0!important}
+.v2-dock .ask-fab.ask-fab b svg{display:block!important;width:21px!important;height:21px!important}
+
+/* توست «نزل درس جديد»: كان fixed فوق المحتوى وبيغطي نص وأزرار.
+   phase6.js بيرسمه في تدفق الصفحة (in-flow) — هنا بنمنع القاعدة القديمة من تعويمه. */
+.s6-toast.in-flow,html .s6-toast.in-flow{
+  position:static!important;bottom:auto!important;top:auto!important;
+  left:auto!important;right:auto!important;inset:auto!important;
+  width:auto!important;max-width:none!important;margin:10px 0 12px!important;
+  transform:none!important;
+}
+
+/* أشرطة التقدم في صفحة التقدّم: مفيش قاعدة أساسية لـ.pc-bar في أي ملف،
+   فـ<i style="width:X%"> كان inline مالوش عرض — الشريط يبان مليان ١٠٠٪ والنسبة ٠٪. */
+.pc-barline .pc-bar{display:block;width:100%;height:10px;background:#EFECF9;
+  border:1px solid #E2DCF7;border-radius:99px;overflow:hidden}
+.pc-val{direction:rtl!important;unicode-bidi:isolate}
+.pc-barline .pc-bar i{display:block;height:100%;border-radius:99px;
+  background:linear-gradient(90deg,var(--v2-brand),var(--v2-brand-2));transition:width .3s}
+
+/* مساحة كافية تحت المحتوى عشان الشريط السفلي ما يغطيش آخر نص */
+@media (max-width:1023.5px){
+  body.v2-shell{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
+  .v2-dock{flex-wrap:nowrap!important}
+}
+
 /* شريط الضيف */
 #guestBar{background:#FFF6E3!important;border:1px solid #F0DCA8!important;color:#6B5310!important;
   border-radius:14px!important;box-shadow:none!important;font-weight:700}
