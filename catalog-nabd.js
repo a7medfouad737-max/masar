@@ -13,7 +13,7 @@ function masarPlural(n, one, two, few, many, fmt) {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'catalog') return;
-  var AR = '٠١٢٣٤٥٦٧٨٩';
+  var AR = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }

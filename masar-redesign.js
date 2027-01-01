@@ -15,7 +15,7 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  var ARD = '٠١٢٣٤٥٦٧٨٩';
+  var ARD = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return ARD[+d]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
   function saveStore(s) { try { localStorage.setItem('masar.v1', JSON.stringify(s)); } catch (e) {} }
