@@ -58,7 +58,7 @@
     var WD = ['الأحد', 'الاتنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
     var MO = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
     var dateTxt = WD[now.getDay()] + ' ' + ar(now.getDate()) + ' ' + MO[now.getMonth()] + ' ' + ar(now.getFullYear());
-    var timeTxt = now.toLocaleTimeString('ar-EG', { hour: 'numeric', minute: '2-digit' });
+    var timeTxt = now.toLocaleTimeString('ar-EG-u-nu-latn', { hour: 'numeric', minute: '2-digit' });
 
     /* ---- ترتيب المواد حسب أقرب امتحان (نفس الترتيب المستخدم في «مسار النهاردة») ---- */
     var order = SUBJECTS.slice().sort(function (a, b) {
@@ -135,7 +135,7 @@
       return '<a class="a-trow" href="lesson.html?subject=' + encodeURIComponent(o.f.subject) + '&id=' + encodeURIComponent(o.f.id) + '">'
         + '<span class="t">' + ar(i + 1) + '</span>'
         + '<span class="bar" style="background:' + esc(o.s.color) + '"></span>'
-        + '<span class="tx"><b>' + esc(o.f.title) + '</b><span class="s">' + esc(o.s.name) + ' · ' + ar(o.f.slides) + ' سلايد</span></span>'
+        + '<span class="tx"><b>' + esc(o.f.title) + '</b><span class="s">' + esc(o.s.name) + ' · ' + (o.f.slides != null ? ar(o.f.slides) + ' سلايد' : (o.f.questions ? ar(o.f.questions) + ' سؤال' : 'بنك أسئلة')) + '</span>'
         + '<span class="st">ابدأ</span>'
         + '</a>';
     }).join('');
@@ -244,15 +244,15 @@
         ['five.html', 'مراجعة ٥ دقايق', '٥ نقط و٥ أسئلة بمؤقت', '⏱', 'i-q2'],
         ['weak.html', 'نقاط ضعفك', 'أضعف ٣ في كل مادة', '▽', 'i-x'],
         ['focus.html', 'وضع التركيز', '٢٥ دقيقة وجلساتك', '◎', 'i-n'],
-        ['find.html', 'بحث واحد', 'شرح وأسئلة وخرايط', '⌕', 'i-s'],
+        ['find.html', 'البحث', 'شرح وأسئلة وخرايط في بحث واحد', '⌕', 'i-s'],
         ['again.html', 'اشرحها تاني', 'نفس الفكرة أبسط', '↻', 'i-q2'],
         ['card.html', 'كارت إنجاز', 'أرقامك في صورة', '★', 'i-p'],
-        ['mapx.html', 'خرايط تفاعلية', 'دوس على أي فرع', '⌘', 'i-n'],
+        ['mapx.html', 'الخريطة التفاعلية', 'نفس الخرايط، دوس على أي فرع', '⌘', 'i-n'],
         ['study.html', 'أدوات مذاكرة', 'على بياناتك', '✎', 'i-s'],
         ['week.html', 'خطة الأسبوع', 'تذاكر إيه كل يوم', '▤', 'i-w'],
         ['catalog.html?missing=1', 'إيه اللي ناقصني', 'اللي لسه مفتحتهوش', '◎', 'i-n'],
         ['progress.html', 'تقدّمك وشاراتك', 'صورة تشاركها', '★', 'i-p'],
-        ['quickreview.html', 'المراجعة السريعة', '٥ دقايق قبل ما تنام', '↻', 'i-q2'],
+        ['review.html', 'المراجعة', 'كل أوضاع المراجعة في مكان واحد', '↻', 'i-q2'],
         ['mistakes.html', 'دفتر الأخطاء', 'اللي غلطت فيه', '✗', 'i-x'],
         ['glossary.html', 'القاموس', 'المصطلحات', '§', 'i-g'],
         ['sync.html', 'مزامنة بكود', 'موبايل ↔ لابتوب', '⇄', 'i-y']
@@ -277,7 +277,7 @@
           var s = sById(f.subject);
           return '<a class="h-row" href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">'
             + '<span class="dot" style="background:' + esc(s.color) + '"></span>'
-            + '<span class="tx"><b>' + esc(f.title) + '</b><i>' + esc(s.name) + ' · ' + ar(f.slides) + ' سلايد</i></span>'
+            + '<span class="tx"><b>' + esc(f.title) + '</b><i>' + esc(s.name) + ' · ' + (f.slides != null ? ar(f.slides) + ' سلايد' : (f.questions ? ar(f.questions) + ' سؤال' : 'بنك أسئلة')) + '</i></span>'
             + '<span class="d">' + relDay(addedOf(f)) + '</span></a>';
         }).join('') + '</div>';
     }
@@ -309,7 +309,7 @@
         + '<span><bdi dir="ltr">' + ar(FILES.filter(function (f) { return f.part !== 'lectures' && f.part !== 'questions'; }).length) + '</bdi> سكشن</span>'
         + '<span><bdi dir="ltr">' + ar(qf) + '</bdi> ملف أسئلة</span>'
         + '<span><bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span>'
-        + '<span><bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> بطاقة</span>'
+        + '<span><bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> مصطلح</span>'
         + '<span><bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></div>'
         + '<span class="hi-go">افتح الفهرس ←</span></a>';
     }
@@ -344,8 +344,8 @@
       + '<div class="a-grid">'
       +   '<a class="a-tile" href="exam.html"><div class="ic i-q">' + ICON.q + '</div><b>بنك الأسئلة</b><span>' + '<bdi dir="ltr">' + ar(C.questions || 0) + '</bdi> سؤال</span></a>'
       +   '<a class="a-tile" href="flashcards.html"><div class="ic i-f">' + ICON.f + '</div><b>فلاش كاردز</b><span>' + '<bdi dir="ltr">' + ar(C.cards || 0) + '</bdi> كارت</span></a>'
-      +   '<a class="a-tile" href="mindmap.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + '<bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></a>'
-      +   '<a class="a-tile" href="explain.html" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
+      +   '<a class="a-tile" href="mind-map.html"><div class="ic i-m">' + ICON.m + '</div><b>خرائط ذهنية</b><span>' + '<bdi dir="ltr">' + ar(C.maps || 0) + '</bdi> خريطة</span></a>'
+      +   '<a class="a-tile" href="index.html#ask" id="nhask"><div class="ic i-a">' + ICON.a + '</div><b>اسأل مسار</b><span>مساعد المنهج</span></a>'
       + '</div>'
 
       + '<div class="a-h"><b>موادك</b><span>' + '<bdi dir="ltr">' + ar(SUBJECTS.length) + '</bdi> مواد</span></div>'
@@ -410,6 +410,11 @@
           .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })
           .replace(/\s+/g, ' ').trim();
       };
+      inp.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && inp.value.trim().length >= 2) {
+          location.href = 'find.html?q=' + encodeURIComponent(inp.value.trim());
+        }
+      });
       inp.addEventListener('input', function () {
         var v = arNorm(inp.value);
         if (v.length < 2) { res.classList.remove('open'); res.innerHTML = ''; return; }
@@ -423,7 +428,7 @@
           var s = SUBJECTS.filter(function (x) { return x.id === f.subject; })[0] || {};
           return '<a href="lesson.html?subject=' + encodeURIComponent(f.subject) + '&id=' + encodeURIComponent(f.id) + '">'
             + esc(f.title) + '<em>' + esc(s.name) + '</em></a>';
-        }).join('') : '<div class="empty">مفيش نتيجة بالاسم ده</div>';
+        }).join('') : '<div class="empty">مفيش محاضرة بالاسم ده — دوس Enter ودوّر جوه الشرح والأسئلة</div>';
         res.classList.add('open');
       });
     }

@@ -30,7 +30,7 @@
     var top = document.querySelector('.mm-top b'); if (top) top.textContent = 'الخرايط الذهنية';
     var dl = document.getElementById('mmDl'); if (dl) dl.style.display = 'none';
     var back = document.getElementById('mmBack'); if (back) { back.textContent = 'الرئيسية'; back.href = 'index.html'; }
-    var hint = document.querySelector('.mm-hint'); if (hint) hint.textContent = 'اختار المحاضرة وشوف الخريطة كاملة.';
+    var hint = document.querySelector('.mm-hint'); if (hint) hint.innerHTML = 'اختار المحاضرة وشوف الخريطة كاملة. أو جرّب <a href="mapx.html">الخريطة التفاعلية</a>.';
     var host = document.getElementById('mmHost'); if (!host) return;
     var groups = {};
     keys.forEach(function (k) { var s = k.split('-')[0]; (groups[s] = groups[s] || []).push(k); });

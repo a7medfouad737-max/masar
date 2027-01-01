@@ -2819,7 +2819,7 @@
     },
   };
 
-  var ARD = '٠١٢٣٤٥٦٧٨٩';
+  var ARD = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return ARD[+d]; }); }
   function stripTags(s) { return String(s == null ? '' : s).replace(/<[^>]+>/g, ''); }
   function qs(k) { return new URLSearchParams(location.search).get(k) || ''; }

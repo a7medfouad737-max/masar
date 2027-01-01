@@ -55,6 +55,7 @@ bdi{unicode-bidi:isolate}
   background:linear-gradient(140deg,#454BD1,#2B2E8F 58%,#0B8A74);
   box-shadow:0 10px 20px -10px rgba(43,46,143,.65)}
 .v2-logo svg{width:32px;height:32px}
+.v2-side::-webkit-scrollbar{width:0;height:0;display:none}
 .v2-side{display:none}
 .v2-top{display:none}
 .v2-dock{display:none}
@@ -63,6 +64,7 @@ bdi{unicode-bidi:isolate}
   body.v2-shell{padding-inline-start:var(--v2-side)!important}
   .v2-side{display:flex;flex-direction:column;gap:2px;position:fixed;inset-block:0;inset-inline-start:0;
     width:var(--v2-side);z-index:290;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
+    scrollbar-width:none;-ms-overflow-style:none;
     padding:22px 16px calc(16px + env(safe-area-inset-bottom,0px));
     background:linear-gradient(180deg,#EFEEFB 0%,#F4F2EC 55%,#EDF5F1 100%);
     border-inline-end:1px solid var(--v2-line);
@@ -161,6 +163,49 @@ bdi{unicode-bidi:isolate}
   body.mdr-lock{overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){.v2-side{transition:none}.mdr-scrim{transition:none}}
+
+/* ==========================================================================
+   إصلاحات تداخل العناصر الثابتة (مراجعة ١ يناير)
+   ========================================================================== */
+
+/* «اسأل مسار» كان متزرّر عايم (fixed 48px دايرة) حتى وهو جوه الشريط السفلي،
+   فكان بيطلع برة الحاوية البيضا كعنصر سادس مش متساوي. هنا بيبقى زي باقي عناصر الشريط. */
+.v2-dock .ask-fab.ask-fab{
+  position:static!important;inset:auto!important;top:auto!important;bottom:auto!important;
+  width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;
+  flex:1 1 0!important;display:flex!important;flex-direction:column!important;align-items:center!important;
+  gap:2px!important;padding:7px 2px!important;border-radius:16px!important;
+  background:none!important;border:0!important;box-shadow:none!important;
+  color:var(--v2-muted)!important;font-size:11px!important;font-weight:800!important;
+  font-family:inherit!important;line-height:1.2!important;
+}
+.v2-dock .ask-fab.ask-fab::after{display:none!important;content:none!important}
+.v2-dock .ask-fab.ask-fab b{display:grid!important;place-items:center!important;background:none!important;
+  width:auto!important;height:auto!important;border:0!important}
+.v2-dock .ask-fab.ask-fab b svg{display:block!important;width:21px!important;height:21px!important}
+
+/* توست «نزل درس جديد»: كان fixed فوق المحتوى وبيغطي نص وأزرار.
+   phase6.js بيرسمه في تدفق الصفحة (in-flow) — هنا بنمنع القاعدة القديمة من تعويمه. */
+.s6-toast.in-flow,html .s6-toast.in-flow{
+  position:static!important;bottom:auto!important;top:auto!important;
+  left:auto!important;right:auto!important;inset:auto!important;
+  width:auto!important;max-width:none!important;margin:10px 0 12px!important;
+  transform:none!important;
+}
+
+/* أشرطة التقدم في صفحة التقدّم: مفيش قاعدة أساسية لـ.pc-bar في أي ملف،
+   فـ<i style="width:X%"> كان inline مالوش عرض — الشريط يبان مليان ١٠٠٪ والنسبة ٠٪. */
+.pc-barline .pc-bar{display:block;width:100%;height:10px;background:#EFECF9;
+  border:1px solid #E2DCF7;border-radius:99px;overflow:hidden}
+.pc-val{direction:rtl!important;unicode-bidi:isolate}
+.pc-barline .pc-bar i{display:block;height:100%;border-radius:99px;
+  background:linear-gradient(90deg,var(--v2-brand),var(--v2-brand-2));transition:width .3s}
+
+/* مساحة كافية تحت المحتوى عشان الشريط السفلي ما يغطيش آخر نص */
+@media (max-width:1023.5px){
+  body.v2-shell{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))!important}
+  .v2-dock{flex-wrap:nowrap!important}
+}
 
 /* شريط الضيف */
 #guestBar{background:#FFF6E3!important;border:1px solid #F0DCA8!important;color:#6B5310!important;
@@ -1504,3 +1549,19 @@ html[data-look] body .a-ava,body .a-ava{height:auto!important;min-height:40px;
   html[data-look="nabd"] body[data-page="lesson"] .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))!important}
   html[data-look="nabd"] body[data-page="lesson"] .wrap > *:last-child{margin-bottom:0!important}
 }
+
+/* ---- مراجعة: كارت الامتحان في الهيرو ما يطلعش نص عملاق يتقطع ---- */
+@media (max-width:520px){
+  .v2-exam-card .v2-exam-days{font-size:26px!important;line-height:1.35!important;white-space:nowrap}
+}
+/* ---- مراجعة: شيبس التاريخ في كارت المادة ما تتكسرش سطرين (كانت بتبان ككسر رأسي) ---- */
+.nc-meta span{white-space:nowrap}
+.nc-meta{flex-wrap:wrap;row-gap:6px}
+
+/* ---- مراجعة: سطر «٠ من ٧ محاضرة» يقرأ صح من اليمين (كان بيطلع مقلوب) ---- */
+.nc-pct{direction:rtl;text-align:right;unicode-bidi:isolate}
+
+/* ---- صور الدروس: مساحة محجوزة + هيكل فاتح بدل الأبيض لحد ما الصورة تحمّل ---- */
+#lbody figure img,.qfig img,.fig img,.j-arch img{background:linear-gradient(100deg,#EFEEFB 0%,#E6E3F5 50%,#EFEEFB 100%);
+  border-radius:14px}
+#lbody figure img.img-ph,.qfig img.img-ph,.fig img.img-ph,.j-arch img.img-ph{aspect-ratio:16/10;min-height:110px;object-fit:contain}

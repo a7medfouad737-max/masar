@@ -192,7 +192,7 @@
         '<span class="tx">' +
           '<span class="t">' + esc(nm.big) + '</span>' +
           small +
-          '<span class="s' + (isNow ? ' now' : '') + '">' + (isNow ? 'كمّل من هنا' : stat + ' · ' + AR(f.slides) + ' سلايد') + '</span>' +
+          '<span class="s' + (isNow ? ' now' : '') + '">' + (isNow ? 'كمّل من هنا' : stat + ' · ' + (f.slides != null ? AR(f.slides) + ' سلايد' : (f.questions ? AR(f.questions) + ' سؤال' : 'بنك أسئلة'))) + '</span>' +
         '</span>' +
         '</a></div>';
     }).join('');

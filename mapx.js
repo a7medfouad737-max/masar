@@ -37,8 +37,8 @@
   function paintHead() {
     head.innerHTML = '<div class="mx-head">'
       + '<a class="mx-back" href="index.html">→ الرئيسية</a>'
-      + '<h1 class="mx-h1">خرايط تفاعلية</h1>'
-      + '<p class="mx-sub">دوس على أي فرع تشوف شرحه، ومنه تفتح المحاضرة. تحريك بالصباع، وتكبير بالأزرار أو بإصبعين.</p>'
+      + '<h1 class="mx-h1">الخريطة التفاعلية</h1>'
+      + '<p class="mx-sub">نفس الخرايط الذهنية بشكل تفاعلي: دوس على أي فرع تشوف شرحه. <a href="mind-map.html">شوفها قائمة</a>.</p>'
       + '<div class="mx-chips" id="mxChips">' + subjects.map(function (s) {
         return '<button class="mx-chip' + (s === curSub ? ' on' : '') + '" data-s="' + esc(s) + '">' + esc(subjName(s)) + '</button>';
       }).join('') + '</div>'

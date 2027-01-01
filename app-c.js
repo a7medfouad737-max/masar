@@ -152,6 +152,12 @@
   function qWord(n) { n = +n || 0; if (n === 1) return 'سؤال'; if (n === 2) return 'سؤالان'; return 'أسئلة'; }
   function mWord(n) { n = +n || 0; if (n === 1) return 'دقيقة'; if (n === 2) return 'دقيقتين'; return 'دقائق'; }
   /* عدد الأسئلة المعروض على الكارت: عدد الملف نفسه لو متسجّل، وإلا عدد أسئلة الكويز في الموقع */
+  /* ملفات بلا سلايدات (بنك أسئلة الجودة) تعرض عدد أسئلتها بدل «undefined سلايد» */
+  function slidesTxt(f) {
+    if (f && f.slides != null) return ar(f.slides) + ' سلايد';
+    var n = qCount(f);
+    return n ? ar(n) + ' ' + qWord(n) : 'بنك أسئلة';
+  }
   function qCount(f) {
     const L = (LESSONS[f.id] || {});
     if (L.review) return L.review.length;
@@ -216,7 +222,7 @@
         <a class="ditem" href="review.html"><span class="di">⏱</span><span>مراجعة النهاردة</span></a>
         <a class="ditem" href="mistakes.html"><span class="di">✗</span><span>دفتر الأخطاء</span></a>
         <a class="ditem" href="notes.html"><span class="di">✎</span><span>ملاحظاتي</span></a>
-        <a class="ditem" href="search.html"><span class="di">⌕</span><span>دوّر جوه المحتوى</span></a>
+        <a class="ditem" href="find.html"><span class="di">⌕</span><span>البحث</span></a>
         <a class="ditem" href="examsoon.html"><span class="di">⚑</span><span>الامتحان قرّب</span></a>
         <a class="ditem" href="exams.html"><span class="di">▤</span><span>جدول الامتحانات</span></a>
         <a class="ditem" href="alerts.html"><span class="di">⚙</span><span>التنبيهات</span></a>
@@ -300,7 +306,7 @@
         ${thumbHTML(f, i)}
         <span class="body">
           <span class="t">${f.title}${newBadge(f)}</span>
-          <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}</span>
+          <span class="s">${slidesTxt(f)}${f.slides != null && qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}</span>
         </span>
       </a>`;
     }).join('');
@@ -317,7 +323,7 @@
   }
   function newBadge(f) { return isNew(f) ? '<span class="newbadge">جديد</span>' : ''; }
   function arDate(d) {
-    return new Date(d + 'T00:00:00').toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' });
+    return new Date(d + 'T00:00:00').toLocaleDateString('ar-EG-u-nu-latn', { day: 'numeric', month: 'long' });
   }
   function kindOf(f) {
     if (f.part === 'questions') return 'بنك أسئلة';
@@ -345,7 +351,7 @@
         <div class="hc-top">
           <div class="hc-hi">
             <p class="kicker">أهلًا أحمد</p>
-            <div class="hc-date">${new Date().toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' })}</div>
+            <div class="hc-date">${new Date().toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })}</div>
           </div>
           ${ringHTML(term, 84)}
         </div>
@@ -432,7 +438,7 @@
         <span class="node">${ar(i + 1)}</span>
         <span class="txt">
           <span class="t">${f.title}</span>
-          <span class="s">${s.name} · ${ar(f.slides)} سلايد</span>
+          <span class="s">${s.name} · ${slidesTxt(f)}</span>
         </span>
         ${done || i === 0 ? `<span class="tag">${done ? 'خلصتها' : 'دلوقتي'}</span>` : ''}
       </a>`;
@@ -559,7 +565,7 @@
           ${thumbHTML(f, i)}
           <a class="body" href="lesson.html?subject=${f.subject}&id=${f.id}">
             <span class="t">${f.title}${newBadge(f)}</span>
-            <span class="s">${ar(f.slides)} سلايد${qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
+            <span class="s">${slidesTxt(f)}${f.slides != null && qCount(f) ? ' · ' + ar(qCount(f)) + ' ' + qWord(qCount(f)) : ''}${S.done[f.id] ? ' · خلصتها' : ''}</span>
           </a>
           <a class="dl" href="${f.url}" target="_blank" rel="noopener" title="حمّل الملف">${ICON.dl}</a>
           ${pdfBtnHTML(f)}
@@ -639,7 +645,7 @@
         <h1>${f.title}</h1>
         <div class="meta">
           <span class="chip">${s.name}</span>
-          <span class="chip">${ar(f.slides)} سلايد</span>
+          <span class="chip">${slidesTxt(f)}</span>
           ${L ? `<span class="chip">${ar(qCount(f))} ${L.review ? 'مسألة' : qWord(qCount(f))}</span>` : ''}
         </div>
       </div>
@@ -705,7 +711,7 @@
         <div class="section-head reveal"><h2>الملف الأصلي</h2></div>
         <a class="lec reveal" href="${f.url}" target="_blank" rel="noopener">
           <span class="idx">${ICON.dl}</span>
-          <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="body"><span class="t">${f.title}.pptx</span><span class="s">${slidesTxt(f)} · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
         </a>
         ${hasPdf(f) ? `<a class="lec reveal" href="${pdfHref(f)}" target="_blank" rel="noopener">
@@ -726,8 +732,8 @@
           <div class="stop"><h3>${f.title}<small>${s.name}</small></h3></div>
           <p class="en">${f.detail || 'ملف المحاضرة كامل على المكتبة.'}</p>
           <p class="ar">${f.part === 'questions'
-            ? `الأسئلة كلها جوه الملف نفسه (${arNum(f.slides)} سلايد${qCount(f) ? ' · ' + arNum(qCount(f)) + ' سؤال' : ''}) — حمّله من تحت.`
-            : `الشرح الكامل والمخططات جوه ملف المحاضرة (${ar(f.slides)} سلايد). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.`}</p>
+            ? `الأسئلة كلها جوه الملف نفسه (${f.slides != null ? arNum(f.slides) + ' سلايد' + (qCount(f) ? ' · ' + arNum(qCount(f)) + ' سؤال' : '') : arNum(qCount(f)) + ' سؤال بتصحيح فوري'}) — ابدأ الاختبار من فوق.`
+            : `الشرح الكامل والمخططات جوه ملف المحاضرة (${slidesTxt(f)}). الكويز والفلاش كاردز بيتضافوا للمحاضرة دي أول ما محتواها يتظبّط، زي محاضرات الجهاز البولي والمعدة والجهاز الهيكلي.`}</p>
         </div>
         ${L && L.quiz && L.quiz.length ? `<div class="section-head"><h2>اختبر نفسك</h2><span>${ar(L.quiz.length)} سؤال</span></div>
         <a class="btn terra" style="width:100%;margin-bottom:6px" href="quiz.html?subject=${f.subject}&id=${f.id}">ابدأ الاختبار · ${ar(L.quiz.length)} سؤال</a>
@@ -735,7 +741,7 @@
         <div class="section-head"><h2>الملف الأصلي</h2></div>
         <a class="lec" href="${f.url}" target="_blank" rel="noopener">
           <span class="idx">${ICON.dl}</span>
-          <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${ar(f.slides)} سلايد · حمّل من المكتبة</span></span>
+          <span class="body"><span class="t">${f.file || (f.title + '.pptx')}</span><span class="s">${slidesTxt(f)} · حمّل من المكتبة</span></span>
           <span class="go">↧</span>
         </a>
         ${hasPdf(f) ? `<a class="lec" href="${pdfHref(f)}" target="_blank" rel="noopener">
@@ -2779,8 +2785,22 @@ document.addEventListener('click', function (e) {
       + '</div>';
   }
 
+  var lessonsLoading = null;
+  function ensureLessons() {
+    var L = (typeof LESSONS !== 'undefined' && LESSONS) || {};
+    if (Object.keys(L).length > 3) return Promise.resolve();
+    if (lessonsLoading) return lessonsLoading;
+    lessonsLoading = new Promise(function (res) {
+      var s = document.createElement('script');
+      s.src = 'data-lessons.js?v=3'; s.onload = res; s.onerror = res;
+      document.head.appendChild(s);
+    }).then(function () { IDX = null; INDEX = null; CACHE = {}; CACHE_KEYS = []; });
+    return lessonsLoading;
+  }
+
   function open() {
     inject();
+    ensureLessons();
     if (!document.querySelector('.ask-sheet')) {
       var wrap = document.createElement('div');
       wrap.className = 'ask-sheet';
@@ -2802,6 +2822,12 @@ document.addEventListener('click', function (e) {
       wrap.onclick = function (ev) { if (ev.target === wrap) wrap.classList.remove('on'); };
       var go = function (q) {
         var body = document.getElementById('askBody');
+        var L = (typeof LESSONS !== 'undefined' && LESSONS) || {};
+        if (Object.keys(L).length <= 3) {
+          body.innerHTML = '<div class="ask-none">ثانية واحدة، بجهّز الشرح…</div>';
+          ensureLessons().then(function () { go(q); });
+          return;
+        }
         var res = search(q, 3);
         if (!res.length) {
           body.innerHTML = '<div class="ask-none">مفيش في الشرح المكتوب على مسار حاجة عن «' + esc2(q) + '».<br>جرّب كلمة تانية أو صيغة إنجليزي.</div>';
@@ -2887,6 +2913,7 @@ document.addEventListener('click', function (e) {
   }
 
   window.MASAR_ASK = { search: search, open: open, build: function () { return build().entries; } };
+  if (location.hash === '#ask') setTimeout(open, 600);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount);
   else setTimeout(mount, 400);
 })();

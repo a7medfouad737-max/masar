@@ -293,6 +293,15 @@ const FILES = [
   "file": "Quality_Lecture8_CaseFile.pptx"
  },
  {
+  "id": "quality-bank",
+  "subject": "quality",
+  "part": "questions",
+  "title": "بنك أسئلة الجودة (٥٠ سؤال)",
+  "detail": "بنك أسئلة على محاضرات الجودة ١–٨: ٢٥ اختيار من متعدد و٢٥ صح أو خطأ، بتصحيح فوري ودرجة، والإجابة بتظهر بعد الضغط.",
+  "questions": 50,
+  "url": "quiz.html?subject=quality&id=quality-bank"
+ },
+ {
   "id": "rights-l1",
   "subject": "rights",
   "part": "lectures",

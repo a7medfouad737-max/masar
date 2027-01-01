@@ -81,7 +81,7 @@ function masarPlural(n, one, two, few, many, fmt) {
     var board = document.createElement('div');
     board.className = 'sh-board';
     board.innerHTML = '<div class="sb-c"><b>' + ar(totB ? Math.round(totG / totB * 100) : 0) + '٪</b><span>بلوكات فهمتها</span></div>'
-      + '<div class="sb-c"><b>' + (totC ? cntHTML(totCD, totC) : '—') + '</b><span>كارت</span></div>'
+      + '<div class="sb-c"><b>' + (totC ? cntHTML(totCD, totC) : '—') + '</b><span>بطاقات مراجعة</span></div>'
       + '<div class="sb-c"><b>' + ar(qzN) + '</b><span>كويزات</span></div>'
       + '<div class="sb-c"><b>' + ar(totM) + '</b><span>أخطاء</span></div>';
     wrap.insertBefore(board, hero.nextSibling);
@@ -140,7 +140,7 @@ function masarPlural(n, one, two, few, many, fmt) {
       var box = document.createElement('div');
       box.className = 'lec-prog';
       box.innerHTML = '<span class="lp-c"><b>' + ar(pct) + '٪</b><i>فهمت ' + cntHTML(gotN, blocks) + '</i></span>'
-        + '<span class="lp-c"><b>' + (cardsT ? cntHTML(cardsD, cardsT) : '—') + '</b><i>كارت</i></span>'
+        + '<span class="lp-c"><b>' + (cardsT ? cntHTML(cardsD, cardsT) : '—') + '</b><i>بطاقات مراجعة</i></span>'
         + '<span class="lp-c' + (mistN ? ' bad' : '') + '"><b>' + ar(mistN) + '</b><i>أخطاء</i></span>'
         + '<span class="lp-c"><b>' + agoText(op) + '</b><i>آخر فتح</i></span>'
         + '<span class="lp-bar"><em style="width:' + pct + '%"></em></span>';

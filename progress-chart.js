@@ -8,7 +8,7 @@
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } }
 
-  var CSS = '.pc-card{background:#fff;border:2.5px solid #151515;border-radius:18px;padding:14px;margin:14px 0;box-shadow:4px 4px 0 #151515}'
+  var CSS = '.pc-card{background:#fff;border:1px solid #E7E5F2;border-radius:20px;padding:16px;margin:14px 0;box-shadow:0 10px 26px -20px rgba(43,46,143,.45)}'
     + '.pc-h{display:flex;align-items:baseline;gap:8px;justify-content:space-between;margin-bottom:10px}'
     + '.pc-h b{font:900 15.5px Tajawal,sans-serif;color:#151515}'
     + '.pc-h span{font:700 11.5px Tajawal,sans-serif;color:#6B6558}'
@@ -18,7 +18,7 @@
     + '.pc-nm{font:800 12.5px Tajawal,sans-serif;color:#23211D;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
     + '.pc-bar{flex:1;height:16px;background:#F1EADC;border:2px solid #151515;border-radius:99px;overflow:hidden;position:relative}'
     + '.pc-bar i{display:block;height:100%;border-inline-end:2px solid #151515;transition:width .4s}'
-    + '.pc-val{flex:0 0 auto;min-width:62px;text-align:left;white-space:nowrap;font:900 12px Tajawal,sans-serif;color:#151515}'
+    + '.pc-val{flex:0 0 auto;min-width:62px;text-align:right;direction:rtl;unicode-bidi:isolate;white-space:nowrap;font:900 12px Tajawal,sans-serif;color:#151515}'
     + '.pc-days{display:flex;gap:6px;margin-top:6px}'
     + '.pc-day{flex:1;text-align:center;font:700 10.5px Tajawal,sans-serif;color:#6B6558}'
     + '.pc-day i{display:block;height:26px;border-radius:8px;border:2px solid #D9C9A6;background:#FFF9EE;margin-bottom:4px}'
@@ -57,7 +57,7 @@
     function line(name, pct, color, val) {
       return '<div class="pc-row"><div class="pc-name">' + esc(name) + '</div>'
         + '<div class="pc-barline"><span class="pc-bar"><i style="width:' + pct + '%;background:' + color + '"></i></span>'
-        + '<span class="pc-val"><bdi dir="ltr">' + val + '</bdi></span></div></div>';
+        + '<span class="pc-val">' + val + '</span></div></div>';
     }
     var bars = rows.sort(function (a, b) { return b.pct - a.pct; }).map(function (r) {
       return line(r.s.name, r.pct, r.s.color || '#C0532B', ar(r.pct) + '٪');

@@ -15,7 +15,7 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  var ARD = '٠١٢٣٤٥٦٧٨٩';
+  var ARD = '0123456789';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return ARD[+d]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
   function saveStore(s) { try { localStorage.setItem('masar.v1', JSON.stringify(s)); } catch (e) {} }
@@ -454,7 +454,7 @@
       + '<b class="v2-exam-days">' + (days <= 0 ? 'النهاردة' : days === 1 ? 'بكرة' : 'بعد ' + ar(days) + ' أيام') + '</b>'
       + '<span class="v2-exam-name"><bdi dir="ltr">' + esc(up.name) + '</bdi></span>'
       + '<span class="v2-exam-meta">' + esc(up.code || '') + ' · '
-      + new Date(up.exam).toLocaleDateString('ar-EG', { weekday: 'long', day: 'numeric', month: 'long' })
+      + new Date(up.exam).toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' })
       + '</span><span class="v2-exam-go">ذاكر المادة ←</span>';
     return el;
   }
@@ -508,7 +508,7 @@
         var L = (typeof LESSONS !== 'undefined' && LESSONS[f.id]) || {};
         var meta = document.createElement('div');
         meta.className = 'v2-hero-meta';
-        meta.innerHTML = '<span>' + ar(f.slides || 0) + ' سلايد</span>'
+        meta.innerHTML = (f.slides != null ? '<span>' + ar(f.slides) + ' سلايد</span>' : '')
           + '<span>' + ar((L.quiz || []).length) + ' أسئلة</span>'
           + '<span>' + ar((L.flash || []).length) + ' فلاش كارد</span>'
           + '<span>شرح عربي وإنجليزي</span>';
@@ -719,7 +719,7 @@
     el.className = 'v2-sh-exam';
     el.innerHTML = '<span class="v2-kicker">الامتحان</span><b>'
       + (days < 0 ? 'خلص' : days === 0 ? 'النهاردة' : days === 1 ? 'بكرة' : 'بعد ' + ar(days) + ' أيام')
-      + '</b><span>' + new Date(sub.exam).toLocaleDateString('ar-EG',
+      + '</b><span>' + new Date(sub.exam).toLocaleDateString('ar-EG-u-nu-latn',
         { weekday: 'long', day: 'numeric', month: 'long' }) + '</span>';
     hero.appendChild(el);
   }
@@ -792,4 +792,31 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
+})();
+
+/* ---- صور الدروس: احجز المساحة من الأول ومنع القفزة ---- */
+(function () {
+  'use strict';
+  function pass() {
+    var imgs = document.querySelectorAll('#lbody img,.qfig img,.fig img,.j-arch img');
+    for (var i = 0; i < imgs.length; i++) {
+      var im = imgs[i];
+      if (im.dataset.phDone === '1') continue;
+      im.dataset.phDone = '1';
+      if (im.complete && im.naturalWidth > 0) continue;   /* اتحمّلت خلاص */
+      im.classList.add('img-ph');
+      var r = im.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.2) { im.loading = 'eager'; im.setAttribute('fetchpriority', 'high'); }
+      else { im.loading = 'lazy'; }
+      var done = function () { im.classList.remove('img-ph'); };
+      im.addEventListener('load', done);
+      im.addEventListener('error', done);
+      setTimeout(done, 12000);   /* لو النت قطع: ما نسيبش الهيكل معلّق */
+    }
+  }
+  if (document.body && document.body.getAttribute('data-page') === 'lesson') {
+    [400, 1200, 2500, 4000].forEach(function (t) { setTimeout(pass, t); });
+    window.addEventListener('load', function () { setTimeout(pass, 500); });
+    try { new MutationObserver(pass).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+  }
 })();
