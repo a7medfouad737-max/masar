@@ -1549,3 +1549,14 @@ html[data-look] body .a-ava,body .a-ava{height:auto!important;min-height:40px;
   html[data-look="nabd"] body[data-page="lesson"] .wrap{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))!important}
   html[data-look="nabd"] body[data-page="lesson"] .wrap > *:last-child{margin-bottom:0!important}
 }
+
+/* ---- مراجعة: كارت الامتحان في الهيرو ما يطلعش نص عملاق يتقطع ---- */
+@media (max-width:520px){
+  .v2-exam-card .v2-exam-days{font-size:26px!important;line-height:1.35!important;white-space:nowrap}
+}
+/* ---- مراجعة: شيبس التاريخ في كارت المادة ما تتكسرش سطرين (كانت بتبان ككسر رأسي) ---- */
+.nc-meta span{white-space:nowrap}
+.nc-meta{flex-wrap:wrap;row-gap:6px}
+
+/* ---- مراجعة: سطر «٠ من ٧ محاضرة» يقرأ صح من اليمين (كان بيطلع مقلوب) ---- */
+.nc-pct{direction:rtl;text-align:right;unicode-bidi:isolate}

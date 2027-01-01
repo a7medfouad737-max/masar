@@ -13,7 +13,7 @@ function masarPlural(n, one, two, few, many, fmt) {
   'use strict';
   if (window.MASAR_LOOK === 'paper') return;
   if (!document.body || document.body.getAttribute('data-page') !== 'catalog') return;
-  var AR = '0123456789';
+  var AR = '٠١٢٣٤٥٦٧٨٩';
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function store() { try { return JSON.parse(localStorage.getItem('masar.v1') || '{}'); } catch (e) { return {}; } }
@@ -53,7 +53,7 @@ function masarPlural(n, one, two, few, many, fmt) {
         + '<b>' + esc(s.name) + '</b><span class="nc-st ' + (st === 'خلصتها' ? 'ok' : st === 'شغّال' ? 'go' : '') + '">' + st + '</span></div>'
         + '<div class="nc-meta"><span>' + masarPlural(fs.length, 'محاضرة واحدة', 'محاضرتين', 'محاضرات', 'محاضرة', ar) + '</span>' + (qf ? '<span>' + ar(qf) + ' ملف أسئلة</span>' : '') + (qn ? '<span>' + masarPlural(qn, 'سؤال واحد', 'سؤالين', 'أسئلة', 'سؤال', ar) + '</span>' : '') + (ex ? '<span class="' + (ex === 'الامتحان خلص' ? 'nc-done' : '') + '">' + esc(ex) + '</span>' : '') + '</div>'
         + '<div class="nc-bar"><i style="width:' + pct + '%;background:' + esc(s.color) + '"></i></div>'
-        + '<div class="nc-pct"><bdi dir="ltr">' + ar(dn) + '</bdi> من <bdi dir="ltr">' + ar(fs.length) + '</bdi> محاضرة</div>'
+        + '<div class="nc-pct">' + ar(dn) + ' من ' + ar(fs.length) + ' محاضرة</div>'
         + '</a>';
     }
     var cards = _ord.filter(function (s) { return !_isDone(s); }).map(subCard).join('');
