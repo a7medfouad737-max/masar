@@ -1560,3 +1560,8 @@ html[data-look] body .a-ava,body .a-ava{height:auto!important;min-height:40px;
 
 /* ---- مراجعة: سطر «٠ من ٧ محاضرة» يقرأ صح من اليمين (كان بيطلع مقلوب) ---- */
 .nc-pct{direction:rtl;text-align:right;unicode-bidi:isolate}
+
+/* ---- صور الدروس: مساحة محجوزة + هيكل فاتح بدل الأبيض لحد ما الصورة تحمّل ---- */
+#lbody figure img,.qfig img,.fig img,.j-arch img{background:linear-gradient(100deg,#EFEEFB 0%,#E6E3F5 50%,#EFEEFB 100%);
+  border-radius:14px}
+#lbody figure img.img-ph,.qfig img.img-ph,.fig img.img-ph,.j-arch img.img-ph{aspect-ratio:16/10;min-height:110px;object-fit:contain}

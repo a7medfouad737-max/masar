@@ -793,3 +793,30 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
 })();
+
+/* ---- صور الدروس: احجز المساحة من الأول ومنع القفزة ---- */
+(function () {
+  'use strict';
+  function pass() {
+    var imgs = document.querySelectorAll('#lbody img,.qfig img,.fig img,.j-arch img');
+    for (var i = 0; i < imgs.length; i++) {
+      var im = imgs[i];
+      if (im.dataset.phDone === '1') continue;
+      im.dataset.phDone = '1';
+      if (im.complete && im.naturalWidth > 0) continue;   /* اتحمّلت خلاص */
+      im.classList.add('img-ph');
+      var r = im.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.2) { im.loading = 'eager'; im.setAttribute('fetchpriority', 'high'); }
+      else { im.loading = 'lazy'; }
+      var done = function () { im.classList.remove('img-ph'); };
+      im.addEventListener('load', done);
+      im.addEventListener('error', done);
+      setTimeout(done, 12000);   /* لو النت قطع: ما نسيبش الهيكل معلّق */
+    }
+  }
+  if (document.body && document.body.getAttribute('data-page') === 'lesson') {
+    [400, 1200, 2500, 4000].forEach(function (t) { setTimeout(pass, t); });
+    window.addEventListener('load', function () { setTimeout(pass, 500); });
+    try { new MutationObserver(pass).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+  }
+})();
